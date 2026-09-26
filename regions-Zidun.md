@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sidon](/Tarnholm/ris-wiki/wiki/settlements-Sidon)**, held at the campaign start by [Sidon](/Tarnholm/ris-wiki/wiki/factions-sidon) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)) — **their capital**. That page has the town —
+**Its settlement is [Sidon](/Tarnholm/ris-wiki/wiki/settlements-Sidon)**, held at the campaign start by [Sidon](/Tarnholm/ris-wiki/wiki/factions-sidon) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 80%, [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 20% · **Trade goods:** Glass ×4, Purple Dye ×3, Pottery ×2, Grapes

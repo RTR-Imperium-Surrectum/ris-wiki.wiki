@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian)
-- **3** settlements
-- capital **Vibantarium**
+- **[3 settlements](#starting-settlements)**
+- capital **[Vibantarium](/Tarnholm/ris-wiki/wiki/settlements-Vibantarium)**
 - **5,500** people
-- **2** characters
-- **14** faction units
-- **433** regional units
+- **[2 characters](#starting-characters)**
+- **[14 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -45,11 +45,11 @@ Costoboci begins with **3 settlements** and **5,500** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Vibantarium](/Tarnholm/ris-wiki/wiki/settlements-Vibantarium), in [Coisstobocia](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Vibantarium](/Tarnholm/ris-wiki/wiki/settlements-Vibantarium), in [Coisstobocia](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Patridava](/Tarnholm/ris-wiki/wiki/settlements-Patridava), in [Coisstobocia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Meridionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Patridava](/Tarnholm/ris-wiki/wiki/settlements-Patridava), in [Coisstobocia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Meridionalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Coisstobocum](/Tarnholm/ris-wiki/wiki/settlements-Coisstobocum), in [Coisstobocia Transmontana](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Transmontana)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Coisstobocum](/Tarnholm/ris-wiki/wiki/settlements-Coisstobocum), in [Coisstobocia Transmontana](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Transmontana)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -60,6 +60,12 @@ Costoboci's homeland is **3** regions. Only there can it install the [Homeland](
 ![Homeland of Costoboci](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-fe8ce7e9c14c.webp)
 
 [Coisstobocia](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia) · [Coisstobocia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Meridionalis) · [Coisstobocia Transmontana](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Transmontana)
+
+## Starting diplomacy
+
+Costoboci begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

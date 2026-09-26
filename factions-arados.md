@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician)
-- **1** settlement
-- capital **Arados-Marathos**
+- **[1 settlement](#starting-settlements)**
+- capital **[Arados-Marathos](/Tarnholm/ris-wiki/wiki/settlements-Arados-Marathos)**
 - **3,600** people
-- **2** characters
-- **15** faction units
-- **431** regional units
+- **[2 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Arados begins with **1 settlement** and **3,600** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Arados-Marathos](/Tarnholm/ris-wiki/wiki/settlements-Arados-Marathos), in [Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish)
+**[Arados-Marathos](/Tarnholm/ris-wiki/wiki/settlements-Arados-Marathos), in [Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish)
 
 </details>
 
@@ -54,6 +54,14 @@ Arados's homeland is **1** region. Only there can it install the [Homeland](/Tar
 ![Homeland of Arados](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-8b557f721788.webp)
 
 [Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat)
+
+## Starting diplomacy
+
+**Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ptolemaic.png" alt="" width="24" height="24" style="vertical-align:middle"> Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/seleucid.png" alt="" width="24" height="24" style="vertical-align:middle"> Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

@@ -32,7 +32,7 @@ After the Marian reforms created a professional system, legions were commanded b
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 15 against 12.
+> Its **secondary** attack is the stronger one: 15 against 12.
 
 | | Primary | Secondary |
 |---|---|---|

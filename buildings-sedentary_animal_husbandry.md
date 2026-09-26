@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-5 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+5 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Open Field Pasturing (Husbandry) → Enclosures (Husbandry) → Breeding Farms (Husbandry) → Great Droveways (Husbandry) → Livestock Estates (Husbandry)**
 
@@ -43,11 +43,11 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | Minimum settlement | town |
 | Upgrades to | Enclosures (Husbandry) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - Only one farming building per settlement: no other may already be built or being built here
-- Depends on the region's terrain and your faction — see the full conditions below
+- Depends on the region's terrain and your faction (see the full conditions below)
 
 <details>
 <summary>Show the full conditions</summary>
@@ -67,12 +67,12 @@ Tip: put any building in the building queue (and only that one) and look at the 
 <details>
 <summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +2 farming level — only when the region has no [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
-- +3 farming level — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
-- +1 trade income — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- Additional +1 farming due to resource: livestock — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
-- Trade bonus 10% due to resources: livestock, sheep, horses — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- From tier 2 onwards this line will gain trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
+- +2 farming level, only when the region has no [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +3 farming level, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +1 trade income, only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- Additional +1 farming due to resource: livestock, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- Trade bonus 10% due to resources: livestock, sheep, horses, only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- From tier 2 onwards this line will gain trade bonus 10% due to resource: salt, only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 
@@ -99,11 +99,11 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | Minimum settlement | large town |
 | Upgrades to | Breeding Farms (Husbandry) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - Only one farming building per settlement: no other may already be built or being built here
-- Depends on the region's terrain and your faction — see the full conditions below
+- Depends on the region's terrain and your faction (see the full conditions below)
 
 <details>
 <summary>Show the full conditions</summary>
@@ -123,14 +123,14 @@ Tip: put any building in the building queue (and only that one) and look at the 
 <details>
 <summary>Show 8 effects that apply only in some circumstances</summary>
 
-- +4 farming level — only when the region has no [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
-- +5 farming level — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
-- +1 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- +1 trade income — only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- +2 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- Additional +1 farming due to resource: livestock — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
-- Trade bonus 10% due to resources: livestock, sheep, horses — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- Trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
+- +4 farming level, only when the region has no [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +5 farming level, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +1 trade income, only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- +1 trade income, only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- +2 trade income, only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- Additional +1 farming due to resource: livestock, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- Trade bonus 10% due to resources: livestock, sheep, horses, only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- Trade bonus 10% due to resource: salt, only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 
@@ -157,11 +157,11 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | Minimum settlement | city |
 | Upgrades to | Great Droveways (Husbandry) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - Only one farming building per settlement: no other may already be built or being built here
-- Depends on the region's terrain and your faction — see the full conditions below
+- Depends on the region's terrain and your faction (see the full conditions below)
 
 <details>
 <summary>Show the full conditions</summary>
@@ -181,14 +181,14 @@ Tip: put any building in the building queue (and only that one) and look at the 
 <details>
 <summary>Show 8 effects that apply only in some circumstances</summary>
 
-- +6 farming level — only when the region has no [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
-- +7 farming level — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
-- +1 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- +1 trade income — only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- +2 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- Additional +1 farming due to resource: livestock — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
-- Trade bonus 10% due to resources: livestock, sheep, horses — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- Trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
+- +6 farming level, only when the region has no [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +7 farming level, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +1 trade income, only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- +1 trade income, only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- +2 trade income, only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- Additional +1 farming due to resource: livestock, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- Trade bonus 10% due to resources: livestock, sheep, horses, only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- Trade bonus 10% due to resource: salt, only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 
@@ -215,11 +215,11 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | Minimum settlement | large city |
 | Upgrades to | Livestock Estates (Husbandry) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - Only one farming building per settlement: no other may already be built or being built here
-- Depends on the region's terrain and your faction — see the full conditions below
+- Depends on the region's terrain and your faction (see the full conditions below)
 - The region's terrain is not [Small islands and rocky coast](/Tarnholm/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast)
 - You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) (other than [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia)) or [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) faction, or [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia), [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians), [Kush](/Tarnholm/ris-wiki/wiki/factions-kush), [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu), [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene), [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene), [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo), [Asta](/Tarnholm/ris-wiki/wiki/factions-asta), [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) or [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia)
 
@@ -241,14 +241,14 @@ Tip: put any building in the building queue (and only that one) and look at the 
 <details>
 <summary>Show 8 effects that apply only in some circumstances</summary>
 
-- +9 farming level — only when the region has no [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
-- +10 farming level — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
-- +1 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- +2 trade income — only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- +3 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- Additional +1 farming due to resource: livestock — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
-- Trade bonus 10% due to resources: livestock, sheep, horses — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- Trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
+- +9 farming level, only when the region has no [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +10 farming level, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +1 trade income, only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- +2 trade income, only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- +3 trade income, only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- Additional +1 farming due to resource: livestock, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- Trade bonus 10% due to resources: livestock, sheep, horses, only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- Trade bonus 10% due to resource: salt, only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 
@@ -274,11 +274,11 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | Build time | 10 turns |
 | Minimum settlement | huge city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - Only one farming building per settlement: no other may already be built or being built here
-- Depends on the region's terrain and your faction — see the full conditions below
+- Depends on the region's terrain and your faction (see the full conditions below)
 - The region's terrain is not [Small islands and rocky coast](/Tarnholm/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast) or [Floodplains delta](/Tarnholm/ris-wiki/wiki/tags-terrain#floodplains-delta)
 - You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) (other than [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia)) or [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) faction, or [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia), [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians), [Kush](/Tarnholm/ris-wiki/wiki/factions-kush), [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu), [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene), [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene), [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo), [Asta](/Tarnholm/ris-wiki/wiki/factions-asta), [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) or [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia)
 
@@ -301,14 +301,14 @@ Tip: put any building in the building queue (and only that one) and look at the 
 <details>
 <summary>Show 8 effects that apply only in some circumstances</summary>
 
-- +11 farming level — only when the region has no [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
-- +12 farming level — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
-- +1 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- +2 trade income — only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- +3 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- Additional +1 farming due to resource: livestock — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
-- Trade bonus 10% due to resources: livestock, sheep, horses — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- Trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
+- +11 farming level, only when the region has no [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +12 farming level, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +1 trade income, only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- +2 trade income, only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- +3 trade income, only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- Additional +1 farming due to resource: livestock, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- Trade bonus 10% due to resources: livestock, sheep, horses, only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- Trade bonus 10% due to resource: salt, only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 

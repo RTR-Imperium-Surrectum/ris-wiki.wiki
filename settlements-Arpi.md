@@ -43,7 +43,7 @@ The settlement of the region of **[Daunia](/Tarnholm/ris-wiki/wiki/regions-Dauni
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/messapian_light_spearmen.png" alt="" width="41" height="56"> | [**Messapian Light Spearmen**](/Tarnholm/ris-wiki/wiki/units-messapian_light_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,393 | 510 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/messapian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Messapian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-messapian_skirmisher_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,478 | 595 |
 
-**9 more units once the building is up** — greyed out, with what each needs.
+**9 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

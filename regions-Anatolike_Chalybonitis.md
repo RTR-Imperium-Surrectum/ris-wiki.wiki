@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Amphipolis-Chalybonitis](/Tarnholm/ris-wiki/wiki/settlements-Amphipolis-Chalybonitis)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
+**Its settlement is [Amphipolis-Chalybonitis](/Tarnholm/ris-wiki/wiki/settlements-Amphipolis-Chalybonitis)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 80%, [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 20% · **Trade goods:** Glass ×2, Hemp

@@ -12,7 +12,7 @@ settlement is drawn with, which government levels the faction can install, and m
 the roster looks like. Factions in the same culture play more like each other than two
 neighbours in different ones do. Largest first within each.
 
-**Units** is the faction's own roster — what it can raise from its own buildings anywhere it
+**Units** is the faction's own roster: what it can raise from its own buildings anywhere it
 holds a settlement. It does not count regional units, which are gated on holding the right
 province rather than on being anyone in particular: every faction has between 424 and 443 of
 those, so the number tells you nothing about the faction. Each faction's page lists its own.
@@ -160,7 +160,7 @@ those, so the number tells you nothing about the faction. Each faction's page li
 
 | Faction | Provinces | Characters | Units |
 |---|---:|---:|---:|
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/romans_julii.png" alt="" width="24" height="24" style="vertical-align:middle"> Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 26 | 30 | 21 |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/romans_julii.png" alt="" width="24" height="24" style="vertical-align:middle"> Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 26 | 34 | 21 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bruttians.png" alt="" width="24" height="24" style="vertical-align:middle"> Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians) | 2 | 2 | 12 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lucanians.png" alt="" width="24" height="24" style="vertical-align:middle"> Lucanians](/Tarnholm/ris-wiki/wiki/factions-lucanians) | 2 | 2 | 13 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/messapians.png" alt="" width="24" height="24" style="vertical-align:middle"> Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) | 2 | 2 | 12 |

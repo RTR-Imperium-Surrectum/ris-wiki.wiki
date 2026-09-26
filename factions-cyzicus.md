@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
-- **1** settlement
-- capital **Kyzikos**
+- **[1 settlement](#starting-settlements)**
+- capital **[Kyzikos](/Tarnholm/ris-wiki/wiki/settlements-Kyzikos)**
 - **4,500** people
-- **3** characters
-- **15** faction units
-- **432** regional units
+- **[3 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Cyzicus begins with **1 settlement** and **4,500** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Kyzikos](/Tarnholm/ris-wiki/wiki/settlements-Kyzikos), in [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [State Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Marble Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Salted Fish Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Olive Press (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
+**[Kyzikos](/Tarnholm/ris-wiki/wiki/settlements-Kyzikos), in [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [State Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Marble Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Salted Fish Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Olive Press (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
 </details>
 
@@ -54,6 +54,14 @@ Cyzicus's homeland is **1** region. Only there can it install the [Homeland](/Ta
 ![Homeland of Cyzicus](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-4f0bad71a13e.webp)
 
 [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos)
+
+## Starting diplomacy
+
+**Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/pergamon.png" alt="" width="24" height="24" style="vertical-align:middle"> Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/seleucid.png" alt="" width="24" height="24" style="vertical-align:middle"> Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

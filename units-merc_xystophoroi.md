@@ -30,7 +30,7 @@ The Xystophoroi are a heavy cavalry unit named after their iconic weapon, the Xy
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 12 against 11.
+> Its **secondary** attack is the stronger one: 12 against 11.
 
 | | Primary | Secondary |
 |---|---|---|
@@ -81,7 +81,7 @@ offered by **8 pools** covering **53 regions**, at **4,580–5,107 dn** to hire 
 
 ![Where Mercenary Xystophoroi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-8eb47c57ce52.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia).
 

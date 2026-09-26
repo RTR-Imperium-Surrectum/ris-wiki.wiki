@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic)
-- **2** settlements
-- capital **Consentia**
+- **[2 settlements](#starting-settlements)**
+- capital **[Consentia](/Tarnholm/ris-wiki/wiki/settlements-Consentia)**
 - **5,300** people
-- **2** characters
-- **12** faction units
-- **433** regional units
+- **[2 characters](#starting-characters)**
+- **[12 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Bruttians begins with **2 settlements** and **5,300** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Consentia](/Tarnholm/ris-wiki/wiki/settlements-Consentia), in [Bruttium](/Tarnholm/ris-wiki/wiki/regions-Bruttium)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Tar Gatherer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
+**[Consentia](/Tarnholm/ris-wiki/wiki/settlements-Consentia), in [Bruttium](/Tarnholm/ris-wiki/wiki/regions-Bruttium)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Tar Gatherer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
-**[Petelia](/Tarnholm/ris-wiki/wiki/settlements-Petelia), in [Chonia](/Tarnholm/ris-wiki/wiki/regions-Chonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
+**[Petelia](/Tarnholm/ris-wiki/wiki/settlements-Petelia), in [Chonia](/Tarnholm/ris-wiki/wiki/regions-Chonia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 
@@ -57,6 +57,14 @@ Bruttians's homeland is **2** regions. Only there can it install the [Homeland](
 ![Homeland of Bruttians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-14d7247f9cc7.webp)
 
 [Bruttium](/Tarnholm/ris-wiki/wiki/regions-Bruttium) · [Chonia](/Tarnholm/ris-wiki/wiki/regions-Chonia)
+
+## Starting diplomacy
+
+**Allied with** (4): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_rebels_1.png" alt="" width="24" height="24" style="vertical-align:middle"> Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_rebels_2.png" alt="" width="24" height="24" style="vertical-align:middle"> Roman Rebels (second civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/romans_julii.png" alt="" width="24" height="24" style="vertical-align:middle"> Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_senate.png" alt="" width="24" height="24" style="vertical-align:middle"> The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

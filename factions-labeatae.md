@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/illyrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian)
-- **2** settlements
-- capital **Skodra**
+- **[2 settlements](#starting-settlements)**
+- capital **[Skodra](/Tarnholm/ris-wiki/wiki/settlements-Skodra)**
 - **5,700** people
-- **3** characters
-- **17** faction units
-- **432** regional units
+- **[3 characters](#starting-characters)**
+- **[17 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Labeatae begins with **2 settlements** and **5,700** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Skodra](/Tarnholm/ris-wiki/wiki/settlements-Skodra), in [Labeataia](/Tarnholm/ris-wiki/wiki/regions-Labeataia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Skodra](/Tarnholm/ris-wiki/wiki/settlements-Skodra), in [Labeataia](/Tarnholm/ris-wiki/wiki/regions-Labeataia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Meteon](/Tarnholm/ris-wiki/wiki/settlements-Meteon), in [Boreia Labeataia](/Tarnholm/ris-wiki/wiki/regions-Boreios_Labeataia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Meteon](/Tarnholm/ris-wiki/wiki/settlements-Meteon), in [Boreia Labeataia](/Tarnholm/ris-wiki/wiki/regions-Boreios_Labeataia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -57,6 +57,14 @@ Labeatae's homeland is **2** regions. Only there can it install the [Homeland](/
 ![Homeland of Labeatae](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-246bf1c61c4e.webp)
 
 [Boreia Labeataia](/Tarnholm/ris-wiki/wiki/regions-Boreios_Labeataia) · [Labeataia](/Tarnholm/ris-wiki/wiki/regions-Labeataia)
+
+## Starting diplomacy
+
+**Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ardiaei.png" alt="" width="24" height="24" style="vertical-align:middle"> Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/illyrian_kingdom.png" alt="" width="24" height="24" style="vertical-align:middle"> Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

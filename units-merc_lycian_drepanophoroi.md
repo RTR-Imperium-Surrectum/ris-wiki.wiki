@@ -91,7 +91,7 @@ offered by **3 pools** covering **19 regions**, at **3,163–3,543 dn** to hire 
 
 ![Where Mercenary Lycian Drepanophoroi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-4638805e281d.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 

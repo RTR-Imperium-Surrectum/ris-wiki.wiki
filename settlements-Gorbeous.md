@@ -35,7 +35,7 @@ The settlement of the region of **[Korbeous](/Tarnholm/ris-wiki/wiki/regions-Kor
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/phrygian_slingers.png" alt="" width="41" height="56"> | [**Phrygian Slingers**](/Tarnholm/ris-wiki/wiki/units-phrygian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 917 | 336 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/phrygian_spearmen.png" alt="" width="41" height="56"> | [**Phrygian Spearmen**](/Tarnholm/ris-wiki/wiki/units-phrygian_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,486 | 544 |
 
-**10 more units once the building is up** — greyed out, with what each needs.
+**10 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

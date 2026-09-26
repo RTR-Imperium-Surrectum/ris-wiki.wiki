@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Audoumbara](/Tarnholm/ris-wiki/wiki/settlements-Audoumbara)**, held at the campaign start by [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)). That page has the town —
+**Its settlement is [Audoumbara](/Tarnholm/ris-wiki/wiki/settlements-Audoumbara)**, held at the campaign start by [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) 80%, [Indo-Greek](/Tarnholm/ris-wiki/wiki/religions-indo_greek) 20% · **Trade goods:** Elephants ×3, Hemp ×2, Timber ×2, Gemstones

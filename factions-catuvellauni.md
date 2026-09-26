@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **3** settlements
-- capital **Catuvellaunium**
+- **[3 settlements](#starting-settlements)**
+- capital **[Catuvellaunium](/Tarnholm/ris-wiki/wiki/settlements-Catuvellaunium)**
 - **5,900** people
-- **2** characters
-- **13** faction units
-- **437** regional units
+- **[2 characters](#starting-characters)**
+- **[13 faction units](#faction-units)**
+- **[437 regional units](#regional-units)**
 
 </div>
 
@@ -45,11 +45,11 @@ Catuvellauni begins with **3 settlements** and **5,900** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Catuvellaunium](/Tarnholm/ris-wiki/wiki/settlements-Catuvellaunium), in [Catuvellaunia](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Catuvellaunium](/Tarnholm/ris-wiki/wiki/settlements-Catuvellaunium), in [Catuvellaunia](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Castrum Catuvellaunorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Catuvellaunorum), in [Catuvellaunia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
+**[Castrum Catuvellaunorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Catuvellaunorum), in [Catuvellaunia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia_Occidentalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
-**[Oppidum Catuvellaunorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Catuvellaunorum), in [Catuvellaunia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Oppidum Catuvellaunorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Catuvellaunorum), in [Catuvellaunia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia_Orientalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -60,6 +60,12 @@ Catuvellauni's homeland is **3** regions. Only there can it install the [Homelan
 ![Homeland of Catuvellauni](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-a666adaed5cd.webp)
 
 [Catuvellaunia](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia) · [Catuvellaunia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia_Occidentalis) · [Catuvellaunia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia_Orientalis)
+
+## Starting diplomacy
+
+Catuvellauni begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

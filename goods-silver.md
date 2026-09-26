@@ -10,7 +10,7 @@
 
 | | |
 |---|---|
-| Kind | **Mined** — a mine can be built at the settlement that holds it. |
+| Kind | **Mined:** a mine can be built at the settlement that holds it. |
 | Tier | **5** |
 | Trade value | **3** |
 | Groups | [precious minerals](/Tarnholm/ris-wiki/wiki/trade-goods#groups), [all minerals](/Tarnholm/ris-wiki/wiki/trade-goods#groups) |
@@ -19,9 +19,9 @@
 ## What it does
 
 
-- **Lets you build** — 6 building levels: [Jewellery Crafter (Industry)](/Tarnholm/ris-wiki/wiki/buildings-jewelry), [Artisan Jeweller (Industry)](/Tarnholm/ris-wiki/wiki/buildings-jewelry), [Jewellers Quarter (Industry)](/Tarnholm/ris-wiki/wiki/buildings-jewelry), [Jewellery Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-jewelry), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Deep Mining Complex (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines)
-- **Bonuses where it is present** — trade income +1 to +2 (Jewellery Crafter (Industry)); trade income +3 to +4 (Artisan Jeweller (Industry)); trade income +4 to +5 (Jewellers Quarter (Industry)); trade income +5 to +7 (Jewellery Exports (Industry)); mine income -12 to +12 (Mines (Industry)); mine income -20 to +20 (Deep Mining Complex (Industry)); trade income +3 (Local Mint (Civic)); taxable income +14 (State Mint (Civic)); trade income +2 (State Mint (Civic)); taxable income +20 (Great Mint (Civic)); trade income +3 (Great Mint (Civic))
-- **Bonuses only where it is absent** — trade income +1 (Jewellery Crafter (Industry)); trade income +3 (Artisan Jeweller (Industry)); trade income +4 (Jewellers Quarter (Industry)); trade income +5 (Jewellery Exports (Industry)); mine income -9 to +9 (Mines (Industry)); mine income -15 to +15 (Deep Mining Complex (Industry)); taxable income +6 to +10 (Local Mint (Civic)); trade income +2 to +3 (Local Mint (Civic)); taxable income +10 to +14 (State Mint (Civic)); trade income +1 to +2 (State Mint (Civic)); taxable income +14 to +20 (Great Mint (Civic)); trade income +2 to +3 (Great Mint (Civic))
+- **Lets you build:** 6 building levels: [Jewellery Crafter (Industry)](/Tarnholm/ris-wiki/wiki/buildings-jewelry), [Artisan Jeweller (Industry)](/Tarnholm/ris-wiki/wiki/buildings-jewelry), [Jewellers Quarter (Industry)](/Tarnholm/ris-wiki/wiki/buildings-jewelry), [Jewellery Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-jewelry), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Deep Mining Complex (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines)
+- **Bonuses where it is present:** trade income +1 to +2 (Jewellery Crafter (Industry)); trade income +3 to +4 (Artisan Jeweller (Industry)); trade income +4 to +5 (Jewellers Quarter (Industry)); trade income +5 to +7 (Jewellery Exports (Industry)); mine income -12 to +12 (Mines (Industry)); mine income -20 to +20 (Deep Mining Complex (Industry)); trade income +3 (Local Mint (Civic)); taxable income +14 (State Mint (Civic)); trade income +2 (State Mint (Civic)); taxable income +20 (Great Mint (Civic)); trade income +3 (Great Mint (Civic))
+- **Bonuses only where it is absent:** trade income +1 (Jewellery Crafter (Industry)); trade income +3 (Artisan Jeweller (Industry)); trade income +4 (Jewellers Quarter (Industry)); trade income +5 (Jewellery Exports (Industry)); mine income -9 to +9 (Mines (Industry)); mine income -15 to +15 (Deep Mining Complex (Industry)); taxable income +6 to +10 (Local Mint (Civic)); trade income +2 to +3 (Local Mint (Civic)); taxable income +10 to +14 (State Mint (Civic)); trade income +1 to +2 (State Mint (Civic)); taxable income +14 to +20 (Great Mint (Civic)); trade income +2 to +3 (Great Mint (Civic))
 
 ## Where it is found
 

@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
-- **3** settlements
-- capital **Athens**
+- **[3 settlements](#starting-settlements)**
+- capital **[Athens](/Tarnholm/ris-wiki/wiki/settlements-Athens)**
 - **13,600** people
-- **5** characters
-- **20** faction units
-- **432** regional units
+- **[5 characters](#starting-characters)**
+- **[20 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -63,11 +63,11 @@ Athens begins with **3 settlements** and **13,600** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Athens](/Tarnholm/ris-wiki/wiki/settlements-Athens), in [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike)** — [Plato's Academy](/Tarnholm/ris-wiki/wiki/buildings-academic), [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Highways](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Forum](/Tarnholm/ris-wiki/wiki/buildings-market), [Runoff Water Collection (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Acropolis of Athens](/Tarnholm/ris-wiki/wiki/buildings-temples_unique), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Public Baths (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Deep Mining Complex (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Amphora Maker (Urban)](/Tarnholm/ris-wiki/wiki/buildings-pottery_production), [Wax Workshop (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
+**[Athens](/Tarnholm/ris-wiki/wiki/settlements-Athens), in [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike)**: [Plato's Academy](/Tarnholm/ris-wiki/wiki/buildings-academic), [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Highways](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Forum](/Tarnholm/ris-wiki/wiki/buildings-market), [Runoff Water Collection (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Acropolis of Athens](/Tarnholm/ris-wiki/wiki/buildings-temples_unique), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Public Baths (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Deep Mining Complex (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Amphora Maker (Urban)](/Tarnholm/ris-wiki/wiki/buildings-pottery_production), [Wax Workshop (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
 
-**[Myrina](/Tarnholm/ris-wiki/wiki/settlements-Myrina), in [Lemnos](/Tarnholm/ris-wiki/wiki/regions-Lemnos)** — [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
+**[Myrina](/Tarnholm/ris-wiki/wiki/settlements-Myrina), in [Lemnos](/Tarnholm/ris-wiki/wiki/regions-Lemnos)**: [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
-**[Skyros](/Tarnholm/ris-wiki/wiki/settlements-Skyros)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry)
+**[Skyros](/Tarnholm/ris-wiki/wiki/settlements-Skyros)**: [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry)
 
 </details>
 
@@ -78,6 +78,14 @@ Athens's homeland is **4** regions. Only there can it install the [Homeland](/Ta
 ![Homeland of Athens](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-68b0a8bbb0d9.webp)
 
 [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike) · [Lemnos](/Tarnholm/ris-wiki/wiki/regions-Lemnos) · [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus) · [Skyros](/Tarnholm/ris-wiki/wiki/regions-Skyros)
+
+## Starting diplomacy
+
+**Allied with** (8): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/achaea.png" alt="" width="24" height="24" style="vertical-align:middle"> Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/boeotia.png" alt="" width="24" height="24" style="vertical-align:middle"> Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/elis.png" alt="" width="24" height="24" style="vertical-align:middle"> Elis](/Tarnholm/ris-wiki/wiki/factions-elis) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lyttos.png" alt="" width="24" height="24" style="vertical-align:middle"> Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/miletus.png" alt="" width="24" height="24" style="vertical-align:middle"> Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ptolemaic.png" alt="" width="24" height="24" style="vertical-align:middle"> Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sinope.png" alt="" width="24" height="24" style="vertical-align:middle"> Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sparta.png" alt="" width="24" height="24" style="vertical-align:middle"> Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

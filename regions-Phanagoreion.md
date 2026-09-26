@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Phanagoreia](/Tarnholm/ris-wiki/wiki/settlements-Phanagoreia)**, held at the campaign start by [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town —
+**Its settlement is [Phanagoreia](/Tarnholm/ris-wiki/wiki/settlements-Phanagoreia)**, held at the campaign start by [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) 80%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 20% · **Trade goods:** Fish ×3, Grapes ×2, Slave Trade

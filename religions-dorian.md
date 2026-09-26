@@ -7,7 +7,7 @@ Part of the Hellenic group. Held in **105** of 1,305 regions · its people live 
 
 ## Where it is on the map
 
-**105** of the 1,305 regions hold this belief — **8.0%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**105** of the 1,305 regions hold this belief, **8.0%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Hellenic group. Held in **105** of 1,305 regions · its people live 
 | Minority | 27 | 26% |
 
 <details>
-<summary>Majority — 78 regions</summary>
+<summary>Majority: 78 regions</summary>
 
 [Achaia](/Tarnholm/ris-wiki/wiki/regions-Achaia) · [Acheloos](/Tarnholm/ris-wiki/wiki/regions-Acheloos) · [Akarnania](/Tarnholm/ris-wiki/wiki/regions-Akarnania) · [Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas) · [Akrokeraunia](/Tarnholm/ris-wiki/wiki/regions-Akrokeraunia) · [Amastris](/Tarnholm/ris-wiki/wiki/regions-Amastris) · [Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ambrakikos_Kolpos) · [Amphilochia](/Tarnholm/ris-wiki/wiki/regions-Amphilochia) · [Anatolike Achaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Achaia) · [Ankon Petra](/Tarnholm/ris-wiki/wiki/regions-Ankon_Petra) · [Apteraia](/Tarnholm/ris-wiki/wiki/regions-Apteraia) · [Argolis](/Tarnholm/ris-wiki/wiki/regions-Argolis) · [Barke](/Tarnholm/ris-wiki/wiki/regions-Barke) · [Bosporos](/Tarnholm/ris-wiki/wiki/regions-Bosporos) · [Brasiai](/Tarnholm/ris-wiki/wiki/regions-Brasiai) · [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia) · [Chalkidike](/Tarnholm/ris-wiki/wiki/regions-Chalkidike) · [Dorian Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Dorian_Chersonesos) · [Epetia-Salonitis](/Tarnholm/ris-wiki/wiki/regions-Epetia-Salonitis) · [Epidamnia](/Tarnholm/ris-wiki/wiki/regions-Epidamnia) · [Euesperidai](/Tarnholm/ris-wiki/wiki/regions-Euesperidai) · [Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gortynia) · [Gylakeia](/Tarnholm/ris-wiki/wiki/regions-Gylakeia) · [Halikarnassia](/Tarnholm/ris-wiki/wiki/regions-Halikarnassia) · [Hellenike Mariandynia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mariandynia) · [Hesperos Achaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Achaia) · [Hesperos Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chersonesos) · [Hesperos Kyrenaike](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Kyrenaike) · [Hierapytnia](/Tarnholm/ris-wiki/wiki/regions-Hierapytnia) · [Hipparia](/Tarnholm/ris-wiki/wiki/regions-Hipparia) · [Hypios](/Tarnholm/ris-wiki/wiki/regions-Hypios) · [Ida](/Tarnholm/ris-wiki/wiki/regions-Ida) · [Issa](/Tarnholm/ris-wiki/wiki/regions-Issa) · [Itania](/Tarnholm/ris-wiki/wiki/regions-Itania) · [Kallatia](/Tarnholm/ris-wiki/wiki/regions-Kallatia) · [Kalliste](/Tarnholm/ris-wiki/wiki/regions-Kalliste) · [Katabathmos](/Tarnholm/ris-wiki/wiki/regions-Katabathmos) · [Kerkyra](/Tarnholm/ris-wiki/wiki/regions-Kerkyra) · [Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia) · [Kos](/Tarnholm/ris-wiki/wiki/regions-Kos) · [Kroton](/Tarnholm/ris-wiki/wiki/regions-Kroton) · [Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis) · [Kyrenaike](/Tarnholm/ris-wiki/wiki/regions-Kyrenaike) · [Kythera](/Tarnholm/ris-wiki/wiki/regions-Kythera) · [Lakonia](/Tarnholm/ris-wiki/wiki/regions-Lakonia) · [Lakonikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Lakonikos_Kolpos) · [Latia](/Tarnholm/ris-wiki/wiki/regions-Latia) · [Leukas](/Tarnholm/ris-wiki/wiki/regions-Leukas) · [Liburnonesoi](/Tarnholm/ris-wiki/wiki/regions-Liburnonesoi) · [Lokroi Epizephyrioi](/Tarnholm/ris-wiki/wiki/regions-Lokroi_Epizephyrioi) · [Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lyttos) · [Mania](/Tarnholm/ris-wiki/wiki/regions-Mania) · [Megaris](/Tarnholm/ris-wiki/wiki/regions-Megaris) · [Melaina Korkyra](/Tarnholm/ris-wiki/wiki/regions-Melaina_Korkyra) · [Mesambria](/Tarnholm/ris-wiki/wiki/regions-Mesambria) · [Mese Kilikia](/Tarnholm/ris-wiki/wiki/regions-Mese_Kilikia) · [Messenia](/Tarnholm/ris-wiki/wiki/regions-Messenia) · [Metapontion](/Tarnholm/ris-wiki/wiki/regions-Metapontion) · [Mikra Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Mikra_Chersonesos) · [Minoa](/Tarnholm/ris-wiki/wiki/regions-Minoa) · [Notia Sikania](/Tarnholm/ris-wiki/wiki/regions-Notia_Sikania) · [Notios Rhodos](/Tarnholm/ris-wiki/wiki/regions-Notios_Rhodos) · [Opountia Lokris](/Tarnholm/ris-wiki/wiki/regions-Opountia_Lokris) · [Phaselia](/Tarnholm/ris-wiki/wiki/regions-Phaselia) · [Polyrhen](/Tarnholm/ris-wiki/wiki/regions-Polyrhen) · [Poseidonia](/Tarnholm/ris-wiki/wiki/regions-Poseidonia) · [Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos) · [Rithymna](/Tarnholm/ris-wiki/wiki/regions-Rithymna) · [Sikyonia](/Tarnholm/ris-wiki/wiki/regions-Sikyonia) · [Taras](/Tarnholm/ris-wiki/wiki/regions-Taras) · [Taucheira](/Tarnholm/ris-wiki/wiki/regions-Taucheira) · [Thourioi](/Tarnholm/ris-wiki/wiki/regions-Thourioi) · [Tragouria](/Tarnholm/ris-wiki/wiki/regions-Tragouria) · [Tranipsia-Melanditaia](/Tarnholm/ris-wiki/wiki/regions-Tranipsia-Melanditaia) · [Trinakria](/Tarnholm/ris-wiki/wiki/regions-Trinakria) · [Troizen](/Tarnholm/ris-wiki/wiki/regions-Troizen) · [Tyndaritis](/Tarnholm/ris-wiki/wiki/regions-Tyndaritis) · [Zakynthos](/Tarnholm/ris-wiki/wiki/regions-Zakynthos)
 
 </details>
 
 <details>
-<summary>Minority — 27 regions</summary>
+<summary>Minority: 27 regions</summary>
 
 [Ardiaia](/Tarnholm/ris-wiki/wiki/regions-Ardiaia) · [Arik](/Tarnholm/ris-wiki/wiki/regions-Arik) · [Arinna](/Tarnholm/ris-wiki/wiki/regions-Arinna) · [Epikrateia](/Tarnholm/ris-wiki/wiki/regions-Epikrateia) · [Euantheia](/Tarnholm/ris-wiki/wiki/regions-Euantheia) · [Eurymedoneia](/Tarnholm/ris-wiki/wiki/regions-Eurymedoneia) · [Idrias](/Tarnholm/ris-wiki/wiki/regions-Idrias) · [Illyria](/Tarnholm/ris-wiki/wiki/regions-Illyria) · [Kalbia](/Tarnholm/ris-wiki/wiki/regions-Kalbia) · [Kapisene](/Tarnholm/ris-wiki/wiki/regions-Kapisene) · [Karia](/Tarnholm/ris-wiki/wiki/regions-Karia) · [Katania](/Tarnholm/ris-wiki/wiki/regions-Katania) · [Labeataia](/Tarnholm/ris-wiki/wiki/regions-Labeataia) · [Lelegia](/Tarnholm/ris-wiki/wiki/regions-Lelegia) · [Lykia](/Tarnholm/ris-wiki/wiki/regions-Lykia) · [Mallotis](/Tarnholm/ris-wiki/wiki/regions-Mallotis) · [Marsyas](/Tarnholm/ris-wiki/wiki/regions-Marsyas) · [Menelaites-Prosopites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Menelaites-Prosopites_Nomoi) · [Milyas](/Tarnholm/ris-wiki/wiki/regions-Milyas) · [Mygdonia-Syria](/Tarnholm/ris-wiki/wiki/regions-Mygdonia-Syria) · [Myros](/Tarnholm/ris-wiki/wiki/regions-Myros) · [Septem Maria](/Tarnholm/ris-wiki/wiki/regions-Septem_Maria) · [Sikelia](/Tarnholm/ris-wiki/wiki/regions-Sikelia) · [Telmessis](/Tarnholm/ris-wiki/wiki/regions-Telmessis) · [Tlawa](/Tarnholm/ris-wiki/wiki/regions-Tlawa) · [Tsenmure](/Tarnholm/ris-wiki/wiki/regions-Tsenmure) · [Ziz](/Tarnholm/ris-wiki/wiki/regions-Ziz)
 
@@ -152,7 +152,7 @@ Part of the Hellenic group. Held in **105** of 1,305 regions · its people live 
 
 </details>
 
-In **7** regions its people live but do not hold the belief — [Maleth](/Tarnholm/ris-wiki/wiki/regions-Maleth), [Qart-Khadasht](/Tarnholm/ris-wiki/wiki/regions-Qart-Khadasht), [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Hesperos Pamphylia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Pamphylia), [Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kilikia), [Ammonia](/Tarnholm/ris-wiki/wiki/regions-Ammonia).
+In **7** regions its people live but do not hold the belief: [Maleth](/Tarnholm/ris-wiki/wiki/regions-Maleth), [Qart-Khadasht](/Tarnholm/ris-wiki/wiki/regions-Qart-Khadasht), [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Hesperos Pamphylia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Pamphylia), [Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kilikia), [Ammonia](/Tarnholm/ris-wiki/wiki/regions-Ammonia).
 
 ## Who follows it
 
@@ -197,7 +197,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

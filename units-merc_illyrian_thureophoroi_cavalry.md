@@ -91,7 +91,7 @@ offered by **1 pool** covering **46 regions**, at **3,661 dn** to hire and **1 e
 
 ![Where Mercenary Illyrian Thureophoroi Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-29ded469f458.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 46 regions where this unit appears in a mercenary pool</summary>

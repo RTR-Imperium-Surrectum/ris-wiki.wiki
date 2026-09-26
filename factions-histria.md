@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
-- **1** settlement
-- capital **Istrie**
+- **[1 settlement](#starting-settlements)**
+- capital **[Istrie](/Tarnholm/ris-wiki/wiki/settlements-Istrie)**
 - **3,900** people
-- **4** characters
-- **14** faction units
-- **434** regional units
+- **[4 characters](#starting-characters)**
+- **[14 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Histria begins with **1 settlement** and **3,900** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Istrie](/Tarnholm/ris-wiki/wiki/settlements-Istrie), in [Halmyris](/Tarnholm/ris-wiki/wiki/regions-Halmyris)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism), [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish)
+**[Istrie](/Tarnholm/ris-wiki/wiki/settlements-Istrie), in [Halmyris](/Tarnholm/ris-wiki/wiki/regions-Halmyris)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism), [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish)
 
 </details>
 
@@ -54,6 +54,14 @@ Histria's homeland is **1** region. Only there can it install the [Homeland](/Ta
 ![Homeland of Histria](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-20aca784cae6.webp)
 
 [Halmyris](/Tarnholm/ris-wiki/wiki/regions-Halmyris)
+
+## Starting diplomacy
+
+**Allied with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/getae.png" alt="" width="24" height="24" style="vertical-align:middle"> Getae](/Tarnholm/ris-wiki/wiki/factions-getae) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/olbia.png" alt="" width="24" height="24" style="vertical-align:middle"> Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/pentapolis.png" alt="" width="24" height="24" style="vertical-align:middle"> Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

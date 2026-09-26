@@ -1,4 +1,4 @@
-# Retinue — Z
+# Retinue: Z
 
 [← all retinue](/Tarnholm/ris-wiki/wiki/ancillaries) · [all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -23,7 +23,7 @@ Acquisition is tied to the trait: [Favour of the Gods](/Tarnholm/ris-wiki/wiki/t
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -35,7 +35,7 @@ Acquisition is tied to the trait: [Favour of the Gods](/Tarnholm/ris-wiki/wiki/t
 
 ### Zeno
 
-**unique** — one in the world at a time · never for 6 of the cultures.
+**unique** (one in the world at a time) · never for 6 of the cultures.
 
 **Effects:** +2 Management
 
@@ -49,7 +49,7 @@ Acquisition is tied to the trait: [Favour of the Gods](/Tarnholm/ris-wiki/wiki/t
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained: ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -71,7 +71,7 @@ Acquisition is tied to the trait: [Favour of the Gods](/Tarnholm/ris-wiki/wiki/t
 Acquisition is tied to traits: [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities), [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -92,7 +92,7 @@ Acquisition is tied to traits: [Curious about Humanities](/Tarnholm/ris-wiki/wik
 Acquisition is tied to traits: [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities), [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -113,7 +113,7 @@ Acquisition is tied to traits: [Curious about Humanities](/Tarnholm/ris-wiki/wik
 Acquisition is tied to traits: [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences), [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -125,7 +125,7 @@ Acquisition is tied to traits: [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l
 
 ### Zeno of Sidon
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/philosopher2.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Philosopher](/Tarnholm/ris-wiki/wiki/ancillaries-p#philosopher), [Natural Philosopher](/Tarnholm/ris-wiki/wiki/ancillaries-n#natural-philosopher).
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/philosopher2.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Philosopher](/Tarnholm/ris-wiki/wiki/ancillaries-p#philosopher), [Natural Philosopher](/Tarnholm/ris-wiki/wiki/ancillaries-n#natural-philosopher).
 
 **Effects:** +1 Management, +1 Influence
 
@@ -134,7 +134,7 @@ Acquisition is tied to traits: [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l
 Acquisition is tied to the trait: [Gourmet of Life](/Tarnholm/ris-wiki/wiki/traits-g#gourmet-of-life).
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -147,7 +147,7 @@ Acquisition is tied to the trait: [Gourmet of Life](/Tarnholm/ris-wiki/wiki/trai
 
 ### Zenodotus
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/scribe_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Librarian](/Tarnholm/ris-wiki/wiki/ancillaries-l#librarian), [Wise Mentor](/Tarnholm/ris-wiki/wiki/ancillaries-w#wise-mentor).
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/scribe_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Librarian](/Tarnholm/ris-wiki/wiki/ancillaries-l#librarian), [Wise Mentor](/Tarnholm/ris-wiki/wiki/ancillaries-w#wise-mentor).
 
 **Effects:** +1 Management
 
@@ -156,7 +156,7 @@ Acquisition is tied to the trait: [Gourmet of Life](/Tarnholm/ris-wiki/wiki/trai
 Acquisition is tied to the trait: [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality).
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -168,7 +168,7 @@ Acquisition is tied to the trait: [Firm Personal Morality](/Tarnholm/ris-wiki/wi
 
 ### Zenon
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/scribe_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Scribe](/Tarnholm/ris-wiki/wiki/ancillaries-s#scribe), [Accountant](/Tarnholm/ris-wiki/wiki/ancillaries-a#accountant) · never for 17 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/scribe_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Scribe](/Tarnholm/ris-wiki/wiki/ancillaries-s#scribe), [Accountant](/Tarnholm/ris-wiki/wiki/ancillaries-a#accountant) · never for 17 of the cultures.
 
 **Effects:** +2 Management
 
@@ -182,7 +182,7 @@ Acquisition is tied to the trait: [Firm Personal Morality](/Tarnholm/ris-wiki/wi
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -194,7 +194,7 @@ Acquisition is tied to the trait: [Firm Personal Morality](/Tarnholm/ris-wiki/wi
 
 ### Zoltes
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Bandit](/Tarnholm/ris-wiki/wiki/ancillaries-b#bandit), [Mercenary Captain](/Tarnholm/ris-wiki/wiki/ancillaries-m#mercenary-captain) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Bandit](/Tarnholm/ris-wiki/wiki/ancillaries-b#bandit), [Mercenary Captain](/Tarnholm/ris-wiki/wiki/ancillaries-m#mercenary-captain) · never for 13 of the cultures.
 
 **Effects:** +20 Looting, -2 Naval Command
 
@@ -208,7 +208,7 @@ Acquisition is tied to the trait: [Firm Personal Morality](/Tarnholm/ris-wiki/wi
 </details>
 
 <details>
-<summary>How it is gained — when a unit is trained in the governed city</summary>
+<summary>How it is gained: when a unit is trained in the governed city</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -236,7 +236,7 @@ Acquisition is tied to the trait: [Punisher Judge](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|

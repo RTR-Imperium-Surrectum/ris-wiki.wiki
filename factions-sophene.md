@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian)
-- **4** settlements
-- capital **Karkathiokerta**
+- **[4 settlements](#starting-settlements)**
+- capital **[Karkathiokerta](/Tarnholm/ris-wiki/wiki/settlements-Karkathiokerta)**
 - **9,300** people
-- **2** characters
-- **17** faction units
-- **431** regional units
+- **[2 characters](#starting-characters)**
+- **[17 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -46,13 +46,13 @@ Sophene begins with **4 settlements** and **9,300** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Karkathiokerta](/Tarnholm/ris-wiki/wiki/settlements-Karkathiokerta), in [Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Karkathiokerta](/Tarnholm/ris-wiki/wiki/settlements-Karkathiokerta), in [Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene)**: [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Tomisa](/Tarnholm/ris-wiki/wiki/settlements-Tomisa), in [Hesperos Sophene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Sophene)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Tomisa](/Tarnholm/ris-wiki/wiki/settlements-Tomisa), in [Hesperos Sophene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Sophene)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Nymphaios](/Tarnholm/ris-wiki/wiki/settlements-Nymphaios), in [Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kommagene)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry)
+**[Nymphaios](/Tarnholm/ris-wiki/wiki/settlements-Nymphaios), in [Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kommagene)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry)
 
-**[Zeugma-Kommagene](/Tarnholm/ris-wiki/wiki/settlements-Zeugma-Kommagene), in [Kato Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kato_Kommagene)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
+**[Zeugma-Kommagene](/Tarnholm/ris-wiki/wiki/settlements-Zeugma-Kommagene), in [Kato Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kato_Kommagene)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 
@@ -63,6 +63,14 @@ Sophene's homeland is **2** regions. Only there can it install the [Homeland](/T
 ![Homeland of Sophene](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-536e181dea9a.webp)
 
 [Hesperos Sophene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Sophene) · [Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene)
+
+## Starting diplomacy
+
+**Allied with** (4): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/armenia.png" alt="" width="24" height="24" style="vertical-align:middle"> Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/armenia_minor.png" alt="" width="24" height="24" style="vertical-align:middle"> Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cappadocia.png" alt="" width="24" height="24" style="vertical-align:middle"> Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/seleucid.png" alt="" width="24" height="24" style="vertical-align:middle"> Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

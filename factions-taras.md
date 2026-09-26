@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
-- **1** settlement
-- capital **Tarentum**
+- **[1 settlement](#starting-settlements)**
+- capital **[Tarentum](/Tarnholm/ris-wiki/wiki/settlements-Tarentum)**
 - **6,400** people
-- **2** characters
-- **17** faction units
-- **432** regional units
+- **[2 characters](#starting-characters)**
+- **[17 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Taras begins with **1 settlement** and **6,400** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Tarentum](/Tarnholm/ris-wiki/wiki/settlements-Tarentum), in [Taras](/Tarnholm/ris-wiki/wiki/regions-Taras)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Local Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-autonomous_mint), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Murex Snail Collectors (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Textile Factory (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Olive Press (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
+**[Tarentum](/Tarnholm/ris-wiki/wiki/settlements-Tarentum), in [Taras](/Tarnholm/ris-wiki/wiki/regions-Taras)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Local Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-autonomous_mint), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Murex Snail Collectors (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Textile Factory (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Olive Press (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
 </details>
 
@@ -54,6 +54,14 @@ Taras's homeland is **1** region. Only there can it install the [Homeland](/Tarn
 ![Homeland of Taras](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-e81ba705baee.webp)
 
 [Taras](/Tarnholm/ris-wiki/wiki/regions-Taras)
+
+## Starting diplomacy
+
+**Allied with** (4): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_rebels_1.png" alt="" width="24" height="24" style="vertical-align:middle"> Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_rebels_2.png" alt="" width="24" height="24" style="vertical-align:middle"> Roman Rebels (second civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/romans_julii.png" alt="" width="24" height="24" style="vertical-align:middle"> Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_senate.png" alt="" width="24" height="24" style="vertical-align:middle"> The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

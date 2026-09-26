@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-5 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+5 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Governor's House → Governor's Villa → Governor's Palace → Pro-Consul's Palace → Imperial Palace**
 
@@ -44,11 +44,11 @@ While not exactly luxurious, the Governor's House is usually the best building i
 <details>
 <summary>Show 5 effects that apply only in some circumstances</summary>
 
-- allows recruiting Diplomats — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here and this settlement is your capital
-- up to 3 Diplomats can be recruited in this settlement — only when this settlement is your capital
-- +199 public order (happiness) — only when the region is [Desertum](/Tarnholm/ris-wiki/wiki/regions-Desertum), [Roman Rebels 1 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_1_Region), [Roman Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_2_Region), Seleucid Rebels Region, Seleucid Rebels 2 Region, Ptolemaic Rebels Region, [Cilicians Region](/Tarnholm/ris-wiki/wiki/regions-Cilicians_Region), Arsacid Rebels Region, Indians Region, Judaeans Region, [Armenian Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Armenian_Rebels_Region), [Xiongnu Region](/Tarnholm/ris-wiki/wiki/regions-Xiongnu_Region) or Han Region
-- -50 population growth — only when the region is [Desertum](/Tarnholm/ris-wiki/wiki/regions-Desertum), [Roman Rebels 1 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_1_Region), [Roman Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_2_Region), Seleucid Rebels Region, Seleucid Rebels 2 Region, Ptolemaic Rebels Region, [Cilicians Region](/Tarnholm/ris-wiki/wiki/regions-Cilicians_Region), Arsacid Rebels Region, Indians Region, Judaeans Region, [Armenian Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Armenian_Rebels_Region), [Xiongnu Region](/Tarnholm/ris-wiki/wiki/regions-Xiongnu_Region) or Han Region
-- -50 taxable income — only when the region is [Desertum](/Tarnholm/ris-wiki/wiki/regions-Desertum), [Roman Rebels 1 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_1_Region), [Roman Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_2_Region), Seleucid Rebels Region, Seleucid Rebels 2 Region, Ptolemaic Rebels Region, [Cilicians Region](/Tarnholm/ris-wiki/wiki/regions-Cilicians_Region), Arsacid Rebels Region, Indians Region, Judaeans Region, [Armenian Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Armenian_Rebels_Region), [Xiongnu Region](/Tarnholm/ris-wiki/wiki/regions-Xiongnu_Region) or Han Region
+- allows recruiting Diplomats, only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here and this settlement is your capital
+- up to 3 Diplomats can be recruited in this settlement, only when this settlement is your capital
+- +199 public order (happiness), only when the region is [Desertum](/Tarnholm/ris-wiki/wiki/regions-Desertum), [Roman Rebels 1 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_1_Region), [Roman Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_2_Region), Seleucid Rebels Region, Seleucid Rebels 2 Region, Ptolemaic Rebels Region, [Cilicians Region](/Tarnholm/ris-wiki/wiki/regions-Cilicians_Region), Arsacid Rebels Region, Indians Region, Judaeans Region, [Armenian Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Armenian_Rebels_Region), [Xiongnu Region](/Tarnholm/ris-wiki/wiki/regions-Xiongnu_Region) or Han Region
+- -50 population growth, only when the region is [Desertum](/Tarnholm/ris-wiki/wiki/regions-Desertum), [Roman Rebels 1 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_1_Region), [Roman Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_2_Region), Seleucid Rebels Region, Seleucid Rebels 2 Region, Ptolemaic Rebels Region, [Cilicians Region](/Tarnholm/ris-wiki/wiki/regions-Cilicians_Region), Arsacid Rebels Region, Indians Region, Judaeans Region, [Armenian Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Armenian_Rebels_Region), [Xiongnu Region](/Tarnholm/ris-wiki/wiki/regions-Xiongnu_Region) or Han Region
+- -50 taxable income, only when the region is [Desertum](/Tarnholm/ris-wiki/wiki/regions-Desertum), [Roman Rebels 1 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_1_Region), [Roman Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_2_Region), Seleucid Rebels Region, Seleucid Rebels 2 Region, Ptolemaic Rebels Region, [Cilicians Region](/Tarnholm/ris-wiki/wiki/regions-Cilicians_Region), Arsacid Rebels Region, Indians Region, Judaeans Region, [Armenian Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Armenian_Rebels_Region), [Xiongnu Region](/Tarnholm/ris-wiki/wiki/regions-Xiongnu_Region) or Han Region
 
 </details>
 
@@ -69,7 +69,7 @@ The Villa allows development in a settlement to begin in earnest, as it marks th
 | Minimum settlement | town |
 | Upgrades to | Governor's Palace |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
@@ -78,8 +78,8 @@ The Villa allows development in a settlement to begin in earnest, as it marks th
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- allows recruiting Diplomats — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here and this settlement is your capital
-- up to 3 Diplomats can be recruited in this settlement — only when this settlement is your capital
+- allows recruiting Diplomats, only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here and this settlement is your capital
+- up to 3 Diplomats can be recruited in this settlement, only when this settlement is your capital
 
 </details>
 
@@ -100,7 +100,7 @@ The Palace allows further development to continue in the settlement around it, a
 | Minimum settlement | large town |
 | Upgrades to | Pro-Consul's Palace |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
@@ -109,9 +109,9 @@ The Palace allows further development to continue in the settlement around it, a
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- allows recruiting Diplomats — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here and this settlement is your capital
-- up to 3 Diplomats can be recruited in this settlement — only when this settlement is your capital
-- +1 public order (law) — only when [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built somewhere in your empire
+- allows recruiting Diplomats, only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here and this settlement is your capital
+- up to 3 Diplomats can be recruited in this settlement, only when this settlement is your capital
+- +1 public order (law), only when [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built somewhere in your empire
 
 </details>
 
@@ -132,7 +132,7 @@ A Pro-Consul's Palace allows advanced development, as the most costly building p
 | Minimum settlement | city |
 | Upgrades to | Imperial Palace |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
@@ -141,9 +141,9 @@ A Pro-Consul's Palace allows advanced development, as the most costly building p
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- allows recruiting Diplomats — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here and this settlement is your capital
-- up to 3 Diplomats can be recruited in this settlement — only when this settlement is your capital
-- +1 public order (law) — only when [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built somewhere in your empire
+- allows recruiting Diplomats, only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here and this settlement is your capital
+- up to 3 Diplomats can be recruited in this settlement, only when this settlement is your capital
+- +1 public order (law), only when [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built somewhere in your empire
 
 </details>
 
@@ -163,7 +163,7 @@ The Curia allows the most advanced construction in a city, allowing magnificent 
 | Build time | 10 turns |
 | Minimum settlement | large city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
@@ -172,9 +172,9 @@ The Curia allows the most advanced construction in a city, allowing magnificent 
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- allows recruiting Diplomats — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here and this settlement is your capital
-- up to 3 Diplomats can be recruited in this settlement — only when this settlement is your capital
-- +1 public order (law) — only when [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built somewhere in your empire
+- allows recruiting Diplomats, only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here and this settlement is your capital
+- up to 3 Diplomats can be recruited in this settlement, only when this settlement is your capital
+- +1 public order (law), only when [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built somewhere in your empire
 
 </details>
 

@@ -7,7 +7,7 @@ Part of the Hellenic group. Held in **10** of 1,305 regions · its people live i
 
 ## Where it is on the map
 
-**10** of the 1,305 regions hold this belief — **0.8%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**10** of the 1,305 regions hold this belief, **0.8%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,7 +15,7 @@ Part of the Hellenic group. Held in **10** of 1,305 regions · its people live i
 | Minority | — | 0% |
 
 <details>
-<summary>Majority — 10 regions</summary>
+<summary>Majority: 10 regions</summary>
 
 [Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aitolia) · [Athamania](/Tarnholm/ris-wiki/wiki/regions-Athamania) · [Dolopia-Oitaia](/Tarnholm/ris-wiki/wiki/regions-Dolopia-Oitaia) · [Elis](/Tarnholm/ris-wiki/wiki/regions-Elis) · [Kephallenia](/Tarnholm/ris-wiki/wiki/regions-Kephallenia) · [Malis-Ainis](/Tarnholm/ris-wiki/wiki/regions-Malis-Ainis) · [Ozolia Lokris](/Tarnholm/ris-wiki/wiki/regions-Ozolia_Lokris) · [Phokis-Doris](/Tarnholm/ris-wiki/wiki/regions-Phokis-Doris) · [Pisatis](/Tarnholm/ris-wiki/wiki/regions-Pisatis) · [Pytho](/Tarnholm/ris-wiki/wiki/regions-Pytho)
 
@@ -63,7 +63,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

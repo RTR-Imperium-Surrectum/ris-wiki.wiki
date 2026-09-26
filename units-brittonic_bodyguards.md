@@ -30,7 +30,7 @@ These warriors, known as Ambacti, were excellent swordsmen and feared throughout
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 19 against 15.
+> Its **secondary** attack is the stronger one: 19 against 15.
 
 | | Primary | Secondary |
 |---|---|---|

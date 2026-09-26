@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-5 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+5 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Marsh Drainage Channels (Crops) → Reclamation Embankments (Crops) → Drainage Pumps (Crops) → River Diversion Dyke (Crops) → Reclaimed land Estates (Crops)**
 
@@ -43,7 +43,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | Minimum settlement | town |
 | Upgrades to | Reclamation Embankments (Crops) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - Only one farming building per settlement: no other may already be built or being built here
@@ -59,10 +59,10 @@ Tip: put any building in the building queue (and only that one) and look at the 
 <details>
 <summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +1 trade income — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
-- From tier 2 onwards this line will gain +1 farming due to resource: grain — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire and the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- Trade bonus due to resources: fruits, hemp, papyrus, flax, grapes, olives, cotton — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
+- +1 trade income, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
+- From tier 2 onwards this line will gain +1 farming due to resource: grain, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur, only when [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire and the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- Trade bonus due to resources: fruits, hemp, papyrus, flax, grapes, olives, cotton, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
 
 </details>
 
@@ -89,7 +89,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | Minimum settlement | large town |
 | Upgrades to | Drainage Pumps (Crops) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - Only one farming building per settlement: no other may already be built or being built here
@@ -105,12 +105,12 @@ Tip: put any building in the building queue (and only that one) and look at the 
 <details>
 <summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +3 farming level — only when the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- +4 farming level — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- +1 trade income — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
-- Additional +1 farming due to resource: grain — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire and the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
-- Trade bonus due to resources: fruits, hemp, papyrus, flax, grapes, olives, cotton — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
+- +3 farming level, only when the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- +4 farming level, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- +1 trade income, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
+- Additional +1 farming due to resource: grain, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur, only when [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire and the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- Trade bonus due to resources: fruits, hemp, papyrus, flax, grapes, olives, cotton, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
 
 </details>
 
@@ -137,7 +137,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | Minimum settlement | city |
 | Upgrades to | River Diversion Dyke (Crops) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - Only one farming building per settlement: no other may already be built or being built here
@@ -153,11 +153,11 @@ Tip: put any building in the building queue (and only that one) and look at the 
 <details>
 <summary>Show 5 effects that apply only in some circumstances</summary>
 
-- +5 farming level — only when the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
-- +6 farming level — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
-- +1 trade income — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
-- Additional +1 farming due to resources: grain, sulphur — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
-- Trade bonus due to resources: fruits, hemp, papyrus, flax, grapes, olives, cotton — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
+- +5 farming level, only when the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +6 farming level, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +1 trade income, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
+- Additional +1 farming due to resources: grain, sulphur, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- Trade bonus due to resources: fruits, hemp, papyrus, flax, grapes, olives, cotton, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
 
 </details>
 
@@ -184,7 +184,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | Minimum settlement | large city |
 | Upgrades to | Reclaimed land Estates (Crops) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - Only one farming building per settlement: no other may already be built or being built here
@@ -200,14 +200,14 @@ Tip: put any building in the building queue (and only that one) and look at the 
 <details>
 <summary>Show 8 effects that apply only in some circumstances</summary>
 
-- +9 farming level — only when the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
-- +10 farming level — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
-- -2 population growth — only when [River Diversion Dyke (Crops)](/Tarnholm/ris-wiki/wiki/buildings-marsh_reclamation) or a higher level is built here
-- +1 trade income — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
-- +5 taxable income — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Additional +1 farming due to resources: grain, sulphur — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
-- Trade bonus due to resources: fruits, hemp, papyrus, flax, grapes, olives, cotton — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
-- Tax bonus is due to local slave trade or factionwide supply — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +9 farming level, only when the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +10 farming level, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- -2 population growth, only when [River Diversion Dyke (Crops)](/Tarnholm/ris-wiki/wiki/buildings-marsh_reclamation) or a higher level is built here
+- +1 trade income, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
+- +5 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Additional +1 farming due to resources: grain, sulphur, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- Trade bonus due to resources: fruits, hemp, papyrus, flax, grapes, olives, cotton, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
@@ -233,7 +233,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | Build time | 13 turns |
 | Minimum settlement | huge city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - Only one farming building per settlement: no other may already be built or being built here
@@ -252,13 +252,13 @@ Tip: put any building in the building queue (and only that one) and look at the 
 <details>
 <summary>Show 7 effects that apply only in some circumstances</summary>
 
-- +12 farming level — only when the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
-- +13 farming level — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
-- +2 trade income — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
-- +10 taxable income — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Additional +1 farming due to resources: grain, sulphur — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
-- Trade bonus due to resources: fruits, hemp, papyrus, flax, grapes, olives, cotton — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
-- Tax bonus is due to local slave trade or factionwide supply — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +12 farming level, only when the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +13 farming level, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +2 trade income, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
+- +10 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Additional +1 farming due to resources: grain, sulphur, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- Trade bonus due to resources: fruits, hemp, papyrus, flax, grapes, olives, cotton, only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 

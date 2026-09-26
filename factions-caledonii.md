@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **1** settlement
-- capital **Castrum Caledoniorum**
+- **[1 settlement](#starting-settlements)**
+- capital **[Castrum Caledoniorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Caledoniorum)**
 - **2,200** people
-- **2** characters
-- **13** faction units
-- **437** regional units
+- **[2 characters](#starting-characters)**
+- **[13 faction units](#faction-units)**
+- **[437 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Caledonii begins with **1 settlement** and **2,200** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Castrum Caledoniorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Caledoniorum), in [Caledonia](/Tarnholm/ris-wiki/wiki/regions-Caledonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
+**[Castrum Caledoniorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Caledoniorum), in [Caledonia](/Tarnholm/ris-wiki/wiki/regions-Caledonia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
 </details>
 
@@ -54,6 +54,12 @@ Caledonii's homeland is **1** region. Only there can it install the [Homeland](/
 ![Homeland of Caledonii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-d0fa411a05f9.webp)
 
 [Caledonia](/Tarnholm/ris-wiki/wiki/regions-Caledonia)
+
+## Starting diplomacy
+
+Caledonii begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

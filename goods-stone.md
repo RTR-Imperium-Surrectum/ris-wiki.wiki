@@ -15,8 +15,8 @@
 ## What it does
 
 
-- **Lets you build** — 3 building levels: [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Stone Cutter (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Stone Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry)
-- **Bonuses where it is present** — trade income +1 (River Ports); trade income +1 (Inland Trade centre)
+- **Lets you build:** 3 building levels: [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Stone Cutter (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Stone Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry)
+- **Bonuses where it is present:** trade income +1 (River Ports); trade income +1 (Inland Trade centre)
 
 ## Where it is found
 

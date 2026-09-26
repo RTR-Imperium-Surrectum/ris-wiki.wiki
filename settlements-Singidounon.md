@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Skordiskia)**, held at the campaign start by [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
+The settlement of the region of **[Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Skordiskia)**, held at the campaign start by [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,500 · **Buildings:** 12
 
@@ -61,15 +61,15 @@ The settlement of the region of **[Skordiskia](/Tarnholm/ris-wiki/wiki/regions-S
 
 </details>
 
-**1 more unit is raised here once something changes** — greyed out below, grouped by what each is waiting on.
+**1 more unit is raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on a condition whose bracketing the mod does not state** — 1 unit
+**Waiting on a condition whose bracketing the mod does not state** (1 unit)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scordiscian_infantry.png" alt="" width="41" height="56"> | [**Celtic Swordsmen**](/Tarnholm/ris-wiki/wiki/units-scordiscian_infantry) | [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | 1,602 | 586 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

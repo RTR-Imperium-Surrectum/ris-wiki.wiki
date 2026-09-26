@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-4 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Wooden Arena (Leisure) → Arena (Leisure) → Amphitheatre (Leisure) → Colosseum (Leisure)**
 
@@ -36,7 +36,7 @@ An Arena can be upgraded as the settlement grows in size and importance.
 | Minimum settlement | large town |
 | Upgrades to | Arena (Leisure) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii)
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
@@ -50,11 +50,11 @@ An Arena can be upgraded as the settlement grows in size and importance.
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +1 public order (happiness) — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii)
+- +1 public order (happiness), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii)
 
 </details>
 
-**Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
+**Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
 - [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +2
 
@@ -75,7 +75,7 @@ An Arena can be upgraded as the settlement grows in size and importance.
 | Minimum settlement | city |
 | Upgrades to | Amphitheatre (Leisure) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii)
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
@@ -89,15 +89,15 @@ An Arena can be upgraded as the settlement grows in size and importance.
 <details>
 <summary>Show 5 effects that apply only in some circumstances</summary>
 
-- can stage races — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii)
-- +1 public order (happiness) — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), the region has no [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
-- +2 public order (happiness) — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- +1 public order (law) — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) or S.P.Q.R.
-- Additional happiness due to gladiatorial resource: slave trade (local or supplied) — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- can stage races, only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii)
+- +1 public order (happiness), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), the region has no [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
+- +2 public order (happiness), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +1 public order (law), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) or S.P.Q.R.
+- Additional happiness due to gladiatorial resource: slave trade (local or supplied), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
-**Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
+**Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
 - [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +3
 
@@ -116,7 +116,7 @@ An Amphitheatre can be upgraded as the city grows in size and importance.
 | Minimum settlement | large city |
 | Upgrades to | Colosseum (Leisure) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) or S.P.Q.R.
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
@@ -130,18 +130,18 @@ An Amphitheatre can be upgraded as the city grows in size and importance.
 <details>
 <summary>Show 8 effects that apply only in some circumstances</summary>
 
-- can stage races — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii)
-- +3 public order (happiness) — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), the region has none of [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals), [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) or [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) and neither [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) nor [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
-- +4 public order (happiness) — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) is built somewhere in your empire, and the region has no [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade), and no [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
-- +5 public order (happiness) — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire, and the region has neither [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) nor [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), and no [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) is built anywhere in your empire
-- +6 public order (happiness) — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire, and either the region has [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) is built somewhere in your empire
-- +1 public order (law) — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) or S.P.Q.R.
-- Additional happiness due to gladiatorial resource: slave trade (local or supplied) — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Additional happiness due to gladiatorial resource: wild animals (local or supplied) — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) is built somewhere in your empire
+- can stage races, only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii)
+- +3 public order (happiness), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), the region has none of [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals), [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) or [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) and neither [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) nor [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
+- +4 public order (happiness), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) is built somewhere in your empire, and the region has no [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade), and no [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
+- +5 public order (happiness), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire, and the region has neither [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) nor [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), and no [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) is built anywhere in your empire
+- +6 public order (happiness), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire, and either the region has [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) is built somewhere in your empire
+- +1 public order (law), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) or S.P.Q.R.
+- Additional happiness due to gladiatorial resource: slave trade (local or supplied), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Additional happiness due to gladiatorial resource: wild animals (local or supplied), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) is built somewhere in your empire
 
 </details>
 
-**Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
+**Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
 - [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +5
 
@@ -161,7 +161,7 @@ There's always an excuse to put on some kind of show too: games to influence loc
 | Build time | 10 turns |
 | Minimum settlement | huge city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) or S.P.Q.R.
 - [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
@@ -175,18 +175,18 @@ There's always an excuse to put on some kind of show too: games to influence loc
 <details>
 <summary>Show 8 effects that apply only in some circumstances</summary>
 
-- can stage races — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii)
-- +4 public order (happiness) — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), the region has none of [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals), [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) or [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) and neither [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) nor [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
-- +6 public order (happiness) — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) is built somewhere in your empire, and the region has no [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade), and no [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
-- +7 public order (happiness) — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire, and the region has neither [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) nor [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), and no [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) is built anywhere in your empire
-- +9 public order (happiness) — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire, and either the region has [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) is built somewhere in your empire
-- +2 public order (law) — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) or S.P.Q.R.
-- Additional happiness due to gladiatorial resource: slave trade (local or supplied) — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Additional happiness due to gladiatorial resource: wild animals (local or supplied) — only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) is built somewhere in your empire
+- can stage races, only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii)
+- +4 public order (happiness), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), the region has none of [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals), [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) or [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) and neither [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) nor [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
+- +6 public order (happiness), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) is built somewhere in your empire, and the region has no [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade), and no [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
+- +7 public order (happiness), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire, and the region has neither [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) nor [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), and no [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) is built anywhere in your empire
+- +9 public order (happiness), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire, and either the region has [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) is built somewhere in your empire
+- +2 public order (law), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) or S.P.Q.R.
+- Additional happiness due to gladiatorial resource: slave trade (local or supplied), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Additional happiness due to gladiatorial resource: wild animals (local or supplied), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) is built somewhere in your empire
 
 </details>
 
-**Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
+**Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
 - [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +8
 

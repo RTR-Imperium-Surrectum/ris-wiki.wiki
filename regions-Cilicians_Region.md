@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Cilicians Settlement](/Tarnholm/ris-wiki/wiki/settlements-Cilicians_Settlement)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Cilicians Settlement](/Tarnholm/ris-wiki/wiki/settlements-Cilicians_Settlement)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) 100%

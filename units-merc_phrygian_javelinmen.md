@@ -91,7 +91,7 @@ offered by **1 pool** covering **11 regions**, at **2,268 dn** to hire and **0 e
 
 ![Where Mercenary Phrygian Javelinmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-77212709f5ad.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 11 regions where this unit appears in a mercenary pool</summary>

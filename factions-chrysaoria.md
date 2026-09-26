@@ -21,8 +21,8 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/carian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Carian](/Tarnholm/ris-wiki/wiki/religions-carian)
 - **0** settlements
 - **0** characters
-- **17** faction units
-- **430** regional units
+- **[17 faction units](#faction-units)**
+- **[430 regional units](#regional-units)**
 
 </div>
 
@@ -37,6 +37,12 @@ Chrysaorian League's homeland is **3** regions. Only there can it install the [H
 ![Homeland of Chrysaorian League](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-cee6efca549c.webp)
 
 [Idrias](/Tarnholm/ris-wiki/wiki/regions-Idrias) · [Kalbia](/Tarnholm/ris-wiki/wiki/regions-Kalbia) · [Marsyas](/Tarnholm/ris-wiki/wiki/regions-Marsyas)
+
+## Starting diplomacy
+
+Chrysaorian League begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Reforms
 

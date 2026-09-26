@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian)
-- **4** settlements
-- capital **Chorasmia**
+- **[4 settlements](#starting-settlements)**
+- capital **[Chorasmia](/Tarnholm/ris-wiki/wiki/settlements-Chorasmia)**
 - **9,300** people
-- **2** characters
-- **10** faction units
-- **438** regional units
+- **[2 characters](#starting-characters)**
+- **[10 faction units](#faction-units)**
+- **[438 regional units](#regional-units)**
 
 </div>
 
@@ -46,13 +46,13 @@ Chorasmia begins with **4 settlements** and **9,300** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Chorasmia](/Tarnholm/ris-wiki/wiki/settlements-Chorasmia), in [Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Chorasmene)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Chorasmia](/Tarnholm/ris-wiki/wiki/settlements-Chorasmia), in [Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Chorasmene)**: [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Alikodra](/Tarnholm/ris-wiki/wiki/settlements-Alikodra), in [Boreia Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Boreia_Chorasmene)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Hemp Farm (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation)
+**[Alikodra](/Tarnholm/ris-wiki/wiki/settlements-Alikodra), in [Boreia Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Boreia_Chorasmene)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Hemp Farm (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation)
 
-**[Trybaktra](/Tarnholm/ris-wiki/wiki/settlements-Trybaktra), in [Anatolike Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chorasmene)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Tar Gatherer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
+**[Trybaktra](/Tarnholm/ris-wiki/wiki/settlements-Trybaktra), in [Anatolike Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chorasmene)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Tar Gatherer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
 
-**[Chomara](/Tarnholm/ris-wiki/wiki/settlements-Chomara), in [Hesperos Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chorasmene)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism)
+**[Chomara](/Tarnholm/ris-wiki/wiki/settlements-Chomara), in [Hesperos Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chorasmene)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism)
 
 </details>
 
@@ -63,6 +63,14 @@ Chorasmia's homeland is **4** regions. Only there can it install the [Homeland](
 ![Homeland of Chorasmia](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-b35f85f16191.webp)
 
 [Anatolike Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chorasmene) · [Boreia Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Boreia_Chorasmene) · [Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Chorasmene) · [Hesperos Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chorasmene)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/parni.png" alt="" width="24" height="24" style="vertical-align:middle"> Parni](/Tarnholm/ris-wiki/wiki/factions-parni)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

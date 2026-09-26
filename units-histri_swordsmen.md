@@ -54,7 +54,7 @@ Swift attacks, like the one on the Roman encampment (Livy, 41.1.2-5, cf. Oros. 4
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 15 against 14.
+> Its **secondary** attack is the stronger one: 15 against 14.
 
 | | Primary | Secondary |
 |---|---|---|

@@ -3,7 +3,7 @@
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 **56** traits that appear only on admirals: sea-sense, victory experience, the state of
-the fleet's supplies and pay. A fleet's character is its admiral — ships carry no
+the fleet's supplies and pay. A fleet's character is its admiral; ships carry no
 traits of their own.
 
 ### "Close Call" Expert
@@ -15,7 +15,7 @@ Appears on admirals · pulls against [Master of Retreat](/Tarnholm/ris-wiki/wiki
 > This admiral seems to thrive on near-death experiences, surviving battles with his ship barely afloat. His crew, however, is less fond of his risky tactics.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -34,7 +34,7 @@ Appears on admirals · pulls against [Master of Retreat](/Tarnholm/ris-wiki/wiki
 > This admiral believes that naval battles should be fought like land battles, with swords drawn and boarding parties ready. While not always effective, it certainly keeps things exciting.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -53,7 +53,7 @@ Appears on admirals.
 > After the last victory, this admiral managed to capture a great number of ships, cargo and prisioners from the enemy.
 
 <details>
-<summary>How it is gained and lost — after a battle, at the end of the character's turn, when selected</summary>
+<summary>How it is gained and lost: after a battle, at the end of the character's turn, when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -75,7 +75,7 @@ Appears on admirals.
 > After the last victory, this admiral managed to capture a good number of ships, cargo and prisioners from the enemy.
 
 <details>
-<summary>How it is gained and lost — after a battle, at the end of the character's turn, when selected</summary>
+<summary>How it is gained and lost: after a battle, at the end of the character's turn, when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -97,7 +97,7 @@ Appears on admirals.
 > This Admiral has become quite famous for not only being victorious over the enemy fleet and capturing a great number of their ships, but by also capturing intact the enemy flagship that carried their commander. A nice trophy to bring home!
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn, when selected, after a battle</summary>
+<summary>How it is gained and lost: at the end of the character's turn, when selected, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -126,7 +126,7 @@ Appears on admirals · never on 21 of the cultures.
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -145,7 +145,7 @@ Appears on admirals.
 > When this man was younger, pirates raided his home town and took him as a captive. He was soon ransomed and back to his people, but not before he swore to hunt down and crucify every pirate he finds. Now that he has become an admiral, he makes that promise a reality.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -164,7 +164,7 @@ Appears on admirals · pulls against [Salt in Blood](/Tarnholm/ris-wiki/wiki/tra
 > "Water? No thanks, I'll take another round of that fermented nectar!" Known for indulging in far too much wine before naval engagements, this habit doesn't work well in his favour...
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -183,7 +183,7 @@ Appears on admirals · pulls against [Lover of Luxury](/Tarnholm/ris-wiki/wiki/t
 > Admirals should know their maps well, but this one regularly mistakes "west" for "east" and "left" for "right."
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -202,7 +202,7 @@ Appears on admirals.
 > Many ships under this fleet were found unfit for sea, left too long without inspection or care. Emergency repairs are now needed to be carried out at the port or the nearby coast.
 
 <details>
-<summary>How it is gained — at the start of the character's turn, when selected</summary>
+<summary>How it is gained: at the start of the character's turn, when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -222,7 +222,7 @@ Appears on admirals · at most **1** character may hold it.
 > This admiral loves to tell tales of his (exaggerated) exploits, whether the crew wants to hear them or not, and making himself sound like the greatest naval hero of all time.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -241,7 +241,7 @@ Appears on admirals.
 > This former infantry commander is still adjusting to naval life. His knowledge of sea tactics is limited at best, and he seems to be convinced that ships can move on formation as quick as soldiers on the ground.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -260,7 +260,7 @@ Appears on admirals · at most **1** character may hold it.
 > Every voyage, no matter how short, begins with a long-winded, emotionally charged speech that leaves his crew equally inspired and exhausted.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -279,7 +279,7 @@ Appears on admirals · pulls against [Rushes Deployment](/Tarnholm/ris-wiki/wiki
 > This admiral usually meets the enemy fleet at his own terms, with the ships at his command being correctly deployed and well-prepared for the engagement.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -304,21 +304,21 @@ Appears on admirals · **5** levels · pulls against [Seasickness](/Tarnholm/ris
 <details>
 <summary>What the game says at each level</summary>
 
-**Good Sailor** — This man loves the sea, the waves, and the smell of salt air. He feels most at home when surrounded by the vast ocean, making him a natural sailor.
+**Good Sailor**: This man loves the sea, the waves, and the smell of salt air. He feels most at home when surrounded by the vast ocean, making him a natural sailor.
 
-**Nautical Expert** — This man has a good grasp of naval tactics and ship handling, making him a superior naval commander.
+**Nautical Expert**: This man has a good grasp of naval tactics and ship handling, making him a superior naval commander.
 
-**Old Sea Dog** — This man has many years experience at sea and a firm grasp of sailing and sea tactics.
+**Old Sea Dog**: This man has many years experience at sea and a firm grasp of sailing and sea tactics.
 
-**Great Admiral** — Having won many battles at sea, this man has gained a reputation as one of the best naval commanders of his era.
+**Great Admiral**: Having won many battles at sea, this man has gained a reputation as one of the best naval commanders of his era.
 
-**Legendary Admiral** — This man's victories at sea are so numerous that his name has become synonymous with triumph on the high seas.
+**Legendary Admiral**: This man's victories at sea are so numerous that his name has become synonymous with triumph on the high seas.
 
 
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -337,7 +337,7 @@ Appears on admirals · at most **2** characters may hold it.
 > Facing the effects of a long war and the lack of manpower, this Admiral has hired slaves to work as oarsmen. While this was a needed measure in order to have sufficent man in the ships, it has reduced the morale of the ship crews.
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn</summary>
+<summary>How it is gained and lost: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -360,15 +360,15 @@ Appears on admirals · **2** levels · pulls against [Secure Position](/Tarnholm
 <details>
 <summary>What the game says at each level</summary>
 
-**Insecure Admiral** — This Admiral is insecure of his position and is afraid of political reprisals if he is defeated or is charged of being incompetent.
+**Insecure Admiral**: This Admiral is insecure of his position and is afraid of political reprisals if he is defeated or is charged of being incompetent.
 
-**Fears the Council** — This Admiral has lost much of his influence and support in the Carthaginian senate and now fears that he will be judged and possibly crucified by the Council of 104 if he fails or acts in an incompetent way during his time of service as Admiral.
+**Fears the Council**: This Admiral has lost much of his influence and support in the Carthaginian senate and now fears that he will be judged and possibly crucified by the Council of 104 if he fails or acts in an incompetent way during his time of service as Admiral.
 
 
 </details>
 
 <details>
-<summary>How it is gained — when the admiral is appointed, after a battle, at the end of the character's turn</summary>
+<summary>How it is gained: when the admiral is appointed, after a battle, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -398,17 +398,17 @@ Appears on admirals · **6** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Junior Admiral** — This man has recently taken command of his first fleet, and having never commanded before, he stays on the deck with a mix of fear and anxiety.
+**Junior Admiral**: This man has recently taken command of his first fleet, and having never commanded before, he stays on the deck with a mix of fear and anxiety.
 
-**Sea Worthy Admiral** — This fleet has now been in service for some time and has faced its first battle. Only the future will tell if the admiral is destined for greatness or failure.
+**Sea Worthy Admiral**: This fleet has now been in service for some time and has faced its first battle. Only the future will tell if the admiral is destined for greatness or failure.
 
-**Senior Admiral** — With three naval victories or more, this admiral is now a senior officer of the navy, and is experienced in most situations, being no longer nervous at the sight of an enemy fleet.
+**Senior Admiral**: With three naval victories or more, this admiral is now a senior officer of the navy, and is experienced in most situations, being no longer nervous at the sight of an enemy fleet.
 
-**Veteran Admiral** — With ten naval victories or more, this admiral is now a veteran of many sea battles, being quite familiar with the tactics of naval warfare.
+**Veteran Admiral**: With ten naval victories or more, this admiral is now a veteran of many sea battles, being quite familiar with the tactics of naval warfare.
 
-**Proven Veteran Admiral** — With fifteen naval victories or more, this admiral and his sailors are among the most experienced in the fleet.
+**Proven Veteran Admiral**: With fifteen naval victories or more, this admiral and his sailors are among the most experienced in the fleet.
 
-**Lord of the Seas** — With thirty naval victories or more, this admiral and his crew have become a legend. These are the people the nation turns to when in a state of crisis, and they inspire all around them.
+**Lord of the Seas**: With thirty naval victories or more, this admiral and his crew have become a legend. These are the people the nation turns to when in a state of crisis, and they inspire all around them.
 
 
 </details>
@@ -416,7 +416,7 @@ Appears on admirals · **6** levels.
 Retinue whose arrival is tied to this trait: [Crew Specialist](/Tarnholm/ris-wiki/wiki/ancillaries-c#crew-specialist), [Naval Blockade Expert](/Tarnholm/ris-wiki/wiki/ancillaries-n#naval-blockade-expert), [Naval Infantry Officer](/Tarnholm/ris-wiki/wiki/ancillaries-n#naval-infantry-officer), [Navigator](/Tarnholm/ris-wiki/wiki/ancillaries-n#navigator), [Navigator](/Tarnholm/ris-wiki/wiki/ancillaries-n#navigator-navigator2), [Old Seadog](/Tarnholm/ris-wiki/wiki/ancillaries-o#old-seadog), [Phoenician Shipwright](/Tarnholm/ris-wiki/wiki/ancillaries-p#phoenician-shipwright), [Rhodian Cartographer](/Tarnholm/ris-wiki/wiki/ancillaries-r#rhodian-cartographer), [Seamaster](/Tarnholm/ris-wiki/wiki/ancillaries-s#seamaster), [Syracusan Shipwright](/Tarnholm/ris-wiki/wiki/ancillaries-s#syracusan-shipwright), [Trusted First Mate](/Tarnholm/ris-wiki/wiki/ancillaries-t#trusted-first-mate).
 
 <details>
-<summary>How it is gained — at the start of the character's turn, when the admiral is appointed, after a battle</summary>
+<summary>How it is gained: at the start of the character's turn, when the admiral is appointed, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -437,7 +437,7 @@ Appears on admirals · pulls against [Tight Purse](/Tarnholm/ris-wiki/wiki/trait
 > This admiral refuses to leave port without the finest silks, wines, and enough scented oils to supply a town. Unfortunately, his taste in luxury outweighs his other priorities.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -456,7 +456,7 @@ Appears on admirals.
 > Assembled in one of the main Massaliote ports, this fleet is superior to others, thanks to the skills of its builders, the quality of its materials and/or the expertise of its Admiral and skilled sailors.
 
 <details>
-<summary>How it is gained — when the admiral is appointed, at the start of the character's turn</summary>
+<summary>How it is gained: when the admiral is appointed, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -476,7 +476,7 @@ Appears on admirals · pulls against ["Close Call" Expert](/Tarnholm/ris-wiki/wi
 > Known for his "tactical withdrawals," this admiral has perfected the art of retreating just before things get too dangerous. His fleet is often intact, but his courage is questionable.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -495,7 +495,7 @@ Appears on admirals · at most **1** character may hold it.
 > This admiral always finds room for "extra cargo", though the crew wonders how he keeps managing to pack in more without sinking the ship.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -514,7 +514,7 @@ Appears on admirals · at most **1** character may hold it.
 > Convinced he’s seen a mermaid, this admiral regularly orders the fleet to slow down, just in case she returns.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -533,7 +533,7 @@ Appears on admirals · at most **1** character may hold it.
 > This man has been nominated as Nauarchos, that is, as supreme commander of the fleet. Acting independently of the kings and hampered by no colleague, this office holds much prestige, but is regarded as inferior to land commander's in most of the world.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -552,7 +552,7 @@ Appears on admirals · at most **1** character may hold it.
 > This man has been nominated as Nauarchos, that is, as supreme commander of the Carthaginian fleet. Selected by the council of Carthage, he has equal status to the commanders of the land armies, and only very rarely are the two forces commanded by the same person. Each ship is run by three officers, one of whom is the navigator.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -571,7 +571,7 @@ Appears on admirals · at most **1** character may hold it.
 > This man has been nominated as Nauarchos, that is, as supreme commander of the fleet. Acting independently of the kings and hampered by no colleague, this office holds much prestige, but is regarded as inferior to land commander's in most of the world.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -590,7 +590,7 @@ Appears on admirals · at most **1** character may hold it.
 > This man has been nominated as Nauarchos, that is, as supreme commander of the fleet. Acting independently of the kings and hampered by no colleague, this office holds much prestige, but is regarded as inferior to land commander's in most of the world.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -609,7 +609,7 @@ Appears on admirals · at most **1** character may hold it.
 > This man has been nominated as Nauarchos, that is, as supreme commander of the fleet. Acting independently of the kings and hampered by no colleague, this office holds much prestige, but is regarded as inferior to land commander's in most of the world.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -628,7 +628,7 @@ Appears on admirals · at most **1** character may hold it.
 > This man has been nominated as Nauarchos, that is, as supreme commander of the fleet. Acting independently of the kings and hampered by no colleague, this office holds much prestige, but is regarded as inferior to land commander's in most of the world.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -647,7 +647,7 @@ Appears on admirals · at most **1** character may hold it.
 > This man has been nominated as Nauarchos, that is, as supreme commander of the fleet. Acting independently of the kings and hampered by no colleague, this office holds much prestige, but is regarded as inferior to land commander's in most of the world.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -666,7 +666,7 @@ Appears on admirals · at most **1** character may hold it.
 > This man has been nominated as Nauarchos, that is, as supreme commander of the fleet. Acting independently of the kings and hampered by no colleague, this office holds much prestige, but is regarded as inferior to land commander's in most of the world.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -685,7 +685,7 @@ Appears on admirals · at most **1** character may hold it.
 > This man has been nominated as Nauarchos, that is, as supreme commander of the fleet. Acting independently of the kings and hampered by no colleague, this office holds much prestige, but is regarded as inferior to land commander's in most of the world.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -711,23 +711,23 @@ Appears on admirals · **6** levels. Once it reaches **Out of Supplies** it cann
 <details>
 <summary>What the game says at each level</summary>
 
-**Out of Supplies** — The fleet is so close to collapse that even the gods have started betting on which ship sinks first. The wood is crumbling, the sails are worn-out, food has run out long ago, and the sailors have forgotten what it’s like to eat anything that doesn’t resemble moldy bread.
+**Out of Supplies**: The fleet is so close to collapse that even the gods have started betting on which ship sinks first. The wood is crumbling, the sails are worn-out, food has run out long ago, and the sailors have forgotten what it’s like to eat anything that doesn’t resemble moldy bread.
 
-**Very Poorly Supplied** — This admiral and his fleet are in a dire situation, to say the least. The whole fleet has grown increasingly inefficient: the water impregnates the wooden hulls and the atmospheric conditions have worn out sails, oars and ropes. The ships desperately need to be taken up on shore to dry out and be repaired, or return to the capital to resupply.
+**Very Poorly Supplied**: This admiral and his fleet are in a dire situation, to say the least. The whole fleet has grown increasingly inefficient: the water impregnates the wooden hulls and the atmospheric conditions have worn out sails, oars and ropes. The ships desperately need to be taken up on shore to dry out and be repaired, or return to the capital to resupply.
 
-**Poorly Supplied** — This admiral and his fleet are in a shortage of forage and materials. The navigation has lasted a bit longer than expected, thus vessels are starting to wear out.
+**Poorly Supplied**: This admiral and his fleet are in a shortage of forage and materials. The navigation has lasted a bit longer than expected, thus vessels are starting to wear out.
 
-**Moderately Supplied** — With just enough food and supplies to keep the crew in line, the ships state is good enough to make it through rough seas, but not without a few splashes.
+**Moderately Supplied**: With just enough food and supplies to keep the crew in line, the ships state is good enough to make it through rough seas, but not without a few splashes.
 
-**Well Supplied** — This admiral and his fleet are well-supplied and equipped for travelling. Naval outfittings have mostly been recently replaced, while food and water provisions will be replenished day by day while sailing, in a standard routine.
+**Well Supplied**: This admiral and his fleet are well-supplied and equipped for travelling. Naval outfittings have mostly been recently replaced, while food and water provisions will be replenished day by day while sailing, in a standard routine.
 
-**Fully Supplied** — Fresh water, salted fish, not a single barnacle in sight, and even some unexpected luxuries to fill the hold. These ships are a sight to behold, sailing smoothly, and with everything in order.
+**Fully Supplied**: Fresh water, salted fish, not a single barnacle in sight, and even some unexpected luxuries to fill the hold. These ships are a sight to behold, sailing smoothly, and with everything in order.
 
 
 </details>
 
 <details>
-<summary>How it is gained and lost — at the start of the character's turn, at the end of the character's turn, when selected, when the admiral is appointed</summary>
+<summary>How it is gained and lost: at the start of the character's turn, at the end of the character's turn, when selected, when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -773,7 +773,7 @@ Appears on admirals · pulls against [Master of Retreat](/Tarnholm/ris-wiki/wiki
 > This admiral often claims victory is certain before the battle even starts. His confidence can be contagious... or lead to disastrous overestimations, as he's known for sailing into battle with the assumption that his fleet is invincible.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -792,7 +792,7 @@ Appears on admirals · at most **1** character may hold it.
 > Refuses to sail on certain days, demands animal sacrifices before every journey, and won’t allow battles if the omens aren't good.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -811,7 +811,7 @@ Appears on admirals.
 > Assembled in one of the main Phoenician/Punic ports, this fleet is superior to others, thanks to the skills of its builders, the quality of its materials and/or the expertise of its Admiral and sailors. Aside from naval battles, the Carthaginian fleet is vital for transporting armies, resupplying them by providing an escort for transport ships, coastal raids, attacking enemy supply ships, blockading enemy ports, and relieving their garrisons when they are themselves besieged. The navy is also employed to sink trading vessels from rival states if they attempt to promote commercial activity in places where Carthage considers it part of its trade monopoly.
 
 <details>
-<summary>How it is gained — when the admiral is appointed, at the start of the character's turn</summary>
+<summary>How it is gained: when the admiral is appointed, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -834,15 +834,15 @@ Appears on admirals · **2** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Pirate Hunter** — This admiral has defeated enough pirate fleets to prove himself against those rogues and is now feared by them!
+**Pirate Hunter**: This admiral has defeated enough pirate fleets to prove himself against those rogues and is now feared by them!
 
-**Pirate Destroyer** — Having won multiple battles against pirate fleets, this man's name is now known as a curse among pirates, the one person they should fear the most!
+**Pirate Destroyer**: Having won multiple battles against pirate fleets, this man's name is now known as a curse among pirates, the one person they should fear the most!
 
 
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -861,7 +861,7 @@ Appears on admirals.
 > Due to the recent lost of a great number of Carthaginian citizens in a naval combat or in a storm, the city of Carthage has established a public mourning for the memory of their lost ones.
 
 <details>
-<summary>How it is gained — after a battle, at the end of the character's turn</summary>
+<summary>How it is gained: after a battle, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -881,7 +881,7 @@ Appears on admirals · pulls against [Salt in Blood](/Tarnholm/ris-wiki/wiki/tra
 > While skilled at commanding ships, this admiral has a deep fear of water, preferring not to get too close to the very element he sails on.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -900,7 +900,7 @@ Appears on admirals.
 > Assembled in one of the main Rhodian ports, this fleet is superior to others, thanks to the skills of its builders, the quality of its materials and/or the expertise of its Admiral and skilled sailors.
 
 <details>
-<summary>How it is gained — when the admiral is appointed, at the start of the character's turn</summary>
+<summary>How it is gained: when the admiral is appointed, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -923,15 +923,15 @@ Appears on admirals · **2** levels · pulls against [Good at Deployment](/Tarnh
 <details>
 <summary>What the game says at each level</summary>
 
-**Rushes Deployment** — This admiral is usually found unaware of the presence of an enemy fleet, thus being forced to deploy for battle in a rush.
+**Rushes Deployment**: This admiral is usually found unaware of the presence of an enemy fleet, thus being forced to deploy for battle in a rush.
 
-**Bad at Deployment** — This admiral is often found unaware of the presence of enemy fleets, thus being forced to deploy for battle in a rush.
+**Bad at Deployment**: This admiral is often found unaware of the presence of enemy fleets, thus being forced to deploy for battle in a rush.
 
 
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, when the admiral is appointed</summary>
+<summary>How it is gained: at the end of the character's turn, when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -951,7 +951,7 @@ Appears on admirals · pulls against [Seasick Admiral](/Tarnholm/ris-wiki/wiki/t
 > This man was practically born with barnacles on his back. He’s spent so much time at sea that he might start growing gills any day now. The gods that rule the sea seem to tolerate his constant presence, and even protect him at certain times.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -970,7 +970,7 @@ Appears on admirals · at most **1** character may hold it.
 > No seagull is safe from this admiral’s wrath. He has a deep hate against them and will kill anyone for defiling his ship.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -989,7 +989,7 @@ Appears on admirals · pulls against [Lover of Luxury](/Tarnholm/ris-wiki/wiki/t
 > A natural-born seaman, this admiral strikes fear into enemy ships, sinking them with ruthless efficiency.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1008,7 +1008,7 @@ Appears on admirals · pulls against [Salt in Blood](/Tarnholm/ris-wiki/wiki/tra
 > Despite a long career at sea, this admiral has never quite conquered his sensitive stomach. He may command the men, but his stomach definitely doesn't agree with the sea.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1031,17 +1031,17 @@ Appears on admirals · **3** levels · pulls against [Good Sailor](/Tarnholm/ris
 <details>
 <summary>What the game says at each level</summary>
 
-**Seasickness** — This man is not a natural sailor, and prefers good solid land beneath his feet.
+**Seasickness**: This man is not a natural sailor, and prefers good solid land beneath his feet.
 
-**Poor Sailor** — Water is something to drink or for washing. It is not right that people would want to float about on it!
+**Poor Sailor**: Water is something to drink or for washing. It is not right that people would want to float about on it!
 
-**Wretched Landlubber** — Battles at sea, or even looking out at the sea, can give this man severe nausea.
+**Wretched Landlubber**: Battles at sea, or even looking out at the sea, can give this man severe nausea.
 
 
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, after a battle</summary>
+<summary>How it is gained: at the end of the character's turn, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1065,15 +1065,15 @@ Appears on admirals · **2** levels · pulls against [Insecure Admiral](/Tarnhol
 <details>
 <summary>What the game says at each level</summary>
 
-**Secure Position** — This Admiral is secure of his position and safety. He knows that his supporters in Carthage will ensure his safety, and so he is able to act more without worries of punishment.
+**Secure Position**: This Admiral is secure of his position and safety. He knows that his supporters in Carthage will ensure his safety, and so he is able to act more without worries of punishment.
 
-**Very Secure** — This Admiral is very secure of his safety. He knows that he has done much good for his beloved city and his supporters back in Carthage protect him from any political enemy. Thanks to that, he is able to act in a more unconcerned way, without worrying that he will suffer a punishment.
+**Very Secure**: This Admiral is very secure of his safety. He knows that he has done much good for his beloved city and his supporters back in Carthage protect him from any political enemy. Thanks to that, he is able to act in a more unconcerned way, without worrying that he will suffer a punishment.
 
 
 </details>
 
 <details>
-<summary>How it is gained — when the admiral is appointed, after a battle, at the end of the character's turn</summary>
+<summary>How it is gained: when the admiral is appointed, after a battle, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1097,7 +1097,7 @@ Appears on admirals.
 > "Storms? What storms? Those clouds are a good omen!" That's what the admiral probably said before the ships were caught and damaged by a storm. While most of the crew was fine, the sea claimed a few unlucky souls, swallowed by the waves.
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn</summary>
+<summary>How it is gained and lost: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1122,17 +1122,17 @@ Appears on admirals · **3** levels · pulls against [Seasickness](/Tarnholm/ris
 <details>
 <summary>What the game says at each level</summary>
 
-**Skilled Navigator** — This admiral has mastered every trick in the book, currents, stars, and whatever that weird thing is sailors call 'intuition.' He is able to navigate treacherous waters with ease, ensuring the safe passage of his fleet through even the most dangerous maritime routes.
+**Skilled Navigator**: This admiral has mastered every trick in the book, currents, stars, and whatever that weird thing is sailors call 'intuition.' He is able to navigate treacherous waters with ease, ensuring the safe passage of his fleet through even the most dangerous maritime routes.
 
-**Naval Genius** — This admiral is celebrated as a tactical genius in naval warfare. His opponents might as well fight against the wind, because this man can outthink, outmaneuver, and outright defeat any fleet on the seas.
+**Naval Genius**: This admiral is celebrated as a tactical genius in naval warfare. His opponents might as well fight against the wind, because this man can outthink, outmaneuver, and outright defeat any fleet on the seas.
 
-**Master of the Seas** — This admiral is known as the "Master of the Seas". He is unrivaled in his command of naval forces.
+**Master of the Seas**: This admiral is known as the "Master of the Seas". He is unrivaled in his command of naval forces.
 
 
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1151,7 +1151,7 @@ Appears on admirals · at most **2** characters may hold it.
 > For this man his pay isn't enough for him to live by. So he improves his wages by smuggling a few goods. If one looks at his cargo he may find a very expensive set of robes died in Tyrian purple, some spices from the Far East, gold, jewellery, slaves, weapons, amphorae of wine and olives, and much more.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1170,7 +1170,7 @@ Appears on admirals · at most **1** character may hold it.
 > Known for his great ability to avoid storms while commanding the ships, this admiral always seems to find a way to steer his fleet into calm waters, leaving the enemy in the tempest.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1189,7 +1189,7 @@ Appears on admirals · pulls against [Lover of Luxury](/Tarnholm/ris-wiki/wiki/t
 > This admiral is so tight with the fleet’s budget that he overlooks on repairs, food, and pay.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1208,7 +1208,7 @@ Appears on admirals · at most **3** characters may hold it.
 > When Alexander, the Makedonian King attacked our mother city of Tyre, many Tyrians were evacuated from the city, especially women and children, to be received with open arms at Carthage. After the fall of the great city in 332 BCE, other Tyrians were able to escape with whatever wealth they had, establishing Carthage as the new centre of Phoenician trade.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1227,7 +1227,7 @@ Appears on admirals · at most **2** characters may hold it.
 > Several months under full sails and without payment have taken their price. Where are the funds which should have paid the navy? Where they appropriated by our leaders to fund their own purposes? Who knows. Until the rowers get paid, don't expect them to row faster...
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1247,7 +1247,7 @@ Appears on admirals · at most **1** character may hold it.
 > After a successful battle, this admiral forces his crew to join him in a inspiring sea shanty.
 
 <details>
-<summary>How it is gained — when the admiral is appointed</summary>
+<summary>How it is gained: when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1266,7 +1266,7 @@ Appears on admirals.
 > While fighting bravely during a naval battle, this admiral was injured after a projectile hit his head. Sadly, he lost one of his eyes.
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|

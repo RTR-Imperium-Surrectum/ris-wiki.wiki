@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-5 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+5 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Local Barter → Local Market → Forum → Large Forum → Great Forum**
 
@@ -39,7 +39,7 @@ Trade can, of course, be taxed. It can also be improved when this building is up
 | Minimum settlement | town |
 | Upgrades to | Local Market |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
@@ -50,11 +50,11 @@ Trade can, of course, be taxed. It can also be improved when this building is up
 <details>
 <summary>Show 5 effects that apply only in some circumstances</summary>
 
-- +2 trade income — only when the settlement is coastal
-- +6 trade income — only when the settlement is inland and the region is not an important inland trade centre
-- +8 trade income — only when the settlement is inland and the region is an important inland trade centre
-- Additonal trade bonus due to this being an inland region — only when the settlement is inland
-- Additonal trade bonus due to this being an important inland trade centre — only when the region is an important inland trade centre
+- +2 trade income, only when the settlement is coastal
+- +6 trade income, only when the settlement is inland and the region is not an important inland trade centre
+- +8 trade income, only when the settlement is inland and the region is an important inland trade centre
+- Additonal trade bonus due to this being an inland region, only when the settlement is inland
+- Additonal trade bonus due to this being an important inland trade centre, only when the region is an important inland trade centre
 
 </details>
 
@@ -77,7 +77,7 @@ The Market is also a place to hire those who specialise in the information busin
 | Minimum settlement | large town |
 | Upgrades to | Forum |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
@@ -91,12 +91,12 @@ The Market is also a place to hire those who specialise in the information busin
 <details>
 <summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +3 trade income — only when the settlement is coastal
-- +9 trade income — only when the settlement is inland and the region is not an important inland trade centre
-- +12 trade income — only when the settlement is inland and the region is an important inland trade centre
-- allows recruiting Spies — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
-- Additonal trade bonus due to this being an inland region — only when the settlement is inland
-- Additonal trade bonus due to this being an important inland trade centre — only when the region is an important inland trade centre
+- +3 trade income, only when the settlement is coastal
+- +9 trade income, only when the settlement is inland and the region is not an important inland trade centre
+- +12 trade income, only when the settlement is inland and the region is an important inland trade centre
+- allows recruiting Spies, only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- Additonal trade bonus due to this being an inland region, only when the settlement is inland
+- Additonal trade bonus due to this being an important inland trade centre, only when the region is an important inland trade centre
 
 </details>
 
@@ -117,7 +117,7 @@ Trade can, of course, be taxed. It can also be improved when this building is up
 | Minimum settlement | city |
 | Upgrades to | Large Forum |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
@@ -132,13 +132,13 @@ Trade can, of course, be taxed. It can also be improved when this building is up
 <details>
 <summary>Show 7 effects that apply only in some circumstances</summary>
 
-- +4 trade income — only when the settlement is coastal
-- +12 trade income — only when the settlement is inland and the region is not an important inland trade centre
-- +16 trade income — only when the settlement is inland and the region is an important inland trade centre
-- allows recruiting Spies — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
-- allows recruiting Assassins — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
-- Additonal trade bonus due to this being an inland region — only when the settlement is inland
-- Additonal trade bonus due to this being an important inland trade centre — only when the region is an important inland trade centre
+- +4 trade income, only when the settlement is coastal
+- +12 trade income, only when the settlement is inland and the region is not an important inland trade centre
+- +16 trade income, only when the settlement is inland and the region is an important inland trade centre
+- allows recruiting Spies, only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- allows recruiting Assassins, only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- Additonal trade bonus due to this being an inland region, only when the settlement is inland
+- Additonal trade bonus due to this being an important inland trade centre, only when the region is an important inland trade centre
 
 </details>
 
@@ -157,7 +157,7 @@ Such extensive trading activity can, of course, be taxed. It can also be improve
 | Minimum settlement | large city |
 | Upgrades to | Great Forum |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -173,13 +173,13 @@ Such extensive trading activity can, of course, be taxed. It can also be improve
 <details>
 <summary>Show 7 effects that apply only in some circumstances</summary>
 
-- +5 trade income — only when the settlement is coastal
-- +15 trade income — only when the settlement is inland and the region is not an important inland trade centre
-- +20 trade income — only when the settlement is inland and the region is an important inland trade centre
-- allows recruiting Spies — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
-- allows recruiting Assassins — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
-- Additonal trade bonus due to this being an inland region — only when the settlement is inland
-- Additonal trade bonus due to this being an important inland trade centre — only when the region is an important inland trade centre
+- +5 trade income, only when the settlement is coastal
+- +15 trade income, only when the settlement is inland and the region is not an important inland trade centre
+- +20 trade income, only when the settlement is inland and the region is an important inland trade centre
+- allows recruiting Spies, only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- allows recruiting Assassins, only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- Additonal trade bonus due to this being an inland region, only when the settlement is inland
+- Additonal trade bonus due to this being an important inland trade centre, only when the region is an important inland trade centre
 
 </details>
 
@@ -197,7 +197,7 @@ The merchants control all trade within a region, bringing in riches and exotic g
 | Build time | 10 turns |
 | Minimum settlement | huge city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -213,13 +213,13 @@ The merchants control all trade within a region, bringing in riches and exotic g
 <details>
 <summary>Show 7 effects that apply only in some circumstances</summary>
 
-- +6 trade income — only when the settlement is coastal
-- +18 trade income — only when the settlement is inland and the region is not an important inland trade centre
-- +24 trade income — only when the settlement is inland and the region is an important inland trade centre
-- allows recruiting Spies — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
-- allows recruiting Assassins — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
-- Additonal trade bonus due to this being an inland region — only when the settlement is inland
-- Additonal trade bonus due to this being an important inland trade centre — only when the region is an important inland trade centre
+- +6 trade income, only when the settlement is coastal
+- +18 trade income, only when the settlement is inland and the region is not an important inland trade centre
+- +24 trade income, only when the settlement is inland and the region is an important inland trade centre
+- allows recruiting Spies, only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- allows recruiting Assassins, only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- Additonal trade bonus due to this being an inland region, only when the settlement is inland
+- Additonal trade bonus due to this being an important inland trade centre, only when the region is an important inland trade centre
 
 </details>
 

@@ -1,4 +1,4 @@
-# Retinue — R
+# Retinue: R
 
 [← all retinue](/Tarnholm/ris-wiki/wiki/ancillaries) · [all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -23,7 +23,7 @@ Acquisition is tied to traits: [Pillager](/Tarnholm/ris-wiki/wiki/traits-p#pilla
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -54,7 +54,7 @@ Acquisition is tied to the trait: [Casual Adulterer](/Tarnholm/ris-wiki/wiki/tra
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -68,7 +68,7 @@ Acquisition is tied to the trait: [Casual Adulterer](/Tarnholm/ris-wiki/wiki/tra
 
 ### Rescued Phoenician Merchant
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/arismerchant.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant-phoenician-merchant2), [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant-phoenician-merchant3).
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/arismerchant.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant-phoenician-merchant2), [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant-phoenician-merchant3).
 
 **Effects:** +1 Management, +15 Tax Collection
 
@@ -77,7 +77,7 @@ Acquisition is tied to the trait: [Casual Adulterer](/Tarnholm/ris-wiki/wiki/tra
 Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -93,7 +93,7 @@ Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits
 
 ### Rescued Phoenician Merchant (phoenician merchant2)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/arismerchant.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant), [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant-phoenician-merchant3).
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/arismerchant.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant), [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant-phoenician-merchant3).
 
 **Effects:** +1 Management, +15 Tax Collection
 
@@ -102,7 +102,7 @@ Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits
 Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -118,7 +118,7 @@ Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits
 
 ### Rescued Phoenician Merchant (phoenician merchant3)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/arismerchant.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant), [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant-phoenician-merchant2).
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/arismerchant.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant), [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant-phoenician-merchant2).
 
 **Effects:** +1 Management, +15 Tax Collection
 
@@ -127,7 +127,7 @@ Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits
 Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -143,7 +143,7 @@ Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits
 
 ### Rhetogenes Caraunios
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Berber Turncoat](/Tarnholm/ris-wiki/wiki/ancillaries-b#berber-turncoat) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Berber Turncoat](/Tarnholm/ris-wiki/wiki/ancillaries-b#berber-turncoat) · never for 13 of the cultures.
 
 **Effects:** +1 Influence, +2 Bodyguard Valour, +2 Training Units
 
@@ -157,7 +157,7 @@ Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -183,7 +183,7 @@ Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -205,7 +205,7 @@ Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits
 Acquisition is tied to the trait: [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral).
 
 <details>
-<summary>How it is gained — at the end of the character's turn, when the admiral is appointed</summary>
+<summary>How it is gained: at the end of the character's turn, when the admiral is appointed</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -218,7 +218,7 @@ Acquisition is tied to the trait: [Junior Admiral](/Tarnholm/ris-wiki/wiki/trait
 
 ### Rider Cup
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/rider_treasure.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Horsemen Royal Gift](/Tarnholm/ris-wiki/wiki/ancillaries-h#horsemen-royal-gift) · never for 8 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/rider_treasure.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Horsemen Royal Gift](/Tarnholm/ris-wiki/wiki/ancillaries-h#horsemen-royal-gift) · never for 8 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -234,7 +234,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -262,7 +262,7 @@ Acquisition is tied to traits: [Untouched By Fear](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -288,7 +288,7 @@ Acquisition is tied to traits: [Untouched By Fear](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — on enslaving a captured city</summary>
+<summary>How it is gained: on enslaving a captured city</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -314,7 +314,7 @@ Acquisition is tied to traits: [Untouched By Fear](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -326,7 +326,7 @@ Acquisition is tied to traits: [Untouched By Fear](/Tarnholm/ris-wiki/wiki/trait
 
 ### Royal Bendis Greave
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/bendis_greave.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never for 8 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/bendis_greave.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never for 8 of the cultures.
 
 **Effects:** +1 Influence, +1 Hit Points
 
@@ -342,7 +342,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -354,7 +354,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 
 ### Royal Coin Minter
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/freedman_servant_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never for 8 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/freedman_servant_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never for 8 of the cultures.
 
 **Effects:** +10 Trading
 
@@ -370,7 +370,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -398,7 +398,7 @@ Acquisition is tied to traits: [Rational Concerns](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -424,7 +424,7 @@ Acquisition is tied to traits: [Rational Concerns](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — after a battle, at the end of the character's turn, ending a turn in a settlement</summary>
+<summary>How it is gained: after a battle, at the end of the character's turn, ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|

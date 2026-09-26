@@ -1,4 +1,4 @@
-# Retinue — V
+# Retinue: V
 
 [← all retinue](/Tarnholm/ris-wiki/wiki/ancillaries) · [all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -7,7 +7,7 @@
 
 ### Valerius Catullus
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/roman_official_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Elder Senator](/Tarnholm/ris-wiki/wiki/ancillaries-e#elder-senator), [Honest Man](/Tarnholm/ris-wiki/wiki/ancillaries-h#honest-man) · never for 19 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/roman_official_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Elder Senator](/Tarnholm/ris-wiki/wiki/ancillaries-e#elder-senator), [Honest Man](/Tarnholm/ris-wiki/wiki/ancillaries-h#honest-man) · never for 19 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -23,7 +23,7 @@ Acquisition is tied to the trait: [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#p
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -52,7 +52,7 @@ Acquisition is tied to traits: [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/t
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -84,7 +84,7 @@ Acquisition is tied to the trait: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#re
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -112,7 +112,7 @@ Acquisition is tied to the trait: [Green](/Tarnholm/ris-wiki/wiki/traits-g#green
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -143,7 +143,7 @@ _Granted by events._
 
 ### Veteran Kybernetes
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/admiral_greek.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Veteran Kybernetes](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-kybernetes-kybernetes2), [Veteran Kybernetes](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-kybernetes-kybernetes3) · never for 7 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/admiral_greek.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Veteran Kybernetes](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-kybernetes-kybernetes2), [Veteran Kybernetes](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-kybernetes-kybernetes3) · never for 7 of the cultures.
 
 **Effects:** +1 Command, +2 Movement Points
 
@@ -157,7 +157,7 @@ _Granted by events._
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -169,7 +169,7 @@ _Granted by events._
 
 ### Veteran Kybernetes (Kybernetes2)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/admiral_greek.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Veteran Kybernetes](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-kybernetes), [Veteran Kybernetes](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-kybernetes-kybernetes3) · never for 7 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/admiral_greek.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Veteran Kybernetes](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-kybernetes), [Veteran Kybernetes](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-kybernetes-kybernetes3) · never for 7 of the cultures.
 
 **Effects:** +1 Command, +2 Movement Points
 
@@ -183,7 +183,7 @@ _Granted by events._
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -195,7 +195,7 @@ _Granted by events._
 
 ### Veteran Kybernetes (Kybernetes3)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/admiral_greek.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Veteran Kybernetes](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-kybernetes), [Veteran Kybernetes](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-kybernetes-kybernetes2) · never for 7 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/admiral_greek.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Veteran Kybernetes](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-kybernetes), [Veteran Kybernetes](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-kybernetes-kybernetes2) · never for 7 of the cultures.
 
 **Effects:** +1 Command, +2 Movement Points
 
@@ -209,7 +209,7 @@ _Granted by events._
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -237,7 +237,7 @@ Acquisition is tied to the trait: [Green](/Tarnholm/ris-wiki/wiki/traits-g#green
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -249,7 +249,7 @@ Acquisition is tied to the trait: [Green](/Tarnholm/ris-wiki/wiki/traits-g#green
 
 ### Veteran of the Phalanx
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/hypaspist.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Veteran of the Phalanx](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-of-the-phalanx-phalanx-hero2).
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/hypaspist.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Veteran of the Phalanx](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-of-the-phalanx-phalanx-hero2).
 
 **Effects:** +1 Troop Morale
 
@@ -258,7 +258,7 @@ Acquisition is tied to the trait: [Green](/Tarnholm/ris-wiki/wiki/traits-g#green
 Acquisition is tied to the trait: [Green](/Tarnholm/ris-wiki/wiki/traits-g#green).
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -270,7 +270,7 @@ Acquisition is tied to the trait: [Green](/Tarnholm/ris-wiki/wiki/traits-g#green
 
 ### Veteran of the Phalanx (phalanx hero2)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/hypaspist.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Veteran of the Phalanx](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-of-the-phalanx).
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/hypaspist.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Veteran of the Phalanx](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-of-the-phalanx).
 
 **Effects:** +1 Troop Morale
 
@@ -279,7 +279,7 @@ Acquisition is tied to the trait: [Green](/Tarnholm/ris-wiki/wiki/traits-g#green
 Acquisition is tied to the trait: [Green](/Tarnholm/ris-wiki/wiki/traits-g#green).
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -300,7 +300,7 @@ Acquisition is tied to the trait: [Green](/Tarnholm/ris-wiki/wiki/traits-g#green
 Acquisition is tied to traits: [Measures by Merit](/Tarnholm/ris-wiki/wiki/traits-m#measures-by-merit), [No Enemies](/Tarnholm/ris-wiki/wiki/traits-n#no-enemies).
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -328,7 +328,7 @@ Acquisition is tied to the trait: [Green](/Tarnholm/ris-wiki/wiki/traits-g#green
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -356,7 +356,7 @@ Acquisition is tied to the trait: [Skilled Cavalry Commander](/Tarnholm/ris-wiki
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -382,7 +382,7 @@ Acquisition is tied to the trait: [Skilled Cavalry Commander](/Tarnholm/ris-wiki
 </details>
 
 <details>
-<summary>How it is gained — when the governed city riots</summary>
+<summary>How it is gained: when the governed city riots</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -397,7 +397,7 @@ Acquisition is tied to the trait: [Skilled Cavalry Commander](/Tarnholm/ris-wiki
 
 ### Virgilius
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/magistrate.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never for 6 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/magistrate.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never for 6 of the cultures.
 
 **Effects:** +1 Fertility, +1 Health
 
@@ -413,7 +413,7 @@ Acquisition is tied to the trait: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/tra
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained: ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -442,7 +442,7 @@ Acquisition is tied to traits: [Untouched By Fear](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained: ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -457,7 +457,7 @@ Acquisition is tied to traits: [Untouched By Fear](/Tarnholm/ris-wiki/wiki/trait
 
 ### Volumnia Cytheris
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/young_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Tertia](/Tarnholm/ris-wiki/wiki/ancillaries-t#tertia), [Praecia](/Tarnholm/ris-wiki/wiki/ancillaries-p#praecia) · never for 7 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/young_woman_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Tertia](/Tarnholm/ris-wiki/wiki/ancillaries-t#tertia), [Praecia](/Tarnholm/ris-wiki/wiki/ancillaries-p#praecia) · never for 7 of the cultures.
 
 **Effects:** -1 Influence, +1 Management
 
@@ -473,7 +473,7 @@ Acquisition is tied to the trait: [Casual Adulterer](/Tarnholm/ris-wiki/wiki/tra
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|

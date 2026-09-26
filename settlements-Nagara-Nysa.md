@@ -42,7 +42,7 @@ The settlement of the region of **[Gouraia](/Tarnholm/ris-wiki/wiki/regions-Gour
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_sparabara.png" alt="" width="41" height="56"> | [**Persian Sparabara**](/Tarnholm/ris-wiki/wiki/units-persian_sparabara) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,634 | 598 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_takabara.png" alt="" width="41" height="56"> | [**Persian Takabara**](/Tarnholm/ris-wiki/wiki/units-persian_takabara) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,534 | 561 |
 
-**10 more units once the building is up** — greyed out, with what each needs.
+**10 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

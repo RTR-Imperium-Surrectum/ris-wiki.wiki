@@ -42,7 +42,7 @@ The settlement of the region of **[Ombites Nomos](/Tarnholm/ris-wiki/wiki/region
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/judaean_spearmen.png" alt="" width="41" height="56"> | [**Judaean Spearmen**](/Tarnholm/ris-wiki/wiki/units-judaean_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,768 | 647 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_archers.png" alt="" width="41" height="56"> | [**Machimoi Archers**](/Tarnholm/ris-wiki/wiki/units-machimoi_archers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,510 | 553 |
 
-**10 more units once the building is up** — greyed out, with what each needs.
+**10 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian)
-- **1** settlement
-- capital **Keirpara**
+- **[1 settlement](#starting-settlements)**
+- capital **[Keirpara](/Tarnholm/ris-wiki/wiki/settlements-Keirpara)**
 - **3,400** people
-- **3** characters
-- **14** faction units
-- **433** regional units
+- **[3 characters](#starting-characters)**
+- **[14 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Bessi begins with **1 settlement** and **3,400** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Keirpara](/Tarnholm/ris-wiki/wiki/settlements-Keirpara), in [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
+**[Keirpara](/Tarnholm/ris-wiki/wiki/settlements-Keirpara), in [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 
@@ -54,6 +54,12 @@ Bessi's homeland is **2** regions. Only there can it install the [Homeland](/Tar
 ![Homeland of Bessi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-3136a66b38b2.webp)
 
 [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike) · [Diotike](/Tarnholm/ris-wiki/wiki/regions-Diotike)
+
+## Starting diplomacy
+
+Bessi begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

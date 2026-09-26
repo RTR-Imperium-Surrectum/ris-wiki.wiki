@@ -38,7 +38,7 @@ The settlement of the region of **[Perrhaibia](/Tarnholm/ris-wiki/wiki/regions-P
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/perrhaibian_cavalry.png" alt="" width="41" height="56"> | [**Perrhaibian Cavalry**](/Tarnholm/ris-wiki/wiki/units-perrhaibian_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,578 | 635 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,343 | 541 |
 
-**9 more units once the building is up** — greyed out, with what each needs.
+**9 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

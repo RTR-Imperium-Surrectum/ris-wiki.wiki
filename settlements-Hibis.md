@@ -39,7 +39,7 @@ The settlement of the region of **[Prote Oasis](/Tarnholm/ris-wiki/wiki/regions-
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_skirmishers.png" alt="" width="41" height="56"> | [**Libyan Skirmishers**](/Tarnholm/ris-wiki/wiki/units-libyan_skirmishers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,012 | 370 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_slingers.png" alt="" width="41" height="56"> | [**Libyan Slingers**](/Tarnholm/ris-wiki/wiki/units-libyan_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 915 | 335 |
 
-**14 more units once the building is up** — greyed out, with what each needs.
+**14 more units once the building is up**, greyed out, with what each needs.
 
 <details>
 <summary>14 units this settlement raises once you build for them</summary>

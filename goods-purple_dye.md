@@ -16,9 +16,9 @@
 ## What it does
 
 
-- **Lets you build** — 4 building levels: [Murex Snail Collectors (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Purple Dye Works (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Purple Dye Factory (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production)
-- **Bonuses where it is present** — trade income +3 to +4 (The Cothon of Carthage); trade income +3 (Textile Factory (Urban)); trade income +3 to +4 (Luxury Clothiers Quarter(Urban))
-- **Bonuses only where it is absent** — trade income +2 to +3 (The Cothon of Carthage); trade income +2 (Textile Factory (Urban)); trade income +2 to +3 (Luxury Clothiers Quarter(Urban))
+- **Lets you build:** 4 building levels: [Murex Snail Collectors (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Purple Dye Works (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Purple Dye Factory (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production)
+- **Bonuses where it is present:** trade income +3 to +4 (The Cothon of Carthage); trade income +3 (Textile Factory (Urban)); trade income +3 to +4 (Luxury Clothiers Quarter(Urban))
+- **Bonuses only where it is absent:** trade income +2 to +3 (The Cothon of Carthage); trade income +2 (Textile Factory (Urban)); trade income +2 to +3 (Luxury Clothiers Quarter(Urban))
 
 ## Where it is found
 

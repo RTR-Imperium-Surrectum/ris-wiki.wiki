@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-4 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Training Grounds → Basic Armoury → Barracks and Armoury → Barracks and Foundry Complex**
 
@@ -42,21 +42,21 @@ Unit recruitment requires more than just these barracks. To recruit units from y
 | Minimum settlement | town |
 | Upgrades to | Basic Armoury |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and no level of [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) is built or being built here — or — the settlement is not on an island — or — the settlement is on an island and this settlement is your capital
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and no level of [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) is built or being built here; or the settlement is not on an island; or the settlement is on an island and this settlement is your capital
 
 **What it does**
 
 - taxable income -7 to -3, depending on how many settlements your empire holds
 
-**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 - Celtic Light Cavalry
 - Celtic Spearmen
 - Celtic Swordsmen
 
-> **Excludes:** building this rules out Local Garrisons. Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Local Garrisons. Choose deliberately: this is not reversible by demolition in every case.
 
 ## Basic Armoury
 
@@ -81,21 +81,21 @@ Unit recruitment requires more than just these barracks. To recruit units from y
 | Minimum settlement | large town |
 | Upgrades to | Barracks and Armoury |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and no level of [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) is built or being built here — or — the settlement is not on an island — or — the settlement is on an island and this settlement is your capital
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and no level of [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) is built or being built here; or the settlement is not on an island; or the settlement is on an island and this settlement is your capital
 
 **What it does**
 
 - taxable income -10 to -6, depending on how many settlements your empire holds
 
-**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 - Celtic Light Cavalry
 - Celtic Spearmen
 - Celtic Swordsmen
 
-> **Excludes:** building this rules out Local Garrisons. Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Local Garrisons. Choose deliberately: this is not reversible by demolition in every case.
 
 ## Barracks and Armoury
 
@@ -120,22 +120,22 @@ Unit recruitment requires more than just these barracks. To recruit units from y
 | Minimum settlement | city |
 | Upgrades to | Barracks and Foundry Complex |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and no level of [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) is built or being built here — or — the settlement is not on an island — or — the settlement is on an island and this settlement is your capital
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and no level of [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) is built or being built here; or the settlement is not on an island; or the settlement is on an island and this settlement is your capital
 
 **What it does**
 
 - taxable income -12 to -8, depending on how many settlements your empire holds
 - recruits gain 1 experience
 
-**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 - Celtic Light Cavalry
 - Celtic Spearmen
 - Celtic Swordsmen
 
-> **Excludes:** building this rules out Local Garrisons. Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Local Garrisons. Choose deliberately: this is not reversible by demolition in every case.
 
 ## Barracks and Foundry Complex
 
@@ -159,9 +159,9 @@ Unit recruitment requires more than just these barracks. To recruit units from y
 | Build time | 10 turns |
 | Minimum settlement | large city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and no level of [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) is built or being built here — or — the settlement is not on an island — or — the settlement is on an island and this settlement is your capital
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and no level of [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) is built or being built here; or the settlement is not on an island; or the settlement is on an island and this settlement is your capital
 
 **What it does**
 
@@ -171,18 +171,18 @@ Unit recruitment requires more than just these barracks. To recruit units from y
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- extra recruitment points +1 — only when [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) or a higher level is not built here
-- extra recruitment points +2 — only when [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) or a higher level is built here
-- 1 additional recruitment point due to having a foundry in this city — only when [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) or a higher level is built here
+- extra recruitment points +1, only when [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) or a higher level is not built here
+- extra recruitment points +2, only when [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) or a higher level is built here
+- 1 additional recruitment point due to having a foundry in this city, only when [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) or a higher level is built here
 
 </details>
 
-**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 - Celtic Light Cavalry (1 experience)
 - Celtic Spearmen (1 experience)
 - Celtic Swordsmen (1 experience)
 
-> **Excludes:** building this rules out Local Garrisons. Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Local Garrisons. Choose deliberately: this is not reversible by demolition in every case.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

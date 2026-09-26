@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Corinth](/Tarnholm/ris-wiki/wiki/settlements-Corinth)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town —
+**Its settlement is [Corinth](/Tarnholm/ris-wiki/wiki/settlements-Corinth)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 80%, [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) 5%, [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) 5%, [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 5%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 5% · **Trade goods:** Pottery ×4, Perfumes & Medicinal Herbs ×3, Fruits ×2, Glass

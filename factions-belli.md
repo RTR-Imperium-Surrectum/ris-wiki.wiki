@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **2** settlements
-- capital **Segeda**
+- **[2 settlements](#starting-settlements)**
+- capital **[Segeda](/Tarnholm/ris-wiki/wiki/settlements-Segeda)**
 - **7,100** people
-- **2** characters
-- **15** faction units
-- **433** regional units
+- **[2 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Belli begins with **2 settlements** and **7,100** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Segeda](/Tarnholm/ris-wiki/wiki/settlements-Segeda), in [Bellia](/Tarnholm/ris-wiki/wiki/regions-Bellia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
+**[Segeda](/Tarnholm/ris-wiki/wiki/settlements-Segeda), in [Bellia](/Tarnholm/ris-wiki/wiki/regions-Bellia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
-**[Contrebia Belaisca](/Tarnholm/ris-wiki/wiki/settlements-Contrebia_Belaisca), in [Bellia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Bellia_Orientalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Contrebia Belaisca](/Tarnholm/ris-wiki/wiki/settlements-Contrebia_Belaisca), in [Bellia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Bellia_Orientalis)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 
@@ -57,6 +57,14 @@ Belli's homeland is **3** regions. Only there can it install the [Homeland](/Tar
 ![Homeland of Belli](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-a1ad83c63da1.webp)
 
 [Bellia](/Tarnholm/ris-wiki/wiki/regions-Bellia) · [Bellia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Bellia_Orientalis) · [Bellia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Bellia_Septentrionalis)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/arevaci.png" alt="" width="24" height="24" style="vertical-align:middle"> Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

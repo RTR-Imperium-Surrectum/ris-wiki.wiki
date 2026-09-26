@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Kichyros](/Tarnholm/ris-wiki/wiki/settlements-Kichyros)**, held at the campaign start by [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town —
+**Its settlement is [Kichyros](/Tarnholm/ris-wiki/wiki/settlements-Kichyros)**, held at the campaign start by [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) 100% · **Trade goods:** Coal ×2, Livestock ×2, Stone ×2

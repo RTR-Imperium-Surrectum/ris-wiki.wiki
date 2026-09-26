@@ -42,7 +42,7 @@ Even though the Macedonians entered Asia as conquerors, they, or at least their 
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 14 against 11.
+> Its **secondary** attack is the stronger one: 14 against 11.
 
 | | Primary | Secondary |
 |---|---|---|

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Ikaros](/Tarnholm/ris-wiki/wiki/settlements-Ikaros)**, held at the campaign start by [Characene](/Tarnholm/ris-wiki/wiki/factions-characene) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)). That page has the town —
+**Its settlement is [Ikaros](/Tarnholm/ris-wiki/wiki/settlements-Ikaros)**, held at the campaign start by [Characene](/Tarnholm/ris-wiki/wiki/factions-characene) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Gemstones ×2

@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
-- **1** settlement
-- capital **Sinope**
+- **[1 settlement](#starting-settlements)**
+- capital **[Sinope](/Tarnholm/ris-wiki/wiki/settlements-Sinope)**
 - **6,800** people
-- **4** characters
-- **15** faction units
-- **433** regional units
+- **[4 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Sinope begins with **1 settlement** and **6,800** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Sinope](/Tarnholm/ris-wiki/wiki/settlements-Sinope), in [Sinopeia](/Tarnholm/ris-wiki/wiki/regions-Sinopeia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Salted Fish Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Olive Press (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
+**[Sinope](/Tarnholm/ris-wiki/wiki/settlements-Sinope), in [Sinopeia](/Tarnholm/ris-wiki/wiki/regions-Sinopeia)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Salted Fish Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Olive Press (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
 </details>
 
@@ -54,6 +54,14 @@ Sinope's homeland is **1** region. Only there can it install the [Homeland](/Tar
 ![Homeland of Sinope](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-57a557cb4e0f.webp)
 
 [Sinopeia](/Tarnholm/ris-wiki/wiki/regions-Sinopeia)
+
+## Starting diplomacy
+
+**Allied with** (7): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/athens.png" alt="" width="24" height="24" style="vertical-align:middle"> Athens](/Tarnholm/ris-wiki/wiki/factions-athens) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/byzantium.png" alt="" width="24" height="24" style="vertical-align:middle"> Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/heraclea_pontica.png" alt="" width="24" height="24" style="vertical-align:middle"> Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/miletus.png" alt="" width="24" height="24" style="vertical-align:middle"> Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/olbia.png" alt="" width="24" height="24" style="vertical-align:middle"> Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/rhodes.png" alt="" width="24" height="24" style="vertical-align:middle"> Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/trapezus.png" alt="" width="24" height="24" style="vertical-align:middle"> Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

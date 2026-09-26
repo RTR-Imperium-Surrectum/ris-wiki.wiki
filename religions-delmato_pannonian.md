@@ -7,7 +7,7 @@ Part of the Illyrian group. Held in **18** of 1,305 regions · its people live i
 
 ## Where it is on the map
 
-**18** of the 1,305 regions hold this belief — **1.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**18** of the 1,305 regions hold this belief, **1.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Illyrian group. Held in **18** of 1,305 regions · its people live i
 | Minority | 7 | 39% |
 
 <details>
-<summary>Majority — 11 regions</summary>
+<summary>Majority: 11 regions</summary>
 
 [Amantinia](/Tarnholm/ris-wiki/wiki/regions-Amantinia) · [Andizetia-Azalia](/Tarnholm/ris-wiki/wiki/regions-Andizetia-Azalia) · [Autariataia](/Tarnholm/ris-wiki/wiki/regions-Autariataia) · [Breucia](/Tarnholm/ris-wiki/wiki/regions-Breucia) · [Daesitiatia](/Tarnholm/ris-wiki/wiki/regions-Daesitiatia) · [Delmatia](/Tarnholm/ris-wiki/wiki/regions-Delmatia) · [Ditionia](/Tarnholm/ris-wiki/wiki/regions-Ditionia) · [Hesperos Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Skordiskia) · [Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapodia) · [Maezaeia](/Tarnholm/ris-wiki/wiki/regions-Maezaeia) · [Savia](/Tarnholm/ris-wiki/wiki/regions-Savia)
 
 </details>
 
 <details>
-<summary>Minority — 7 regions</summary>
+<summary>Minority: 7 regions</summary>
 
 [Epetia-Salonitis](/Tarnholm/ris-wiki/wiki/regions-Epetia-Salonitis) · [Issa](/Tarnholm/ris-wiki/wiki/regions-Issa) · [Liburnonesoi](/Tarnholm/ris-wiki/wiki/regions-Liburnonesoi) · [Mania](/Tarnholm/ris-wiki/wiki/regions-Mania) · [Melaina Korkyra](/Tarnholm/ris-wiki/wiki/regions-Melaina_Korkyra) · [Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Skordiskia) · [Tauriscia](/Tarnholm/ris-wiki/wiki/regions-Tauriscia)
 
@@ -84,7 +84,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

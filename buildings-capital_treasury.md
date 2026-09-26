@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-4 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Small Treasury → Treasury → Great Treasury → Imperial Treasury**
 
@@ -36,7 +36,7 @@ Every city requires a secure place to store its wealth, and this small treasury 
 | Minimum settlement | town |
 | Upgrades to | Treasury |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
 - This settlement is your capital
@@ -47,10 +47,10 @@ Every city requires a secure place to store its wealth, and this small treasury 
 <details>
 <summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +1 trade income — only when this settlement is your capital
-- +5 taxable income — only when this settlement is your capital
-- +1 public order (law) — only when this settlement is your capital
-- Treasury bonuses only apply in your own current capital, if you moved your capital destroy it in the old capital. If you've captured another factions capital this is yours to plunder! — only when this settlement is not your capital
+- +1 trade income, only when this settlement is your capital
+- +5 taxable income, only when this settlement is your capital
+- +1 public order (law), only when this settlement is your capital
+- Treasury bonuses only apply in your own current capital, if you moved your capital destroy it in the old capital. If you've captured another factions capital this is yours to plunder!, only when this settlement is not your capital
 
 </details>
 
@@ -73,7 +73,7 @@ In Roman mythology, Saturn ruled during the Golden Age, and he continued to be a
 | Minimum settlement | large town |
 | Upgrades to | Great Treasury |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
 - This settlement is your capital
@@ -84,10 +84,10 @@ In Roman mythology, Saturn ruled during the Golden Age, and he continued to be a
 <details>
 <summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +2 trade income — only when this settlement is your capital
-- +10 taxable income — only when this settlement is your capital
-- +1 public order (law) — only when this settlement is your capital
-- Treasury bonuses only apply in your own current capital, if you moved your capital destroy it in the old capital. If you've captured another factions capital this is yours to plunder! — only when this settlement is not your capital
+- +2 trade income, only when this settlement is your capital
+- +10 taxable income, only when this settlement is your capital
+- +1 public order (law), only when this settlement is your capital
+- Treasury bonuses only apply in your own current capital, if you moved your capital destroy it in the old capital. If you've captured another factions capital this is yours to plunder!, only when this settlement is not your capital
 
 </details>
 
@@ -110,7 +110,7 @@ In Roman mythology, Saturn ruled during the Golden Age, and he continued to be a
 | Minimum settlement | city |
 | Upgrades to | Imperial Treasury |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
 - This settlement is your capital
@@ -121,10 +121,10 @@ In Roman mythology, Saturn ruled during the Golden Age, and he continued to be a
 <details>
 <summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +2 trade income — only when this settlement is your capital
-- +15 taxable income — only when this settlement is your capital
-- +2 public order (law) — only when this settlement is your capital
-- Treasury bonuses only apply in your own current capital, if you moved your capital destroy it in the old capital. If you've captured another factions capital this is yours to plunder! — only when this settlement is not your capital
+- +2 trade income, only when this settlement is your capital
+- +15 taxable income, only when this settlement is your capital
+- +2 public order (law), only when this settlement is your capital
+- Treasury bonuses only apply in your own current capital, if you moved your capital destroy it in the old capital. If you've captured another factions capital this is yours to plunder!, only when this settlement is not your capital
 
 </details>
 
@@ -144,7 +144,7 @@ The Republic is no more; an Empire rises in its place. With provinces stretched 
 | Build time | 14 turns |
 | Minimum settlement | large city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
 - This settlement is your capital
@@ -155,10 +155,10 @@ The Republic is no more; an Empire rises in its place. With provinces stretched 
 <details>
 <summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +3 trade income — only when this settlement is your capital
-- +20 taxable income — only when this settlement is your capital
-- +2 public order (law) — only when this settlement is your capital
-- Treasury bonuses only apply in your own current capital, if you moved your capital destroy it in the old capital. If you've captured another factions capital this is yours to plunder! — only when this settlement is not your capital
+- +3 trade income, only when this settlement is your capital
+- +20 taxable income, only when this settlement is your capital
+- +2 public order (law), only when this settlement is your capital
+- Treasury bonuses only apply in your own current capital, if you moved your capital destroy it in the old capital. If you've captured another factions capital this is yours to plunder!, only when this settlement is not your capital
 
 </details>
 

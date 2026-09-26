@@ -19,12 +19,12 @@
 - difficulty **Medium**
 - **[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian)
-- **2** settlements
-- capital **Seraka**
+- **[2 settlements](#starting-settlements)**
+- capital **[Seraka](/Tarnholm/ris-wiki/wiki/settlements-Seraka)**
 - **5,700** people
-- **3** characters
-- **12** faction units
-- **438** regional units
+- **[3 characters](#starting-characters)**
+- **[12 faction units](#faction-units)**
+- **[438 regional units](#regional-units)**
 
 </div>
 
@@ -56,9 +56,9 @@ Siraces begins with **2 settlements** and **5,700** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Seraka](/Tarnholm/ris-wiki/wiki/settlements-Seraka), in [Sirakene](/Tarnholm/ris-wiki/wiki/regions-Sirakene)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Seraka](/Tarnholm/ris-wiki/wiki/settlements-Seraka), in [Sirakene](/Tarnholm/ris-wiki/wiki/regions-Sirakene)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Ouspe](/Tarnholm/ris-wiki/wiki/settlements-Ouspe), in [Pandaia](/Tarnholm/ris-wiki/wiki/regions-Pandaia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Ouspe](/Tarnholm/ris-wiki/wiki/settlements-Ouspe), in [Pandaia](/Tarnholm/ris-wiki/wiki/regions-Pandaia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -69,6 +69,12 @@ Siraces's homeland is **2** regions. Only there can it install the [Homeland](/T
 ![Homeland of Siraces](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-cce1cc82ad0b.webp)
 
 [Pandaia](/Tarnholm/ris-wiki/wiki/regions-Pandaia) · [Sirakene](/Tarnholm/ris-wiki/wiki/regions-Sirakene)
+
+## Starting diplomacy
+
+Siraces begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

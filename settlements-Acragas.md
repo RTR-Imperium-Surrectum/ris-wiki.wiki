@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas)**, held at the campaign start by [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
+The settlement of the region of **[Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas)**, held at the campaign start by [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 5,200 · **Buildings:** 15
 
@@ -49,7 +49,7 @@ The settlement of the region of **[Akragas](/Tarnholm/ris-wiki/wiki/regions-Akra
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sicel_thureophoroi.png" alt="" width="41" height="56"> | [**Sicel Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-sicel_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,635 | 598 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="" width="41" height="56"> | [**Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,107 | 848 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

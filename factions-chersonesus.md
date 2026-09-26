@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
-- **2** settlements
-- capital **Chersonesos**
+- **[2 settlements](#starting-settlements)**
+- capital **[Chersonesos](/Tarnholm/ris-wiki/wiki/settlements-Chersonesos)**
 - **5,200** people
-- **4** characters
-- **13** faction units
-- **434** regional units
+- **[4 characters](#starting-characters)**
+- **[13 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Chersonesus begins with **2 settlements** and **5,200** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Chersonesos](/Tarnholm/ris-wiki/wiki/settlements-Chersonesos), in [Mikra Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Mikra_Chersonesos)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
+**[Chersonesos](/Tarnholm/ris-wiki/wiki/settlements-Chersonesos), in [Mikra Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Mikra_Chersonesos)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
-**[Kerkinitis](/Tarnholm/ris-wiki/wiki/settlements-Kerkinitis), in [Hesperos Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chersonesos)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
+**[Kerkinitis](/Tarnholm/ris-wiki/wiki/settlements-Kerkinitis), in [Hesperos Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chersonesos)**: [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 
@@ -57,6 +57,14 @@ Chersonesus's homeland is **1** region. Only there can it install the [Homeland]
 ![Homeland of Chersonesus](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-a3828f7f79d0.webp)
 
 [Mikra Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Mikra_Chersonesos)
+
+## Starting diplomacy
+
+**Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/heraclea_pontica.png" alt="" width="24" height="24" style="vertical-align:middle"> Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/olbia.png" alt="" width="24" height="24" style="vertical-align:middle"> Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

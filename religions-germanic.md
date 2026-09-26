@@ -7,7 +7,7 @@ Part of the Germanic group. Held in **83** of 1,305 regions · its people live i
 
 ## Where it is on the map
 
-**83** of the 1,305 regions hold this belief — **6.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**83** of the 1,305 regions hold this belief, **6.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Germanic group. Held in **83** of 1,305 regions · its people live i
 | Minority | 27 | 33% |
 
 <details>
-<summary>Majority — 56 regions</summary>
+<summary>Majority: 56 regions</summary>
 
 [Ampsivaria](/Tarnholm/ris-wiki/wiki/regions-Ampsivaria) · [Anglia](/Tarnholm/ris-wiki/wiki/regions-Anglia) · [Angrivaria](/Tarnholm/ris-wiki/wiki/regions-Angrivaria) · [Atmonia Vetus](/Tarnholm/ris-wiki/wiki/regions-Atmonia_Vetus) · [Avionia](/Tarnholm/ris-wiki/wiki/regions-Avionia) · [Bastarnia Vetus](/Tarnholm/ris-wiki/wiki/regions-Bastarnia_Vetus) · [Bructeria Maior](/Tarnholm/ris-wiki/wiki/regions-Bructeria_Maior) · [Bructeria Minor](/Tarnholm/ris-wiki/wiki/regions-Bructeria_Minor) · [Burgundia](/Tarnholm/ris-wiki/wiki/regions-Burgundia) · [Buria](/Tarnholm/ris-wiki/wiki/regions-Buria) · [Canninefatia Vetus](/Tarnholm/ris-wiki/wiki/regions-Canninefatia_Vetus) · [Caulcia-Campsiania](/Tarnholm/ris-wiki/wiki/regions-Caulcia-Campsiania) · [Chaedinia](/Tarnholm/ris-wiki/wiki/regions-Chaedinia) · [Chamavia](/Tarnholm/ris-wiki/wiki/regions-Chamavia) · [Chasuaria-Dulgubnia](/Tarnholm/ris-wiki/wiki/regions-Chasuaria-Dulgubnia) · [Chattia](/Tarnholm/ris-wiki/wiki/regions-Chattia) · [Chattuaria](/Tarnholm/ris-wiki/wiki/regions-Chattuaria) · [Chaucia Maior](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Maior) · [Chaucia Minor](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Minor) · [Cheruscia](/Tarnholm/ris-wiki/wiki/regions-Cheruscia) · [Cimbria](/Tarnholm/ris-wiki/wiki/regions-Cimbria) · [Daucionia](/Tarnholm/ris-wiki/wiki/regions-Daucionia) · [Didunia](/Tarnholm/ris-wiki/wiki/regions-Didunia) · [Eudosia](/Tarnholm/ris-wiki/wiki/regions-Eudosia) · [Favonaea-Firaesia](/Tarnholm/ris-wiki/wiki/regions-Favonaea-Firaesia) · [Fosia](/Tarnholm/ris-wiki/wiki/regions-Fosia) · [Frisia](/Tarnholm/ris-wiki/wiki/regions-Frisia) · [Gutia](/Tarnholm/ris-wiki/wiki/regions-Gutia) · [Gutia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Gutia_Orientalis) · [Haria](/Tarnholm/ris-wiki/wiki/regions-Haria) · [Harudia](/Tarnholm/ris-wiki/wiki/regions-Harudia) · [Helisia](/Tarnholm/ris-wiki/wiki/regions-Helisia) · [Helveconia](/Tarnholm/ris-wiki/wiki/regions-Helveconia) · [Hermunduria](/Tarnholm/ris-wiki/wiki/regions-Hermunduria) · [Hillevionia](/Tarnholm/ris-wiki/wiki/regions-Hillevionia) · [Hirria](/Tarnholm/ris-wiki/wiki/regions-Hirria) · [Insula Gutarum](/Tarnholm/ris-wiki/wiki/regions-Insula_Gutarum) · [Langobardia](/Tarnholm/ris-wiki/wiki/regions-Langobardia) · [Manimia](/Tarnholm/ris-wiki/wiki/regions-Manimia) · [Marcomannia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marcomannia_Vetus) · [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus) · [Mugilonia-Sibinia](/Tarnholm/ris-wiki/wiki/regions-Mugilonia-Sibinia) · [Naharvalia](/Tarnholm/ris-wiki/wiki/regions-Naharvalia) · [Nuithonia](/Tarnholm/ris-wiki/wiki/regions-Nuithonia) · [Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions-Quadia_Vetus) · [Reudignia](/Tarnholm/ris-wiki/wiki/regions-Reudignia) · [Rugia](/Tarnholm/ris-wiki/wiki/regions-Rugia) · [Sciria](/Tarnholm/ris-wiki/wiki/regions-Sciria) · [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia) · [Sidonia Vetus](/Tarnholm/ris-wiki/wiki/regions-Sidonia_Vetus) · [Suardonia](/Tarnholm/ris-wiki/wiki/regions-Suardonia) · [Suionia-Sitonia](/Tarnholm/ris-wiki/wiki/regions-Suionia-Sitonia) · [Teutonia](/Tarnholm/ris-wiki/wiki/regions-Teutonia) · [Varinia](/Tarnholm/ris-wiki/wiki/regions-Varinia) · [Variscia](/Tarnholm/ris-wiki/wiki/regions-Variscia) · [Zumia](/Tarnholm/ris-wiki/wiki/regions-Zumia)
 
 </details>
 
 <details>
-<summary>Minority — 27 regions</summary>
+<summary>Minority: 27 regions</summary>
 
 [Betasia](/Tarnholm/ris-wiki/wiki/regions-Betasia) · [Boihaemum](/Tarnholm/ris-wiki/wiki/regions-Boihaemum) · [Caeracatia-Triboccia](/Tarnholm/ris-wiki/wiki/regions-Caeracatia-Triboccia) · [Caerosia-Paemania](/Tarnholm/ris-wiki/wiki/regions-Caerosia-Paemania) · [Ceutronia-Levacia](/Tarnholm/ris-wiki/wiki/regions-Ceutronia-Levacia) · [Condrusia-Segnia](/Tarnholm/ris-wiki/wiki/regions-Condrusia-Segnia) · [Cotinia](/Tarnholm/ris-wiki/wiki/regions-Cotinia) · [Cugernia Vetus](/Tarnholm/ris-wiki/wiki/regions-Cugernia_Vetus) · [Eburonia](/Tarnholm/ris-wiki/wiki/regions-Eburonia) · [Eburonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eburonia_Orientalis) · [Geidumnia](/Tarnholm/ris-wiki/wiki/regions-Geidumnia) · [Marsia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marsia_Vetus) · [Mattiaca](/Tarnholm/ris-wiki/wiki/regions-Mattiaca) · [Nemetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Nemetia_Vetus) · [Nervia](/Tarnholm/ris-wiki/wiki/regions-Nervia) · [Pleumoxia-Grudia](/Tarnholm/ris-wiki/wiki/regions-Pleumoxia-Grudia) · [Sturia-Marsacia](/Tarnholm/ris-wiki/wiki/regions-Sturia-Marsacia) · [Sugambria](/Tarnholm/ris-wiki/wiki/regions-Sugambria) · [Sunicia-Texandria](/Tarnholm/ris-wiki/wiki/regions-Sunicia-Texandria) · [Tencteria Vetus](/Tarnholm/ris-wiki/wiki/regions-Tencteria_Vetus) · [Teuriohaemum](/Tarnholm/ris-wiki/wiki/regions-Teuriohaemum) · [Treveria](/Tarnholm/ris-wiki/wiki/regions-Treveria) · [Treveria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Treveria_Orientalis) · [Tubantia](/Tarnholm/ris-wiki/wiki/regions-Tubantia) · [Ubia Vetus](/Tarnholm/ris-wiki/wiki/regions-Ubia_Vetus) · [Usipetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Usipetia_Vetus) · [Vangionia Vetus](/Tarnholm/ris-wiki/wiki/regions-Vangionia_Vetus)
 
@@ -124,7 +124,7 @@ Part of the Germanic group. Held in **83** of 1,305 regions · its people live i
 
 </details>
 
-In **1** region its people live but do not hold the belief — [Volcaea](/Tarnholm/ris-wiki/wiki/regions-Volcaea).
+In **1** region its people live but do not hold the belief: [Volcaea](/Tarnholm/ris-wiki/wiki/regions-Volcaea).
 
 ## Who follows it
 
@@ -168,7 +168,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

@@ -40,7 +40,7 @@ For equipment, Du Plessis (Seleucid Army (2022), p. 84) suggests for the Seleuci
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 14 against 13.
+> Its **secondary** attack is the stronger one: 14 against 13.
 
 | | Primary | Secondary |
 |---|---|---|

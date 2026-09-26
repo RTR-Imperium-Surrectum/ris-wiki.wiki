@@ -14,7 +14,7 @@ Whether a region lies on a navigable river. Only such a region can build a river
 
 On **422** regions.
 
-- **Lets you build** — 2 building levels: [River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port), [Inland Trade centre](/Tarnholm/ris-wiki/wiki/buildings-river_port)
+- **Lets you build:** 2 building levels: [River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port), [Inland Trade centre](/Tarnholm/ris-wiki/wiki/buildings-river_port)
 
 <details>
 <summary>Regions on a navigable river (422)</summary>

@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab)
-- **3** settlements
-- capital **Gerrha**
+- **[3 settlements](#starting-settlements)**
+- capital **[Gerrha](/Tarnholm/ris-wiki/wiki/settlements-Gerrha)**
 - **5,200** people
-- **2** characters
-- **20** faction units
-- **432** regional units
+- **[2 characters](#starting-characters)**
+- **[20 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -45,11 +45,11 @@ Gerrha begins with **3 settlements** and **5,200** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Gerrha](/Tarnholm/ris-wiki/wiki/settlements-Gerrha), in [Gerrhaia](/Tarnholm/ris-wiki/wiki/regions-Gerrhaia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Incense Resin Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
+**[Gerrha](/Tarnholm/ris-wiki/wiki/settlements-Gerrha), in [Gerrhaia](/Tarnholm/ris-wiki/wiki/regions-Gerrhaia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Incense Resin Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
 
-**[Labai](/Tarnholm/ris-wiki/wiki/settlements-Labai), in [Chattenia](/Tarnholm/ris-wiki/wiki/regions-Chattenia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
+**[Labai](/Tarnholm/ris-wiki/wiki/settlements-Labai), in [Chattenia](/Tarnholm/ris-wiki/wiki/regions-Chattenia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
 
-**[Sabai-Chattenia](/Tarnholm/ris-wiki/wiki/settlements-Sabai-Chattenia), in [Hesperos Chattenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chattenia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
+**[Sabai-Chattenia](/Tarnholm/ris-wiki/wiki/settlements-Sabai-Chattenia), in [Hesperos Chattenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chattenia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
 
 </details>
 
@@ -60,6 +60,12 @@ Gerrha's homeland is **3** regions. Only there can it install the [Homeland](/Ta
 ![Homeland of Gerrha](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-be6a77a39260.webp)
 
 [Chattenia](/Tarnholm/ris-wiki/wiki/regions-Chattenia) · [Gerrhaia](/Tarnholm/ris-wiki/wiki/regions-Gerrhaia) · [Hesperos Chattenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chattenia)
+
+## Starting diplomacy
+
+Gerrha begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

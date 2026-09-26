@@ -1,4 +1,4 @@
-# Retinue — J
+# Retinue: J
 
 [← all retinue](/Tarnholm/ris-wiki/wiki/ancillaries) · [all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -7,7 +7,7 @@
 
 ### Jason of Cyrene
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/easterner_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Historian](/Tarnholm/ris-wiki/wiki/ancillaries-h#historian), [Biographer](/Tarnholm/ris-wiki/wiki/ancillaries-b#biographer) · never for 9 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/easterner_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Historian](/Tarnholm/ris-wiki/wiki/ancillaries-h#historian), [Biographer](/Tarnholm/ris-wiki/wiki/ancillaries-b#biographer) · never for 9 of the cultures.
 
 **Effects:** +1 Command, -1 Influence
 
@@ -42,7 +42,7 @@ Acquisition is tied to the trait: [Careful With Money](/Tarnholm/ris-wiki/wiki/t
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -70,7 +70,7 @@ Acquisition is tied to the trait: [Impartial Judge](/Tarnholm/ris-wiki/wiki/trai
 </details>
 
 <details>
-<summary>How it is gained — when the governed city riots</summary>
+<summary>How it is gained: when the governed city riots</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|

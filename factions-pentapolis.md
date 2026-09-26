@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
-- **5** settlements
-- capital **Kallatis**
+- **[5 settlements](#starting-settlements)**
+- capital **[Kallatis](/Tarnholm/ris-wiki/wiki/settlements-Kallatis)**
 - **17,300** people
-- **8** characters
-- **16** faction units
-- **433** regional units
+- **[8 characters](#starting-characters)**
+- **[16 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -47,15 +47,15 @@ Pontic Pentapolis begins with **5 settlements** and **17,300** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Kallatis](/Tarnholm/ris-wiki/wiki/settlements-Kallatis), in [Kallatia](/Tarnholm/ris-wiki/wiki/regions-Kallatia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Pottery Kiln (Urban)](/Tarnholm/ris-wiki/wiki/buildings-pottery_production)
+**[Kallatis](/Tarnholm/ris-wiki/wiki/settlements-Kallatis), in [Kallatia](/Tarnholm/ris-wiki/wiki/regions-Kallatia)**: [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Pottery Kiln (Urban)](/Tarnholm/ris-wiki/wiki/buildings-pottery_production)
 
-**[Apollonia-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Apollonia-Pontos), in [Antheia](/Tarnholm/ris-wiki/wiki/regions-Antheia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Apollonia-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Apollonia-Pontos), in [Antheia](/Tarnholm/ris-wiki/wiki/regions-Antheia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Mesembria](/Tarnholm/ris-wiki/wiki/settlements-Mesembria), in [Mesambria](/Tarnholm/ris-wiki/wiki/regions-Mesambria)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
+**[Mesembria](/Tarnholm/ris-wiki/wiki/settlements-Mesembria), in [Mesambria](/Tarnholm/ris-wiki/wiki/regions-Mesambria)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
-**[Odessos](/Tarnholm/ris-wiki/wiki/settlements-Odessos), in [Odessia](/Tarnholm/ris-wiki/wiki/regions-Odessia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Odessos](/Tarnholm/ris-wiki/wiki/settlements-Odessos), in [Odessia](/Tarnholm/ris-wiki/wiki/regions-Odessia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Tomis](/Tarnholm/ris-wiki/wiki/settlements-Tomis), in [Tomea](/Tarnholm/ris-wiki/wiki/regions-Tomea)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Tomis](/Tarnholm/ris-wiki/wiki/settlements-Tomis), in [Tomea](/Tarnholm/ris-wiki/wiki/regions-Tomea)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 
@@ -66,6 +66,14 @@ Pontic Pentapolis's homeland is **5** regions. Only there can it install the [Ho
 ![Homeland of Pontic Pentapolis](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-a7fdbdc85ea2.webp)
 
 [Antheia](/Tarnholm/ris-wiki/wiki/regions-Antheia) · [Kallatia](/Tarnholm/ris-wiki/wiki/regions-Kallatia) · [Mesambria](/Tarnholm/ris-wiki/wiki/regions-Mesambria) · [Odessia](/Tarnholm/ris-wiki/wiki/regions-Odessia) · [Tomea](/Tarnholm/ris-wiki/wiki/regions-Tomea)
+
+## Starting diplomacy
+
+**Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/histria.png" alt="" width="24" height="24" style="vertical-align:middle"> Histria](/Tarnholm/ris-wiki/wiki/factions-histria) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/olbia.png" alt="" width="24" height="24" style="vertical-align:middle"> Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

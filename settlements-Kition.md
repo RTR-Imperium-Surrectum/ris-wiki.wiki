@@ -43,7 +43,7 @@ The settlement of the region of **[Kitiy](/Tarnholm/ris-wiki/wiki/regions-Kitiy)
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_slingers.png" alt="" width="41" height="56"> | [**Asian Slingers**](/Tarnholm/ris-wiki/wiki/units-asian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 916 | 335 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cypriot_tarentine_cavalry.png" alt="" width="41" height="56"> | [**Cypriote Tarentine Cavalry**](/Tarnholm/ris-wiki/wiki/units-cypriot_tarentine_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,739 | 700 |
 
-**14 more units once the building is up** — greyed out, with what each needs.
+**14 more units once the building is up**, greyed out, with what each needs.
 
 <details>
 <summary>14 units this settlement raises once you build for them</summary>

@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Lumber Camp (Rural) → Sawmill (Rural) → Timber Exports (Rural)**
 
@@ -43,7 +43,7 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 | Minimum settlement | town |
 | Upgrades to | Sawmill (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber)
 - Only one rural industry building per settlement: no other may already be built or being built here
@@ -58,8 +58,8 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- construction cost bonus religious +5 — only when you play a [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) faction
-- construction cost bonus defensive +10 — only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is not built here
+- construction cost bonus religious +5, only when you play a [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) faction
+- construction cost bonus defensive +10, only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is not built here
 
 </details>
 
@@ -88,7 +88,7 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 | Minimum settlement | large town |
 | Upgrades to | Timber Exports (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -103,8 +103,8 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- construction cost bonus religious +10 — only when you play a [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) faction
-- construction cost bonus defensive +20 — only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is not built here
+- construction cost bonus religious +10, only when you play a [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) faction
+- construction cost bonus defensive +20, only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is not built here
 
 </details>
 
@@ -130,7 +130,7 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 | Build time | 5 turns |
 | Minimum settlement | city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber)
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
@@ -149,8 +149,8 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- construction cost bonus religious +10 — only when you play a [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) faction
-- construction cost bonus defensive +20 — only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is not built here
+- construction cost bonus religious +10, only when you play a [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) faction
+- construction cost bonus defensive +20, only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is not built here
 
 </details>
 

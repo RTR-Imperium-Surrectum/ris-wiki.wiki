@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian)
-- **2** settlements
-- capital **Sakon Taphai**
+- **[2 settlements](#starting-settlements)**
+- capital **[Sakon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakon_Taphai)**
 - **5,500** people
-- **4** characters
-- **10** faction units
-- **438** regional units
+- **[4 characters](#starting-characters)**
+- **[10 faction units](#faction-units)**
+- **[438 regional units](#regional-units)**
 
 </div>
 
@@ -60,9 +60,9 @@ Saka begins with **2 settlements** and **5,500** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Sakon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakon_Taphai), in [Sakaia](/Tarnholm/ris-wiki/wiki/regions-Sakaia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hemp Farm (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation)
+**[Sakon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakon_Taphai), in [Sakaia](/Tarnholm/ris-wiki/wiki/regions-Sakaia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hemp Farm (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation)
 
-**[Sakaraulon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakaraulon_Taphai), in [Sakaraulia](/Tarnholm/ris-wiki/wiki/regions-Sakaraulia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Sakaraulon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakaraulon_Taphai), in [Sakaraulia](/Tarnholm/ris-wiki/wiki/regions-Sakaraulia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 
@@ -73,6 +73,12 @@ Saka's homeland is **2** regions. Only there can it install the [Homeland](/Tarn
 ![Homeland of Saka](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-f068b1dcc092.webp)
 
 [Sakaia](/Tarnholm/ris-wiki/wiki/regions-Sakaia) · [Sakaraulia](/Tarnholm/ris-wiki/wiki/regions-Sakaraulia)
+
+## Starting diplomacy
+
+Saka begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

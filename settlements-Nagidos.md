@@ -41,7 +41,7 @@ The settlement of the region of **[Notia Tracheiotis](/Tarnholm/ris-wiki/wiki/re
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cilician_spearmen.png" alt="" width="41" height="56"> | [**Cilician Spearmen**](/Tarnholm/ris-wiki/wiki/units-cilician_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,607 | 588 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kietaian_hillmen.png" alt="" width="41" height="56"> | [**Kietaian Hillmen**](/Tarnholm/ris-wiki/wiki/units-kietaian_hillmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,288 | 471 |
 
-**14 more units once the building is up** — greyed out, with what each needs.
+**14 more units once the building is up**, greyed out, with what each needs.
 
 <details>
 <summary>14 units this settlement raises once you build for them</summary>

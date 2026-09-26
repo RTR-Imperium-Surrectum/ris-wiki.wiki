@@ -15,8 +15,8 @@
 ## What it does
 
 
-- **Lets you build** — 3 building levels: [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation), [Palm Wine Maker (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation), [Date & Palm Wine Market (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
-- **Bonuses where it is present** — trade income +1 (Farms); trade income +1 (Farms+1); trade income +1 (Farms+2); trade income +1 (Farms+3); trade income +1 (Farms+4); trade income +1 (Irrigation Ditches (Crops)); trade income +1 (Basin Irrigation (Crops)); trade income +1 (Canal Network (Crops)); trade income +1 (Irrigation Aqueducts (Crops)); trade income +2 (Irrigated Great Estates (Crops)); trade income +1 (Qanat Well (Crops)); trade income +1 (Qanat Network (Crops)); trade income +2 (Subterranean Aquaducts (Crops))
+- **Lets you build:** 3 building levels: [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation), [Palm Wine Maker (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation), [Date & Palm Wine Market (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
+- **Bonuses where it is present:** trade income +1 (Farms); trade income +1 (Farms+1); trade income +1 (Farms+2); trade income +1 (Farms+3); trade income +1 (Farms+4); trade income +1 (Irrigation Ditches (Crops)); trade income +1 (Basin Irrigation (Crops)); trade income +1 (Canal Network (Crops)); trade income +1 (Irrigation Aqueducts (Crops)); trade income +2 (Irrigated Great Estates (Crops)); trade income +1 (Qanat Well (Crops)); trade income +1 (Qanat Network (Crops)); trade income +2 (Subterranean Aquaducts (Crops))
 
 ## Where it is found
 

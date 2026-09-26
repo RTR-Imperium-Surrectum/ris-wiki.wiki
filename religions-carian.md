@@ -7,7 +7,7 @@ Part of the Anatolian group. Held in **7** of 1,305 regions · its people live i
 
 ## Where it is on the map
 
-**7** of the 1,305 regions hold this belief — **0.5%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**7** of the 1,305 regions hold this belief, **0.5%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Anatolian group. Held in **7** of 1,305 regions · its people live i
 | Minority | 2 | 29% |
 
 <details>
-<summary>Majority — 5 regions</summary>
+<summary>Majority: 5 regions</summary>
 
 [Idrias](/Tarnholm/ris-wiki/wiki/regions-Idrias) · [Kalbia](/Tarnholm/ris-wiki/wiki/regions-Kalbia) · [Karia](/Tarnholm/ris-wiki/wiki/regions-Karia) · [Lelegia](/Tarnholm/ris-wiki/wiki/regions-Lelegia) · [Marsyas](/Tarnholm/ris-wiki/wiki/regions-Marsyas)
 
 </details>
 
 <details>
-<summary>Minority — 2 regions</summary>
+<summary>Minority: 2 regions</summary>
 
 [Halikarnassia](/Tarnholm/ris-wiki/wiki/regions-Halikarnassia) · [Maiandros](/Tarnholm/ris-wiki/wiki/regions-Maiandros)
 
@@ -46,7 +46,7 @@ Part of the Anatolian group. Held in **7** of 1,305 regions · its people live i
 | [Memphites-Letopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Memphites-Letopolites_Nomoi) | 5% |
 | [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus) | 5% |
 
-In **4** regions its people live but do not hold the belief — [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Latmikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Latmikos_Kolpos), [Memphites-Letopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Memphites-Letopolites_Nomoi).
+In **4** regions its people live but do not hold the belief: [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Latmikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Latmikos_Kolpos), [Memphites-Letopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Memphites-Letopolites_Nomoi).
 
 ## Who follows it
 
@@ -70,7 +70,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

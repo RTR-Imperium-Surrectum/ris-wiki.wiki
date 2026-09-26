@@ -10,7 +10,7 @@
 
 | | |
 |---|---|
-| Kind | **Mined** — a mine can be built at the settlement that holds it. |
+| Kind | **Mined:** a mine can be built at the settlement that holds it. |
 | Tier | **3** |
 | Trade value | **1** |
 | Groups | [base minerals](/Tarnholm/ris-wiki/wiki/trade-goods#groups), [all minerals](/Tarnholm/ris-wiki/wiki/trade-goods#groups) |
@@ -19,9 +19,9 @@
 ## What it does
 
 
-- **Lets you build** — 6 building levels: [Toolmakers' Workshop (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Metalwork Artisans (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Metalworking District (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Deep Mining Complex (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry)
-- **Bonuses where it is present** — taxable income +10 (Toolmakers' Workshop (Industry)); taxable income +16 (Metalwork Artisans (Industry)); taxable income +24 (Metalworking District (Industry)); population health +5 (Public Baths (Sanitation)); population health +7 (Aqueduct (Sanitation)); population health +8 (Great Bathhouse (Sanitation))
-- **Bonuses only where it is absent** — taxable income +8 (Toolmakers' Workshop (Industry)); taxable income +12 (Metalwork Artisans (Industry)); taxable income +18 (Metalworking District (Industry)); population health +4 (Public Baths (Sanitation)); population health +6 (Aqueduct (Sanitation)); population health +7 (Great Bathhouse (Sanitation))
+- **Lets you build:** 6 building levels: [Toolmakers' Workshop (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Metalwork Artisans (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Metalworking District (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Deep Mining Complex (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry)
+- **Bonuses where it is present:** taxable income +10 (Toolmakers' Workshop (Industry)); taxable income +16 (Metalwork Artisans (Industry)); taxable income +24 (Metalworking District (Industry)); population health +5 (Public Baths (Sanitation)); population health +7 (Aqueduct (Sanitation)); population health +8 (Great Bathhouse (Sanitation))
+- **Bonuses only where it is absent:** taxable income +8 (Toolmakers' Workshop (Industry)); taxable income +12 (Metalwork Artisans (Industry)); taxable income +18 (Metalworking District (Industry)); population health +4 (Public Baths (Sanitation)); population health +6 (Aqueduct (Sanitation)); population health +7 (Great Bathhouse (Sanitation))
 
 ## Where it is found
 

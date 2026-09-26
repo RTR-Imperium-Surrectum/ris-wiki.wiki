@@ -83,7 +83,7 @@ offered by **7 pools** covering **77 regions**, at **4,589 dn** to hire and **2 
 
 ![Where Mercenary Arabian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-0244d5662934.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 77 regions where this unit appears in a mercenary pool</summary>

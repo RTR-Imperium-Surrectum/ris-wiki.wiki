@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Syene-Elephantine](/Tarnholm/ris-wiki/wiki/settlements-Syene-Elephantine)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
+**Its settlement is [Syene-Elephantine](/Tarnholm/ris-wiki/wiki/settlements-Syene-Elephantine)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) 75%, [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 10%, [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) 10%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 5% · **Trade goods:** Stone ×3, Wild Animals ×2, Dates, Slave Trade

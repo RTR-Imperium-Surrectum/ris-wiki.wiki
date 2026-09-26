@@ -30,7 +30,7 @@ Balearic slingers were the finest slingers found in the western Mediterranean, r
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 9 against 7.
+> Its **secondary** attack is the stronger one: 9 against 7.
 
 | | Primary | Secondary |
 |---|---|---|
@@ -85,7 +85,7 @@ offered by **2 pools** covering **112 regions**, at **5,506 dn** to hire and **2
 
 ![Where Mercenary Balearic Slingers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-386afd23f79d.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 112 regions where this unit appears in a mercenary pool</summary>

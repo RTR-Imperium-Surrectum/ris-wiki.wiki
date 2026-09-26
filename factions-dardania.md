@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dardanian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian)
-- **3** settlements
-- capital **Dardanopolis**
+- **[3 settlements](#starting-settlements)**
+- capital **[Dardanopolis](/Tarnholm/ris-wiki/wiki/settlements-Dardanopolis)**
 - **7,100** people
-- **5** characters
-- **13** faction units
-- **436** regional units
+- **[5 characters](#starting-characters)**
+- **[13 faction units](#faction-units)**
+- **[436 regional units](#regional-units)**
 
 </div>
 
@@ -45,11 +45,11 @@ Dardania begins with **3 settlements** and **7,100** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Dardanopolis](/Tarnholm/ris-wiki/wiki/settlements-Dardanopolis), in [Dardania](/Tarnholm/ris-wiki/wiki/regions-Dardania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Dardanopolis](/Tarnholm/ris-wiki/wiki/settlements-Dardanopolis), in [Dardania](/Tarnholm/ris-wiki/wiki/regions-Dardania)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Dardanon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Dardanon_Teichos), in [Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
+**[Dardanon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Dardanon_Teichos), in [Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
-**[Galabrion Teichos](/Tarnholm/ris-wiki/wiki/settlements-Galabrion_Teichos), in [Galabria](/Tarnholm/ris-wiki/wiki/regions-Galabria)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Galabrion Teichos](/Tarnholm/ris-wiki/wiki/settlements-Galabrion_Teichos), in [Galabria](/Tarnholm/ris-wiki/wiki/regions-Galabria)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -60,6 +60,12 @@ Dardania's homeland is **3** regions. Only there can it install the [Homeland](/
 ![Homeland of Dardania](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-8ff621f1ace3.webp)
 
 [Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania) · [Dardania](/Tarnholm/ris-wiki/wiki/regions-Dardania) · [Galabria](/Tarnholm/ris-wiki/wiki/regions-Galabria)
+
+## Starting diplomacy
+
+Dardania begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

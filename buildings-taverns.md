@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-2 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+2 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Tavern (Leisure) → Feasting Hall (Leisure)**
 
@@ -30,7 +30,7 @@ Drink! Drink! Drink! Life is short! The tavern fire is warm! There are heroic st
 | Minimum settlement | large town |
 | Upgrades to | Feasting Hall (Leisure) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You play a [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) or [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -44,11 +44,11 @@ Drink! Drink! Drink! Life is short! The tavern fire is warm! There are heroic st
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +1 population health — only when the "Tavern changes" campaign setting is on
+- +1 population health, only when the "Tavern changes" campaign setting is on
 
 </details>
 
-**Religious belief** — spreads 13 beliefs, by how much depending on what the region already believes.
+**Religious belief:** spreads 13 beliefs, by how much depending on what the region already believes.
 
 <details>
 <summary>Show the 13 beliefs</summary>
@@ -83,7 +83,7 @@ A noble warlord should always be generous to his men and reward their loyal serv
 | Build time | 6 turns |
 | Minimum settlement | city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You play a [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) or [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -97,12 +97,12 @@ A noble warlord should always be generous to his men and reward their loyal serv
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +1 population health — only when the "Tavern changes" campaign setting is on
-- +1 public order (law) — only when the "Tavern changes" campaign setting is on
+- +1 population health, only when the "Tavern changes" campaign setting is on
+- +1 public order (law), only when the "Tavern changes" campaign setting is on
 
 </details>
 
-**Religious belief** — spreads 13 beliefs, by how much depending on what the region already believes.
+**Religious belief:** spreads 13 beliefs, by how much depending on what the region already believes.
 
 <details>
 <summary>Show the 13 beliefs</summary>

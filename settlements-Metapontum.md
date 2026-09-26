@@ -47,7 +47,7 @@ The settlement of the region of **[Metapontion](/Tarnholm/ris-wiki/wiki/regions-
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,343 | 541 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/tarentine_cavalry.png" alt="" width="41" height="56"> | [**Tarantine Cavalry**](/Tarnholm/ris-wiki/wiki/units-tarentine_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,980 | 797 |
 
-**9 more units once the building is up** — greyed out, with what each needs.
+**9 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

@@ -1,4 +1,4 @@
-# Retinue — Y
+# Retinue: Y
 
 [← all retinue](/Tarnholm/ris-wiki/wiki/ancillaries) · [all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -7,7 +7,7 @@
 
 ### Yose ben Yoezer
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/easterner_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Astronomy Scholar](/Tarnholm/ris-wiki/wiki/ancillaries-a#astronomy-scholar), [Priest of Yahweh](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) · never for 9 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/easterner_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Astronomy Scholar](/Tarnholm/ris-wiki/wiki/ancillaries-a#astronomy-scholar), [Priest of Yahweh](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) · never for 9 of the cultures.
 
 **Effects:** +2 Unrest, +4 Law, +10 Bribe Resistance, +2 [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) belief
 
@@ -23,7 +23,7 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/Tarnholm/ris-wiki/w
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|

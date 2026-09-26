@@ -80,7 +80,7 @@ offered by **4 pools** covering **37 regions**, at **2,920 dn** to hire and **0 
 
 ![Where Mercenary Nubian Spearmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-8bca73dd779a.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 37 regions where this unit appears in a mercenary pool</summary>

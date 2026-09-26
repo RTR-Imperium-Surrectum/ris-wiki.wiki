@@ -48,15 +48,15 @@ The settlement of the region of **[Lemnos](/Tarnholm/ris-wiki/wiki/regions-Lemno
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,343 | 541 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_trireme.png" alt="" width="41" height="56"> | [**Triremes**](/Tarnholm/ris-wiki/wiki/units-naval_trireme) | [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | 756 | 188 |
 
-**1 more unit is raised here once something changes** — greyed out below, grouped by what each is waiting on.
+**1 more unit is raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on the [Athenian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-athens_reforms_2)** — 1 unit
+**Waiting on the [Athenian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-athens_reforms_2)** (1 unit)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/tarentine_cavalry.png" alt="" width="41" height="56"> | [**Tarantine Cavalry**](/Tarnholm/ris-wiki/wiki/units-tarentine_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,980 | 797 |
 
-**4 more units once the building is up** — greyed out, with what each needs.
+**4 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

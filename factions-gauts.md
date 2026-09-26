@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
-- **3** settlements
-- capital **Gutum**
+- **[3 settlements](#starting-settlements)**
+- capital **[Gutum](/Tarnholm/ris-wiki/wiki/settlements-Gutum)**
 - **5,300** people
-- **2** characters
-- **17** faction units
-- **440** regional units
+- **[2 characters](#starting-characters)**
+- **[17 faction units](#faction-units)**
+- **[440 regional units](#regional-units)**
 
 </div>
 
@@ -45,11 +45,11 @@ Gauts begins with **3 settlements** and **5,300** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Gutum](/Tarnholm/ris-wiki/wiki/settlements-Gutum), in [Gutia](/Tarnholm/ris-wiki/wiki/regions-Gutia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Gutum](/Tarnholm/ris-wiki/wiki/settlements-Gutum), in [Gutia](/Tarnholm/ris-wiki/wiki/regions-Gutia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Castrum Gutarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Gutarum), in [Gutia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Gutia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Castrum Gutarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Gutarum), in [Gutia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Gutia_Orientalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
-**[Oppidum Gutarum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Gutarum), in [Insula Gutarum](/Tarnholm/ris-wiki/wiki/regions-Insula_Gutarum)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Oppidum Gutarum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Gutarum), in [Insula Gutarum](/Tarnholm/ris-wiki/wiki/regions-Insula_Gutarum)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 
@@ -60,6 +60,12 @@ Gauts's homeland is **3** regions. Only there can it install the [Homeland](/Tar
 ![Homeland of Gauts](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-cd6877e5941d.webp)
 
 [Gutia](/Tarnholm/ris-wiki/wiki/regions-Gutia) · [Gutia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Gutia_Orientalis) · [Insula Gutarum](/Tarnholm/ris-wiki/wiki/regions-Insula_Gutarum)
+
+## Starting diplomacy
+
+Gauts begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

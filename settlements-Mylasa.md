@@ -40,7 +40,7 @@ The settlement of the region of **[Karia](/Tarnholm/ris-wiki/wiki/regions-Karia)
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/karian_hoplites.png" alt="" width="41" height="56"> | [**Karian Hoplites**](/Tarnholm/ris-wiki/wiki/units-karian_hoplites) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,595 | 584 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/karian_light_infantry.png" alt="" width="41" height="56"> | [**Karian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-karian_light_infantry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,621 | 593 |
 
-**14 more units once the building is up** — greyed out, with what each needs.
+**14 more units once the building is up**, greyed out, with what each needs.
 
 <details>
 <summary>14 units this settlement raises once you build for them</summary>

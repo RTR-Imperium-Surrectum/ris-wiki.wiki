@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **2** settlements
-- capital **Mediolanum**
+- **[2 settlements](#starting-settlements)**
+- capital **[Mediolanum](/Tarnholm/ris-wiki/wiki/settlements-Mediolanum)**
 - **8,900** people
-- **3** characters
-- **19** faction units
-- **430** regional units
+- **[3 characters](#starting-characters)**
+- **[19 faction units](#faction-units)**
+- **[430 regional units](#regional-units)**
 
 </div>
 
@@ -56,9 +56,9 @@ Insubres begins with **2 settlements** and **8,900** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Mediolanum](/Tarnholm/ris-wiki/wiki/settlements-Mediolanum), in [Insubria](/Tarnholm/ris-wiki/wiki/regions-Insubria)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Grain Export Silos (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Leatherworker (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Mediolanum](/Tarnholm/ris-wiki/wiki/settlements-Mediolanum), in [Insubria](/Tarnholm/ris-wiki/wiki/regions-Insubria)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Grain Export Silos (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Leatherworker (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Acerrae](/Tarnholm/ris-wiki/wiki/settlements-Acerrae), in [Insubria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Insubria_Meridionalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production)
+**[Acerrae](/Tarnholm/ris-wiki/wiki/settlements-Acerrae), in [Insubria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Insubria_Meridionalis)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production)
 
 </details>
 
@@ -69,6 +69,14 @@ Insubres's homeland is **2** regions. Only there can it install the [Homeland](/
 ![Homeland of Insubres](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-fa5d2ce99bac.webp)
 
 [Insubria](/Tarnholm/ris-wiki/wiki/regions-Insubria) · [Insubria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Insubria_Meridionalis)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cisalpine_boii.png" alt="" width="24" height="24" style="vertical-align:middle"> Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-17 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+17 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Acropolis of Athens → Capitoline Temple of Jupiter Optimus Maximus → Stonehenge → The Carnac Stones → The Oracle of Delphi → The Oracle of Dodona → Sanctuary of Asklepios → Karahunj → The Temple of Anahita at Ecbatana → Kogaionon → Persepolis → Paradise of Daphne → Pillars of Herakles → The Second Temple of Yahweh at Jerusalem → The Tophet of Carthage → The Oracle of Amon at Siwa → Temple of Herakles-Melqart at Gades**
 
@@ -49,7 +49,7 @@ The city of Athens was without doubt the most important cultural centre of the C
 | Minimum settlement | large town |
 | Upgrades to | Capitoline Temple of Jupiter Optimus Maximus, Stonehenge, The Carnac Stones, The Oracle of Delphi, The Oracle of Dodona, Sanctuary of Asklepios |
 
-**Requirements** — _no faction you can play is able to build this level._
+**Requirements:** _no faction you can play is able to build this level._
 
 **What it does**
 
@@ -59,14 +59,14 @@ The city of Athens was without doubt the most important cultural centre of the C
 <details>
 <summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +5 public order (happiness) — only when you play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus), and [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +7 public order (happiness) — only when you play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus), and [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- +3 public order (happiness) — only when you do not play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, nor [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
-- +10 taxable income — only when you play [Athens](/Tarnholm/ris-wiki/wiki/factions-athens)
+- +5 public order (happiness), only when you play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus), and [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +7 public order (happiness), only when you play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus), and [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- +3 public order (happiness), only when you do not play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, nor [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
+- +10 taxable income, only when you play [Athens](/Tarnholm/ris-wiki/wiki/factions-athens)
 
 </details>
 
-**Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
+**Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
 - [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +5
 
@@ -82,7 +82,7 @@ Temple of Jupiter Optimus Maximus was the great temple on the Capitoline Hill in
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
-**Requirements** — _no faction you can play is able to build this level._
+**Requirements:** _no faction you can play is able to build this level._
 
 **What it does**
 
@@ -92,13 +92,13 @@ Temple of Jupiter Optimus Maximus was the great temple on the Capitoline Hill in
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +4 public order (happiness) — only when you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction, or [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians), and [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +6 public order (happiness) — only when you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction, or [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians), and [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- +3 public order (happiness) — only when you do not play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction, nor [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians)
+- +4 public order (happiness), only when you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction, or [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians), and [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +6 public order (happiness), only when you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction, or [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians), and [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- +3 public order (happiness), only when you do not play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction, nor [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians)
 
 </details>
 
-**Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
+**Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
 - [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +5
 
@@ -120,7 +120,7 @@ Although the British know very little about Stonehenge, it is the pride of Brito
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
-**Requirements** — _no faction you can play is able to build this level._
+**Requirements:** _no faction you can play is able to build this level._
 
 No direct effects.
 
@@ -142,7 +142,7 @@ Some megaliths, dolmen (stone passages) and tumuli (dolmen covered by large moun
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
-**Requirements** — _no faction you can play is able to build this level._
+**Requirements:** _no faction you can play is able to build this level._
 
 No direct effects.
 
@@ -160,7 +160,7 @@ Delphi was the site of the Delphic oracle, whose priestess was known as the Pyth
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
-**Requirements** — _no faction you can play is able to build this level._
+**Requirements:** _no faction you can play is able to build this level._
 
 **What it does**
 
@@ -169,13 +169,13 @@ Delphi was the site of the Delphic oracle, whose priestess was known as the Pyth
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +5 public order (happiness) — only when you play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
-- +4 public order (happiness) — only when you do not play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, nor [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
-- +15 taxable income — only when you play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
+- +5 public order (happiness), only when you play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
+- +4 public order (happiness), only when you do not play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, nor [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
+- +15 taxable income, only when you play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
 
 </details>
 
-**Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
+**Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
 - [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +4
 
@@ -193,7 +193,7 @@ Dodona in Epirus, was a prehistoric oracle devoted to the Greek god Zeus and to 
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
-**Requirements** — _no faction you can play is able to build this level._
+**Requirements:** _no faction you can play is able to build this level._
 
 **What it does**
 
@@ -202,13 +202,13 @@ Dodona in Epirus, was a prehistoric oracle devoted to the Greek god Zeus and to 
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +4 public order (happiness) — only when you play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
-- +2 public order (happiness) — only when you do not play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, nor [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
-- +8 taxable income — only when you play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
+- +4 public order (happiness), only when you play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
+- +2 public order (happiness), only when you do not play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, nor [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
+- +8 taxable income, only when you play a [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
 
 </details>
 
-**Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
+**Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
 - [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +5
 
@@ -232,7 +232,7 @@ Therapy was based on the belief that, since sickness had a psychosomatic origin,
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
-**Requirements** — _no faction you can play is able to build this level._
+**Requirements:** _no faction you can play is able to build this level._
 
 No direct effects.
 
@@ -252,7 +252,7 @@ The standing stones of Karahunj (also called Zorats Karer, the most likely trans
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
-**Requirements** — _no faction you can play is able to build this level._
+**Requirements:** _no faction you can play is able to build this level._
 
 **What it does**
 
@@ -261,12 +261,12 @@ The standing stones of Karahunj (also called Zorats Karer, the most likely trans
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +4 public order (happiness) — only when you play [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) or [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene)
-- +2 public order (happiness) — only when you do not play [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) or [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene)
+- +4 public order (happiness), only when you play [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) or [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene)
+- +2 public order (happiness), only when you do not play [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) or [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene)
 
 </details>
 
-**Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
+**Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
 - [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +4
 
@@ -286,7 +286,7 @@ Anahita was an ancient Iranian cosmological figure venerated as the female guard
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
-**Requirements** — _no faction you can play is able to build this level._
+**Requirements:** _no faction you can play is able to build this level._
 
 **What it does**
 
@@ -295,13 +295,13 @@ Anahita was an ancient Iranian cosmological figure venerated as the female guard
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +5 public order (happiness) — only when you play [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene), [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
-- +3 public order (happiness) — only when you do not play [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene), [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
-- can stage games — only when you play [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene), [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
+- +5 public order (happiness), only when you play [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene), [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
+- +3 public order (happiness), only when you do not play [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene), [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
+- can stage games, only when you play [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene), [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
 
 </details>
 
-**Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
+**Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
 - [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +5
 
@@ -321,7 +321,7 @@ The mythical "secret place" of the Gods and of the High Priesthood, the sancto s
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
-**Requirements** — _no faction you can play is able to build this level._
+**Requirements:** _no faction you can play is able to build this level._
 
 **What it does**
 
@@ -331,13 +331,13 @@ The mythical "secret place" of the Gods and of the High Priesthood, the sancto s
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +4 public order (happiness) — only when you play a [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction
-- +2 public order (happiness) — only when you do not play a [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction
-- +5 taxable income — only when you play a [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction
+- +4 public order (happiness), only when you play a [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction
+- +2 public order (happiness), only when you do not play a [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction
+- +5 taxable income, only when you play a [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction
 
 </details>
 
-**Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
+**Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
 - [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +3
 
@@ -363,7 +363,7 @@ The city gradually declined over time, but the ruins remained as witness to its 
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
-**Requirements** — _no faction you can play is able to build this level._
+**Requirements:** _no faction you can play is able to build this level._
 
 **What it does**
 
@@ -372,12 +372,12 @@ The city gradually declined over time, but the ruins remained as witness to its 
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +4 public order (happiness) — only when you play [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
-- +8 taxable income — only when you play [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
+- +4 public order (happiness), only when you play [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
+- +8 taxable income, only when you play [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
 
 </details>
 
-**Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
+**Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
 - [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +3
 
@@ -397,7 +397,7 @@ Over 6 kilometres west and beyond the suburb, Heraclea, lay the paradise of Daph
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
-**Requirements** — _no faction you can play is able to build this level._
+**Requirements:** _no faction you can play is able to build this level._
 
 **What it does**
 
@@ -407,12 +407,12 @@ Over 6 kilometres west and beyond the suburb, Heraclea, lay the paradise of Daph
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +4 public order (happiness) — only when you play an [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction, or [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
-- +2 public order (happiness) — only when you do not play an [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
+- +4 public order (happiness), only when you play an [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction, or [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
+- +2 public order (happiness), only when you do not play an [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
 
 </details>
 
-**Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
+**Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
 - [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +3
 
@@ -436,7 +436,7 @@ This building complex can be improved as the settlement grows in size and import
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
-**Requirements** — _no faction you can play is able to build this level._
+**Requirements:** _no faction you can play is able to build this level._
 
 **What it does**
 
@@ -457,21 +457,21 @@ The Second Temple was the reconstructed Solomon's Temple in Jerusalem, and it wa
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
-**Requirements** — _no faction you can play is able to build this level._
+**Requirements:** _no faction you can play is able to build this level._
 
 **What it does**
 
 <details>
 <summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +6 public order (happiness) — only when you play [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)
-- -4 public order (happiness) — only when you do not play [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)
-- +3 public order (law) — only when you play [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)
-- +1 public order (law) — only when you do not play [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)
+- +6 public order (happiness), only when you play [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)
+- -4 public order (happiness), only when you do not play [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)
+- +3 public order (law), only when you play [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)
+- +1 public order (law), only when you do not play [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)
 
 </details>
 
-**Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
+**Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
 - [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +5
 
@@ -493,7 +493,7 @@ Punic children who died young possessed a special status. They were incinerated 
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
-**Requirements** — _no faction you can play is able to build this level._
+**Requirements:** _no faction you can play is able to build this level._
 
 **What it does**
 
@@ -502,13 +502,13 @@ Punic children who died young possessed a special status. They were incinerated 
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +8 public order (happiness) — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
-- +3 public order (happiness) — only when you do not play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
-- +10 taxable income — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
+- +8 public order (happiness), only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
+- +3 public order (happiness), only when you do not play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
+- +10 taxable income, only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
 
 </details>
 
-**Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
+**Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
 - [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +10
 
@@ -528,7 +528,7 @@ This building complex can be improved as the settlement grows in size and import
 | Build time | 2 turns |
 | Minimum settlement | large town |
 
-**Requirements** — _no faction you can play is able to build this level._
+**Requirements:** _no faction you can play is able to build this level._
 
 No direct effects.
 
@@ -546,24 +546,24 @@ The Greeks and Romans insist on calling Lord Melqart ‘Herakles’ or ‘Tyrian
 | Build time | 9 turns |
 | Minimum settlement | city |
 
-**Requirements** — _no faction you can play is able to build this level._
+**Requirements:** _no faction you can play is able to build this level._
 
 **What it does**
 
 <details>
 <summary>Show 7 effects that apply only in some circumstances</summary>
 
-- +6 public order (happiness) — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction and [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +8 public order (happiness) — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction and [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- +5 public order (happiness) — only when you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
-- +3 public order (happiness) — only when you do not play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
-- +1 public order (law) — only when you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
-- +4 taxable income — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
-- can stage games — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
+- +6 public order (happiness), only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction and [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +8 public order (happiness), only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction and [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- +5 public order (happiness), only when you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
+- +3 public order (happiness), only when you do not play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
+- +1 public order (law), only when you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
+- +4 taxable income, only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
+- can stage games, only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
 
 </details>
 
-**Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
+**Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
 - [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +3 to +5
 

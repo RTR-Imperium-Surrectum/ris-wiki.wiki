@@ -29,7 +29,7 @@ The settlement of the region of **[Bellovacia](/Tarnholm/ris-wiki/wiki/regions-B
 
 _Nothing can be raised here at the campaign start._
 
-**6 more units once the building is up** — greyed out, with what each needs.
+**6 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

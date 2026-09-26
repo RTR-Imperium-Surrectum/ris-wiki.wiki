@@ -32,7 +32,7 @@ The Praetorian cavalry are depicted here as they appeared from the reign of Tibe
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 15 against 12.
+> Its **secondary** attack is the stronger one: 15 against 12.
 
 | | Primary | Secondary |
 |---|---|---|

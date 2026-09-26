@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
-- **2** settlements
-- capital **Kydonia**
+- **[2 settlements](#starting-settlements)**
+- capital **[Kydonia](/Tarnholm/ris-wiki/wiki/settlements-Kydonia)**
 - **6,300** people
-- **4** characters
-- **14** faction units
-- **435** regional units
+- **[4 characters](#starting-characters)**
+- **[14 faction units](#faction-units)**
+- **[435 regional units](#regional-units)**
 
 </div>
 
@@ -54,9 +54,9 @@ Kydonia begins with **2 settlements** and **6,300** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Kydonia](/Tarnholm/ris-wiki/wiki/settlements-Kydonia), in [Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Fruit Dryer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry)
+**[Kydonia](/Tarnholm/ris-wiki/wiki/settlements-Kydonia), in [Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Fruit Dryer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry)
 
-**[Polyrrhenia](/Tarnholm/ris-wiki/wiki/settlements-Polyrrhenia), in [Polyrhen](/Tarnholm/ris-wiki/wiki/regions-Polyrhen)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
+**[Polyrrhenia](/Tarnholm/ris-wiki/wiki/settlements-Polyrrhenia), in [Polyrhen](/Tarnholm/ris-wiki/wiki/regions-Polyrhen)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
 </details>
 
@@ -67,6 +67,12 @@ Kydonia's homeland is **1** region. Only there can it install the [Homeland](/Ta
 ![Homeland of Kydonia](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-4f16d3ae8748.webp)
 
 [Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis)
+
+## Starting diplomacy
+
+Kydonia begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

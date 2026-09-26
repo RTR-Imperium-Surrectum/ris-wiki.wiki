@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Picenum](/Tarnholm/ris-wiki/wiki/regions-Picenum)**, held at the campaign start by [Picentes](/Tarnholm/ris-wiki/wiki/factions-picentes) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)) — **their capital**.
+The settlement of the region of **[Picenum](/Tarnholm/ris-wiki/wiki/regions-Picenum)**, held at the campaign start by [Picentes](/Tarnholm/ris-wiki/wiki/factions-picentes) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,900 · **Buildings:** 12
 
@@ -45,7 +45,7 @@ The settlement of the region of **[Picenum](/Tarnholm/ris-wiki/wiki/regions-Pice
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/picentine_skirmishers.png" alt="" width="41" height="56"> | [**Picentine Skirmishers**](/Tarnholm/ris-wiki/wiki/units-picentine_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 732 | 268 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/picentine_swordsmen.png" alt="" width="41" height="56"> | [**Picentine Swordsmen**](/Tarnholm/ris-wiki/wiki/units-picentine_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,476 | 540 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

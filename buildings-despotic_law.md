@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Execution Square → Secret Police HQ → Secret Police Network**
 
@@ -33,14 +33,14 @@ removed
 | Minimum settlement | city |
 | Upgrades to | Secret Police HQ |
 
-**Requirements** — _no faction you can play is able to build this level._
+**Requirements:** _no faction you can play is able to build this level._
 
 **What it does**
 
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +2 public order (law) — only when you play a [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
+- +2 public order (law), only when you play a [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
 
 </details>
 
@@ -59,14 +59,14 @@ removed
 | Minimum settlement | large city |
 | Upgrades to | Secret Police Network |
 
-**Requirements** — _no faction you can play is able to build this level._
+**Requirements:** _no faction you can play is able to build this level._
 
 **What it does**
 
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +3 public order (law) — only when you play a [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
+- +3 public order (law), only when you play a [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
 
 </details>
 
@@ -84,14 +84,14 @@ removed
 | Build time | 8 turns |
 | Minimum settlement | huge city |
 
-**Requirements** — _no faction you can play is able to build this level._
+**Requirements:** _no faction you can play is able to build this level._
 
 **What it does**
 
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +4 public order (law) — only when you play a [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
+- +4 public order (law), only when you play a [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
 
 </details>
 

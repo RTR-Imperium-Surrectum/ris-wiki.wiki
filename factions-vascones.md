@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **2** settlements
-- capital **Pompelo**
+- **[2 settlements](#starting-settlements)**
+- capital **[Pompelo](/Tarnholm/ris-wiki/wiki/settlements-Pompelo)**
 - **3,800** people
-- **2** characters
-- **15** faction units
-- **433** regional units
+- **[2 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Vascones begins with **2 settlements** and **3,800** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Pompelo](/Tarnholm/ris-wiki/wiki/settlements-Pompelo), in [Vasconia](/Tarnholm/ris-wiki/wiki/regions-Vasconia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
+**[Pompelo](/Tarnholm/ris-wiki/wiki/settlements-Pompelo), in [Vasconia](/Tarnholm/ris-wiki/wiki/regions-Vasconia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
-**[Andelos](/Tarnholm/ris-wiki/wiki/settlements-Andelos), in [Vasconia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Vasconia_Meridionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Andelos](/Tarnholm/ris-wiki/wiki/settlements-Andelos), in [Vasconia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Vasconia_Meridionalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -57,6 +57,12 @@ Vascones's homeland is **3** regions. Only there can it install the [Homeland](/
 ![Homeland of Vascones](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-544910b74c43.webp)
 
 [Vasconia](/Tarnholm/ris-wiki/wiki/regions-Vasconia) · [Vasconia Maritima](/Tarnholm/ris-wiki/wiki/regions-Vasconia_Maritima) · [Vasconia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Vasconia_Meridionalis)
+
+## Starting diplomacy
+
+Vascones begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

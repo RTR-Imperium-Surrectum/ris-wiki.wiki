@@ -16,9 +16,9 @@
 ## What it does
 
 
-- **Lets you build** — 3 building levels: [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry), [Sawmill (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry), [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
-- **Bonuses where it is present** — taxable income -4 (Trade Port); other weapon upgrade +1 (Trade Port); taxable income -7 (Shipwright); other weapon upgrade +1 to +2 (Shipwright); taxable income -9 (Dockyard); other weapon upgrade +1 to +3 (Dockyard); other weapon upgrade +1 to +3 (The Cothon of Carthage); trade income +1 (River Ports); trade income +1 (Inland Trade centre)
-- **Bonuses only where it is absent** — taxable income -8 to -4 (Trade Port); taxable income -14 to -7 (Shipwright); other weapon upgrade +1 to +2 (Shipwright); taxable income -18 to -9 (Dockyard); other weapon upgrade +1 to +2 (Dockyard); other weapon upgrade +1 to +2 (The Cothon of Carthage)
+- **Lets you build:** 3 building levels: [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry), [Sawmill (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry), [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
+- **Bonuses where it is present:** taxable income -4 (Trade Port); other weapon upgrade +1 (Trade Port); taxable income -7 (Shipwright); other weapon upgrade +1 to +2 (Shipwright); taxable income -9 (Dockyard); other weapon upgrade +1 to +3 (Dockyard); other weapon upgrade +1 to +3 (The Cothon of Carthage); trade income +1 (River Ports); trade income +1 (Inland Trade centre)
+- **Bonuses only where it is absent:** taxable income -8 to -4 (Trade Port); taxable income -14 to -7 (Shipwright); other weapon upgrade +1 to +2 (Shipwright); taxable income -18 to -9 (Dockyard); other weapon upgrade +1 to +2 (Dockyard); other weapon upgrade +1 to +2 (The Cothon of Carthage)
 
 ## Where it is found
 

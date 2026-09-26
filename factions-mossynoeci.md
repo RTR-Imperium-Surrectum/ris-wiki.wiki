@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian)
-- **1** settlement
-- capital **Mossynoikon Metropolis**
+- **[1 settlement](#starting-settlements)**
+- capital **[Mossynoikon Metropolis](/Tarnholm/ris-wiki/wiki/settlements-Mossynoikon_Metropolis)**
 - **2,400** people
-- **2** characters
-- **17** faction units
-- **441** regional units
+- **[2 characters](#starting-characters)**
+- **[17 faction units](#faction-units)**
+- **[441 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Mossynoeci begins with **1 settlement** and **2,400** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Mossynoikon Metropolis](/Tarnholm/ris-wiki/wiki/settlements-Mossynoikon_Metropolis), in [Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Mossynoikia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Mossynoikon Metropolis](/Tarnholm/ris-wiki/wiki/settlements-Mossynoikon_Metropolis), in [Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Mossynoikia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 
@@ -54,6 +54,12 @@ Mossynoeci's homeland is **1** region. Only there can it install the [Homeland](
 ![Homeland of Mossynoeci](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-1709066d2665.webp)
 
 [Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Mossynoikia)
+
+## Starting diplomacy
+
+Mossynoeci begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

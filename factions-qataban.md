@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab)
-- **3** settlements
-- capital **Tamna**
+- **[3 settlements](#starting-settlements)**
+- capital **[Tamna](/Tarnholm/ris-wiki/wiki/settlements-Tamna)**
 - **7,000** people
-- **2** characters
-- **20** faction units
-- **432** regional units
+- **[2 characters](#starting-characters)**
+- **[20 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -45,11 +45,11 @@ Qataban begins with **3 settlements** and **7,000** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Tamna](/Tarnholm/ris-wiki/wiki/settlements-Tamna), in [Kattabaneia](/Tarnholm/ris-wiki/wiki/regions-Kattabaneia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Tar Gatherer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Incense Resin Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader)
+**[Tamna](/Tarnholm/ris-wiki/wiki/settlements-Tamna), in [Kattabaneia](/Tarnholm/ris-wiki/wiki/regions-Kattabaneia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Tar Gatherer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Incense Resin Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader)
 
-**[Karipeta](/Tarnholm/ris-wiki/wiki/settlements-Karipeta), in [Haribut](/Tarnholm/ris-wiki/wiki/regions-Haribut)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
+**[Karipeta](/Tarnholm/ris-wiki/wiki/settlements-Karipeta), in [Haribut](/Tarnholm/ris-wiki/wiki/regions-Haribut)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
-**[Mariama](/Tarnholm/ris-wiki/wiki/settlements-Mariama), in [Marda](/Tarnholm/ris-wiki/wiki/regions-Marda)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
+**[Mariama](/Tarnholm/ris-wiki/wiki/settlements-Mariama), in [Marda](/Tarnholm/ris-wiki/wiki/regions-Marda)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
 
 </details>
 
@@ -60,6 +60,14 @@ Qataban's homeland is **3** regions. Only there can it install the [Homeland](/T
 ![Homeland of Qataban](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-40e48cd5366a.webp)
 
 [Haribut](/Tarnholm/ris-wiki/wiki/regions-Haribut) · [Kattabaneia](/Tarnholm/ris-wiki/wiki/regions-Kattabaneia) · [Marda](/Tarnholm/ris-wiki/wiki/regions-Marda)
+
+## Starting diplomacy
+
+**Allied with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/hadhramaut.png" alt="" width="24" height="24" style="vertical-align:middle"> Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/himyar.png" alt="" width="24" height="24" style="vertical-align:middle"> Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/minaeans.png" alt="" width="24" height="24" style="vertical-align:middle"> Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans)
+
+**At war with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/saba.png" alt="" width="24" height="24" style="vertical-align:middle"> Saba](/Tarnholm/ris-wiki/wiki/factions-saba)
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

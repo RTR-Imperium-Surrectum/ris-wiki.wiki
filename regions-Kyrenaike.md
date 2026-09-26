@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Kyrene](/Tarnholm/ris-wiki/wiki/settlements-Kyrene)**, held at the campaign start by [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)) — **their capital**. That page has the town —
+**Its settlement is [Kyrene](/Tarnholm/ris-wiki/wiki/settlements-Kyrene)**, held at the campaign start by [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 90%, [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 10% · **Trade goods:** Perfumes & Medicinal Herbs ×5, Grain ×3, Horses ×3, Olives ×3, Spices ×2, Grapes ×2

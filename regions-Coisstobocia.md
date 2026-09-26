@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Vibantarium](/Tarnholm/ris-wiki/wiki/settlements-Vibantarium)**, held at the campaign start by [Costoboci](/Tarnholm/ris-wiki/wiki/factions-costoboci) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)) — **their capital**. That page has the town —
+**Its settlement is [Vibantarium](/Tarnholm/ris-wiki/wiki/settlements-Vibantarium)**, held at the campaign start by [Costoboci](/Tarnholm/ris-wiki/wiki/factions-costoboci) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 100% · **Trade goods:** Fruits, Hemp, Livestock

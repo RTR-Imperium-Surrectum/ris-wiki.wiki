@@ -30,7 +30,7 @@ This general has a bodyguard of loyal Numidian cavalry to accompany him onto the
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 14 against 13.
+> Its **secondary** attack is the stronger one: 14 against 13.
 
 | | Primary | Secondary |
 |---|---|---|

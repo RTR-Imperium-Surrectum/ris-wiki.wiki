@@ -30,7 +30,7 @@ In the temperate hills and cold mountains of the north of Britannia, the woods h
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 15 against 9.
+> Its **secondary** attack is the stronger one: 15 against 9.
 
 | | Primary | Secondary |
 |---|---|---|

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Antipolis](/Tarnholm/ris-wiki/wiki/settlements-Antipolis)**, held at the campaign start by [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
+**Its settlement is [Antipolis](/Tarnholm/ris-wiki/wiki/settlements-Antipolis)**, held at the campaign start by [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 80%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 20% · **Trade goods:** Salt ×2, Slave Trade

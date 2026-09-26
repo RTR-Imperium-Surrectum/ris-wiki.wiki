@@ -2,7 +2,7 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-RIS replaces the base game's handful of religions with **51** local beliefs — one per people, near
+RIS replaces the base game's handful of religions with **51** local beliefs, one per people, near
 enough. In each region a belief is either the **majority** or a **minority** held alongside a
 larger one. Every belief has its own page: where it is, who its people are, who follows it, and
 what builds it.
@@ -23,7 +23,7 @@ what builds it.
 
 **Majority** and **Minority** are provinces: the ones where this is the largest belief, and the
 ones where it is held alongside a larger one. Together they are every province that holds it.
-**Factions** is not a count of provinces — it is how many factions have this as their state
+**Factions** is not a count of provinces: it is how many factions have this as their state
 belief, so a faction with forty provinces counts once.
 
 ### Anatolian group · 12 beliefs · 105 regions

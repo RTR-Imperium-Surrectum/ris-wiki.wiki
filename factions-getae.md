@@ -19,12 +19,12 @@
 - difficulty **Difficult**
 - **[Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian)
-- **2** settlements
-- capital **Dourostoron**
+- **[2 settlements](#starting-settlements)**
+- capital **[Dourostoron](/Tarnholm/ris-wiki/wiki/settlements-Dourostoron)**
 - **6,400** people
-- **3** characters
-- **14** faction units
-- **433** regional units
+- **[3 characters](#starting-characters)**
+- **[14 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -54,9 +54,9 @@ Getae begins with **2 settlements** and **6,400** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Dourostoron](/Tarnholm/ris-wiki/wiki/settlements-Dourostoron), in [Getaia](/Tarnholm/ris-wiki/wiki/regions-Getaia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Dourostoron](/Tarnholm/ris-wiki/wiki/settlements-Dourostoron), in [Getaia](/Tarnholm/ris-wiki/wiki/regions-Getaia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Helis](/Tarnholm/ris-wiki/wiki/settlements-Helis), in [Hesperos Getaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Getaia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
+**[Helis](/Tarnholm/ris-wiki/wiki/settlements-Helis), in [Hesperos Getaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Getaia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
 </details>
 
@@ -67,6 +67,14 @@ Getae's homeland is **2** regions. Only there can it install the [Homeland](/Tar
 ![Homeland of Getae](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-d99a5b2ff3b3.webp)
 
 [Getaia](/Tarnholm/ris-wiki/wiki/regions-Getaia) · [Hesperos Getaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Getaia)
+
+## Starting diplomacy
+
+**Allied with** (4): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/crobyzi.png" alt="" width="24" height="24" style="vertical-align:middle"> Crobyzi](/Tarnholm/ris-wiki/wiki/factions-crobyzi) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/histria.png" alt="" width="24" height="24" style="vertical-align:middle"> Histria](/Tarnholm/ris-wiki/wiki/factions-histria) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/triballi.png" alt="" width="24" height="24" style="vertical-align:middle"> Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/tylis.png" alt="" width="24" height="24" style="vertical-align:middle"> Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

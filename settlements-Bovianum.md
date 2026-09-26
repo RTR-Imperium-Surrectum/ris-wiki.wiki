@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Pentria-Carricinia](/Tarnholm/ris-wiki/wiki/regions-Pentria-Carricinia)**, held at the campaign start by [Samnites](/Tarnholm/ris-wiki/wiki/factions-samnites) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)) — **their capital**.
+The settlement of the region of **[Pentria-Carricinia](/Tarnholm/ris-wiki/wiki/regions-Pentria-Carricinia)**, held at the campaign start by [Samnites](/Tarnholm/ris-wiki/wiki/factions-samnites) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,300 · **Buildings:** 9
 
@@ -43,7 +43,7 @@ The settlement of the region of **[Pentria-Carricinia](/Tarnholm/ris-wiki/wiki/r
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/samnite_hoplites.png" alt="" width="41" height="56"> | [**Samnite Hoplites**](/Tarnholm/ris-wiki/wiki/units-samnite_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,620 | 593 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/samnite_thureophoroi.png" alt="" width="41" height="56"> | [**Samnite Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-samnite_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,546 | 566 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

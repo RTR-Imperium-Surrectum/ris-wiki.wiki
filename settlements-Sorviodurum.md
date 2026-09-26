@@ -44,7 +44,7 @@ The settlement of the region of **[Cosuanetia](/Tarnholm/ris-wiki/wiki/regions-C
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_spearmen.png" alt="" width="41" height="56"> | [**Spear Warband**](/Tarnholm/ris-wiki/wiki/units-celtic_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,493 | 546 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/celtic_swordsmen.png" alt="" width="41" height="56"> | [**Sword Warband**](/Tarnholm/ris-wiki/wiki/units-celtic_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,538 | 563 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

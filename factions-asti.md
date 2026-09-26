@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian)
-- **1** settlement
-- capital **Bizye**
+- **[1 settlement](#starting-settlements)**
+- capital **[Bizye](/Tarnholm/ris-wiki/wiki/settlements-Bizye)**
 - **3,200** people
-- **1** character
-- **15** faction units
-- **433** regional units
+- **[1 character](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Asti begins with **1 settlement** and **3,200** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Bizye](/Tarnholm/ris-wiki/wiki/settlements-Bizye), in [Astia](/Tarnholm/ris-wiki/wiki/regions-Astia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Bizye](/Tarnholm/ris-wiki/wiki/settlements-Bizye), in [Astia](/Tarnholm/ris-wiki/wiki/regions-Astia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 
@@ -54,6 +54,14 @@ Asti's homeland is **1** region. Only there can it install the [Homeland](/Tarnh
 ![Homeland of Asti](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-1ce004135b27.webp)
 
 [Astia](/Tarnholm/ris-wiki/wiki/regions-Astia)
+
+## Starting diplomacy
+
+**Allied with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/byzantium.png" alt="" width="24" height="24" style="vertical-align:middle"> Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cabyle.png" alt="" width="24" height="24" style="vertical-align:middle"> Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/odrysians.png" alt="" width="24" height="24" style="vertical-align:middle"> Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians)
+
+**At war with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/galatians.png" alt="" width="24" height="24" style="vertical-align:middle"> Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/tylis.png" alt="" width="24" height="24" style="vertical-align:middle"> Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis)
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Arduba](/Tarnholm/ris-wiki/wiki/settlements-Arduba)**, held at the campaign start by [Daesitiates](/Tarnholm/ris-wiki/wiki/factions-daesitiates) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**. That page has the town —
+**Its settlement is [Arduba](/Tarnholm/ris-wiki/wiki/settlements-Arduba)**, held at the campaign start by [Daesitiates](/Tarnholm/ris-wiki/wiki/factions-daesitiates) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) 100% · **Trade goods:** Silver ×3, Copper ×2, Lead ×2, Timber ×2, Dyes

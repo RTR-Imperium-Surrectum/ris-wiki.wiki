@@ -2,8 +2,8 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-One web of **1,419** mutually exclusive city titles — Archon, Shophet, Strategos and
-their kin — one per governable city. Holding the office grants the title and its bonus;
+One web of **1,419** mutually exclusive city titles (Archon, Shophet, Strategos and
+their kin), one per governable city. Holding the office grants the title and its bonus;
 losing the city takes it away. A governor can hold only one city title.
 
 ## The traits

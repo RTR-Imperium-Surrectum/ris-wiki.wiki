@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Mylasa](/Tarnholm/ris-wiki/wiki/settlements-Mylasa)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
+**Its settlement is [Mylasa](/Tarnholm/ris-wiki/wiki/settlements-Mylasa)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) 60%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 40% · **Trade goods:** Marble ×3, Olives ×3, Fish, Timber

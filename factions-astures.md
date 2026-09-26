@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **2** settlements
-- capital **Lancia**
+- **[2 settlements](#starting-settlements)**
+- capital **[Lancia](/Tarnholm/ris-wiki/wiki/settlements-Lancia)**
 - **4,700** people
-- **2** characters
-- **15** faction units
-- **433** regional units
+- **[2 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Astures begins with **2 settlements** and **4,700** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Lancia](/Tarnholm/ris-wiki/wiki/settlements-Lancia), in [Asturia](/Tarnholm/ris-wiki/wiki/regions-Asturia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Lancia](/Tarnholm/ris-wiki/wiki/settlements-Lancia), in [Asturia](/Tarnholm/ris-wiki/wiki/regions-Asturia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Noega](/Tarnholm/ris-wiki/wiki/settlements-Noega), in [Asturia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Asturia_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Noega](/Tarnholm/ris-wiki/wiki/settlements-Noega), in [Asturia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Asturia_Septentrionalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 
@@ -57,6 +57,12 @@ Astures's homeland is **3** regions. Only there can it install the [Homeland](/T
 ![Homeland of Astures](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-b449085df4b0.webp)
 
 [Asturia](/Tarnholm/ris-wiki/wiki/regions-Asturia) · [Asturia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Asturia_Septentrionalis) · [Zoelaea](/Tarnholm/ris-wiki/wiki/regions-Zoelaea)
+
+## Starting diplomacy
+
+Astures begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

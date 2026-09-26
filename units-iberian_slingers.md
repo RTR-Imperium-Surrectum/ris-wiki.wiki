@@ -30,7 +30,7 @@ The Iberians were accomplished irregular fighters, and well accustomed to a life
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 7 against 6.
+> Its **secondary** attack is the stronger one: 7 against 6.
 
 | | Primary | Secondary |
 |---|---|---|

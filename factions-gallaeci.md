@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **2** settlements
-- capital **Bracarium**
+- **[2 settlements](#starting-settlements)**
+- capital **[Bracarium](/Tarnholm/ris-wiki/wiki/settlements-Bracarium)**
 - **3,600** people
-- **2** characters
-- **15** faction units
-- **433** regional units
+- **[2 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Gallaeci begins with **2 settlements** and **3,600** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Bracarium](/Tarnholm/ris-wiki/wiki/settlements-Bracarium), in [Bracarensia](/Tarnholm/ris-wiki/wiki/regions-Bracarensia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Bracarium](/Tarnholm/ris-wiki/wiki/settlements-Bracarium), in [Bracarensia](/Tarnholm/ris-wiki/wiki/regions-Bracarensia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Tude](/Tarnholm/ris-wiki/wiki/settlements-Tude), in [Bracarensia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Bracarensia_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Tude](/Tarnholm/ris-wiki/wiki/settlements-Tude), in [Bracarensia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Bracarensia_Septentrionalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 
@@ -57,6 +57,12 @@ Gallaeci's homeland is **3** regions. Only there can it install the [Homeland](/
 ![Homeland of Gallaeci](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-a95eb6011b3b.webp)
 
 [Bracarensia](/Tarnholm/ris-wiki/wiki/regions-Bracarensia) · [Bracarensia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Bracarensia_Septentrionalis) · [Lucensia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Lucensia_Meridionalis)
+
+## Starting diplomacy
+
+Gallaeci begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

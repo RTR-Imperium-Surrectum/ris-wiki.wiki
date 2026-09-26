@@ -36,7 +36,7 @@ At the centre of the scholarly debate on Thureophoroi has always been the questi
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 11 against 10.
+> Its **secondary** attack is the stronger one: 11 against 10.
 
 | | Primary | Secondary |
 |---|---|---|

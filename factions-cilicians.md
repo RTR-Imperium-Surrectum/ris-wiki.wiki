@@ -21,8 +21,8 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/cilician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician)
 - **0** settlements
 - **0** characters
-- **12** faction units
-- **433** regional units
+- **[12 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -37,6 +37,12 @@ Cilician Pirates's homeland is **2** regions. Only there can it install the [Hom
 ![Homeland of Cilician Pirates](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-1328e9d8c397.webp)
 
 [Hesperos Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Tracheiotis) · [Notia Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Notia_Tracheiotis)
+
+## Starting diplomacy
+
+Cilician Pirates begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Reforms
 

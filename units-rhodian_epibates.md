@@ -30,7 +30,7 @@ Rhodes was one of the major and most successful naval powers of the Hellenistic 
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 12 against 11.
+> Its **secondary** attack is the stronger one: 12 against 11.
 
 | | Primary | Secondary |
 |---|---|---|

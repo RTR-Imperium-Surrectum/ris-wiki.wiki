@@ -1,4 +1,4 @@
-# Traits — E
+# Traits: E
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -7,14 +7,14 @@
 
 ### Eager for Action
 
-Appears on family members — generals, governors, leaders · at most **3** characters may hold it.
+Appears on family members (generals, governors, leaders) · at most **3** characters may hold it.
 
 **Effects:** +1 Troop Morale
 
 > After a bit too much time spent resting in the camp and intertaining themselves with some promiscuous but quite beautiful local woman, the troops are now hungry for battle and the spoils it promises.
 
 <details>
-<summary>How it is gained and lost — when selected, ending a turn in a settlement, after a battle</summary>
+<summary>How it is gained and lost: when selected, ending a turn in a settlement, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -28,7 +28,7 @@ Appears on family members — generals, governors, leaders · at most **3** char
 
 ### Eagle Taker
 
-Appears on family members — generals, governors, leaders · **3** levels.
+Appears on family members (generals, governors, leaders) · **3** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -39,17 +39,17 @@ Appears on family members — generals, governors, leaders · **3** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Eagle Taker** — Taking a Roman Eagle standard in battle is a great achievement.
+**Eagle Taker**: Taking a Roman Eagle standard in battle is a great achievement.
 
-**Two Eagles** — Taking two Eagles in battle makes this man a true hero.
+**Two Eagles**: Taking two Eagles in battle makes this man a true hero.
 
-**Eagle Collector** — Taking more than two Eagles makes this man a Legend.
+**Eagle Collector**: Taking more than two Eagles makes this man a Legend.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on capturing a legionary eagle</summary>
+<summary>How it is gained: on capturing a legionary eagle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -75,7 +75,7 @@ Appears on every character, agents included · never on 14 of the cultures.
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, when the agent is trained</summary>
+<summary>How it is gained: at the end of the character's turn, when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -88,7 +88,7 @@ Appears on every character, agents included · never on 14 of the cultures.
 
 ### Ecclesia (Greek Government Ecclesia)
 
-Appears on family members — generals, governors, leaders · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 16 of the cultures.
 
 **Effects:** no stat effects
 
@@ -102,7 +102,7 @@ Appears on family members — generals, governors, leaders · never on 16 of the
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -133,14 +133,14 @@ _Granted by events, at birth or by inheritance._
 
 ### Educated in Alexandria
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Management
 
 > This man was sent to Alexandria by his father during his youth to become an erudite person and to reinforce his relations with other powerful families. During his time in the city, he has had the opportunity to learn the Egyptian language together with the Philosophy and traditions of his own people.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -152,14 +152,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Educated in Athens
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Management
 
 > During his youth, this man was sent to Athens, by his father, to become an erudite person and reinforce his relations with other families. During his time in the city, he has had the opportunity to learn the Greek language together with the Philosophy, History and Mathematics.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -171,7 +171,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Educated in Carthage
 
-Appears on family members — generals, governors, leaders · **2** levels.
+Appears on family members (generals, governors, leaders) · **2** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -181,9 +181,9 @@ Appears on family members — generals, governors, leaders · **2** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Educated in Carthage** — During his youth, this man was sent to Carthage, by his father, to become an erudite person and reinforce his relations with other allied Carthaginian families. During his time in the city, he has had the opportunity to learn the Greek language together with the Philosophy and traditions of his people.
+**Educated in Carthage**: During his youth, this man was sent to Carthage, by his father, to become an erudite person and reinforce his relations with other allied Carthaginian families. During his time in the city, he has had the opportunity to learn the Greek language together with the Philosophy and traditions of his people.
 
-**Highly Educated in Carthage** — During his youth, this man was sent to Carthage, by his father, to become an erudite person and reinforce his relations with other allied Carthaginian families. During his time in the city, he was highly educated in the Greek language together with the philosophy, history and merchant ways of his people.
+**Highly Educated in Carthage**: During his youth, this man was sent to Carthage, by his father, to become an erudite person and reinforce his relations with other allied Carthaginian families. During his time in the city, he was highly educated in the Greek language together with the philosophy, history and merchant ways of his people.
 
 
 </details>
@@ -191,7 +191,7 @@ Appears on family members — generals, governors, leaders · **2** levels.
 Retinue whose arrival is tied to this trait: [Agricultural Expert](/Tarnholm/ris-wiki/wiki/ancillaries-a#agricultural-expert), [Astrologer](/Tarnholm/ris-wiki/wiki/ancillaries-a#astrologer), [Foreign Affairs Scholar](/Tarnholm/ris-wiki/wiki/ancillaries-f#foreign-affairs-scholar), [Grain Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-g#grain-merchant), [Master of Assassins](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-of-assassins), [Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-m#merchant), [Numismatist](/Tarnholm/ris-wiki/wiki/ancillaries-n#numismatist), [Silver Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-s#silver-merchant), [Strategist](/Tarnholm/ris-wiki/wiki/ancillaries-s#strategist), [Wise Mentor](/Tarnholm/ris-wiki/wiki/ancillaries-w#wise-mentor).
 
 <details>
-<summary>How it is gained — on coming of age, ending a turn in a settlement</summary>
+<summary>How it is gained: on coming of age, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -205,14 +205,14 @@ Retinue whose arrival is tied to this trait: [Agricultural Expert](/Tarnholm/ris
 
 ### Educated in Carthage (Numidian Education Cart)
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Management
 
 > This man was sent to Carthage by his father during his youth in order to become an erudite person and to reinforce his familiar relations with other allied Carthaginian families. He has had the opportunity to learn the Punic language and even the Greek language together with the Philosophy and the Carthaginian traditions.
 
 <details>
-<summary>How it is gained — on coming of age, when offered for adoption, when offered for marriage</summary>
+<summary>How it is gained: on coming of age, when offered for adoption, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -226,14 +226,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Educated in Syracuse
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +30 Siege Engineering, +1 Management
 
 > During his youth, this man was sent to Syracuse, by his father, to become an erudite person and reinforce his relations with other allied Syracusan families. In Syracuse, he has had the opportunity to learn not just how to defend a city but how to bring one to its knees. He also learned about Philosophy and traditions.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -245,14 +245,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Effect Removed
 
-Appears on family members — generals, governors, leaders · pulls against [Weatherbound](/Tarnholm/ris-wiki/wiki/traits-w#weatherbound), [Bad Omen](/Tarnholm/ris-wiki/wiki/traits-b#bad-omen), [Unpaid Army](/Tarnholm/ris-wiki/wiki/traits-u#unpaid-army), [Affected by Desertion](/Tarnholm/ris-wiki/wiki/traits-a#affected-by-desertion), [Fake Omens](/Tarnholm/ris-wiki/wiki/traits-f#fake-omens), [Betrayal Attempt](/Tarnholm/ris-wiki/wiki/traits-b#betrayal-attempt), [Supplies Raided](/Tarnholm/ris-wiki/wiki/traits-s#supplies-raided), [Largely Affected by Desertion](/Tarnholm/ris-wiki/wiki/traits-l#largely-affected-by-desertion).
+Appears on family members (generals, governors, leaders) · pulls against [Weatherbound](/Tarnholm/ris-wiki/wiki/traits-w#weatherbound), [Bad Omen](/Tarnholm/ris-wiki/wiki/traits-b#bad-omen), [Unpaid Army](/Tarnholm/ris-wiki/wiki/traits-u#unpaid-army), [Affected by Desertion](/Tarnholm/ris-wiki/wiki/traits-a#affected-by-desertion), [Fake Omens](/Tarnholm/ris-wiki/wiki/traits-f#fake-omens), [Betrayal Attempt](/Tarnholm/ris-wiki/wiki/traits-b#betrayal-attempt), [Supplies Raided](/Tarnholm/ris-wiki/wiki/traits-s#supplies-raided), [Largely Affected by Desertion](/Tarnholm/ris-wiki/wiki/traits-l#largely-affected-by-desertion).
 
 **Effects:** no stat effects
 
 > DefMove On - This trait should not appear at all!!!
 
 <details>
-<summary>How it is gained — at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -270,14 +270,14 @@ Appears on family members — generals, governors, leaders · pulls against [Wea
 
 ### Effect Removed (Remove Injury)
 
-Appears on family members — generals, governors, leaders · pulls against [Injured by Assassins](/Tarnholm/ris-wiki/wiki/traits-i#injured-by-assassins).
+Appears on family members (generals, governors, leaders) · pulls against [Injured by Assassins](/Tarnholm/ris-wiki/wiki/traits-i#injured-by-assassins).
 
 **Effects:** no stat effects
 
 > DefMove On - This trait should not appear at all!!!
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -289,14 +289,14 @@ Appears on family members — generals, governors, leaders · pulls against [Inj
 
 ### Effect Removed (Remove Thirst)
 
-Appears on family members — generals, governors, leaders · pulls against [Feeling Thirsty](/Tarnholm/ris-wiki/wiki/traits-f#feeling-thirsty).
+Appears on family members (generals, governors, leaders) · pulls against [Feeling Thirsty](/Tarnholm/ris-wiki/wiki/traits-f#feeling-thirsty).
 
 **Effects:** no stat effects
 
 > DefMove On - This trait should not appear at all!!!
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -320,11 +320,11 @@ Appears on every character, agents included · **3** levels · pulls against [It
 <details>
 <summary>What the game says at each level</summary>
 
-**Egyptian Culture** — This man is a proud Son of Egypt. He knows his way around the Nile as well as the inside of a pyramid.
+**Egyptian Culture**: This man is a proud Son of Egypt. He knows his way around the Nile as well as the inside of a pyramid.
 
-**True Egyptian** — This man is Egyptian. A true Egyptian, he’s equally at home discussing the mysteries of the afterlife or the latest irrigation techniques.
+**True Egyptian**: This man is Egyptian. A true Egyptian, he’s equally at home discussing the mysteries of the afterlife or the latest irrigation techniques.
 
-**Respected Egyptian** — This man is Egyptian. Revered by his people, he’s a master of both farming and sphinx-related facts.
+**Respected Egyptian**: This man is Egyptian. Revered by his people, he’s a master of both farming and sphinx-related facts.
 
 
 </details>
@@ -332,7 +332,7 @@ Appears on every character, agents included · **3** levels · pulls against [It
 Retinue whose arrival is tied to this trait: [Harkhebi](/Tarnholm/ris-wiki/wiki/ancillaries-h#harkhebi), [Manetho](/Tarnholm/ris-wiki/wiki/ancillaries-m#manetho).
 
 <details>
-<summary>How it is gained — on coming of age, when offered for adoption, when the agent is trained, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: on coming of age, when offered for adoption, when the agent is trained, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -407,7 +407,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -427,7 +427,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Elder
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [The People's Assembly](/Tarnholm/ris-wiki/wiki/traits-t#the-people-s-assembly) · at most **80** characters may hold it · never on 17 of the cultures. Once it reaches **Elder** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [The People's Assembly](/Tarnholm/ris-wiki/wiki/traits-t#the-people-s-assembly) · at most **80** characters may hold it · never on 17 of the cultures. Once it reaches **Elder** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -438,11 +438,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Elder** — This man belongs to the Carthaginian senate (Roshim), the aristocratic institution that is in charge of both domestic (legislation and regulation of finances) and foreign policy (receiving ambassadors, ordering the recruitment of armies and sending directions and orders to the generals in times of war).\nThe senate is presided over by the suffetes and composed of hundreds of elders, but the real core that controls the institution is the permanent internal Sacred Council, formed by thirty individuals with broad powers.
+**Elder**: This man belongs to the Carthaginian senate (Roshim), the aristocratic institution that is in charge of both domestic (legislation and regulation of finances) and foreign policy (receiving ambassadors, ordering the recruitment of armies and sending directions and orders to the generals in times of war).\nThe senate is presided over by the suffetes and composed of hundreds of elders, but the real core that controls the institution is the permanent internal Sacred Council, formed by thirty individuals with broad powers.
 
-**Renowned Elder** — Thanks to the political support, money, power and influence gathered by this man and his allies, he is now one of the most important and influential Elders of the Carthaginian senate. By holding this political position, it will be easier for him to achieve military commands and governorship over the many Carthaginian cities and regions.
+**Renowned Elder**: Thanks to the political support, money, power and influence gathered by this man and his allies, he is now one of the most important and influential Elders of the Carthaginian senate. By holding this political position, it will be easier for him to achieve military commands and governorship over the many Carthaginian cities and regions.
 
-**Plutocrat** — This man is now seen as a member of the top political-economic class of Carthage. As a Plutocrat, he wields power that can change many aspects of the lower classes at will with his wealth and political connections, but people usually don't really know much about who the Plutocrats are, as they mainly wield power from the backstage.
+**Plutocrat**: This man is now seen as a member of the top political-economic class of Carthage. As a Plutocrat, he wields power that can change many aspects of the lower classes at will with his wealth and political connections, but people usually don't really know much about who the Plutocrats are, as they mainly wield power from the backstage.
 
 
 </details>
@@ -455,7 +455,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -468,7 +468,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Elder (TheElder)
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence · grants the epithet _the Elder_
 
@@ -480,7 +480,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Elean
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Elean** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Elean** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Elean_
 
@@ -499,7 +499,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Elephant Enthusiast
 
-Appears on family members — generals, governors, leaders · **2** levels · at most **8** characters may hold it.
+Appears on family members (generals, governors, leaders) · **2** levels · at most **8** characters may hold it.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -509,9 +509,9 @@ Appears on family members — generals, governors, leaders · **2** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Elephant Enthusiast** — This man believes that elephants can be the advantage necessary to win battles. If it was up to him, his army would have at least fifty of these magnificent beasts!
+**Elephant Enthusiast**: This man believes that elephants can be the advantage necessary to win battles. If it was up to him, his army would have at least fifty of these magnificent beasts!
 
-**Elephants Expert** — Not everyone can control elephants in battle, but this man has a true talent for understanding how these magnificent beasts can be used. Considered an expert in the usage of war elephants, he knows the risks associated with them but remains optimistic that, with proper training, their usage can provide a decisive advantage in battle.
+**Elephants Expert**: Not everyone can control elephants in battle, but this man has a true talent for understanding how these magnificent beasts can be used. Considered an expert in the usage of war elephants, he knows the risks associated with them but remains optimistic that, with proper training, their usage can provide a decisive advantage in battle.
 
 
 </details>
@@ -519,7 +519,7 @@ Appears on family members — generals, governors, leaders · **2** levels · at
 Retinue whose arrival is tied to this trait: [Elephant Trainer](/Tarnholm/ris-wiki/wiki/ancillaries-e#elephant-trainer).
 
 <details>
-<summary>How it is gained — at the end of the character's turn, ending a turn in a settlement, after a battle</summary>
+<summary>How it is gained: at the end of the character's turn, ending a turn in a settlement, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -533,7 +533,7 @@ Retinue whose arrival is tied to this trait: [Elephant Trainer](/Tarnholm/ris-wi
 
 ### Elephantarkhos
 
-Appears on family members — generals, governors, leaders · pulls against [Strategos Autokrator](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits), [Archistrategos](/Tarnholm/ris-wiki/wiki/traits-a#archistrategos), [Faction Leader](/Tarnholm/ris-wiki/wiki/traits-f#faction-leader) · at most **1** character may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Strategos Autokrator](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits), [Archistrategos](/Tarnholm/ris-wiki/wiki/traits-a#archistrategos), [Faction Leader](/Tarnholm/ris-wiki/wiki/traits-f#faction-leader) · at most **1** character may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Elephant Command, +1 Influence
 
@@ -547,7 +547,7 @@ Appears on family members — generals, governors, leaders · pulls against [Str
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -559,14 +559,14 @@ Appears on family members — generals, governors, leaders · pulls against [Str
 
 ### Eleusinian Mysteries
 
-Appears on family members — generals, governors, leaders · at most **8** characters may hold it.
+Appears on family members (generals, governors, leaders) · at most **8** characters may hold it.
 
 **Effects:** +1 Influence
 
 > This man has been initiated into the most holy and oldest of all mysteries in the Hellenic world, the Eleusinian Mysteries. Each year thousands of new initiates take part in the sacred rites held at Eleusis in honor of Demeter and Persephone. Initiated willingly, this ceremony involves rituals of purification, fasting, and the symbolic journey into the underworld, promising a better afterlife.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -578,7 +578,7 @@ Appears on family members — generals, governors, leaders · at most **8** char
 
 ### Eligible For Feasting
 
-Appears on family members — generals, governors, leaders · **5** levels · never on 13 of the cultures.
+Appears on family members (generals, governors, leaders) · **5** levels · never on 13 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -591,15 +591,15 @@ Appears on family members — generals, governors, leaders · **5** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Eligible For Feasting** — Having finally proven himself worthy, this man has completed the sacred rites and is now eligible to sit among his kinsmen in the grand feast. Feasts, after all, are where the real politics happen, with individuals and groups negotiating relationships, pursuing economic or political goals and competing for power, all over roast meat and mead! \nThe hierarchy is strict, with four levels, or circles: the third circle (lowest), the second circle (free warriors), the premier circle (aristocrats or retainers of a chief), and the feast organizers themselves (chiefs or other highly influential aristocrats).
+**Eligible For Feasting**: Having finally proven himself worthy, this man has completed the sacred rites and is now eligible to sit among his kinsmen in the grand feast. Feasts, after all, are where the real politics happen, with individuals and groups negotiating relationships, pursuing economic or political goals and competing for power, all over roast meat and mead! \nThe hierarchy is strict, with four levels, or circles: the third circle (lowest), the second circle (free warriors), the premier circle (aristocrats or retainers of a chief), and the feast organizers themselves (chiefs or other highly influential aristocrats).
 
-**Third Circle** — This man has earned the right to sit within the lowest circle of the feast. Though his portion of roast meat may be meagre, and the measure of drink is hardly enough to quaff, he has nevertheless earned the right to sit within the circles of power. With a bit of luck and skill, he might rise beyond the shadows of the Third Circle. In time his reputation and renown may grow, and with it his portions!
+**Third Circle**: This man has earned the right to sit within the lowest circle of the feast. Though his portion of roast meat may be meagre, and the measure of drink is hardly enough to quaff, he has nevertheless earned the right to sit within the circles of power. With a bit of luck and skill, he might rise beyond the shadows of the Third Circle. In time his reputation and renown may grow, and with it his portions!
 
-**Second Circle** — This man belongs to the second circle within the feasting hierarchy. Here the hearth fire burns brighter, lighting the path this man seeks to walk. Like the drink which fills this man's horn, the aroma of ever greater influence is heady. Respected though he may be, his thirst for higher standing is not yet sated, and so this man looks to the hearth with a burning ambition, knowing that true power lies beyond his current seat.
+**Second Circle**: This man belongs to the second circle within the feasting hierarchy. Here the hearth fire burns brighter, lighting the path this man seeks to walk. Like the drink which fills this man's horn, the aroma of ever greater influence is heady. Respected though he may be, his thirst for higher standing is not yet sated, and so this man looks to the hearth with a burning ambition, knowing that true power lies beyond his current seat.
 
-**Premier Circle** — Few men are deemed worthy to sit in the premier circle of the feast, where the meat is tender and the wine flows freely, but this man is one of them. His is a place reserved only for those of the bluest blood, or the most trusted of blades. By their leader they sit, prime slices of meat and horns awash with drink before them. It is they who have the ear of their leader, it is their word which carries greater weight than the gold of lesser men.
+**Premier Circle**: Few men are deemed worthy to sit in the premier circle of the feast, where the meat is tender and the wine flows freely, but this man is one of them. His is a place reserved only for those of the bluest blood, or the most trusted of blades. By their leader they sit, prime slices of meat and horns awash with drink before them. It is they who have the ear of their leader, it is their word which carries greater weight than the gold of lesser men.
 
-**Feast Organizer** — This man does not partake of the feast, he commands it. Like the hearth which burns bright beneath his gaze, his is an ambition which could not be doused. The flames cast shadows upon the walls of the hall, but it is in his shadow that all men must walk. Whether it be pork, beef, beer or wine upon which his kinsmen sup, all know that the stores it comes from are the stores of this man, and it is by his decree that they have gathered to share in the fruits of the land.
+**Feast Organizer**: This man does not partake of the feast, he commands it. Like the hearth which burns bright beneath his gaze, his is an ambition which could not be doused. The flames cast shadows upon the walls of the hall, but it is in his shadow that all men must walk. Whether it be pork, beef, beer or wine upon which his kinsmen sup, all know that the stores it comes from are the stores of this man, and it is by his decree that they have gathered to share in the fruits of the land.
 
 
 </details>
@@ -614,7 +614,7 @@ Appears on family members — generals, governors, leaders · **5** levels · ne
 Retinue whose arrival is tied to this trait: [Fable Weaver](/Tarnholm/ris-wiki/wiki/ancillaries-f#fable-weaver), [Lore Keeper](/Tarnholm/ris-wiki/wiki/ancillaries-l#lore-keeper), [Vates](/Tarnholm/ris-wiki/wiki/ancillaries-v#vates).
 
 <details>
-<summary>How it is gained and lost — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour, at the end of the character's turn</summary>
+<summary>How it is gained and lost: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -672,7 +672,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Embraced Local Culture
 
-Appears on family members — generals, governors, leaders · pulls against [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture), [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture-low-roman-hybridization), [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture-high-roman-hybridization), [Refuses Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#refuses-local-culture), [Adopted Local Culture](/Tarnholm/ris-wiki/wiki/traits-a#adopted-local-culture) · never on 13 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture), [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture-low-roman-hybridization), [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture-high-roman-hybridization), [Refuses Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#refuses-local-culture), [Adopted Local Culture](/Tarnholm/ris-wiki/wiki/traits-a#adopted-local-culture) · never on 13 of the cultures.
 
 **Effects:** -1 Unrest, +1 Influence
 
@@ -686,7 +686,7 @@ Appears on family members — generals, governors, leaders · pulls against [Res
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -711,7 +711,7 @@ Appears on family members — generals, governors, leaders · pulls against [Res
 
 ### Embraced Local Culture (High Roman Hybridization)
 
-Appears on family members — generals, governors, leaders · pulls against [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture), [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture-low-roman-hybridization), [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture), [Refuses Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#refuses-local-culture), [Adopted Local Culture](/Tarnholm/ris-wiki/wiki/traits-a#adopted-local-culture) · never on 13 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture), [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture-low-roman-hybridization), [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture), [Refuses Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#refuses-local-culture), [Adopted Local Culture](/Tarnholm/ris-wiki/wiki/traits-a#adopted-local-culture) · never on 13 of the cultures.
 
 **Effects:** -1 Unrest, +1 Influence
 
@@ -725,7 +725,7 @@ Appears on family members — generals, governors, leaders · pulls against [Res
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -738,14 +738,14 @@ Appears on family members — generals, governors, leaders · pulls against [Res
 
 ### Embraces Egyptian Culture
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence, -1 Unrest, +5 Training Units
 
 > Unlike his predecessors who ruled from Alexandria as foreign kings, this man has embraced the ancient traditions of the Nile. By learning native Egyptian, taking part in Egyptian religious ceremonies and styling himself as a living god, he has bridged the gap between the Macedonian court and the Egyptian people.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -758,7 +758,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Emporionian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Emporionian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Emporionian** it cannot drop back.
 
 **Effects:** +5 Trading · grants the epithet _of Emporion_
 
@@ -791,7 +791,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -839,7 +839,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Encourages Local Culture
 
-Appears on family members — generals, governors, leaders · **2** levels · pulls against [Tolerates Local Culture](/Tarnholm/ris-wiki/wiki/traits-t#tolerates-local-culture) · never on 10 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · pulls against [Tolerates Local Culture](/Tarnholm/ris-wiki/wiki/traits-t#tolerates-local-culture) · never on 10 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -849,9 +849,9 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Encourages Local Culture** — This man started encouraging the local culture of the region he is governing. Under his rule, freedom of cult is granted, and natives can be found in positions of high prestige, albeit not frequently. Such a decision is part of a rational policy of the ruling class, aimed at controlling the most troubled subjugated regions where our culture has not yet fully inserted in the locals.
+**Encourages Local Culture**: This man started encouraging the local culture of the region he is governing. Under his rule, freedom of cult is granted, and natives can be found in positions of high prestige, albeit not frequently. Such a decision is part of a rational policy of the ruling class, aimed at controlling the most troubled subjugated regions where our culture has not yet fully inserted in the locals.
 
-**Embraces Local Culture** — This man has fully embraced the local culture: he funds festivals and local cults, and encourages the men in his retinue to marry indigenous women to strengthen the ties between the natives and the ruling class. He even dresses in local fashion in public circumstances. His actions may look suspicious to some, but he swears it’s all part of his strategy, one that involves a lot of drinking and dancing, apparently.
+**Embraces Local Culture**: This man has fully embraced the local culture: he funds festivals and local cults, and encourages the men in his retinue to marry indigenous women to strengthen the ties between the natives and the ruling class. He even dresses in local fashion in public circumstances. His actions may look suspicious to some, but he swears it’s all part of his strategy, one that involves a lot of drinking and dancing, apparently.
 
 
 </details>
@@ -864,7 +864,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 </details>
 
 <details>
-<summary>How it is gained and lost — ending a turn in a settlement, on holding games</summary>
+<summary>How it is gained and lost: ending a turn in a settlement, on holding games</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -905,14 +905,14 @@ _Granted by events, at birth or by inheritance._
 
 ### Endless Speaker
 
-Appears on family members — generals, governors, leaders · pulls against [Tedious Speaker](/Tarnholm/ris-wiki/wiki/traits-t#tedious-speaker), [Overdramatic Orator](/Tarnholm/ris-wiki/wiki/traits-o#overdramatic-orator) · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Tedious Speaker](/Tarnholm/ris-wiki/wiki/traits-t#tedious-speaker), [Overdramatic Orator](/Tarnholm/ris-wiki/wiki/traits-o#overdramatic-orator) · at most **1** character may hold it.
 
 **Effects:** +1 Influence, -1 Troop Morale
 
 > This general is infamous for his long-winded speeches. Whether addressing troops or guests at a banquet, he never knows when to stop.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -925,7 +925,7 @@ Appears on family members — generals, governors, leaders · pulls against [Ted
 
 ### Enemy Camp Captured
 
-Appears on family members — generals, governors, leaders · **2** levels.
+Appears on family members (generals, governors, leaders) · **2** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -935,15 +935,15 @@ Appears on family members — generals, governors, leaders · **2** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Enemy Camp Captured** — Our brave troops have not only repulsed the enemy attack but also captured their camp, harvesting plentiful spoils!
+**Enemy Camp Captured**: Our brave troops have not only repulsed the enemy attack but also captured their camp, harvesting plentiful spoils!
 
-**War Treasury Captured** — Our brave troops have not only repulsed the enemy attack but also captured their camp together with the full war treasury!
+**War Treasury Captured**: Our brave troops have not only repulsed the enemy attack but also captured their camp together with the full war treasury!
 
 
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -956,7 +956,7 @@ Appears on family members — generals, governors, leaders · **2** levels.
 
 ### Enemy Camp Captured (EnemyCampCaptured)
 
-Appears on family members — generals, governors, leaders · **2** levels.
+Appears on family members (generals, governors, leaders) · **2** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -966,15 +966,15 @@ Appears on family members — generals, governors, leaders · **2** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Enemy Camp Captured** — The battle is over and our victorious troops have captured the enemy camp, gathering plentiful spoils.
+**Enemy Camp Captured**: The battle is over and our victorious troops have captured the enemy camp, gathering plentiful spoils.
 
-**Enemy Treasury Captured** — Fortune smiled upon us, our troops have not only captured the camp of vanquished enemies, but also taken their war treasury.
+**Enemy Treasury Captured**: Fortune smiled upon us, our troops have not only captured the camp of vanquished enemies, but also taken their war treasury.
 
 
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -987,7 +987,7 @@ Appears on family members — generals, governors, leaders · **2** levels.
 
 ### Enemy Right Hand
 
-Appears on family members — generals, governors, leaders · at most **8** characters may hold it · never on 19 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **8** characters may hold it · never on 19 of the cultures.
 
 **Effects:** +1 Influence, +1 Command, +2 Training Units
 
@@ -1001,7 +1001,7 @@ Appears on family members — generals, governors, leaders · at most **8** char
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on capturing a settlement</summary>
+<summary>How it is gained: after a battle, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1016,7 +1016,7 @@ Appears on family members — generals, governors, leaders · at most **8** char
 
 ### Engineer
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Inferior Engineer](/Tarnholm/ris-wiki/wiki/traits-i#inferior-engineer) · never on 1 of the cultures. Once it reaches **Superior Engineer** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Inferior Engineer](/Tarnholm/ris-wiki/wiki/traits-i#inferior-engineer) · never on 1 of the cultures. Once it reaches **Superior Engineer** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1027,11 +1027,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Engineer** — This man has demonstrated a good grasp of the tactics of military engineering and puts it to good use.
+**Engineer**: This man has demonstrated a good grasp of the tactics of military engineering and puts it to good use.
 
-**Superior Engineer** — This man has an eye for engineering and the tactical sense to apply his skills during sieges.
+**Superior Engineer**: This man has an eye for engineering and the tactical sense to apply his skills during sieges.
 
-**Master Engineer** — This man is blessed with a masterful command of the arts of the military engineer. He can easily turn a pile of rocks into an impenetrable fortress, or reduce one to rubble.
+**Master Engineer**: This man is blessed with a masterful command of the arts of the military engineer. He can easily turn a pile of rocks into an impenetrable fortress, or reduce one to rubble.
 
 
 </details>
@@ -1046,7 +1046,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Ctesibius](/Tarnholm/ris-wiki/wiki/ancillaries-c#ctesibius), [Hydraulic Engineer](/Tarnholm/ris-wiki/wiki/ancillaries-h#hydraulic-engineer), [Inventor](/Tarnholm/ris-wiki/wiki/ancillaries-i#inventor), [Lucius Cornelius Balbus](/Tarnholm/ris-wiki/wiki/ancillaries-l#lucius-cornelius-balbus), [Philo Mechanicus](/Tarnholm/ris-wiki/wiki/ancillaries-p#philo-mechanicus), [Priest of Kothar](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Thot](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Vulcan](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, on coming of age, at the end of the character's turn</summary>
+<summary>How it is gained: ending a turn in a settlement, on coming of age, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1066,7 +1066,7 @@ Retinue whose arrival is tied to this trait: [Ctesibius](/Tarnholm/ris-wiki/wiki
 
 ### Engineering Schools
 
-Appears on family members — generals, governors, leaders · **2** levels · at most **50** characters may hold it · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · at most **50** characters may hold it · never on 16 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1076,9 +1076,9 @@ Appears on family members — generals, governors, leaders · **2** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Engineering Schools** — This school encompasses various areas of expertise known to be evident in the Greek world, and will be available to non-barbarian nations in cities with a Greek cultural background.\n\nThese schools offer expertise as a 'Hoplourgos': Weapons Engineers, who are able to create weapons of war, ammo of any kind for them, and the ability to build katapults and ballista of all sizes.\n\nAnypsotes: Lifters, with the abiltiy to create gearworks and various pulleys for heavy lifting and if formation from the following schools of thought:\n\nKtesibios school of Engineering, who lived in Alexandria from 285-222BC, and created pumps, flame throwers, a pump for fighting fires, and bolt throwing devices.\n\nArchimedes school of engineering, who created the largest lithobolos katapeltes (stone throwing catapult), a large 'claw' to overturn enemy ships, and mirrors to focus light and burn ships.\n\nDionysios of Rhodos school of engineering, who created repeater bolt throwers, and various schools for besieging machines, sappers, counter-sieging techniques, irrigation canals, pumps, water wheels and all manner of devices.\n\nHe will have to spend 4 years (16-turns) in a city with an Academy or better to finish his learnings.
+**Engineering Schools**: This school encompasses various areas of expertise known to be evident in the Greek world, and will be available to non-barbarian nations in cities with a Greek cultural background.\n\nThese schools offer expertise as a 'Hoplourgos': Weapons Engineers, who are able to create weapons of war, ammo of any kind for them, and the ability to build katapults and ballista of all sizes.\n\nAnypsotes: Lifters, with the abiltiy to create gearworks and various pulleys for heavy lifting and if formation from the following schools of thought:\n\nKtesibios school of Engineering, who lived in Alexandria from 285-222BC, and created pumps, flame throwers, a pump for fighting fires, and bolt throwing devices.\n\nArchimedes school of engineering, who created the largest lithobolos katapeltes (stone throwing catapult), a large 'claw' to overturn enemy ships, and mirrors to focus light and burn ships.\n\nDionysios of Rhodos school of engineering, who created repeater bolt throwers, and various schools for besieging machines, sappers, counter-sieging techniques, irrigation canals, pumps, water wheels and all manner of devices.\n\nHe will have to spend 4 years (16-turns) in a city with an Academy or better to finish his learnings.
 
-**Engineering Schools** — This man has completed a four year engineering school and may enter various Engineering professions.
+**Engineering Schools**: This man has completed a four year engineering school and may enter various Engineering professions.
 
 
 </details>
@@ -1091,7 +1091,7 @@ Appears on family members — generals, governors, leaders · **2** levels · at
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, on coming of age</summary>
+<summary>How it is gained: ending a turn in a settlement, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1107,7 +1107,7 @@ Appears on family members — generals, governors, leaders · **2** levels · at
 
 ### Enjoys Luxury
 
-Appears on family members — generals, governors, leaders · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 21 of the cultures.
 
 **Effects:** +5 Tax Collection
 
@@ -1121,7 +1121,7 @@ Appears on family members — generals, governors, leaders · never on 21 of the
 </details>
 
 <details>
-<summary>How it is gained — when a building completes in the governed city</summary>
+<summary>How it is gained: when a building completes in the governed city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1133,7 +1133,7 @@ Appears on family members — generals, governors, leaders · never on 21 of the
 
 ### Enjoys Urban Life
 
-Appears on family members — generals, governors, leaders · pulls against [Prefers the Countryside](/Tarnholm/ris-wiki/wiki/traits-p#prefers-the-countryside), [Mocked by the Locals](/Tarnholm/ris-wiki/wiki/traits-m#mocked-by-the-locals), [Local Raider](/Tarnholm/ris-wiki/wiki/traits-l#local-raider) · at most **5** characters may hold it · never on 13 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Prefers the Countryside](/Tarnholm/ris-wiki/wiki/traits-p#prefers-the-countryside), [Mocked by the Locals](/Tarnholm/ris-wiki/wiki/traits-m#mocked-by-the-locals), [Local Raider](/Tarnholm/ris-wiki/wiki/traits-l#local-raider) · at most **5** characters may hold it · never on 13 of the cultures.
 
 **Effects:** -1 Unrest, +2 Influence
 
@@ -1147,7 +1147,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pre
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1159,14 +1159,14 @@ Appears on family members — generals, governors, leaders · pulls against [Pre
 
 ### Enslaved Own Kin
 
-Appears on family members — generals, governors, leaders · pulls against [Exterminated Own Kin](/Tarnholm/ris-wiki/wiki/traits-e#exterminated-own-kin).
+Appears on family members (generals, governors, leaders) · pulls against [Exterminated Own Kin](/Tarnholm/ris-wiki/wiki/traits-e#exterminated-own-kin).
 
 **Effects:** -2 Influence, +1 Unrest, +20 Looting
 
 > Through the repeated enslavement of his own kin, living freely in foreign lands, this man has brought great shame and dishonor upon his name.
 
 <details>
-<summary>How it is gained — on enslaving a captured city</summary>
+<summary>How it is gained: on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1215,7 +1215,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1241,7 +1241,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Ephebian
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 16 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1251,9 +1251,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Ephebian** — The ephebus or ephebos (singular), ephebi (plural); "one approaching manhood". Among the Greeks, a young citizen from eighteen to twenty years of age, during which he was occupied chiefly with garrison (military) duty. The process, called  'Epheban' means literally in Greek: epi- "at, upon" plus hebe- "early manhood". One source suggests that in ancient Athens (335 B.C.), an ephebe was a young citizen undergoing physical and military training. To be a citizen, it was necessary that every legitimate son of Athenian parentage who had reached the age of eighteen had to be enrolled in an ephebic college and undergo its two year course of rigorous training in military and civic duties and activities. For RS2, this is used as a model for Greek states other than the Spartans. Because of RTW limitations, this process is completed when a young man comes of age.\nIn states other than Sparta, the purpose of education was to produce citizens trained in the arts, and to prepare citizens for both peace and war.
+**Ephebian**: The ephebus or ephebos (singular), ephebi (plural); "one approaching manhood". Among the Greeks, a young citizen from eighteen to twenty years of age, during which he was occupied chiefly with garrison (military) duty. The process, called  'Epheban' means literally in Greek: epi- "at, upon" plus hebe- "early manhood". One source suggests that in ancient Athens (335 B.C.), an ephebe was a young citizen undergoing physical and military training. To be a citizen, it was necessary that every legitimate son of Athenian parentage who had reached the age of eighteen had to be enrolled in an ephebic college and undergo its two year course of rigorous training in military and civic duties and activities. For RS2, this is used as a model for Greek states other than the Spartans. Because of RTW limitations, this process is completed when a young man comes of age.\nIn states other than Sparta, the purpose of education was to produce citizens trained in the arts, and to prepare citizens for both peace and war.
 
-**Ephebian** — The ephebus or ephebos (singular), ephebi (plural); "one approaching manhood". Among the Greeks, a young citizen from eighteen to twenty years of age, during which he was occupied chiefly with garrison (military) duty. The process, called  'Epheban' means literally in Greek: epi- "at, upon" plus hebe- "early manhood". One source suggests that in ancient Athens (335 B.C.), an ephebe was a young citizen undergoing physical and military training. To be a citizen, it was necessary that every legitimate son of Athenian parentage who had reached the age of eighteen had to be enrolled in an ephebic college and undergo its two year course of rigorous training in military and civic duties and activities. For RS2, this is used as a model for Greek states other than the Spartans. Because of RTW limitations, this process is completed when a young man comes of age.\nIn states other than Sparta, the purpose of education was to produce citizens trained in the arts, and to prepare citizens for both peace and war.
+**Ephebian**: The ephebus or ephebos (singular), ephebi (plural); "one approaching manhood". Among the Greeks, a young citizen from eighteen to twenty years of age, during which he was occupied chiefly with garrison (military) duty. The process, called  'Epheban' means literally in Greek: epi- "at, upon" plus hebe- "early manhood". One source suggests that in ancient Athens (335 B.C.), an ephebe was a young citizen undergoing physical and military training. To be a citizen, it was necessary that every legitimate son of Athenian parentage who had reached the age of eighteen had to be enrolled in an ephebic college and undergo its two year course of rigorous training in military and civic duties and activities. For RS2, this is used as a model for Greek states other than the Spartans. Because of RTW limitations, this process is completed when a young man comes of age.\nIn states other than Sparta, the purpose of education was to produce citizens trained in the arts, and to prepare citizens for both peace and war.
 
 
 </details>
@@ -1271,7 +1271,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Ephesian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Ephesian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Ephesian** it cannot drop back.
 
 **Effects:** +1 Influence · grants the epithet _of Ephesus_
 
@@ -1304,7 +1304,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1327,7 +1327,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Ephor
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Former Ephors](/Tarnholm/ris-wiki/wiki/traits-f#former-ephors) · at most **5** characters may hold it · never on 14 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Former Ephors](/Tarnholm/ris-wiki/wiki/traits-f#former-ephors) · at most **5** characters may hold it · never on 14 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1338,11 +1338,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Ephor** — This man has been elected to the ephorate of Sparta. The ephorate of Sparta consisted of five Spartiate "Overseers", selected annually by the Assembly (Ecclesia). Any Spartiate could be a Ephor. They had financial, judicial, and administrative powers--even over the Kings and Gerontes. Two Ephors always went with a king on campaign to control arrogance and to protect the interests of the whole State. They also managed a kind of 'Secret Service' called the Krypteia.\n\nAccording to Plutarch, every autumn, the ephors would 'pro forma' declare war on the helot population so that any Spartan citizen could kill a helot without fear of blood guilt.\n\nThe Ephors did not have to kneel down before the Kings of Sparta and were highly regarded by the citizens, because of the importance of their powers, and because of the holy role they earned throughout their functions. Cleomenes III abolished the ephors in 227 BC, but they were restored by the Macedonian king Antigonus III Doson after the Battle of Sellasia. The position existed into the 2nd century AD when it was probably abolished by the Roman Emperor Hadrian.
+**Ephor**: This man has been elected to the ephorate of Sparta. The ephorate of Sparta consisted of five Spartiate "Overseers", selected annually by the Assembly (Ecclesia). Any Spartiate could be a Ephor. They had financial, judicial, and administrative powers--even over the Kings and Gerontes. Two Ephors always went with a king on campaign to control arrogance and to protect the interests of the whole State. They also managed a kind of 'Secret Service' called the Krypteia.\n\nAccording to Plutarch, every autumn, the ephors would 'pro forma' declare war on the helot population so that any Spartan citizen could kill a helot without fear of blood guilt.\n\nThe Ephors did not have to kneel down before the Kings of Sparta and were highly regarded by the citizens, because of the importance of their powers, and because of the holy role they earned throughout their functions. Cleomenes III abolished the ephors in 227 BC, but they were restored by the Macedonian king Antigonus III Doson after the Battle of Sellasia. The position existed into the 2nd century AD when it was probably abolished by the Roman Emperor Hadrian.
 
-**Ephor** — This man has been elected to the ephorate of Sparta. The ephorate of Sparta consisted of five Spartiate "Overseers", selected annually by the Assembly (Ecclesia). Any Spartiate could be a Ephor. They had financial, judicial, and administrative powers--even over the Kings and Gerontes. Two Ephors always went with a king on campaign to control arrogance and to protect the interests of the whole State. They also managed a kind of 'Secret Service' called the Krypteia.\n\nAccording to Plutarch, every autumn, the ephors would 'pro forma' declare war on the helot population so that any Spartan citizen could kill a helot without fear of blood guilt.\n\nThe Ephors did not have to kneel down before the Kings of Sparta and were highly regarded by the citizens, because of the importance of their powers, and because of the holy role they earned throughout their functions. Cleomenes III abolished the ephors in 227 BC, but they were restored by the Macedonian king Antigonus III Doson after the Battle of Sellasia. The position existed into the 2nd century AD when it was probably abolished by the Roman Emperor Hadrian.
+**Ephor**: This man has been elected to the ephorate of Sparta. The ephorate of Sparta consisted of five Spartiate "Overseers", selected annually by the Assembly (Ecclesia). Any Spartiate could be a Ephor. They had financial, judicial, and administrative powers--even over the Kings and Gerontes. Two Ephors always went with a king on campaign to control arrogance and to protect the interests of the whole State. They also managed a kind of 'Secret Service' called the Krypteia.\n\nAccording to Plutarch, every autumn, the ephors would 'pro forma' declare war on the helot population so that any Spartan citizen could kill a helot without fear of blood guilt.\n\nThe Ephors did not have to kneel down before the Kings of Sparta and were highly regarded by the citizens, because of the importance of their powers, and because of the holy role they earned throughout their functions. Cleomenes III abolished the ephors in 227 BC, but they were restored by the Macedonian king Antigonus III Doson after the Battle of Sellasia. The position existed into the 2nd century AD when it was probably abolished by the Roman Emperor Hadrian.
 
-**Former Ephors** — The man has finished his term as a member of the ephorate of Sparta. By law, he may never serve again.
+**Former Ephors**: The man has finished his term as a member of the ephorate of Sparta. By law, he may never serve again.
 
 
 </details>
@@ -1355,7 +1355,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1382,7 +1382,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1422,7 +1422,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1448,14 +1448,14 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Epidemic of Cholera
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** -3 Troop Morale, -4 Movement Points, -3 Attack, -3 Defence, -3 Siege Attack, -3 Siege Defence, -2 Personal Security
 
 > The Gods must have cursed us! The contamination of food by human faeces has caused an epidemic of cholera among this army. Dehydrated by their incessant diarrhoea and emesis, and prey to severe muscle cramps, some soldiers have succumbed to illness after only a few hours. The survivors can only pray for the strength to stand up again, let alone fight.
 
 <details>
-<summary>How it is gained and lost — at the start of the character's turn</summary>
+<summary>How it is gained and lost: at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1468,14 +1468,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Epidemic of Dysentery
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** -3 Troop Morale, -4 Movement Points, -2 Attack, -2 Defence, -2 Siege Attack, -2 Siege Defence, -2 Personal Security
 
 > Cursed by the Gods, the poor hygiene conditions within this army have led to the onset of dysentery. Fever, stomach cramps, and the smell, oh, the smell! Now, a significant number of soldiers are unable to fight and will need some time to rest before being afresh operational.
 
 <details>
-<summary>How it is gained and lost — at the start of the character's turn</summary>
+<summary>How it is gained and lost: at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1488,14 +1488,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Epidemic of Swamp Fever
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** -3 Troop Morale, -4 Movement Points, -3 Attack, -3 Defence, -3 Siege Attack, -3 Siege Defence, -2 Personal Security
 
 > The Gods must have cursed us! With the arrival of strong heats, wetlands have dried up around this settlement, thus leading to the formation of stagnant waters infested with insects, which have finally brought swamp fever among this army. Affected soldiers are exhausted and suffer from fever and headaches so that they will be of no assistance on the battlefield for a while.
 
 <details>
-<summary>How it is gained and lost — at the start of the character's turn</summary>
+<summary>How it is gained and lost: at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1508,14 +1508,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Epidemic of Typhus
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** -3 Troop Morale, -4 Movement Points, -3 Attack, -3 Defence, -3 Siege Attack, -3 Siege Defence, -2 Personal Security
 
 > The Gods must have cursed us! Infected with lice, this army is currently facing a typhus epidemic. Soldiers are suffering from strong fever and headaches, while skin rashes are appearing here and there on their bodies. Coughing and vomiting amidst their chills, they will not have a long time to wait to know whether they will survive or not.
 
 <details>
-<summary>How it is gained and lost — at the start of the character's turn</summary>
+<summary>How it is gained and lost: at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1528,7 +1528,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Epimanes
 
-Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **2** characters may hold it · never on 17 of the cultures.
 
 **Effects:** -1 Law, -1 Management, -1 Troop Morale, -3 Personal Security, -1 Influence · grants the epithet _Epimanes_
 
@@ -1542,7 +1542,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1554,7 +1554,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 ### Epiphanes
 
-Appears on family members — generals, governors, leaders · at most **3** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **3** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence, +10 Bribe Resistance · grants the epithet _Epiphanes_
 
@@ -1568,7 +1568,7 @@ Appears on family members — generals, governors, leaders · at most **3** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1580,7 +1580,7 @@ Appears on family members — generals, governors, leaders · at most **3** char
 
 ### Epirote
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Epirote** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Epirote** it cannot drop back.
 
 **Effects:** +1 Command · grants the epithet _of Epirus_
 
@@ -1606,7 +1606,7 @@ Appears on every character, agents included · pulls against [Dorian Culture](/T
 > This man is a proud Epirote, from the land known for producing kings like Pyrrhus, whose idea of winning involved a few too many losses, and where elephants are a valid battle tactic. The men here are as tough as their mountain homes.
 
 <details>
-<summary>How it is gained — when the agent is trained, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
+<summary>How it is gained: when the agent is trained, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1625,7 +1625,7 @@ Appears on every character, agents included · pulls against [Dorian Culture](/T
 
 ### Episemos Elegktes Nomismaton
 
-Appears on family members — generals, governors, leaders · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 16 of the cultures.
 
 **Effects:** +1 Trading
 
@@ -1639,7 +1639,7 @@ Appears on family members — generals, governors, leaders · never on 16 of the
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1651,14 +1651,14 @@ Appears on family members — generals, governors, leaders · never on 16 of the
 
 ### Episkopos Alexandrou
 
-Appears on family members — generals, governors, leaders · pulls against [Returning Megas Alexandros](/Tarnholm/ris-wiki/wiki/traits-r#returning-megas-alexandros) · at most **1** character may hold it. Once it reaches **Episkopos Alexandrou** it cannot drop back.
+Appears on family members (generals, governors, leaders) · pulls against [Returning Megas Alexandros](/Tarnholm/ris-wiki/wiki/traits-r#returning-megas-alexandros) · at most **1** character may hold it. Once it reaches **Episkopos Alexandrou** it cannot drop back.
 
 **Effects:** +2 Influence, -1 Unrest · grants the epithet _Episkopos Alexandrou_
 
 > Strategos, in a ceremony never seen before, Alexandros has been returned and buried beside his ancestors. You now have been proclaimed Episkopos Alexandrou, "Guardian of Alexandros!"
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1670,14 +1670,14 @@ Appears on family members — generals, governors, leaders · pulls against [Ret
 
 ### Episkopos Alexandrou (SeleukidAlexandrosReturned)
 
-Appears on family members — generals, governors, leaders · pulls against [Returning Megas Alexandros](/Tarnholm/ris-wiki/wiki/traits-r#returning-megas-alexandros-seleukidalexandertombmission) · at most **1** character may hold it. Once it reaches **Episkopos Alexandrou** it cannot drop back.
+Appears on family members (generals, governors, leaders) · pulls against [Returning Megas Alexandros](/Tarnholm/ris-wiki/wiki/traits-r#returning-megas-alexandros-seleukidalexandertombmission) · at most **1** character may hold it. Once it reaches **Episkopos Alexandrou** it cannot drop back.
 
 **Effects:** +2 Influence, -1 Unrest · grants the epithet _Episkopos Alexandrou_
 
 > Strategos, in a ceremony never seen before, Alexandros has been returned and buried beside his ancestors. You now have been proclaimed Episkopos Alexandrou, "Guardian of Alexandros!"
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1690,7 +1690,7 @@ Appears on family members — generals, governors, leaders · pulls against [Ret
 
 ### Epistates Komes
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Ioeutes](/Tarnholm/ris-wiki/wiki/traits-i#ioeutes), [Komogrammateus](/Tarnholm/ris-wiki/wiki/traits-k#komogrammateus) · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Ioeutes](/Tarnholm/ris-wiki/wiki/traits-i#ioeutes), [Komogrammateus](/Tarnholm/ris-wiki/wiki/traits-k#komogrammateus) · never on 16 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1702,13 +1702,13 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Epistates Komes** — This man is an Epistates Komes (town). An epistates in ancient Greece was any sort of superintendent or overseer. In Hellenistic kingdoms generally, an epistates is always connected with a subject district (a regional assembly), where the epistates, a resident representative, exercised control and collected taxes on behalf of the king..
+**Epistates Komes**: This man is an Epistates Komes (town). An epistates in ancient Greece was any sort of superintendent or overseer. In Hellenistic kingdoms generally, an epistates is always connected with a subject district (a regional assembly), where the epistates, a resident representative, exercised control and collected taxes on behalf of the king..
 
-**Poliarchos** — This man is a 'city lord', responsible for the good administration of the city.
+**Poliarchos**: This man is a 'city lord', responsible for the good administration of the city.
 
-**Meridarchos** — This man is a 'district officer', responsible for the good admininstration of district. This would be a county in the Ptolemaic state (Nome), a Satrapy in the Seleucid Empire, and an Eparcheia for other Greek states.
+**Meridarchos**: This man is a 'district officer', responsible for the good admininstration of district. This would be a county in the Ptolemaic state (Nome), a Satrapy in the Seleucid Empire, and an Eparcheia for other Greek states.
 
-**Strategos Nomes** — This man is now a regional administrator, which carries a great deal of responsibility for the management of the nation. He could also be called a Nomarches in Egypt, a Satrapes in Seleucid, or an Eparchos in other states.
+**Strategos Nomes**: This man is now a regional administrator, which carries a great deal of responsibility for the management of the nation. He could also be called a Nomarches in Egypt, a Satrapes in Seleucid, or an Eparchos in other states.
 
 
 </details>
@@ -1721,7 +1721,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1737,7 +1737,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 
 ### Epistrategos
 
-Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **2** characters may hold it · never on 16 of the cultures.
 
 **Effects:** +1 Command, +1 Influence, +1 Management, +2 Training Units
 
@@ -1751,7 +1751,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1777,7 +1777,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1803,7 +1803,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Equestrian
 
-Appears on family members — generals, governors, leaders · pulls against [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician), [Plebeian](/Tarnholm/ris-wiki/wiki/traits-p#plebeian) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician), [Plebeian](/Tarnholm/ris-wiki/wiki/traits-p#plebeian) · never on 21 of the cultures.
 
 **Effects:** +1 Cavalry Command
 
@@ -1817,7 +1817,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pat
 </details>
 
 <details>
-<summary>How it is gained — at the start of the character's turn, on coming of age, when offered for adoption, when offered for marriage</summary>
+<summary>How it is gained: at the start of the character's turn, on coming of age, when offered for adoption, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1841,7 +1841,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pat
 
 ### Equo Publico Exornatus
 
-Appears on family members — generals, governors, leaders · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 21 of the cultures.
 
 **Effects:** no stat effects
 
@@ -1855,7 +1855,7 @@ Appears on family members — generals, governors, leaders · never on 21 of the
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1884,7 +1884,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1907,7 +1907,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Espionage
 
-Appears on family members — generals, governors, leaders · **3** levels.
+Appears on family members (generals, governors, leaders) · **3** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1918,11 +1918,11 @@ Appears on family members — generals, governors, leaders · **3** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Espionage** — This man understands the need for spies, having sent them against his enemies many times.
+**Espionage**: This man understands the need for spies, having sent them against his enemies many times.
 
-**Espionage Expert** — This man has a superior understanding of the power of facts, of half-truths and of lies, and is able to see through them.
+**Espionage Expert**: This man has a superior understanding of the power of facts, of half-truths and of lies, and is able to see through them.
 
-**Spy Master** — This man is an artist with information, able to sift the whole truth from convincing falsehoods with the merest scraps of evidence.
+**Spy Master**: This man is an artist with information, able to sift the whole truth from convincing falsehoods with the merest scraps of evidence.
 
 
 </details>
@@ -1930,7 +1930,7 @@ Appears on family members — generals, governors, leaders · **3** levels.
 Retinue whose arrival is tied to this trait: [Spymaster](/Tarnholm/ris-wiki/wiki/ancillaries-s#spymaster).
 
 <details>
-<summary>How it is gained — when ordered on a spying mission</summary>
+<summary>How it is gained: when ordered on a spying mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1942,7 +1942,7 @@ Retinue whose arrival is tied to this trait: [Spymaster](/Tarnholm/ris-wiki/wiki
 
 ### Estate Owner
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Burdened with Debt](/Tarnholm/ris-wiki/wiki/traits-b#burdened-with-debt) · never on 17 of the cultures. Once it reaches **Estate Owner** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Burdened with Debt](/Tarnholm/ris-wiki/wiki/traits-b#burdened-with-debt) · never on 17 of the cultures. Once it reaches **Estate Owner** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1954,13 +1954,13 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Estate Owner** — Within the territories controled by Carthage, this man owns a medium estate, which reflects the size of his wealth and power. Every day, a few hundreds of slaves and Libyans work for him.
+**Estate Owner**: Within the territories controled by Carthage, this man owns a medium estate, which reflects the size of his wealth and power. Every day, a few hundreds of slaves and Libyans work for him.
 
-**Large Estate** — This man owns a large estate which reflects the size of his wealth and power. His vast lands yield ever-growing profits, tended to by hundreds of slaves and Libyans under his authority.
+**Large Estate**: This man owns a large estate which reflects the size of his wealth and power. His vast lands yield ever-growing profits, tended to by hundreds of slaves and Libyans under his authority.
 
-**Great Estate** — This man owns a great amount of lands across all the regions dominated by the Carthaginians. Its great extension and plentiful harvest reflects the size of his powerful wealth and growing influence. Harvested from these extensive lands flows a bountiful income, managed by numerous slaves, Libyans, and capable citizens under his authority.
+**Great Estate**: This man owns a great amount of lands across all the regions dominated by the Carthaginians. Its great extension and plentiful harvest reflects the size of his powerful wealth and growing influence. Harvested from these extensive lands flows a bountiful income, managed by numerous slaves, Libyans, and capable citizens under his authority.
 
-**Huge Estate** — This man owns one of the largest estates across all the regions and peoples dominated by the Carthaginians and it's a source of fierce pride among his family. Thousands of slaves and Libyans plant and harvest the crops that bring him enormous profit while many renowned and capable citizens help him manage the fields. As such, he is respected and envied by the other nobleman for this great wealth.
+**Huge Estate**: This man owns one of the largest estates across all the regions and peoples dominated by the Carthaginians and it's a source of fierce pride among his family. Thousands of slaves and Libyans plant and harvest the crops that bring him enormous profit while many renowned and capable citizens help him manage the fields. As such, he is respected and envied by the other nobleman for this great wealth.
 
 
 </details>
@@ -1975,7 +1975,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 Retinue whose arrival is tied to this trait: [Aristocrat Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristocrat-merchant), [Aristocrat Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristocrat-merchant-aristocrat-merchant2), [Aristocrat Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristocrat-merchant-aristocrat-merchant3), [Chief of Estimated Costs](/Tarnholm/ris-wiki/wiki/ancillaries-c#chief-of-estimated-costs), [Chief of the Trade Agents](/Tarnholm/ris-wiki/wiki/ancillaries-c#chief-of-the-trade-agents), [Estate Manager](/Tarnholm/ris-wiki/wiki/ancillaries-e#estate-manager), [Garrison Commander](/Tarnholm/ris-wiki/wiki/ancillaries-g#garrison-commander), [Man of Sidon](/Tarnholm/ris-wiki/wiki/ancillaries-m#man-of-sidon), [Man of Sidon](/Tarnholm/ris-wiki/wiki/ancillaries-m#man-of-sidon-sidon-man2), [Man of Sidon](/Tarnholm/ris-wiki/wiki/ancillaries-m#man-of-sidon-sidon-man3), [Market Inspector](/Tarnholm/ris-wiki/wiki/ancillaries-m#market-inspector).
 
 <details>
-<summary>How it is gained — when offered for adoption, on coming of age, when offered for adoption as a man of the hour, when offered for marriage</summary>
+<summary>How it is gained: when offered for adoption, on coming of age, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2050,17 +2050,17 @@ Appears on every character, agents included · **3** levels · pulls against [It
 <details>
 <summary>What the game says at each level</summary>
 
-**Ethiopian Roots** — This man is Ethiopian, and proud of it. Coming from a land of rugged highlands, he knows a thing or two about surviving in tough terrains, whether it’s mountains or rival armies.
+**Ethiopian Roots**: This man is Ethiopian, and proud of it. Coming from a land of rugged highlands, he knows a thing or two about surviving in tough terrains, whether it’s mountains or rival armies.
 
-**True Ethiopian** — He’s as Ethiopian as injera and strong enough to farm under the sweltering sun. A true son of the land, he’s got the grit to bring in a harvest and the wisdom to know when the Nile’s about to flood, just don’t ask him to dig irrigation ditches himself.
+**True Ethiopian**: He’s as Ethiopian as injera and strong enough to farm under the sweltering sun. A true son of the land, he’s got the grit to bring in a harvest and the wisdom to know when the Nile’s about to flood, just don’t ask him to dig irrigation ditches himself.
 
-**Respected Ethiopian** — Among Ethiopians, this man’s word is law, and his crops grow just by looking at them. Known for his commanding presence and his ability to survive in battle as well as in the fields. His land grows greener, and children multiply, probably because of all the farming...
+**Respected Ethiopian**: Among Ethiopians, this man’s word is law, and his crops grow just by looking at them. Known for his commanding presence and his ability to survive in battle as well as in the fields. His land grows greener, and children multiply, probably because of all the farming...
 
 
 </details>
 
 <details>
-<summary>How it is gained — on coming of age, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
+<summary>How it is gained: on coming of age, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2111,7 +2111,7 @@ Appears on every character, agents included · **3** levels · pulls against [It
 
 ### Euboean
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Euboean** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Euboean** it cannot drop back.
 
 **Effects:** +1 Farming · grants the epithet _of Euboea_
 
@@ -2130,7 +2130,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Eucratid
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 9 of the cultures. Once it reaches **Eucratid** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 9 of the cultures. Once it reaches **Eucratid** it cannot drop back.
 
 **Effects:** +1 Influence, +1 Fertility
 
@@ -2149,7 +2149,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Eukairos
 
-Appears on family members — generals, governors, leaders · at most **3** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **3** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Attack · grants the epithet _Eukairos_
 
@@ -2163,7 +2163,7 @@ Appears on family members — generals, governors, leaders · at most **3** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2175,7 +2175,7 @@ Appears on family members — generals, governors, leaders · at most **3** char
 
 ### Eurgetes
 
-Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **2** characters may hold it · never on 17 of the cultures.
 
 **Effects:** -1 Unrest, -1 Squalor, -5 Tax Collection · grants the epithet _Eurgetes_
 
@@ -2189,7 +2189,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2204,7 +2204,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 ### Eurypontid Dynasty
 
-Appears on family members — generals, governors, leaders · pulls against [Agiad Dynasty](/Tarnholm/ris-wiki/wiki/traits-a#agiad-dynasty) · never on 14 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Agiad Dynasty](/Tarnholm/ris-wiki/wiki/traits-a#agiad-dynasty) · never on 14 of the cultures.
 
 **Effects:** no stat effects
 
@@ -2218,7 +2218,7 @@ Appears on family members — generals, governors, leaders · pulls against [Agi
 </details>
 
 <details>
-<summary>How it is gained — on coming of age</summary>
+<summary>How it is gained: on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2230,7 +2230,7 @@ Appears on family members — generals, governors, leaders · pulls against [Agi
 
 ### Eusebes
 
-Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **2** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence · grants the epithet _Eusebes_
 
@@ -2244,7 +2244,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2256,7 +2256,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 ### Eutaksian
 
-Appears on family members — generals, governors, leaders · pulls against [Pezon Taksies](/Tarnholm/ris-wiki/wiki/traits-p#pezon-taksies) · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Pezon Taksies](/Tarnholm/ris-wiki/wiki/traits-p#pezon-taksies) · never on 16 of the cultures.
 
 **Effects:** +1 Attack
 
@@ -2270,7 +2270,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pez
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2282,7 +2282,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pez
 
 ### Euthydemid
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 9 of the cultures. Once it reaches **Euthydemid** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 9 of the cultures. Once it reaches **Euthydemid** it cannot drop back.
 
 **Effects:** +1 Influence, +1 Fertility
 
@@ -2301,7 +2301,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Ex Aedile
 
-Appears on family members — generals, governors, leaders · pulls against [Aedile](/Tarnholm/ris-wiki/wiki/traits-a#aedile).
+Appears on family members (generals, governors, leaders) · pulls against [Aedile](/Tarnholm/ris-wiki/wiki/traits-a#aedile).
 
 **Effects:** +1 Law
 
@@ -2313,14 +2313,14 @@ _Granted by events, at birth or by inheritance._
 
 ### Ex Censor
 
-Appears on family members — generals, governors, leaders · pulls against [Censor](/Tarnholm/ris-wiki/wiki/traits-c#censor).
+Appears on family members (generals, governors, leaders) · pulls against [Censor](/Tarnholm/ris-wiki/wiki/traits-c#censor).
 
 **Effects:** +1 Influence
 
 > This man used to hold the office of censor.
 
 <details>
-<summary>How it is gained — on leaving office</summary>
+<summary>How it is gained: on leaving office</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2332,14 +2332,14 @@ Appears on family members — generals, governors, leaders · pulls against [Cen
 
 ### Ex Consul
 
-Appears on family members — generals, governors, leaders · pulls against [Consul](/Tarnholm/ris-wiki/wiki/traits-c#consul).
+Appears on family members (generals, governors, leaders) · pulls against [Consul](/Tarnholm/ris-wiki/wiki/traits-c#consul).
 
 **Effects:** +1 Command
 
 > This man used to hold the office of consul.
 
 <details>
-<summary>How it is gained — on leaving office</summary>
+<summary>How it is gained: on leaving office</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2351,7 +2351,7 @@ Appears on family members — generals, governors, leaders · pulls against [Con
 
 ### Ex Pontifex Maximus
 
-Appears on family members — generals, governors, leaders · pulls against [Office of Pontifex Maximus](/Tarnholm/ris-wiki/wiki/traits-o#office-of-pontifex-maximus).
+Appears on family members (generals, governors, leaders) · pulls against [Office of Pontifex Maximus](/Tarnholm/ris-wiki/wiki/traits-o#office-of-pontifex-maximus).
 
 **Effects:** +1 Influence
 
@@ -2363,14 +2363,14 @@ _Granted by events, at birth or by inheritance._
 
 ### Ex Praetor
 
-Appears on family members — generals, governors, leaders · pulls against [Praetor](/Tarnholm/ris-wiki/wiki/traits-p#praetor).
+Appears on family members (generals, governors, leaders) · pulls against [Praetor](/Tarnholm/ris-wiki/wiki/traits-p#praetor).
 
 **Effects:** +1 Law
 
 > This man used to hold the office of praetor.
 
 <details>
-<summary>How it is gained — on leaving office</summary>
+<summary>How it is gained: on leaving office</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2382,14 +2382,14 @@ Appears on family members — generals, governors, leaders · pulls against [Pra
 
 ### Ex Quaestor
 
-Appears on family members — generals, governors, leaders · pulls against [Quaestor](/Tarnholm/ris-wiki/wiki/traits-q#quaestor).
+Appears on family members (generals, governors, leaders) · pulls against [Quaestor](/Tarnholm/ris-wiki/wiki/traits-q#quaestor).
 
 **Effects:** +1 Influence
 
 > This man used to hold the office of quaestor.
 
 <details>
-<summary>How it is gained — on leaving office</summary>
+<summary>How it is gained: on leaving office</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2401,7 +2401,7 @@ Appears on family members — generals, governors, leaders · pulls against [Qua
 
 ### Excellent Warrior Values
 
-Appears on family members — generals, governors, leaders · pulls against [Demonstrated Warrior Values](/Tarnholm/ris-wiki/wiki/traits-d#demonstrated-warrior-values), [Ignored Warrior Values](/Tarnholm/ris-wiki/wiki/traits-i#ignored-warrior-values) · never on 19 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Demonstrated Warrior Values](/Tarnholm/ris-wiki/wiki/traits-d#demonstrated-warrior-values), [Ignored Warrior Values](/Tarnholm/ris-wiki/wiki/traits-i#ignored-warrior-values) · never on 19 of the cultures.
 
 **Effects:** +1 Influence, +1 Command, +1 Fertility
 
@@ -2415,7 +2415,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dem
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour, after a battle</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2438,7 +2438,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dem
 
 ### Exceptional Iberian Adult
 
-Appears on family members — generals, governors, leaders · pulls against [Iberian Adult](/Tarnholm/ris-wiki/wiki/traits-i#iberian-adult) · never on 19 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Iberian Adult](/Tarnholm/ris-wiki/wiki/traits-i#iberian-adult) · never on 19 of the cultures.
 
 **Effects:** +1 Influence, +2 Line of Sight
 
@@ -2452,7 +2452,7 @@ Appears on family members — generals, governors, leaders · pulls against [Ibe
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2464,14 +2464,14 @@ Appears on family members — generals, governors, leaders · pulls against [Ibe
 
 ### Exterminated Own Kin
 
-Appears on family members — generals, governors, leaders · pulls against [Enslaved Own Kin](/Tarnholm/ris-wiki/wiki/traits-e#enslaved-own-kin).
+Appears on family members (generals, governors, leaders) · pulls against [Enslaved Own Kin](/Tarnholm/ris-wiki/wiki/traits-e#enslaved-own-kin).
 
 **Effects:** -3 Influence, -1 Unrest, +1 Command, +10 Looting
 
 > It takes a certain kind of man to see his own people, or worse, his own cousins, and decide that putting them to the sword is the best course of action. This act of infamy has left this man feared, and marked him as a villain among his own kin.
 
 <details>
-<summary>How it is gained — on exterminating a captured city</summary>
+<summary>How it is gained: on exterminating a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2497,9 +2497,9 @@ Appears on every character, agents included · **2** levels · pulls against [So
 <details>
 <summary>What the game says at each level</summary>
 
-**Extroverted** — Chatty and sociable, this man only finds himself comfortable in the company of others. His need for constant social interaction can be trying and improper at times, but at least his followers know who he is.
+**Extroverted**: Chatty and sociable, this man only finds himself comfortable in the company of others. His need for constant social interaction can be trying and improper at times, but at least his followers know who he is.
 
-**Gregarious** — This man is truly friendly, he has a natural talent for making those around him feel relaxed and at ease. His genuine enjoyment of their company makes sure that those he commands both know and like him. A sure method of maintaining loyalty and morale.
+**Gregarious**: This man is truly friendly, he has a natural talent for making those around him feel relaxed and at ease. His genuine enjoyment of their company makes sure that those he commands both know and like him. A sure method of maintaining loyalty and morale.
 
 
 </details>
@@ -2507,7 +2507,7 @@ Appears on every character, agents included · **2** levels · pulls against [So
 Retinue whose arrival is tied to this trait: [Dyshomilos](/Tarnholm/ris-wiki/wiki/ancillaries-d#dyshomilos), [Lakonian Hounds](/Tarnholm/ris-wiki/wiki/ancillaries-l#lakonian-hounds).
 
 <details>
-<summary>How it is gained — on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2546,14 +2546,14 @@ Retinue whose arrival is tied to this trait: [Dyshomilos](/Tarnholm/ris-wiki/wik
 
 ### Eye On Sinope
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** no stat effects
 
 > Believing it to be the future royal seat of the Pontic Kingdom, this man looks toward the wealthy port of Sinope with an insatiable ambition, directing all state resources toward its conquest.
 
 <details>
-<summary>How it is gained — on capturing a settlement, at the end of the character's turn</summary>
+<summary>How it is gained: on capturing a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|

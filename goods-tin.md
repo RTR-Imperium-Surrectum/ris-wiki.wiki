@@ -10,7 +10,7 @@
 
 | | |
 |---|---|
-| Kind | **Mined** — a mine can be built at the settlement that holds it. |
+| Kind | **Mined:** a mine can be built at the settlement that holds it. |
 | Tier | **4** |
 | Trade value | **2** |
 | Groups | [base minerals](/Tarnholm/ris-wiki/wiki/trade-goods#groups), [all minerals](/Tarnholm/ris-wiki/wiki/trade-goods#groups) |
@@ -19,9 +19,9 @@
 ## What it does
 
 
-- **Lets you build** — 6 building levels: [Toolmakers' Workshop (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Metalwork Artisans (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Metalworking District (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Deep Mining Complex (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry)
-- **Bonuses where it is present** — trade income +3 to +4 (The Cothon of Carthage); trade income +1 to +2 (Toolmakers' Workshop (Industry)); trade income +2 to +3 (Metalwork Artisans (Industry)); trade income +3 to +4 (Metalworking District (Industry))
-- **Bonuses only where it is absent** — trade income +2 to +3 (The Cothon of Carthage); trade income +1 (Toolmakers' Workshop (Industry)); trade income +1 to +2 (Metalwork Artisans (Industry)); trade income +2 to +3 (Metalworking District (Industry))
+- **Lets you build:** 6 building levels: [Toolmakers' Workshop (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Metalwork Artisans (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Metalworking District (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Deep Mining Complex (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry)
+- **Bonuses where it is present:** trade income +3 to +4 (The Cothon of Carthage); trade income +1 to +2 (Toolmakers' Workshop (Industry)); trade income +2 to +3 (Metalwork Artisans (Industry)); trade income +3 to +4 (Metalworking District (Industry))
+- **Bonuses only where it is absent:** trade income +2 to +3 (The Cothon of Carthage); trade income +1 (Toolmakers' Workshop (Industry)); trade income +1 to +2 (Metalwork Artisans (Industry)); trade income +2 to +3 (Metalworking District (Industry))
 
 ## Where it is found
 

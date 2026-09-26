@@ -30,7 +30,7 @@ Balearic slingers were the finest slingers found in the western Mediterranean, r
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 9 against 7.
+> Its **secondary** attack is the stronger one: 9 against 7.
 
 | | Primary | Secondary |
 |---|---|---|

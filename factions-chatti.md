@@ -19,12 +19,12 @@
 - difficulty **Difficult**
 - **[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
-- **3** settlements
-- capital **Canduum**
+- **[3 settlements](#starting-settlements)**
+- capital **[Canduum](/Tarnholm/ris-wiki/wiki/settlements-Canduum)**
 - **7,500** people
-- **3** characters
-- **17** faction units
-- **440** regional units
+- **[3 characters](#starting-characters)**
+- **[17 faction units](#faction-units)**
+- **[440 regional units](#regional-units)**
 
 </div>
 
@@ -65,11 +65,11 @@ Chatti begins with **3 settlements** and **7,500** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Canduum](/Tarnholm/ris-wiki/wiki/settlements-Canduum), in [Chattia](/Tarnholm/ris-wiki/wiki/regions-Chattia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Canduum](/Tarnholm/ris-wiki/wiki/settlements-Canduum), in [Chattia](/Tarnholm/ris-wiki/wiki/regions-Chattia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Bicurgium](/Tarnholm/ris-wiki/wiki/settlements-Bicurgium), in [Canninefatia Vetus](/Tarnholm/ris-wiki/wiki/regions-Canninefatia_Vetus)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
+**[Bicurgium](/Tarnholm/ris-wiki/wiki/settlements-Bicurgium), in [Canninefatia Vetus](/Tarnholm/ris-wiki/wiki/regions-Canninefatia_Vetus)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
-**[Marvingium](/Tarnholm/ris-wiki/wiki/settlements-Marvingium), in [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
+**[Marvingium](/Tarnholm/ris-wiki/wiki/settlements-Marvingium), in [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
 
 </details>
 
@@ -80,6 +80,12 @@ Chatti's homeland is **3** regions. Only there can it install the [Homeland](/Ta
 ![Homeland of Chatti](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-35e36eb788cf.webp)
 
 [Canninefatia Vetus](/Tarnholm/ris-wiki/wiki/regions-Canninefatia_Vetus) · [Chattia](/Tarnholm/ris-wiki/wiki/regions-Chattia) · [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus)
+
+## Starting diplomacy
+
+Chatti begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

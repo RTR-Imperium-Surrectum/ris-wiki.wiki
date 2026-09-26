@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab)
-- **4** settlements
-- capital **Sabbatha**
+- **[4 settlements](#starting-settlements)**
+- capital **[Sabbatha](/Tarnholm/ris-wiki/wiki/settlements-Sabbatha)**
 - **8,500** people
-- **2** characters
-- **20** faction units
-- **432** regional units
+- **[2 characters](#starting-characters)**
+- **[20 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -46,13 +46,13 @@ Hadhramaut begins with **4 settlements** and **8,500** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Sabbatha](/Tarnholm/ris-wiki/wiki/settlements-Sabbatha), in [Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Qanat Network (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Incense Resin Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
+**[Sabbatha](/Tarnholm/ris-wiki/wiki/settlements-Sabbatha), in [Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat)**: [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Qanat Network (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Incense Resin Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
 
-**[Thabba](/Tarnholm/ris-wiki/wiki/settlements-Thabba), in [Raybun](/Tarnholm/ris-wiki/wiki/regions-Raybun)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
+**[Thabba](/Tarnholm/ris-wiki/wiki/settlements-Thabba), in [Raybun](/Tarnholm/ris-wiki/wiki/regions-Raybun)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
-**[Kane](/Tarnholm/ris-wiki/wiki/settlements-Kane), in [Adramitia](/Tarnholm/ris-wiki/wiki/regions-Adramitia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Kane](/Tarnholm/ris-wiki/wiki/settlements-Kane), in [Adramitia](/Tarnholm/ris-wiki/wiki/regions-Adramitia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
-**[Sadasara](/Tarnholm/ris-wiki/wiki/settlements-Sadasara), in [Anatolike Chatramonitaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chatramonitaia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
+**[Sadasara](/Tarnholm/ris-wiki/wiki/settlements-Sadasara), in [Anatolike Chatramonitaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chatramonitaia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
 
 </details>
 
@@ -63,6 +63,14 @@ Hadhramaut's homeland is **5** regions. Only there can it install the [Homeland]
 ![Homeland of Hadhramaut](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-297b07bdb0e9.webp)
 
 [Adramitia](/Tarnholm/ris-wiki/wiki/regions-Adramitia) · [Anatolike Chatramonitaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chatramonitaia) · [Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat) · [Omana Kolpos](/Tarnholm/ris-wiki/wiki/regions-Omana_Kolpos) · [Raybun](/Tarnholm/ris-wiki/wiki/regions-Raybun)
+
+## Starting diplomacy
+
+**Allied with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/himyar.png" alt="" width="24" height="24" style="vertical-align:middle"> Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/minaeans.png" alt="" width="24" height="24" style="vertical-align:middle"> Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/qataban.png" alt="" width="24" height="24" style="vertical-align:middle"> Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban)
+
+**At war with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/saba.png" alt="" width="24" height="24" style="vertical-align:middle"> Saba](/Tarnholm/ris-wiki/wiki/factions-saba)
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

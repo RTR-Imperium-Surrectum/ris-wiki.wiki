@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Slave Trader (Urban) → Slave Auction (Urban) → Slave Trading Hub (Urban)**
 
@@ -35,7 +35,7 @@ This trader mostly catters to the farms, mines and quarries in the wider area bu
 | Minimum settlement | large town |
 | Upgrades to | Slave Auction (Urban) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade)
@@ -72,7 +72,7 @@ Rowing required skill, not just a strong back. And only the most desperate of ma
 | Minimum settlement | city |
 | Upgrades to | Slave Trading Hub (Urban) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade)
@@ -110,7 +110,7 @@ Slavery was a huge business and criminals, POWs and those simply abducted from t
 | Build time | 8 turns |
 | Minimum settlement | large city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade)
@@ -128,7 +128,7 @@ Slavery was a huge business and criminals, POWs and those simply abducted from t
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- (Faction) Additional happiness bonus for arena's (tier 2-4)(can stack with wild animals bonus) — only when you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
+- (Faction) Additional happiness bonus for arena's (tier 2-4)(can stack with wild animals bonus), only when you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
 
 </details>
 

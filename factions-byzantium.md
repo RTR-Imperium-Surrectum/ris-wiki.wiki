@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
-- **3** settlements
-- capital **Byzantium**
+- **[3 settlements](#starting-settlements)**
+- capital **[Byzantium](/Tarnholm/ris-wiki/wiki/settlements-Byzantium)**
 - **11,200** people
-- **4** characters
-- **15** faction units
-- **433** regional units
+- **[4 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -55,11 +55,11 @@ Byzantium begins with **3 settlements** and **11,200** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Byzantium](/Tarnholm/ris-wiki/wiki/settlements-Byzantium), in [Bosporos](/Tarnholm/ris-wiki/wiki/regions-Bosporos)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish)
+**[Byzantium](/Tarnholm/ris-wiki/wiki/settlements-Byzantium), in [Bosporos](/Tarnholm/ris-wiki/wiki/regions-Bosporos)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish)
 
-**[Chalkedon](/Tarnholm/ris-wiki/wiki/settlements-Chalkedon), in [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Dependency, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
+**[Chalkedon](/Tarnholm/ris-wiki/wiki/settlements-Chalkedon), in [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Dependency, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
-**[Perinthos](/Tarnholm/ris-wiki/wiki/settlements-Perinthos), in [Thraikie Propontis](/Tarnholm/ris-wiki/wiki/regions-Thraikie_Propontis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish)
+**[Perinthos](/Tarnholm/ris-wiki/wiki/settlements-Perinthos), in [Thraikie Propontis](/Tarnholm/ris-wiki/wiki/regions-Thraikie_Propontis)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish)
 
 </details>
 
@@ -70,6 +70,14 @@ Byzantium's homeland is **1** region. Only there can it install the [Homeland](/
 ![Homeland of Byzantium](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-47654571465c.webp)
 
 [Bosporos](/Tarnholm/ris-wiki/wiki/regions-Bosporos)
+
+## Starting diplomacy
+
+**Allied with** (6): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/asti.png" alt="" width="24" height="24" style="vertical-align:middle"> Asti](/Tarnholm/ris-wiki/wiki/factions-asti) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bithynia.png" alt="" width="24" height="24" style="vertical-align:middle"> Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cius.png" alt="" width="24" height="24" style="vertical-align:middle"> Cius](/Tarnholm/ris-wiki/wiki/factions-cius) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/heraclea_pontica.png" alt="" width="24" height="24" style="vertical-align:middle"> Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sinope.png" alt="" width="24" height="24" style="vertical-align:middle"> Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/tylis.png" alt="" width="24" height="24" style="vertical-align:middle"> Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

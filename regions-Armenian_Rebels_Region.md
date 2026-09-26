@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Armenian Rebels Settlement](/Tarnholm/ris-wiki/wiki/settlements-Armenian_Rebels_Settlement)**, held at the campaign start by [Dummies](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**. That page has the town —
+**Its settlement is [Armenian Rebels Settlement](/Tarnholm/ris-wiki/wiki/settlements-Armenian_Rebels_Settlement)**, held at the campaign start by [Dummies](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) 100%

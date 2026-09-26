@@ -40,7 +40,7 @@ More details are known about the Ptolemaic Xystophoroi, the so called Katoikoi H
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 12 against 11.
+> Its **secondary** attack is the stronger one: 12 against 11.
 
 | | Primary | Secondary |
 |---|---|---|

@@ -54,7 +54,7 @@ Swift attacks, like the one on the Roman encampment (Livy, 41.1.2-5, cf. Oros. 4
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 15 against 14.
+> Its **secondary** attack is the stronger one: 15 against 14.
 
 | | Primary | Secondary |
 |---|---|---|
@@ -109,7 +109,7 @@ offered by **1 pool** covering **5 regions**, at **4,317 dn** to hire and **2 ex
 
 ![Where Mercenary Histri Swordsmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-b97419bf0e15.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 5 regions where this unit appears in a mercenary pool</summary>

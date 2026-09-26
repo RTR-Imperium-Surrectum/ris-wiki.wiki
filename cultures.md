@@ -34,6 +34,6 @@ There are **22** cultures.
 **Settlements** is what the culture's factions hold at the start of the campaign. **Own buildings** counts what only that culture's factions can have. **Beliefs**
 is how many different religions its factions follow.
 
-The **Free Peoples** — land no faction holds at the start — count as **Libyan**, which is why that row has 500 settlements.
+The **Free Peoples** (land no faction holds at the start) count as **Libyan**, which is why that row has 500 settlements.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

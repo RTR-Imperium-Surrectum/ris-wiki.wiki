@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Fish Salter (Urban) → Salted Fish Market (Urban) → Garum Factory (Urban)**
 
@@ -35,7 +35,7 @@ Preserved, these fish can now travel far and wide, feeding nobles, cities, and k
 | Minimum settlement | large town |
 | Upgrades to | Salted Fish Market (Urban) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
 - [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
@@ -49,8 +49,8 @@ Preserved, these fish can now travel far and wide, feeding nobles, cities, and k
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +1 trade income — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
-- Trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
+- +1 trade income, only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
+- Trade bonus 10% due to resource: salt, only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 
@@ -73,7 +73,7 @@ What would otherwise be an expensive meal becomes affordable and a great stream 
 | Minimum settlement | city |
 | Upgrades to | Garum Factory (Urban) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
@@ -86,9 +86,9 @@ What would otherwise be an expensive meal becomes affordable and a great stream 
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +1 trade income — only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) and no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire
-- +2 trade income — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
-- Trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
+- +1 trade income, only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) and no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire
+- +2 trade income, only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
+- Trade bonus 10% due to resource: salt, only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 
@@ -112,7 +112,7 @@ The demand for garum enriches both the factory's owners and the local economy, m
 | Build time | 6 turns |
 | Minimum settlement | large city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) or [Libyans](/Tarnholm/ris-wiki/wiki/factions-libyans)
 - The region has [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Ouenasa](/Tarnholm/ris-wiki/wiki/settlements-Ouenasa)**, held at the campaign start by [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)). That page has the town —
+**Its settlement is [Ouenasa](/Tarnholm/ris-wiki/wiki/settlements-Ouenasa)**, held at the campaign start by [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) 100% · **Trade goods:** Livestock ×3, Grain ×2, Gemstones, Glass, Pottery, Grapes

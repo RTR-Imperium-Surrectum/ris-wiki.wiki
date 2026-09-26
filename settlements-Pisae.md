@@ -37,7 +37,7 @@ The settlement of the region of **[Etruria Septentrionalis](/Tarnholm/ris-wiki/w
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/etruscan_slingers.png" alt="" width="41" height="56"> | [**Etruscan Slingers**](/Tarnholm/ris-wiki/wiki/units-etruscan_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,160 | 425 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/etruscan_spearmen.png" alt="" width="41" height="56"> | [**Etruscan Spearmen**](/Tarnholm/ris-wiki/wiki/units-etruscan_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,393 | 510 |
 
-**9 more units once the building is up** — greyed out, with what each needs.
+**9 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

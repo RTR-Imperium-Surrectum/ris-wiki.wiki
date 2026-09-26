@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic)
-- **1** settlement
-- capital **Messana**
+- **[1 settlement](#starting-settlements)**
+- capital **[Messana](/Tarnholm/ris-wiki/wiki/settlements-Messana)**
 - **3,100** people
-- **2** characters
-- **11** faction units
-- **434** regional units
+- **[2 characters](#starting-characters)**
+- **[11 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Mamertines begins with **1 settlement** and **3,100** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Messana](/Tarnholm/ris-wiki/wiki/settlements-Messana), in [Mamertina](/Tarnholm/ris-wiki/wiki/regions-Mamertina)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
+**[Messana](/Tarnholm/ris-wiki/wiki/settlements-Messana), in [Mamertina](/Tarnholm/ris-wiki/wiki/regions-Mamertina)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 
@@ -54,6 +54,14 @@ Mamertines's homeland is **1** region. Only there can it install the [Homeland](
 ![Homeland of Mamertines](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-5a7d471ae7d3.webp)
 
 [Mamertina](/Tarnholm/ris-wiki/wiki/regions-Mamertina)
+
+## Starting diplomacy
+
+**At war with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/syracuse.png" alt="" width="24" height="24" style="vertical-align:middle"> Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse)
+
+Allied to no one.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

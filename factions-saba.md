@@ -19,12 +19,12 @@
 - difficulty **Difficult**
 - **[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab)
-- **6** settlements
-- capital **Marib**
+- **[6 settlements](#starting-settlements)**
+- capital **[Marib](/Tarnholm/ris-wiki/wiki/settlements-Marib)**
 - **15,400** people
-- **3** characters
-- **20** faction units
-- **432** regional units
+- **[3 characters](#starting-characters)**
+- **[20 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -66,17 +66,17 @@ Saba begins with **6 settlements** and **15,400** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Marib](/Tarnholm/ris-wiki/wiki/settlements-Marib), in [Sabaia](/Tarnholm/ris-wiki/wiki/regions-Sabaia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Incense Resin Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Mead Brewer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
+**[Marib](/Tarnholm/ris-wiki/wiki/settlements-Marib), in [Sabaia](/Tarnholm/ris-wiki/wiki/regions-Sabaia)**: [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Incense Resin Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Mead Brewer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
 
-**[Marasdou](/Tarnholm/ris-wiki/wiki/settlements-Marasdou), in [Swirwakh](/Tarnholm/ris-wiki/wiki/regions-Swirwakh)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
+**[Marasdou](/Tarnholm/ris-wiki/wiki/settlements-Marasdou), in [Swirwakh](/Tarnholm/ris-wiki/wiki/regions-Swirwakh)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
-**[Athloula](/Tarnholm/ris-wiki/wiki/settlements-Athloula), in [Yathil](/Tarnholm/ris-wiki/wiki/regions-Yathil)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
+**[Athloula](/Tarnholm/ris-wiki/wiki/settlements-Athloula), in [Yathil](/Tarnholm/ris-wiki/wiki/regions-Yathil)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
 
-**[Menambis](/Tarnholm/ris-wiki/wiki/settlements-Menambis), in [Manahiytim](/Tarnholm/ris-wiki/wiki/regions-Manahiytim)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
+**[Menambis](/Tarnholm/ris-wiki/wiki/settlements-Menambis), in [Manahiytim](/Tarnholm/ris-wiki/wiki/regions-Manahiytim)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
 
-**[Sakatia](/Tarnholm/ris-wiki/wiki/settlements-Sakatia), in [Elisaria](/Tarnholm/ris-wiki/wiki/regions-Elisaria)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Sakatia](/Tarnholm/ris-wiki/wiki/settlements-Sakatia), in [Elisaria](/Tarnholm/ris-wiki/wiki/regions-Elisaria)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
-**[Sabai](/Tarnholm/ris-wiki/wiki/settlements-Sabai), in [Sabaike Aithiopia](/Tarnholm/ris-wiki/wiki/regions-Sabaike_Aithiopia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Sabai](/Tarnholm/ris-wiki/wiki/settlements-Sabai), in [Sabaike Aithiopia](/Tarnholm/ris-wiki/wiki/regions-Sabaike_Aithiopia)**: [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 
@@ -87,6 +87,14 @@ Saba's homeland is **3** regions. Only there can it install the [Homeland](/Tarn
 ![Homeland of Saba](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-1c311f7d7912.webp)
 
 [Manahiytim](/Tarnholm/ris-wiki/wiki/regions-Manahiytim) · [Sabaia](/Tarnholm/ris-wiki/wiki/regions-Sabaia) · [Swirwakh](/Tarnholm/ris-wiki/wiki/regions-Swirwakh)
+
+## Starting diplomacy
+
+**At war with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/hadhramaut.png" alt="" width="24" height="24" style="vertical-align:middle"> Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/himyar.png" alt="" width="24" height="24" style="vertical-align:middle"> Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/qataban.png" alt="" width="24" height="24" style="vertical-align:middle"> Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban)
+
+Allied to no one.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

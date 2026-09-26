@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Rutubis](/Tarnholm/ris-wiki/wiki/settlements-Rutubis)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Rutubis](/Tarnholm/ris-wiki/wiki/settlements-Rutubis)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 100% · **Trade goods:** Elephants ×2, Perfumes & Medicinal Herbs ×2, Silver, Spices, Stone

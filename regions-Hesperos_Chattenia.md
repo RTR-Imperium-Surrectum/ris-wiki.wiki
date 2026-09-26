@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sabai-Chattenia](/Tarnholm/ris-wiki/wiki/settlements-Sabai-Chattenia)**, held at the campaign start by [Gerrha](/Tarnholm/ris-wiki/wiki/factions-gerrha) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)). That page has the town —
+**Its settlement is [Sabai-Chattenia](/Tarnholm/ris-wiki/wiki/settlements-Sabai-Chattenia)**, held at the campaign start by [Gerrha](/Tarnholm/ris-wiki/wiki/factions-gerrha) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Camels ×2

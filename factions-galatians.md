@@ -19,12 +19,12 @@
 - difficulty **Difficult**
 - **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **6** settlements
-- capital **Tektosagikon Phrourion**
+- **[6 settlements](#starting-settlements)**
+- capital **[Tektosagikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Tektosagikon_Phrourion)**
 - **13,600** people
-- **6** characters
-- **21** faction units
-- **431** regional units
+- **[6 characters](#starting-characters)**
+- **[21 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -60,17 +60,17 @@ Galatians begins with **6 settlements** and **13,600** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Tektosagikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Tektosagikon_Phrourion), in [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Tektosagikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Tektosagikon_Phrourion), in [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia)**: [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Ankyra](/Tarnholm/ris-wiki/wiki/settlements-Ankyra), in [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
+**[Ankyra](/Tarnholm/ris-wiki/wiki/settlements-Ankyra), in [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia)**: [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
-**[Bithynion](/Tarnholm/ris-wiki/wiki/settlements-Bithynion), in [Salone](/Tarnholm/ris-wiki/wiki/regions-Salone)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
+**[Bithynion](/Tarnholm/ris-wiki/wiki/settlements-Bithynion), in [Salone](/Tarnholm/ris-wiki/wiki/regions-Salone)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
-**[Bloukion](/Tarnholm/ris-wiki/wiki/settlements-Bloukion), in [Anatolike Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tolistobogia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Bloukion](/Tarnholm/ris-wiki/wiki/settlements-Bloukion), in [Anatolike Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tolistobogia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Peion](/Tarnholm/ris-wiki/wiki/settlements-Peion), in [Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Tolistobogia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Peion](/Tarnholm/ris-wiki/wiki/settlements-Peion), in [Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Tolistobogia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Ekkobriga](/Tarnholm/ris-wiki/wiki/settlements-Ekkobriga), in [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex)
+**[Ekkobriga](/Tarnholm/ris-wiki/wiki/settlements-Ekkobriga), in [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex)
 
 </details>
 
@@ -81,6 +81,14 @@ Galatians's homeland is **4** regions. Only there can it install the [Homeland](
 ![Homeland of Galatians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-97db04bc0def.webp)
 
 [Anatolike Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tolistobogia) · [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia) · [Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Tolistobogia) · [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia)
+
+## Starting diplomacy
+
+**Allied with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bithynia.png" alt="" width="24" height="24" style="vertical-align:middle"> Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/pontus.png" alt="" width="24" height="24" style="vertical-align:middle"> Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/tylis.png" alt="" width="24" height="24" style="vertical-align:middle"> Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis)
+
+**At war with** (7): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/antigonid.png" alt="" width="24" height="24" style="vertical-align:middle"> Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/asti.png" alt="" width="24" height="24" style="vertical-align:middle"> Asti](/Tarnholm/ris-wiki/wiki/factions-asti) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cabyle.png" alt="" width="24" height="24" style="vertical-align:middle"> Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/odrysians.png" alt="" width="24" height="24" style="vertical-align:middle"> Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/pergamon.png" alt="" width="24" height="24" style="vertical-align:middle"> Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/priene.png" alt="" width="24" height="24" style="vertical-align:middle"> Priene](/Tarnholm/ris-wiki/wiki/factions-priene) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/seleucid_rebels.png" alt="" width="24" height="24" style="vertical-align:middle"> Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

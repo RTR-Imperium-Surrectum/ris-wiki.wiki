@@ -83,7 +83,7 @@ offered by **1 pool** covering **10 regions**, at **10,250 dn** to hire and **3 
 
 ![Where Mercenary Massagetae Cataphracts can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d16584dd867b.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 10 regions where this unit appears in a mercenary pool</summary>

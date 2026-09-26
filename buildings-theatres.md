@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-4 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Town Theatre (Leisure) → Odeon (Leisure) → Theatre (Leisure) → Great Theatre (Leisure)**
 
@@ -34,16 +34,16 @@ A town theatre is a somewhat crude wooden structure used for all the drama and c
 | Minimum settlement | large town |
 | Upgrades to | Odeon (Leisure) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), only one entertainment building per settlement: no other may already be built or being built here and [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here — or — [Any Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), only one entertainment building per settlement: no other may already be built or being built here and [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
 - +2 public order (happiness)
 - taxable income -6 to -2, depending on how many settlements your empire holds
 
-**Religious belief** — spreads 42 beliefs, by how much depending on what the region already believes.
+**Religious belief:** spreads 42 beliefs, by how much depending on what the region already believes.
 
 <details>
 <summary>Show the 42 beliefs</summary>
@@ -110,16 +110,16 @@ Drama contests draw works from some of the finest playwrights in the world, and 
 | Minimum settlement | city |
 | Upgrades to | Theatre (Leisure) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), only one entertainment building per settlement: no other may already be built or being built here and [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here — or — [Any Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), only one entertainment building per settlement: no other may already be built or being built here and [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
 - +4 public order (happiness)
 - taxable income -8 to -4, depending on how many settlements your empire holds
 
-**Religious belief** — spreads 42 beliefs, by how much depending on what the region already believes.
+**Religious belief:** spreads 42 beliefs, by how much depending on what the region already believes.
 
 <details>
 <summary>Show the 42 beliefs</summary>
@@ -184,9 +184,9 @@ The Greeks have admittedly brought the world many things, not least of which is 
 | Minimum settlement | large city |
 | Upgrades to | Great Theatre (Leisure) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
-- You play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) or [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), only one entertainment building per settlement: no other may already be built or being built here and [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here — or — [Any Large Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+- You play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) or [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), only one entertainment building per settlement: no other may already be built or being built here and [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Large Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
@@ -195,12 +195,12 @@ The Greeks have admittedly brought the world many things, not least of which is 
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +5 public order (happiness) — only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) or [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
-- +6 public order (happiness) — only when you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) or [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
+- +5 public order (happiness), only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) or [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
+- +6 public order (happiness), only when you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) or [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
 
 </details>
 
-**Religious belief** — spreads 42 beliefs, by how much depending on what the region already believes.
+**Religious belief:** spreads 42 beliefs, by how much depending on what the region already believes.
 
 <details>
 <summary>Show the 42 beliefs</summary>
@@ -264,7 +264,7 @@ The artform of drama and music have long since stopped to be the sole province o
 | Build time | 7 turns |
 | Minimum settlement | huge city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -279,12 +279,12 @@ The artform of drama and music have long since stopped to be the sole province o
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +6 public order (happiness) — only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
-- +7 public order (happiness) — only when you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
+- +6 public order (happiness), only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
+- +7 public order (happiness), only when you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
 
 </details>
 
-**Religious belief** — spreads 42 beliefs, by how much depending on what the region already believes.
+**Religious belief:** spreads 42 beliefs, by how much depending on what the region already believes.
 
 <details>
 <summary>Show the 42 beliefs</summary>

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Agni](/Tarnholm/ris-wiki/wiki/regions-Agni)**, held at the campaign start by [Arshi](/Tarnholm/ris-wiki/wiki/factions-arshi) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)) — **their capital**.
+The settlement of the region of **[Agni](/Tarnholm/ris-wiki/wiki/regions-Agni)**, held at the campaign start by [Arshi](/Tarnholm/ris-wiki/wiki/factions-arshi) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,200 · **Buildings:** 9
 
@@ -42,7 +42,7 @@ The settlement of the region of **[Agni](/Tarnholm/ris-wiki/wiki/regions-Agni)**
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_axemen.png" alt="" width="41" height="56"> | [**Steppe Axemen**](/Tarnholm/ris-wiki/wiki/units-scythian_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,500 | 549 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_medium_cavalry.png" alt="" width="41" height="56"> | [**Steppe Cavalry**](/Tarnholm/ris-wiki/wiki/units-scythian_medium_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,106 | 848 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

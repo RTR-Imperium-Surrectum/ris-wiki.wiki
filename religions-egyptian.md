@@ -7,7 +7,7 @@ Part of the Egyptian group. Held in **29** of 1,305 regions · its people live i
 
 ## Where it is on the map
 
-**29** of the 1,305 regions hold this belief — **2.2%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**29** of the 1,305 regions hold this belief, **2.2%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Egyptian group. Held in **29** of 1,305 regions · its people live i
 | Minority | 9 | 31% |
 
 <details>
-<summary>Majority — 20 regions</summary>
+<summary>Majority: 20 regions</summary>
 
 [Apollonopolites-Latopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Apollonopolites-Latopolites_Nomoi) · [Arsinoites-Aphroditopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Arsinoites-Aphroditopolites_Nomoi) · [Athribites-Leontopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Athribites-Leontopolites_Nomoi) · [Boubastites-Arabia Nomoi](/Tarnholm/ris-wiki/wiki/regions-Boubastites-Arabia_Nomoi) · [Hermopolites-Kynopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Hermopolites-Kynopolites_Nomoi) · [Heroon Kolpos](/Tarnholm/ris-wiki/wiki/regions-Heroon_Kolpos) · [Heroopolites-Heliopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Heroopolites-Heliopolites_Nomoi) · [Hesperos Aigyptos](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Aigyptos) · [Koptites-Tentyrites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Koptites-Tentyrites_Nomoi) · [Lykopolites-Hypselites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Lykopolites-Hypselites_Nomoi) · [Memphites-Letopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Memphites-Letopolites_Nomoi) · [Mendesios-Diospolites Kato Nomoi](/Tarnholm/ris-wiki/wiki/regions-Mendesios-Diospolites_Kato_Nomoi) · [Ombites Nomos](/Tarnholm/ris-wiki/wiki/regions-Ombites_Nomos) · [Oxyrhynchites-Herakleopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Oxyrhynchites-Herakleopolites_Nomoi) · [Panopolites-Antaiopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Panopolites-Antaiopolites_Nomoi) · [Pelousiake](/Tarnholm/ris-wiki/wiki/regions-Pelousiake) · [Peri Thebas-Pathyrites Nomos](/Tarnholm/ris-wiki/wiki/regions-Peri_Thebas-Pathyrites_Nomos) · [Saites-Xoites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Saites-Xoites_Nomoi) · [Sebennytes-Bousirites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Sebennytes-Bousirites_Nomoi) · [Tanites-Sethroites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Tanites-Sethroites_Nomoi)
 
 </details>
 
 <details>
-<summary>Minority — 9 regions</summary>
+<summary>Minority: 9 regions</summary>
 
 [Aidaia](/Tarnholm/ris-wiki/wiki/regions-Aidaia) · [Ammonia](/Tarnholm/ris-wiki/wiki/regions-Ammonia) · [Boreia Trogodytike](/Tarnholm/ris-wiki/wiki/regions-Boreia_Trogodytike) · [Deutera Oasis](/Tarnholm/ris-wiki/wiki/regions-Deutera_Oasis) · [Erythra Thalassa](/Tarnholm/ris-wiki/wiki/regions-Erythra_Thalassa) · [Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Menelaites-Prosopites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Menelaites-Prosopites_Nomoi) · [Prote Oasis](/Tarnholm/ris-wiki/wiki/regions-Prote_Oasis) · [Thinites-Diospolites Mikros Nomoi](/Tarnholm/ris-wiki/wiki/regions-Thinites-Diospolites_Mikros_Nomoi)
 
@@ -93,7 +93,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

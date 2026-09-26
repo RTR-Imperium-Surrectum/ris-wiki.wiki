@@ -30,7 +30,7 @@ The Roman army possessed many units raised in Thrace, both before and after the 
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 13 against 10.
+> Its **secondary** attack is the stronger one: 13 against 10.
 
 | | Primary | Secondary |
 |---|---|---|

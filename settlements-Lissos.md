@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Illyria](/Tarnholm/ris-wiki/wiki/regions-Illyria)**, held at the campaign start by [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**.
+The settlement of the region of **[Illyria](/Tarnholm/ris-wiki/wiki/regions-Illyria)**, held at the campaign start by [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,700 · **Buildings:** 13
 
@@ -46,7 +46,7 @@ The settlement of the region of **[Illyria](/Tarnholm/ris-wiki/wiki/regions-Illy
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_warband.png" alt="" width="41" height="56"> | [**Southern Illyrian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-illyrian_warband) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,020 | 373 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/southern_illyrian_spearmen.png" alt="" width="41" height="56"> | [**Southern Illyrian Spearmen**](/Tarnholm/ris-wiki/wiki/units-southern_illyrian_spearmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,659 | 607 |
 
-**6 more units once the building is up** — greyed out, with what each needs.
+**6 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

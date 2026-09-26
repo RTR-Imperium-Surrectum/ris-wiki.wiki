@@ -30,7 +30,7 @@ The heavy chariot crew does not hesitate to engage in melee if so commanded, as 
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 27 against 14.
+> Its **secondary** attack is the stronger one: 27 against 14.
 
 | | Primary | Secondary |
 |---|---|---|

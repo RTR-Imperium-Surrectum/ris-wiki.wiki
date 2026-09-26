@@ -30,7 +30,7 @@ The cataphract was widely adopted by the Seleucid Empire, the Hellenistic succes
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 15 against 14.
+> Its **secondary** attack is the stronger one: 15 against 14.
 
 | | Primary | Secondary |
 |---|---|---|

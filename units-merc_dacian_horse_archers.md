@@ -83,7 +83,7 @@ offered by **3 pools** covering **35 regions**, at **5,431–6,056 dn** to hire 
 
 ![Where Mercenary Dacian Horse Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-a283667284af.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Asti](/Tarnholm/ris-wiki/wiki/factions-asti) · [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) · [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) · [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians).
 

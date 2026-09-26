@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-4 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Grape Orchards (Rural) → Vineyard (Rural) → Winery (Rural) → Wine Exports (Rural)**
 
@@ -44,7 +44,7 @@ The wine produced here may not win awards, but at least it won’t make you blin
 | Minimum settlement | town |
 | Upgrades to | Vineyard (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine)
 - Only one rural industry building per settlement: no other may already be built or being built here
@@ -75,7 +75,7 @@ The vineyard may be humble, but the wine… it’s almost heroic.
 | Minimum settlement | large town |
 | Upgrades to | Winery (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -107,7 +107,7 @@ This city’s fame for wine has grown faster than the vines themselves, drawing 
 | Minimum settlement | city |
 | Upgrades to | Wine Exports (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -136,7 +136,7 @@ The wine may go, but the prosperity stays, and that’s a trade the locals are m
 | Build time | 8 turns |
 | Minimum settlement | large city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine)

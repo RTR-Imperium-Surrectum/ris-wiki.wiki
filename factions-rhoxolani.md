@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian)
-- **1** settlement
-- capital **Hygreis**
+- **[1 settlement](#starting-settlements)**
+- capital **[Hygreis](/Tarnholm/ris-wiki/wiki/settlements-Hygreis)**
 - **2,900** people
-- **2** characters
-- **12** faction units
-- **438** regional units
+- **[2 characters](#starting-characters)**
+- **[12 faction units](#faction-units)**
+- **[438 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Rhoxolani begins with **1 settlement** and **2,900** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Hygreis](/Tarnholm/ris-wiki/wiki/settlements-Hygreis), in [Rhoxolania](/Tarnholm/ris-wiki/wiki/regions-Rhoxolania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Hygreis](/Tarnholm/ris-wiki/wiki/settlements-Hygreis), in [Rhoxolania](/Tarnholm/ris-wiki/wiki/regions-Rhoxolania)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 
@@ -54,6 +54,14 @@ Rhoxolani's homeland is **1** region. Only there can it install the [Homeland](/
 ![Homeland of Rhoxolani](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-bded631db80f.webp)
 
 [Rhoxolania](/Tarnholm/ris-wiki/wiki/regions-Rhoxolania)
+
+## Starting diplomacy
+
+**Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/iazyges.png" alt="" width="24" height="24" style="vertical-align:middle"> Iazyges](/Tarnholm/ris-wiki/wiki/factions-iazyges) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/royal_sarmatians.png" alt="" width="24" height="24" style="vertical-align:middle"> Royal Sarmatians](/Tarnholm/ris-wiki/wiki/factions-royal_sarmatians)
+
+**At war with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/royal_scythians.png" alt="" width="24" height="24" style="vertical-align:middle"> Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians)
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

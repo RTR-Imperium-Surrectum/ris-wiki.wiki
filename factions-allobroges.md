@@ -19,12 +19,12 @@
 - difficulty **Difficult**
 - **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **3** settlements
-- capital **Vienna**
+- **[3 settlements](#starting-settlements)**
+- capital **[Vienna](/Tarnholm/ris-wiki/wiki/settlements-Vienna)**
 - **8,700** people
-- **5** characters
-- **19** faction units
-- **431** regional units
+- **[5 characters](#starting-characters)**
+- **[19 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -55,11 +55,11 @@ Allobroges begins with **3 settlements** and **8,700** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Vienna](/Tarnholm/ris-wiki/wiki/settlements-Vienna), in [Allobrogia](/Tarnholm/ris-wiki/wiki/regions-Allobrogia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production)
+**[Vienna](/Tarnholm/ris-wiki/wiki/settlements-Vienna), in [Allobrogia](/Tarnholm/ris-wiki/wiki/regions-Allobrogia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production)
 
-**[Genava](/Tarnholm/ris-wiki/wiki/settlements-Genava), in [Lemannus Inferior](/Tarnholm/ris-wiki/wiki/regions-Lemannus_Inferior)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Genava](/Tarnholm/ris-wiki/wiki/settlements-Genava), in [Lemannus Inferior](/Tarnholm/ris-wiki/wiki/regions-Lemannus_Inferior)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Brioratis](/Tarnholm/ris-wiki/wiki/settlements-Brioratis), in [Ambarria](/Tarnholm/ris-wiki/wiki/regions-Ambarria)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
+**[Brioratis](/Tarnholm/ris-wiki/wiki/settlements-Brioratis), in [Ambarria](/Tarnholm/ris-wiki/wiki/regions-Ambarria)**: [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
 </details>
 
@@ -70,6 +70,14 @@ Allobroges's homeland is **2** regions. Only there can it install the [Homeland]
 ![Homeland of Allobroges](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-8690e0d8dfb4.webp)
 
 [Allobrogia](/Tarnholm/ris-wiki/wiki/regions-Allobrogia) · [Lemannus Inferior](/Tarnholm/ris-wiki/wiki/regions-Lemannus_Inferior)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/salluvii.png" alt="" width="24" height="24" style="vertical-align:middle"> Salluvii](/Tarnholm/ris-wiki/wiki/factions-salluvii)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

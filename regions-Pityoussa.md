@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Lampsakos](/Tarnholm/ris-wiki/wiki/settlements-Lampsakos)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
+**Its settlement is [Lampsakos](/Tarnholm/ris-wiki/wiki/settlements-Lampsakos)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 95%, [Mysian](/Tarnholm/ris-wiki/wiki/religions-mysian) 5% · **Trade goods:** Fish ×3, Grapes ×3, Timber

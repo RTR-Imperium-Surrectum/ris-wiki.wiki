@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian)
-- **2** settlements
-- capital **Basilikon Sauromaton Taphai**
+- **[2 settlements](#starting-settlements)**
+- capital **[Basilikon Sauromaton Taphai](/Tarnholm/ris-wiki/wiki/settlements-Basilikon_Sauromaton_Taphai)**
 - **6,600** people
-- **2** characters
-- **12** faction units
-- **438** regional units
+- **[2 characters](#starting-characters)**
+- **[12 faction units](#faction-units)**
+- **[438 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Royal Sarmatians begins with **2 settlements** and **6,600** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Basilikon Sauromaton Taphai](/Tarnholm/ris-wiki/wiki/settlements-Basilikon_Sauromaton_Taphai), in [Basilike Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Sauromataia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
+**[Basilikon Sauromaton Taphai](/Tarnholm/ris-wiki/wiki/settlements-Basilikon_Sauromaton_Taphai), in [Basilike Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Sauromataia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
-**[Sauromaton Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sauromaton_Taphai), in [Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Sauromataia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Sauromaton Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sauromaton_Taphai), in [Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Sauromataia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 
@@ -57,6 +57,14 @@ Royal Sarmatians's homeland is **2** regions. Only there can it install the [Hom
 ![Homeland of Royal Sarmatians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-674e30feff2a.webp)
 
 [Basilike Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Sauromataia) · [Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Sauromataia)
+
+## Starting diplomacy
+
+**Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/iazyges.png" alt="" width="24" height="24" style="vertical-align:middle"> Iazyges](/Tarnholm/ris-wiki/wiki/factions-iazyges) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/rhoxolani.png" alt="" width="24" height="24" style="vertical-align:middle"> Rhoxolani](/Tarnholm/ris-wiki/wiki/factions-rhoxolani)
+
+**At war with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/royal_scythians.png" alt="" width="24" height="24" style="vertical-align:middle"> Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians)
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

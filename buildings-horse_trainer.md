@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Horse Trainer (Rural) → Horse Breeder (Rural) → Fine Horses Exports (Rural)**
 
@@ -37,7 +37,7 @@ Soon, every soldier and noble dreams of riding a horse bred here, galloping into
 | Minimum settlement | town |
 | Upgrades to | Horse Breeder (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
 - Only one rural industry building per settlement: no other may already be built or being built here
@@ -65,7 +65,7 @@ These horses are fit for everything, from chariot races to the heat of battle, e
 | Minimum settlement | large town |
 | Upgrades to | Fine Horses Exports (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -78,8 +78,8 @@ These horses are fit for everything, from chariot races to the heat of battle, e
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +2 public order (happiness) — only when you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
-- Additional happiness as people of your culture enjoy fermented mare milk — only when you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
+- +2 public order (happiness), only when you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
+- Additional happiness as people of your culture enjoy fermented mare milk, only when you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
 
 </details>
 
@@ -105,7 +105,7 @@ For with every hoofbeat, these horses bring prestige, power, and profit to the e
 | Build time | 8 turns |
 | Minimum settlement | city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
@@ -121,8 +121,8 @@ For with every hoofbeat, these horses bring prestige, power, and profit to the e
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +2 public order (happiness) — only when you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
-- Additional happiness as people of your culture enjoy fermented mare milk — only when you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
+- +2 public order (happiness), only when you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
+- Additional happiness as people of your culture enjoy fermented mare milk, only when you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
 
 </details>
 

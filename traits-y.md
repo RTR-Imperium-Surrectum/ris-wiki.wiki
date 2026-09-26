@@ -1,4 +1,4 @@
-# Traits — Y
+# Traits: Y
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -7,7 +7,7 @@
 
 ### Youthful
 
-Appears on family members — generals, governors, leaders · **9** levels. Once it reaches **Youthful** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **9** levels. Once it reaches **Youthful** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -24,23 +24,23 @@ Appears on family members — generals, governors, leaders · **9** levels. Once
 <details>
 <summary>What the game says at each level</summary>
 
-**Youthful** — Ah, to be full of vim and vigor! This youthful man embodies the exuberance and energy of youth, with the kind of optimism that only comes with inexperience. When you’re young, you feel invincible... until you don't.
+**Youthful**: Ah, to be full of vim and vigor! This youthful man embodies the exuberance and energy of youth, with the kind of optimism that only comes with inexperience. When you’re young, you feel invincible... until you don't.
 
-**Adult** — This man has reached full maturity, being at the peak of his vigour and valour. With his youth years behind him, he's strong, fit, and ready to prove what he's capable of.
+**Adult**: This man has reached full maturity, being at the peak of his vigour and valour. With his youth years behind him, he's strong, fit, and ready to prove what he's capable of.
 
-**Fully Mature** — This man's may not have the reckless energy of youth, but his maturity brings a firm hand and a calm mind.
+**Fully Mature**: This man's may not have the reckless energy of youth, but his maturity brings a firm hand and a calm mind.
 
-**Middle-Aged** — Having seen a few more winters than he’d like to admit, this man is starting to feel the passage of time.
+**Middle-Aged**: Having seen a few more winters than he’d like to admit, this man is starting to feel the passage of time.
 
-**Getting Older** — This man has noticed that he doesn’t bounce back quite as quickly as he used to. Whether it’s the morning creaks or the evening groans, the signs are all there, age is catching up, and it’s not taking no for an answer.
+**Getting Older**: This man has noticed that he doesn’t bounce back quite as quickly as he used to. Whether it’s the morning creaks or the evening groans, the signs are all there, age is catching up, and it’s not taking no for an answer.
 
-**Feeling His Age** — With years comes wisdom, or at least that’s what this man tells everyone. While he’s not as quick on his feet, his old age grants him additional influence, commanding respect among his peers, who seek the wisdom of old times, even if it takes him a little longer to get to the assembly. At this age, the mind may stay sharp, but the body... not so much.
+**Feeling His Age**: With years comes wisdom, or at least that’s what this man tells everyone. While he’s not as quick on his feet, his old age grants him additional influence, commanding respect among his peers, who seek the wisdom of old times, even if it takes him a little longer to get to the assembly. At this age, the mind may stay sharp, but the body... not so much.
 
-**Elderly** — With one foot in the grave, this man’s best days are behind him, and now he battles against the encroaching shadow of death. While his management and command skills aren't as good as before, his old age still grants him additional influence, especially among the youngest who seek the wisdom and experience of the elders. When you’re elderly, you’ve got all the answers, if only you could remember the question.
+**Elderly**: With one foot in the grave, this man’s best days are behind him, and now he battles against the encroaching shadow of death. While his management and command skills aren't as good as before, his old age still grants him additional influence, especially among the youngest who seek the wisdom and experience of the elders. When you’re elderly, you’ve got all the answers, if only you could remember the question.
 
-**One Foot in the Grave** — This man is practically a living fossil. Death has not yet come for him, but it would be hard to tell by looking at him! Time has taken its toll, and while his physical form may be faltering, his years of experience have made him a respected, if somewhat slow-moving, figure. When you've reached this age, you’ve got plenty of stories to tell, but good luck getting to the end without a nap.
+**One Foot in the Grave**: This man is practically a living fossil. Death has not yet come for him, but it would be hard to tell by looking at him! Time has taken its toll, and while his physical form may be faltering, his years of experience have made him a respected, if somewhat slow-moving, figure. When you've reached this age, you’ve got plenty of stories to tell, but good luck getting to the end without a nap.
 
-**Walking Mummy** — This man is more ancient than the ruins he oversees. He moves with all the speed of a turtle in a snowstorm, and while death has not yet claimed him, his frail form and slow steps suggest that it's not far off. Still, his wisdom is as deep as the wrinkles on his face. When you’re a mummy, the only thing faster than you is the gossip about how you’re still alive.
+**Walking Mummy**: This man is more ancient than the ruins he oversees. He moves with all the speed of a turtle in a snowstorm, and while death has not yet claimed him, his frail form and slow steps suggest that it's not far off. Still, his wisdom is as deep as the wrinkles on his face. When you’re a mummy, the only thing faster than you is the gossip about how you’re still alive.
 
 
 </details>
@@ -48,7 +48,7 @@ Appears on family members — generals, governors, leaders · **9** levels. Once
 Retinue whose arrival is tied to this trait: [Celtiberian Horse](/Tarnholm/ris-wiki/wiki/ancillaries-c#celtiberian-horse).
 
 <details>
-<summary>How it is gained — on coming of age, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
+<summary>How it is gained: on coming of age, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|

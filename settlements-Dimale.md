@@ -44,7 +44,7 @@ The settlement of the region of **[Parthinia](/Tarnholm/ris-wiki/wiki/regions-Pa
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/southern_illyrian_warband.png" alt="" width="41" height="56"> | [**Southern Illyrian Levy**](/Tarnholm/ris-wiki/wiki/units-southern_illyrian_warband) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,553 | 568 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/southern_illyrian_spearmen.png" alt="" width="41" height="56"> | [**Southern Illyrian Spearmen**](/Tarnholm/ris-wiki/wiki/units-southern_illyrian_spearmen) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,659 | 607 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

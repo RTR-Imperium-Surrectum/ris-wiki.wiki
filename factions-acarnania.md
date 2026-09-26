@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
-- **3** settlements
-- capital **Stratos**
+- **[3 settlements](#starting-settlements)**
+- capital **[Stratos](/Tarnholm/ris-wiki/wiki/settlements-Stratos)**
 - **8,700** people
-- **5** characters
-- **14** faction units
-- **434** regional units
+- **[5 characters](#starting-characters)**
+- **[14 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -45,11 +45,11 @@ Acarnanian League begins with **3 settlements** and **8,700** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Stratos](/Tarnholm/ris-wiki/wiki/settlements-Stratos), in [Akarnania](/Tarnholm/ris-wiki/wiki/regions-Akarnania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres)
+**[Stratos](/Tarnholm/ris-wiki/wiki/settlements-Stratos), in [Akarnania](/Tarnholm/ris-wiki/wiki/regions-Akarnania)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres)
 
-**[Oiniadai](/Tarnholm/ris-wiki/wiki/settlements-Oiniadai), in [Acheloos](/Tarnholm/ris-wiki/wiki/regions-Acheloos)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism)
+**[Oiniadai](/Tarnholm/ris-wiki/wiki/settlements-Oiniadai), in [Acheloos](/Tarnholm/ris-wiki/wiki/regions-Acheloos)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism)
 
-**[Leukas](/Tarnholm/ris-wiki/wiki/settlements-Leukas)** — [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
+**[Leukas](/Tarnholm/ris-wiki/wiki/settlements-Leukas)**: [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 
@@ -60,6 +60,14 @@ Acarnanian League's homeland is **2** regions. Only there can it install the [Ho
 ![Homeland of Acarnanian League](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-f2acbfd5b49f.webp)
 
 [Acheloos](/Tarnholm/ris-wiki/wiki/regions-Acheloos) · [Akarnania](/Tarnholm/ris-wiki/wiki/regions-Akarnania)
+
+## Starting diplomacy
+
+**Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/aetolia.png" alt="" width="24" height="24" style="vertical-align:middle"> Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/epirus.png" alt="" width="24" height="24" style="vertical-align:middle"> Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

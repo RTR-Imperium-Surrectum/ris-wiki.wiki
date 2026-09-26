@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian)
-- **2** settlements
-- capital **Castulo**
+- **[2 settlements](#starting-settlements)**
+- capital **[Castulo](/Tarnholm/ris-wiki/wiki/settlements-Castulo)**
 - **8,600** people
-- **2** characters
-- **15** faction units
-- **433** regional units
+- **[2 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Oretani begins with **2 settlements** and **8,600** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Castulo](/Tarnholm/ris-wiki/wiki/settlements-Castulo), in [Oretania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Oretania_Meridionalis)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Deep Mining Complex (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Olive Press (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
+**[Castulo](/Tarnholm/ris-wiki/wiki/settlements-Castulo), in [Oretania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Oretania_Meridionalis)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Deep Mining Complex (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Olive Press (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
-**[Oretum](/Tarnholm/ris-wiki/wiki/settlements-Oretum), in [Oretania](/Tarnholm/ris-wiki/wiki/regions-Oretania)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Oretum](/Tarnholm/ris-wiki/wiki/settlements-Oretum), in [Oretania](/Tarnholm/ris-wiki/wiki/regions-Oretania)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -57,6 +57,12 @@ Oretani's homeland is **4** regions. Only there can it install the [Homeland](/T
 ![Homeland of Oretani](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-18a9800d6a28.webp)
 
 [Oretania](/Tarnholm/ris-wiki/wiki/regions-Oretania) · [Oretania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Oretania_Meridionalis) · [Oretania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Oretania_Orientalis) · [Turdulia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Turdulia_Orientalis)
+
+## Starting diplomacy
+
+Oretani begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

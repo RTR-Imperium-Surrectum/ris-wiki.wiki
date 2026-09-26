@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **3** settlements
-- capital **Diablintium**
+- **[3 settlements](#starting-settlements)**
+- capital **[Diablintium](/Tarnholm/ris-wiki/wiki/settlements-Diablintium)**
 - **6,300** people
-- **2** characters
-- **19** faction units
-- **431** regional units
+- **[2 characters](#starting-characters)**
+- **[19 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -45,11 +45,11 @@ Aulerci begins with **3 settlements** and **6,300** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Diablintium](/Tarnholm/ris-wiki/wiki/settlements-Diablintium), in [Diablintia](/Tarnholm/ris-wiki/wiki/regions-Diablintia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
+**[Diablintium](/Tarnholm/ris-wiki/wiki/settlements-Diablintium), in [Diablintia](/Tarnholm/ris-wiki/wiki/regions-Diablintia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
 
-**[Vindinum](/Tarnholm/ris-wiki/wiki/settlements-Vindinum), in [Cenomania-Eburovicia](/Tarnholm/ris-wiki/wiki/regions-Cenomania-Eburovicia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry)
+**[Vindinum](/Tarnholm/ris-wiki/wiki/settlements-Vindinum), in [Cenomania-Eburovicia](/Tarnholm/ris-wiki/wiki/regions-Cenomania-Eburovicia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry)
 
-**[Scoliva](/Tarnholm/ris-wiki/wiki/settlements-Scoliva), in [Brannovicia](/Tarnholm/ris-wiki/wiki/regions-Brannovicia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Scoliva](/Tarnholm/ris-wiki/wiki/settlements-Scoliva), in [Brannovicia](/Tarnholm/ris-wiki/wiki/regions-Brannovicia)**: [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -60,6 +60,14 @@ Aulerci's homeland is **2** regions. Only there can it install the [Homeland](/T
 ![Homeland of Aulerci](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-05abd36e29f0.webp)
 
 [Cenomania-Eburovicia](/Tarnholm/ris-wiki/wiki/regions-Cenomania-Eburovicia) · [Diablintia](/Tarnholm/ris-wiki/wiki/regions-Diablintia)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/osismii.png" alt="" width="24" height="24" style="vertical-align:middle"> Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii)
+
+**At war with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/belgae.png" alt="" width="24" height="24" style="vertical-align:middle"> Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae)
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Qagranqok](/Tarnholm/ris-wiki/wiki/settlements-Qagranqok)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Qagranqok](/Tarnholm/ris-wiki/wiki/settlements-Qagranqok)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 100% · **Trade goods:** Perfumes & Medicinal Herbs ×3, Silk ×2, Copper

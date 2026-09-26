@@ -30,7 +30,7 @@ These formidable warriors are recruited from the Salluvii, a powerful tribe lead
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 16 against 14.
+> Its **secondary** attack is the stronger one: 16 against 14.
 
 | | Primary | Secondary |
 |---|---|---|

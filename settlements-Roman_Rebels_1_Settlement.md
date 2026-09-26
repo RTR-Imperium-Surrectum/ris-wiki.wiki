@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Roman Rebels 1 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_1_Region)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)) — **their capital**.
+The settlement of the region of **[Roman Rebels 1 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_1_Region)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 400 · **Buildings:** 2
 
@@ -27,7 +27,7 @@ The settlement of the region of **[Roman Rebels 1 Region](/Tarnholm/ris-wiki/wik
 
 _Nothing can be raised here at the campaign start._
 
-**6 more units once the building is up** — greyed out, with what each needs.
+**6 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

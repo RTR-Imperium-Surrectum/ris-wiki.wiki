@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Leontinoi](/Tarnholm/ris-wiki/wiki/settlements-Leontinoi)**, held at the campaign start by [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
+**Its settlement is [Leontinoi](/Tarnholm/ris-wiki/wiki/settlements-Leontinoi)**, held at the campaign start by [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 70%, [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 30% · **Trade goods:** Grain ×4, Honey ×4, Grapes ×2

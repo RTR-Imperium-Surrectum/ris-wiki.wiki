@@ -39,15 +39,15 @@ The settlement of the region of **[Latium Novum](/Tarnholm/ris-wiki/wiki/regions
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_leves.png" alt="" width="41" height="56"> | [**Leves**](/Tarnholm/ris-wiki/wiki/units-roman_leves) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 633 | 232 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_rorarii.png" alt="" width="41" height="56"> | [**Rorarii**](/Tarnholm/ris-wiki/wiki/units-roman_rorarii) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 804 | 294 |
 
-**1 more unit is raised here once something changes** — greyed out below, grouped by what each is waiting on.
+**1 more unit is raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on the [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms)** — 1 unit
+**Waiting on the [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms)** (1 unit)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 |  | [**Leves Armaturae**](/Tarnholm/ris-wiki/wiki/units-roman_leves_armaturae) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 887 | 325 |
 
-**5 more units once the building is up** — greyed out, with what each needs.
+**5 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

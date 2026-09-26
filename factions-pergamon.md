@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian)
-- **2** settlements
-- capital **Pergamon**
+- **[2 settlements](#starting-settlements)**
+- capital **[Pergamon](/Tarnholm/ris-wiki/wiki/settlements-Pergamon)**
 - **7,500** people
-- **4** characters
-- **21** faction units
-- **435** regional units
+- **[4 characters](#starting-characters)**
+- **[21 faction units](#faction-units)**
+- **[435 regional units](#regional-units)**
 
 </div>
 
@@ -62,9 +62,9 @@ Pergamon begins with **2 settlements** and **7,500** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Pergamon](/Tarnholm/ris-wiki/wiki/settlements-Pergamon), in [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Blacksmith (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Leatherworker (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Olive Press (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
+**[Pergamon](/Tarnholm/ris-wiki/wiki/settlements-Pergamon), in [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Blacksmith (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Leatherworker (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Olive Press (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
-**[Kyme](/Tarnholm/ris-wiki/wiki/settlements-Kyme), in [Phrykonis](/Tarnholm/ris-wiki/wiki/regions-Phrykonis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Indirect Rule, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Kyme](/Tarnholm/ris-wiki/wiki/settlements-Kyme), in [Phrykonis](/Tarnholm/ris-wiki/wiki/regions-Phrykonis)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Indirect Rule, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 
@@ -75,6 +75,14 @@ Pergamon's homeland is **1** region. Only there can it install the [Homeland](/T
 ![Homeland of Pergamon](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-202aaacc0981.webp)
 
 [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia)
+
+## Starting diplomacy
+
+**Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cyzicus.png" alt="" width="24" height="24" style="vertical-align:middle"> Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/seleucid.png" alt="" width="24" height="24" style="vertical-align:middle"> Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid)
+
+**At war with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/galatians.png" alt="" width="24" height="24" style="vertical-align:middle"> Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians)
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

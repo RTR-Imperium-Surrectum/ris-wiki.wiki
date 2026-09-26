@@ -47,7 +47,7 @@ The settlement of the region of **[Epikrateia](/Tarnholm/ris-wiki/wiki/regions-E
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_archers.png" alt="" width="41" height="56"> | [**Numidian Archers**](/Tarnholm/ris-wiki/wiki/units-numidian_archers) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,326 | 485 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_cavalry.png" alt="" width="41" height="56"> | [**Numidian Cavalry**](/Tarnholm/ris-wiki/wiki/units-numidian_cavalry) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,669 | 672 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

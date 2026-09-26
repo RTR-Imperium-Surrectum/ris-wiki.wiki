@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Eburum](/Tarnholm/ris-wiki/wiki/settlements-Eburum)**, held at the campaign start by [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
+**Its settlement is [Eburum](/Tarnholm/ris-wiki/wiki/settlements-Eburum)**, held at the campaign start by [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Amber ×2, Grain, Livestock

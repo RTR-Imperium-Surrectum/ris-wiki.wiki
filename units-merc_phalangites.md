@@ -80,7 +80,7 @@ offered by **12 pools** covering **66 regions**, at **5,046–5,627 dn** to hire
 
 ![Where Mercenary Phalangites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-bc39d729b6a9.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) · [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) · [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) · [Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt) · [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) · [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks) · [Hellenistic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad) · [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) · [Taras](/Tarnholm/ris-wiki/wiki/factions-taras).
 

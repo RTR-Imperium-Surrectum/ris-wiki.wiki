@@ -7,7 +7,7 @@ Part of the Hellenic group. Held in **28** of 1,305 regions · its people live i
 
 ## Where it is on the map
 
-**28** of the 1,305 regions hold this belief — **2.1%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**28** of the 1,305 regions hold this belief, **2.1%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,7 +15,7 @@ Part of the Hellenic group. Held in **28** of 1,305 regions · its people live i
 | Minority | 28 | 100% |
 
 <details>
-<summary>Minority — 28 regions</summary>
+<summary>Minority: 28 regions</summary>
 
 [Abastania](/Tarnholm/ris-wiki/wiki/regions-Abastania) · [Adraistaia](/Tarnholm/ris-wiki/wiki/regions-Adraistaia) · [Agalassia](/Tarnholm/ris-wiki/wiki/regions-Agalassia) · [Arbia](/Tarnholm/ris-wiki/wiki/regions-Arbia) · [Arsa](/Tarnholm/ris-wiki/wiki/regions-Arsa) · [Audoumbaria](/Tarnholm/ris-wiki/wiki/regions-Audoumbaria) · [Chatriaia](/Tarnholm/ris-wiki/wiki/regions-Chatriaia) · [Glausaia](/Tarnholm/ris-wiki/wiki/regions-Glausaia) · [Hesperos Assakenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Assakenia) · [Hydaspes](/Tarnholm/ris-wiki/wiki/regions-Hydaspes) · [Indos](/Tarnholm/ris-wiki/wiki/regions-Indos) · [Kapisene](/Tarnholm/ris-wiki/wiki/regions-Kapisene) · [Kaspeiraia](/Tarnholm/ris-wiki/wiki/regions-Kaspeiraia) · [Kathaia](/Tarnholm/ris-wiki/wiki/regions-Kathaia) · [Kounindia](/Tarnholm/ris-wiki/wiki/regions-Kounindia) · [Mallia](/Tarnholm/ris-wiki/wiki/regions-Mallia) · [Mousikania](/Tarnholm/ris-wiki/wiki/regions-Mousikania) · [Pandoouia](/Tarnholm/ris-wiki/wiki/regions-Pandoouia) · [Patalene](/Tarnholm/ris-wiki/wiki/regions-Patalene) · [Portikania](/Tarnholm/ris-wiki/wiki/regions-Portikania) · [Samboia](/Tarnholm/ris-wiki/wiki/regions-Samboia) · [Sibia](/Tarnholm/ris-wiki/wiki/regions-Sibia) · [Sogdia-Indos](/Tarnholm/ris-wiki/wiki/regions-Sogdia-Indos) · [Sopeitheia](/Tarnholm/ris-wiki/wiki/regions-Sopeitheia) · [Sydrakaia](/Tarnholm/ris-wiki/wiki/regions-Sydrakaia) · [Syrastrene](/Tarnholm/ris-wiki/wiki/regions-Syrastrene) · [The Road to Methora](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Methora) · [The Road to Palibothra](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Palibothra)
 
@@ -65,7 +65,7 @@ Part of the Hellenic group. Held in **28** of 1,305 regions · its people live i
 
 </details>
 
-In **6** regions its people live but do not hold the belief — [Gandaritis](/Tarnholm/ris-wiki/wiki/regions-Gandaritis), [Gouraia](/Tarnholm/ris-wiki/wiki/regions-Gouraia), [Anatolike Assakenia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Assakenia), [Assakenia](/Tarnholm/ris-wiki/wiki/regions-Assakenia), [Aspasia](/Tarnholm/ris-wiki/wiki/regions-Aspasia), [Oreitaia](/Tarnholm/ris-wiki/wiki/regions-Oreitaia). **2** regions hold the belief without its people living there — [The Road to Methora](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Methora), [The Road to Palibothra](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Palibothra).
+In **6** regions its people live but do not hold the belief: [Gandaritis](/Tarnholm/ris-wiki/wiki/regions-Gandaritis), [Gouraia](/Tarnholm/ris-wiki/wiki/regions-Gouraia), [Anatolike Assakenia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Assakenia), [Assakenia](/Tarnholm/ris-wiki/wiki/regions-Assakenia), [Aspasia](/Tarnholm/ris-wiki/wiki/regions-Aspasia), [Oreitaia](/Tarnholm/ris-wiki/wiki/regions-Oreitaia). **2** regions hold the belief without its people living there: [The Road to Methora](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Methora), [The Road to Palibothra](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Palibothra).
 
 ## Who follows it
 

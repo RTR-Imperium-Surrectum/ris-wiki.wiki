@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-5 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+5 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Wooden Palisade → Small Stone Wall → Stone Wall → Large Stone Wall → Epic Stone Wall**
 
@@ -33,7 +33,7 @@ A wall of logs around a settlement gives a comforting sense of security, but it 
 | Minimum settlement | town |
 | Upgrades to | Small Stone Wall |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
@@ -60,7 +60,7 @@ These walls represent a settlement's growing prosperity, a step beyond simple wo
 | Minimum settlement | large town |
 | Upgrades to | Stone Wall |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
@@ -74,7 +74,7 @@ These walls represent a settlement's growing prosperity, a step beyond simple wo
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +1 public order (law) — only when the "Settlement condition" campaign setting is on
+- +1 public order (law), only when the "Settlement condition" campaign setting is on
 
 </details>
 
@@ -95,7 +95,7 @@ The need for security - and Roman pride - will mean that stone walls are desirab
 | Minimum settlement | city |
 | Upgrades to | Large Stone Wall |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
@@ -110,7 +110,7 @@ The need for security - and Roman pride - will mean that stone walls are desirab
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +1 public order (law) — only when the "Settlement condition" campaign setting is on
+- +1 public order (law), only when the "Settlement condition" campaign setting is on
 
 </details>
 
@@ -131,7 +131,7 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 | Minimum settlement | large city |
 | Upgrades to | Epic Stone Wall |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -147,7 +147,7 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +2 public order (law) — only when the "Settlement condition" campaign setting is on
+- +2 public order (law), only when the "Settlement condition" campaign setting is on
 
 </details>
 
@@ -167,7 +167,7 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 | Build time | 12 turns |
 | Minimum settlement | huge city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -183,7 +183,7 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +2 public order (law) — only when the "Settlement condition" campaign setting is on
+- +2 public order (law), only when the "Settlement condition" campaign setting is on
 
 </details>
 

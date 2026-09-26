@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/illyrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian)
-- **5** settlements
-- capital **Lissos**
+- **[5 settlements](#starting-settlements)**
+- capital **[Lissos](/Tarnholm/ris-wiki/wiki/settlements-Lissos)**
 - **16,800** people
-- **6** characters
-- **15** faction units
-- **434** regional units
+- **[6 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -47,15 +47,15 @@ Illyrian Kingdom begins with **5 settlements** and **16,800** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Lissos](/Tarnholm/ris-wiki/wiki/settlements-Lissos), in [Illyria](/Tarnholm/ris-wiki/wiki/regions-Illyria)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Direct Rule, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism)
+**[Lissos](/Tarnholm/ris-wiki/wiki/settlements-Lissos), in [Illyria](/Tarnholm/ris-wiki/wiki/regions-Illyria)**: [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Direct Rule, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism)
 
-**[Sesarethos](/Tarnholm/ris-wiki/wiki/settlements-Sesarethos), in [Taulantia](/Tarnholm/ris-wiki/wiki/regions-Taulantia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
+**[Sesarethos](/Tarnholm/ris-wiki/wiki/settlements-Sesarethos), in [Taulantia](/Tarnholm/ris-wiki/wiki/regions-Taulantia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
 
-**[Epidamnos](/Tarnholm/ris-wiki/wiki/settlements-Epidamnos), in [Epidamnia](/Tarnholm/ris-wiki/wiki/regions-Epidamnia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres)
+**[Epidamnos](/Tarnholm/ris-wiki/wiki/settlements-Epidamnos), in [Epidamnia](/Tarnholm/ris-wiki/wiki/regions-Epidamnia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres)
 
-**[Dimale](/Tarnholm/ris-wiki/wiki/settlements-Dimale), in [Parthinia](/Tarnholm/ris-wiki/wiki/regions-Parthinia)** — [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Indirect Rule, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres)
+**[Dimale](/Tarnholm/ris-wiki/wiki/settlements-Dimale), in [Parthinia](/Tarnholm/ris-wiki/wiki/regions-Parthinia)**: [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Indirect Rule, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres)
 
-**[Kreonion](/Tarnholm/ris-wiki/wiki/settlements-Kreonion), in [Basilike Dassaretia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Dassaretia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
+**[Kreonion](/Tarnholm/ris-wiki/wiki/settlements-Kreonion), in [Basilike Dassaretia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Dassaretia)**: [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
 </details>
 
@@ -66,6 +66,14 @@ Illyrian Kingdom's homeland is **1** region. Only there can it install the [Home
 ![Homeland of Illyrian Kingdom](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-8b5f9accaf36.webp)
 
 [Taulantia](/Tarnholm/ris-wiki/wiki/regions-Taulantia)
+
+## Starting diplomacy
+
+**Allied with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/antigonid.png" alt="" width="24" height="24" style="vertical-align:middle"> Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ardiaei.png" alt="" width="24" height="24" style="vertical-align:middle"> Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/labeatae.png" alt="" width="24" height="24" style="vertical-align:middle"> Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae)
+
+**At war with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/epirus.png" alt="" width="24" height="24" style="vertical-align:middle"> Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus)
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

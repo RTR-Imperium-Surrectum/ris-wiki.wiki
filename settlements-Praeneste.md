@@ -42,7 +42,7 @@ The settlement of the region of **[Latium](/Tarnholm/ris-wiki/wiki/regions-Latiu
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/latin_principes.png" alt="" width="41" height="56"> | [**Latin Principes**](/Tarnholm/ris-wiki/wiki/units-latin_principes) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,373 | 503 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/latin_triarii.png" alt="" width="41" height="56"> | [**Latin Triarii**](/Tarnholm/ris-wiki/wiki/units-latin_triarii) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,778 | 651 |
 
-**11 more units once the building is up** — greyed out, with what each needs.
+**11 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

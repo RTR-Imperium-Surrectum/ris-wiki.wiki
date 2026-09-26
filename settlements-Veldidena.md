@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Breunia](/Tarnholm/ris-wiki/wiki/regions-Breunia)**, held at the campaign start by [Breuni](/Tarnholm/ris-wiki/wiki/factions-breuni) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
+The settlement of the region of **[Breunia](/Tarnholm/ris-wiki/wiki/regions-Breunia)**, held at the campaign start by [Breuni](/Tarnholm/ris-wiki/wiki/factions-breuni) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,500 · **Buildings:** 9
 
@@ -55,7 +55,7 @@ The settlement of the region of **[Breunia](/Tarnholm/ris-wiki/wiki/regions-Breu
 
 </details>
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

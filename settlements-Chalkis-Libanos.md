@@ -52,7 +52,7 @@ The settlement of the region of **[Massyas](/Tarnholm/ris-wiki/wiki/regions-Mass
 
 </details>
 
-**8 more units once the building is up** — greyed out, with what each needs.
+**8 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

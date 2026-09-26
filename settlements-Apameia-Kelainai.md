@@ -46,7 +46,7 @@ The settlement of the region of **[Paroreia Phrygia](/Tarnholm/ris-wiki/wiki/reg
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_chalkaspides.png" alt="" width="41" height="56"> | [**Seleucid Chalkaspides**](/Tarnholm/ris-wiki/wiki/units-seleucid_chalkaspides) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 2,007 | 735 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,740 | 637 |
 
-**9 more units once the building is up** — greyed out, with what each needs.
+**9 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

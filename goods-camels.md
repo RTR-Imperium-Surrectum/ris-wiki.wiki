@@ -17,9 +17,9 @@
 ## What it does
 
 
-- **Lets you build** — 3 building levels: [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade), [Large Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade), [Camels Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
-- **Bonuses where it is present** — farming level +3 (Nomad Communal Herding (Husbandry)); trade income +1 (Nomad Communal Herding (Husbandry)); farming level +4 to +5 (Water Covenants (Husbandry)); trade income +1 to +2 (Water Covenants (Husbandry)); farming level +6 to +7 (Breeding Stock Exchanges (Husbandry)); trade income +2 to +3 (Breeding Stock Exchanges (Husbandry)); may stage races (+1) (Racing Course (Leisure)); may stage races (+1) (Stadion (Leisure))
-- **Bonuses only where it is absent** — farming level +2 to +3 (Nomad Communal Herding (Husbandry)); farming level +3 to +5 (Water Covenants (Husbandry)); trade income +1 (Water Covenants (Husbandry)); farming level +5 to +7 (Breeding Stock Exchanges (Husbandry)); trade income +1 (Breeding Stock Exchanges (Husbandry)); may stage races (+1) (Racing Course (Leisure)); may stage races (+1) (Stadion (Leisure))
+- **Lets you build:** 3 building levels: [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade), [Large Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade), [Camels Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
+- **Bonuses where it is present:** farming level +3 (Nomad Communal Herding (Husbandry)); trade income +1 (Nomad Communal Herding (Husbandry)); farming level +4 to +5 (Water Covenants (Husbandry)); trade income +1 to +2 (Water Covenants (Husbandry)); farming level +6 to +7 (Breeding Stock Exchanges (Husbandry)); trade income +2 to +3 (Breeding Stock Exchanges (Husbandry)); may stage races (+1) (Racing Course (Leisure)); may stage races (+1) (Stadion (Leisure))
+- **Bonuses only where it is absent:** farming level +2 to +3 (Nomad Communal Herding (Husbandry)); farming level +3 to +5 (Water Covenants (Husbandry)); trade income +1 (Water Covenants (Husbandry)); farming level +5 to +7 (Breeding Stock Exchanges (Husbandry)); trade income +1 (Breeding Stock Exchanges (Husbandry)); may stage races (+1) (Racing Course (Leisure)); may stage races (+1) (Stadion (Leisure))
 
 ## What it lets you raise
 

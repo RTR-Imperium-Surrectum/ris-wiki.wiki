@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Sinopeia](/Tarnholm/ris-wiki/wiki/regions-Sinopeia)**, held at the campaign start by [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
+The settlement of the region of **[Sinopeia](/Tarnholm/ris-wiki/wiki/regions-Sinopeia)**, held at the campaign start by [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,800 · **Buildings:** 12
 
@@ -48,7 +48,7 @@ The settlement of the region of **[Sinopeia](/Tarnholm/ris-wiki/wiki/regions-Sin
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,740 | 637 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="" width="41" height="56"> | [**Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,107 | 848 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

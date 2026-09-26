@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Amber Collectors (Urban) → Amber Merchants' Exchange (Urban) → Amber Exports (Urban)**
 
@@ -39,7 +39,7 @@ The trader knows the worth of each dazzling piece, even if the gods might shed m
 | Minimum settlement | large town |
 | Upgrades to | Amber Merchants' Exchange (Urban) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Amber](/Tarnholm/ris-wiki/wiki/goods-amber)
@@ -72,7 +72,7 @@ The gods may weep, but the traders certainly won't.
 | Minimum settlement | city |
 | Upgrades to | Amber Exports (Urban) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Amber](/Tarnholm/ris-wiki/wiki/goods-amber)
@@ -102,7 +102,7 @@ The amber trade has grown so lucrative that other regions now look on with envy,
 | Build time | 8 turns |
 | Minimum settlement | large city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Amber](/Tarnholm/ris-wiki/wiki/goods-amber)

@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician)
-- **1** settlement
-- capital **Tyre**
+- **[1 settlement](#starting-settlements)**
+- capital **[Tyre](/Tarnholm/ris-wiki/wiki/settlements-Tyre)**
 - **6,000** people
-- **2** characters
-- **15** faction units
-- **431** regional units
+- **[2 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Tyre begins with **1 settlement** and **6,000** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Tyre](/Tarnholm/ris-wiki/wiki/settlements-Tyre), in [Zur](/Tarnholm/ris-wiki/wiki/regions-Zur)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [State Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Murex Snail Collectors (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Spice Stall (Urban)](/Tarnholm/ris-wiki/wiki/buildings-spices_trading)
+**[Tyre](/Tarnholm/ris-wiki/wiki/settlements-Tyre), in [Zur](/Tarnholm/ris-wiki/wiki/regions-Zur)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [State Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Murex Snail Collectors (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Spice Stall (Urban)](/Tarnholm/ris-wiki/wiki/buildings-spices_trading)
 
 </details>
 
@@ -54,6 +54,14 @@ Tyre's homeland is **1** region. Only there can it install the [Homeland](/Tarnh
 ![Homeland of Tyre](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-0b5f1652ee15.webp)
 
 [Zur](/Tarnholm/ris-wiki/wiki/regions-Zur)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ptolemaic.png" alt="" width="24" height="24" style="vertical-align:middle"> Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

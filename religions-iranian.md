@@ -7,7 +7,7 @@ Part of the Iranian group. Held in **71** of 1,305 regions · its people live in
 
 ## Where it is on the map
 
-**71** of the 1,305 regions hold this belief — **5.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**71** of the 1,305 regions hold this belief, **5.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Iranian group. Held in **71** of 1,305 regions · its people live in
 | Minority | 14 | 20% |
 
 <details>
-<summary>Majority — 57 regions</summary>
+<summary>Majority: 57 regions</summary>
 
 [Amardokaia-Anariakaia](/Tarnholm/ris-wiki/wiki/regions-Amardokaia-Anariakaia) · [Anaouon](/Tarnholm/ris-wiki/wiki/regions-Anaouon) · [Anatolike Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chorasmene) · [Anatolike Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Sogdiane) · [Ano Baktriane](/Tarnholm/ris-wiki/wiki/regions-Ano_Baktriane) · [Ano Persia](/Tarnholm/ris-wiki/wiki/regions-Ano_Persia) · [Apasiakaia](/Tarnholm/ris-wiki/wiki/regions-Apasiakaia) · [Apauarktikene](/Tarnholm/ris-wiki/wiki/regions-Apauarktikene) · [Arachosia](/Tarnholm/ris-wiki/wiki/regions-Arachosia) · [Ariane](/Tarnholm/ris-wiki/wiki/regions-Ariane) · [Baktriane](/Tarnholm/ris-wiki/wiki/regions-Baktriane) · [Boreia Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Boreia_Chorasmene) · [Boreia Hyrkania](/Tarnholm/ris-wiki/wiki/regions-Boreia_Hyrkania) · [Chalonitis](/Tarnholm/ris-wiki/wiki/regions-Chalonitis) · [Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Chorasmene) · [Darapsia](/Tarnholm/ris-wiki/wiki/regions-Darapsia) · [Derbikia](/Tarnholm/ris-wiki/wiki/regions-Derbikia) · [Drangiane](/Tarnholm/ris-wiki/wiki/regions-Drangiane) · [Eoritia](/Tarnholm/ris-wiki/wiki/regions-Eoritia) · [Gedrosia](/Tarnholm/ris-wiki/wiki/regions-Gedrosia) · [Gordyene](/Tarnholm/ris-wiki/wiki/regions-Gordyene) · [Hesperos Ariane](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Ariane) · [Hesperos Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chorasmene) · [Hyrkania](/Tarnholm/ris-wiki/wiki/regions-Hyrkania) · [Kadousia](/Tarnholm/ris-wiki/wiki/regions-Kadousia) · [Karmania](/Tarnholm/ris-wiki/wiki/regions-Karmania) · [Kaspiane-Ouitia](/Tarnholm/ris-wiki/wiki/regions-Kaspiane-Ouitia) · [Komisene](/Tarnholm/ris-wiki/wiki/regions-Komisene) · [Kossaia-Mardia](/Tarnholm/ris-wiki/wiki/regions-Kossaia-Mardia) · [Kyreschata](/Tarnholm/ris-wiki/wiki/regions-Kyreschata) · [Mardyenia](/Tarnholm/ris-wiki/wiki/regions-Mardyenia) · [Margiane](/Tarnholm/ris-wiki/wiki/regions-Margiane) · [Matiane](/Tarnholm/ris-wiki/wiki/regions-Matiane) · [Media](/Tarnholm/ris-wiki/wiki/regions-Media) · [Mese Ariane](/Tarnholm/ris-wiki/wiki/regions-Mese_Ariane) · [Nisaia](/Tarnholm/ris-wiki/wiki/regions-Nisaia) · [Notia Gordyene](/Tarnholm/ris-wiki/wiki/regions-Notia_Gordyene) · [Notia Karmania](/Tarnholm/ris-wiki/wiki/regions-Notia_Karmania) · [Notia Margiane](/Tarnholm/ris-wiki/wiki/regions-Notia_Margiane) · [Notia Parthia](/Tarnholm/ris-wiki/wiki/regions-Notia_Parthia) · [Oreitaia](/Tarnholm/ris-wiki/wiki/regions-Oreitaia) · [Ouxia-Paraitakene](/Tarnholm/ris-wiki/wiki/regions-Ouxia-Paraitakene) · [Oxos](/Tarnholm/ris-wiki/wiki/regions-Oxos) · [Parnia](/Tarnholm/ris-wiki/wiki/regions-Parnia) · [Paropamisadai](/Tarnholm/ris-wiki/wiki/regions-Paropamisadai) · [Parthia](/Tarnholm/ris-wiki/wiki/regions-Parthia) · [Pasargadaia-Kyrtia](/Tarnholm/ris-wiki/wiki/regions-Pasargadaia-Kyrtia) · [Pedias Atropatene](/Tarnholm/ris-wiki/wiki/regions-Pedias_Atropatene) · [Persia](/Tarnholm/ris-wiki/wiki/regions-Persia) · [Rhagiane](/Tarnholm/ris-wiki/wiki/regions-Rhagiane) · [Sagartia](/Tarnholm/ris-wiki/wiki/regions-Sagartia) · [Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Sogdiane) · [Syromedia](/Tarnholm/ris-wiki/wiki/regions-Syromedia) · [Taokene](/Tarnholm/ris-wiki/wiki/regions-Taokene) · [Tapyria-Kyrtia](/Tarnholm/ris-wiki/wiki/regions-Tapyria-Kyrtia) · [Tracheia Atropatene](/Tarnholm/ris-wiki/wiki/regions-Tracheia_Atropatene) · [Xandia-Paria](/Tarnholm/ris-wiki/wiki/regions-Xandia-Paria)
 
 </details>
 
 <details>
-<summary>Minority — 14 regions</summary>
+<summary>Minority: 14 regions</summary>
 
 [Anatolike Baktriane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Baktriane) · [Artakene](/Tarnholm/ris-wiki/wiki/regions-Artakene) · [Boreia Baktriane](/Tarnholm/ris-wiki/wiki/regions-Boreia_Baktriane) · [Charakene](/Tarnholm/ris-wiki/wiki/regions-Charakene) · [Elymais](/Tarnholm/ris-wiki/wiki/regions-Elymais) · [Iaxartes](/Tarnholm/ris-wiki/wiki/regions-Iaxartes) · [Kapisene](/Tarnholm/ris-wiki/wiki/regions-Kapisene) · [Lydia](/Tarnholm/ris-wiki/wiki/regions-Lydia) · [Oxeiane](/Tarnholm/ris-wiki/wiki/regions-Oxeiane) · [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos) · [Sakaia](/Tarnholm/ris-wiki/wiki/regions-Sakaia) · [Tsatsene](/Tarnholm/ris-wiki/wiki/regions-Tsatsene) · [Zelitis](/Tarnholm/ris-wiki/wiki/regions-Zelitis) · [Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun)
 
@@ -117,7 +117,7 @@ Part of the Iranian group. Held in **71** of 1,305 regions · its people live in
 
 </details>
 
-In **6** regions its people live but do not hold the belief — [Mysia](/Tarnholm/ris-wiki/wiki/regions-Mysia), [Ashqalon](/Tarnholm/ris-wiki/wiki/regions-Ashqalon), [Khamat](/Tarnholm/ris-wiki/wiki/regions-Khamat), [Arbelitis](/Tarnholm/ris-wiki/wiki/regions-Arbelitis), [Sousiane](/Tarnholm/ris-wiki/wiki/regions-Sousiane), [Xiongnu Region](/Tarnholm/ris-wiki/wiki/regions-Xiongnu_Region).
+In **6** regions its people live but do not hold the belief: [Mysia](/Tarnholm/ris-wiki/wiki/regions-Mysia), [Ashqalon](/Tarnholm/ris-wiki/wiki/regions-Ashqalon), [Khamat](/Tarnholm/ris-wiki/wiki/regions-Khamat), [Arbelitis](/Tarnholm/ris-wiki/wiki/regions-Arbelitis), [Sousiane](/Tarnholm/ris-wiki/wiki/regions-Sousiane), [Xiongnu Region](/Tarnholm/ris-wiki/wiki/regions-Xiongnu_Region).
 
 ## Who follows it
 
@@ -145,7 +145,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

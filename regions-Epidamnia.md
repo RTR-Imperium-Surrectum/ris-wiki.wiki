@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Epidamnos](/Tarnholm/ris-wiki/wiki/settlements-Epidamnos)**, held at the campaign start by [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)). That page has the town —
+**Its settlement is [Epidamnos](/Tarnholm/ris-wiki/wiki/settlements-Epidamnos)**, held at the campaign start by [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 80%, [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) 20% · **Trade goods:** Fish ×2, Pottery, Slave Trade, Grapes

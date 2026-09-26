@@ -95,7 +95,7 @@ offered by **2 pools** covering **16 regions**, at **3,920 dn** to hire and **0 
 
 ![Where Mercenary Northern Illyrian Skirmishers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5fb00ebc7c7a.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 16 regions where this unit appears in a mercenary pool</summary>

@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian)
-- **3** settlements
-- capital **Kamakh**
+- **[3 settlements](#starting-settlements)**
+- capital **[Kamakh](/Tarnholm/ris-wiki/wiki/settlements-Kamakh)**
 - **6,300** people
-- **2** characters
-- **17** faction units
-- **431** regional units
+- **[2 characters](#starting-characters)**
+- **[17 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -45,11 +45,11 @@ Armenia Minor begins with **3 settlements** and **6,300** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Kamakh](/Tarnholm/ris-wiki/wiki/settlements-Kamakh), in [Mikra Armenia](/Tarnholm/ris-wiki/wiki/regions-Mikra_Armenia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Kamakh](/Tarnholm/ris-wiki/wiki/settlements-Kamakh), in [Mikra Armenia](/Tarnholm/ris-wiki/wiki/regions-Mikra_Armenia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Karana](/Tarnholm/ris-wiki/wiki/settlements-Karana), in [Karanitis](/Tarnholm/ris-wiki/wiki/regions-Karanitis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Karana](/Tarnholm/ris-wiki/wiki/settlements-Karana), in [Karanitis](/Tarnholm/ris-wiki/wiki/regions-Karanitis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Erez](/Tarnholm/ris-wiki/wiki/settlements-Erez), in [Akilisene](/Tarnholm/ris-wiki/wiki/regions-Akilisene)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Erez](/Tarnholm/ris-wiki/wiki/settlements-Erez), in [Akilisene](/Tarnholm/ris-wiki/wiki/regions-Akilisene)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -60,6 +60,14 @@ Armenia Minor's homeland is **3** regions. Only there can it install the [Homela
 ![Homeland of Armenia Minor](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-fa931a60b372.webp)
 
 [Akilisene](/Tarnholm/ris-wiki/wiki/regions-Akilisene) · [Karanitis](/Tarnholm/ris-wiki/wiki/regions-Karanitis) · [Mikra Armenia](/Tarnholm/ris-wiki/wiki/regions-Mikra_Armenia)
+
+## Starting diplomacy
+
+**Allied with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/armenia.png" alt="" width="24" height="24" style="vertical-align:middle"> Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cappadocia.png" alt="" width="24" height="24" style="vertical-align:middle"> Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sophene.png" alt="" width="24" height="24" style="vertical-align:middle"> Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

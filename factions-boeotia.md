@@ -19,12 +19,12 @@
 - difficulty **Difficult**
 - **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/aeolian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian)
-- **3** settlements
-- capital **Orchomenos**
+- **[3 settlements](#starting-settlements)**
+- capital **[Orchomenos](/Tarnholm/ris-wiki/wiki/settlements-Orchomenos)**
 - **8,700** people
-- **4** characters
-- **17** faction units
-- **435** regional units
+- **[4 characters](#starting-characters)**
+- **[17 faction units](#faction-units)**
+- **[435 regional units](#regional-units)**
 
 </div>
 
@@ -65,11 +65,11 @@ Boeotians begins with **3 settlements** and **8,700** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Orchomenos](/Tarnholm/ris-wiki/wiki/settlements-Orchomenos), in [Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boiotia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Tannery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry)
+**[Orchomenos](/Tarnholm/ris-wiki/wiki/settlements-Orchomenos), in [Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boiotia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Tannery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry)
 
-**[Tanagra](/Tarnholm/ris-wiki/wiki/settlements-Tanagra), in [Poimandris](/Tarnholm/ris-wiki/wiki/regions-Poimandris)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
+**[Tanagra](/Tarnholm/ris-wiki/wiki/settlements-Tanagra), in [Poimandris](/Tarnholm/ris-wiki/wiki/regions-Poimandris)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
-**[Thebes](/Tarnholm/ris-wiki/wiki/settlements-Thebes), in [Thebai](/Tarnholm/ris-wiki/wiki/regions-Thebai)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Thebes](/Tarnholm/ris-wiki/wiki/settlements-Thebes), in [Thebai](/Tarnholm/ris-wiki/wiki/regions-Thebai)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -80,6 +80,14 @@ Boeotians's homeland is **3** regions. Only there can it install the [Homeland](
 ![Homeland of Boeotians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-c38229bb4d99.webp)
 
 [Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boiotia) · [Poimandris](/Tarnholm/ris-wiki/wiki/regions-Poimandris) · [Thebai](/Tarnholm/ris-wiki/wiki/regions-Thebai)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/athens.png" alt="" width="24" height="24" style="vertical-align:middle"> Athens](/Tarnholm/ris-wiki/wiki/factions-athens)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

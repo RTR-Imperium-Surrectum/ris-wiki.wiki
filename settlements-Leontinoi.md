@@ -51,7 +51,7 @@ The settlement of the region of **[Xouthia](/Tarnholm/ris-wiki/wiki/regions-Xout
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/syracusan_hoplites.png" alt="" width="41" height="56"> | [**Syracusan Hoplites**](/Tarnholm/ris-wiki/wiki/units-syracusan_hoplites) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,676 | 613 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/syracusan_neaniskoi.png" alt="" width="41" height="56"> | [**Syracusan Neaniskoi**](/Tarnholm/ris-wiki/wiki/units-syracusan_neaniskoi) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,313 | 481 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian)
-- **2** settlements
-- capital **Hexapolis**
+- **[2 settlements](#starting-settlements)**
+- capital **[Hexapolis](/Tarnholm/ris-wiki/wiki/settlements-Hexapolis)**
 - **6,600** people
-- **2** characters
-- **12** faction units
-- **438** regional units
+- **[2 characters](#starting-characters)**
+- **[12 faction units](#faction-units)**
+- **[438 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Aorsi begins with **2 settlements** and **6,600** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Hexapolis](/Tarnholm/ris-wiki/wiki/settlements-Hexapolis), in [Aorsia](/Tarnholm/ris-wiki/wiki/regions-Aorsia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Hexapolis](/Tarnholm/ris-wiki/wiki/settlements-Hexapolis), in [Aorsia](/Tarnholm/ris-wiki/wiki/regions-Aorsia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Aorson Taphai](/Tarnholm/ris-wiki/wiki/settlements-Aorson_Taphai), in [Ano Aorsia](/Tarnholm/ris-wiki/wiki/regions-Ano_Aorsia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Aorson Taphai](/Tarnholm/ris-wiki/wiki/settlements-Aorson_Taphai), in [Ano Aorsia](/Tarnholm/ris-wiki/wiki/regions-Ano_Aorsia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 
@@ -57,6 +57,12 @@ Aorsi's homeland is **2** regions. Only there can it install the [Homeland](/Tar
 ![Homeland of Aorsi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-22fefa500372.webp)
 
 [Ano Aorsia](/Tarnholm/ris-wiki/wiki/regions-Ano_Aorsia) · [Aorsia](/Tarnholm/ris-wiki/wiki/regions-Aorsia)
+
+## Starting diplomacy
+
+Aorsi begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

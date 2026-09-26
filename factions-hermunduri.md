@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
-- **1** settlement
-- capital **Mersovium**
+- **[1 settlement](#starting-settlements)**
+- capital **[Mersovium](/Tarnholm/ris-wiki/wiki/settlements-Mersovium)**
 - **2,400** people
-- **2** characters
-- **17** faction units
-- **440** regional units
+- **[2 characters](#starting-characters)**
+- **[17 faction units](#faction-units)**
+- **[440 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Hermunduri begins with **1 settlement** and **2,400** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Mersovium](/Tarnholm/ris-wiki/wiki/settlements-Mersovium), in [Hermunduria](/Tarnholm/ris-wiki/wiki/regions-Hermunduria)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism)
+**[Mersovium](/Tarnholm/ris-wiki/wiki/settlements-Mersovium), in [Hermunduria](/Tarnholm/ris-wiki/wiki/regions-Hermunduria)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism)
 
 </details>
 
@@ -54,6 +54,12 @@ Hermunduri's homeland is **1** region. Only there can it install the [Homeland](
 ![Homeland of Hermunduri](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-c37a39b88774.webp)
 
 [Hermunduria](/Tarnholm/ris-wiki/wiki/regions-Hermunduria)
+
+## Starting diplomacy
+
+Hermunduri begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

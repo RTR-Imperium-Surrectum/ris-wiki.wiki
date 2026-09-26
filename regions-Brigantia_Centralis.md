@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Oppidum Brigantum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Brigantum)**, held at the campaign start by [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)). That page has the town —
+**Its settlement is [Oppidum Brigantum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Brigantum)**, held at the campaign start by [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Lead ×3, Coal ×2, Horses ×2, Glass, Silver

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Megalopolis](/Tarnholm/ris-wiki/wiki/settlements-Megalopolis)**, held at the campaign start by [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**. That page has the town —
+**Its settlement is [Megalopolis](/Tarnholm/ris-wiki/wiki/settlements-Megalopolis)**, held at the campaign start by [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) 100% · **Trade goods:** Livestock ×3, Horses ×2, Perfumes & Medicinal Herbs

@@ -19,12 +19,12 @@
 - difficulty **Difficult**
 - **[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/illyrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian)
-- **2** settlements
-- capital **Rhizon**
+- **[2 settlements](#starting-settlements)**
+- capital **[Rhizon](/Tarnholm/ris-wiki/wiki/settlements-Rhizon)**
 - **5,200** people
-- **5** characters
-- **15** faction units
-- **434** regional units
+- **[5 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -58,9 +58,9 @@ Ardiaei begins with **2 settlements** and **5,200** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Rhizon](/Tarnholm/ris-wiki/wiki/settlements-Rhizon), in [Ardiaia](/Tarnholm/ris-wiki/wiki/regions-Ardiaia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
+**[Rhizon](/Tarnholm/ris-wiki/wiki/settlements-Rhizon), in [Ardiaia](/Tarnholm/ris-wiki/wiki/regions-Ardiaia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
-**[Narenson Teichos](/Tarnholm/ris-wiki/wiki/settlements-Narenson_Teichos), in [Narensia](/Tarnholm/ris-wiki/wiki/regions-Narensia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Narenson Teichos](/Tarnholm/ris-wiki/wiki/settlements-Narenson_Teichos), in [Narensia](/Tarnholm/ris-wiki/wiki/regions-Narensia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -71,6 +71,14 @@ Ardiaei's homeland is **2** regions. Only there can it install the [Homeland](/T
 ![Homeland of Ardiaei](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-ae0f0ff70b53.webp)
 
 [Ardiaia](/Tarnholm/ris-wiki/wiki/regions-Ardiaia) · [Narensia](/Tarnholm/ris-wiki/wiki/regions-Narensia)
+
+## Starting diplomacy
+
+**Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/illyrian_kingdom.png" alt="" width="24" height="24" style="vertical-align:middle"> Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/labeatae.png" alt="" width="24" height="24" style="vertical-align:middle"> Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

@@ -30,7 +30,7 @@ A Ballista is a sinew-powered weapon that looks like an enormous crossbow. It ha
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 25 against 6.
+> Its **secondary** attack is the stronger one: 25 against 6.
 
 | | Primary | Secondary |
 |---|---|---|

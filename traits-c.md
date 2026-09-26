@@ -1,4 +1,4 @@
-# Traits — C
+# Traits: C
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -7,7 +7,7 @@
 
 ### Caesar
 
-Appears on family members — generals, governors, leaders · pulls against [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
 
 **Effects:** +2 Personal Security · grants the epithet _Caesar_
 
@@ -21,7 +21,7 @@ Appears on family members — generals, governors, leaders · pulls against [Imp
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -33,7 +33,7 @@ Appears on family members — generals, governors, leaders · pulls against [Imp
 
 ### Caesar Rebellion
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -43,9 +43,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Caesar Rebellion** — Caesar_Rebellion1
+**Caesar Rebellion**: Caesar_Rebellion1
 
-**Caesar Rebellion** — Caesar_Rebellion2
+**Caesar Rebellion**: Caesar_Rebellion2
 
 
 </details>
@@ -63,7 +63,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Calm
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Cheerful](/Tarnholm/ris-wiki/wiki/traits-c#cheerful), [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy), [Testy](/Tarnholm/ris-wiki/wiki/traits-t#testy), [Anger](/Tarnholm/ris-wiki/wiki/traits-a#anger). Once it reaches **Composed** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Cheerful](/Tarnholm/ris-wiki/wiki/traits-c#cheerful), [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy), [Testy](/Tarnholm/ris-wiki/wiki/traits-t#testy), [Anger](/Tarnholm/ris-wiki/wiki/traits-a#anger). Once it reaches **Composed** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -74,17 +74,17 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Calm** — This man remains as cool as a marble statue in the face of crises, inspiring confidence in some and frustration in others who wish he would show a bit more urgency.
+**Calm**: This man remains as cool as a marble statue in the face of crises, inspiring confidence in some and frustration in others who wish he would show a bit more urgency.
 
-**Composed** — This man is a picture of serenity, untouched by the chaos around him. While others panic, he calmly considers his next move. This has earned him a reputation for being reliable.
+**Composed**: This man is a picture of serenity, untouched by the chaos around him. While others panic, he calmly considers his next move. This has earned him a reputation for being reliable.
 
-**Cold** — This man's never lets his heart rule his head, making him seem cold and distant, but reliable. This make him an uncharismatic figure. Or not quite human.
+**Cold**: This man's never lets his heart rule his head, making him seem cold and distant, but reliable. This make him an uncharismatic figure. Or not quite human.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on coming of age, when a brother is adopted, at the end of the character's turn</summary>
+<summary>How it is gained: on coming of age, when a brother is adopted, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -107,7 +107,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Camel Hater
 
-Appears on family members — generals, governors, leaders · at most **1** character may hold it · never on 6 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **1** character may hold it · never on 6 of the cultures.
 
 **Effects:** -1 Influence
 
@@ -121,7 +121,7 @@ Appears on family members — generals, governors, leaders · at most **1** char
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -147,7 +147,7 @@ Appears on every character, agents included · pulls against [Carthaginian Arist
 </details>
 
 <details>
-<summary>How it is gained — when the agent is trained</summary>
+<summary>How it is gained: when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -171,7 +171,7 @@ Appears on every character, agents included · pulls against [Italic Culture](/T
 > This man is Cappadocian, hailing from the rugged highlands where even goats have second thoughts. His people are as tough as the rocks they call home.
 
 <details>
-<summary>How it is gained — when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage, on accepting a bribe</summary>
+<summary>How it is gained: when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage, on accepting a bribe</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -186,14 +186,14 @@ Appears on every character, agents included · pulls against [Italic Culture](/T
 
 ### Captured Elephants
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** no stat effects
 
 > Following our victory against the Carthaginians, our men managed to capture several surviving war elephants along with their handlers.
 
 <details>
-<summary>How it is gained and lost — after a battle, when selected</summary>
+<summary>How it is gained and lost: after a battle, when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -206,14 +206,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Capuan Nobles Ransomed
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** no stat effects
 
 > Following our conquest of Capua, some prominent Campanian citizens and nobles were taken into custody. Unwilling to allow them to stay in chains, their kin sent emissaries with chests full of silver to purchase their freedom.
 
 <details>
-<summary>How it is gained and lost — on enslaving a captured city, on capturing a settlement, when selected</summary>
+<summary>How it is gained and lost: on enslaving a captured city, on capturing a settlement, when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -227,7 +227,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Careful With Money
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed), [Likes a Flutter](/Tarnholm/ris-wiki/wiki/traits-l#likes-a-flutter). Once it reaches **Tight-fisted** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed), [Likes a Flutter](/Tarnholm/ris-wiki/wiki/traits-l#likes-a-flutter). Once it reaches **Tight-fisted** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -238,11 +238,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Careful With Money** — Prudent in all matters of finance, this man ensures that no coin leaves his purse without purpose.
+**Careful With Money**: Prudent in all matters of finance, this man ensures that no coin leaves his purse without purpose.
 
-**Tight-fisted** — Daylight rarely lights up the inside of this man's purse. His money is so carefully guarded, some say even Kharon, the ferryman who transports the dead across the river Acheron to the underworld, would have trouble prying a coin from him for the ferry ride.
+**Tight-fisted**: Daylight rarely lights up the inside of this man's purse. His money is so carefully guarded, some say even Kharon, the ferryman who transports the dead across the river Acheron to the underworld, would have trouble prying a coin from him for the ferry ride.
 
-**Miserly** — This man squeezes his drachmas so tightly that even the gods would struggle to pry them from his hands. He considers generosity a tragic flaw. To his servants, a 'feast' is bread and water, and even the bread might be rationed.
+**Miserly**: This man squeezes his drachmas so tightly that even the gods would struggle to pry them from his hands. He considers generosity a tragic flaw. To his servants, a 'feast' is bread and water, and even the bread might be rationed.
 
 
 </details>
@@ -250,7 +250,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Goldsmith](/Tarnholm/ris-wiki/wiki/ancillaries-g#goldsmith), [Jeweller](/Tarnholm/ris-wiki/wiki/ancillaries-j#jeweller).
 
 <details>
-<summary>How it is gained — on coming of age, at the end of the character's turn</summary>
+<summary>How it is gained: on coming of age, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -280,17 +280,17 @@ Appears on every character, agents included · **3** levels · pulls against [Wa
 <details>
 <summary>What the game says at each level</summary>
 
-**Careless** — This man pays little attention to his personal security. Like a passing breeze, sometimes it’s there, sometimes it’s not, and he rarely notices either way.
+**Careless**: This man pays little attention to his personal security. Like a passing breeze, sometimes it’s there, sometimes it’s not, and he rarely notices either way.
 
-**Careless of Security** — Personal safety is not a high priority for this man, though he prefers to think of it as 'living boldly.' Assassins, on the other hand, think of him as 'easy prey'.
+**Careless of Security**: Personal safety is not a high priority for this man, though he prefers to think of it as 'living boldly.' Assassins, on the other hand, think of him as 'easy prey'.
 
-**Trusting Fool** — This man’s faith in his own charm is so great that he believes no assassin would dare harm him. The knife may think otherwise.
+**Trusting Fool**: This man’s faith in his own charm is so great that he believes no assassin would dare harm him. The knife may think otherwise.
 
 
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -305,14 +305,14 @@ Appears on every character, agents included · **3** levels · pulls against [Wa
 
 ### Careless Despoiler
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** -2 Troop Morale, -25 Looting
 
 > This general allowed his vast baggage train of plunder to lag miles behind the main army without a proper rearguard. Light enemy cavalry or local insurgent tribes ambushed the column, easily slaughtered the soldiers guarding it and drove away the wagons filled with the spoils gathered from the last battle.
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn, after a battle</summary>
+<summary>How it is gained and lost: at the end of the character's turn, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -334,7 +334,7 @@ Appears on every character, agents included · pulls against [Italic Culture](/T
 Retinue whose arrival is tied to this trait: [Labrys Maker](/Tarnholm/ris-wiki/wiki/ancillaries-l#labrys-maker).
 
 <details>
-<summary>How it is gained — when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
+<summary>How it is gained: when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -362,7 +362,7 @@ Appears on every character, agents included · pulls against [Carthaginian Citiz
 </details>
 
 <details>
-<summary>How it is gained — at the start of the character's turn, on coming of age, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: at the start of the character's turn, on coming of age, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -397,7 +397,7 @@ Appears on every character, agents included · pulls against [Carthaginian Arist
 </details>
 
 <details>
-<summary>How it is gained — at the start of the character's turn, ending a turn in a settlement, when the agent is trained</summary>
+<summary>How it is gained: at the start of the character's turn, ending a turn in a settlement, when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -416,14 +416,14 @@ Appears on every character, agents included · pulls against [Carthaginian Arist
 
 ### Carthaginian Nobles Released
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** no stat effects
 
 > Upon taking a Carthaginian city, prominent sons and daughters of Carthaginian Elders were captured. True to their nature, the Punic elders moved quickly to negotiate terms, raising a large ransom in silver to purchase the freedom of their kin.
 
 <details>
-<summary>How it is gained and lost — on enslaving a captured city, on capturing a settlement, when selected</summary>
+<summary>How it is gained and lost: on enslaving a captured city, on capturing a settlement, when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -440,7 +440,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Casual Adulterer
 
-Appears on family members — generals, governors, leaders · **5** levels · pulls against [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy).
+Appears on family members (generals, governors, leaders) · **5** levels · pulls against [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -453,15 +453,15 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Casual Adulterer** — Fidelity is but a fleeting thought for this man, whose wandering eye has led him into the arms of another man’s wife. His actions are known to a select few, but whispers travel fast.
+**Casual Adulterer**: Fidelity is but a fleeting thought for this man, whose wandering eye has led him into the arms of another man’s wife. His actions are known to a select few, but whispers travel fast.
 
-**Blatant Adulterer** — Faithfulness means nothing to this man, for he has great interest in extramarital affairs, indeed more than most. His indiscretions are an open secret, much to the dismay of those around him.
+**Blatant Adulterer**: Faithfulness means nothing to this man, for he has great interest in extramarital affairs, indeed more than most. His indiscretions are an open secret, much to the dismay of those around him.
 
-**Infamous Womaniser** — This man’s pursuit of carnal pleasure is the talk of the town. The unfortunate female slaves of his household were the first targets for his lusts, and, as of now, only a few women in his household have been spared by his advances, making him a figure of both envy and contempt.
+**Infamous Womaniser**: This man’s pursuit of carnal pleasure is the talk of the town. The unfortunate female slaves of his household were the first targets for his lusts, and, as of now, only a few women in his household have been spared by his advances, making him a figure of both envy and contempt.
 
-**Won't Take No For An Answer** — This man’s advances are as relentless as they are unwelcome. Now, women have become mere objects to him, and the word ‘no’ is but a minor obstacle on the path to his desires.
+**Won't Take No For An Answer**: This man’s advances are as relentless as they are unwelcome. Now, women have become mere objects to him, and the word ‘no’ is but a minor obstacle on the path to his desires.
 
-**Sexual Predator** — To see a woman is to want her, and this man lets nothing stand in the way of his unwelcome and unpleasant lusts. Local fathers hide their daughters and wives whenever his army approaches.
+**Sexual Predator**: To see a woman is to want her, and this man lets nothing stand in the way of his unwelcome and unpleasant lusts. Local fathers hide their daughters and wives whenever his army approaches.
 
 
 </details>
@@ -469,7 +469,7 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 Retinue whose arrival is tied to this trait: [Agallis of Corcyra](/Tarnholm/ris-wiki/wiki/ancillaries-a#agallis-of-corcyra), [Callistratus](/Tarnholm/ris-wiki/wiki/ancillaries-c#callistratus), [Concubine](/Tarnholm/ris-wiki/wiki/ancillaries-c#concubine), [Evil Mother-in-Law](/Tarnholm/ris-wiki/wiki/ancillaries-e#evil-mother-in-law), [Exotic Slave](/Tarnholm/ris-wiki/wiki/ancillaries-e#exotic-slave), [Floozy](/Tarnholm/ris-wiki/wiki/ancillaries-f#floozy), [Harem](/Tarnholm/ris-wiki/wiki/ancillaries-h#harem), [Hetaira](/Tarnholm/ris-wiki/wiki/ancillaries-h#hetaira), [Hetaira Hyperaischros](/Tarnholm/ris-wiki/wiki/ancillaries-h#hetaira-hyperaischros), [Hetaira Hyperkalles](/Tarnholm/ris-wiki/wiki/ancillaries-h#hetaira-hyperkalles), [Hetairotatos](/Tarnholm/ris-wiki/wiki/ancillaries-h#hetairotatos), [Mistress](/Tarnholm/ris-wiki/wiki/ancillaries-m#mistress), and 6 more.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, on coming of age, when a brother is adopted, senate exposure</summary>
+<summary>How it is gained: ending a turn in a settlement, on coming of age, when a brother is adopted, senate exposure</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -512,11 +512,11 @@ Appears on every character, agents included · **3** levels · pulls against [It
 <details>
 <summary>What the game says at each level</summary>
 
-**Caucasian Roots** — This man is Caucasian, born where the mountains kiss the sky. He knows the difference between snow and ice, not that it’s ever come up in battle.
+**Caucasian Roots**: This man is Caucasian, born where the mountains kiss the sky. He knows the difference between snow and ice, not that it’s ever come up in battle.
 
-**True Caucasian** — This man is Caucasian, and his trade skills are as sharp as the mountains he hails from. If he can't sell it, it wasn't worth selling in the first place.
+**True Caucasian**: This man is Caucasian, and his trade skills are as sharp as the mountains he hails from. If he can't sell it, it wasn't worth selling in the first place.
 
-**Respected Caucasian** — This man is Caucasian, and his name is spoken with respect (and fear) throughout the highlands. He can ambush in the blink of an eye, and his trade deals are just as swift.
+**Respected Caucasian**: This man is Caucasian, and his name is spoken with respect (and fear) throughout the highlands. He can ambush in the blink of an eye, and his trade deals are just as swift.
 
 
 </details>
@@ -527,7 +527,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Celebrated in Carthage
 
-Appears on family members — generals, governors, leaders · **4** levels.
+Appears on family members (generals, governors, leaders) · **4** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -539,19 +539,19 @@ Appears on family members — generals, governors, leaders · **4** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Celebrated in Carthage** — While covered in purple robes, this man walked in ritual procession across the streets of Carthage, from the Agora up to Byrza and the great Temple of Eshmun, to show off to the citizens and to the Gods, the spoils captured and the chief captives from his great victories during the previous military campaign.
+**Celebrated in Carthage**: While covered in purple robes, this man walked in ritual procession across the streets of Carthage, from the Agora up to Byrza and the great Temple of Eshmun, to show off to the citizens and to the Gods, the spoils captured and the chief captives from his great victories during the previous military campaign.
 
-**Celebrated in Carthage** — For the second time in his life, this man walked in ritual procession across the streets of Carthage, from the Agora up to Byrza and the great Temple of Eshmun, to show off to the citizens and to the Gods, the spoils captured and the chief captives from his great victories during the previous military campaign.
+**Celebrated in Carthage**: For the second time in his life, this man walked in ritual procession across the streets of Carthage, from the Agora up to Byrza and the great Temple of Eshmun, to show off to the citizens and to the Gods, the spoils captured and the chief captives from his great victories during the previous military campaign.
 
-**Celebrated in Carthage** — For the third time in his life, this man walked in ritual procession across the streets of Carthage, from the Agora up to Byrza and the great Temple of Eshmun, to show off to the citizens and to the Gods, the spoils captured and the chief captives from his great victories during the previous military campaign.
+**Celebrated in Carthage**: For the third time in his life, this man walked in ritual procession across the streets of Carthage, from the Agora up to Byrza and the great Temple of Eshmun, to show off to the citizens and to the Gods, the spoils captured and the chief captives from his great victories during the previous military campaign.
 
-**Celebrated in Carthage** — For the fourth time in his life, this man walked in ritual procession across the streets of Carthage, from the Agora up to Byrza and the great Temple of Eshmun, to show off to the citizens and to the Gods, the spoils captured and the chief captives from his great victories during the previous military campaign.
+**Celebrated in Carthage**: For the fourth time in his life, this man walked in ritual procession across the streets of Carthage, from the Agora up to Byrza and the great Temple of Eshmun, to show off to the citizens and to the Gods, the spoils captured and the chief captives from his great victories during the previous military campaign.
 
 
 </details>
 
 <details>
-<summary>How it is gained — when selected</summary>
+<summary>How it is gained: when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -563,14 +563,14 @@ Appears on family members — generals, governors, leaders · **4** levels.
 
 ### Celebrated the Ptolemaieia
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence, +1 Local Popularity
 
 > Having been part and celebrated the magnificent Ptolemaieia festival in Alexandria, this man prestige has increased, elevating his public influence!
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -582,7 +582,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Celebrated Triumphator
 
-Appears on family members — generals, governors, leaders · **5** levels · never on 21 of the cultures. Once it reaches **Celebrated Triumphator** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **5** levels · never on 21 of the cultures. Once it reaches **Celebrated Triumphator** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -595,15 +595,15 @@ Appears on family members — generals, governors, leaders · **5** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Celebrated Triumphator** — After a night outside the Servian walls in the Campus Martius, this man entered Rome to celebrate his Triumph. The chained leaders of Rome's foes were led along in advance of his chariot. Roman troops followed, laden with plunder and carrying captured military standards. Along the Via Sacra, the temples were thrown open, and garlands of flowers decorated every shrine and image, and incense smokes on every altar. Banquets were spread in front of every door, and the populace shouted their approval from the streets. Ascending the Capitoline hill and reaching the Temple of Jupiter Optimus Maximus, he ceremoniously placed a laurel wreath in the lap of the god as an offering. Too soon the day was over, but the memory of his glorious deeds will surely live forever!
+**Celebrated Triumphator**: After a night outside the Servian walls in the Campus Martius, this man entered Rome to celebrate his Triumph. The chained leaders of Rome's foes were led along in advance of his chariot. Roman troops followed, laden with plunder and carrying captured military standards. Along the Via Sacra, the temples were thrown open, and garlands of flowers decorated every shrine and image, and incense smokes on every altar. Banquets were spread in front of every door, and the populace shouted their approval from the streets. Ascending the Capitoline hill and reaching the Temple of Jupiter Optimus Maximus, he ceremoniously placed a laurel wreath in the lap of the god as an offering. Too soon the day was over, but the memory of his glorious deeds will surely live forever!
 
-**Celebrated Second Triumphus** — After a night outside the Servian walls in the Campus Martius, this man entered Rome to celebrate his second Triumph. The chained leaders of Rome's foes were led along in advance of his chariot. Roman troops followed, laden with plunder and carrying captured military standards. Along the Via Sacra, the temples were thrown open, and garlands of flowers decorated every shrine and image, and incense smokes on every altar. Banquets were spread in front of every door, and the populace shouted their approval from the streets. Ascending the Capitoline hill and reaching the Temple of Jupiter Optimus Maximus, he ceremoniously placed a laurel wreath in the lap of the god as an offering. Too soon the day was over, but the memory of his glorious deeds will surely live forever!
+**Celebrated Second Triumphus**: After a night outside the Servian walls in the Campus Martius, this man entered Rome to celebrate his second Triumph. The chained leaders of Rome's foes were led along in advance of his chariot. Roman troops followed, laden with plunder and carrying captured military standards. Along the Via Sacra, the temples were thrown open, and garlands of flowers decorated every shrine and image, and incense smokes on every altar. Banquets were spread in front of every door, and the populace shouted their approval from the streets. Ascending the Capitoline hill and reaching the Temple of Jupiter Optimus Maximus, he ceremoniously placed a laurel wreath in the lap of the god as an offering. Too soon the day was over, but the memory of his glorious deeds will surely live forever!
 
-**Celebrated Third Triumphus** — After a night outside the Servian walls in the Campus Martius, this man entered Rome to celebrate his third Triumph. The chained leaders of Rome's foes were led along in advance of his chariot. Roman troops followed, laden with plunder and carrying captured military standards. Along the Via Sacra, the temples were thrown open, and garlands of flowers decorated every shrine and image, and incense smokes on every altar. Banquets were spread in front of every door, and the populace shouted their approval from the streets. Ascending the Capitoline hill and reaching the Temple of Jupiter Optimus Maximus, he ceremoniously placed a laurel wreath in the lap of the god as an offering. Too soon the day was over, but the memory of his glorious deeds will surely live forever!
+**Celebrated Third Triumphus**: After a night outside the Servian walls in the Campus Martius, this man entered Rome to celebrate his third Triumph. The chained leaders of Rome's foes were led along in advance of his chariot. Roman troops followed, laden with plunder and carrying captured military standards. Along the Via Sacra, the temples were thrown open, and garlands of flowers decorated every shrine and image, and incense smokes on every altar. Banquets were spread in front of every door, and the populace shouted their approval from the streets. Ascending the Capitoline hill and reaching the Temple of Jupiter Optimus Maximus, he ceremoniously placed a laurel wreath in the lap of the god as an offering. Too soon the day was over, but the memory of his glorious deeds will surely live forever!
 
-**Celebrated Fourth Triumphus** — After a night outside the Servian walls in the Campus Martius, this man entered Rome to celebrate his fourth Triumph. The chained leaders of Rome's foes were led along in advance of his chariot. Roman troops followed, laden with plunder and carrying captured military standards. Along the Via Sacra, the temples were thrown open, and garlands of flowers decorated every shrine and image, and incense smokes on every altar. Banquets were spread in front of every door, and the people shed tears of joy as they cheered from the streets. Ascending the Capitoline hill and reaching the Temple of Jupiter Optimus Maximus, he ceremoniously placed a laurel wreath in the lap of the god as an offering. Too soon the day was over, but the memory of his glorious deeds will surely live forever!
+**Celebrated Fourth Triumphus**: After a night outside the Servian walls in the Campus Martius, this man entered Rome to celebrate his fourth Triumph. The chained leaders of Rome's foes were led along in advance of his chariot. Roman troops followed, laden with plunder and carrying captured military standards. Along the Via Sacra, the temples were thrown open, and garlands of flowers decorated every shrine and image, and incense smokes on every altar. Banquets were spread in front of every door, and the people shed tears of joy as they cheered from the streets. Ascending the Capitoline hill and reaching the Temple of Jupiter Optimus Maximus, he ceremoniously placed a laurel wreath in the lap of the god as an offering. Too soon the day was over, but the memory of his glorious deeds will surely live forever!
 
-**Celebrated Fifth Triumphus** — No one else has done this before, only you, Imperator. After a night outside the Servian walls in the Campus Martius, this man entered Rome to celebrate his fifth Triumph. The chained leaders of Rome's foes were led along in advance of his chariot. Roman troops followed, laden with plunder and carrying captured military standards. Along the Via Sacra, the temples were thrown open, and garlands of flowers decorated every shrine and image, and incense smokes on every altar. Banquets were spread in front of every door, and the people shed tears of joy as they cheered from the streets, shouting their approval and love for this general. Ascending the Capitoline hill and reaching the Temple of Jupiter Optimus Maximus, he ceremoniously placed a laurel wreath in the lap of the god as an offering. Too soon the day was over, but the memory of his glorious deeds will surely echo through eternity!
+**Celebrated Fifth Triumphus**: No one else has done this before, only you, Imperator. After a night outside the Servian walls in the Campus Martius, this man entered Rome to celebrate his fifth Triumph. The chained leaders of Rome's foes were led along in advance of his chariot. Roman troops followed, laden with plunder and carrying captured military standards. Along the Via Sacra, the temples were thrown open, and garlands of flowers decorated every shrine and image, and incense smokes on every altar. Banquets were spread in front of every door, and the people shed tears of joy as they cheered from the streets, shouting their approval and love for this general. Ascending the Capitoline hill and reaching the Temple of Jupiter Optimus Maximus, he ceremoniously placed a laurel wreath in the lap of the god as an offering. Too soon the day was over, but the memory of his glorious deeds will surely echo through eternity!
 
 
 </details>
@@ -616,7 +616,7 @@ Appears on family members — generals, governors, leaders · **5** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, when selected</summary>
+<summary>How it is gained: ending a turn in a settlement, when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -629,14 +629,14 @@ Appears on family members — generals, governors, leaders · **5** levels · ne
 
 ### Celebrating the Ptolemaieia
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** no stat effects
 
 > This man is preparing to host the Ptolemaieia festival, first started by Ptolemaios II Philadelphos in 279 BC to honor his father Ptolemaios I Soter. The festival games are held every four years in Alexandria, with games, competitions, processions, extravagant sacrifies, lavish banquets and other festivities befitting of the royal couple, who are hosting them.
 
 <details>
-<summary>How it is gained — at the end of the character's turn, ending a turn in a settlement</summary>
+<summary>How it is gained: at the end of the character's turn, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -660,17 +660,17 @@ Appears on every character, agents included · **3** levels · pulls against [It
 <details>
 <summary>What the game says at each level</summary>
 
-**Celtic Culture** — This man is Celtic, known for his love of music, storytelling, and battle. His people are fiercely independent, which makes him tricky to lead, but always fun to follow.
+**Celtic Culture**: This man is Celtic, known for his love of music, storytelling, and battle. His people are fiercely independent, which makes him tricky to lead, but always fun to follow.
 
-**True Celt** — This man is a true Celt, as proud as he is stubborn. His leadership qualities are as legendary as the feasts held in his honor (and the amount of mead he can drink).
+**True Celt**: This man is a true Celt, as proud as he is stubborn. His leadership qualities are as legendary as the feasts held in his honor (and the amount of mead he can drink).
 
-**Respected Celt** — This man is a respected Celt, feared by his enemies and followed by his clan. Whether leading a charge or settling a dispute over who drank all the ale, his word is law.
+**Respected Celt**: This man is a respected Celt, feared by his enemies and followed by his clan. Whether leading a charge or settling a dispute over who drank all the ale, his word is law.
 
 
 </details>
 
 <details>
-<summary>How it is gained — when the agent is trained, on coming of age, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when the agent is trained, on coming of age, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -739,7 +739,7 @@ Appears on every character, agents included · **3** levels · pulls against [It
 
 ### Censor
 
-Appears on family members — generals, governors, leaders · pulls against [Proconsul](/Tarnholm/ris-wiki/wiki/traits-p#proconsul), [Former Censor](/Tarnholm/ris-wiki/wiki/traits-f#former-censor), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · at most **2** characters may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Proconsul](/Tarnholm/ris-wiki/wiki/traits-p#proconsul), [Former Censor](/Tarnholm/ris-wiki/wiki/traits-f#former-censor), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · at most **2** characters may hold it · never on 21 of the cultures.
 
 **Effects:** +2 Influence, +1 Law, +1 Management
 
@@ -753,7 +753,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pro
 </details>
 
 <details>
-<summary>How it is gained — on taking office, at the start of the character's turn</summary>
+<summary>How it is gained: on taking office, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -769,7 +769,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pro
 
 ### Centurion
 
-Appears on family members — generals, governors, leaders · pulls against [Primus Pilus](/Tarnholm/ris-wiki/wiki/traits-p#primus-pilus), [Praefectus Castrorum](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-castrorum), [Decurion](/Tarnholm/ris-wiki/wiki/traits-d#decurion), [Praefectus Cohortis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-cohortis), [Tribunus Cohortis](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-cohortis), [Tribunus Angusticlavius](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-angusticlavius), [Praefectus Alae (Prefect of the Wing)](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-alae-prefect-of-the-wing), [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Primus Pilus](/Tarnholm/ris-wiki/wiki/traits-p#primus-pilus), [Praefectus Castrorum](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-castrorum), [Decurion](/Tarnholm/ris-wiki/wiki/traits-d#decurion), [Praefectus Cohortis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-cohortis), [Tribunus Cohortis](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-cohortis), [Tribunus Angusticlavius](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-angusticlavius), [Praefectus Alae (Prefect of the Wing)](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-alae-prefect-of-the-wing), [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
 
 **Effects:** no stat effects
 
@@ -783,7 +783,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pri
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -812,7 +812,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -835,7 +835,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Champion of the Plebs
 
-Appears on family members — generals, governors, leaders · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 21 of the cultures.
 
 **Effects:** +1 Local Popularity
 
@@ -849,7 +849,7 @@ Appears on family members — generals, governors, leaders · never on 21 of the
 </details>
 
 <details>
-<summary>How it is gained — when a building completes in the governed city</summary>
+<summary>How it is gained: when a building completes in the governed city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -861,7 +861,7 @@ Appears on family members — generals, governors, leaders · never on 21 of the
 
 ### Chancer
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Risk Taker](/Tarnholm/ris-wiki/wiki/traits-r#risk-taker), [Hesitant Attacker](/Tarnholm/ris-wiki/wiki/traits-h#hesitant-attacker).
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Risk Taker](/Tarnholm/ris-wiki/wiki/traits-r#risk-taker), [Hesitant Attacker](/Tarnholm/ris-wiki/wiki/traits-h#hesitant-attacker).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -872,11 +872,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Chancer** — This man has a habit of taking risks during attacks. So far, he has either been lucky or very clever…
+**Chancer**: This man has a habit of taking risks during attacks. So far, he has either been lucky or very clever…
 
-**Intelligent Risk Taker** — This man is a skilled or very lucky attacker - either way, he can produce a victory even when the odds are against him. His battle plans are just crazy enough to work, and clever enough to make everyone pretend they understood them from the start.
+**Intelligent Risk Taker**: This man is a skilled or very lucky attacker - either way, he can produce a victory even when the odds are against him. His battle plans are just crazy enough to work, and clever enough to make everyone pretend they understood them from the start.
 
-**Victory from the Jaws of Defeat** — This man can turn almost suicidal attacks into victories. Some swear they've seen enemy arrows change direction rather than strike him. His men, or the survivors, are less convinced of his abilities.
+**Victory from the Jaws of Defeat**: This man can turn almost suicidal attacks into victories. Some swear they've seen enemy arrows change direction rather than strike him. His men, or the survivors, are less convinced of his abilities.
 
 
 </details>
@@ -884,7 +884,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Priest of Amon](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Andrasta](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Atar](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Dercetius](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Nike](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Prometheus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Simurgh](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Tork Angegh](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Eirene](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Victoria](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Wurt](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods).
 
 <details>
-<summary>How it is gained and lost — on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained and lost: on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -930,7 +930,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Cheerful
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Calm](/Tarnholm/ris-wiki/wiki/traits-c#calm), [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy), [Testy](/Tarnholm/ris-wiki/wiki/traits-t#testy), [Anger](/Tarnholm/ris-wiki/wiki/traits-a#anger), [Reserved](/Tarnholm/ris-wiki/wiki/traits-r#reserved). Once it reaches **Relaxed** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Calm](/Tarnholm/ris-wiki/wiki/traits-c#calm), [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy), [Testy](/Tarnholm/ris-wiki/wiki/traits-t#testy), [Anger](/Tarnholm/ris-wiki/wiki/traits-a#anger), [Reserved](/Tarnholm/ris-wiki/wiki/traits-r#reserved). Once it reaches **Relaxed** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -941,17 +941,17 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Cheerful** — This man has a positive attitude that makes him a pleasure to serve under. It lifts the spirits of his men, but sometimes, they wish he would stop whistling all the time.
+**Cheerful**: This man has a positive attitude that makes him a pleasure to serve under. It lifts the spirits of his men, but sometimes, they wish he would stop whistling all the time.
 
-**Relaxed** — This man exudes confidence that things will turn out for the best, making others feel the same when around him.
+**Relaxed**: This man exudes confidence that things will turn out for the best, making others feel the same when around him.
 
-**Unconcerned** — This man's easy air and apparent lack of concern when faced with crises makes some people uneasy. While others might panic, he remains as steady as a rock, though some wish he would show a little more emotion from time to time.
+**Unconcerned**: This man's easy air and apparent lack of concern when faced with crises makes some people uneasy. While others might panic, he remains as steady as a rock, though some wish he would show a little more emotion from time to time.
 
 
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -982,7 +982,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Chersonesian (Chersonesosian)
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Chersonesian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Chersonesian** it cannot drop back.
 
 **Effects:** +1 Cavalry Command · grants the epithet _of Chersonesos_
 
@@ -1015,7 +1015,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1044,14 +1044,14 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Chief Magistrate
 
-Appears on family members — generals, governors, leaders · pulls against [Chief Magistrate of the Etruscan Republic](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-the-etruscan-republic), [Chief Magistrate of Cosa](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-cosa), [Chief Magistrate of Volaterrae](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volaterrae), [Chief Magistrate of Perusia](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-perusia), [Chief Magistrate of Falerii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-falerii), [Chief Magistrate of Arretium](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-arretium), [Chief Magistrate of Volsinii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volsinii).
+Appears on family members (generals, governors, leaders) · pulls against [Chief Magistrate of the Etruscan Republic](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-the-etruscan-republic), [Chief Magistrate of Cosa](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-cosa), [Chief Magistrate of Volaterrae](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volaterrae), [Chief Magistrate of Perusia](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-perusia), [Chief Magistrate of Falerii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-falerii), [Chief Magistrate of Arretium](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-arretium), [Chief Magistrate of Volsinii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volsinii).
 
 **Effects:** +1 Management
 
 > This man has been elected as Chief Magistrate (Zilath) of a minor Etruscan city, an office that he can be elected for multiple times, demonstrating his political skill and popularity among his people. His experience with the city's affairs gives him considerable influence.
 
 <details>
-<summary>How it is gained and lost — at the end of the settlement's turn, at the end of the character's turn</summary>
+<summary>How it is gained and lost: at the end of the settlement's turn, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1064,14 +1064,14 @@ Appears on family members — generals, governors, leaders · pulls against [Chi
 
 ### Chief Magistrate of Arretium
 
-Appears on family members — generals, governors, leaders · pulls against [Chief Magistrate](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate), [Chief Magistrate of Cosa](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-cosa), [Chief Magistrate of Volaterrae](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volaterrae), [Chief Magistrate of Perusia](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-perusia), [Chief Magistrate of Falerii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-falerii), [Chief Magistrate of Volsinii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volsinii), [Chief Magistrate of the Etruscan Republic](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-the-etruscan-republic) · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Chief Magistrate](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate), [Chief Magistrate of Cosa](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-cosa), [Chief Magistrate of Volaterrae](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volaterrae), [Chief Magistrate of Perusia](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-perusia), [Chief Magistrate of Falerii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-falerii), [Chief Magistrate of Volsinii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volsinii), [Chief Magistrate of the Etruscan Republic](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-the-etruscan-republic) · at most **1** character may hold it.
 
 **Effects:** +1 Influence, +1 Management
 
 > This man has been elected as Chief Magistrate of the Etruscan City-State (Zilath Mechl Rasnal) of Arretium, a powerful Etruscan city, an office that he can be elected for multiple times, demonstrating his political intelligence and popularity among his people. His experience with the city's affairs gives him considerable influence.
 
 <details>
-<summary>How it is gained and lost — at the end of the settlement's turn, at the end of the character's turn</summary>
+<summary>How it is gained and lost: at the end of the settlement's turn, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1084,14 +1084,14 @@ Appears on family members — generals, governors, leaders · pulls against [Chi
 
 ### Chief Magistrate of Cosa
 
-Appears on family members — generals, governors, leaders · pulls against [Chief Magistrate](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate), [Chief Magistrate of Volaterrae](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volaterrae), [Chief Magistrate of Perusia](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-perusia), [Chief Magistrate of Falerii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-falerii), [Chief Magistrate of Arretium](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-arretium), [Chief Magistrate of Volsinii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volsinii), [Chief Magistrate of the Etruscan Republic](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-the-etruscan-republic) · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Chief Magistrate](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate), [Chief Magistrate of Volaterrae](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volaterrae), [Chief Magistrate of Perusia](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-perusia), [Chief Magistrate of Falerii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-falerii), [Chief Magistrate of Arretium](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-arretium), [Chief Magistrate of Volsinii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volsinii), [Chief Magistrate of the Etruscan Republic](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-the-etruscan-republic) · at most **1** character may hold it.
 
 **Effects:** +1 Influence, +1 Management
 
 > This man has been elected as Chief Magistrate of the Etruscan City-State (Zilath Mechl Rasnal) of Cosa, a powerful Etruscan city, an office that he can be elected for multiple times, demonstrating his political intelligence and popularity among his people. His experience with the city's affairs gives him considerable influence.
 
 <details>
-<summary>How it is gained and lost — at the end of the settlement's turn, at the end of the character's turn</summary>
+<summary>How it is gained and lost: at the end of the settlement's turn, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1104,14 +1104,14 @@ Appears on family members — generals, governors, leaders · pulls against [Chi
 
 ### Chief Magistrate of Falerii
 
-Appears on family members — generals, governors, leaders · pulls against [Chief Magistrate](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate), [Chief Magistrate of Cosa](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-cosa), [Chief Magistrate of Volaterrae](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volaterrae), [Chief Magistrate of Perusia](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-perusia), [Chief Magistrate of Arretium](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-arretium), [Chief Magistrate of Volsinii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volsinii), [Chief Magistrate of the Etruscan Republic](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-the-etruscan-republic) · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Chief Magistrate](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate), [Chief Magistrate of Cosa](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-cosa), [Chief Magistrate of Volaterrae](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volaterrae), [Chief Magistrate of Perusia](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-perusia), [Chief Magistrate of Arretium](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-arretium), [Chief Magistrate of Volsinii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volsinii), [Chief Magistrate of the Etruscan Republic](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-the-etruscan-republic) · at most **1** character may hold it.
 
 **Effects:** +1 Influence, +1 Management
 
 > This man has been elected as Chief Magistrate of the Etruscan City-State (Zilath Mechl Rasnal) of Falerii, a powerful Etruscan city, an office that he can be elected for multiple times, demonstrating his political intelligence and popularity among his people. His experience with the city's affairs gives him considerable influence.
 
 <details>
-<summary>How it is gained and lost — at the end of the settlement's turn, at the end of the character's turn</summary>
+<summary>How it is gained and lost: at the end of the settlement's turn, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1124,14 +1124,14 @@ Appears on family members — generals, governors, leaders · pulls against [Chi
 
 ### Chief Magistrate of Perusia
 
-Appears on family members — generals, governors, leaders · pulls against [Chief Magistrate](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate), [Chief Magistrate of Cosa](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-cosa), [Chief Magistrate of Volaterrae](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volaterrae), [Chief Magistrate of Falerii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-falerii), [Chief Magistrate of Arretium](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-arretium), [Chief Magistrate of Volsinii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volsinii), [Chief Magistrate of the Etruscan Republic](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-the-etruscan-republic) · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Chief Magistrate](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate), [Chief Magistrate of Cosa](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-cosa), [Chief Magistrate of Volaterrae](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volaterrae), [Chief Magistrate of Falerii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-falerii), [Chief Magistrate of Arretium](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-arretium), [Chief Magistrate of Volsinii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volsinii), [Chief Magistrate of the Etruscan Republic](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-the-etruscan-republic) · at most **1** character may hold it.
 
 **Effects:** +1 Influence, +1 Management
 
 > This man has been elected as Chief Magistrate of the Etruscan City-State (Zilath Mechl Rasnal) of Perusia, a powerful Etruscan city, an office that he can be elected for multiple times, demonstrating his political intelligence and popularity among his people. His experience with the city's affairs gives him considerable influence.
 
 <details>
-<summary>How it is gained and lost — at the end of the settlement's turn, at the end of the character's turn</summary>
+<summary>How it is gained and lost: at the end of the settlement's turn, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1144,14 +1144,14 @@ Appears on family members — generals, governors, leaders · pulls against [Chi
 
 ### Chief Magistrate of the Etruscan Republic
 
-Appears on family members — generals, governors, leaders · pulls against [Chief Magistrate](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate), [Chief Magistrate of Cosa](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-cosa), [Chief Magistrate of Volaterrae](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volaterrae), [Chief Magistrate of Perusia](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-perusia), [Chief Magistrate of Falerii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-falerii), [Chief Magistrate of Arretium](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-arretium), [Chief Magistrate of Volsinii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volsinii).
+Appears on family members (generals, governors, leaders) · pulls against [Chief Magistrate](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate), [Chief Magistrate of Cosa](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-cosa), [Chief Magistrate of Volaterrae](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volaterrae), [Chief Magistrate of Perusia](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-perusia), [Chief Magistrate of Falerii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-falerii), [Chief Magistrate of Arretium](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-arretium), [Chief Magistrate of Volsinii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volsinii).
 
 **Effects:** +1 Influence, +1 Management
 
 > This man has been elected as Chief Magistrate (Zilath Mechl Rasnal) of a powerful Etruscan city, an office that he can be elected for multiple times, demonstrating his political intelligence and popularity among his people. His experience with the city's affairs gives him considerable influence.
 
 <details>
-<summary>How it is gained and lost — at the end of the settlement's turn, at the end of the character's turn</summary>
+<summary>How it is gained and lost: at the end of the settlement's turn, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1164,14 +1164,14 @@ Appears on family members — generals, governors, leaders · pulls against [Chi
 
 ### Chief Magistrate of Volaterrae
 
-Appears on family members — generals, governors, leaders · pulls against [Chief Magistrate](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate), [Chief Magistrate of Cosa](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-cosa), [Chief Magistrate of Perusia](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-perusia), [Chief Magistrate of Falerii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-falerii), [Chief Magistrate of Arretium](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-arretium), [Chief Magistrate of Volsinii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volsinii), [Chief Magistrate of the Etruscan Republic](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-the-etruscan-republic) · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Chief Magistrate](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate), [Chief Magistrate of Cosa](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-cosa), [Chief Magistrate of Perusia](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-perusia), [Chief Magistrate of Falerii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-falerii), [Chief Magistrate of Arretium](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-arretium), [Chief Magistrate of Volsinii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volsinii), [Chief Magistrate of the Etruscan Republic](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-the-etruscan-republic) · at most **1** character may hold it.
 
 **Effects:** +1 Influence, +1 Management
 
 > This man has been elected as Chief Magistrate of the City-State (Zilath Mechl Rasnal) of Volaterrae, a powerful Etruscan city, an office that he can be elected for multiple times, demonstrating his political intelligence and popularity among his people. His experience with the city's affairs gives him considerable influence.
 
 <details>
-<summary>How it is gained and lost — at the end of the settlement's turn, at the end of the character's turn</summary>
+<summary>How it is gained and lost: at the end of the settlement's turn, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1184,14 +1184,14 @@ Appears on family members — generals, governors, leaders · pulls against [Chi
 
 ### Chief Magistrate of Volsinii
 
-Appears on family members — generals, governors, leaders · pulls against [Chief Magistrate](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate), [Chief Magistrate of Cosa](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-cosa), [Chief Magistrate of Volaterrae](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volaterrae), [Chief Magistrate of Perusia](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-perusia), [Chief Magistrate of Falerii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-falerii), [Chief Magistrate of Arretium](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-arretium), [Chief Magistrate of the Etruscan Republic](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-the-etruscan-republic) · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Chief Magistrate](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate), [Chief Magistrate of Cosa](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-cosa), [Chief Magistrate of Volaterrae](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-volaterrae), [Chief Magistrate of Perusia](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-perusia), [Chief Magistrate of Falerii](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-falerii), [Chief Magistrate of Arretium](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-arretium), [Chief Magistrate of the Etruscan Republic](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-the-etruscan-republic) · at most **1** character may hold it.
 
 **Effects:** +1 Influence, +1 Management
 
 > This man has been elected as Chief Magistrate of the Etruscan City-State (Zilath Mechl Rasnal) of Volsinii, a powerful Etruscan city, an office that he can be elected for multiple times, demonstrating his political intelligence and popularity among his people. His experience with the city's affairs gives him considerable influence.
 
 <details>
-<summary>How it is gained and lost — at the end of the settlement's turn, at the end of the character's turn</summary>
+<summary>How it is gained and lost: at the end of the settlement's turn, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1204,7 +1204,7 @@ Appears on family members — generals, governors, leaders · pulls against [Chi
 
 ### Chief Priest of Ma
 
-Appears on family members — generals, governors, leaders · pulls against [Follower of Zeus Labraundios](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-zeus-labraundios), [Follower of Sinuri](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-sinuri), [Follower of Koloënian Artemis](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-kolo-nian-artemis), [Follower of Zeus Chrysaoreus](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-zeus-chrysaoreus), [Follower of Kybêlê](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-kyb-l) · at most **1** character may hold it · never on 15 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Follower of Zeus Labraundios](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-zeus-labraundios), [Follower of Sinuri](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-sinuri), [Follower of Koloënian Artemis](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-kolo-nian-artemis), [Follower of Zeus Chrysaoreus](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-zeus-chrysaoreus), [Follower of Kybêlê](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-kyb-l) · at most **1** character may hold it · never on 15 of the cultures.
 
 **Effects:** +2 Influence, -1 Unrest
 
@@ -1218,7 +1218,7 @@ Appears on family members — generals, governors, leaders · pulls against [Fol
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1230,14 +1230,14 @@ Appears on family members — generals, governors, leaders · pulls against [Fol
 
 ### Chronically Late
 
-Appears on family members — generals, governors, leaders · pulls against [Focused](/Tarnholm/ris-wiki/wiki/traits-f#focused), [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Focused](/Tarnholm/ris-wiki/wiki/traits-f#focused), [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · at most **1** character may hold it.
 
 **Effects:** -1 Management, -1 Command, -2 Movement Points
 
 > Punctuality is a foreign concept to this man. He always arrives late, if at all, claiming that "the battle starts when I arrive". His constant lateness has become a running joke among his officers.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1258,7 +1258,7 @@ Appears on every character, agents included · pulls against [Italic Culture](/T
 > This man is Cilician. He’s lived through storms and sails, and he’s got the sea spray in his veins.
 
 <details>
-<summary>How it is gained — when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
+<summary>How it is gained: when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1272,7 +1272,7 @@ Appears on every character, agents included · pulls against [Italic Culture](/T
 
 ### Citizens Rioting
 
-Appears on family members — generals, governors, leaders · pulls against [Astynomos Disapproval](/Tarnholm/ris-wiki/wiki/traits-a#astynomos-disapproval), [Astynomos Approval](/Tarnholm/ris-wiki/wiki/traits-a#astynomos-approval) · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Astynomos Disapproval](/Tarnholm/ris-wiki/wiki/traits-a#astynomos-disapproval), [Astynomos Approval](/Tarnholm/ris-wiki/wiki/traits-a#astynomos-approval) · never on 16 of the cultures.
 
 **Effects:** -4 Law, +4 Unrest
 
@@ -1286,7 +1286,7 @@ Appears on family members — generals, governors, leaders · pulls against [Ast
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1304,7 +1304,7 @@ Appears on family members — generals, governors, leaders · pulls against [Ast
 
 ### City Officials
 
-Appears on family members — generals, governors, leaders · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 16 of the cultures.
 
 **Effects:** no stat effects
 
@@ -1318,7 +1318,7 @@ Appears on family members — generals, governors, leaders · never on 16 of the
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1330,7 +1330,7 @@ Appears on family members — generals, governors, leaders · never on 16 of the
 
 ### City Taker
 
-Appears on family members — generals, governors, leaders · **9** levels.
+Appears on family members (generals, governors, leaders) · **9** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1347,29 +1347,29 @@ Appears on family members — generals, governors, leaders · **9** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**City Taker** — This General has taken at least two cities by force of arms. He has proven himself capable of breaking enemy gates and storming their walls.
+**City Taker**: This General has taken at least two cities by force of arms. He has proven himself capable of breaking enemy gates and storming their walls.
 
-**Good City Taker** — This General has taken four cities by force of arms. Having learned much from breaching enemy fortifications, his troops trust his judgment more than anything else in the assault.
+**Good City Taker**: This General has taken four cities by force of arms. Having learned much from breaching enemy fortifications, his troops trust his judgment more than anything else in the assault.
 
-**Superior City Taker** — Five cities or more have fallen before this General's army. Enemy leaders now fear his reputation as a superior taker of cities.
+**Superior City Taker**: Five cities or more have fallen before this General's army. Enemy leaders now fear his reputation as a superior taker of cities.
 
-**Skilled City Taker** — Eight cities or more have been conquered by General. His skill at siege warfare has greatly improved and no gate seems too strong for him to breach.
+**Skilled City Taker**: Eight cities or more have been conquered by General. His skill at siege warfare has greatly improved and no gate seems too strong for him to breach.
 
-**Accomplished City Taker** — This General has taken at least ten cities, marking him as an accomplished taker of cities, renowned for his victorious sieges.
+**Accomplished City Taker**: This General has taken at least ten cities, marking him as an accomplished taker of cities, renowned for his victorious sieges.
 
-**Famous City Taker** — This General has taken at least twelve cities, marking him as a famous conqueror of cities, renowned for his many victorious sieges.
+**Famous City Taker**: This General has taken at least twelve cities, marking him as a famous conqueror of cities, renowned for his many victorious sieges.
 
-**Great City Taker** — This General has taken at least fifteen cities by force of arms, marking him as a true conqueror of cities, famous for his many victories.
+**Great City Taker**: This General has taken at least fifteen cities by force of arms, marking him as a true conqueror of cities, famous for his many victories.
 
-**Masterful City Taker** — This General has taken at least twenty cities or more by force of arms, marking him as a great taker of cities, renowned for his many victories.
+**Masterful City Taker**: This General has taken at least twenty cities or more by force of arms, marking him as a great taker of cities, renowned for his many victories.
 
-**Legendary City Taker** — This General has taken at least thirty cities or more, marking him as a true legende when conquering cities. No wall or gate can stand against him. His name will be remembered for generations as a great conqueror.
+**Legendary City Taker**: This General has taken at least thirty cities or more, marking him as a true legende when conquering cities. No wall or gate can stand against him. His name will be remembered for generations as a great conqueror.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1381,14 +1381,14 @@ Appears on family members — generals, governors, leaders · **9** levels.
 
 ### Civil Disturbance
 
-Appears on family members — generals, governors, leaders · at most **2** characters may hold it.
+Appears on family members (generals, governors, leaders) · at most **2** characters may hold it.
 
 **Effects:** -2 Law, +4 Unrest
 
 > The people are furious, and riots have broken out! It seems the governor’s terrible decision to tax wine, or perhaps his love for it, has finally pushed them over the edge. The settlement is ablaze with fury, riots have erupted everywhere, and it’s advised the governor finds a nice, quiet villa very far away until things cool down… or burn down.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1406,7 +1406,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 ### Claimant
 
-Appears on family members — generals, governors, leaders · **2** levels · pulls against [Faction Leader](/Tarnholm/ris-wiki/wiki/traits-f#faction-leader), [Faction Heir](/Tarnholm/ris-wiki/wiki/traits-f#faction-heir).
+Appears on family members (generals, governors, leaders) · **2** levels · pulls against [Faction Leader](/Tarnholm/ris-wiki/wiki/traits-f#faction-leader), [Faction Heir](/Tarnholm/ris-wiki/wiki/traits-f#faction-heir).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1416,15 +1416,15 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Claimant** — This man is a direct descendant of the King: he has a claim on the throne, but he's not the heir.
+**Claimant**: This man is a direct descendant of the King: he has a claim on the throne, but he's not the heir.
 
-**Pretender** — This man has a claim on the throne and enough ambition and authority to confront his current ruler, making him a dangerous player in the political arena.
+**Pretender**: This man has a claim on the throne and enough ambition and authority to confront his current ruler, making him a dangerous player in the political arena.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on coming of age, at the end of the character's turn</summary>
+<summary>How it is gained: on coming of age, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1439,7 +1439,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 
 ### Clean Hands
 
-Appears on family members — generals, governors, leaders · **3** levels.
+Appears on family members (generals, governors, leaders) · **3** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1450,11 +1450,11 @@ Appears on family members — generals, governors, leaders · **3** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Clean Hands** — This man understands the need to keep his own hands clean, even as he sends out assassins to do his killing.
+**Clean Hands**: This man understands the need to keep his own hands clean, even as he sends out assassins to do his killing.
 
-**Killer From Necessity** — This man understands that a certain amount of killing is always necessary in politics.
+**Killer From Necessity**: This man understands that a certain amount of killing is always necessary in politics.
 
-**Master of Assassins** — This man has the skills and inclination to use assassins without compunction to achieve his ends.
+**Master of Assassins**: This man has the skills and inclination to use assassins without compunction to achieve his ends.
 
 
 </details>
@@ -1462,7 +1462,7 @@ Appears on family members — generals, governors, leaders · **3** levels.
 Retinue whose arrival is tied to this trait: [Master of Assassins](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-of-assassins), [Mysterious “Physician”](/Tarnholm/ris-wiki/wiki/ancillaries-m#mysterious-physician).
 
 <details>
-<summary>How it is gained — on coming of age, when ordered to assassinate</summary>
+<summary>How it is gained: on coming of age, when ordered to assassinate</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1475,7 +1475,7 @@ Retinue whose arrival is tied to this trait: [Master of Assassins](/Tarnholm/ris
 
 ### Cleared by the Council
 
-Appears on family members — generals, governors, leaders · pulls against [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced), [Saved by Allies](/Tarnholm/ris-wiki/wiki/traits-s#saved-by-allies), [Heavily Fined](/Tarnholm/ris-wiki/wiki/traits-h#heavily-fined), [Summoned to Carthage](/Tarnholm/ris-wiki/wiki/traits-s#summoned-to-carthage) · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced), [Saved by Allies](/Tarnholm/ris-wiki/wiki/traits-s#saved-by-allies), [Heavily Fined](/Tarnholm/ris-wiki/wiki/traits-h#heavily-fined), [Summoned to Carthage](/Tarnholm/ris-wiki/wiki/traits-s#summoned-to-carthage) · never on 17 of the cultures.
 
 **Effects:** no stat effects
 
@@ -1489,7 +1489,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dis
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1507,7 +1507,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dis
 
 ### Close ties to the Garrison
 
-Appears on family members — generals, governors, leaders · **2** levels · pulls against [Overworked Barracks](/Tarnholm/ris-wiki/wiki/traits-o#overworked-barracks), [Dissatisfied Garrison](/Tarnholm/ris-wiki/wiki/traits-d#dissatisfied-garrison), [Bad Army Connections](/Tarnholm/ris-wiki/wiki/traits-b#bad-army-connections) · at most **8** characters may hold it · never on 10 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · pulls against [Overworked Barracks](/Tarnholm/ris-wiki/wiki/traits-o#overworked-barracks), [Dissatisfied Garrison](/Tarnholm/ris-wiki/wiki/traits-d#dissatisfied-garrison), [Bad Army Connections](/Tarnholm/ris-wiki/wiki/traits-b#bad-army-connections) · at most **8** characters may hold it · never on 10 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1517,9 +1517,9 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Close ties to the Garrison** — The governor's close ties with the garrison cause him to prioritize their needs above those of the citizens.
+**Close ties to the Garrison**: The governor's close ties with the garrison cause him to prioritize their needs above those of the citizens.
 
-**Prioritizes Military Needs** — The governor thinks the way to a peaceful city is by keeping the troops happy. So, of course, the military gets extra pay, extra rations, and extra everything. The citizens, meanwhile, are starting to wonder if he even knows they exist.
+**Prioritizes Military Needs**: The governor thinks the way to a peaceful city is by keeping the troops happy. So, of course, the military gets extra pay, extra rations, and extra everything. The citizens, meanwhile, are starting to wonder if he even knows they exist.
 
 
 </details>
@@ -1532,7 +1532,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 </details>
 
 <details>
-<summary>How it is gained and lost — ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained and lost: ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1551,7 +1551,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 
 ### Clueless Tactician
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Understands Tactics](/Tarnholm/ris-wiki/wiki/traits-u#understands-tactics).
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Understands Tactics](/Tarnholm/ris-wiki/wiki/traits-u#understands-tactics).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1562,11 +1562,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Clueless Tactician** — This man believes that a good plan is the key to victory, unfortunately, his plans are everything but good.
+**Clueless Tactician**: This man believes that a good plan is the key to victory, unfortunately, his plans are everything but good.
 
-**Terrible Tactician** — This man's plans are so complicated that even his enemies are confused, trying to figure out if they missed something. They didn't. He's just really bad at tactics.
+**Terrible Tactician**: This man's plans are so complicated that even his enemies are confused, trying to figure out if they missed something. They didn't. He's just really bad at tactics.
 
-**Awful Tactician** — Most of the time, he has no idea what he's doing, no plan, no tactics, which in his mind makes him “unpredictable.” Unfortunately, the only thing he’s predictable for is total failure.
+**Awful Tactician**: Most of the time, he has no idea what he's doing, no plan, no tactics, which in his mind makes him “unpredictable.” Unfortunately, the only thing he’s predictable for is total failure.
 
 
 </details>
@@ -1574,7 +1574,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Tactician](/Tarnholm/ris-wiki/wiki/ancillaries-t#tactician).
 
 <details>
-<summary>How it is gained — on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1624,7 +1624,7 @@ Retinue whose arrival is tied to this trait: [Tactician](/Tarnholm/ris-wiki/wiki
 
 ### Commemorative Ceramic
 
-Appears on family members — generals, governors, leaders · at most **10** characters may hold it · never on 19 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **10** characters may hold it · never on 19 of the cultures.
 
 **Effects:** +1 Law, +1 Influence
 
@@ -1638,7 +1638,7 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 </details>
 
 <details>
-<summary>How it is gained — when a building completes in the governed city</summary>
+<summary>How it is gained: when a building completes in the governed city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1650,7 +1650,7 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 
 ### Commemorative Ring
 
-Appears on family members — generals, governors, leaders · at most **10** characters may hold it · never on 19 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **10** characters may hold it · never on 19 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -1664,7 +1664,7 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1676,7 +1676,7 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 
 ### Commemorative Rock Art
 
-Appears on family members — generals, governors, leaders · at most **10** characters may hold it · never on 19 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **10** characters may hold it · never on 19 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -1690,7 +1690,7 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on capturing a settlement, when a building completes in the governed city</summary>
+<summary>How it is gained: after a battle, on capturing a settlement, when a building completes in the governed city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1704,7 +1704,7 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 
 ### Confident Attacker
 
-Appears on family members — generals, governors, leaders · **5** levels · pulls against [Indifferent Attacker](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-attacker), [Risk Taker](/Tarnholm/ris-wiki/wiki/traits-r#risk-taker).
+Appears on family members (generals, governors, leaders) · **5** levels · pulls against [Indifferent Attacker](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-attacker), [Risk Taker](/Tarnholm/ris-wiki/wiki/traits-r#risk-taker).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1717,15 +1717,15 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Confident Attacker** — This man shows the early signs of greatness when commanding attacks, though his soldiers still check behind them, just in case.
+**Confident Attacker**: This man shows the early signs of greatness when commanding attacks, though his soldiers still check behind them, just in case.
 
-**Good Attacker** — This man is clearly developing his skills as an aggressive general, and his troops have noticed they’re spending less time retreating than usual.
+**Good Attacker**: This man is clearly developing his skills as an aggressive general, and his troops have noticed they’re spending less time retreating than usual.
 
-**Superior Attacker** — With a superior understanding of tactics, this man leads attacks with such confidence that even his enemies have to admit, “Well, he’s quite good at this, isn’t he?”
+**Superior Attacker**: With a superior understanding of tactics, this man leads attacks with such confidence that even his enemies have to admit, “Well, he’s quite good at this, isn’t he?”
 
-**Great Attacker** — This man has nearly perfected the art of attacking. His troops advance with a confidence that only comes from knowing their commander tactics will win the day for them.
+**Great Attacker**: This man has nearly perfected the art of attacking. His troops advance with a confidence that only comes from knowing their commander tactics will win the day for them.
 
-**Heroic Attacker** — This man charges into battle with such fury that even his own horse struggles to keep up. His proven ability to command in attacks has made this man legendary, not least amongst his men who will follow him into any fight!
+**Heroic Attacker**: This man charges into battle with such fury that even his own horse struggles to keep up. His proven ability to command in attacks has made this man legendary, not least amongst his men who will follow him into any fight!
 
 
 </details>
@@ -1733,7 +1733,7 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 Retinue whose arrival is tied to this trait: [Biographer](/Tarnholm/ris-wiki/wiki/ancillaries-b#biographer).
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn, after a battle, when offered for adoption, when offered for marriage</summary>
+<summary>How it is gained and lost: at the end of the character's turn, after a battle, when offered for adoption, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1756,7 +1756,7 @@ Retinue whose arrival is tied to this trait: [Biographer](/Tarnholm/ris-wiki/wik
 
 ### Confident in Defence
 
-Appears on family members — generals, governors, leaders · **5** levels · pulls against [Indifferent Defender](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-defender), [Mediocre When Outnumbered](/Tarnholm/ris-wiki/wiki/traits-m#mediocre-when-outnumbered).
+Appears on family members (generals, governors, leaders) · **5** levels · pulls against [Indifferent Defender](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-defender), [Mediocre When Outnumbered](/Tarnholm/ris-wiki/wiki/traits-m#mediocre-when-outnumbered).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1769,15 +1769,15 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Confident in Defence** — This man has learned that staying calm and thinking clearly are assets beyond price when defending. His soldiers appreciate his confidence.
+**Confident in Defence**: This man has learned that staying calm and thinking clearly are assets beyond price when defending. His soldiers appreciate his confidence.
 
-**Good Defender** — This man’s solid defensive experience fills his troops with confidence. Even if they are outnumbered, they still feel like they have a fighting chance.
+**Good Defender**: This man’s solid defensive experience fills his troops with confidence. Even if they are outnumbered, they still feel like they have a fighting chance.
 
-**Superior Defender** — This man’s skill in defense is so sharp that attacking enemies often end up questioning their life choices by the end of the battle.
+**Superior Defender**: This man’s skill in defense is so sharp that attacking enemies often end up questioning their life choices by the end of the battle.
 
-**Great Defender** — When it comes to defending, few are better than this man. His soldiers stand firm, knowing that under his command, they’ve got a good chance of winning the day.
+**Great Defender**: When it comes to defending, few are better than this man. His soldiers stand firm, knowing that under his command, they’ve got a good chance of winning the day.
 
-**Heroic Defender** — This man's prowess when fighting defensively is almost unsurpassed and the stuff of legend.
+**Heroic Defender**: This man's prowess when fighting defensively is almost unsurpassed and the stuff of legend.
 
 
 </details>
@@ -1785,7 +1785,7 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 Retinue whose arrival is tied to this trait: [Lycinus](/Tarnholm/ris-wiki/wiki/ancillaries-l#lycinus).
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn, after a battle, when offered for adoption, when offered for marriage</summary>
+<summary>How it is gained and lost: at the end of the character's turn, after a battle, when offered for adoption, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1807,7 +1807,7 @@ Retinue whose arrival is tied to this trait: [Lycinus](/Tarnholm/ris-wiki/wiki/a
 
 ### Confident of Victory
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Nervous General](/Tarnholm/ris-wiki/wiki/traits-n#nervous-general), [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Hesitant Attacker](/Tarnholm/ris-wiki/wiki/traits-h#hesitant-attacker), [Humbled Commander](/Tarnholm/ris-wiki/wiki/traits-h#humbled-commander), [Affected by Personal Loss](/Tarnholm/ris-wiki/wiki/traits-a#affected-by-personal-loss) · at most **20** characters may hold it.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Nervous General](/Tarnholm/ris-wiki/wiki/traits-n#nervous-general), [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Hesitant Attacker](/Tarnholm/ris-wiki/wiki/traits-h#hesitant-attacker), [Humbled Commander](/Tarnholm/ris-wiki/wiki/traits-h#humbled-commander), [Affected by Personal Loss](/Tarnholm/ris-wiki/wiki/traits-a#affected-by-personal-loss) · at most **20** characters may hold it.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1818,17 +1818,17 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Confident of Victory** — After so many victories, this general assumes winning is always certain. His officers complain that he doesn't pay the same attention or thought to what he is doing, which might lead to disaster. Still, he’s so confident, he once walked into battle without a helmet, because what could possibly go wrong? Right Hollywood?
+**Confident of Victory**: After so many victories, this general assumes winning is always certain. His officers complain that he doesn't pay the same attention or thought to what he is doing, which might lead to disaster. Still, he’s so confident, he once walked into battle without a helmet, because what could possibly go wrong? Right Hollywood?
 
-**Full Of Himself** — This general is so sure of his greatness that even the gods would roll their eyes. His excessive confidence borders on arrogance, and his officers can't decide whether to follow him or push him off his high horse.
+**Full Of Himself**: This general is so sure of his greatness that even the gods would roll their eyes. His excessive confidence borders on arrogance, and his officers can't decide whether to follow him or push him off his high horse.
 
-**Delusions Of Grandeur** — This man's impossible demands and favoritism towards toadies upset his subordinates to no end and cause his troops to lose most of their faith.
+**Delusions Of Grandeur**: This man's impossible demands and favoritism towards toadies upset his subordinates to no end and cause his troops to lose most of their faith.
 
 
 </details>
 
 <details>
-<summary>How it is gained and lost — after a battle</summary>
+<summary>How it is gained and lost: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1842,14 +1842,14 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Conqueror of Acragas
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > After a fierce siege, this man has taken the city of Acragas, the jewel of Sicily. This rich city-state stood tall and defiant against Carthage and Syracuse for decades, but now, it's ours!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1861,14 +1861,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Alesia
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This man has conquered Alesia, the fortified capital city of the Mandubii, one of the Gallic tribes allied with the Aedui.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1880,14 +1880,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Alexandria
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, your excellent leadership has brought us the Jewel of Aigyptos: Alexandreia, built on the orders of Megas Alexandros himself and one of the greatest cities of the world! Many wonders are found here, such as the Pharos of Alexandria and the Great Library, one of the largest and most significant libraries of the ancient world, but most importantly the remains of Alexandros himself have been located!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1899,14 +1899,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Alexandria (Alexandria Kyrene)
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +2 Influence
 
 > By Zeus Olympios, today is the greatest day in the history of the Kyrenaians! The gates of Alexandria, the largest city on earth, have been opened before us! All hail king Magas, who has reclaimed his ancestral birthright to rule over the land on the Nile. He shall now be crowned as pharaoh of Upper and Lower Egypt, and as the heir of Alexandros.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1918,14 +1918,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Amaseia!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered Amaseia, a fortified city situated high on the cliffs above the river and the capital of the Pontic kingdom,
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1937,14 +1937,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Ambrakia!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered Ambrakia, a magnificent, heavily fortified city that served as the royal capital of the Kingdom of Epirus. Before his sudden death in 272 BC, Pyrrhus had spent decades developing his capital, building royal palaces, two massive theaters, and a majestic temple to Athena.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1956,14 +1956,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Ankon
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This man has conquered the city of Ankon, a strong Picenian settlement colonised by Dionysios I of Syracuse in the early 4th century and named ankon ("elbow") because of the shape of its bay.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1975,14 +1975,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Antioch
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This man has conquered the mighty city of Antioch, hearth and home of the Seleucid dynasty! Let this great city become a new stronghold of our power in Syria!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1994,14 +1994,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Apameia!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered Apameia in Syria, founded by Seleucus I and named after his Bactrian queen, Apama. Sitting on a plateau overlooking the Orontes River valley, this massive fortified city houses the imperial stables, which accommodates over 30,000 royal mares and 300 stallions and is the official home of the Seleucid Empire's war elephant corps.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2013,14 +2013,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Apua
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This general has captured Apua, the main village of the Apuani, one of the most formidable and powerful of the Ligurian tribes.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2032,14 +2032,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Argos
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This man has conquered the major stronghold of Argos, one of the oldest cities in Greece, and where Pyrrhus met his end. This city is the primary military counterweight to keep Sparta down in the southern Peloponnese.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2051,14 +2051,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Arretium
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This general has captured the Etruscan stronghold of Arretium and assumed control of its renowned bronze workshops, which once supplied half of Etruria with weapons and luxury goods. This strategic settlement now serves as the gateway to rule the entire Etrurian region and push further to the North.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2070,7 +2070,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Arse
 
-Appears on family members — generals, governors, leaders · never on 18 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 18 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -2084,7 +2084,7 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 </details>
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2096,14 +2096,14 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 
 ### Conqueror of Asculum
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This man has conquered Asculum, the regional capital of the Picentes! Its riches now belong to us, as well as the control over its territory.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2115,7 +2115,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Asta
 
-Appears on family members — generals, governors, leaders · never on 18 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 18 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -2129,7 +2129,7 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 </details>
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2141,7 +2141,7 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 
 ### Conqueror of Athens
 
-Appears on family members — generals, governors, leaders · never on 18 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 18 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -2155,7 +2155,7 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 </details>
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2167,14 +2167,14 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 
 ### Conqueror of Babylon!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > Great general, you have wrestled the "Gates of God" from the hands of lesser men. The city of Babylon, with all its ancient grandeur, now bows before your might. Truly, your accomplishments are matched only by the magnificence of the gods themselves. Babylon is ours, and with it, the spiritual and religious heart of Mesopotamia!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2186,14 +2186,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Bononia
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This man has conquered the city of Bononia, the main stronghold of the Boii in the region! Its riches now belong to us, as well as the control over its territory.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2205,14 +2205,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Brundisium
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This general has captured Brundisium, a Messapian town of great strategic importance as the main point of departure for anyone travelling to Greece and the East.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2224,14 +2224,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Byzantium!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, by the superior strength of our arms, we have conquered Byzantium, a fiercely independent, heavily fortified Greek city-state. Sitting right on the Bosporus Strait, where every single merchant ship coming from the fertile Black Sea region down to Greece and Egypt has to pass, the city grew immensely rich by levying heavy transit taxes on those ships. Now, so shall we do the same to enrich our coffers!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2243,14 +2243,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Capua
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > To capture Capua, the jewel of Campania and the second largest city in all of Italia, is no small feat! Now, Capua's great wealth, cavalrymen, and strategic position strengthen our power in Italia.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2262,14 +2262,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Capua (CapuaConqueror)
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > To capture Capua, the jewel of Campania and the second largest city in all of Italia, is no small feat! The enemies of our people tremble, for the proud Samnites, eternal foes of Rome, have pledged their allegiance to our cause. Now, Capua's wealth, warriors, and strategic position strengthen our hand in Italia, and soon all of ITaly will be ours.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2281,7 +2281,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Carmo
 
-Appears on family members — generals, governors, leaders · never on 18 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 18 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -2295,7 +2295,7 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 </details>
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2307,14 +2307,14 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 
 ### Conqueror of Carthage
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence, +1 Command
 
 > Carthage has fallen! The great Phoenician city that once ruled the waves of the western Mediterranean now lies at your mercy. History will remember you as the great conqueror who took this city from the Carthaginians and ended their dominance over Africa and the Libyan people!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2326,14 +2326,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Castrum Bergium
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > The aristocracy of Massalia likes to recall the deeds of their ancestors and how they armed themselves with courage to establish strongholds to protect themselves from the Iberians. Inspired by these feats of arms, this man has forced a radical change in the policies of the small Emporion. Instead of remaining in the shadow of Massalia, he has boldly led a small contingent of citizens, along with their Iberian allies, to seize the valleys on the slopes of the Pyrenees that lead to the hillforts of the Bergistani. After a hard-fought battle, he has taken control of Pyrenean lands in which to establish Emporitan strongholds of his own.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2345,14 +2345,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Chalkis!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered Chalkis, one of the "Fetters of Greece", which alongside Corinth and Demetrias, are the strategic cities used by the Kingdom of Makedonia to hold the Greek city-states in subjection. Situated on the island of Euboea, the city sits at the narrowest point of the Euripus Strait and allows whomever controls it to keep a knife at the throat of Athens and the Boeotian League.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2364,7 +2364,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Cirta
 
-Appears on family members — generals, governors, leaders · never on 18 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 18 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -2378,7 +2378,7 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 </details>
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2390,14 +2390,14 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 
 ### Conqueror of Corinth
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This man has conquered Corinth, a city of extraordinary strategic and commercial power! We now have control over the gates to the Aegean and the Adriatic seas, and from this position, we can tax the fleets that cross the region. Very few cities in the world offer such leverage.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2409,14 +2409,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Cornus
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This man has conquered Cornus, the main capital of the Nuraghic! With this city under our control, it will be much easier to dominate the interior of Sardinia and rule its people.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2428,14 +2428,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Delos!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have taken Delos, a tiny, rocky island in the center of the Cyclades. Famous for being the mythical birthplace of Apollo, the city has a small population and no agricultural value, but can become a strategically important trade port.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2447,14 +2447,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Delphoi!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > Delphoi has fallen! General, you now tread on the sacred soil of Delphinion Apollo, where the Omphalos stone marks the very center of the universe. The Pythia, in her divine wisdom, will now offer you glimpses of the future, whispered directly from Apollo himself. Use this sacred gift wisely, for the gods do not often bestow such blessings lightly!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2466,14 +2466,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Demetrias!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered Demetrias, the third and final "Fetter of Greece", which, alongside Corinth and Chalkis, are the strategic cities used by the Kingdom of Makedonia to hold the Greek city-states in subjection. Located in the Pagasetic Gulf, its massive, enclosed stone ship-sheds will allow us to project naval power across the Aegean Sea.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2485,14 +2485,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Dodona!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered Dodona and taken control of its sacred Oracle, considered second only to the Oracle of Delphi in prestige. Pyrrhus made Dodona the religious capital of his domain and beautified it by implementing a series of construction projects like the Temple of Zeus.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2504,14 +2504,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Edeta
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This man has conquered Edeta, a powerful city-state of the Edetani! With this city under our control, all of Edetania shall be ours!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2523,14 +2523,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Ekbatana!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered the ancient capital of the Medes, and a vital regional capital of the Seleucid Empire, housing one of the empire's most critical treasuries and mints. It sits directly on the overland trade routes leading to India, allowing whomever controls the city to collect taxes from the eastern merchants.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2542,14 +2542,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Ephesos
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > The famed city of Ephesos is now under your command! Within its walls lies the colossal Temple of Artemis, one of the Seven Wonders of the Ancient World. The wealth of Ephesos will fill your coffers, and its prestige will bolster your name across the known world!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2561,7 +2561,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Gades
 
-Appears on family members — generals, governors, leaders · never on 18 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 18 of the cultures.
 
 **Effects:** no stat effects
 
@@ -2575,7 +2575,7 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 </details>
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2587,14 +2587,14 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 
 ### Conqueror of Gades (Gades Captured)
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered Gades, this old Phoenician city shall grant us control of the South of Iberia, allowing us access to its ports and secure the profitable trade routes along the Iberian coast.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2606,14 +2606,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Gaza!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered Gaza, the final destination for the Nabataean caravans that travel thousands of miles across the desert, bringing frankincense and myrrh. By controlling Gaza, we hold the monopoly on the distribution of Arabian luxury goods to the entire Mediterranean!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2625,14 +2625,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Halikarnassos
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have seized the final resting place of Mausolos, the mighty satrap of Karia. This marvel of ancient construction, built to immortalize the power of a Persian vassal, now belongs to you. But unlike Mausolos, you answer to no man, you are the master of your own destiny, destined to rule all lands from Anatolia to the ends of the earth!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2644,14 +2644,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Hemeroskopeion
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > After a hard-fought campaign, this man led the armed contingents that assaulted the small fortified town and harbour of Hemeroskopeion, once founded by the Massaliots, and conquered Hemeroskopeion! Occupying a naturally fortified location and suitable for piracy, this city shall serve as the perfect maritime base to protect our interests in the region.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2663,14 +2663,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Hemeroskopeion (Hemeroskopeion Emporion)
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > Backed by the growing wealth and prestige of Emporion, this man led the armed contingents that entered the small fortified town and harbour of Hemeroskopeion, once founded by the Massaliots. When the new garrison secured the place, he went to the highly revered town sanctuary atop the mountain and dedicated to Artemis Ephesia which he honoured with gratitude and sacrifices.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2682,14 +2682,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Herakleia-Pontos!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered Herakleia-Pontos, the most powerful city on the southern coast of the Black Sea and the leader of the Northern League, a coalition of free cities (including Byzantium) dedicated to resisting Seleucid encroachment.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2701,7 +2701,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Hermandica
 
-Appears on family members — generals, governors, leaders · never on 18 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 18 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -2715,7 +2715,7 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 </details>
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2727,14 +2727,14 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 
 ### Conqueror of Hibera
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This man has conquered Hibera, the richest city in the region! With this region under our control, it will be much easier to control the movement of armies in and out of Iberia.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2746,7 +2746,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Ispanya
 
-Appears on family members — generals, governors, leaders · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 17 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -2760,7 +2760,7 @@ Appears on family members — generals, governors, leaders · never on 17 of the
 </details>
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2772,14 +2772,14 @@ Appears on family members — generals, governors, leaders · never on 17 of the
 
 ### Conqueror of Kios!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered Kios, a city strategically placed at the head of a gulf in the Propontis and part of the family dominion of the Mithridatic dynasty.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2791,14 +2791,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Kyrene!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered Kyrene, the wealthiest city of the North Africa’s western coast, and taken control of its highly profitable monopoly on silphium, a wild herb that the ancient world used as medicine, seasoning, and the most popular form of birth control.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2810,7 +2810,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Lilybaion
 
-Appears on family members — generals, governors, leaders · never on 18 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 18 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -2824,7 +2824,7 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 </details>
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2836,14 +2836,14 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 
 ### Conqueror of Lysimacheia!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered Lysimacheia, built on the neck of the Gallipoli peninsula to control the Hellespont, the primary land bridge separating Europe from Asia, it is one of the most volatile, highly contested chokepoints on earth, since whoever holds it, holds the path to invade both continents.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2855,7 +2855,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Massalia
 
-Appears on family members — generals, governors, leaders · never on 18 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 18 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -2869,7 +2869,7 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 </details>
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2881,14 +2881,14 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 
 ### Conqueror of Mediolanum
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This man has conquered the strong city of Mediolanum, the capital of the powerful Celtic tribe of the Insubres! Having taken this city under our control, the fertile land in the Padus valley is now in our hands. We shall use it as a hub in the road network of northern Italy and enjoy its aboundance in wine.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2900,14 +2900,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Megalopolis
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This man has taken Megalopolis, capital of the Arcadian League! Let this city become a new base of our power in Arcadia!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2919,14 +2919,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Messana
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > The polis of Messana has fallen before your might! Once held by the fearsome Mamertinoi mercenaries who took it by treachery from the Messenioi, this city now acknowledges us as its master. With Messana under our dominion, we hold the key to Sicily and control the narrow waters that separate it from Italy.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2938,14 +2938,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Messana (Messana Captured R)
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence · grants the epithet _Messalla_
 
 > This general has liberated Messana from the Syracusan and Carthaginian armies, strongly establishing the Roman armies on the island and, for the first time, out of Italy. To commemorate his Sicilian victory, he commissioned a painted mural of the victory on the exterior of the western wall of the Curia Hostilia and took the cognomen of "Messalla".
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2957,14 +2957,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Messene!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered Messene, a young and highly militaristic city that was founded for one specific purpose: to ensure that Sparta could never rise to power again. It also possesses the most advanced, formidable stone walls in mainland Greece.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2976,14 +2976,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Miletos!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered Miletos, an old Ionian city, renowned for its high-end wool and textile industry. "Milesian cloaks" and carpets are luxury status symbols sold across the known world.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2995,14 +2995,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Mutina
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This man has conquered the strategic city of Bononia, allowing us to control the roads in this region and strongly secure the movement of our troops in the north of Italy.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3014,14 +3014,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Naupaktos
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > Once stolen from us by the greedy Aitolians, Naupaktos is ours once again. The chains of revenge have been hammered into laurels of glory, as the Achaeans celebrate this great recovery!
 
 <details>
-<summary>How it is gained — on becoming faction leader, at the start of the character's turn</summary>
+<summary>How it is gained: on becoming faction leader, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3034,7 +3034,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Nertobriga of the Celtici
 
-Appears on family members — generals, governors, leaders · never on 18 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 18 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -3048,7 +3048,7 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 </details>
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3060,7 +3060,7 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 
 ### Conqueror of Numantia
 
-Appears on family members — generals, governors, leaders · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 21 of the cultures.
 
 **Effects:** no stat effects · grants the epithet _Nvmantinvs_
 
@@ -3074,7 +3074,7 @@ Appears on family members — generals, governors, leaders · never on 21 of the
 </details>
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3086,14 +3086,14 @@ Appears on family members — generals, governors, leaders · never on 21 of the
 
 ### Conqueror of Olympia!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > Strategos, you have captured Olympia, the modest city that houses the sacred grounds of the Olympiad. Here, the finest athletes of Hellas compete for glory under the watchful eye of Thundering Zeus himself. Now, with Olympia under our control, the cities of Hellas shall once again gather here to honor the gods through games of skill and strength. Let the victors be chosen, and may the gods smile upon us all!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3105,14 +3105,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Panormos
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This man has conquered Panormos, meaning "sheltered harbour" and one of the main cities of the Phoenicians in Sicily! With this city under our control, it will be much easier to control the rest of Sicily.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3124,14 +3124,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Pasargadai!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > Pasargadai is now ours! You have taken possession of the resting place of Cyrus the Great, the founding father of the Persian Empire. The same tomb that once saw Achaemenian princes crowned in the garb of kings is now under your control. Here, Megas Alexandros paid homage, and now, so shall you. With Cyrus' blessing and the favour of the gods, your empire shall stretch as far and wide as Alexandros’, perhaps even further!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3143,14 +3143,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Patavium
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This man has conquered Patavium, founded by the local Veneti people and located in a strategic position along key trade routes, which facilitate commerce and interaction with Italy.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3162,14 +3162,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Pergamon
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This man has conquered the mighty city of Pergamon, hearth and home of the Attalid dynasty. Let this fortress become a new stronghold of our power!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3181,14 +3181,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Pergamon (Pergamon Captured Galatian)
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This great Chief has captured Pergamon! Long had the Attalids resisted the Galatians and their incursions into Mysia. They vaunted their valour, building marble alters to praise their gods for victory. But our weapons are stronger than their, and so, we took the city. Pergamon is now a slave of the Keltoi.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3200,14 +3200,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Petelia
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This man has conquered the city of Petelia, the main Bruttian stronghold in the region! Now, we will have easier access to this part of the sea in case we need to receive reinforcements.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3219,14 +3219,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Rhegium
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > The fortified city of Rhegium, on the very end of the Italian peninsula, has fallen to your military genius! This strategic settlement now serves as our gateway to Sicily, and with it firmly under your control, all of southern Italia bows to our authority. From this vantage point, our ships can patrol the narrow straits and our troops can march southward when the time is right.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3238,7 +3238,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Rome
 
-Appears on family members — generals, governors, leaders · never on 18 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 18 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -3252,7 +3252,7 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 </details>
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3264,14 +3264,14 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 
 ### Conqueror of Rome (Rome Captured Civ)
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence, +1 Command
 
 > Rome has fallen! The seven hills that once dominated Italy now bow to your will. The city of the children of Aeneas lies broken beneath your sandals, its proud eagles cast down from their perches. \nWith the eternal city under our rule, all Roman holdings throughout Italia and beyond tremble in anticipation of our armies. The Senate House lies empty, its marble floors stained with the blood of those who dared to resist. What fate shall befall to the city of our enemies is yours to decide, but know that your name shall be forever written in history as the one who conquered Rome!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3283,14 +3283,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Rome (Rome Captured)
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > Rome has been sacked! You have followed the path of the great Brennos of the Senone, crushed the Romans, and took their city. What to be done with the city now is for you to decide. Brennos, offended by the filth and stench of the city, abandoned it in favour of wealth. However, a more determined leader can turn it into a proper Gallic settlement, or break it and make them a client of our kingdom, fallen to our whim. \nWith the capture of Rome, all Romans quake in terror of our people, and we represent a greater threat to all who would array themselves against us.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3302,7 +3302,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Salacia
 
-Appears on family members — generals, governors, leaders · never on 18 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 18 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -3316,7 +3316,7 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 </details>
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3328,14 +3328,14 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 
 ### Conqueror of Samos!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered Samos, an island located just off the coast of Asia Minor, home to the Heraion, one of the largest temples in the Greek world. Its fortified harbours that served as the naval centre for the Ptolemaics naval hegemony over the Aegean Sea shall serve us now for the same purpose!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3347,14 +3347,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Sardis!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered Sardis, the administrative and military capital of the Seleucids in the West (Asia Minor), housing one of the largest and most active mints in the world. It's also the endpoint of the famous Persian Royal Road.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3366,14 +3366,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Seuthopolis!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered Seuthopolis, the former capital of the Kingdom of the Odrysians and the sanctuary of the Cabeiri, the gods of Samothrace.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3385,14 +3385,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Sidon!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered Sidon, the rival of Tyre and a prosperous Phoenician port city. Its people are highly hellenized, with their kings and elites even competing in (and winning) the Panhellenic athletic games in Greece.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3404,14 +3404,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Sinope!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered Sinope, a fiercely independent Greek city-state that is built like a fortress, with a double wall protecting it from the mainland and two highly defensible harbours. Its powerful citizen navy keeps the city almost immune to land-based sieges by local kings.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3423,7 +3423,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Syrakousai
 
-Appears on family members — generals, governors, leaders · never on 18 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 18 of the cultures.
 
 **Effects:** +2 Influence
 
@@ -3437,7 +3437,7 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 </details>
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3449,14 +3449,14 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 
 ### Conqueror of Tarentum
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > We have taken the city of Tarentum and our people rejoice with this achievement that shall make our enemies tremble! This proud city, once a bastion of Greek culture and trade, has now fallen into our hands. With its important port under our control, military reinforcements can flow freely across the sea, consolidating our hegemony in southern Italia.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3469,14 +3469,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Tauromenion
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This man has conquered the city of Tauromenion! On account of the great strength of its position, we shall use this city as a stronghold against our enemies!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3488,7 +3488,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Thugga
 
-Appears on family members — generals, governors, leaders · never on 18 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 18 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -3502,7 +3502,7 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 </details>
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3514,14 +3514,14 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 
 ### Conqueror of Tyre!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > General, you have conquered Tyre, a Phoenician island-city, rich thanks to its production of Tyrian Purple, a dye extracted from millions of local murex sea snails. Ptolemy II has transformed Tyre into Egypt's foremost naval shipyard in the Levant, by using the dense cedar forests of nearby Lebanon which are floated down to Tyre to construct the warships used to dominate the Aegean Sea.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3533,14 +3533,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Utica
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This man has conquered the rich and strong Phoenician city of Utica or Atig, the first colony to have been founded by the Phoenicians in North Africa. By claiming its riches and securing its port, our control over the region is now reinforced.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3552,14 +3552,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Conqueror of Volsinii
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This general has captured Volsinii, one of the most powerful cities of Etruria, the cult centre of the god Voltumna, and one of the twelve cities which formed the Etruscan League.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3571,7 +3571,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Considerate Governor
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Strict Governor](/Tarnholm/ris-wiki/wiki/traits-s#strict-governor), [Strict](/Tarnholm/ris-wiki/wiki/traits-s#strict), [Micromanager](/Tarnholm/ris-wiki/wiki/traits-m#micromanager), [Insensitive Ruler](/Tarnholm/ris-wiki/wiki/traits-i#insensitive-ruler). Once it reaches **Considerate Governor** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Strict Governor](/Tarnholm/ris-wiki/wiki/traits-s#strict-governor), [Strict](/Tarnholm/ris-wiki/wiki/traits-s#strict), [Micromanager](/Tarnholm/ris-wiki/wiki/traits-m#micromanager), [Insensitive Ruler](/Tarnholm/ris-wiki/wiki/traits-i#insensitive-ruler). Once it reaches **Considerate Governor** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3582,11 +3582,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Considerate Governor** — This man has little belief in firm government for its own sake. He genuinely listens to his people, which is great until the meetings drag on for hours.
+**Considerate Governor**: This man has little belief in firm government for its own sake. He genuinely listens to his people, which is great until the meetings drag on for hours.
 
-**Benevolent Governor** — This man is guided by principles of goodness and altruism, believing that kindness is the road to good government.
+**Benevolent Governor**: This man is guided by principles of goodness and altruism, believing that kindness is the road to good government.
 
-**Liberal Governor** — This man believes that people are like cats: happiest when left alone to do as they please. He figures, why rule with an iron fist when you can just shrug and say, "Eh, let them figure it out"? Chaos might be just around the corner, but at least everyone’s enjoying the ride.
+**Liberal Governor**: This man believes that people are like cats: happiest when left alone to do as they please. He figures, why rule with an iron fist when you can just shrug and say, "Eh, let them figure it out"? Chaos might be just around the corner, but at least everyone’s enjoying the ride.
 
 
 </details>
@@ -3594,7 +3594,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Fisherman](/Tarnholm/ris-wiki/wiki/ancillaries-f#fisherman), [Lynceus of Samos](/Tarnholm/ris-wiki/wiki/ancillaries-l#lynceus-of-samos), [Satirist](/Tarnholm/ris-wiki/wiki/ancillaries-s#satirist), [Terrence](/Tarnholm/ris-wiki/wiki/ancillaries-t#terrence), [Tiberius Gracchus](/Tarnholm/ris-wiki/wiki/ancillaries-t#tiberius-gracchus).
 
 <details>
-<summary>How it is gained — on coming of age, ending a turn in a settlement, at the end of the character's turn, on holding games</summary>
+<summary>How it is gained: on coming of age, ending a turn in a settlement, at the end of the character's turn, on holding games</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3612,7 +3612,7 @@ Retinue whose arrival is tied to this trait: [Fisherman](/Tarnholm/ris-wiki/wiki
 
 ### Constant Cough
 
-Appears on family members — generals, governors, leaders · **2** levels · at most **2** characters may hold it.
+Appears on family members (generals, governors, leaders) · **2** levels · at most **2** characters may hold it.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3622,15 +3622,15 @@ Appears on family members — generals, governors, leaders · **2** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Constant Cough** — This man's infamous cough now interrupts his speeches, assemblies, and the peace of those nearby. His men admire his determination to push through his ailment, but some of the more superstitious worry that his failing health is a bad omen.
+**Constant Cough**: This man's infamous cough now interrupts his speeches, assemblies, and the peace of those nearby. His men admire his determination to push through his ailment, but some of the more superstitious worry that his failing health is a bad omen.
 
-**Sickly** — This man spends more time bedridden than leading, and his health seems to be in a constant state of decline. Visitors are more likely to find him with a cup of medicinal herbs than a sword in hand.
+**Sickly**: This man spends more time bedridden than leading, and his health seems to be in a constant state of decline. Visitors are more likely to find him with a cup of medicinal herbs than a sword in hand.
 
 
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, ending a turn in a settlement</summary>
+<summary>How it is gained: at the end of the character's turn, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3643,7 +3643,7 @@ Appears on family members — generals, governors, leaders · **2** levels · at
 
 ### Consul
 
-Appears on family members — generals, governors, leaders · pulls against [Proconsul](/Tarnholm/ris-wiki/wiki/traits-p#proconsul), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · at most **2** characters may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Proconsul](/Tarnholm/ris-wiki/wiki/traits-p#proconsul), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · at most **2** characters may hold it · never on 21 of the cultures.
 
 **Effects:** +2 Influence, +2 Management, +1 Command, +2 Training Units
 
@@ -3657,7 +3657,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pro
 </details>
 
 <details>
-<summary>How it is gained — on taking office, at the start of the character's turn</summary>
+<summary>How it is gained: on taking office, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3677,7 +3677,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pro
 
 ### Corniculum
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3688,11 +3688,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Corniculum** — This man has been awarded the Corniculum for bravery in battle. Very little is known of this award, except that it was given to all Equites who participated in the siege and destruction of Aqilonia in the Samnite War (293BC).
+**Corniculum**: This man has been awarded the Corniculum for bravery in battle. Very little is known of this award, except that it was given to all Equites who participated in the siege and destruction of Aqilonia in the Samnite War (293BC).
 
-**Second Cornicula** — This man has been awarded the Corniculum for bravery in battle. Very little is known of this award, except that it was given to all Equites who participated in the siege and destruction of Aqilonia in the Samnite War (293BC).
+**Second Cornicula**: This man has been awarded the Corniculum for bravery in battle. Very little is known of this award, except that it was given to all Equites who participated in the siege and destruction of Aqilonia in the Samnite War (293BC).
 
-**Third Cornicula** — This man has been awarded the Corniculum for bravery in battle. Very little is known of this award, except that it was given to all Equites who participated in the siege and destruction of Aqilonia in the Samnite War (293BC).
+**Third Cornicula**: This man has been awarded the Corniculum for bravery in battle. Very little is known of this award, except that it was given to all Equites who participated in the siege and destruction of Aqilonia in the Samnite War (293BC).
 
 
 </details>
@@ -3705,7 +3705,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3724,7 +3724,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Corona Aurea
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3735,11 +3735,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Corona Aurea** — This man has been awarded the Corona Aurea - an honour given for killing an enemy in single combat and holding the ground to the end of the battle.
+**Corona Aurea**: This man has been awarded the Corona Aurea - an honour given for killing an enemy in single combat and holding the ground to the end of the battle.
 
-**Second Coronae Aureae** — This man has been awarded the Corona Aurea - an honour given for killing an enemy in single combat and holding the ground to the end of the battle.
+**Second Coronae Aureae**: This man has been awarded the Corona Aurea - an honour given for killing an enemy in single combat and holding the ground to the end of the battle.
 
-**Third Coronae Aureae** — This man has been awarded the Corona Aurea - an honour given for killing an enemy in single combat and holding the ground to the end of the battle.
+**Third Coronae Aureae**: This man has been awarded the Corona Aurea - an honour given for killing an enemy in single combat and holding the ground to the end of the battle.
 
 
 </details>
@@ -3752,7 +3752,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3795,7 +3795,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Corona Civica
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3806,11 +3806,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Corona Civica** — Made of oak leaves and acorns, the Corona Civica is awarded to a soldier who saves another's life in battle: "To have preserved the life of a Roman citizen in battle, slain his opponent, and maintained the ground on which the action took place."
+**Corona Civica**: Made of oak leaves and acorns, the Corona Civica is awarded to a soldier who saves another's life in battle: "To have preserved the life of a Roman citizen in battle, slain his opponent, and maintained the ground on which the action took place."
 
-**Second Coronae Civicae** — Made of oak leaves and acorns, the Corona Civica is awarded to a soldier who saves another's life in battle: "To have preserved the life of a Roman citizen in battle, slain his opponent, and maintained the ground on which the action took place."
+**Second Coronae Civicae**: Made of oak leaves and acorns, the Corona Civica is awarded to a soldier who saves another's life in battle: "To have preserved the life of a Roman citizen in battle, slain his opponent, and maintained the ground on which the action took place."
 
-**Third Coronae Civicae** — Made of oak leaves and acorns, the Corona Civica is awarded to a soldier who saves another's life in battle: "To have preserved the life of a Roman citizen in battle, slain his opponent, and maintained the ground on which the action took place."
+**Third Coronae Civicae**: Made of oak leaves and acorns, the Corona Civica is awarded to a soldier who saves another's life in battle: "To have preserved the life of a Roman citizen in battle, slain his opponent, and maintained the ground on which the action took place."
 
 
 </details>
@@ -3823,7 +3823,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3840,7 +3840,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Corona Muralis
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3851,11 +3851,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Corona Muralis** — Made of gold and decorated with turrets awarded, the Corona Muralis is awarded to the first man who got over the walls and into a besieged city.
+**Corona Muralis**: Made of gold and decorated with turrets awarded, the Corona Muralis is awarded to the first man who got over the walls and into a besieged city.
 
-**Second Coronae Murales** — Made of gold and decorated with turrets awarded, the Corona Muralis is awarded to the first man who got over the walls and into a besieged city.
+**Second Coronae Murales**: Made of gold and decorated with turrets awarded, the Corona Muralis is awarded to the first man who got over the walls and into a besieged city.
 
-**Third Coronae Murales** — Made of gold and decorated with turrets awarded, the Corona Muralis is awarded to the first man who got over the walls and into a besieged city.
+**Third Coronae Murales**: Made of gold and decorated with turrets awarded, the Corona Muralis is awarded to the first man who got over the walls and into a besieged city.
 
 
 </details>
@@ -3868,7 +3868,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3887,7 +3887,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Corona Obsidionalis (Siege)
 
-Appears on family members — generals, governors, leaders · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · at most **1** character may hold it · never on 21 of the cultures.
 
 **Effects:** +1 Influence, +1 Command, +1 Troop Morale
 
@@ -3901,7 +3901,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dou
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3923,7 +3923,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dou
 
 ### Corona Triumphalis
 
-Appears on family members — generals, governors, leaders · **6** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **6** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3937,17 +3937,17 @@ Appears on family members — generals, governors, leaders · **6** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Corona Triumphalis** — Presented to him by the his's own army, this man has been awarded the Corona Triumphalisn for achieving an outstanding conquest against a strong enemy or in especially difficult circumstances.
+**Corona Triumphalis**: Presented to him by the his's own army, this man has been awarded the Corona Triumphalisn for achieving an outstanding conquest against a strong enemy or in especially difficult circumstances.
 
-**II Corona Triumphalis** — Presented to him by the his's own army, this man has been awarded the Corona Triumphalisn for achieving an outstanding conquest against a strong enemy or in especially difficult circumstances.
+**II Corona Triumphalis**: Presented to him by the his's own army, this man has been awarded the Corona Triumphalisn for achieving an outstanding conquest against a strong enemy or in especially difficult circumstances.
 
-**III Corona Triumphalis** — Presented to him by the his's own army, this man has been awarded the Corona Triumphalisn for achieving an outstanding conquest against a strong enemy or in especially difficult circumstances.
+**III Corona Triumphalis**: Presented to him by the his's own army, this man has been awarded the Corona Triumphalisn for achieving an outstanding conquest against a strong enemy or in especially difficult circumstances.
 
-**IIII Corona Triumphalis** — Presented to him by the his's own army, this man has been awarded the Corona Triumphalisn for achieving an outstanding conquest against a strong enemy or in especially difficult circumstances.
+**IIII Corona Triumphalis**: Presented to him by the his's own army, this man has been awarded the Corona Triumphalisn for achieving an outstanding conquest against a strong enemy or in especially difficult circumstances.
 
-**V Corona Triumphalis** — Presented to him by the his's own army, this man has been awarded the Corona Triumphalisn for achieving an outstanding conquest against a strong enemy or in especially difficult circumstances.
+**V Corona Triumphalis**: Presented to him by the his's own army, this man has been awarded the Corona Triumphalisn for achieving an outstanding conquest against a strong enemy or in especially difficult circumstances.
 
-**VI Corona Triumphalis** — Presented to him by the his's own army, this man has been awarded the Corona Triumphalisn for achieving an outstanding conquest against a strong enemy or in especially difficult circumstances.
+**VI Corona Triumphalis**: Presented to him by the his's own army, this man has been awarded the Corona Triumphalisn for achieving an outstanding conquest against a strong enemy or in especially difficult circumstances.
 
 
 </details>
@@ -3960,7 +3960,7 @@ Appears on family members — generals, governors, leaders · **6** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, when selected</summary>
+<summary>How it is gained: ending a turn in a settlement, when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3973,7 +3973,7 @@ Appears on family members — generals, governors, leaders · **6** levels · ne
 
 ### Corona Vallaris
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3984,11 +3984,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Corona Vallaris** — This man has been awarded the Corona Vallaris - an honour given to the first soldier or Centurion to force his way into an enemy's palisade.
+**Corona Vallaris**: This man has been awarded the Corona Vallaris - an honour given to the first soldier or Centurion to force his way into an enemy's palisade.
 
-**Second Coronae Vallares** — This man has been awarded the Corona Vallaris - an honour given to the first soldier or Centurion to force his way into an enemy's palisade.
+**Second Coronae Vallares**: This man has been awarded the Corona Vallaris - an honour given to the first soldier or Centurion to force his way into an enemy's palisade.
 
-**Third Coronae Vallares** — This man has been awarded the Corona Vallaris - an honour given to the first soldier or Centurion to force his way into an enemy's palisade.
+**Third Coronae Vallares**: This man has been awarded the Corona Vallaris - an honour given to the first soldier or Centurion to force his way into an enemy's palisade.
 
 
 </details>
@@ -4001,7 +4001,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4020,14 +4020,14 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Corrupt Despoiler
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** -25 Looting
 
 > This man ensured that a significant portion of the plunder "disappeared" on the road back to the capital. He loudly blames aggressive bandits, local rebels, or "logistical issues" for the deficit, yet his sudden acquisition of luxurious country villas tells a completely different story.
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn, after a battle</summary>
+<summary>How it is gained and lost: at the end of the character's turn, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4048,7 +4048,7 @@ Appears on every character, agents included.
 > This man has corrupted the ancient brotherhood between Carthage and Gades by demanding heavy tributes and excerting direct military control over the population of Gades. The locals now view the Carthaginians as an enforced presence rather than a welcome one.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4060,7 +4060,7 @@ Appears on every character, agents included.
 
 ### Council of the One Hundred and Four
 
-Appears on family members — generals, governors, leaders · pulls against [The People's Assembly](/Tarnholm/ris-wiki/wiki/traits-t#the-people-s-assembly), [Shophet](/Tarnholm/ris-wiki/wiki/traits-s#shophet) · at most **104** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [The People's Assembly](/Tarnholm/ris-wiki/wiki/traits-t#the-people-s-assembly), [Shophet](/Tarnholm/ris-wiki/wiki/traits-s#shophet) · at most **104** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Law
 
@@ -4074,7 +4074,7 @@ Appears on family members — generals, governors, leaders · pulls against [The
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4088,7 +4088,7 @@ Appears on family members — generals, governors, leaders · pulls against [The
 
 ### Counter-Spy
 
-Appears on family members — generals, governors, leaders · **3** levels.
+Appears on family members (generals, governors, leaders) · **3** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4099,17 +4099,17 @@ Appears on family members — generals, governors, leaders · **3** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Counter-Spy** — This man has had some success in unmasking spies and ending their nefarious networks.
+**Counter-Spy**: This man has had some success in unmasking spies and ending their nefarious networks.
 
-**Counter-Espionage** — This man is adept at spotting enemy agents and terminating their activities.
+**Counter-Espionage**: This man is adept at spotting enemy agents and terminating their activities.
 
-**Spycatcher** — This man is an expert at spotting the small details that betray the true loyalties of an enemy spy.
+**Spycatcher**: This man is an expert at spotting the small details that betray the true loyalties of an enemy spy.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on executing a captured spy</summary>
+<summary>How it is gained: on executing a captured spy</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4121,7 +4121,7 @@ Appears on family members — generals, governors, leaders · **3** levels.
 
 ### Covetous
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern), [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed), [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy), [Humble](/Tarnholm/ris-wiki/wiki/traits-h#humble). Once it reaches **Covetous** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern), [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed), [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy), [Humble](/Tarnholm/ris-wiki/wiki/traits-h#humble). Once it reaches **Covetous** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4132,11 +4132,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Covetous** — He desires much, but mostly what isn’t his. A little bribe here, a little tax dodge there... it all adds up. Desire and craving can be both good motivations and the doom of man at the same time.
+**Covetous**: He desires much, but mostly what isn’t his. A little bribe here, a little tax dodge there... it all adds up. Desire and craving can be both good motivations and the doom of man at the same time.
 
-**Greedy** — This man's motto is "Greed is good...always good". He conveniently ignores that it's only good for him.
+**Greedy**: This man's motto is "Greed is good...always good". He conveniently ignores that it's only good for him.
 
-**Rapacious** — He consumes wealth like a wildfire consumes a forest, quickly, and without mercy. No coin is safe.
+**Rapacious**: He consumes wealth like a wildfire consumes a forest, quickly, and without mercy. No coin is safe.
 
 
 </details>
@@ -4144,7 +4144,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Treasurer](/Tarnholm/ris-wiki/wiki/ancillaries-t#treasurer).
 
 <details>
-<summary>How it is gained — when offered for adoption, when offered for marriage, ending a turn in a settlement, on enslaving a captured city</summary>
+<summary>How it is gained: when offered for adoption, when offered for marriage, ending a turn in a settlement, on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4175,7 +4175,7 @@ Retinue whose arrival is tied to this trait: [Treasurer](/Tarnholm/ris-wiki/wiki
 
 ### Cowers Behind Walls
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Gate Keeper](/Tarnholm/ris-wiki/wiki/traits-g#gate-keeper).
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Gate Keeper](/Tarnholm/ris-wiki/wiki/traits-g#gate-keeper).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4186,17 +4186,17 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Cowers Behind Walls** — There are few signs this man understands how to defend even a small settlement.
+**Cowers Behind Walls**: There are few signs this man understands how to defend even a small settlement.
 
-**Pathetic Defender of Cities** — Woe betide any settlement left in this man's care! His defensive skills are sadly lacking.
+**Pathetic Defender of Cities**: Woe betide any settlement left in this man's care! His defensive skills are sadly lacking.
 
-**Liability In Defence** — This man's incompetence when defending a town is well known, and disheartens the whole garrison.
+**Liability In Defence**: This man's incompetence when defending a town is well known, and disheartens the whole garrison.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on coming of age, at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained: on coming of age, at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4212,7 +4212,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Crucified Enemy Leaders
 
-Appears on family members — generals, governors, leaders · never on 17 of the cultures. Once it reaches **Crucified Enemy Leaders** it cannot drop back.
+Appears on family members (generals, governors, leaders) · never on 17 of the cultures. Once it reaches **Crucified Enemy Leaders** it cannot drop back.
 
 **Effects:** -1 Personal Security, +1 Law
 
@@ -4226,7 +4226,7 @@ Appears on family members — generals, governors, leaders · never on 17 of the
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4238,7 +4238,7 @@ Appears on family members — generals, governors, leaders · never on 17 of the
 
 ### Cultured
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn), [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant). Once it reaches **Cultured** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn), [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant). Once it reaches **Cultured** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4250,13 +4250,13 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Cultured** — This man paid just enough attention to his education to appear, at least in social settings, smart enough to earn the respect of society. Whether or not there is a true scholar beneath the surface is debatable, and the odds do not appear to be in his favour.
+**Cultured**: This man paid just enough attention to his education to appear, at least in social settings, smart enough to earn the respect of society. Whether or not there is a true scholar beneath the surface is debatable, and the odds do not appear to be in his favour.
 
-**Erudite** — While still an amateur in the scholarly field, this man is widely recognized to posses both true knowledge and a flare for learning. This has garnered him both respect, and a useful pool of knowledge to employ, hopefully in your service.
+**Erudite**: While still an amateur in the scholarly field, this man is widely recognized to posses both true knowledge and a flare for learning. This has garnered him both respect, and a useful pool of knowledge to employ, hopefully in your service.
 
-**Scholastic** — Bookish is perhaps the best way to describe this man, he spends much of his time reading and writing and tends to neglect the other necessities of a well-rounded life. While this has certainly helped him in his quest for knowledge, it has not been such an obvious success in terms of his health or his social standing.
+**Scholastic**: Bookish is perhaps the best way to describe this man, he spends much of his time reading and writing and tends to neglect the other necessities of a well-rounded life. While this has certainly helped him in his quest for knowledge, it has not been such an obvious success in terms of his health or his social standing.
 
-**Pedantic** — This man has been educated to a fault; while he is certainly well read and quite knowledgeable he is also rather obnoxious and a bit boring. He should be careful lest his superior manner lead to a Socratic fate.
+**Pedantic**: This man has been educated to a fault; while he is certainly well read and quite knowledgeable he is also rather obnoxious and a bit boring. He should be careful lest his superior manner lead to a Socratic fate.
 
 
 </details>
@@ -4264,7 +4264,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 Retinue whose arrival is tied to this trait: [Accountant](/Tarnholm/ris-wiki/wiki/ancillaries-a#accountant), [Agriculture Treatise](/Tarnholm/ris-wiki/wiki/ancillaries-a#agriculture-treatise), [Aristophanes - Comedies of Demosthenes](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristophanes-comedies-of-demosthenes), [Cathbad](/Tarnholm/ris-wiki/wiki/ancillaries-c#cathbad), [Chrysippus - Logika](/Tarnholm/ris-wiki/wiki/ancillaries-c#chrysippus-logika), [Chrysippus - Peri Tykhes](/Tarnholm/ris-wiki/wiki/ancillaries-c#chrysippus-peri-tykhes), [Cleitarchus - Histories](/Tarnholm/ris-wiki/wiki/ancillaries-c#cleitarchus-histories), [Demosthene - Discourses of Aristophanes](/Tarnholm/ris-wiki/wiki/ancillaries-d#demosthene-discourses-of-aristophanes), [Doctor](/Tarnholm/ris-wiki/wiki/ancillaries-d#doctor), [Euripides - Tragedies](/Tarnholm/ris-wiki/wiki/ancillaries-e#euripides-tragedies), [Herodotus - Histories](/Tarnholm/ris-wiki/wiki/ancillaries-h#herodotus-histories), [Hieronymos of Kardia - Historiai](/Tarnholm/ris-wiki/wiki/ancillaries-h#hieronymos-of-kardia-historiai), and 29 more.
 
 <details>
-<summary>How it is gained — when offered for adoption, when offered for marriage, on coming of age, ending a turn in a settlement</summary>
+<summary>How it is gained: when offered for adoption, when offered for marriage, on coming of age, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4299,7 +4299,7 @@ Retinue whose arrival is tied to this trait: [Accountant](/Tarnholm/ris-wiki/wik
 
 ### Curious about Humanities
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Dislikes Humanities](/Tarnholm/ris-wiki/wiki/traits-d#dislikes-humanities) · never on 9 of the cultures. Once it reaches **Scholar of Humanities** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Dislikes Humanities](/Tarnholm/ris-wiki/wiki/traits-d#dislikes-humanities) · never on 9 of the cultures. Once it reaches **Scholar of Humanities** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4310,11 +4310,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Curious about Humanities** — This man is dipping his toes into the deep waters of history and philosophy. He’s not quite ready to dive in headfirst, but he’s eager to learn and perhaps one day leave his mark on the intellectual world, if only he could remember which Greek philosopher said what.
+**Curious about Humanities**: This man is dipping his toes into the deep waters of history and philosophy. He’s not quite ready to dive in headfirst, but he’s eager to learn and perhaps one day leave his mark on the intellectual world, if only he could remember which Greek philosopher said what.
 
-**Student of Humanities** — This man has undertaken a serious study of classical texts about history, philosophy, and classical literature, beginning to appreciate the wisdom of ancient scholars. His growing cultural knowledge improves his ability to connect with educated merchants and administrators, proving beneficial in commercial negotiations and administrative matters.
+**Student of Humanities**: This man has undertaken a serious study of classical texts about history, philosophy, and classical literature, beginning to appreciate the wisdom of ancient scholars. His growing cultural knowledge improves his ability to connect with educated merchants and administrators, proving beneficial in commercial negotiations and administrative matters.
 
-**Scholar of Humanities** — This man lives and breathes the humanities, having become well-versed in philosophy, history, rhetoric, and literature. Though his social life is as dead as the philosophers he studies, his dedication makes him exceptionally capable in administrative and commercial affairs.
+**Scholar of Humanities**: This man lives and breathes the humanities, having become well-versed in philosophy, history, rhetoric, and literature. Though his social life is as dead as the philosophers he studies, his dedication makes him exceptionally capable in administrative and commercial affairs.
 
 
 </details>
@@ -4329,7 +4329,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Aiskhylos - Tragedies](/Tarnholm/ris-wiki/wiki/ancillaries-a#aiskhylos-tragedies), [Appolonius of Rhodes - Argonautika](/Tarnholm/ris-wiki/wiki/ancillaries-a#appolonius-of-rhodes-argonautika), [Aristophanes - Comedies of Demosthenes](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristophanes-comedies-of-demosthenes), [Aristotle - Nicomachic](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristotle-nicomachic), [Aristotle - Organon](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristotle-organon), [Chrysippus - Peri Tykhes](/Tarnholm/ris-wiki/wiki/ancillaries-c#chrysippus-peri-tykhes), [Demosthene - Discourses of Aristophanes](/Tarnholm/ris-wiki/wiki/ancillaries-d#demosthene-discourses-of-aristophanes), [Discourses by Isocrates](/Tarnholm/ris-wiki/wiki/ancillaries-d#discourses-by-isocrates), [Euripides - Tragedies](/Tarnholm/ris-wiki/wiki/ancillaries-e#euripides-tragedies), [Gorgias - Discourses](/Tarnholm/ris-wiki/wiki/ancillaries-g#gorgias-discourses), [Hesiod - Works and Days](/Tarnholm/ris-wiki/wiki/ancillaries-h#hesiod-works-and-days), [Homer - Iliad](/Tarnholm/ris-wiki/wiki/ancillaries-h#homer-iliad), and 15 more.
 
 <details>
-<summary>How it is gained — at the end of the character's turn, on coming of age, ending a turn in a settlement, when offered for adoption</summary>
+<summary>How it is gained: at the end of the character's turn, on coming of age, ending a turn in a settlement, when offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4359,7 +4359,7 @@ Retinue whose arrival is tied to this trait: [Aiskhylos - Tragedies](/Tarnholm/r
 
 ### Curious Cartographer
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Oblivious about Geography](/Tarnholm/ris-wiki/wiki/traits-o#oblivious-about-geography), [Bad Scout](/Tarnholm/ris-wiki/wiki/traits-b#bad-scout) · never on 10 of the cultures. Once it reaches **Geography Scholar** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Oblivious about Geography](/Tarnholm/ris-wiki/wiki/traits-o#oblivious-about-geography), [Bad Scout](/Tarnholm/ris-wiki/wiki/traits-b#bad-scout) · never on 10 of the cultures. Once it reaches **Geography Scholar** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4370,11 +4370,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Curious Cartographer** — This man has developed an interest in geography and cartography, dedicating time to study maps and walk around the countryside to figure out where the mountains and rivers are. His growing knowledge of regional topography improves his ability to navigate efficiently and identify strategic positions, proving valuable for both military and administrative purposes.
+**Curious Cartographer**: This man has developed an interest in geography and cartography, dedicating time to study maps and walk around the countryside to figure out where the mountains and rivers are. His growing knowledge of regional topography improves his ability to navigate efficiently and identify strategic positions, proving valuable for both military and administrative purposes.
 
-**Student of Geography** — This man has become quite obsessed with his geographical studies, often boasting about knowing every river and hill in the region. It’s mildly impressive, though it does make him a bit of a bore at dinner parties. His geography expertise significantly improves his strategic awareness and ability to exploit terrain advantages in military operations.
+**Student of Geography**: This man has become quite obsessed with his geographical studies, often boasting about knowing every river and hill in the region. It’s mildly impressive, though it does make him a bit of a bore at dinner parties. His geography expertise significantly improves his strategic awareness and ability to exploit terrain advantages in military operations.
 
-**Geography Scholar** — This man is a walking, talking atlas. He knows every hill, river, and path, and he’ll let you know it. Whether you need to build a canal, road or just march an army through unknown lands, his knowledge of the terrain will lead you to victory, or at least avoid getting lost.
+**Geography Scholar**: This man is a walking, talking atlas. He knows every hill, river, and path, and he’ll let you know it. Whether you need to build a canal, road or just march an army through unknown lands, his knowledge of the terrain will lead you to victory, or at least avoid getting lost.
 
 
 </details>
@@ -4389,7 +4389,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Appolonius of Rhodes - Argonautika](/Tarnholm/ris-wiki/wiki/ancillaries-a#appolonius-of-rhodes-argonautika), [Geographer](/Tarnholm/ris-wiki/wiki/ancillaries-g#geographer), [Geography Scholar](/Tarnholm/ris-wiki/wiki/ancillaries-g#geography-scholar), [Geomancer](/Tarnholm/ris-wiki/wiki/ancillaries-g#geomancer), [Surveyor](/Tarnholm/ris-wiki/wiki/ancillaries-s#surveyor).
 
 <details>
-<summary>How it is gained — at the end of the character's turn, ending a turn in a settlement</summary>
+<summary>How it is gained: at the end of the character's turn, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4406,7 +4406,7 @@ Retinue whose arrival is tied to this trait: [Appolonius of Rhodes - Argonautika
 
 ### Curule Aedile
 
-Appears on family members — generals, governors, leaders · pulls against [Former Curule Aedile](/Tarnholm/ris-wiki/wiki/traits-f#former-curule-aedile), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · at most **2** characters may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Former Curule Aedile](/Tarnholm/ris-wiki/wiki/traits-f#former-curule-aedile), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · at most **2** characters may hold it · never on 21 of the cultures.
 
 **Effects:** +1 Influence, +1 Management
 
@@ -4420,7 +4420,7 @@ Appears on family members — generals, governors, leaders · pulls against [For
 </details>
 
 <details>
-<summary>How it is gained — at the start of the character's turn</summary>
+<summary>How it is gained: at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4441,7 +4441,7 @@ Appears on every character, agents included · pulls against [Dorian Culture](/T
 > This man is a Cypriot Greek. He comes from an island where they debate under olive trees and party under the sun.
 
 <details>
-<summary>How it is gained — on coming of age, ending a turn in a settlement</summary>
+<summary>How it is gained: on coming of age, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|

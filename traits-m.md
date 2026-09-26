@@ -1,4 +1,4 @@
-# Traits — M
+# Traits: M
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -45,7 +45,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Magnesian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Magnesian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Magnesian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Magnesian_
 
@@ -78,7 +78,7 @@ Appears on every character, agents included · never on 17 of the cultures. Once
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, on coming of age</summary>
+<summary>How it is gained: at the end of the character's turn, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -93,14 +93,14 @@ Appears on every character, agents included · never on 17 of the cultures. Once
 
 ### Magonnid Favour
 
-Appears on family members — generals, governors, leaders · pulls against [Leading Noble](/Tarnholm/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Gisqo Favour](/Tarnholm/ris-wiki/wiki/traits-g#gisqo-favour), [Opposes Magonnid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Aligned with Magonnids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Opposes Gisqon Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-gisqon-rule), [Opposes Faction in Power](/Tarnholm/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Aligned with Neutral Faction](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/Tarnholm/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Barcid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Allied with the Barcids](/Tarnholm/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/Tarnholm/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Hannonid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Aligned with Hannonids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/Tarnholm/ris-wiki/wiki/traits-h#hannonid-favour).
+Appears on family members (generals, governors, leaders) · pulls against [Leading Noble](/Tarnholm/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Gisqo Favour](/Tarnholm/ris-wiki/wiki/traits-g#gisqo-favour), [Opposes Magonnid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Aligned with Magonnids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Opposes Gisqon Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-gisqon-rule), [Opposes Faction in Power](/Tarnholm/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Aligned with Neutral Faction](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/Tarnholm/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Barcid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Allied with the Barcids](/Tarnholm/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/Tarnholm/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Hannonid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Aligned with Hannonids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/Tarnholm/ris-wiki/wiki/traits-h#hannonid-favour).
 
 **Effects:** +1 Farming, +5 Tax Collection, +1 Influence
 
 > The rich and powerful Magonnids dominate the politics at the Carthaginian senate and as one of the key members of this political group, this man career profits immensely from that reality, enjoying a great amount of stability and opportunities for his future development, something that his rivals won't certainly have.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -131,7 +131,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Makedonian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Makedonian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Makedonian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Makedonian_
 
@@ -150,14 +150,14 @@ _Granted by events, at birth or by inheritance._
 
 ### Makedonian Ambition
 
-Appears on family members — generals, governors, leaders · pulls against [Hegemon of Hellas](/Tarnholm/ris-wiki/wiki/traits-h#hegemon-of-hellas).
+Appears on family members (generals, governors, leaders) · pulls against [Hegemon of Hellas](/Tarnholm/ris-wiki/wiki/traits-h#hegemon-of-hellas).
 
 **Effects:** no stat effects
 
 > This king walks in the footsteps of Philip II, dreaming of uniting the Hellenes under his guidance, Makedonian, of course. With the Peloponnese divided and Aetolia unruly, war must once again bring peace to Greece. The sarissa shall succeed where diplomacy has failed.
 
 <details>
-<summary>How it is gained — at the start of the character's turn</summary>
+<summary>How it is gained: at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -176,7 +176,7 @@ Appears on every character, agents included · pulls against [Dorian Culture](/T
 > This man is Makedonian by birth, from the land of the man who conquered the once great Persian empire. He’ll tell you, without a trace of irony, that his people once ruled the known world. Never mind that it fell apart after Alexander's early death.
 
 <details>
-<summary>How it is gained — when the agent is trained, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
+<summary>How it is gained: when the agent is trained, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -236,7 +236,7 @@ Appears on every character, agents included · pulls against [Dorian Culture](/T
 
 ### Malian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Malian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Malian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Malian_
 
@@ -274,14 +274,14 @@ _Granted by events, at birth or by inheritance._
 
 ### Manipulative Wife
 
-Appears on family members — generals, governors, leaders · at most **15** characters may hold it.
+Appears on family members (generals, governors, leaders) · at most **15** characters may hold it.
 
 **Effects:** -1 Influence, +1 Management
 
 > This man’s wife is as beautiful as she is manipulative, but her constant interference in his affairs is starting to raise concerns among his peers. Being under her thumb isn’t exactly helping this man reputation, and people are beginning to talk.
 
 <details>
-<summary>How it is gained — on marriage, when offered for adoption, when offered for marriage, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: on marriage, when offered for adoption, when offered for marriage, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -301,14 +301,14 @@ Appears on family members — generals, governors, leaders · at most **15** cha
 
 ### Manvmitor
 
-Appears on family members — generals, governors, leaders · at most **5** characters may hold it.
+Appears on family members (generals, governors, leaders) · at most **5** characters may hold it.
 
 **Effects:** -1 Unrest
 
 > This man has freed one or more of his slaves. The newly freed slaves have been endowed with Roman citizenship, taking the last name of their benefactor, and are now greatly in his debt, becoming clients for life and enhancing his reputation amongst the rabble.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -353,7 +353,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -392,7 +392,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Massalian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Massalian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Massalian** it cannot drop back.
 
 **Effects:** +5 Trading · grants the epithet _of Massalia_
 
@@ -425,7 +425,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -466,7 +466,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Master of the Forum
 
-Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **2** characters may hold it · never on 21 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -480,7 +480,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — on holding games, on holding races</summary>
+<summary>How it is gained: on holding games, on holding races</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -493,14 +493,14 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 ### Mausoleum Builder
 
-Appears on family members — generals, governors, leaders · at most **10** characters may hold it.
+Appears on family members (generals, governors, leaders) · at most **10** characters may hold it.
 
 **Effects:** -10 Construction, +1 Influence
 
 > This man has found a fascination with mausoleums and is building one for himself. After all what good are deeds done living, if no one are to awe at them after death? Just need a bit more gold to build the decorated entrance...and an ornate ceiling...
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -513,7 +513,7 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 
 ### Measures by Merit
 
-Appears on family members — generals, governors, leaders · pulls against [Notorious Nepotist](/Tarnholm/ris-wiki/wiki/traits-n#notorious-nepotist), [Surrounded by His Inner Circle](/Tarnholm/ris-wiki/wiki/traits-s#surrounded-by-his-inner-circle), [Scandalous Favoritism](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-favoritism), [Bad Army Connections](/Tarnholm/ris-wiki/wiki/traits-b#bad-army-connections).
+Appears on family members (generals, governors, leaders) · pulls against [Notorious Nepotist](/Tarnholm/ris-wiki/wiki/traits-n#notorious-nepotist), [Surrounded by His Inner Circle](/Tarnholm/ris-wiki/wiki/traits-s#surrounded-by-his-inner-circle), [Scandalous Favoritism](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-favoritism), [Bad Army Connections](/Tarnholm/ris-wiki/wiki/traits-b#bad-army-connections).
 
 **Effects:** -2 Influence, +1 Management, +1 Command
 
@@ -522,7 +522,7 @@ Appears on family members — generals, governors, leaders · pulls against [Not
 Retinue whose arrival is tied to this trait: [Veteran Officer](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-officer).
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -539,14 +539,14 @@ Retinue whose arrival is tied to this trait: [Veteran Officer](/Tarnholm/ris-wik
 
 ### Meddix Tutecus
 
-Appears on family members — generals, governors, leaders · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · at most **1** character may hold it.
 
 **Effects:** +1 Influence, +1 Command, +1 Law
 
 > Anually elected, this man wields supreme authority over the Bruttians. While being in this office, he supervises the workings of the law, state finances, presides over meetings of council and acts as the military and religious leader of the state.
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn</summary>
+<summary>How it is gained and lost: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -567,14 +567,14 @@ Appears on family members — generals, governors, leaders · at most **1** char
 
 ### Meddix Tutecus (Meddix Tutecus Capua)
 
-Appears on family members — generals, governors, leaders · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · at most **1** character may hold it.
 
 **Effects:** +1 Influence, +1 Command, +1 Law
 
 > Anually elected, this man wields supreme authority over Capua and the Campanians. While being in this office, he supervises the workings of the law, state finances, presides over meetings of council and acts as the military and religious leader of the state.
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn</summary>
+<summary>How it is gained and lost: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -595,14 +595,14 @@ Appears on family members — generals, governors, leaders · at most **1** char
 
 ### Meddix Tutecus (Meddix Tutecus Lucanians)
 
-Appears on family members — generals, governors, leaders · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · at most **1** character may hold it.
 
 **Effects:** +1 Influence, +1 Command, +1 Law
 
 > Anually elected, this man wields supreme authority over the Lucanian people. While being in this office, he supervises the workings of the law, state finances, presides over meetings of council and acts as the military and religious leader of the state.
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn</summary>
+<summary>How it is gained and lost: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -623,14 +623,14 @@ Appears on family members — generals, governors, leaders · at most **1** char
 
 ### Meddix Tutecus (Meddix Tutecus Mamertines)
 
-Appears on family members — generals, governors, leaders · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · at most **1** character may hold it.
 
 **Effects:** +1 Influence, +1 Command, +1 Law
 
 > Anually elected, this man wields supreme authority over the Mamertines. While being in this office, he supervises the workings of the law, state finances, presides over meetings of council and acts as the military and religious leader of the state.
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn</summary>
+<summary>How it is gained and lost: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -651,14 +651,14 @@ Appears on family members — generals, governors, leaders · at most **1** char
 
 ### Meddix Tutecus (Meddix Tutecus Samnites)
 
-Appears on family members — generals, governors, leaders · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · at most **1** character may hold it.
 
 **Effects:** +1 Influence, +1 Command, +1 Law
 
 > Anually elected, this man wields supreme authority over the Samnite people. While being in this office, he supervises the workings of the law, state finances, presides over meetings of council and acts as the military and religious leader of the state.
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn</summary>
+<summary>How it is gained and lost: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -679,7 +679,7 @@ Appears on family members — generals, governors, leaders · at most **1** char
 
 ### Mediocre When Outnumbered
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Good When Outnumbered](/Tarnholm/ris-wiki/wiki/traits-g#good-when-outnumbered), [Confident in Defence](/Tarnholm/ris-wiki/wiki/traits-c#confident-in-defence).
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Good When Outnumbered](/Tarnholm/ris-wiki/wiki/traits-g#good-when-outnumbered), [Confident in Defence](/Tarnholm/ris-wiki/wiki/traits-c#confident-in-defence).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -690,17 +690,17 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Mediocre When Outnumbered** — This man shows little defensive sense, and when outnumbered is something of a liability.
+**Mediocre When Outnumbered**: This man shows little defensive sense, and when outnumbered is something of a liability.
 
-**Poor When Outnumbered** — When faced with superior numbers, this man's strategic genius extends to suggesting his troops "fight twice as hard and hope for the best." His defensive formations look like abstract art, and not the good kind. Even the camp dogs know to hide when he starts planning a "tactical withdrawal."
+**Poor When Outnumbered**: When faced with superior numbers, this man's strategic genius extends to suggesting his troops "fight twice as hard and hope for the best." His defensive formations look like abstract art, and not the good kind. Even the camp dogs know to hide when he starts planning a "tactical withdrawal."
 
-**To the Last Gasp** — This man has a self-belief in his defensive talents that could not be further removed from reality. When facing overwhelming odds, he would be less dangerous fighting for the enemy!
+**To the Last Gasp**: This man has a self-belief in his defensive talents that could not be further removed from reality. When facing overwhelming odds, he would be less dangerous fighting for the enemy!
 
 
 </details>
 
 <details>
-<summary>How it is gained and lost — after a battle, on coming of age</summary>
+<summary>How it is gained and lost: after a battle, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -718,7 +718,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Megalopolite
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Megalopolite** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Megalopolite** it cannot drop back.
 
 **Effects:** +1 Influence · grants the epithet _of Megalopolis_
 
@@ -737,7 +737,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Megarian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Megarian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Megarian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Megarian_
 
@@ -756,7 +756,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Megas
 
-Appears on family members — generals, governors, leaders · at most **1** character may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **1** character may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence, +2 Law, +1 Troop Morale · grants the epithet _Megas_
 
@@ -770,7 +770,7 @@ Appears on family members — generals, governors, leaders · at most **1** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -799,7 +799,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -844,7 +844,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Mercatores - Local Merchant
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Negotiatores - Local Lender](/Tarnholm/ris-wiki/wiki/traits-n#negotiatores-local-lender) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Negotiatores - Local Lender](/Tarnholm/ris-wiki/wiki/traits-n#negotiatores-local-lender) · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -855,11 +855,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Mercatores - Local Merchant** — Mercatores was the name given to merchants, no matter how small or successful. Either a freedman or plebeian, a mercatores would make money by buying and selling goods, usually in the many open air markets of settlements.
+**Mercatores - Local Merchant**: Mercatores was the name given to merchants, no matter how small or successful. Either a freedman or plebeian, a mercatores would make money by buying and selling goods, usually in the many open air markets of settlements.
 
-**Mercatores - Distributor** — Having grown beyond a mere stall or shop owner, this man is now a major importer of goods. He makes a healthy income but would struggle to be able to fund his election for a magisterial position.
+**Mercatores - Distributor**: Having grown beyond a mere stall or shop owner, this man is now a major importer of goods. He makes a healthy income but would struggle to be able to fund his election for a magisterial position.
 
-**Mercatores - Ship Merchant** — Although plebeian, this man has managed to acquire great wealth. He owns merchant ships which carry his goods far and wide, bringing back luxury items to sell amongst the rich men of Rome.
+**Mercatores - Ship Merchant**: Although plebeian, this man has managed to acquire great wealth. He owns merchant ships which carry his goods far and wide, bringing back luxury items to sell amongst the rich men of Rome.
 
 
 </details>
@@ -872,7 +872,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, on coming of age, when offered for marriage, ending a turn in a settlement</summary>
+<summary>How it is gained: at the end of the character's turn, on coming of age, when offered for marriage, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -893,7 +893,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Mercenary Chieftain
 
-Appears on family members — generals, governors, leaders · **3** levels.
+Appears on family members (generals, governors, leaders) · **3** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -904,17 +904,17 @@ Appears on family members — generals, governors, leaders · **3** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Mercenary Chieftain** — Having employed multiple bands of foreign warriors into his band and learned enough of their tongues to curse and feast alongside them, this Chieftain has proven himself a worthy war-leader of mercenaries.
+**Mercenary Chieftain**: Having employed multiple bands of foreign warriors into his band and learned enough of their tongues to curse and feast alongside them, this Chieftain has proven himself a worthy war-leader of mercenaries.
 
-**Famous Mercenary Chieftain** — Landless warriors, dispossessed nobles, and adventurous rogues seek this man war-band, knowing his raids always bring rich plunder and his feasts never lack for roasted meat and strong drink. These outsiders have seen him fight, witnessed his generosity with plunder, and now consider him blood-brother.
+**Famous Mercenary Chieftain**: Landless warriors, dispossessed nobles, and adventurous rogues seek this man war-band, knowing his raids always bring rich plunder and his feasts never lack for roasted meat and strong drink. These outsiders have seen him fight, witnessed his generosity with plunder, and now consider him blood-brother.
 
-**Great Mercenary Chieftain** — This Chieftain has become a servant to those he thought to command. His hall is full of foreign warriors who consume his provisions and drain his coffers with endless appetites, demanding the finest weapons, the best cattle, first pick of captives, and enough plunder to ransom kings. He dares not refuse, for these warriors are now his only true strength, enraging many of his kinsmen.
+**Great Mercenary Chieftain**: This Chieftain has become a servant to those he thought to command. His hall is full of foreign warriors who consume his provisions and drain his coffers with endless appetites, demanding the finest weapons, the best cattle, first pick of captives, and enough plunder to ransom kings. He dares not refuse, for these warriors are now his only true strength, enraging many of his kinsmen.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on hiring mercenaries</summary>
+<summary>How it is gained: on hiring mercenaries</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -927,7 +927,7 @@ Appears on family members — generals, governors, leaders · **3** levels.
 
 ### Mercenary Connections
 
-Appears on family members — generals, governors, leaders · **3** levels · never on 5 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · never on 5 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -938,11 +938,11 @@ Appears on family members — generals, governors, leaders · **3** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Mercenary Connections** — Having employed multiple bands of foreign warriors into his army and earned their trust, he is now accustomed with their ways, even forming several bonds of friendship with them.
+**Mercenary Connections**: Having employed multiple bands of foreign warriors into his army and earned their trust, he is now accustomed with their ways, even forming several bonds of friendship with them.
 
-**Patron of Mercenaries** — This General has commanded enough foreign warriors to learn their tongues, respect their customs, and slowly earn their trust. He has become a trusted ally of several bands of hired warriors who pay him the rare courtesy of loyalty.
+**Patron of Mercenaries**: This General has commanded enough foreign warriors to learn their tongues, respect their customs, and slowly earn their trust. He has become a trusted ally of several bands of hired warriors who pay him the rare courtesy of loyalty.
 
-**Pawn of the Mercenaries** — Having hired so many mercenaries, this man has become captive to those he employs. His camps is filled with foreign warriors who drain the treasury with endless demands, better rations, finer wine, exotic women, advance payments for battles not yet fought. He cannot refuse them, for they are now his true power base. His own citizens watch this with disgust, and when he enters a city, the people see not a protector but a warlord surrounded by hired thugs.
+**Pawn of the Mercenaries**: Having hired so many mercenaries, this man has become captive to those he employs. His camps is filled with foreign warriors who drain the treasury with endless demands, better rations, finer wine, exotic women, advance payments for battles not yet fought. He cannot refuse them, for they are now his true power base. His own citizens watch this with disgust, and when he enters a city, the people see not a protector but a warlord surrounded by hired thugs.
 
 
 </details>
@@ -955,7 +955,7 @@ Appears on family members — generals, governors, leaders · **3** levels · ne
 </details>
 
 <details>
-<summary>How it is gained and lost — on hiring mercenaries, ending a turn in a settlement</summary>
+<summary>How it is gained and lost: on hiring mercenaries, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -969,7 +969,7 @@ Appears on family members — generals, governors, leaders · **3** levels · ne
 
 ### Merciful Victor
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Local Popularity, +1 Influence
 
@@ -995,7 +995,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1026,17 +1026,17 @@ Appears on every character, agents included · **3** levels · pulls against [It
 <details>
 <summary>What the game says at each level</summary>
 
-**Mesopotamian Culture** — This man is Mesopotamian, from the land where civilization itself was born. Whether it’s farming, writing, or inventing taxes, his people have been there, done that.
+**Mesopotamian Culture**: This man is Mesopotamian, from the land where civilization itself was born. Whether it’s farming, writing, or inventing taxes, his people have been there, done that.
 
-**True Mesopotamian** — This man is a true Mesopotamian, wise in the ways of canals, crops, and clever deals. He can manage a farm like he’s been tilling the fields since the dawn of time, because he has.
+**True Mesopotamian**: This man is a true Mesopotamian, wise in the ways of canals, crops, and clever deals. He can manage a farm like he’s been tilling the fields since the dawn of time, because he has.
 
-**Respected Mesopotamian** — This man is Mesopotamian, honored among his people. Whether it’s irrigating land or commanding men, his leadership flows as smoothly as the Euphrates.
+**Respected Mesopotamian**: This man is Mesopotamian, honored among his people. Whether it’s irrigating land or commanding men, his leadership flows as smoothly as the Euphrates.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on coming of age, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
+<summary>How it is gained: on coming of age, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1107,7 +1107,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1133,7 +1133,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Messenian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Messenian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Messenian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Messenian_
 
@@ -1166,7 +1166,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1206,7 +1206,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1229,7 +1229,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Metronomoi
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 16 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1239,9 +1239,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Metronomoi** — This character has hired a city official responsible for inspection of the measurements that the grain merchants and all merchants use. They inspect all weights to make sure they comply with the official "weights" that the city of Athens sanctioned. Many merchants try to steal by weighing the produce they sell using (in a contemporary example) 3/4 of a kg marked as "1 kg". Metronomoi are to make sure they don't get away with that.\nThis official works for the Agoranomos.
+**Metronomoi**: This character has hired a city official responsible for inspection of the measurements that the grain merchants and all merchants use. They inspect all weights to make sure they comply with the official "weights" that the city of Athens sanctioned. Many merchants try to steal by weighing the produce they sell using (in a contemporary example) 3/4 of a kg marked as "1 kg". Metronomoi are to make sure they don't get away with that.\nThis official works for the Agoranomos.
 
-**Sitophylax** — This character has hired a secondary archon whose responsibility is to enforce laws that stipulate that grain of all sorts should be sold at affordable prices for the people. Also responsible for making sure that grain merchants cannot own more than 50 units of grain storage, ensuring that no individual grain merchant can "corner" the market. In Athens of Classical times and most certainly later on, there would be 5 in the main city and 5 in its port.\nHe will also have two followers: (both of which are city officials under the directions of the sitophylax):\nAgertes Sitou, responsible for acquiring grain, and epimeletes tou emporiou, responsible for all transactions in the entire region. Their primary functions are to ensure adequate grain supply at all times.
+**Sitophylax**: This character has hired a secondary archon whose responsibility is to enforce laws that stipulate that grain of all sorts should be sold at affordable prices for the people. Also responsible for making sure that grain merchants cannot own more than 50 units of grain storage, ensuring that no individual grain merchant can "corner" the market. In Athens of Classical times and most certainly later on, there would be 5 in the main city and 5 in its port.\nHe will also have two followers: (both of which are city officials under the directions of the sitophylax):\nAgertes Sitou, responsible for acquiring grain, and epimeletes tou emporiou, responsible for all transactions in the entire region. Their primary functions are to ensure adequate grain supply at all times.
 
 
 </details>
@@ -1254,7 +1254,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1266,7 +1266,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Micromanager
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Lenient Supervisor](/Tarnholm/ris-wiki/wiki/traits-l#lenient-supervisor), [Happy Supervisor](/Tarnholm/ris-wiki/wiki/traits-h#happy-supervisor), [Considerate Governor](/Tarnholm/ris-wiki/wiki/traits-c#considerate-governor).
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Lenient Supervisor](/Tarnholm/ris-wiki/wiki/traits-l#lenient-supervisor), [Happy Supervisor](/Tarnholm/ris-wiki/wiki/traits-h#happy-supervisor), [Considerate Governor](/Tarnholm/ris-wiki/wiki/traits-c#considerate-governor).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1277,17 +1277,17 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Micromanager** — This man is fairly skilled at managing settlements, but his very particular method of management makes him slightly unpopular with his peers and subjects.
+**Micromanager**: This man is fairly skilled at managing settlements, but his very particular method of management makes him slightly unpopular with his peers and subjects.
 
-**Slightly Overbearing** — This man's controlling style of behaviour and governance makes him rather unpleasant to be around, despite whatever talent in management he has. His subjects in particular are starting to get tired of his rule.
+**Slightly Overbearing**: This man's controlling style of behaviour and governance makes him rather unpleasant to be around, despite whatever talent in management he has. His subjects in particular are starting to get tired of his rule.
 
-**Domineer** — This man can't help but try to dominate others in whatever situation he finds himself in; whether he's in a conversation with his 'peers' or barking commands at his subjects. There are even whispers which suppose he thinks himself more fit to rule than the current leader. He rules his territory with an iron fist, with no one entering or leaving it without his expressed knowledge. His subjects wish every day for his rule to end, but dare not whisper such an idea aloud on pain of death.
+**Domineer**: This man can't help but try to dominate others in whatever situation he finds himself in; whether he's in a conversation with his 'peers' or barking commands at his subjects. There are even whispers which suppose he thinks himself more fit to rule than the current leader. He rules his territory with an iron fist, with no one entering or leaving it without his expressed knowledge. His subjects wish every day for his rule to end, but dare not whisper such an idea aloud on pain of death.
 
 
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1301,14 +1301,14 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Mighty Hunter
 
-Appears on family members — generals, governors, leaders · pulls against [Wounded While Hunting](/Tarnholm/ris-wiki/wiki/traits-w#wounded-while-hunting), [Heroic Huntsman](/Tarnholm/ris-wiki/wiki/traits-h#heroic-huntsman), [Hunting Disaster](/Tarnholm/ris-wiki/wiki/traits-h#hunting-disaster), [Passionate Hunter](/Tarnholm/ris-wiki/wiki/traits-p#passionate-hunter), [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator), [Feeling Poorly](/Tarnholm/ris-wiki/wiki/traits-f#feeling-poorly), [Lily-Livered](/Tarnholm/ris-wiki/wiki/traits-l#lily-livered), [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Calm](/Tarnholm/ris-wiki/wiki/traits-c#calm), [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy), [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Rather Lazy](/Tarnholm/ris-wiki/wiki/traits-r#rather-lazy), [Socially Awkward](/Tarnholm/ris-wiki/wiki/traits-s#socially-awkward), [Resolute Governor](/Tarnholm/ris-wiki/wiki/traits-r#resolute-governor), [Focused](/Tarnholm/ris-wiki/wiki/traits-f#focused) · at most **2** characters may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Wounded While Hunting](/Tarnholm/ris-wiki/wiki/traits-w#wounded-while-hunting), [Heroic Huntsman](/Tarnholm/ris-wiki/wiki/traits-h#heroic-huntsman), [Hunting Disaster](/Tarnholm/ris-wiki/wiki/traits-h#hunting-disaster), [Passionate Hunter](/Tarnholm/ris-wiki/wiki/traits-p#passionate-hunter), [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator), [Feeling Poorly](/Tarnholm/ris-wiki/wiki/traits-f#feeling-poorly), [Lily-Livered](/Tarnholm/ris-wiki/wiki/traits-l#lily-livered), [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Calm](/Tarnholm/ris-wiki/wiki/traits-c#calm), [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy), [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Rather Lazy](/Tarnholm/ris-wiki/wiki/traits-r#rather-lazy), [Socially Awkward](/Tarnholm/ris-wiki/wiki/traits-s#socially-awkward), [Resolute Governor](/Tarnholm/ris-wiki/wiki/traits-r#resolute-governor), [Focused](/Tarnholm/ris-wiki/wiki/traits-f#focused) · at most **2** characters may hold it.
 
 **Effects:** +2 Local Popularity, +2 Line of Sight, +1 Ambush, +1 Influence, -1 Management
 
 > This man doesn’t just hunt, he excels at it. Boars, lions, even the odd bear, all fall before his spear like wheat to the scythe. His hunting aptitude is almost legendary, and the people of the province celebrate his victories as if they were battles. Some say he’s a better hunter than a governor, but who needs laws when you can take down a boar the size of a chariot?
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1323,7 +1323,7 @@ Appears on family members — generals, governors, leaders · pulls against [Wou
 
 ### Migrated to New Lands
 
-Appears on family members — generals, governors, leaders · pulls against [Adopted Local Culture](/Tarnholm/ris-wiki/wiki/traits-a#adopted-local-culture), [Refuses Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#refuses-local-culture), [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture-high-roman-hybridization), [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture), [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture-low-roman-hybridization), [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture) · never on 13 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Adopted Local Culture](/Tarnholm/ris-wiki/wiki/traits-a#adopted-local-culture), [Refuses Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#refuses-local-culture), [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture-high-roman-hybridization), [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture), [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture-low-roman-hybridization), [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture) · never on 13 of the cultures.
 
 **Effects:** +1 Command, -1 Influence
 
@@ -1337,7 +1337,7 @@ Appears on family members — generals, governors, leaders · pulls against [Ado
 </details>
 
 <details>
-<summary>How it is gained and lost — ending a turn in a settlement</summary>
+<summary>How it is gained and lost: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1361,7 +1361,7 @@ Appears on family members — generals, governors, leaders · pulls against [Ado
 
 ### Mildly Extravagant
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Frugal](/Tarnholm/ris-wiki/wiki/traits-f#frugal), [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern). Once it reaches **Extravagant** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Frugal](/Tarnholm/ris-wiki/wiki/traits-f#frugal), [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern). Once it reaches **Extravagant** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1372,11 +1372,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Mildly Extravagant** — For this man, money’s true worth is in how quickly it can be spent on something shiny. Why hoard it when you can trade it for things that catch the eye?
+**Mildly Extravagant**: For this man, money’s true worth is in how quickly it can be spent on something shiny. Why hoard it when you can trade it for things that catch the eye?
 
-**Extravagant** — This man spends money like a river bursts its banks, fast and unstoppable. But at least when it’s gone, you can admire the gold-plated shields and marble fountains he left behind.
+**Extravagant**: This man spends money like a river bursts its banks, fast and unstoppable. But at least when it’s gone, you can admire the gold-plated shields and marble fountains he left behind.
 
-**Wildly Extravagant** — To this man, money is merely an obstacle between him and the next grandiose purchase. Palaces, armor, or statues of himself, none of it comes cheap, but he’s determined to be remembered as either the wealthiest or the most in debt, whichever comes first.
+**Wildly Extravagant**: To this man, money is merely an obstacle between him and the next grandiose purchase. Palaces, armor, or statues of himself, none of it comes cheap, but he’s determined to be remembered as either the wealthiest or the most in debt, whichever comes first.
 
 
 </details>
@@ -1384,7 +1384,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Artist](/Tarnholm/ris-wiki/wiki/ancillaries-a#artist), [Carpet Weaver](/Tarnholm/ris-wiki/wiki/ancillaries-c#carpet-weaver), [Gardener](/Tarnholm/ris-wiki/wiki/ancillaries-g#gardener), [Lakonian Hounds](/Tarnholm/ris-wiki/wiki/ancillaries-l#lakonian-hounds), [Pet Lion](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-lion), [Silk Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-s#silk-merchant).
 
 <details>
-<summary>How it is gained — on coming of age, ending a turn in a settlement, when a brother is adopted, at the end of the character's turn</summary>
+<summary>How it is gained: on coming of age, ending a turn in a settlement, when a brother is adopted, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1430,7 +1430,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1453,7 +1453,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Miner
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Indifferent Miner](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-miner). Once it reaches **Superior Miner** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Indifferent Miner](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-miner). Once it reaches **Superior Miner** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1464,17 +1464,17 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Miner** — This man takes an active interest in mining operations, and has a 'feel' for the business.
+**Miner**: This man takes an active interest in mining operations, and has a 'feel' for the business.
 
-**Superior Miner** — This man has a natural aptitude for mining works, and can increase the profits made as a result.
+**Superior Miner**: This man has a natural aptitude for mining works, and can increase the profits made as a result.
 
-**Expert Miner** — This man has a passion for mines, deep dark holes and pits. Even more, though, he loves the wealth that they produce.
+**Expert Miner**: This man has a passion for mines, deep dark holes and pits. Even more, though, he loves the wealth that they produce.
 
 
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, on coming of age</summary>
+<summary>How it is gained: ending a turn in a settlement, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1488,7 +1488,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Minor Countryside Raid
 
-Appears on family members — generals, governors, leaders · **5** levels.
+Appears on family members (generals, governors, leaders) · **5** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1501,21 +1501,21 @@ Appears on family members — generals, governors, leaders · **5** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Minor Countryside Raid** — This man forces raided the surrounding enemy countryside, burning fields and seizing livestock wherever resistance was light. Several farms and small villages were destroyed in the process.
+**Minor Countryside Raid**: This man forces raided the surrounding enemy countryside, burning fields and seizing livestock wherever resistance was light. Several farms and small villages were destroyed in the process.
 
-**Countryside Raid** — This man's army moved through enemy territory largely unopposed, plundering farms and villages across the region. Crops were burned, livestock driven off, and the population either fled or was captured.
+**Countryside Raid**: This man's army moved through enemy territory largely unopposed, plundering farms and villages across the region. Crops were burned, livestock driven off, and the population either fled or was captured.
 
-**Large Countryside Raid** — Our forces conducted extensive raids throughout the enemy countryside, meeting little to no resistance. Numerous villages were put to the torch, their granaries emptied and livestock taken. The local population was killed or enslaved, and anything of value was loaded onto wagons.
+**Large Countryside Raid**: Our forces conducted extensive raids throughout the enemy countryside, meeting little to no resistance. Numerous villages were put to the torch, their granaries emptied and livestock taken. The local population was killed or enslaved, and anything of value was loaded onto wagons.
 
-**Great Countryside Raid** — Our army swept through the enemy territory like a scourge, laying waste to all before them. The countryside fell to devastation, with their villages and farms put to the torch and reduced to ash. The populace was cut down or dragged away in chains, their livestock driven off in great herds. Their granaries were emptied and put to flame, treasuries ransacked, and every item of value seized by our troops.
+**Great Countryside Raid**: Our army swept through the enemy territory like a scourge, laying waste to all before them. The countryside fell to devastation, with their villages and farms put to the torch and reduced to ash. The populace was cut down or dragged away in chains, their livestock driven off in great herds. Their granaries were emptied and put to flame, treasuries ransacked, and every item of value seized by our troops.
 
-**Huge Countryside Raid** — In a prolonged series of plundering expeditions throughout the region, our army swept through the enemy territory like a scourge, laying waste to all before them. The countryside fell to devastation, with their villages and farms put to the torch and reduced to ash. The populace was cut down or dragged away in chains by the thousands, their livestock stolen and driven off in great herds.
+**Huge Countryside Raid**: In a prolonged series of plundering expeditions throughout the region, our army swept through the enemy territory like a scourge, laying waste to all before them. The countryside fell to devastation, with their villages and farms put to the torch and reduced to ash. The populace was cut down or dragged away in chains by the thousands, their livestock stolen and driven off in great herds.
 
 
 </details>
 
 <details>
-<summary>How it is gained and lost — on devastating land, when selected</summary>
+<summary>How it is gained and lost: on devastating land, when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1536,7 +1536,7 @@ Appears on family members — generals, governors, leaders · **5** levels.
 
 ### Mints New Coins
 
-Appears on family members — generals, governors, leaders · pulls against [Local Raider](/Tarnholm/ris-wiki/wiki/traits-l#local-raider) · at most **4** characters may hold it · never on 13 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Local Raider](/Tarnholm/ris-wiki/wiki/traits-l#local-raider) · at most **4** characters may hold it · never on 13 of the cultures.
 
 **Effects:** +1 Influence, +10 Trading
 
@@ -1552,7 +1552,7 @@ Appears on family members — generals, governors, leaders · pulls against [Loc
 Retinue whose arrival is tied to this trait: [Numismatist](/Tarnholm/ris-wiki/wiki/ancillaries-n#numismatist).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1564,7 +1564,7 @@ Retinue whose arrival is tied to this trait: [Numismatist](/Tarnholm/ris-wiki/wi
 
 ### Misguided by Local Guides
 
-Appears on family members — generals, governors, leaders · pulls against [Betrayed by Guides](/Tarnholm/ris-wiki/wiki/traits-b#betrayed-by-guides) · at most **1** character may hold it · never on 4 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Betrayed by Guides](/Tarnholm/ris-wiki/wiki/traits-b#betrayed-by-guides) · at most **1** character may hold it · never on 4 of the cultures.
 
 **Effects:** -95 Movement Points, -1 Line of Sight
 
@@ -1578,7 +1578,7 @@ Appears on family members — generals, governors, leaders · pulls against [Bet
 </details>
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn</summary>
+<summary>How it is gained and lost: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1591,14 +1591,14 @@ Appears on family members — generals, governors, leaders · pulls against [Bet
 
 ### Mishellene
 
-Appears on family members — generals, governors, leaders · pulls against [Philhellenos](/Tarnholm/ris-wiki/wiki/traits-p#philhellenos). Once it reaches **Mishellene** it cannot drop back.
+Appears on family members (generals, governors, leaders) · pulls against [Philhellenos](/Tarnholm/ris-wiki/wiki/traits-p#philhellenos). Once it reaches **Mishellene** it cannot drop back.
 
 **Effects:** +1 Combat vs Greek
 
 > Hater of Hellenes: This man sees very little reason to disguise his distrust and abuse of the Hellenes. Were 'they' the ones who conquered half the known world, after all? He drives his men, who trust him more for it, to excel in battle and more harshly punish any Hellenic forces they encounter, but often has a hard time controlling Hellenic populations.
 
 <details>
-<summary>How it is gained — after a battle, on coming of age</summary>
+<summary>How it is gained: after a battle, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1611,7 +1611,7 @@ Appears on family members — generals, governors, leaders · pulls against [Phi
 
 ### Mithridatid
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 9 of the cultures. Once it reaches **Mithridatid** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 9 of the cultures. Once it reaches **Mithridatid** it cannot drop back.
 
 **Effects:** +1 Influence, +1 Fertility
 
@@ -1630,7 +1630,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Mizrehim
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · never on 17 of the cultures. Once it reaches **Mizrehim** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · never on 17 of the cultures. Once it reaches **Mizrehim** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1641,11 +1641,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Mizrehim** — This man is a member of one important association in Carthage, a social custom based in the context of communal meals, and where middle class citizens or higher meet and exchange knowledge about business or political opportunities, as well as share support and connections with other members.
+**Mizrehim**: This man is a member of one important association in Carthage, a social custom based in the context of communal meals, and where middle class citizens or higher meet and exchange knowledge about business or political opportunities, as well as share support and connections with other members.
 
-**Member of an important Mizrehim** — This man is a member of one of the most important associations in Carthage, a social custom based in the context of communal meals, and where middle class citizens or higher meet and exchange knowledge about business or political opportunities, as well as share support and connections with other members for mutual success.
+**Member of an important Mizrehim**: This man is a member of one of the most important associations in Carthage, a social custom based in the context of communal meals, and where middle class citizens or higher meet and exchange knowledge about business or political opportunities, as well as share support and connections with other members for mutual success.
 
-**Renowned Carthaginian** — This man is now well known among the high-society of Carthage and is invited to most parties and dinners that are thrown in Carthage by other upper class citizens. Being well known has many advantages such as more people recognizing your name and better opportunities or connections to access higher political offices. But being famous is still far from holding true power, as this is just another step further to go.
+**Renowned Carthaginian**: This man is now well known among the high-society of Carthage and is invited to most parties and dinners that are thrown in Carthage by other upper class citizens. Being well known has many advantages such as more people recognizing your name and better opportunities or connections to access higher political offices. But being famous is still far from holding true power, as this is just another step further to go.
 
 
 </details>
@@ -1658,7 +1658,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, on coming of age, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: at the end of the character's turn, on coming of age, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1696,7 +1696,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Mocked by the Locals
 
-Appears on family members — generals, governors, leaders · pulls against [Enjoys Urban Life](/Tarnholm/ris-wiki/wiki/traits-e#enjoys-urban-life), [Local Raider](/Tarnholm/ris-wiki/wiki/traits-l#local-raider) · at most **1** character may hold it · never on 13 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Enjoys Urban Life](/Tarnholm/ris-wiki/wiki/traits-e#enjoys-urban-life), [Local Raider](/Tarnholm/ris-wiki/wiki/traits-l#local-raider) · at most **1** character may hold it · never on 13 of the cultures.
 
 **Effects:** -2 Influence, +1 Command
 
@@ -1710,7 +1710,7 @@ Appears on family members — generals, governors, leaders · pulls against [Enj
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1722,7 +1722,7 @@ Appears on family members — generals, governors, leaders · pulls against [Enj
 
 ### Moderate Drinker
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) · never on 1 of the cultures.
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) · never on 1 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1734,13 +1734,13 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Moderate Drinker** — This man realises that all things are best in moderation, approaching wine with a discerning eye and a cautious hand, and never allowing it to get in the way of work.
+**Moderate Drinker**: This man realises that all things are best in moderation, approaching wine with a discerning eye and a cautious hand, and never allowing it to get in the way of work.
 
-**Sober** — Choosing not to indulge in even the smallest of alcoholic pleasures, this man stands out like a sore thumb among his peers. Yet, every move he makes is sober and considered. His restraint is commendable, though it leaves him somewhat out of touch with the more fun aspects of social life.
+**Sober**: Choosing not to indulge in even the smallest of alcoholic pleasures, this man stands out like a sore thumb among his peers. Yet, every move he makes is sober and considered. His restraint is commendable, though it leaves him somewhat out of touch with the more fun aspects of social life.
 
-**Forceful Abstainer** — Never giving oneself over to good wine does hardly any good, and this man’s strict avoidance of wine has earned him a reputation for being austere, if not a little tiresome. This has caused many of his fellow officers to think he is something less than a true man.
+**Forceful Abstainer**: Never giving oneself over to good wine does hardly any good, and this man’s strict avoidance of wine has earned him a reputation for being austere, if not a little tiresome. This has caused many of his fellow officers to think he is something less than a true man.
 
-**Teetotal** — This man’s disdain of both strong drink and drinkers makes him a tedious and dull figure at any gathering. His rigid principles are respected, but his company is often avoided by those who prefer more festive company..
+**Teetotal**: This man’s disdain of both strong drink and drinkers makes him a tedious and dull figure at any gathering. His rigid principles are respected, but his company is often avoided by those who prefer more festive company..
 
 
 </details>
@@ -1753,7 +1753,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — when offered for adoption, when offered for marriage, on coming of age, ending a turn in a settlement</summary>
+<summary>How it is gained: when offered for adoption, when offered for marriage, on coming of age, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1788,7 +1788,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 
 ### Modest Herd Owner
 
-Appears on family members — generals, governors, leaders · **2** levels · pulls against [Respectable Herds](/Tarnholm/ris-wiki/wiki/traits-r#respectable-herds) · never on 13 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · pulls against [Respectable Herds](/Tarnholm/ris-wiki/wiki/traits-r#respectable-herds) · never on 13 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1798,9 +1798,9 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Modest Herd Owner** — This man owns a modest herd of livestock. Surely, it provides for him and his clan, but he is not envied for owning a herd this size, and he has much less influence as an aristocrat because of his relatively small herd. His small herd is not as difficult to manage as the great herds of more important aristocrats however, and as such he does not have to spend as much time managing his herd, freeing up more of his time to go cattle raiding; an activity which small herd owners often depend upon. Expanding his herd requires either feats of military prowess, upgrades to his farmlands, or spending winters in friendly territory.
+**Modest Herd Owner**: This man owns a modest herd of livestock. Surely, it provides for him and his clan, but he is not envied for owning a herd this size, and he has much less influence as an aristocrat because of his relatively small herd. His small herd is not as difficult to manage as the great herds of more important aristocrats however, and as such he does not have to spend as much time managing his herd, freeing up more of his time to go cattle raiding; an activity which small herd owners often depend upon. Expanding his herd requires either feats of military prowess, upgrades to his farmlands, or spending winters in friendly territory.
 
-**Simple Herd Owner** — This man’s livestock collection is so meager that even the goats look down on him. His small herd, consisting of a few animals, demands little attention, leaving him plenty of time for cattle raids. However, his tiny flock earns him little respect among the more prosperous aristocrats. If he hopes to expand his herd and influence, he’ll need to focus on military victories, farm buildings improvements, or simply finding some richer pastures in friendly territory during winter.
+**Simple Herd Owner**: This man’s livestock collection is so meager that even the goats look down on him. His small herd, consisting of a few animals, demands little attention, leaving him plenty of time for cattle raids. However, his tiny flock earns him little respect among the more prosperous aristocrats. If he hopes to expand his herd and influence, he’ll need to focus on military victories, farm buildings improvements, or simply finding some richer pastures in friendly territory during winter.
 
 
 </details>
@@ -1813,7 +1813,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage, on coming of age</summary>
+<summary>How it is gained: when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1882,7 +1882,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Monophtalmos
 
-Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **2** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Line of Sight · grants the epithet _Monophtalmos_
 
@@ -1896,7 +1896,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1927,7 +1927,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Mysian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Mysian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Mysian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Mysian_
 
@@ -1953,7 +1953,7 @@ Appears on every character, agents included · pulls against [Italic Culture](/T
 > This man is Mysian through and through. He hails from the hills, where tradition runs as deep as the valleys.
 
 <details>
-<summary>How it is gained — when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
+<summary>How it is gained: when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1981,7 +1981,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|

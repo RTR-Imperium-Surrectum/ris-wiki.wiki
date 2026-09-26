@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Castrum Psyllorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Psyllorum)**, held at the campaign start by [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Castrum Psyllorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Psyllorum)**, held at the campaign start by [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 100% · **Trade goods:** Perfumes & Medicinal Herbs

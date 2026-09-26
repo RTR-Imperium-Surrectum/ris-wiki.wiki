@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **2** settlements
-- capital **Salassium**
+- **[2 settlements](#starting-settlements)**
+- capital **[Salassium](/Tarnholm/ris-wiki/wiki/settlements-Salassium)**
 - **3,900** people
-- **2** characters
-- **19** faction units
-- **431** regional units
+- **[2 characters](#starting-characters)**
+- **[19 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Salassi begins with **2 settlements** and **3,900** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Salassium](/Tarnholm/ris-wiki/wiki/settlements-Salassium), in [Salassia](/Tarnholm/ris-wiki/wiki/regions-Salassia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Salassium](/Tarnholm/ris-wiki/wiki/settlements-Salassium), in [Salassia](/Tarnholm/ris-wiki/wiki/regions-Salassia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Eporedia](/Tarnholm/ris-wiki/wiki/settlements-Eporedia), in [Salassia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Salassia_Meridionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Eporedia](/Tarnholm/ris-wiki/wiki/settlements-Eporedia), in [Salassia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Salassia_Meridionalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -57,6 +57,12 @@ Salassi's homeland is **2** regions. Only there can it install the [Homeland](/T
 ![Homeland of Salassi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-013d26ecb92f.webp)
 
 [Salassia](/Tarnholm/ris-wiki/wiki/regions-Salassia) · [Salassia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Salassia_Meridionalis)
+
+## Starting diplomacy
+
+Salassi begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

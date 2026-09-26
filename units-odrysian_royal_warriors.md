@@ -30,7 +30,7 @@ In 2001, archaeologists unearthed a burial mound at Nenchova Mogila, near the vi
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 16 against 15.
+> Its **secondary** attack is the stronger one: 16 against 15.
 
 | | Primary | Secondary |
 |---|---|---|

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike)**, held at the campaign start by [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**.
+The settlement of the region of **[Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike)**, held at the campaign start by [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,400 · **Buildings:** 10
 
@@ -46,7 +46,7 @@ The settlement of the region of **[Bessike](/Tarnholm/ris-wiki/wiki/regions-Bess
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_royal_bodyguards.png" alt="" width="41" height="56"> | [**Thracian Royal Bodyguards**](/Tarnholm/ris-wiki/wiki/units-thracian_royal_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,526 | 68 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_slingers.png" alt="" width="41" height="56"> | [**Thracian Slingers**](/Tarnholm/ris-wiki/wiki/units-thracian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 912 | 334 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

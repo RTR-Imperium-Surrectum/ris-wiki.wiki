@@ -30,7 +30,7 @@ With the end of the Asturian Cantabrian Wars there was movement to integrate the
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 13 against 10.
+> Its **secondary** attack is the stronger one: 13 against 10.
 
 | | Primary | Secondary |
 |---|---|---|

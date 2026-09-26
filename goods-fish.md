@@ -17,9 +17,9 @@
 ## What it does
 
 
-- **Lets you build** — 3 building levels: [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Salted Fish Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Garum Factory (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish)
-- **Bonuses where it is present** — farming level +2 (Reedland Pasturing (Adaptive husbandry)); farming level +4 (Seasonal Pasture Rotation (Adaptive husbandry)); farming level +6 (Managed Wetland Pastures (Adaptive husbandry)); population growth +1 (Trade Port); population growth +1 (Shipwright); population growth +1 (Dockyard)
-- **Bonuses only where it is absent** — farming level +1 (Reedland Pasturing (Adaptive husbandry)); farming level +3 (Seasonal Pasture Rotation (Adaptive husbandry)); farming level +5 (Managed Wetland Pastures (Adaptive husbandry))
+- **Lets you build:** 3 building levels: [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Salted Fish Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Garum Factory (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish)
+- **Bonuses where it is present:** farming level +2 (Reedland Pasturing (Adaptive husbandry)); farming level +4 (Seasonal Pasture Rotation (Adaptive husbandry)); farming level +6 (Managed Wetland Pastures (Adaptive husbandry)); population growth +1 (Trade Port); population growth +1 (Shipwright); population growth +1 (Dockyard)
+- **Bonuses only where it is absent:** farming level +1 (Reedland Pasturing (Adaptive husbandry)); farming level +3 (Seasonal Pasture Rotation (Adaptive husbandry)); farming level +5 (Managed Wetland Pastures (Adaptive husbandry))
 
 ## Where it is found
 

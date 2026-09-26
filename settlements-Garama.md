@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Garamantia](/Tarnholm/ris-wiki/wiki/regions-Garamantia)**, held at the campaign start by [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)) — **their capital**.
+The settlement of the region of **[Garamantia](/Tarnholm/ris-wiki/wiki/regions-Garamantia)**, held at the campaign start by [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,300 · **Buildings:** 9
 
@@ -42,7 +42,7 @@ The settlement of the region of **[Garamantia](/Tarnholm/ris-wiki/wiki/regions-G
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_royal_cavalry.png" alt="" width="41" height="56"> | [**Numidian Royal Cavalry**](/Tarnholm/ris-wiki/wiki/units-numidian_royal_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,871 | 1,156 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_slingers.png" alt="" width="41" height="56"> | [**Numidian Slingers**](/Tarnholm/ris-wiki/wiki/units-numidian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,276 | 467 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

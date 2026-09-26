@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)) — **their capital**.
+The settlement of the region of **[Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)), **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 4,100 · **Buildings:** 16
 
@@ -63,9 +63,9 @@ The settlement of the region of **[Emathia](/Tarnholm/ris-wiki/wiki/regions-Emat
 
 </details>
 
-**3 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
+**3 more units are raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on the [Macedonian Mercenary & Guard Reforms](/Tarnholm/ris-wiki/wiki/reforms-antigonid_reforms_1)** — 3 units
+**Waiting on the [Macedonian Mercenary & Guard Reforms](/Tarnholm/ris-wiki/wiki/reforms-antigonid_reforms_1)** (3 units)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
@@ -73,7 +73,7 @@ The settlement of the region of **[Emathia](/Tarnholm/ris-wiki/wiki/regions-Emat
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_trallian_infantry.png" alt="" width="41" height="56"> | [**Mercenary Trallian Infantry**](/Tarnholm/ris-wiki/wiki/units-merc_trallian_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,220 | 786 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="" width="41" height="56"> | [**Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,107 | 848 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

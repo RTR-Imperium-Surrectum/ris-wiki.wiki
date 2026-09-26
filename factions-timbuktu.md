@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian)
-- **1** settlement
-- capital **Nigira Metropolis**
+- **[1 settlement](#starting-settlements)**
+- capital **[Nigira Metropolis](/Tarnholm/ris-wiki/wiki/settlements-Nigira_Metropolis)**
 - **4,300** people
-- **2** characters
-- **11** faction units
-- **441** regional units
+- **[2 characters](#starting-characters)**
+- **[11 faction units](#faction-units)**
+- **[441 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Timbuktu begins with **1 settlement** and **4,300** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Nigira Metropolis](/Tarnholm/ris-wiki/wiki/settlements-Nigira_Metropolis), in [Nigiria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Septentrionalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Nigira Metropolis](/Tarnholm/ris-wiki/wiki/settlements-Nigira_Metropolis), in [Nigiria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Septentrionalis)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 
@@ -54,6 +54,12 @@ Timbuktu's homeland is **1** region. Only there can it install the [Homeland](/T
 ![Homeland of Timbuktu](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-55ec67dede87.webp)
 
 [Nigiria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Septentrionalis)
+
+## Starting diplomacy
+
+Timbuktu begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Amisos](/Tarnholm/ris-wiki/wiki/settlements-Amisos)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Amisos](/Tarnholm/ris-wiki/wiki/settlements-Amisos)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 90%, [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) 10% · **Trade goods:** Grain ×2, Olives ×2, Pottery, Slave Trade

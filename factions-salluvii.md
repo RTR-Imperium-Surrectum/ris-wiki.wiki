@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **2** settlements
-- capital **Glanum**
+- **[2 settlements](#starting-settlements)**
+- capital **[Glanum](/Tarnholm/ris-wiki/wiki/settlements-Glanum)**
 - **5,900** people
-- **2** characters
-- **20** faction units
-- **430** regional units
+- **[2 characters](#starting-characters)**
+- **[20 faction units](#faction-units)**
+- **[430 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Salluvii begins with **2 settlements** and **5,900** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Glanum](/Tarnholm/ris-wiki/wiki/settlements-Glanum), in [Salluvia](/Tarnholm/ris-wiki/wiki/regions-Salluvia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
+**[Glanum](/Tarnholm/ris-wiki/wiki/settlements-Glanum), in [Salluvia](/Tarnholm/ris-wiki/wiki/regions-Salluvia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
-**[Avaticium](/Tarnholm/ris-wiki/wiki/settlements-Avaticium), in [Avaticia](/Tarnholm/ris-wiki/wiki/regions-Avaticia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism)
+**[Avaticium](/Tarnholm/ris-wiki/wiki/settlements-Avaticium), in [Avaticia](/Tarnholm/ris-wiki/wiki/regions-Avaticia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism)
 
 </details>
 
@@ -57,6 +57,14 @@ Salluvii's homeland is **2** regions. Only there can it install the [Homeland](/
 ![Homeland of Salluvii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-a158750b6c33.webp)
 
 [Avaticia](/Tarnholm/ris-wiki/wiki/regions-Avaticia) · [Salluvia](/Tarnholm/ris-wiki/wiki/regions-Salluvia)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/allobroges.png" alt="" width="24" height="24" style="vertical-align:middle"> Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

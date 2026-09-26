@@ -29,7 +29,7 @@ gives for each point of fertility is taken back by the Region Information Scroll
 
 On **27** regions.
 
-- **Numeric effects where it is present** — population growth -1 (Region Information Scroll)
+- **Numeric effects where it is present:** population growth -1 (Region Information Scroll)
 
 <details>
 <summary>Regions at this fertility (27)</summary>
@@ -44,7 +44,7 @@ On **27** regions.
 
 On **73** regions.
 
-- **Numeric effects where it is present** — population growth -2 (Region Information Scroll)
+- **Numeric effects where it is present:** population growth -2 (Region Information Scroll)
 
 <details>
 <summary>Regions at this fertility (73)</summary>
@@ -59,7 +59,7 @@ On **73** regions.
 
 On **169** regions.
 
-- **Numeric effects where it is present** — population growth -3 (Region Information Scroll)
+- **Numeric effects where it is present:** population growth -3 (Region Information Scroll)
 
 <details>
 <summary>Regions at this fertility (169)</summary>
@@ -74,7 +74,7 @@ On **169** regions.
 
 On **226** regions.
 
-- **Numeric effects where it is present** — population growth -4 (Region Information Scroll)
+- **Numeric effects where it is present:** population growth -4 (Region Information Scroll)
 
 <details>
 <summary>Regions at this fertility (226)</summary>
@@ -89,7 +89,7 @@ On **226** regions.
 
 On **314** regions.
 
-- **Numeric effects where it is present** — population growth -5 (Region Information Scroll)
+- **Numeric effects where it is present:** population growth -5 (Region Information Scroll)
 
 <details>
 <summary>Regions at this fertility (314)</summary>
@@ -104,7 +104,7 @@ On **314** regions.
 
 On **256** regions.
 
-- **Numeric effects where it is present** — population growth -6 (Region Information Scroll)
+- **Numeric effects where it is present:** population growth -6 (Region Information Scroll)
 
 <details>
 <summary>Regions at this fertility (256)</summary>
@@ -119,7 +119,7 @@ On **256** regions.
 
 On **107** regions.
 
-- **Numeric effects where it is present** — population growth -7 (Region Information Scroll)
+- **Numeric effects where it is present:** population growth -7 (Region Information Scroll)
 
 <details>
 <summary>Regions at this fertility (107)</summary>
@@ -134,7 +134,7 @@ On **107** regions.
 
 On **65** regions.
 
-- **Numeric effects where it is present** — population growth -8 (Region Information Scroll)
+- **Numeric effects where it is present:** population growth -8 (Region Information Scroll)
 
 <details>
 <summary>Regions at this fertility (65)</summary>
@@ -149,7 +149,7 @@ On **65** regions.
 
 On **37** regions.
 
-- **Numeric effects where it is present** — population growth -9 (Region Information Scroll)
+- **Numeric effects where it is present:** population growth -9 (Region Information Scroll)
 
 <details>
 <summary>Regions at this fertility (37)</summary>
@@ -164,7 +164,7 @@ On **37** regions.
 
 On **14** regions.
 
-- **Numeric effects where it is present** — population growth -10 (Region Information Scroll)
+- **Numeric effects where it is present:** population growth -10 (Region Information Scroll)
 
 <details>
 <summary>Regions at this fertility (14)</summary>
@@ -179,7 +179,7 @@ On **14** regions.
 
 On **7** regions.
 
-- **Numeric effects where it is present** — population growth -11 (Region Information Scroll)
+- **Numeric effects where it is present:** population growth -11 (Region Information Scroll)
 
 <details>
 <summary>Regions at this fertility (7)</summary>
@@ -194,7 +194,7 @@ On **7** regions.
 
 On **4** regions.
 
-- **Numeric effects where it is present** — population growth -12 (Region Information Scroll)
+- **Numeric effects where it is present:** population growth -12 (Region Information Scroll)
 
 <details>
 <summary>Regions at this fertility (4)</summary>
@@ -207,7 +207,7 @@ On **4** regions.
 
 **No region carries this tag.**
 
-- **Numeric effects where it is present** — population growth -13 (Region Information Scroll)
+- **Numeric effects where it is present:** population growth -13 (Region Information Scroll)
 
 
 
@@ -215,6 +215,6 @@ On **4** regions.
 
 **No region carries this tag.**
 
-- **Numeric effects where it is present** — population growth -14 (Region Information Scroll)
+- **Numeric effects where it is present:** population growth -14 (Region Information Scroll)
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

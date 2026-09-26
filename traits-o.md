@@ -1,4 +1,4 @@
-# Traits — O
+# Traits: O
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -7,7 +7,7 @@
 
 ### Oblivious about Geography
 
-Appears on family members — generals, governors, leaders · **2** levels · pulls against [Curious Cartographer](/Tarnholm/ris-wiki/wiki/traits-c#curious-cartographer), [Good Scout](/Tarnholm/ris-wiki/wiki/traits-g#good-scout) · never on 12 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · pulls against [Curious Cartographer](/Tarnholm/ris-wiki/wiki/traits-c#curious-cartographer), [Good Scout](/Tarnholm/ris-wiki/wiki/traits-g#good-scout) · never on 12 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -17,9 +17,9 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Oblivious about Geography** — Geography? Please. This man couldn’t tell you where the nearest river is if his life depended on it. If it’s not right under his nose, he’s not interested, and even then, he might just shrug and walk the other way.
+**Oblivious about Geography**: Geography? Please. This man couldn’t tell you where the nearest river is if his life depended on it. If it’s not right under his nose, he’s not interested, and even then, he might just shrug and walk the other way.
 
-**Despises Geography** — This man couldn't care less if the world was flat or round, or if the hill he is staring at in disgust was created through natural or human causes. Nor does he care how much of his population is over thirty, that is, until he wants to recruit them into his army...
+**Despises Geography**: This man couldn't care less if the world was flat or round, or if the hill he is staring at in disgust was created through natural or human causes. Nor does he care how much of his population is over thirty, that is, until he wants to recruit them into his army...
 
 
 </details>
@@ -32,7 +32,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -78,7 +78,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -136,14 +136,14 @@ _Granted by events, at birth or by inheritance._
 
 ### Odrysian Chieftains Ransomed
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** no stat effects
 
 > Following our conquest of an Odrysian city, some members of the Odrysian royal family were taken into custody. Unwilling to see their noble lineage broken, their kin sent emissaries with chests full of silver to purchase their freedom.
 
 <details>
-<summary>How it is gained and lost — on enslaving a captured city, when selected</summary>
+<summary>How it is gained and lost: on enslaving a captured city, when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -156,7 +156,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Office of Pontifex Maximus
 
-Appears on family members — generals, governors, leaders · pulls against [Ex Pontifex Maximus](/Tarnholm/ris-wiki/wiki/traits-e#ex-pontifex-maximus).
+Appears on family members (generals, governors, leaders) · pulls against [Ex Pontifex Maximus](/Tarnholm/ris-wiki/wiki/traits-e#ex-pontifex-maximus).
 
 **Effects:** +2 Influence, +2 Law
 
@@ -168,7 +168,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Oikonomoi
 
-Appears on family members — generals, governors, leaders · pulls against [Strategos Autokrator](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits), [Strategos](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits), [Strategos](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits), [Strategos](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits), [Strategos](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits), [Strategos](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits) · at most **15** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Strategos Autokrator](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits), [Strategos](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits), [Strategos](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits), [Strategos](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits), [Strategos](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits), [Strategos](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits) · at most **15** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence, +1 Management
 
@@ -182,7 +182,7 @@ Appears on family members — generals, governors, leaders · pulls against [Str
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -227,7 +227,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -250,7 +250,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Olbian (Olbian)
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Olbian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Olbian** it cannot drop back.
 
 **Effects:** +5 Trading · grants the epithet _of Olbia_
 
@@ -283,7 +283,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -306,7 +306,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Oligarch
 
-Appears on family members — generals, governors, leaders · pulls against [Democrat](/Tarnholm/ris-wiki/wiki/traits-d#democrat), [Oligarch](/Tarnholm/ris-wiki/wiki/traits-o#oligarch-oligarchb), [Democrat](/Tarnholm/ris-wiki/wiki/traits-d#democrat-democratb) · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Democrat](/Tarnholm/ris-wiki/wiki/traits-d#democrat), [Oligarch](/Tarnholm/ris-wiki/wiki/traits-o#oligarch-oligarchb), [Democrat](/Tarnholm/ris-wiki/wiki/traits-d#democrat-democratb) · never on 17 of the cultures.
 
 **Effects:** -2 Influence
 
@@ -320,7 +320,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dem
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, on coming of age, when offered for marriage, when offered for adoption</summary>
+<summary>How it is gained: at the end of the character's turn, on coming of age, when offered for marriage, when offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -338,7 +338,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dem
 
 ### Oligarch (OligarchB)
 
-Appears on family members — generals, governors, leaders · pulls against [Democrat](/Tarnholm/ris-wiki/wiki/traits-d#democrat-democratb), [Democrat](/Tarnholm/ris-wiki/wiki/traits-d#democrat), [Oligarch](/Tarnholm/ris-wiki/wiki/traits-o#oligarch) · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Democrat](/Tarnholm/ris-wiki/wiki/traits-d#democrat-democratb), [Democrat](/Tarnholm/ris-wiki/wiki/traits-d#democrat), [Oligarch](/Tarnholm/ris-wiki/wiki/traits-o#oligarch) · never on 17 of the cultures.
 
 **Effects:** +1 Law, +1 Training Units
 
@@ -352,7 +352,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dem
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, on coming of age, when offered for marriage, when offered for adoption</summary>
+<summary>How it is gained: at the end of the character's turn, on coming of age, when offered for marriage, when offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -370,7 +370,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dem
 
 ### Olympionikes
 
-Appears on family members — generals, governors, leaders · pulls against [Agonistes Olympiados](/Tarnholm/ris-wiki/wiki/traits-a#agonistes-olympiados) · at most **20** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Agonistes Olympiados](/Tarnholm/ris-wiki/wiki/traits-a#agonistes-olympiados) · at most **20** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence, -1 Unrest
 
@@ -384,7 +384,7 @@ Appears on family members — generals, governors, leaders · pulls against [Ago
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -398,7 +398,7 @@ Appears on family members — generals, governors, leaders · pulls against [Ago
 
 ### Olympionikes Statue
 
-Appears on family members — generals, governors, leaders · at most **20** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **20** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -412,7 +412,7 @@ Appears on family members — generals, governors, leaders · at most **20** cha
 </details>
 
 <details>
-<summary>How it is gained — at the start of the character's turn</summary>
+<summary>How it is gained: at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -424,14 +424,14 @@ Appears on family members — generals, governors, leaders · at most **20** cha
 
 ### On a Raid
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** no stat effects
 
 > This man has begun leading a band of raiders into enemy territory! Though whether he will succeed or fail as a raider remains to be seen... His raid will end once he resupplies and unloads his booty in friendly territory or captures a settlement. The longer he spends devastating enemy territory, the more experience he will gain in this area.
 
 <details>
-<summary>How it is gained — on devastating land</summary>
+<summary>How it is gained: on devastating land</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -443,7 +443,7 @@ Appears on family members — generals, governors, leaders.
 
 ### One eyed
 
-Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 3 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **2** characters may hold it · never on 3 of the cultures.
 
 **Effects:** -1 Command, +1 Influence, -1 Line of Sight
 
@@ -457,7 +457,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -469,7 +469,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 ### Open-handed
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Careful With Money](/Tarnholm/ris-wiki/wiki/traits-c#careful-with-money). Once it reaches **Unstinting** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Careful With Money](/Tarnholm/ris-wiki/wiki/traits-c#careful-with-money). Once it reaches **Unstinting** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -480,11 +480,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Open-handed** — This man is generous with his wealth, seeing it as a tool to help others.
+**Open-handed**: This man is generous with his wealth, seeing it as a tool to help others.
 
-**Unstinting** — This man has no hesitation in giving out money to help people, making him popular, or a soft touch.
+**Unstinting**: This man has no hesitation in giving out money to help people, making him popular, or a soft touch.
 
-**Generous** — This man has a reputation for being almost too generous with his money.
+**Generous**: This man has a reputation for being almost too generous with his money.
 
 
 </details>
@@ -492,7 +492,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Hieronymus](/Tarnholm/ris-wiki/wiki/ancillaries-h#hieronymus), [Metrobius](/Tarnholm/ris-wiki/wiki/ancillaries-m#metrobius), [Pious Plutocrat](/Tarnholm/ris-wiki/wiki/ancillaries-p#pious-plutocrat), [Titus Livius](/Tarnholm/ris-wiki/wiki/ancillaries-t#titus-livius).
 
 <details>
-<summary>How it is gained — on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -519,7 +519,7 @@ Retinue whose arrival is tied to this trait: [Hieronymus](/Tarnholm/ris-wiki/wik
 
 ### Open-minded
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Discontent](/Tarnholm/ris-wiki/wiki/traits-d#discontent).
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Discontent](/Tarnholm/ris-wiki/wiki/traits-d#discontent).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -531,19 +531,19 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Open-minded** — Neither thrilled nor upset, this man has taken a very practical approach to leadership.
+**Open-minded**: Neither thrilled nor upset, this man has taken a very practical approach to leadership.
 
-**Satisfied** — This man is content with the current state of affairs.
+**Satisfied**: This man is content with the current state of affairs.
 
-**Delighted** — This man’s enthusiasm for the current leadership is contagious. Every mention of the rulers brings a smile to his face and a loud, boisterous cheer, sometimes even a toast.
+**Delighted**: This man’s enthusiasm for the current leadership is contagious. Every mention of the rulers brings a smile to his face and a loud, boisterous cheer, sometimes even a toast.
 
-**Fulfilled** — Filled with admiration for the leadership, this man’s speeches about the greatness of his nation are something to listen and admire. He dreams of future glories, and his optimism knows no bounds.
+**Fulfilled**: Filled with admiration for the leadership, this man’s speeches about the greatness of his nation are something to listen and admire. He dreams of future glories, and his optimism knows no bounds.
 
 
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -561,14 +561,14 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 
 ### Opposes Barcid Rule
 
-Appears on family members — generals, governors, leaders · pulls against [Leading Noble](/Tarnholm/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Gisqo Favour](/Tarnholm/ris-wiki/wiki/traits-g#gisqo-favour), [Opposes Magonnid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Aligned with Magonnids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Magonnid Favour](/Tarnholm/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Faction in Power](/Tarnholm/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Aligned with Neutral Faction](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/Tarnholm/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Gisqon Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-gisqon-rule), [Allied with the Barcids](/Tarnholm/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/Tarnholm/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Hannonid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Aligned with Hannonids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/Tarnholm/ris-wiki/wiki/traits-h#hannonid-favour).
+Appears on family members (generals, governors, leaders) · pulls against [Leading Noble](/Tarnholm/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Gisqo Favour](/Tarnholm/ris-wiki/wiki/traits-g#gisqo-favour), [Opposes Magonnid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Aligned with Magonnids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Magonnid Favour](/Tarnholm/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Faction in Power](/Tarnholm/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Aligned with Neutral Faction](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/Tarnholm/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Gisqon Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-gisqon-rule), [Allied with the Barcids](/Tarnholm/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/Tarnholm/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Hannonid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Aligned with Hannonids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/Tarnholm/ris-wiki/wiki/traits-h#hannonid-favour).
 
 **Effects:** -5 Tax Collection, -1 Influence, -5 Training Units
 
 > Neither this man or his allies support the Barcids, in fact, his political career keeps being undermined by the Barcids in power, something that he does not enjoy at all but cannot do anything while they concentrate the political power in Carthage...
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -581,14 +581,14 @@ Appears on family members — generals, governors, leaders · pulls against [Lea
 
 ### Opposes Faction in Power
 
-Appears on family members — generals, governors, leaders · pulls against [Leading Noble](/Tarnholm/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Gisqo Favour](/Tarnholm/ris-wiki/wiki/traits-g#gisqo-favour), [Opposes Magonnid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Aligned with Magonnids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Magonnid Favour](/Tarnholm/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Gisqon Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-gisqon-rule), [Aligned with Neutral Faction](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/Tarnholm/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Barcid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Allied with the Barcids](/Tarnholm/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/Tarnholm/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Hannonid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Aligned with Hannonids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/Tarnholm/ris-wiki/wiki/traits-h#hannonid-favour).
+Appears on family members (generals, governors, leaders) · pulls against [Leading Noble](/Tarnholm/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Gisqo Favour](/Tarnholm/ris-wiki/wiki/traits-g#gisqo-favour), [Opposes Magonnid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Aligned with Magonnids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Magonnid Favour](/Tarnholm/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Gisqon Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-gisqon-rule), [Aligned with Neutral Faction](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/Tarnholm/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Barcid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Allied with the Barcids](/Tarnholm/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/Tarnholm/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Hannonid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Aligned with Hannonids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/Tarnholm/ris-wiki/wiki/traits-h#hannonid-favour).
 
 **Effects:** -3 Tax Collection, -1 Influence, -2 Training Units
 
 > Neither this man or his allies support the party that is in power, in fact, his political career keeps being undermined by members of that party, something that he does not enjoy at all but does not have the means to stop or prevent that, at least while they concentrate the political power in Carthage...
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -600,14 +600,14 @@ Appears on family members — generals, governors, leaders · pulls against [Lea
 
 ### Opposes Gisqon Rule
 
-Appears on family members — generals, governors, leaders · pulls against [Leading Noble](/Tarnholm/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Gisqo Favour](/Tarnholm/ris-wiki/wiki/traits-g#gisqo-favour), [Opposes Magonnid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Aligned with Magonnids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Magonnid Favour](/Tarnholm/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Faction in Power](/Tarnholm/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Aligned with Neutral Faction](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/Tarnholm/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Barcid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Allied with the Barcids](/Tarnholm/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/Tarnholm/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Hannonid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Aligned with Hannonids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/Tarnholm/ris-wiki/wiki/traits-h#hannonid-favour).
+Appears on family members (generals, governors, leaders) · pulls against [Leading Noble](/Tarnholm/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Gisqo Favour](/Tarnholm/ris-wiki/wiki/traits-g#gisqo-favour), [Opposes Magonnid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Aligned with Magonnids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Magonnid Favour](/Tarnholm/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Faction in Power](/Tarnholm/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Aligned with Neutral Faction](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/Tarnholm/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Barcid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Allied with the Barcids](/Tarnholm/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/Tarnholm/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Hannonid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Aligned with Hannonids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/Tarnholm/ris-wiki/wiki/traits-h#hannonid-favour).
 
 **Effects:** -3 Tax Collection, -1 Influence, -2 Training Units
 
 > Neither this man or his allies support the Gisqon party that has the power in Carthage, in fact, his political career is constantly undermined by the members of that party, something that he does not enjoy at all but does not have the means to stop or prevent that, at least while they concentrate the political power in Carthage...
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -620,14 +620,14 @@ Appears on family members — generals, governors, leaders · pulls against [Lea
 
 ### Opposes Hannonid Rule
 
-Appears on family members — generals, governors, leaders · pulls against [Leading Noble](/Tarnholm/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Gisqo Favour](/Tarnholm/ris-wiki/wiki/traits-g#gisqo-favour), [Opposes Magonnid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Aligned with Magonnids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Magonnid Favour](/Tarnholm/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Faction in Power](/Tarnholm/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Aligned with Neutral Faction](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/Tarnholm/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Barcid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Allied with the Barcids](/Tarnholm/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/Tarnholm/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Gisqon Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-gisqon-rule), [Aligned with Hannonids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/Tarnholm/ris-wiki/wiki/traits-h#hannonid-favour).
+Appears on family members (generals, governors, leaders) · pulls against [Leading Noble](/Tarnholm/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Gisqo Favour](/Tarnholm/ris-wiki/wiki/traits-g#gisqo-favour), [Opposes Magonnid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-magonnid-rule), [Aligned with Magonnids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Magonnid Favour](/Tarnholm/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Faction in Power](/Tarnholm/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Aligned with Neutral Faction](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/Tarnholm/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Barcid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Allied with the Barcids](/Tarnholm/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/Tarnholm/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Gisqon Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-gisqon-rule), [Aligned with Hannonids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/Tarnholm/ris-wiki/wiki/traits-h#hannonid-favour).
 
 **Effects:** -3 Tax Collection, -4 Training Units, -1 Influence
 
 > Neither this man or his allies support the Hannonids, in fact, it seems that the Hannonids in power have actively undermined his military and political career, something that he does not enjoy at all...
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -639,14 +639,14 @@ Appears on family members — generals, governors, leaders · pulls against [Lea
 
 ### Opposes Magonnid Rule
 
-Appears on family members — generals, governors, leaders · pulls against [Leading Noble](/Tarnholm/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Gisqo Favour](/Tarnholm/ris-wiki/wiki/traits-g#gisqo-favour), [Opposes Gisqon Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-gisqon-rule), [Aligned with Magonnids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Magonnid Favour](/Tarnholm/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Faction in Power](/Tarnholm/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Aligned with Neutral Faction](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/Tarnholm/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Barcid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Allied with the Barcids](/Tarnholm/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/Tarnholm/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Hannonid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Aligned with Hannonids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/Tarnholm/ris-wiki/wiki/traits-h#hannonid-favour).
+Appears on family members (generals, governors, leaders) · pulls against [Leading Noble](/Tarnholm/ris-wiki/wiki/traits-l#leading-noble), [Aligned with Gisqo](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-gisqo), [Gisqo Favour](/Tarnholm/ris-wiki/wiki/traits-g#gisqo-favour), [Opposes Gisqon Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-gisqon-rule), [Aligned with Magonnids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-magonnids), [Magonnid Favour](/Tarnholm/ris-wiki/wiki/traits-m#magonnid-favour), [Opposes Faction in Power](/Tarnholm/ris-wiki/wiki/traits-o#opposes-faction-in-power), [Aligned with Neutral Faction](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-neutral-faction), [Favoured by the Faction in Power](/Tarnholm/ris-wiki/wiki/traits-f#favoured-by-the-faction-in-power), [Opposes Barcid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-barcid-rule), [Allied with the Barcids](/Tarnholm/ris-wiki/wiki/traits-a#allied-with-the-barcids), [Barcid Favour](/Tarnholm/ris-wiki/wiki/traits-b#barcid-favour), [Opposes Hannonid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-hannonid-rule), [Aligned with Hannonids](/Tarnholm/ris-wiki/wiki/traits-a#aligned-with-hannonids), [Hannonid Favour](/Tarnholm/ris-wiki/wiki/traits-h#hannonid-favour).
 
 **Effects:** -2 Construction, -1 Influence, -2 Training Units
 
 > Neither this man or his allies support the wealthy Magonnids that are in power. In fact, his political career is being constantly undermined by some members of that party, something that he does not enjoy at all, but does not have the means to prevent or stop that, at least while they hold the political power in Carthage...
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -659,7 +659,7 @@ Appears on family members — generals, governors, leaders · pulls against [Lea
 
 ### Optimate Sympathiser
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) · never on 21 of the cultures. Once it reaches **Staunch Optimate** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) · never on 21 of the cultures. Once it reaches **Staunch Optimate** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -671,13 +671,13 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Optimate Sympathiser** — This man looks favourably on the old families and the authority of the Senate. He has said little on the matter in public, but in private conversation he speaks approvingly of tradition, of restraint, and of the wisdom of one's elders and betters.
+**Optimate Sympathiser**: This man looks favourably on the old families and the authority of the Senate. He has said little on the matter in public, but in private conversation he speaks approvingly of tradition, of restraint, and of the wisdom of one's elders and betters.
 
-**Optimate** — This man is a "good man", one of the boni, who wants the stable and responsible Senate to retain or increase its power, at the expense of the fickle, selfish mob of the popular assemblies. Power should be kept in the hands of the best members of a society, not its lowest and basest. Those with the proper breeding, whose families possess generations of experience with rule, are best suited to govern, not upstart novi homines, plebeians, and provincials.
+**Optimate**: This man is a "good man", one of the boni, who wants the stable and responsible Senate to retain or increase its power, at the expense of the fickle, selfish mob of the popular assemblies. Power should be kept in the hands of the best members of a society, not its lowest and basest. Those with the proper breeding, whose families possess generations of experience with rule, are best suited to govern, not upstart novi homines, plebeians, and provincials.
 
-**Staunch Optimate** — This man is a "good man", a committed defender of the established order, who wants the stable and responsible Senate to retain or increase its power, at the expense of the fickle, selfish mob of the popular assemblies. Power should be kept in the hands of the best members of a society, not its lowest and basest. Those with the proper breeding, whose families possess generations of experience with rule, are best suited to govern, not upstart novi homines, plebeians, and provincials.
+**Staunch Optimate**: This man is a "good man", a committed defender of the established order, who wants the stable and responsible Senate to retain or increase its power, at the expense of the fickle, selfish mob of the popular assemblies. Power should be kept in the hands of the best members of a society, not its lowest and basest. Those with the proper breeding, whose families possess generations of experience with rule, are best suited to govern, not upstart novi homines, plebeians, and provincials.
 
-**Diehard Optimate** — This man is a "good man", a committed defender of the established order, who wants the stable and responsible Senate to retain or increase its power, at the expense of the fickle, selfish mob of the popular assemblies. Power should be kept in the hands of the best members of a society, not its lowest and basest. Those with the proper breeding, whose families possess generations of experience with rule, are best suited to govern, not upstart novi homines, plebeians, and provincials.
+**Diehard Optimate**: This man is a "good man", a committed defender of the established order, who wants the stable and responsible Senate to retain or increase its power, at the expense of the fickle, selfish mob of the popular assemblies. Power should be kept in the hands of the best members of a society, not its lowest and basest. Those with the proper breeding, whose families possess generations of experience with rule, are best suited to govern, not upstart novi homines, plebeians, and provincials.
 
 
 </details>
@@ -690,7 +690,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, on coming of age, when offered for marriage, when offered for adoption</summary>
+<summary>How it is gained: at the end of the character's turn, on coming of age, when offered for marriage, when offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -757,7 +757,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 
 ### Optio Centuriae
 
-Appears on family members — generals, governors, leaders · pulls against [Aquilifer](/Tarnholm/ris-wiki/wiki/traits-a#aquilifer), [Centurion](/Tarnholm/ris-wiki/wiki/traits-c#centurion), [Primus Pilus](/Tarnholm/ris-wiki/wiki/traits-p#primus-pilus), [Praefectus Castrorum](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-castrorum), [Decurion](/Tarnholm/ris-wiki/wiki/traits-d#decurion), [Praefectus Cohortis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-cohortis), [Tribunus Cohortis](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-cohortis), [Tribunus Angusticlavius](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-angusticlavius), [Praefectus Alae (Prefect of the Wing)](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-alae-prefect-of-the-wing), [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Aquilifer](/Tarnholm/ris-wiki/wiki/traits-a#aquilifer), [Centurion](/Tarnholm/ris-wiki/wiki/traits-c#centurion), [Primus Pilus](/Tarnholm/ris-wiki/wiki/traits-p#primus-pilus), [Praefectus Castrorum](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-castrorum), [Decurion](/Tarnholm/ris-wiki/wiki/traits-d#decurion), [Praefectus Cohortis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-cohortis), [Tribunus Cohortis](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-cohortis), [Tribunus Angusticlavius](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-angusticlavius), [Praefectus Alae (Prefect of the Wing)](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-alae-prefect-of-the-wing), [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
 
 **Effects:** no stat effects
 
@@ -771,7 +771,7 @@ Appears on family members — generals, governors, leaders · pulls against [Aqu
 </details>
 
 <details>
-<summary>How it is gained — after a battle, at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained: after a battle, at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -785,7 +785,7 @@ Appears on family members — generals, governors, leaders · pulls against [Aqu
 
 ### Opuntian Lokrian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Opuntian Lokrian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Opuntian Lokrian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Opuntian Lokrian_
 
@@ -804,14 +804,14 @@ _Granted by events, at birth or by inheritance._
 
 ### Orbios
 
-Appears on family members — generals, governors, leaders · pulls against [Boiorix](/Tarnholm/ris-wiki/wiki/traits-b#boiorix), [Disinherited](/Tarnholm/ris-wiki/wiki/traits-d#disinherited).
+Appears on family members (generals, governors, leaders) · pulls against [Boiorix](/Tarnholm/ris-wiki/wiki/traits-b#boiorix), [Disinherited](/Tarnholm/ris-wiki/wiki/traits-d#disinherited).
 
 **Effects:** +1 Influence, +2 Personal Security, +10 Bribe Resistance, +4 Movement Points, +1 Hit Points
 
 > "Heir"--Risen high on the shoulders of his folk, recognized by those who wield judgement, this man is heir to the great Boii nation.
 
 <details>
-<summary>How it is gained — on becoming faction heir</summary>
+<summary>How it is gained: on becoming faction heir</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -823,7 +823,7 @@ Appears on family members — generals, governors, leaders · pulls against [Boi
 
 ### Orchomenan
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Orchomenan** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Orchomenan** it cannot drop back.
 
 **Effects:** +1 Farming · grants the epithet _of Orchomenos_
 
@@ -875,7 +875,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -909,7 +909,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -950,7 +950,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Ornamenta Triumphalia
 
-Appears on family members — generals, governors, leaders · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -969,14 +969,14 @@ _Granted by events, at birth or by inheritance._
 
 ### Other Leading Noble
 
-Appears on family members — generals, governors, leaders · pulls against [Leading Noble](/Tarnholm/ris-wiki/wiki/traits-l#leading-noble), [Disinherited](/Tarnholm/ris-wiki/wiki/traits-d#disinherited).
+Appears on family members (generals, governors, leaders) · pulls against [Leading Noble](/Tarnholm/ris-wiki/wiki/traits-l#leading-noble), [Disinherited](/Tarnholm/ris-wiki/wiki/traits-d#disinherited).
 
 **Effects:** +1 Influence, +2 Personal Security, +10 Bribe Resistance, +4 Movement Points, +1 Hit Points
 
 > This man is both well situated among the aristocracy of the city, and also supported by the people as the second most popular man in Carthage. While power is still primarily held by the old aristocratic families of Carthage, influence in politics is also determined by an individuals ability to gain the favour of the Popular Assembly, who can appoint generals through popular demand, and whose support allows a politician to enforce amendments that might be unpopular among the Punic senate. Often there is more than one man who stands at the height of power in the city, and if they oppose each other in politics, it can be devastating for the city.
 
 <details>
-<summary>How it is gained — on becoming faction heir</summary>
+<summary>How it is gained: on becoming faction heir</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -988,7 +988,7 @@ Appears on family members — generals, governors, leaders · pulls against [Lea
 
 ### Outstanding Speaker
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Tedious Speaker](/Tarnholm/ris-wiki/wiki/traits-t#tedious-speaker). Once it reaches **Famous Orator** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Tedious Speaker](/Tarnholm/ris-wiki/wiki/traits-t#tedious-speaker). Once it reaches **Famous Orator** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -999,17 +999,17 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Outstanding Speaker** — When this man speaks, the world stops to listen. His words have the power to change hearts and minds, regardless of the cause he favours.
+**Outstanding Speaker**: When this man speaks, the world stops to listen. His words have the power to change hearts and minds, regardless of the cause he favours.
 
-**Famous Orator** — This man's talent for public speaking can hold many people spellbound, even if they don't always agree with his arguments.
+**Famous Orator**: This man's talent for public speaking can hold many people spellbound, even if they don't always agree with his arguments.
 
-**Great Orator** — This man's exceptional speaking ability can grip any audience and get them to follow his line of reasoning.
+**Great Orator**: This man's exceptional speaking ability can grip any audience and get them to follow his line of reasoning.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on coming of age, after a battle, when offered for adoption as a man of the hour, at the end of the character's turn</summary>
+<summary>How it is gained: on coming of age, after a battle, when offered for adoption as a man of the hour, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1027,7 +1027,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Ovation
 
-Appears on family members — generals, governors, leaders · **3** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1038,11 +1038,11 @@ Appears on family members — generals, governors, leaders · **3** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Ovation** — This man entered Rome on horseback, wearing the purple-bordered toga praetexta of a magistrate. Upon his brow sat a wreath of myrtle, sacred to Venus, its dark green leaves shining in the sunlight. The general rode alone through the streets, acknowledging the cheering crowds who paved the way with flowers and praises, showing genuine appreciation for the victory. No senators preceded him, nor did soldiers follow in his path. Ascending the Capitoline hill, the general reached the Temple of Jupiter Optimus Maximus and offered the traditional sacrifices. As incense smoke rose toward the heavens, the ceremony concluded with praises to the gods who had granted Rome this worthy victory.
+**Ovation**: This man entered Rome on horseback, wearing the purple-bordered toga praetexta of a magistrate. Upon his brow sat a wreath of myrtle, sacred to Venus, its dark green leaves shining in the sunlight. The general rode alone through the streets, acknowledging the cheering crowds who paved the way with flowers and praises, showing genuine appreciation for the victory. No senators preceded him, nor did soldiers follow in his path. Ascending the Capitoline hill, the general reached the Temple of Jupiter Optimus Maximus and offered the traditional sacrifices. As incense smoke rose toward the heavens, the ceremony concluded with praises to the gods who had granted Rome this worthy victory.
 
-**Two Ovations** — For the second time, this man entered Rome on horseback, wearing the purple-bordered toga praetexta of a magistrate. Upon his brow sat a wreath of myrtle, sacred to Venus, its dark green leaves shining in the sunlight. The general rode alone through the streets, acknowledging the cheering crowds who paved the way with flowers and praises, while children ran alongside, their faces bright with excitement. No senators preceded him, nor did soldiers follow in his path. Ascending the Capitoline hill, the general reached the Temple of Jupiter Optimus Maximus and offered the traditional sacrifices. As incense smoke rose toward the heavens, the ceremony concluded with praises to the gods who had granted Rome this worthy victory.
+**Two Ovations**: For the second time, this man entered Rome on horseback, wearing the purple-bordered toga praetexta of a magistrate. Upon his brow sat a wreath of myrtle, sacred to Venus, its dark green leaves shining in the sunlight. The general rode alone through the streets, acknowledging the cheering crowds who paved the way with flowers and praises, while children ran alongside, their faces bright with excitement. No senators preceded him, nor did soldiers follow in his path. Ascending the Capitoline hill, the general reached the Temple of Jupiter Optimus Maximus and offered the traditional sacrifices. As incense smoke rose toward the heavens, the ceremony concluded with praises to the gods who had granted Rome this worthy victory.
 
-**Granted Three Ovations** — For the third time in his life, this man entered Rome on horseback, wearing the purple-bordered toga praetexta of a magistrate. Upon his brow sat a wreath of myrtle, sacred to Venus, its dark green leaves shining in the sunlight. The general rode alone through the streets, acknowledging the cheering crowds who paved the way with flowers and praises, while children ran alongside, their faces bright with excitement. No senators preceded him, nor did soldiers follow in his path. Ascending the Capitoline hill, the general reached the Temple of Jupiter Optimus Maximus and offered the traditional sacrifices. As incense smoke rose toward the heavens, the ceremony concluded once again with praises to the gods who had granted Rome another great victory.
+**Granted Three Ovations**: For the third time in his life, this man entered Rome on horseback, wearing the purple-bordered toga praetexta of a magistrate. Upon his brow sat a wreath of myrtle, sacred to Venus, its dark green leaves shining in the sunlight. The general rode alone through the streets, acknowledging the cheering crowds who paved the way with flowers and praises, while children ran alongside, their faces bright with excitement. No senators preceded him, nor did soldiers follow in his path. Ascending the Capitoline hill, the general reached the Temple of Jupiter Optimus Maximus and offered the traditional sacrifices. As incense smoke rose toward the heavens, the ceremony concluded once again with praises to the gods who had granted Rome another great victory.
 
 
 </details>
@@ -1055,7 +1055,7 @@ Appears on family members — generals, governors, leaders · **3** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, when selected</summary>
+<summary>How it is gained: ending a turn in a settlement, when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1068,14 +1068,14 @@ Appears on family members — generals, governors, leaders · **3** levels · ne
 
 ### Over-Enthusiastic Charger
 
-Appears on family members — generals, governors, leaders · pulls against [Nervous General](/Tarnholm/ris-wiki/wiki/traits-n#nervous-general), [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Prudent Commander](/Tarnholm/ris-wiki/wiki/traits-p#prudent-commander), [Affected by Personal Loss](/Tarnholm/ris-wiki/wiki/traits-a#affected-by-personal-loss), [Humbled Commander](/Tarnholm/ris-wiki/wiki/traits-h#humbled-commander) · at most **5** characters may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Nervous General](/Tarnholm/ris-wiki/wiki/traits-n#nervous-general), [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Prudent Commander](/Tarnholm/ris-wiki/wiki/traits-p#prudent-commander), [Affected by Personal Loss](/Tarnholm/ris-wiki/wiki/traits-a#affected-by-personal-loss), [Humbled Commander](/Tarnholm/ris-wiki/wiki/traits-h#humbled-commander) · at most **5** characters may hold it.
 
 **Effects:** -1 Command, +2 Movement Points
 
 > This general charges into battle with the enthusiasm of a man who thinks he's invincible. Like a certain Seleucid Basileus who thought it wise to personally charge the Roman lines at Magnesia, he has a habit of leading from the front... and occasionally failing to support his troops in the process. His soldiers admire his courage, but secretly wish he would think things through, just once.
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1087,14 +1087,14 @@ Appears on family members — generals, governors, leaders · pulls against [Ner
 
 ### Overdramatic Orator
 
-Appears on family members — generals, governors, leaders · pulls against [Tedious Speaker](/Tarnholm/ris-wiki/wiki/traits-t#tedious-speaker), [Endless Speaker](/Tarnholm/ris-wiki/wiki/traits-e#endless-speaker) · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Tedious Speaker](/Tarnholm/ris-wiki/wiki/traits-t#tedious-speaker), [Endless Speaker](/Tarnholm/ris-wiki/wiki/traits-e#endless-speaker) · at most **1** character may hold it.
 
 **Effects:** +1 Influence
 
 > This man can’t give a speech without turning it into an over-the-top performance, complete with great gestures and exaggerated emotions.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1109,14 +1109,14 @@ Appears on family members — generals, governors, leaders · pulls against [Ted
 
 ### Overseer of Crete
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > Spartan shields are now hanging in the halls of Knossos, and the march of disciplined men can be heard from the hills of Gortyna. Where once the Cretan bow was master of the island, now the Dorian spear sets the order. This Spartan has brought order to Crete under Lakonian law, a feat worthy of the strongest kings.
 
 <details>
-<summary>How it is gained — at the start of the character's turn, on becoming faction leader</summary>
+<summary>How it is gained: at the start of the character's turn, on becoming faction leader</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1129,7 +1129,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Overworked Barracks
 
-Appears on family members — generals, governors, leaders · **2** levels · pulls against [Close ties to the Garrison](/Tarnholm/ris-wiki/wiki/traits-c#close-ties-to-the-garrison), [Dissatisfied Garrison](/Tarnholm/ris-wiki/wiki/traits-d#dissatisfied-garrison) · at most **4** characters may hold it · never on 10 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · pulls against [Close ties to the Garrison](/Tarnholm/ris-wiki/wiki/traits-c#close-ties-to-the-garrison), [Dissatisfied Garrison](/Tarnholm/ris-wiki/wiki/traits-d#dissatisfied-garrison) · at most **4** characters may hold it · never on 10 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1139,9 +1139,9 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Overworked Barracks** — The barracks and military infrastructure of the settlement struggle to accommodate the large number of troops, leading to overcrowding and declining conditions.
+**Overworked Barracks**: The barracks and military infrastructure of the settlement struggle to accommodate the large number of troops, leading to overcrowding and declining conditions.
 
-**Deteriorating Conditions** — The garrison faces deteriorating conditions as the settlement’s military infrastructure fails to support the number of stationed troops. Poor living conditions are eroding morale and contributing to growing disorder within the ranks.
+**Deteriorating Conditions**: The garrison faces deteriorating conditions as the settlement’s military infrastructure fails to support the number of stationed troops. Poor living conditions are eroding morale and contributing to growing disorder within the ranks.
 
 
 </details>
@@ -1154,7 +1154,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 </details>
 
 <details>
-<summary>How it is gained and lost — ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained and lost: ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1170,7 +1170,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 
 ### Ozolian Lokrian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Ozolian Lokrian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Ozolian Lokrian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Ozolian Lokrian_
 

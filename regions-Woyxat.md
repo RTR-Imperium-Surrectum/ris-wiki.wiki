@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Oea](/Tarnholm/ris-wiki/wiki/settlements-Oea)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town —
+**Its settlement is [Oea](/Tarnholm/ris-wiki/wiki/settlements-Oea)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 60%, [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 40% · **Trade goods:** Flax, Grain, Olives

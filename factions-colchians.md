@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian)
-- **2** settlements
-- capital **Koutatision**
+- **[2 settlements](#starting-settlements)**
+- capital **[Koutatision](/Tarnholm/ris-wiki/wiki/settlements-Koutatision)**
 - **4,400** people
-- **2** characters
-- **17** faction units
-- **431** regional units
+- **[2 characters](#starting-characters)**
+- **[17 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Colchians begins with **2 settlements** and **4,400** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Koutatision](/Tarnholm/ris-wiki/wiki/settlements-Koutatision), in [Kolchis](/Tarnholm/ris-wiki/wiki/regions-Kolchis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Tar Gatherer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
+**[Koutatision](/Tarnholm/ris-wiki/wiki/settlements-Koutatision), in [Kolchis](/Tarnholm/ris-wiki/wiki/regions-Kolchis)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Tar Gatherer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
-**[Sourion](/Tarnholm/ris-wiki/wiki/settlements-Sourion), in [Notia Kolchis](/Tarnholm/ris-wiki/wiki/regions-Notia_Kolchis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
+**[Sourion](/Tarnholm/ris-wiki/wiki/settlements-Sourion), in [Notia Kolchis](/Tarnholm/ris-wiki/wiki/regions-Notia_Kolchis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
 
 </details>
 
@@ -57,6 +57,12 @@ Colchians's homeland is **2** regions. Only there can it install the [Homeland](
 ![Homeland of Colchians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-6e20c9f58da7.webp)
 
 [Kolchis](/Tarnholm/ris-wiki/wiki/regions-Kolchis) · [Notia Kolchis](/Tarnholm/ris-wiki/wiki/regions-Notia_Kolchis)
+
+## Starting diplomacy
+
+Colchians begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

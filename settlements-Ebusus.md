@@ -48,7 +48,7 @@ The settlement of the region of **[Ay-Bushim](/Tarnholm/ris-wiki/wiki/regions-Ay
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_heavy_cavalry.png" alt="" width="41" height="56"> | [**Scutarii Cavalry**](/Tarnholm/ris-wiki/wiki/units-iberian_heavy_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 2,270 | 914 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_heavy_swordsmen.png" alt="" width="41" height="56"> | [**Scutarii Spearmen**](/Tarnholm/ris-wiki/wiki/units-iberian_heavy_swordsmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,676 | 613 |
 
-**13 more units once the building is up** — greyed out, with what each needs.
+**13 more units once the building is up**, greyed out, with what each needs.
 
 <details>
 <summary>13 units this settlement raises once you build for them</summary>

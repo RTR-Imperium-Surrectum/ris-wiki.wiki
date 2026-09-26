@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Euesperides](/Tarnholm/ris-wiki/wiki/settlements-Euesperides)**, held at the campaign start by [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
+**Its settlement is [Euesperides](/Tarnholm/ris-wiki/wiki/settlements-Euesperides)**, held at the campaign start by [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 90%, [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 10% · **Trade goods:** Sheep ×3, Dates ×2, Grain ×2, Purple Dye, Timber

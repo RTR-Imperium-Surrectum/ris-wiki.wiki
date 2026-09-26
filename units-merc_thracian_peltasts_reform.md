@@ -95,7 +95,7 @@ offered by **2 pools** covering **14 regions**, at **3,448 dn** to hire and **2 
 
 ![Where Mercenary Thracian Peltasts (Reform) can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-ebd2cfd21ffc.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 14 regions where this unit appears in a mercenary pool</summary>

@@ -83,7 +83,7 @@ offered by **2 pools** covering **5 regions**, at **7,755–8,631 dn** to hire a
 
 ![Where Mercenary Iberian Noble Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-756475a38ee2.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus).
 

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Mossynoikia)**, held at the campaign start by [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)) — **their capital**.
+The settlement of the region of **[Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Mossynoikia)**, held at the campaign start by [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,400 · **Buildings:** 9
 
@@ -54,7 +54,7 @@ The settlement of the region of **[Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-
 
 </details>
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

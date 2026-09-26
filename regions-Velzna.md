@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Volsinii](/Tarnholm/ris-wiki/wiki/settlements-Volsinii)**, held at the campaign start by [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)) — **their capital**. That page has the town —
+**Its settlement is [Volsinii](/Tarnholm/ris-wiki/wiki/settlements-Volsinii)**, held at the campaign start by [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Dyes ×2, Flax ×2, Grapes ×2, Slave Trade

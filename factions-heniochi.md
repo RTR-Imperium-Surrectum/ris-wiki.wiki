@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian)
-- **1** settlement
-- capital **Heniochon Kome**
+- **[1 settlement](#starting-settlements)**
+- capital **[Heniochon Kome](/Tarnholm/ris-wiki/wiki/settlements-Heniochon_Kome)**
 - **2,500** people
-- **2** characters
-- **17** faction units
-- **441** regional units
+- **[2 characters](#starting-characters)**
+- **[17 faction units](#faction-units)**
+- **[441 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Heniochi begins with **1 settlement** and **2,500** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Heniochon Kome](/Tarnholm/ris-wiki/wiki/settlements-Heniochon_Kome), in [Heniochia](/Tarnholm/ris-wiki/wiki/regions-Heniochia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
+**[Heniochon Kome](/Tarnholm/ris-wiki/wiki/settlements-Heniochon_Kome), in [Heniochia](/Tarnholm/ris-wiki/wiki/regions-Heniochia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 
@@ -54,6 +54,12 @@ Heniochi's homeland is **1** region. Only there can it install the [Homeland](/T
 ![Homeland of Heniochi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-37b22baf4df0.webp)
 
 [Heniochia](/Tarnholm/ris-wiki/wiki/regions-Heniochia)
+
+## Starting diplomacy
+
+Heniochi begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

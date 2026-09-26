@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Karkathiokerta](/Tarnholm/ris-wiki/wiki/settlements-Karkathiokerta)**, held at the campaign start by [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)) — **their capital**. That page has the town —
+**Its settlement is [Karkathiokerta](/Tarnholm/ris-wiki/wiki/settlements-Karkathiokerta)**, held at the campaign start by [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 50%, [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) 30%, [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) 20% · **Trade goods:** Stone ×3, Copper ×2, Cotton, Livestock, Olives, Silk

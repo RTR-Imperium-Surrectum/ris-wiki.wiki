@@ -94,7 +94,7 @@ offered by **2 pools** covering **6 regions**, at **5,279–5,887 dn** to hire a
 
 ![Where Mercenary Akarnanian Slingers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-3a6a6760b900.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus).
 

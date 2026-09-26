@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Camel Herd (Rural) → Large Camel Herd (Rural) → Camels Supply (Rural)**
 
@@ -35,7 +35,7 @@ The herd is a priceless resource to traders and travelers alike, while also prov
 | Minimum settlement | town |
 | Upgrades to | Large Camel Herd (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Camels](/Tarnholm/ris-wiki/wiki/goods-camels)
 - Only one rural industry building per settlement: no other may already be built or being built here
@@ -64,7 +64,7 @@ A good camel from this farm means wealth and comfort for those who brave the dun
 | Minimum settlement | large town |
 | Upgrades to | Camels Supply (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Camels](/Tarnholm/ris-wiki/wiki/goods-camels)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -76,9 +76,9 @@ A good camel from this farm means wealth and comfort for those who brave the dun
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +1 trade income — only when the region's climate is not [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid)
-- +2 trade income — only when the region's climate is [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid)
-- Additional trade bonus due to this being a fully arid region — only when the region's climate is [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid)
+- +1 trade income, only when the region's climate is not [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid)
+- +2 trade income, only when the region's climate is [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid)
+- Additional trade bonus due to this being a fully arid region, only when the region's climate is [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid)
 
 </details>
 
@@ -100,7 +100,7 @@ A good camel from this farm means wealth and comfort for those who brave the dun
 | Build time | 6 turns |
 | Minimum settlement | city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Camels](/Tarnholm/ris-wiki/wiki/goods-camels)
@@ -115,9 +115,9 @@ A good camel from this farm means wealth and comfort for those who brave the dun
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +2 trade income — only when the region's climate is not [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid)
-- +3 trade income — only when the region's climate is [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid)
-- Additional trade bonus due to this being a fully arid region — only when the region's climate is [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid)
+- +2 trade income, only when the region's climate is not [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid)
+- +3 trade income, only when the region's climate is [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid)
+- Additional trade bonus due to this being a fully arid region, only when the region's climate is [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid)
 
 </details>
 

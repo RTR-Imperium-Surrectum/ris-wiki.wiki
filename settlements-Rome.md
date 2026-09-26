@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Roma](/Tarnholm/ris-wiki/wiki/regions-Roma)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)) — **their capital**.
+The settlement of the region of **[Roma](/Tarnholm/ris-wiki/wiki/regions-Roma)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 12,500 · **Buildings:** 16
 
@@ -50,16 +50,16 @@ The settlement of the region of **[Roma](/Tarnholm/ris-wiki/wiki/regions-Roma)**
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_rorarii.png" alt="" width="41" height="56"> | [**Rorarii**](/Tarnholm/ris-wiki/wiki/units-roman_rorarii) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 804 | 294 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_triarii_early.png" alt="" width="41" height="56"> | [**Triarii (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_triarii_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,778 | 651 |
 
-**2 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
+**2 more units are raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on the [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms)** — 2 units
+**Waiting on the [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms)** (2 units)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legionary_cohort.png" alt="" width="41" height="56"> | [**Legionary Cohort**](/Tarnholm/ris-wiki/wiki/units-legionary_cohort) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,725 | 631 |
 |  | [**Leves Armaturae**](/Tarnholm/ris-wiki/wiki/units-roman_leves_armaturae) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 887 | 325 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

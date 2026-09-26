@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Legaiopolis](/Tarnholm/ris-wiki/wiki/settlements-Legaiopolis)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Legaiopolis](/Tarnholm/ris-wiki/wiki/settlements-Legaiopolis)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) 100% · **Trade goods:** Sheep ×2, Slave Trade ×2, Iron, Spices

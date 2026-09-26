@@ -21,8 +21,8 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/aeolian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian)
 - **0** settlements
 - **0** characters
-- **16** faction units
-- **432** regional units
+- **[16 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -37,6 +37,12 @@ Thessalian League's homeland is **4** regions. Only there can it install the [Ho
 ![Homeland of Thessalian League](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-4f7253989e54.webp)
 
 [Histiaiotis](/Tarnholm/ris-wiki/wiki/regions-Histiaiotis) · [Pelasgiotis](/Tarnholm/ris-wiki/wiki/regions-Pelasgiotis) · [Thessalia](/Tarnholm/ris-wiki/wiki/regions-Thessalia) · [Thessaliotis](/Tarnholm/ris-wiki/wiki/regions-Thessaliotis)
+
+## Starting diplomacy
+
+Thessalian League begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Reforms
 

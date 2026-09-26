@@ -30,7 +30,7 @@ Cassius Dio (Historiarum Romanorum quae Supersunt LXXI.xvi.2) records that 5,500
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 15 against 14.
+> Its **secondary** attack is the stronger one: 15 against 14.
 
 | | Primary | Secondary |
 |---|---|---|

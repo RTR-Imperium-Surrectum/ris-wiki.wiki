@@ -1,4 +1,4 @@
-# Traits — W
+# Traits: W
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -7,7 +7,7 @@
 
 ### Wants to conquer Mastia
 
-Appears on family members — generals, governors, leaders · pulls against [Founder of New Carthage](/Tarnholm/ris-wiki/wiki/traits-f#founder-of-new-carthage) · never on 18 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Founder of New Carthage](/Tarnholm/ris-wiki/wiki/traits-f#founder-of-new-carthage) · never on 18 of the cultures.
 
 **Effects:** no stat effects
 
@@ -21,7 +21,7 @@ Appears on family members — generals, governors, leaders · pulls against [Fou
 </details>
 
 <details>
-<summary>How it is gained and lost — at the start of the character's turn</summary>
+<summary>How it is gained and lost: at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -35,7 +35,7 @@ Appears on family members — generals, governors, leaders · pulls against [Fou
 
 ### War Chief
 
-Appears on family members — generals, governors, leaders · **4** levels · never on 4 of the cultures. Once it reaches **War Chief** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **4** levels · never on 4 of the cultures. Once it reaches **War Chief** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -47,13 +47,13 @@ Appears on family members — generals, governors, leaders · **4** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**War Chief** — Beyond brave, this man has the ability to inspire similar virtue in his followers.
+**War Chief**: Beyond brave, this man has the ability to inspire similar virtue in his followers.
 
-**Mighty War Chief** — A formidable warrior and leader, this man is respected by his people and feared by his enemies.
+**Mighty War Chief**: A formidable warrior and leader, this man is respected by his people and feared by his enemies.
 
-**Warlord** — A fearsome enemy, this man can lead others to their deaths, to glory, and to victory!
+**Warlord**: A fearsome enemy, this man can lead others to their deaths, to glory, and to victory!
 
-**Legendary Warlord** — Recognized as one of the greatest warriors in history, this man can lead others to their deaths, to glory, and to victory!
+**Legendary Warlord**: Recognized as one of the greatest warriors in history, this man can lead others to their deaths, to glory, and to victory!
 
 
 </details>
@@ -68,7 +68,7 @@ Appears on family members — generals, governors, leaders · **4** levels · ne
 Retinue whose arrival is tied to this trait: [Audax, Ditalcus & Minurus](/Tarnholm/ris-wiki/wiki/ancillaries-a#audax-ditalcus-minurus), [Civilized Emissary](/Tarnholm/ris-wiki/wiki/ancillaries-c#civilized-emissary), [Deceneus](/Tarnholm/ris-wiki/wiki/ancillaries-d#deceneus), [Epic Composer](/Tarnholm/ris-wiki/wiki/ancillaries-e#epic-composer), [Ex Auxillia Commander](/Tarnholm/ris-wiki/wiki/ancillaries-e#ex-auxillia-commander), [Famous Warrior](/Tarnholm/ris-wiki/wiki/ancillaries-f#famous-warrior), [Lur Players](/Tarnholm/ris-wiki/wiki/ancillaries-l#lur-players), [Man-Hunter](/Tarnholm/ris-wiki/wiki/ancillaries-m#man-hunter).
 
 <details>
-<summary>How it is gained — on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -89,7 +89,7 @@ Retinue whose arrival is tied to this trait: [Audax, Ditalcus & Minurus](/Tarnho
 
 ### War with Rome
 
-Appears on family members — generals, governors, leaders · **8** levels.
+Appears on family members (generals, governors, leaders) · **8** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -105,27 +105,27 @@ Appears on family members — generals, governors, leaders · **8** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**War with Rome** — Rome has taken up arms against Carthage. This general commands our forces in a struggle that will decide who rules the western sea. May the Gods allow us to be victorious.
+**War with Rome**: Rome has taken up arms against Carthage. This general commands our forces in a struggle that will decide who rules the western sea. May the Gods allow us to be victorious.
 
-**Peace with Rome** — Peace has been made with Rome. Our leaders turn their focus from the battlefield and back to expanding trade and rebuilding what the war has cost.
+**Peace with Rome**: Peace has been made with Rome. Our leaders turn their focus from the battlefield and back to expanding trade and rebuilding what the war has cost.
 
-**Second War with Rome** — The peace has broken. Rome and Carthage take up arms once more, and this general leads our armies in the struggle against the Roman Republic.
+**Second War with Rome**: The peace has broken. Rome and Carthage take up arms once more, and this general leads our armies in the struggle against the Roman Republic.
 
-**Post-Second Roman War Era** — With peace restored, Carthage rebuilds its trade and sends its forces across the territories newly brought under its rule.
+**Post-Second Roman War Era**: With peace restored, Carthage rebuilds its trade and sends its forces across the territories newly brought under its rule.
 
-**Third War with Rome** — For a third time, Rome and Carthage go to war. Two generations have already been spent on this struggle. This general leads our armies against the Roman Republic once more.
+**Third War with Rome**: For a third time, Rome and Carthage go to war. Two generations have already been spent on this struggle. This general leads our armies against the Roman Republic once more.
 
-**Post-Third Roman War Era** — Peace has come again, though the cost is heavier each time. What war has broken, Carthage must now rebuild, and what has been won, it must now hold.
+**Post-Third Roman War Era**: Peace has come again, though the cost is heavier each time. What war has broken, Carthage must now rebuild, and what has been won, it must now hold.
 
-**Fourth War with Rome** — Three wars have not been enough to settle the matter between Carthage and Rome. This general leads a final campaign to crush the Roman Republic for good.
+**Fourth War with Rome**: Three wars have not been enough to settle the matter between Carthage and Rome. This general leads a final campaign to crush the Roman Republic for good.
 
-**Lasting Peace with Rome** — Rome has fallen, and with it, a war that spanned generations. Carthage stands victorious, and new lands fall under its sphere.
+**Lasting Peace with Rome**: Rome has fallen, and with it, a war that spanned generations. Carthage stands victorious, and new lands fall under its sphere.
 
 
 </details>
 
 <details>
-<summary>How it is gained — at the start of the character's turn, at the end of the character's turn</summary>
+<summary>How it is gained: at the start of the character's turn, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -170,11 +170,11 @@ Appears on every character, agents included · **3** levels · pulls against [Ca
 <details>
 <summary>What the game says at each level</summary>
 
-**Watchful** — Eyes like a hawk and ears like a fox, this man is ever-vigilant. Assassins should know they’re being watched… even while he’s sleeping.
+**Watchful**: Eyes like a hawk and ears like a fox, this man is ever-vigilant. Assassins should know they’re being watched… even while he’s sleeping.
 
-**Security Conscious** — After a few close encounters with death, this man has become exceptionally cautious. Now he jumps at shadows, and probably hires them for extra protection.
+**Security Conscious**: After a few close encounters with death, this man has become exceptionally cautious. Now he jumps at shadows, and probably hires them for extra protection.
 
-**Obsessed with Security** — This man has seen the sharp end of an assassin’s blade a few too many times, and now he treats every door, corner, and fruit basket with deep suspicion.
+**Obsessed with Security**: This man has seen the sharp end of an assassin’s blade a few too many times, and now he treats every door, corner, and fruit basket with deep suspicion.
 
 
 </details>
@@ -182,7 +182,7 @@ Appears on every character, agents included · **3** levels · pulls against [Ca
 Retinue whose arrival is tied to this trait: ["The Companion" Instructor](/Tarnholm/ris-wiki/wiki/ancillaries-t#the-companion-instructor), [Aristonicus](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristonicus), [Bodyguard](/Tarnholm/ris-wiki/wiki/ancillaries-b#bodyguard), [Chief Eunuch](/Tarnholm/ris-wiki/wiki/ancillaries-c#chief-eunuch), [Ganymedes](/Tarnholm/ris-wiki/wiki/ancillaries-g#ganymedes), [Lakonian Hounds](/Tarnholm/ris-wiki/wiki/ancillaries-l#lakonian-hounds).
 
 <details>
-<summary>How it is gained — on surviving an assassination attempt, ending a turn in a settlement</summary>
+<summary>How it is gained: on surviving an assassination attempt, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -196,7 +196,7 @@ Retinue whose arrival is tied to this trait: ["The Companion" Instructor](/Tarnh
 
 ### Weak-chinned
 
-Appears on family members — generals, governors, leaders · **6** levels · never on 1 of the cultures. Once it reaches **Weak-chinned** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **6** levels · never on 1 of the cultures. Once it reaches **Weak-chinned** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -210,17 +210,17 @@ Appears on family members — generals, governors, leaders · **6** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Weak-chinned** — This man is cursed with a weakling's countenance.
+**Weak-chinned**: This man is cursed with a weakling's countenance.
 
-**Swivel-Eyed** — This man's eyes are given to random twitching and sometimes wander in different directions. Many find this disturbing.
+**Swivel-Eyed**: This man's eyes are given to random twitching and sometimes wander in different directions. Many find this disturbing.
 
-**Feeble of Brain** — This man is cursed with an inherited weakness of the intellect that goes beyond simple stupidity.
+**Feeble of Brain**: This man is cursed with an inherited weakness of the intellect that goes beyond simple stupidity.
 
-**Thin-Skulled** — The Gods have looked upon this man's ancestors and found them wanting... and too closely related.
+**Thin-Skulled**: The Gods have looked upon this man's ancestors and found them wanting... and too closely related.
 
-**Bad Bloodline** — Cursed by the Gods and the seed of his feeble ancestors, this man is walking proof that exposure at birth is a good idea.
+**Bad Bloodline**: Cursed by the Gods and the seed of his feeble ancestors, this man is walking proof that exposure at birth is a good idea.
 
-**Infamously Inbred** — The Gods dealt this man a cruel blow at birth. All the sins of his family have been visited upon him, and a few more besides.
+**Infamously Inbred**: The Gods dealt this man a cruel blow at birth. All the sins of his family have been visited upon him, and a few more besides.
 
 
 </details>
@@ -233,7 +233,7 @@ Appears on family members — generals, governors, leaders · **6** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour, on coming of age</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -259,7 +259,7 @@ Appears on family members — generals, governors, leaders · **6** levels · ne
 
 ### Wealthy
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Burdened with Debt](/Tarnholm/ris-wiki/wiki/traits-b#burdened-with-debt) · never on 6 of the cultures.
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Burdened with Debt](/Tarnholm/ris-wiki/wiki/traits-b#burdened-with-debt) · never on 6 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -271,13 +271,13 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Wealthy** — This man has managed to fill dozens of coffers with gold and silver through a mix of hard work, conquest, and maybe just a little bit of luck. With all that wealth comes a lot of perks, like people actually pretending to laugh at his jokes. But it also means that he’s got to keep an eye out for those envious folks who might just want to redistribute his wealth... to themselves.
+**Wealthy**: This man has managed to fill dozens of coffers with gold and silver through a mix of hard work, conquest, and maybe just a little bit of luck. With all that wealth comes a lot of perks, like people actually pretending to laugh at his jokes. But it also means that he’s got to keep an eye out for those envious folks who might just want to redistribute his wealth... to themselves.
 
-**Very Wealthy** — A significant player in the political scene, this man’s wealth flows through the coffers of the city, but mostly to fund personal extravagance, leaving commoners resentful as his luxury drains public resources. Whether it’s through sheer determination, strategic victories, or the magical touch of a golden goose, he’s got more money than he knows what to do with. Of course, with great wealth comes many privileges and opportunites... and a small army of people plotting to relieve him of both.
+**Very Wealthy**: A significant player in the political scene, this man’s wealth flows through the coffers of the city, but mostly to fund personal extravagance, leaving commoners resentful as his luxury drains public resources. Whether it’s through sheer determination, strategic victories, or the magical touch of a golden goose, he’s got more money than he knows what to do with. Of course, with great wealth comes many privileges and opportunites... and a small army of people plotting to relieve him of both.
 
-**Extremely Wealthy** — This man is now swimming in silver, gold, and possibly even a few gemstones for good measure. His huge wealth grants him power, prestige, and the dubious pleasure of being the favorite target of everyone who’s ever dreamed of getting rich quick. His vast resources and influence are unquestionable, but they come at a great cost to the populace, as the lower classes resent his massive wealth as they suffer with poverty.
+**Extremely Wealthy**: This man is now swimming in silver, gold, and possibly even a few gemstones for good measure. His huge wealth grants him power, prestige, and the dubious pleasure of being the favorite target of everyone who’s ever dreamed of getting rich quick. His vast resources and influence are unquestionable, but they come at a great cost to the populace, as the lower classes resent his massive wealth as they suffer with poverty.
 
-**Rich as Croesus** — This man’s has reached the pinnacle of wealth and power, but his insatiable greed has corrupted most aspects of the local economy. Like the mythical King Croesus of Lydia, he’s got enough riches to fill a dozen treasuries and then some. His immense fortune has brought him great power and prestige. But with all that shines comes the constant threat of someone trying to cash in on his success, literally.
+**Rich as Croesus**: This man’s has reached the pinnacle of wealth and power, but his insatiable greed has corrupted most aspects of the local economy. Like the mythical King Croesus of Lydia, he’s got enough riches to fill a dozen treasuries and then some. His immense fortune has brought him great power and prestige. But with all that shines comes the constant threat of someone trying to cash in on his success, literally.
 
 
 </details>
@@ -292,7 +292,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 Retinue whose arrival is tied to this trait: [Aristocrat Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristocrat-merchant), [Aristocrat Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristocrat-merchant-aristocrat-merchant2), [Aristocrat Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristocrat-merchant-aristocrat-merchant3), [Barber of the Gods](/Tarnholm/ris-wiki/wiki/ancillaries-b#barber-of-the-gods), [Capuan Lanista](/Tarnholm/ris-wiki/wiki/ancillaries-c#capuan-lanista), [Carthaginian Flautist](/Tarnholm/ris-wiki/wiki/ancillaries-c#carthaginian-flautist), [Carthaginian High Priest](/Tarnholm/ris-wiki/wiki/ancillaries-c#carthaginian-high-priest), [Carthaginian High Priestess](/Tarnholm/ris-wiki/wiki/ancillaries-c#carthaginian-high-priestess), [Carthaginian Priestess](/Tarnholm/ris-wiki/wiki/ancillaries-c#carthaginian-priestess), [Chief of Estimated Costs](/Tarnholm/ris-wiki/wiki/ancillaries-c#chief-of-estimated-costs), [Chief of the Scribes](/Tarnholm/ris-wiki/wiki/ancillaries-c#chief-of-the-scribes), [Chief of the Trade Agents](/Tarnholm/ris-wiki/wiki/ancillaries-c#chief-of-the-trade-agents), and 76 more.
 
 <details>
-<summary>How it is gained — after a battle, when selected, on coming of age, on capturing a settlement</summary>
+<summary>How it is gained: after a battle, when selected, on coming of age, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -364,7 +364,7 @@ Retinue whose arrival is tied to this trait: [Aristocrat Merchant](/Tarnholm/ris
 
 ### Wealthy Chieftain
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Broke](/Tarnholm/ris-wiki/wiki/traits-b#broke) · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Broke](/Tarnholm/ris-wiki/wiki/traits-b#broke) · never on 16 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -376,13 +376,13 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Wealthy Chieftain** — Once a mere raider, now a man of wealth and influence. He has gathered enough wealth to be considered rich by the standards of his tribe. His warriors drink from his golden cups, and his home is filled with spoils of war and goods from distant lands.
+**Wealthy Chieftain**: Once a mere raider, now a man of wealth and influence. He has gathered enough wealth to be considered rich by the standards of his tribe. His warriors drink from his golden cups, and his home is filled with spoils of war and goods from distant lands.
 
-**Very Wealthy Chieftain** — This man’s halls echo with laughter as he enjoys the spoils of his fortune. Whether by plunder or trade, his coffers overflow with the finest plunder and traded goods from distant lands, and his influence grows. He now commands the loyalty of not just warriors, but craftsmen, traders, and even druids, all eager to share in his prosperity.
+**Very Wealthy Chieftain**: This man’s halls echo with laughter as he enjoys the spoils of his fortune. Whether by plunder or trade, his coffers overflow with the finest plunder and traded goods from distant lands, and his influence grows. He now commands the loyalty of not just warriors, but craftsmen, traders, and even druids, all eager to share in his prosperity.
 
-**Extremely Wealthy Chieftain** — This chieftain now commands immense wealth, enough to buy the loyalty of entire villages. His influence stretches beyond his tribe with entire communities bowing to his power, as merchants and emissaries from neighboring lands seek his favour, yet with each chest of gold he hoards, his people grow more restless, knowing their hard-earned goods go to his halls while they struggle to survive.
+**Extremely Wealthy Chieftain**: This chieftain now commands immense wealth, enough to buy the loyalty of entire villages. His influence stretches beyond his tribe with entire communities bowing to his power, as merchants and emissaries from neighboring lands seek his favour, yet with each chest of gold he hoards, his people grow more restless, knowing their hard-earned goods go to his halls while they struggle to survive.
 
-**Legendary Wealthy Chieftain** — Rich beyond measure, this man’s wealth is now legendary, surpassing that of any other chieftain in the known lands. His influence over the tribe is near total, but with such riches comes great risk. Many of his warriors and subjects feel he has grown too distant, consumed by his insatiable desire for more wealth, while his rivals plot his downfall.
+**Legendary Wealthy Chieftain**: Rich beyond measure, this man’s wealth is now legendary, surpassing that of any other chieftain in the known lands. His influence over the tribe is near total, but with such riches comes great risk. Many of his warriors and subjects feel he has grown too distant, consumed by his insatiable desire for more wealth, while his rivals plot his downfall.
 
 
 </details>
@@ -397,7 +397,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 Retinue whose arrival is tied to this trait: [Gold Torc](/Tarnholm/ris-wiki/wiki/ancillaries-g#gold-torc), [Hispano-Celtic Antennae Sword](/Tarnholm/ris-wiki/wiki/ancillaries-h#hispano-celtic-antennae-sword), [Trader of Emporion](/Tarnholm/ris-wiki/wiki/ancillaries-t#trader-of-emporion), [Turdetanian Noble Wife](/Tarnholm/ris-wiki/wiki/ancillaries-t#turdetanian-noble-wife), [Turdetanian Noble Wife](/Tarnholm/ris-wiki/wiki/ancillaries-t#turdetanian-noble-wife-turdetanian-wife-celt), [Turdetanian Noble Wife](/Tarnholm/ris-wiki/wiki/ancillaries-t#turdetanian-noble-wife-turdetanian-wife-lus).
 
 <details>
-<summary>How it is gained — on coming of age, on capturing a settlement, ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained: on coming of age, on capturing a settlement, ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -440,7 +440,7 @@ Retinue whose arrival is tied to this trait: [Gold Torc](/Tarnholm/ris-wiki/wiki
 
 ### Weary Governor
 
-Appears on family members — generals, governors, leaders · **2** levels · pulls against [Resolute Governor](/Tarnholm/ris-wiki/wiki/traits-r#resolute-governor), [Lively](/Tarnholm/ris-wiki/wiki/traits-l#lively), [Focused](/Tarnholm/ris-wiki/wiki/traits-f#focused), [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · at most **40** characters may hold it.
+Appears on family members (generals, governors, leaders) · **2** levels · pulls against [Resolute Governor](/Tarnholm/ris-wiki/wiki/traits-r#resolute-governor), [Lively](/Tarnholm/ris-wiki/wiki/traits-l#lively), [Focused](/Tarnholm/ris-wiki/wiki/traits-f#focused), [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · at most **40** characters may hold it.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -450,15 +450,15 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Weary Governor** — The spirit is willing, but the flesh is weak. The burden of leadership weighs heavily on this man, and his once-vigorous spirit now appears worn. His decisions are increasingly marked by fatigue, though he still clings to his responsibilities out of sheer duty.
+**Weary Governor**: The spirit is willing, but the flesh is weak. The burden of leadership weighs heavily on this man, and his once-vigorous spirit now appears worn. His decisions are increasingly marked by fatigue, though he still clings to his responsibilities out of sheer duty.
 
-**Indifferent Governor** — This man governs with the enthusiasm of a statue. His relaxed, laid-back approach towards the city’s affairs is noticed by all, leading to a gradual decline of the city. Truly nothing seems to happen under his supervision.
+**Indifferent Governor**: This man governs with the enthusiasm of a statue. His relaxed, laid-back approach towards the city’s affairs is noticed by all, leading to a gradual decline of the city. Truly nothing seems to happen under his supervision.
 
 
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained: ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -471,14 +471,14 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 
 ### Weatherbound
 
-Appears on family members — generals, governors, leaders · pulls against [Effect Removed](/Tarnholm/ris-wiki/wiki/traits-e#effect-removed).
+Appears on family members (generals, governors, leaders) · pulls against [Effect Removed](/Tarnholm/ris-wiki/wiki/traits-e#effect-removed).
 
 **Effects:** -1 Troop Morale, -1 Line of Sight
 
 > Caught in unexpected, miserable weather, this army is trying to cross through mud, rain, and worse. Morale has decreased, as the troops curse their luck and wish for sunnier skies.
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn</summary>
+<summary>How it is gained and lost: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -491,7 +491,7 @@ Appears on family members — generals, governors, leaders · pulls against [Eff
 
 ### Welcoming To Foreigners
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Distrusts Outsiders](/Tarnholm/ris-wiki/wiki/traits-d#distrusts-outsiders). Once it reaches **Fascinated By Outsiders** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Distrusts Outsiders](/Tarnholm/ris-wiki/wiki/traits-d#distrusts-outsiders). Once it reaches **Fascinated By Outsiders** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -502,11 +502,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Welcoming To Foreigners** — Friendly and open to all that is new, this man welcomes strangers to his home with open arms.
+**Welcoming To Foreigners**: Friendly and open to all that is new, this man welcomes strangers to his home with open arms.
 
-**Likes Strangers** — This man loves to be regaled with tales of foreign lands and strange customers. Outlanders are warmly welcomed at his table.
+**Likes Strangers**: This man loves to be regaled with tales of foreign lands and strange customers. Outlanders are warmly welcomed at his table.
 
-**Fascinated By Outsiders** — This man is fascinated by the strange and exotic ways of other lands and people, sometimes to the detriment of his own people, his duties and true loyalties!
+**Fascinated By Outsiders**: This man is fascinated by the strange and exotic ways of other lands and people, sometimes to the detriment of his own people, his duties and true loyalties!
 
 
 </details>
@@ -514,7 +514,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Antigonus of Sokho](/Tarnholm/ris-wiki/wiki/ancillaries-a#antigonus-of-sokho), [Celtic Master Smith](/Tarnholm/ris-wiki/wiki/ancillaries-c#celtic-master-smith), [Exotic Slave](/Tarnholm/ris-wiki/wiki/ancillaries-e#exotic-slave), [Foreign Affairs Scholar](/Tarnholm/ris-wiki/wiki/ancillaries-f#foreign-affairs-scholar), [Hillel the Elder](/Tarnholm/ris-wiki/wiki/ancillaries-h#hillel-the-elder), [Iberian Master Smith](/Tarnholm/ris-wiki/wiki/ancillaries-i#iberian-master-smith), [Sage from the East](/Tarnholm/ris-wiki/wiki/ancillaries-s#sage-from-the-east), [Yose ben Yoezer](/Tarnholm/ris-wiki/wiki/ancillaries-y#yose-ben-yoezer).
 
 <details>
-<summary>How it is gained — on coming of age, ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained: on coming of age, ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -529,7 +529,7 @@ Retinue whose arrival is tied to this trait: [Antigonus of Sokho](/Tarnholm/ris-
 
 ### Well-fed
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Athletic](/Tarnholm/ris-wiki/wiki/traits-a#athletic), [In Shape](/Tarnholm/ris-wiki/wiki/traits-i#in-shape).
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Athletic](/Tarnholm/ris-wiki/wiki/traits-a#athletic), [In Shape](/Tarnholm/ris-wiki/wiki/traits-i#in-shape).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -541,19 +541,19 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Well-fed** — Too many victory feasts and governorship duties have taken their toll, his armour fits tighter than it once did, and his breathing comes heavier after marching.
+**Well-fed**: Too many victory feasts and governorship duties have taken their toll, his armour fits tighter than it once did, and his breathing comes heavier after marching.
 
-**Corpulent** — This man shows his affluence partially through his own body weight, and is envied by the common folk for only by being well-fed could someone reach his size.
+**Corpulent**: This man shows his affluence partially through his own body weight, and is envied by the common folk for only by being well-fed could someone reach his size.
 
-**Obese** — This man's weight is starting to get out of control. He is no longer envied by his peers or the common folk for his size. His tired breathing and difficulty mounting horses are noticed by all. Perhaps he should try to get out more...
+**Obese**: This man's weight is starting to get out of control. He is no longer envied by his peers or the common folk for his size. His tired breathing and difficulty mounting horses are noticed by all. Perhaps he should try to get out more...
 
-**Morbidly Obese** — This man is a slave to food, and grows furious whenever his meals are even one moment late. Neither his legs nor can any horse carry him anymore. Instead he is wheeled or carried about by a group of unlucky servants...
+**Morbidly Obese**: This man is a slave to food, and grows furious whenever his meals are even one moment late. Neither his legs nor can any horse carry him anymore. Instead he is wheeled or carried about by a group of unlucky servants...
 
 
 </details>
 
 <details>
-<summary>How it is gained — when selected, ending a turn in a settlement, at the end of the character's turn, on coming of age</summary>
+<summary>How it is gained: when selected, ending a turn in a settlement, at the end of the character's turn, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -586,7 +586,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 
 ### Well-Integrated with Locals
 
-Appears on family members — generals, governors, leaders · at most **10** characters may hold it · never on 13 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **10** characters may hold it · never on 13 of the cultures.
 
 **Effects:** -1 Unrest, +1 Influence
 
@@ -600,7 +600,7 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -612,14 +612,14 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 
 ### Wife Above Reproach
 
-Appears on family members — generals, governors, leaders · pulls against [Subject of Rumours](/Tarnholm/ris-wiki/wiki/traits-s#subject-of-rumours) · at most **15** characters may hold it. Once it reaches **Wife Above Reproach** it cannot drop back.
+Appears on family members (generals, governors, leaders) · pulls against [Subject of Rumours](/Tarnholm/ris-wiki/wiki/traits-s#subject-of-rumours) · at most **15** characters may hold it. Once it reaches **Wife Above Reproach** it cannot drop back.
 
 **Effects:** +1 Influence
 
 > This man is blessed with a faithful wife who is an ornament to his family and home.
 
 <details>
-<summary>How it is gained — on marriage, when offered for adoption, when offered for marriage, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: on marriage, when offered for adoption, when offered for marriage, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -656,7 +656,7 @@ Appears on family members — generals, governors, leaders · pulls against [Sub
 
 ### Wife was Nikesas Heraion
 
-Appears on family members — generals, governors, leaders · at most **10** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **10** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -670,7 +670,7 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 </details>
 
 <details>
-<summary>How it is gained — on marriage, when offered for adoption, when offered for marriage, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: on marriage, when offered for adoption, when offered for marriage, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -685,14 +685,14 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 
 ### Winter
 
-Appears on family members — generals, governors, leaders · pulls against [Summer](/Tarnholm/ris-wiki/wiki/traits-s#summer), [Autumn](/Tarnholm/ris-wiki/wiki/traits-a#autumn), [Spring](/Tarnholm/ris-wiki/wiki/traits-s#spring).
+Appears on family members (generals, governors, leaders) · pulls against [Summer](/Tarnholm/ris-wiki/wiki/traits-s#summer), [Autumn](/Tarnholm/ris-wiki/wiki/traits-a#autumn), [Spring](/Tarnholm/ris-wiki/wiki/traits-s#spring).
 
 **Effects:** -4 Movement Points
 
 > A season characterized by relentless rains and the growth of winter grain, with storms raging more frequently, and travel becoming perilously restricted. Roads turn to mud, forage disappears, ships are drawn up onto the shores and packed to keep the rot away.
 
 <details>
-<summary>How it is gained — at the end of the character's turn, on coming of age</summary>
+<summary>How it is gained: at the end of the character's turn, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -706,14 +706,14 @@ Appears on family members — generals, governors, leaders · pulls against [Sum
 
 ### Wise
 
-Appears on family members — generals, governors, leaders · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · at most **1** character may hold it.
 
 **Effects:** +2 Influence, +1 Management · grants the epithet _the Wise_
 
 > This man has proved that he has the experience, knowledge, and good judgement to convince others to join his path. People seek his counsel, though whether they follow it is another story.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -725,7 +725,7 @@ Appears on family members — generals, governors, leaders · at most **1** char
 
 ### Wolf Warrior
 
-Appears on family members — generals, governors, leaders · **5** levels · at most **20** characters may hold it.
+Appears on family members (generals, governors, leaders) · **5** levels · at most **20** characters may hold it.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -738,21 +738,21 @@ Appears on family members — generals, governors, leaders · **5** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Wolf Warrior** — Eager to prove himself, he is an untamed man for whom the smell of blood acts as a stimulant on the battlefield.
+**Wolf Warrior**: Eager to prove himself, he is an untamed man for whom the smell of blood acts as a stimulant on the battlefield.
 
-**Gifted Killer** — Insane courage was seen as a virtue by the Getae, and practising it with good results encourages his men to become virtuous as well.
+**Gifted Killer**: Insane courage was seen as a virtue by the Getae, and practising it with good results encourages his men to become virtuous as well.
 
-**Zealot of Zalmoxis** — Believing ardently in the immortality of his spirit and an honourable after-life at the side of Zalmoxes, this warrior's ferocity is unmatched.
+**Zealot of Zalmoxis**: Believing ardently in the immortality of his spirit and an honourable after-life at the side of Zalmoxes, this warrior's ferocity is unmatched.
 
-**Undefeated** — Proving his disdain for death on countless occasions, he is a warrior that makes men think that not only his spirit, but his entire person is immortal. Getae flock to his banner, no matter the odds.
+**Undefeated**: Proving his disdain for death on countless occasions, he is a warrior that makes men think that not only his spirit, but his entire person is immortal. Getae flock to his banner, no matter the odds.
 
-**Lives for War** — Vergilius noted: "Regarding Mars, the Getae gained his goodwill through a savage cult [...] and there existed a deep religious feeling in comparison to the other gods, as it seemed that invoking him was similar to invoking a parent". It is warriors like this man that provided the reasons for this belief.
+**Lives for War**: Vergilius noted: "Regarding Mars, the Getae gained his goodwill through a savage cult [...] and there existed a deep religious feeling in comparison to the other gods, as it seemed that invoking him was similar to invoking a parent". It is warriors like this man that provided the reasons for this belief.
 
 
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -765,7 +765,7 @@ Appears on family members — generals, governors, leaders · **5** levels · at
 
 ### Worshipper of Voltumna
 
-Appears on family members — generals, governors, leaders · never on 18 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 18 of the cultures.
 
 **Effects:** -1 Unrest
 
@@ -779,7 +779,7 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -791,7 +791,7 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 
 ### Worthless Taxman
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Skilled Tax Collector](/Tarnholm/ris-wiki/wiki/traits-s#skilled-tax-collector) · never on 1 of the cultures.
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Skilled Tax Collector](/Tarnholm/ris-wiki/wiki/traits-s#skilled-tax-collector) · never on 1 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -803,13 +803,13 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Worthless Taxman** — This man is sadly lacking when it comes to collecting taxes, preferring to believe every sob story of hardship rather than just take the money…
+**Worthless Taxman**: This man is sadly lacking when it comes to collecting taxes, preferring to believe every sob story of hardship rather than just take the money…
 
-**Inefficient Taxman** — Whether it's simple incompetence or diversion of funds to his own purse, this man lacks the talent to gather taxes.
+**Inefficient Taxman**: Whether it's simple incompetence or diversion of funds to his own purse, this man lacks the talent to gather taxes.
 
-**Useless Taxman** — This man has no talent for collecting taxes, and those he does collect have a nasty habit of ending up in the wrong (well, his) strongbox!
+**Useless Taxman**: This man has no talent for collecting taxes, and those he does collect have a nasty habit of ending up in the wrong (well, his) strongbox!
 
-**Catastrophic Tax Collector** — Between this man incompetence and suspicions of corruption, he manages to cost more than he collects. Citizens hide their wealth, flee to neighboring territories, or simply refuse to pay someone so obviously pocketing the proceeds.
+**Catastrophic Tax Collector**: Between this man incompetence and suspicions of corruption, he manages to cost more than he collects. Citizens hide their wealth, flee to neighboring territories, or simply refuse to pay someone so obviously pocketing the proceeds.
 
 
 </details>
@@ -824,7 +824,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 Retinue whose arrival is tied to this trait: [Tax Farmer](/Tarnholm/ris-wiki/wiki/ancillaries-t#tax-farmer).
 
 <details>
-<summary>How it is gained — on coming of age, when a building completes in the governed city, at the end of the character's turn, ending a turn in a settlement</summary>
+<summary>How it is gained: on coming of age, when a building completes in the governed city, at the end of the character's turn, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -854,14 +854,14 @@ Retinue whose arrival is tied to this trait: [Tax Farmer](/Tarnholm/ris-wiki/wik
 
 ### Wounded While Hunting
 
-Appears on family members — generals, governors, leaders · pulls against [Mighty Hunter](/Tarnholm/ris-wiki/wiki/traits-m#mighty-hunter), [Heroic Huntsman](/Tarnholm/ris-wiki/wiki/traits-h#heroic-huntsman), [Hunting Disaster](/Tarnholm/ris-wiki/wiki/traits-h#hunting-disaster), [Passionate Hunter](/Tarnholm/ris-wiki/wiki/traits-p#passionate-hunter), [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator), [Feeling Poorly](/Tarnholm/ris-wiki/wiki/traits-f#feeling-poorly), [Lily-Livered](/Tarnholm/ris-wiki/wiki/traits-l#lily-livered), [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Calm](/Tarnholm/ris-wiki/wiki/traits-c#calm), [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy), [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Rather Lazy](/Tarnholm/ris-wiki/wiki/traits-r#rather-lazy), [Socially Awkward](/Tarnholm/ris-wiki/wiki/traits-s#socially-awkward), [Resolute Governor](/Tarnholm/ris-wiki/wiki/traits-r#resolute-governor), [Focused](/Tarnholm/ris-wiki/wiki/traits-f#focused) · at most **2** characters may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Mighty Hunter](/Tarnholm/ris-wiki/wiki/traits-m#mighty-hunter), [Heroic Huntsman](/Tarnholm/ris-wiki/wiki/traits-h#heroic-huntsman), [Hunting Disaster](/Tarnholm/ris-wiki/wiki/traits-h#hunting-disaster), [Passionate Hunter](/Tarnholm/ris-wiki/wiki/traits-p#passionate-hunter), [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator), [Feeling Poorly](/Tarnholm/ris-wiki/wiki/traits-f#feeling-poorly), [Lily-Livered](/Tarnholm/ris-wiki/wiki/traits-l#lily-livered), [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Calm](/Tarnholm/ris-wiki/wiki/traits-c#calm), [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy), [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Rather Lazy](/Tarnholm/ris-wiki/wiki/traits-r#rather-lazy), [Socially Awkward](/Tarnholm/ris-wiki/wiki/traits-s#socially-awkward), [Resolute Governor](/Tarnholm/ris-wiki/wiki/traits-r#resolute-governor), [Focused](/Tarnholm/ris-wiki/wiki/traits-f#focused) · at most **2** characters may hold it.
 
 **Effects:** +1 Local Popularity, -1 Influence, -1 Command
 
 > Hunting may be this man’s favorite pastime, but the animals have decided to fight back. After a rather embarrassing incident involving a boar, a spear, and an uncooperative horse, he’s now nursing a few injuries. Though his pride is hurt more than his body, the locals are starting to wonder if their governor should stick to governing and leave the boar-hunting to the professionals.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|

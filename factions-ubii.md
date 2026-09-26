@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **1** settlement
-- capital **Arctaunum**
+- **[1 settlement](#starting-settlements)**
+- capital **[Arctaunum](/Tarnholm/ris-wiki/wiki/settlements-Arctaunum)**
 - **2,400** people
-- **2** characters
-- **19** faction units
-- **431** regional units
+- **[2 characters](#starting-characters)**
+- **[19 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Ubii begins with **1 settlement** and **2,400** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Arctaunum](/Tarnholm/ris-wiki/wiki/settlements-Arctaunum), in [Ubia Vetus](/Tarnholm/ris-wiki/wiki/regions-Ubia_Vetus)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Arctaunum](/Tarnholm/ris-wiki/wiki/settlements-Arctaunum), in [Ubia Vetus](/Tarnholm/ris-wiki/wiki/regions-Ubia_Vetus)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 
@@ -54,6 +54,12 @@ Ubii's homeland is **1** region. Only there can it install the [Homeland](/Tarnh
 ![Homeland of Ubii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-891721436fd7.webp)
 
 [Ubia Vetus](/Tarnholm/ris-wiki/wiki/regions-Ubia_Vetus)
+
+## Starting diplomacy
+
+Ubii begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

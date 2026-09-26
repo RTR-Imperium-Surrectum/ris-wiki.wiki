@@ -39,7 +39,7 @@ The settlement of the region of **[Sauromataia](/Tarnholm/ris-wiki/wiki/regions-
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sarmatian_archers.png" alt="" width="41" height="56"> | [**Steppe Archers**](/Tarnholm/ris-wiki/wiki/units-sarmatian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,425 | 522 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_axemen.png" alt="" width="41" height="56"> | [**Steppe Axemen**](/Tarnholm/ris-wiki/wiki/units-scythian_axemen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,500 | 549 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

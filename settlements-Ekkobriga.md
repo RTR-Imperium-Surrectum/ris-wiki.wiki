@@ -39,7 +39,7 @@ The settlement of the region of **[Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trok
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_swordsmen.png" alt="" width="41" height="56"> | [**Galatian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-galatian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,535 | 562 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_warbands.png" alt="" width="41" height="56"> | [**Galatian Warband**](/Tarnholm/ris-wiki/wiki/units-galatian_warbands) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,493 | 546 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

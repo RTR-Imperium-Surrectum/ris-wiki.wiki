@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Reedland Pasturing (Adaptive husbandry) → Seasonal Pasture Rotation (Adaptive husbandry) → Managed Wetland Pastures (Adaptive husbandry)**
 
@@ -43,7 +43,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | Minimum settlement | town |
 | Upgrades to | Seasonal Pasture Rotation (Adaptive husbandry) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - Only one farming building per settlement: no other may already be built or being built here
@@ -54,12 +54,12 @@ Tip: put any building in the building queue (and only that one) and look at the 
 <details>
 <summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +1 farming level — only when the region has neither [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) nor [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
-- +2 farming level — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
-- +1 trade income — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-- Additional +1 farming due to resources: livestock, fish — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
-- Trade bonus 10% due to resources: livestock, medicinal herbs&perfumes, papyrus, honey, wild animals — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-- From tier 2 onwards this line will gain trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
+- +1 farming level, only when the region has neither [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) nor [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
+- +2 farming level, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
+- +1 trade income, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
+- Additional +1 farming due to resources: livestock, fish, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
+- Trade bonus 10% due to resources: livestock, medicinal herbs&perfumes, papyrus, honey, wild animals, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
+- From tier 2 onwards this line will gain trade bonus 10% due to resource: salt, only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 
@@ -88,7 +88,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | Minimum settlement | large town |
 | Upgrades to | Managed Wetland Pastures (Adaptive husbandry) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - Only one farming building per settlement: no other may already be built or being built here
@@ -101,14 +101,14 @@ Tip: put any building in the building queue (and only that one) and look at the 
 <details>
 <summary>Show 8 effects that apply only in some circumstances</summary>
 
-- +3 farming level — only when the region has neither [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) nor [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
-- +4 farming level — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
-- +1 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-- +1 trade income — only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-- +2 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-- Additional +1 farming due to resources: livestock, fish — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
-- Trade bonus 10% due to resources: livestock, medicinal herbs&perfumes, papyrus, honey, wild animals — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-- Trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
+- +3 farming level, only when the region has neither [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) nor [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
+- +4 farming level, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
+- +1 trade income, only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
+- +1 trade income, only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
+- +2 trade income, only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
+- Additional +1 farming due to resources: livestock, fish, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
+- Trade bonus 10% due to resources: livestock, medicinal herbs&perfumes, papyrus, honey, wild animals, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
+- Trade bonus 10% due to resource: salt, only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 
@@ -136,7 +136,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | Build time | 4 turns |
 | Minimum settlement | city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - Only one farming building per settlement: no other may already be built or being built here
@@ -150,14 +150,14 @@ Tip: put any building in the building queue (and only that one) and look at the 
 <details>
 <summary>Show 8 effects that apply only in some circumstances</summary>
 
-- +5 farming level — only when the region has neither [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) nor [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
-- +6 farming level — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
-- +1 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-- +1 trade income — only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-- +2 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-- Additional +1 farming due to resources: livestock, fish — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
-- Trade bonus 10% due to resources: livestock, medicinal herbs&perfumes, papyrus, honey, wild animals — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-- Trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
+- +5 farming level, only when the region has neither [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) nor [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
+- +6 farming level, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
+- +1 trade income, only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
+- +1 trade income, only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
+- +2 trade income, only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
+- Additional +1 farming due to resources: livestock, fish, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
+- Trade bonus 10% due to resources: livestock, medicinal herbs&perfumes, papyrus, honey, wild animals, only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) or [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
+- Trade bonus 10% due to resource: salt, only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 

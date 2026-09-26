@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab)
-- **3** settlements
-- capital **Petra**
+- **[3 settlements](#starting-settlements)**
+- capital **[Petra](/Tarnholm/ris-wiki/wiki/settlements-Petra)**
 - **7,600** people
-- **4** characters
-- **21** faction units
-- **432** regional units
+- **[4 characters](#starting-characters)**
+- **[21 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -65,11 +65,11 @@ Nabataea begins with **3 settlements** and **7,600** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Petra](/Tarnholm/ris-wiki/wiki/settlements-Petra), in [Raqemo](/Tarnholm/ris-wiki/wiki/regions-Raqemo)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Qanat Well (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Incense Resin Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
+**[Petra](/Tarnholm/ris-wiki/wiki/settlements-Petra), in [Raqemo](/Tarnholm/ris-wiki/wiki/regions-Raqemo)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Qanat Well (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Incense Resin Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
 
-**[Eboda](/Tarnholm/ris-wiki/wiki/settlements-Eboda), in [Hesperos Arabia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Arabia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
+**[Eboda](/Tarnholm/ris-wiki/wiki/settlements-Eboda), in [Hesperos Arabia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Arabia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
 
-**[Ailana](/Tarnholm/ris-wiki/wiki/settlements-Ailana), in [Ailanitos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ailanitos_Kolpos)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Ailana](/Tarnholm/ris-wiki/wiki/settlements-Ailana), in [Ailanitos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ailanitos_Kolpos)**: [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 
@@ -80,6 +80,14 @@ Nabataea's homeland is **2** regions. Only there can it install the [Homeland](/
 ![Homeland of Nabataea](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-241f24e3b77a.webp)
 
 [Hesperos Arabia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Arabia) · [Raqemo](/Tarnholm/ris-wiki/wiki/regions-Raqemo)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ptolemaic.png" alt="" width="24" height="24" style="vertical-align:middle"> Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

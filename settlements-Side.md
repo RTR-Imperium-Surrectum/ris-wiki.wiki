@@ -41,7 +41,7 @@ The settlement of the region of **[Pamphylia](/Tarnholm/ris-wiki/wiki/regions-Pa
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pamphylian_hoplites.png" alt="" width="41" height="56"> | [**Pamphylian Hoplites**](/Tarnholm/ris-wiki/wiki/units-pamphylian_hoplites) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,748 | 640 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pamphylian_slingers.png" alt="" width="41" height="56"> | [**Pamphylian Slingers**](/Tarnholm/ris-wiki/wiki/units-pamphylian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,362 | 498 |
 
-**10 more units once the building is up** — greyed out, with what each needs.
+**10 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

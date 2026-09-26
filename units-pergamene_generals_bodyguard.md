@@ -34,7 +34,7 @@ Armed with the best armour available, these Pergamene nobles are trained to defe
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 14 against 13.
+> Its **secondary** attack is the stronger one: 14 against 13.
 
 | | Primary | Secondary |
 |---|---|---|

@@ -52,7 +52,7 @@ The historical overview has illustrated how significant the epibatai were in saf
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 12 against 9.
+> Its **secondary** attack is the stronger one: 12 against 9.
 
 | | Primary | Secondary |
 |---|---|---|

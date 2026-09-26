@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian)
-- **2** settlements
-- capital **Cornus**
+- **[2 settlements](#starting-settlements)**
+- capital **[Cornus](/Tarnholm/ris-wiki/wiki/settlements-Cornus)**
 - **4,000** people
-- **2** characters
-- **16** faction units
-- **432** regional units
+- **[2 characters](#starting-characters)**
+- **[16 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Sardinians begins with **2 settlements** and **4,000** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Cornus](/Tarnholm/ris-wiki/wiki/settlements-Cornus), in [Balaria](/Tarnholm/ris-wiki/wiki/regions-Balaria)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Cornus](/Tarnholm/ris-wiki/wiki/settlements-Cornus), in [Balaria](/Tarnholm/ris-wiki/wiki/regions-Balaria)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Uselis](/Tarnholm/ris-wiki/wiki/settlements-Uselis), in [Iliensia](/Tarnholm/ris-wiki/wiki/regions-Iliensia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Uselis](/Tarnholm/ris-wiki/wiki/settlements-Uselis), in [Iliensia](/Tarnholm/ris-wiki/wiki/regions-Iliensia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 
@@ -57,6 +57,12 @@ Sardinians's homeland is **2** regions. Only there can it install the [Homeland]
 ![Homeland of Sardinians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-f0fbbc8bbfc9.webp)
 
 [Balaria](/Tarnholm/ris-wiki/wiki/regions-Balaria) · [Iliensia](/Tarnholm/ris-wiki/wiki/regions-Iliensia)
+
+## Starting diplomacy
+
+Sardinians begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

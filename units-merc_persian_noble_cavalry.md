@@ -83,7 +83,7 @@ offered by **1 pool** covering **31 regions**, at **7,098 dn** to hire and **3 e
 
 ![Where Mercenary Persian Noble Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-0dbabbadb6ed.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 31 regions where this unit appears in a mercenary pool</summary>

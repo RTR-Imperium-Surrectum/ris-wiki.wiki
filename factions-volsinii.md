@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic)
-- **1** settlement
-- capital **Volsinii**
+- **[1 settlement](#starting-settlements)**
+- capital **[Volsinii](/Tarnholm/ris-wiki/wiki/settlements-Volsinii)**
 - **5,200** people
-- **2** characters
-- **13** faction units
-- **432** regional units
+- **[2 characters](#starting-characters)**
+- **[13 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -55,7 +55,7 @@ Volsinii begins with **1 settlement** and **5,200** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Volsinii](/Tarnholm/ris-wiki/wiki/settlements-Volsinii), in [Velzna](/Tarnholm/ris-wiki/wiki/regions-Velzna)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
+**[Volsinii](/Tarnholm/ris-wiki/wiki/settlements-Volsinii), in [Velzna](/Tarnholm/ris-wiki/wiki/regions-Velzna)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 
@@ -66,6 +66,14 @@ Volsinii's homeland is **1** region. Only there can it install the [Homeland](/T
 ![Homeland of Volsinii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-6c4507530f54.webp)
 
 [Velzna](/Tarnholm/ris-wiki/wiki/regions-Velzna)
+
+## Starting diplomacy
+
+**Allied with** (4): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_rebels_1.png" alt="" width="24" height="24" style="vertical-align:middle"> Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_rebels_2.png" alt="" width="24" height="24" style="vertical-align:middle"> Roman Rebels (second civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/romans_julii.png" alt="" width="24" height="24" style="vertical-align:middle"> Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_senate.png" alt="" width="24" height="24" style="vertical-align:middle"> The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

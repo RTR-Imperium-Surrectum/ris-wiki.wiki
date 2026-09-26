@@ -80,7 +80,7 @@ offered by **2 pools** covering **32 regions**, at **3,406–3,815 dn** to hire 
 
 ![Where Mercenary Persian Sparabara can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-7e2f115d8667.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 

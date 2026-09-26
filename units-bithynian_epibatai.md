@@ -46,7 +46,7 @@ The reader may still have one question, though: why slings? According to the int
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 10 against 6.
+> Its **secondary** attack is the stronger one: 10 against 6.
 
 | | Primary | Secondary |
 |---|---|---|

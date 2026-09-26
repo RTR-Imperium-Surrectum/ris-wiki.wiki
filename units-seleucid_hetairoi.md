@@ -40,7 +40,7 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 14 against 13.
+> Its **secondary** attack is the stronger one: 14 against 13.
 
 | | Primary | Secondary |
 |---|---|---|

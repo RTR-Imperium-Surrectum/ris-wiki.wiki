@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-4 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Small Granary (Food trade) → Grain Export Silos (Food trade) → Huge Granary (Food trade) → Grain Export Port (Food trade)**
 
@@ -36,7 +36,7 @@ In the shadow of towering walls, the granary stands as a quiet yet critical guar
 | Minimum settlement | town |
 | Upgrades to | Grain Export Silos (Food trade) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -47,7 +47,7 @@ In the shadow of towering walls, the granary stands as a quiet yet critical guar
 
 - +1 public order (happiness)
 
-> **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately: this is not reversible by demolition in every case.
 
 ## Grain Export Silos (Food trade)
 
@@ -76,7 +76,7 @@ The res publica can afford subsidies, expenditure on public facilities, indeed, 
 | Minimum settlement | large town |
 | Upgrades to | Huge Granary (Food trade) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -91,7 +91,7 @@ The res publica can afford subsidies, expenditure on public facilities, indeed, 
 - Current grain points: the card shows your empire's current figure
 - Of which spent on imports: the card shows your empire's current figure
 
-> **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately: this is not reversible by demolition in every case.
 
 ## Huge Granary (Food trade)
 
@@ -116,7 +116,7 @@ That such a mundane thing as grain might cause such passion and create such powe
 | Minimum settlement | city |
 | Upgrades to | Grain Export Port (Food trade) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -132,7 +132,7 @@ That such a mundane thing as grain might cause such passion and create such powe
 - Current grain points: the card shows your empire's current figure
 - Of which spent on imports: the card shows your empire's current figure
 
-> **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately: this is not reversible by demolition in every case.
 
 ## Grain Export Port (Food trade)
 
@@ -150,7 +150,7 @@ In this well-cultivated region, the granaries are filled to the top with grain d
 | Build time | 8 turns |
 | Minimum settlement | large city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -166,6 +166,6 @@ In this well-cultivated region, the granaries are filled to the top with grain d
 - Current grain points: the card shows your empire's current figure
 - Of which spent on imports: the card shows your empire's current figure
 
-> **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately: this is not reversible by demolition in every case.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

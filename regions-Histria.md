@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Nesactium](/Tarnholm/ris-wiki/wiki/settlements-Nesactium)**, held at the campaign start by [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**. That page has the town —
+**Its settlement is [Nesactium](/Tarnholm/ris-wiki/wiki/settlements-Nesactium)**, held at the campaign start by [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) 100% · **Trade goods:** Fish ×3, Olives ×3, Pottery

@@ -7,7 +7,7 @@ Part of the Scythian group. Held in **88** of 1,305 regions · its people live i
 
 ## Where it is on the map
 
-**88** of the 1,305 regions hold this belief — **6.7%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**88** of the 1,305 regions hold this belief, **6.7%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Scythian group. Held in **88** of 1,305 regions · its people live i
 | Minority | 28 | 32% |
 
 <details>
-<summary>Majority — 60 regions</summary>
+<summary>Majority: 60 regions</summary>
 
 [Achasa](/Tarnholm/ris-wiki/wiki/regions-Achasa) · [Agathyrsia](/Tarnholm/ris-wiki/wiki/regions-Agathyrsia) · [Agni](/Tarnholm/ris-wiki/wiki/regions-Agni) · [Akibia-Sauaria](/Tarnholm/ris-wiki/wiki/regions-Akibia-Sauaria) · [Amyrgia](/Tarnholm/ris-wiki/wiki/regions-Amyrgia) · [Anatolike Amyrgia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Amyrgia) · [Anatolike Skythia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Skythia) · [Androphagia](/Tarnholm/ris-wiki/wiki/regions-Androphagia) · [Ano Aorsia](/Tarnholm/ris-wiki/wiki/regions-Ano_Aorsia) · [Aorsia](/Tarnholm/ris-wiki/wiki/regions-Aorsia) · [Argippaia](/Tarnholm/ris-wiki/wiki/regions-Argippaia) · [Arpia](/Tarnholm/ris-wiki/wiki/regions-Arpia) · [Asaia](/Tarnholm/ris-wiki/wiki/regions-Asaia) · [Aspourgiania](/Tarnholm/ris-wiki/wiki/regions-Aspourgiania) · [Attasia](/Tarnholm/ris-wiki/wiki/regions-Attasia) · [Auxakitis](/Tarnholm/ris-wiki/wiki/regions-Auxakitis) · [Bariy](/Tarnholm/ris-wiki/wiki/regions-Bariy) · [Basilike Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Sauromataia) · [Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Skythia) · [Borysthenes](/Tarnholm/ris-wiki/wiki/regions-Borysthenes) · [Boudinia-Gelonia](/Tarnholm/ris-wiki/wiki/regions-Boudinia-Gelonia) · [Chaurania](/Tarnholm/ris-wiki/wiki/regions-Chaurania) · [Gerrhoia](/Tarnholm/ris-wiki/wiki/regions-Gerrhoia) · [Gusan](/Tarnholm/ris-wiki/wiki/regions-Gusan) · [Hesperos Georgike Skythia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Georgike_Skythia) · [Hylaia](/Tarnholm/ris-wiki/wiki/regions-Hylaia) · [Iaxamataia](/Tarnholm/ris-wiki/wiki/regions-Iaxamataia) · [Iazygia](/Tarnholm/ris-wiki/wiki/regions-Iazygia) · [Isondaia-Olondaia](/Tarnholm/ris-wiki/wiki/regions-Isondaia-Olondaia) · [Issedonia](/Tarnholm/ris-wiki/wiki/regions-Issedonia) · [Kallippidia-Alazonia](/Tarnholm/ris-wiki/wiki/regions-Kallippidia-Alazonia) · [Kamuk](/Tarnholm/ris-wiki/wiki/regions-Kamuk) · [Kasiane](/Tarnholm/ris-wiki/wiki/regions-Kasiane) · [Maiotis](/Tarnholm/ris-wiki/wiki/regions-Maiotis) · [Massagetaia](/Tarnholm/ris-wiki/wiki/regions-Massagetaia) · [Megale Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Megale_Chersonesos) · [Mpraysnrarqak](/Tarnholm/ris-wiki/wiki/regions-Mpraysnrarqak) · [Naskia](/Tarnholm/ris-wiki/wiki/regions-Naskia) · [Neuria](/Tarnholm/ris-wiki/wiki/regions-Neuria) · [Nomadike Skythia](/Tarnholm/ris-wiki/wiki/regions-Nomadike_Skythia) · [Notia Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Notia_Basilike_Skythia) · [Nroysoqak](/Tarnholm/ris-wiki/wiki/regions-Nroysoqak) · [Ottorochora](/Tarnholm/ris-wiki/wiki/regions-Ottorochora) · [Oudia-Orgasia](/Tarnholm/ris-wiki/wiki/regions-Oudia-Orgasia) · [Pandaia](/Tarnholm/ris-wiki/wiki/regions-Pandaia) · [Perierbidia](/Tarnholm/ris-wiki/wiki/regions-Perierbidia) · [Qudsdo](/Tarnholm/ris-wiki/wiki/regions-Qudsdo) · [Qudsrilqak](/Tarnholm/ris-wiki/wiki/regions-Qudsrilqak) · [Rhoxolania](/Tarnholm/ris-wiki/wiki/regions-Rhoxolania) · [Sakaia](/Tarnholm/ris-wiki/wiki/regions-Sakaia) · [Sakaraulia](/Tarnholm/ris-wiki/wiki/regions-Sakaraulia) · [Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Sauromataia) · [Sirakene](/Tarnholm/ris-wiki/wiki/regions-Sirakene) · [Snergaks](/Tarnholm/ris-wiki/wiki/regions-Snergaks) · [Tanaitis](/Tarnholm/ris-wiki/wiki/regions-Tanaitis) · [Taurike](/Tarnholm/ris-wiki/wiki/regions-Taurike) · [Thyssagetaia-Iyrkaia](/Tarnholm/ris-wiki/wiki/regions-Thyssagetaia-Iyrkaia) · [Toornaia](/Tarnholm/ris-wiki/wiki/regions-Toornaia) · [Tsatsene](/Tarnholm/ris-wiki/wiki/regions-Tsatsene) · [Tsendzot](/Tarnholm/ris-wiki/wiki/regions-Tsendzot)
 
 </details>
 
 <details>
-<summary>Minority — 28 regions</summary>
+<summary>Minority: 28 regions</summary>
 
 [Aigyssia](/Tarnholm/ris-wiki/wiki/regions-Aigyssia) · [Anartophractia](/Tarnholm/ris-wiki/wiki/regions-Anartophractia) · [Boreia Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Boreia_Chorasmene) · [Britolagia](/Tarnholm/ris-wiki/wiki/regions-Britolagia) · [Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Chorasmene) · [Egritike](/Tarnholm/ris-wiki/wiki/regions-Egritike) · [Getaia](/Tarnholm/ris-wiki/wiki/regions-Getaia) · [Halmyris](/Tarnholm/ris-wiki/wiki/regions-Halmyris) · [Hellenike Tyragetia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Tyragetia) · [Hesperos Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chersonesos) · [Hesperos Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chorasmene) · [Iaxartes](/Tarnholm/ris-wiki/wiki/regions-Iaxartes) · [Karkinitis](/Tarnholm/ris-wiki/wiki/regions-Karkinitis) · [Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Korokondamitis](/Tarnholm/ris-wiki/wiki/regions-Korokondamitis) · [Kriou Metopon](/Tarnholm/ris-wiki/wiki/regions-Kriou_Metopon) · [Krobyzia](/Tarnholm/ris-wiki/wiki/regions-Krobyzia) · [Melanchlainia](/Tarnholm/ris-wiki/wiki/regions-Melanchlainia) · [Mikra Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Mikra_Chersonesos) · [Napocaea](/Tarnholm/ris-wiki/wiki/regions-Napocaea) · [Olbiana](/Tarnholm/ris-wiki/wiki/regions-Olbiana) · [Phanagoreion](/Tarnholm/ris-wiki/wiki/regions-Phanagoreion) · [Sindike](/Tarnholm/ris-wiki/wiki/regions-Sindike) · [Stenopos](/Tarnholm/ris-wiki/wiki/regions-Stenopos) · [Trogodytaia](/Tarnholm/ris-wiki/wiki/regions-Trogodytaia) · [Tyragetia](/Tarnholm/ris-wiki/wiki/regions-Tyragetia) · [Tyrasia](/Tarnholm/ris-wiki/wiki/regions-Tyrasia) · [Xandia-Paria](/Tarnholm/ris-wiki/wiki/regions-Xandia-Paria)
 
@@ -135,7 +135,7 @@ Part of the Scythian group. Held in **88** of 1,305 regions · its people live i
 
 </details>
 
-In **7** regions its people live but do not hold the belief — [Hesperos Getaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Getaia), [Kallatia](/Tarnholm/ris-wiki/wiki/regions-Kallatia), [Tomea](/Tarnholm/ris-wiki/wiki/regions-Tomea), [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Borouskia-Pagyritaia](/Tarnholm/ris-wiki/wiki/regions-Borouskia-Pagyritaia), [Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberia).
+In **7** regions its people live but do not hold the belief: [Hesperos Getaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Getaia), [Kallatia](/Tarnholm/ris-wiki/wiki/regions-Kallatia), [Tomea](/Tarnholm/ris-wiki/wiki/regions-Tomea), [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Borouskia-Pagyritaia](/Tarnholm/ris-wiki/wiki/regions-Borouskia-Pagyritaia), [Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberia).
 
 ## Who follows it
 
@@ -169,7 +169,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

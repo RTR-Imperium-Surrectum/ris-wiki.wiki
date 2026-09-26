@@ -7,7 +7,7 @@ Part of the Anatolian group. Held in **17** of 1,305 regions · its people live 
 
 ## Where it is on the map
 
-**17** of the 1,305 regions hold this belief — **1.3%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**17** of the 1,305 regions hold this belief, **1.3%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Anatolian group. Held in **17** of 1,305 regions · its people live 
 | Minority | 5 | 29% |
 
 <details>
-<summary>Majority — 12 regions</summary>
+<summary>Majority: 12 regions</summary>
 
 [Aizanitis](/Tarnholm/ris-wiki/wiki/regions-Aizanitis) · [Anatolike Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tolistobogia) · [Charonia](/Tarnholm/ris-wiki/wiki/regions-Charonia) · [Dorylaia](/Tarnholm/ris-wiki/wiki/regions-Dorylaia) · [Korbeous](/Tarnholm/ris-wiki/wiki/regions-Korbeous) · [Megale Phrygia](/Tarnholm/ris-wiki/wiki/regions-Megale_Phrygia) · [Paroreia Phrygia](/Tarnholm/ris-wiki/wiki/regions-Paroreia_Phrygia) · [Paroreia Pisidia](/Tarnholm/ris-wiki/wiki/regions-Paroreia_Pisidia) · [Pessinountis](/Tarnholm/ris-wiki/wiki/regions-Pessinountis) · [Synnadia](/Tarnholm/ris-wiki/wiki/regions-Synnadia) · [Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Tolistobogia) · [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia)
 
 </details>
 
 <details>
-<summary>Minority — 5 regions</summary>
+<summary>Minority: 5 regions</summary>
 
 [Mysia](/Tarnholm/ris-wiki/wiki/regions-Mysia) · [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) · [Orgasia](/Tarnholm/ris-wiki/wiki/regions-Orgasia) · [Salone](/Tarnholm/ris-wiki/wiki/regions-Salone) · [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia)
 
@@ -60,7 +60,7 @@ Part of the Anatolian group. Held in **17** of 1,305 regions · its people live 
 
 </details>
 
-In **3** regions its people live but do not hold the belief — [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Mlaundos](/Tarnholm/ris-wiki/wiki/regions-Mlaundos).
+In **3** regions its people live but do not hold the belief: [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Mlaundos](/Tarnholm/ris-wiki/wiki/regions-Mlaundos).
 
 ## Who follows it
 

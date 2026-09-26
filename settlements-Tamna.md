@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Kattabaneia](/Tarnholm/ris-wiki/wiki/regions-Kattabaneia)**, held at the campaign start by [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)) — **their capital**.
+The settlement of the region of **[Kattabaneia](/Tarnholm/ris-wiki/wiki/regions-Kattabaneia)**, held at the campaign start by [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,300 · **Buildings:** 11
 
@@ -59,7 +59,7 @@ The settlement of the region of **[Kattabaneia](/Tarnholm/ris-wiki/wiki/regions-
 
 </details>
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

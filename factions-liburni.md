@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/liburnian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian)
-- **4** settlements
-- capital **Idassa**
+- **[4 settlements](#starting-settlements)**
+- capital **[Idassa](/Tarnholm/ris-wiki/wiki/settlements-Idassa)**
 - **8,700** people
-- **5** characters
-- **16** faction units
-- **431** regional units
+- **[5 characters](#starting-characters)**
+- **[16 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -46,13 +46,13 @@ Liburni begins with **4 settlements** and **8,700** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Idassa](/Tarnholm/ris-wiki/wiki/settlements-Idassa), in [Liburnia](/Tarnholm/ris-wiki/wiki/regions-Liburnia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Idassa](/Tarnholm/ris-wiki/wiki/settlements-Idassa), in [Liburnia](/Tarnholm/ris-wiki/wiki/regions-Liburnia)**: [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Athyinites](/Tarnholm/ris-wiki/wiki/settlements-Athyinites), in [Seniensia](/Tarnholm/ris-wiki/wiki/regions-Seniensia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Athyinites](/Tarnholm/ris-wiki/wiki/settlements-Athyinites), in [Seniensia](/Tarnholm/ris-wiki/wiki/regions-Seniensia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
-**[Tarsatica](/Tarnholm/ris-wiki/wiki/settlements-Tarsatica), in [Liburnia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Liburnia_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Tarsatica](/Tarnholm/ris-wiki/wiki/settlements-Tarsatica), in [Liburnia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Liburnia_Septentrionalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
-**[Scardona](/Tarnholm/ris-wiki/wiki/settlements-Scardona), in [Liburnia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Liburnia_Orientalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hemp Farm (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation)
+**[Scardona](/Tarnholm/ris-wiki/wiki/settlements-Scardona), in [Liburnia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Liburnia_Orientalis)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hemp Farm (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation)
 
 </details>
 
@@ -63,6 +63,12 @@ Liburni's homeland is **5** regions. Only there can it install the [Homeland](/T
 ![Homeland of Liburni](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-93409f59ae9d.webp)
 
 [Liburnia](/Tarnholm/ris-wiki/wiki/regions-Liburnia) · [Liburnia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Liburnia_Orientalis) · [Liburnia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Liburnia_Septentrionalis) · [Seniensia](/Tarnholm/ris-wiki/wiki/regions-Seniensia) · [Sinus Liburnicus](/Tarnholm/ris-wiki/wiki/regions-Sinus_Liburnicus)
+
+## Starting diplomacy
+
+Liburni begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

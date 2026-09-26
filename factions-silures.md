@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **2** settlements
-- capital **Ratostabius**
+- **[2 settlements](#starting-settlements)**
+- capital **[Ratostabius](/Tarnholm/ris-wiki/wiki/settlements-Ratostabius)**
 - **4,100** people
-- **2** characters
-- **13** faction units
-- **437** regional units
+- **[2 characters](#starting-characters)**
+- **[13 faction units](#faction-units)**
+- **[437 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Silures begins with **2 settlements** and **4,100** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Ratostabius](/Tarnholm/ris-wiki/wiki/settlements-Ratostabius), in [Siluria](/Tarnholm/ris-wiki/wiki/regions-Siluria)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Blacksmith (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
+**[Ratostabius](/Tarnholm/ris-wiki/wiki/settlements-Ratostabius), in [Siluria](/Tarnholm/ris-wiki/wiki/regions-Siluria)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Blacksmith (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
-**[Oppidum Silurum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Silurum), in [Siluria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Siluria_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
+**[Oppidum Silurum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Silurum), in [Siluria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Siluria_Orientalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
 </details>
 
@@ -57,6 +57,12 @@ Silures's homeland is **2** regions. Only there can it install the [Homeland](/T
 ![Homeland of Silures](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-dc1ee841d340.webp)
 
 [Siluria](/Tarnholm/ris-wiki/wiki/regions-Siluria) · [Siluria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Siluria_Orientalis)
+
+## Starting diplomacy
+
+Silures begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

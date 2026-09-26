@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Mauretania](/Tarnholm/ris-wiki/wiki/regions-Mauretania)**, held at the campaign start by [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)) — **their capital**.
+The settlement of the region of **[Mauretania](/Tarnholm/ris-wiki/wiki/regions-Mauretania)**, held at the campaign start by [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 5,800 · **Buildings:** 12
 
@@ -45,7 +45,7 @@ The settlement of the region of **[Mauretania](/Tarnholm/ris-wiki/wiki/regions-M
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_royal_cavalry.png" alt="" width="41" height="56"> | [**Numidian Royal Cavalry**](/Tarnholm/ris-wiki/wiki/units-numidian_royal_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,871 | 1,156 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_slingers.png" alt="" width="41" height="56"> | [**Numidian Slingers**](/Tarnholm/ris-wiki/wiki/units-numidian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,276 | 467 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

@@ -19,12 +19,12 @@
 - difficulty **Medium**
 - **[Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian)
-- **5** settlements
-- capital **Mazaka**
+- **[5 settlements](#starting-settlements)**
+- capital **[Mazaka](/Tarnholm/ris-wiki/wiki/settlements-Mazaka)**
 - **14,000** people
-- **6** characters
-- **20** faction units
-- **432** regional units
+- **[6 characters](#starting-characters)**
+- **[20 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -65,15 +65,15 @@ Cappadocia begins with **5 settlements** and **14,000** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Mazaka](/Tarnholm/ris-wiki/wiki/settlements-Mazaka), in [Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Tannery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Mazaka](/Tarnholm/ris-wiki/wiki/settlements-Mazaka), in [Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia)**: [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Tannery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Tyana](/Tarnholm/ris-wiki/wiki/settlements-Tyana), in [Tyanitis](/Tarnholm/ris-wiki/wiki/regions-Tyanitis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Marble Pit (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Tyana](/Tarnholm/ris-wiki/wiki/settlements-Tyana), in [Tyanitis](/Tarnholm/ris-wiki/wiki/regions-Tyanitis)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Marble Pit (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Garsaoura](/Tarnholm/ris-wiki/wiki/settlements-Garsaoura), in [Garsaouritis](/Tarnholm/ris-wiki/wiki/regions-Garsaouritis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
+**[Garsaoura](/Tarnholm/ris-wiki/wiki/settlements-Garsaoura), in [Garsaouritis](/Tarnholm/ris-wiki/wiki/regions-Garsaouritis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
-**[Ouenasa](/Tarnholm/ris-wiki/wiki/settlements-Ouenasa), in [Morimene-Chammanene](/Tarnholm/ris-wiki/wiki/regions-Morimene-Chammanene)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
+**[Ouenasa](/Tarnholm/ris-wiki/wiki/settlements-Ouenasa), in [Morimene-Chammanene](/Tarnholm/ris-wiki/wiki/regions-Morimene-Chammanene)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
-**[Anisa](/Tarnholm/ris-wiki/wiki/settlements-Anisa), in [Saraouene-Laouiniasene](/Tarnholm/ris-wiki/wiki/regions-Saraouene-Laouiniasene)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Anisa](/Tarnholm/ris-wiki/wiki/settlements-Anisa), in [Saraouene-Laouiniasene](/Tarnholm/ris-wiki/wiki/regions-Saraouene-Laouiniasene)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 
@@ -85,6 +85,14 @@ Cappadocia's homeland is **6** regions. Only there can it install the [Homeland]
 
 [Garsaouritis](/Tarnholm/ris-wiki/wiki/regions-Garsaouritis) · [Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia) · [Kappadokike Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kappadokike_Kilikia) · [Melitene](/Tarnholm/ris-wiki/wiki/regions-Melitene) · [Saraouene-Laouiniasene](/Tarnholm/ris-wiki/wiki/regions-Saraouene-Laouiniasene) · [Tyanitis](/Tarnholm/ris-wiki/wiki/regions-Tyanitis)
 
+## Starting diplomacy
+
+**Allied with** (4): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/armenia.png" alt="" width="24" height="24" style="vertical-align:middle"> Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/armenia_minor.png" alt="" width="24" height="24" style="vertical-align:middle"> Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/seleucid.png" alt="" width="24" height="24" style="vertical-align:middle"> Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sophene.png" alt="" width="24" height="24" style="vertical-align:middle"> Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
+
 ## Starting characters
 
 | Name | Role | Age |
@@ -93,7 +101,7 @@ Cappadocia's homeland is **6** regions. Only there can it install the [Homeland]
 | Ariobarzanes | General | 29 |
 | Holophernes | General | 35 |
 | Ardashir | General | 25 |
-| sub faction athens | Isokrates | 30 |
+| Isokrates | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/athens.png" alt="" width="24" height="24" style="vertical-align:middle"> Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | 30 |
 | Apollonios | General | 47 |
 
 ## Reforms

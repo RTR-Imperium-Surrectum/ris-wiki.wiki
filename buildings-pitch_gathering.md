@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Tar Gatherer (Industry) → Pitch Rendering Kilns (Industry) → Pitch Exports (Industry)**
 
@@ -35,7 +35,7 @@ At this remote site workers gather the mysterious and usefull substances that ca
 | Minimum settlement | town |
 | Upgrades to | Pitch Rendering Kilns (Industry) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch)
 - Only one heavy industry building per settlement: no other may already be built or being built here
@@ -62,7 +62,7 @@ The pitch that is gathered here was previously directly brought to town, but now
 | Minimum settlement | large town |
 | Upgrades to | Pitch Exports (Industry) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch)
@@ -78,8 +78,8 @@ The pitch that is gathered here was previously directly brought to town, but now
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- construction cost bonus defensive +10 — only when the region is in the [Babylonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) area of recruitment
-- Additional cost reduction for walls in Mesopotamia as pitch is used as a mortar for their fortifications — only when the region is in the [Babylonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) area of recruitment
+- construction cost bonus defensive +10, only when the region is in the [Babylonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) area of recruitment
+- Additional cost reduction for walls in Mesopotamia as pitch is used as a mortar for their fortifications, only when the region is in the [Babylonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) area of recruitment
 
 </details>
 
@@ -99,7 +99,7 @@ All over the coasts great shipyards turn out and maintain numerous warships and 
 | Build time | 6 turns |
 | Minimum settlement | city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch)
@@ -117,8 +117,8 @@ All over the coasts great shipyards turn out and maintain numerous warships and 
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- construction cost bonus defensive +15 — only when the region is in the [Babylonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) area of recruitment
-- Additional cost reduction for walls in Mesopotamia as pitch is used as a mortar for their fortifications — only when the region is in the [Babylonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) area of recruitment
+- construction cost bonus defensive +15, only when the region is in the [Babylonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) area of recruitment
+- Additional cost reduction for walls in Mesopotamia as pitch is used as a mortar for their fortifications, only when the region is in the [Babylonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) area of recruitment
 
 </details>
 

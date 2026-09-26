@@ -44,7 +44,7 @@ The settlement of the region of **[Nashaq](/Tarnholm/ris-wiki/wiki/regions-Nasha
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_warriors.png" alt="" width="41" height="56"> | [**Arab Warriors**](/Tarnholm/ris-wiki/wiki/units-arab_warriors) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,515 | 554 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabaean_light_cavalry.png" alt="" width="41" height="56"> | [**Sabaean Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-sabaean_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,248 | 502 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

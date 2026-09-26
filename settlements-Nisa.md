@@ -36,7 +36,7 @@ The settlement of the region of **[Nisaia](/Tarnholm/ris-wiki/wiki/regions-Nisai
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sarmatian_archers.png" alt="" width="41" height="56"> | [**Steppe Archers**](/Tarnholm/ris-wiki/wiki/units-sarmatian_archers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,425 | 522 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scythian_axemen.png" alt="" width="41" height="56"> | [**Steppe Axemen**](/Tarnholm/ris-wiki/wiki/units-scythian_axemen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,500 | 549 |
 
-**10 more units once the building is up** — greyed out, with what each needs.
+**10 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Tanagra](/Tarnholm/ris-wiki/wiki/settlements-Tanagra)**, held at the campaign start by [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
+**Its settlement is [Tanagra](/Tarnholm/ris-wiki/wiki/settlements-Tanagra)**, held at the campaign start by [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) 100% · **Trade goods:** Pottery ×2, Grapes ×2

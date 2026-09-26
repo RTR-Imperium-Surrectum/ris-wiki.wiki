@@ -7,7 +7,7 @@ Part of the Italic group. Held in **59** of 1,305 regions · its people live in 
 
 ## Where it is on the map
 
-**59** of the 1,305 regions hold this belief — **4.5%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**59** of the 1,305 regions hold this belief, **4.5%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Italic group. Held in **59** of 1,305 regions · its people live in 
 | Minority | 22 | 37% |
 
 <details>
-<summary>Majority — 37 regions</summary>
+<summary>Majority: 37 regions</summary>
 
 [Ager Gallicus](/Tarnholm/ris-wiki/wiki/regions-Ager_Gallicus) · [Bruttium](/Tarnholm/ris-wiki/wiki/regions-Bruttium) · [Calabria](/Tarnholm/ris-wiki/wiki/regions-Calabria) · [Camertia-Nahartia](/Tarnholm/ris-wiki/wiki/regions-Camertia-Nahartia) · [Campania](/Tarnholm/ris-wiki/wiki/regions-Campania) · [Chonia](/Tarnholm/ris-wiki/wiki/regions-Chonia) · [Daunia](/Tarnholm/ris-wiki/wiki/regions-Daunia) · [Dytike Sikania](/Tarnholm/ris-wiki/wiki/regions-Dytike_Sikania) · [Elymia](/Tarnholm/ris-wiki/wiki/regions-Elymia) · [Etruria](/Tarnholm/ris-wiki/wiki/regions-Etruria) · [Etruria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Etruria_Meridionalis) · [Etruria Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Etruria_Occidentalis) · [Etruria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Etruria_Orientalis) · [Etruria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Etruria_Septentrionalis) · [Faliscia](/Tarnholm/ris-wiki/wiki/regions-Faliscia) · [Frentania](/Tarnholm/ris-wiki/wiki/regions-Frentania) · [Hirpinia](/Tarnholm/ris-wiki/wiki/regions-Hirpinia) · [Kanysion](/Tarnholm/ris-wiki/wiki/regions-Kanysion) · [Kyrnos](/Tarnholm/ris-wiki/wiki/regions-Kyrnos) · [Latium](/Tarnholm/ris-wiki/wiki/regions-Latium) · [Latium Novum](/Tarnholm/ris-wiki/wiki/regions-Latium_Novum) · [Lucania](/Tarnholm/ris-wiki/wiki/regions-Lucania) · [Lucania Vetus](/Tarnholm/ris-wiki/wiki/regions-Lucania_Vetus) · [Marrucinia-Vestinia](/Tarnholm/ris-wiki/wiki/regions-Marrucinia-Vestinia) · [Paelignia-Marsica](/Tarnholm/ris-wiki/wiki/regions-Paelignia-Marsica) · [Pentria-Carricinia](/Tarnholm/ris-wiki/wiki/regions-Pentria-Carricinia) · [Peucetia](/Tarnholm/ris-wiki/wiki/regions-Peucetia) · [Picenum](/Tarnholm/ris-wiki/wiki/regions-Picenum) · [Roma](/Tarnholm/ris-wiki/wiki/regions-Roma) · [Sabinia-Aequia](/Tarnholm/ris-wiki/wiki/regions-Sabinia-Aequia) · [Salentinia](/Tarnholm/ris-wiki/wiki/regions-Salentinia) · [Samnium](/Tarnholm/ris-wiki/wiki/regions-Samnium) · [Sassinia](/Tarnholm/ris-wiki/wiki/regions-Sassinia) · [Sikania](/Tarnholm/ris-wiki/wiki/regions-Sikania) · [Sikelia](/Tarnholm/ris-wiki/wiki/regions-Sikelia) · [Umbria](/Tarnholm/ris-wiki/wiki/regions-Umbria) · [Velzna](/Tarnholm/ris-wiki/wiki/regions-Velzna)
 
 </details>
 
 <details>
-<summary>Minority — 22 regions</summary>
+<summary>Minority: 22 regions</summary>
 
 [Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas) · [Anatolike Sikelia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Sikelia) · [Ankon Petra](/Tarnholm/ris-wiki/wiki/regions-Ankon_Petra) · [Arik](/Tarnholm/ris-wiki/wiki/regions-Arik) · [Epikrateia](/Tarnholm/ris-wiki/wiki/regions-Epikrateia) · [Hipparia](/Tarnholm/ris-wiki/wiki/regions-Hipparia) · [Katania](/Tarnholm/ris-wiki/wiki/regions-Katania) · [Kroton](/Tarnholm/ris-wiki/wiki/regions-Kroton) · [Lingonia Cisalpina](/Tarnholm/ris-wiki/wiki/regions-Lingonia_Cisalpina) · [Lokroi Epizephyrioi](/Tarnholm/ris-wiki/wiki/regions-Lokroi_Epizephyrioi) · [Mamertina](/Tarnholm/ris-wiki/wiki/regions-Mamertina) · [Metapontion](/Tarnholm/ris-wiki/wiki/regions-Metapontion) · [Notia Sikania](/Tarnholm/ris-wiki/wiki/regions-Notia_Sikania) · [Parthenope](/Tarnholm/ris-wiki/wiki/regions-Parthenope) · [Poseidonia](/Tarnholm/ris-wiki/wiki/regions-Poseidonia) · [Rhegion](/Tarnholm/ris-wiki/wiki/regions-Rhegion) · [Taras](/Tarnholm/ris-wiki/wiki/regions-Taras) · [Thourioi](/Tarnholm/ris-wiki/wiki/regions-Thourioi) · [Trinakria](/Tarnholm/ris-wiki/wiki/regions-Trinakria) · [Tyndaritis](/Tarnholm/ris-wiki/wiki/regions-Tyndaritis) · [Xouthia](/Tarnholm/ris-wiki/wiki/regions-Xouthia) · [Ziz](/Tarnholm/ris-wiki/wiki/regions-Ziz)
 
@@ -101,7 +101,7 @@ Part of the Italic group. Held in **59** of 1,305 regions · its people live in 
 
 </details>
 
-In **2** regions its people live but do not hold the belief — [Roman Rebels 1 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_1_Region), [Roman Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_2_Region).
+In **2** regions its people live but do not hold the belief: [Roman Rebels 1 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_1_Region), [Roman Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_2_Region).
 
 ## Who follows it
 
@@ -143,7 +143,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

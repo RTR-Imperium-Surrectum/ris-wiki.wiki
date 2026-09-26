@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/paeonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian)
-- **2** settlements
-- capital **Bylazora**
+- **[2 settlements](#starting-settlements)**
+- capital **[Bylazora](/Tarnholm/ris-wiki/wiki/settlements-Bylazora)**
 - **5,300** people
-- **2** characters
-- **16** faction units
-- **432** regional units
+- **[2 characters](#starting-characters)**
+- **[16 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Paeonia begins with **2 settlements** and **5,300** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Bylazora](/Tarnholm/ris-wiki/wiki/settlements-Bylazora), in [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Bylazora](/Tarnholm/ris-wiki/wiki/settlements-Bylazora), in [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Stoboi](/Tarnholm/ris-wiki/wiki/settlements-Stoboi), in [Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Stoboi](/Tarnholm/ris-wiki/wiki/settlements-Stoboi), in [Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -57,6 +57,14 @@ Paeonia's homeland is **5** regions. Only there can it install the [Homeland](/T
 ![Homeland of Paeonia](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-108d4f3b990d.webp)
 
 [Agriania](/Tarnholm/ris-wiki/wiki/regions-Agriania) · [Axios](/Tarnholm/ris-wiki/wiki/regions-Axios) · [Deuriopos-Pelagonia](/Tarnholm/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia) · [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/antigonid.png" alt="" width="24" height="24" style="vertical-align:middle"> Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid)
+
+**At war with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/scordisci.png" alt="" width="24" height="24" style="vertical-align:middle"> Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci)
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

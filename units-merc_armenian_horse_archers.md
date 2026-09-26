@@ -83,7 +83,7 @@ offered by **2 pools** covering **15 regions**, at **4,316 dn** to hire and **1 
 
 ![Where Mercenary Armenian Horse Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-2a3fcd4eaa50.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 15 regions where this unit appears in a mercenary pool</summary>

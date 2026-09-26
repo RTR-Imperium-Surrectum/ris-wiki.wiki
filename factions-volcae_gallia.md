@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **2** settlements
-- capital **Nemausus**
+- **[2 settlements](#starting-settlements)**
+- capital **[Nemausus](/Tarnholm/ris-wiki/wiki/settlements-Nemausus)**
 - **10,200** people
-- **2** characters
-- **19** faction units
-- **431** regional units
+- **[2 characters](#starting-characters)**
+- **[19 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Volcae (Gaul) begins with **2 settlements** and **10,200** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Nemausus](/Tarnholm/ris-wiki/wiki/settlements-Nemausus), in [Arecomicia](/Tarnholm/ris-wiki/wiki/regions-Arecomicia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Blacksmith (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Textile Factory (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
+**[Nemausus](/Tarnholm/ris-wiki/wiki/settlements-Nemausus), in [Arecomicia](/Tarnholm/ris-wiki/wiki/regions-Arecomicia)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Blacksmith (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Textile Factory (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
-**[Tolosa](/Tarnholm/ris-wiki/wiki/settlements-Tolosa), in [Tectosagia](/Tarnholm/ris-wiki/wiki/regions-Tectosagia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
+**[Tolosa](/Tarnholm/ris-wiki/wiki/settlements-Tolosa), in [Tectosagia](/Tarnholm/ris-wiki/wiki/regions-Tectosagia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 
@@ -57,6 +57,12 @@ Volcae (Gaul)'s homeland is **6** regions. Only there can it install the [Homela
 ![Homeland of Volcae (Gaul)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-d9df21dd6668.webp)
 
 [Arecomicia](/Tarnholm/ris-wiki/wiki/regions-Arecomicia) · [Hercynia](/Tarnholm/ris-wiki/wiki/regions-Hercynia) · [Tectosagia](/Tarnholm/ris-wiki/wiki/regions-Tectosagia) · [Volcaea](/Tarnholm/ris-wiki/wiki/regions-Volcaea) · [Volcaea Orientalis](/Tarnholm/ris-wiki/wiki/regions-Volcaea_Orientalis) · [Volcaea Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Volcaea_Septentrionalis)
+
+## Starting diplomacy
+
+Volcae (Gaul) begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

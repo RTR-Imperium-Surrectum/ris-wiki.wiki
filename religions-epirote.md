@@ -7,7 +7,7 @@ Part of the Hellenic group. Held in **9** of 1,305 regions · its people live in
 
 ## Where it is on the map
 
-**9** of the 1,305 regions hold this belief — **0.7%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**9** of the 1,305 regions hold this belief, **0.7%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Hellenic group. Held in **9** of 1,305 regions · its people live in
 | Minority | 2 | 22% |
 
 <details>
-<summary>Majority — 7 regions</summary>
+<summary>Majority: 7 regions</summary>
 
 [Ano Chaonia](/Tarnholm/ris-wiki/wiki/regions-Ano_Chaonia) · [Chaonia](/Tarnholm/ris-wiki/wiki/regions-Chaonia) · [Hellas](/Tarnholm/ris-wiki/wiki/regions-Hellas) · [Molossia](/Tarnholm/ris-wiki/wiki/regions-Molossia) · [Orestis-Elimeia](/Tarnholm/ris-wiki/wiki/regions-Orestis-Elimeia) · [Thesprotia](/Tarnholm/ris-wiki/wiki/regions-Thesprotia) · [Tymphaia](/Tarnholm/ris-wiki/wiki/regions-Tymphaia)
 
 </details>
 
 <details>
-<summary>Minority — 2 regions</summary>
+<summary>Minority: 2 regions</summary>
 
 [Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ambrakikos_Kolpos) · [Atintania](/Tarnholm/ris-wiki/wiki/regions-Atintania)
 
@@ -45,7 +45,7 @@ Part of the Hellenic group. Held in **9** of 1,305 regions · its people live in
 | [Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ambrakikos_Kolpos) | 15% |
 | [Kerkyra](/Tarnholm/ris-wiki/wiki/regions-Kerkyra) | 5% |
 
-In **1** region its people live but do not hold the belief — [Kerkyra](/Tarnholm/ris-wiki/wiki/regions-Kerkyra).
+In **1** region its people live but do not hold the belief: [Kerkyra](/Tarnholm/ris-wiki/wiki/regions-Kerkyra).
 
 ## Who follows it
 
@@ -69,7 +69,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

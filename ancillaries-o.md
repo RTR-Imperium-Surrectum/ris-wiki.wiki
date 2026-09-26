@@ -1,4 +1,4 @@
-# Retinue — O
+# Retinue: O
 
 [← all retinue](/Tarnholm/ris-wiki/wiki/ancillaries) · [all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -23,7 +23,7 @@ Acquisition is tied to the trait: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/tra
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -35,14 +35,14 @@ Acquisition is tied to the trait: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/tra
 
 ### Observer of the Romans
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Observer of the Romans](/Tarnholm/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romansb), [Observer of the Romans](/Tarnholm/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romans).
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Observer of the Romans](/Tarnholm/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romansb), [Observer of the Romans](/Tarnholm/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romans).
 
 **Effects:** +1 Combat vs Roman, +1 Line of Sight
 
 > Rome is the biggest threat to world's balance of power even without a new Alexander. Those who witness how they fight and what they think know this best.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -57,14 +57,14 @@ Acquisition is tied to the trait: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/tra
 
 ### Observer of the Romans (Observer Romans)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Observer of the Romans](/Tarnholm/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romansb), [Observer of the Romans](/Tarnholm/ris-wiki/wiki/ancillaries-o#observer-of-the-romans).
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Observer of the Romans](/Tarnholm/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romansb), [Observer of the Romans](/Tarnholm/ris-wiki/wiki/ancillaries-o#observer-of-the-romans).
 
 **Effects:** +1 Combat vs Roman, +1 Line of Sight
 
 > Rome is the biggest threat to world's balance of power even without a new Alexander. Those who witness how they fight and what they think know this best.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -78,14 +78,14 @@ Acquisition is tied to the trait: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/tra
 
 ### Observer of the Romans (Observer RomansB)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Observer of the Romans](/Tarnholm/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romans), [Observer of the Romans](/Tarnholm/ris-wiki/wiki/ancillaries-o#observer-of-the-romans).
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Observer of the Romans](/Tarnholm/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romans), [Observer of the Romans](/Tarnholm/ris-wiki/wiki/ancillaries-o#observer-of-the-romans).
 
 **Effects:** +1 Combat vs Roman, +1 Line of Sight
 
 > Rome is the biggest threat to world's balance of power even without a new Alexander. Those who witness how they fight and what they think know this best.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -132,7 +132,7 @@ Acquisition is tied to traits: [Proudly Scarred](/Tarnholm/ris-wiki/wiki/traits-
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -153,7 +153,7 @@ Acquisition is tied to traits: [Proudly Scarred](/Tarnholm/ris-wiki/wiki/traits-
 Acquisition is tied to the trait: [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral).
 
 <details>
-<summary>How it is gained — when the admiral is appointed, after a battle</summary>
+<summary>How it is gained: when the admiral is appointed, after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -176,7 +176,7 @@ Acquisition is tied to the trait: [Junior Admiral](/Tarnholm/ris-wiki/wiki/trait
 Acquisition is tied to traits: [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower), [Likes Olives](/Tarnholm/ris-wiki/wiki/traits-l#likes-olives).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -205,7 +205,7 @@ Acquisition is tied to traits: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#rever
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -239,7 +239,7 @@ Acquisition is tied to traits: [Political General](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -271,7 +271,7 @@ Acquisition is tied to the trait: [Scant Trust](/Tarnholm/ris-wiki/wiki/traits-s
 </details>
 
 <details>
-<summary>How it is gained — on coming of age, at the end of the character's turn</summary>
+<summary>How it is gained: on coming of age, at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -300,7 +300,7 @@ Acquisition is tied to the trait: [Strict](/Tarnholm/ris-wiki/wiki/traits-s#stri
 </details>
 
 <details>
-<summary>How it is gained — on coming of age</summary>
+<summary>How it is gained: on coming of age</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -321,7 +321,7 @@ Acquisition is tied to the trait: [Strict](/Tarnholm/ris-wiki/wiki/traits-s#stri
 Acquisition is tied to traits: [Strict Governor](/Tarnholm/ris-wiki/wiki/traits-s#strict-governor), [Insensitive Ruler](/Tarnholm/ris-wiki/wiki/traits-i#insensitive-ruler).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|

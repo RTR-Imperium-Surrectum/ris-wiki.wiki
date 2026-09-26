@@ -81,7 +81,7 @@ offered by **1 pool** covering **33 regions**, at **4,905 dn** to hire and **2 e
 
 ![Where Mercenary Bastarnian Swordsmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-989db2af2e78.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 33 regions where this unit appears in a mercenary pool</summary>

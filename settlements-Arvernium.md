@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Arvernia](/Tarnholm/ris-wiki/wiki/regions-Arvernia)**, held at the campaign start by [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
+The settlement of the region of **[Arvernia](/Tarnholm/ris-wiki/wiki/regions-Arvernia)**, held at the campaign start by [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,100 · **Buildings:** 13
 
@@ -61,7 +61,7 @@ The settlement of the region of **[Arvernia](/Tarnholm/ris-wiki/wiki/regions-Arv
 
 </details>
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

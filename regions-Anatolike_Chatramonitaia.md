@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sadasara](/Tarnholm/ris-wiki/wiki/settlements-Sadasara)**, held at the campaign start by [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)). That page has the town —
+**Its settlement is [Sadasara](/Tarnholm/ris-wiki/wiki/settlements-Sadasara)**, held at the campaign start by [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Camels ×2, Pitch, Bitumen & Tars ×2, Dates

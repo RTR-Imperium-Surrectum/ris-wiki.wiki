@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Palmyrene](/Tarnholm/ris-wiki/wiki/regions-Palmyrene)**, held at the campaign start by [Palmyra](/Tarnholm/ris-wiki/wiki/factions-palmyra) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)) — **their capital**.
+The settlement of the region of **[Palmyrene](/Tarnholm/ris-wiki/wiki/regions-Palmyrene)**, held at the campaign start by [Palmyra](/Tarnholm/ris-wiki/wiki/factions-palmyra) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,200 · **Buildings:** 12
 
@@ -60,7 +60,7 @@ The settlement of the region of **[Palmyrene](/Tarnholm/ris-wiki/wiki/regions-Pa
 
 </details>
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

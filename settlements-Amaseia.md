@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos)**, held at the campaign start by [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)) — **their capital**.
+The settlement of the region of **[Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos)**, held at the campaign start by [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,400 · **Buildings:** 13
 
@@ -49,7 +49,7 @@ The settlement of the region of **[Pontos](/Tarnholm/ris-wiki/wiki/regions-Ponto
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_slingers.png" alt="" width="41" height="56"> | [**Cappadocian Slingers**](/Tarnholm/ris-wiki/wiki/units-cappadocian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 913 | 334 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pontic_scythed_chariots.png" alt="" width="41" height="56"> | [**Pontic Scythed Chariots**](/Tarnholm/ris-wiki/wiki/units-pontic_scythed_chariots) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,474 | 2,003 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

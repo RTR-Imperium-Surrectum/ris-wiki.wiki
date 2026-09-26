@@ -42,7 +42,7 @@ The settlement of the region of **[Malaka](/Tarnholm/ris-wiki/wiki/regions-Malak
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_slingers.png" alt="" width="41" height="56"> | [**Iberian Slingers**](/Tarnholm/ris-wiki/wiki/units-iberian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,292 | 473 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati.png" alt="" width="41" height="56"> | [**Iberian Tribesmen**](/Tarnholm/ris-wiki/wiki/units-caetrati) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,506 | 551 |
 
-**8 more units once the building is up** — greyed out, with what each needs.
+**8 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

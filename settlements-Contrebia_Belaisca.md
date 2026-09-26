@@ -40,7 +40,7 @@ The settlement of the region of **[Bellia Orientalis](/Tarnholm/ris-wiki/wiki/re
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lusitanian_spearmen.png" alt="" width="41" height="56"> | [**Iberian Spearmen**](/Tarnholm/ris-wiki/wiki/units-lusitanian_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,481 | 542 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caetrati.png" alt="" width="41" height="56"> | [**Iberian Tribesmen**](/Tarnholm/ris-wiki/wiki/units-caetrati) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,506 | 551 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

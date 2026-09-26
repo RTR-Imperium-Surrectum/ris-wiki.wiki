@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
-- **1** settlement
-- capital **Kios**
+- **[1 settlement](#starting-settlements)**
+- capital **[Kios](/Tarnholm/ris-wiki/wiki/settlements-Kios)**
 - **3,600** people
-- **3** characters
-- **14** faction units
-- **434** regional units
+- **[3 characters](#starting-characters)**
+- **[14 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Cius begins with **1 settlement** and **3,600** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Kios](/Tarnholm/ris-wiki/wiki/settlements-Kios), in [Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
+**[Kios](/Tarnholm/ris-wiki/wiki/settlements-Kios), in [Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 
@@ -54,6 +54,14 @@ Cius's homeland is **1** region. Only there can it install the [Homeland](/Tarnh
 ![Homeland of Cius](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-c182ff5d54bd.webp)
 
 [Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos)
+
+## Starting diplomacy
+
+**Allied with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bithynia.png" alt="" width="24" height="24" style="vertical-align:middle"> Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/byzantium.png" alt="" width="24" height="24" style="vertical-align:middle"> Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/heraclea_pontica.png" alt="" width="24" height="24" style="vertical-align:middle"> Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

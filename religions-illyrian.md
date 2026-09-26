@@ -7,7 +7,7 @@ Part of the Illyrian group. Held in **21** of 1,305 regions · its people live i
 
 ## Where it is on the map
 
-**21** of the 1,305 regions hold this belief — **1.6%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**21** of the 1,305 regions hold this belief, **1.6%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Illyrian group. Held in **21** of 1,305 regions · its people live i
 | Minority | 5 | 24% |
 
 <details>
-<summary>Majority — 16 regions</summary>
+<summary>Majority: 16 regions</summary>
 
 [Ardiaia](/Tarnholm/ris-wiki/wiki/regions-Ardiaia) · [Atintania](/Tarnholm/ris-wiki/wiki/regions-Atintania) · [Basilike Dassaretia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Dassaretia) · [Boreia Labeataia](/Tarnholm/ris-wiki/wiki/regions-Boreios_Labeataia) · [Byllionia-Amantia](/Tarnholm/ris-wiki/wiki/regions-Byllionia-Amantia) · [Daorsia](/Tarnholm/ris-wiki/wiki/regions-Daorsia) · [Dassaretia](/Tarnholm/ris-wiki/wiki/regions-Dassaretia) · [Illyria](/Tarnholm/ris-wiki/wiki/regions-Illyria) · [Kaouia](/Tarnholm/ris-wiki/wiki/regions-Kaouia) · [Labeataia](/Tarnholm/ris-wiki/wiki/regions-Labeataia) · [Narensia](/Tarnholm/ris-wiki/wiki/regions-Narensia) · [Olkinia](/Tarnholm/ris-wiki/wiki/regions-Olkinia) · [Orestike Dassaretia](/Tarnholm/ris-wiki/wiki/regions-Orestike_Dassaretia) · [Parthinia](/Tarnholm/ris-wiki/wiki/regions-Parthinia) · [Penestia](/Tarnholm/ris-wiki/wiki/regions-Penestia) · [Taulantia](/Tarnholm/ris-wiki/wiki/regions-Taulantia)
 
 </details>
 
 <details>
-<summary>Minority — 5 regions</summary>
+<summary>Minority: 5 regions</summary>
 
 [Akrokeraunia](/Tarnholm/ris-wiki/wiki/regions-Akrokeraunia) · [Calabria](/Tarnholm/ris-wiki/wiki/regions-Calabria) · [Daunia](/Tarnholm/ris-wiki/wiki/regions-Daunia) · [Epidamnia](/Tarnholm/ris-wiki/wiki/regions-Epidamnia) · [Peucetia](/Tarnholm/ris-wiki/wiki/regions-Peucetia)
 
@@ -65,7 +65,7 @@ Part of the Illyrian group. Held in **21** of 1,305 regions · its people live i
 
 </details>
 
-In **4** regions its people live but do not hold the belief — [Gylakeia](/Tarnholm/ris-wiki/wiki/regions-Gylakeia), [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus).
+In **4** regions its people live but do not hold the belief: [Gylakeia](/Tarnholm/ris-wiki/wiki/regions-Gylakeia), [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus).
 
 ## Who follows it
 
@@ -91,7 +91,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

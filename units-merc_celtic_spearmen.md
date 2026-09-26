@@ -80,7 +80,7 @@ offered by **1 pool** covering **187 regions**, at **2,923 dn** to hire and **0 
 
 ![Where Mercenary Spear Warband can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-1afeb1786647.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 187 regions where this unit appears in a mercenary pool</summary>

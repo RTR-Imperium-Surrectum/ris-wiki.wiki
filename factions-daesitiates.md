@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/delmato_pannonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian)
-- **1** settlement
-- capital **Arduba**
+- **[1 settlement](#starting-settlements)**
+- capital **[Arduba](/Tarnholm/ris-wiki/wiki/settlements-Arduba)**
 - **2,900** people
-- **4** characters
-- **14** faction units
-- **433** regional units
+- **[4 characters](#starting-characters)**
+- **[14 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Daesitiates begins with **1 settlement** and **2,900** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Arduba](/Tarnholm/ris-wiki/wiki/settlements-Arduba), in [Daesitiatia](/Tarnholm/ris-wiki/wiki/regions-Daesitiatia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
+**[Arduba](/Tarnholm/ris-wiki/wiki/settlements-Arduba), in [Daesitiatia](/Tarnholm/ris-wiki/wiki/regions-Daesitiatia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 
@@ -54,6 +54,14 @@ Daesitiates's homeland is **1** region. Only there can it install the [Homeland]
 ![Homeland of Daesitiates](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-775e65096878.webp)
 
 [Daesitiatia](/Tarnholm/ris-wiki/wiki/regions-Daesitiatia)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/scordisci.png" alt="" width="24" height="24" style="vertical-align:middle"> Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

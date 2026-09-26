@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Desertum](/Tarnholm/ris-wiki/wiki/regions-Desertum)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)) — **their capital**.
+The settlement of the region of **[Desertum](/Tarnholm/ris-wiki/wiki/regions-Desertum)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)), **their capital**.
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 400 · **Buildings:** 1
 

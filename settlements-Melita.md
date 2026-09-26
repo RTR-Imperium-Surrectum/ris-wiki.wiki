@@ -42,7 +42,7 @@ The settlement of the region of **[Melitene](/Tarnholm/ris-wiki/wiki/regions-Mel
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Cappadocian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_skirmisher_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,356 | 546 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_slingers.png" alt="" width="41" height="56"> | [**Cappadocian Slingers**](/Tarnholm/ris-wiki/wiki/units-cappadocian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 913 | 334 |
 
-**10 more units once the building is up** — greyed out, with what each needs.
+**10 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

@@ -39,7 +39,7 @@ The settlement of the region of **[Estwediys](/Tarnholm/ris-wiki/wiki/regions-Es
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pamphylian_hoplites.png" alt="" width="41" height="56"> | [**Pamphylian Hoplites**](/Tarnholm/ris-wiki/wiki/units-pamphylian_hoplites) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,748 | 640 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pamphylian_slingers.png" alt="" width="41" height="56"> | [**Pamphylian Slingers**](/Tarnholm/ris-wiki/wiki/units-pamphylian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,362 | 498 |
 
-**14 more units once the building is up** — greyed out, with what each needs.
+**14 more units once the building is up**, greyed out, with what each needs.
 
 <details>
 <summary>14 units this settlement raises once you build for them</summary>

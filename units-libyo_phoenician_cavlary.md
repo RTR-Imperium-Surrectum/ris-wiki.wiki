@@ -30,7 +30,7 @@ Liby-Phoenician cavalry are mail-armoured spearmen capable of delivering a decis
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 11 against 10.
+> Its **secondary** attack is the stronger one: 11 against 10.
 
 | | Primary | Secondary |
 |---|---|---|

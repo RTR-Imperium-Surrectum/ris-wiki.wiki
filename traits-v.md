@@ -1,4 +1,4 @@
-# Traits — V
+# Traits: V
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -7,7 +7,7 @@
 
 ### Vanquisher
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Ignored by the People](/Tarnholm/ris-wiki/wiki/traits-i#ignored-by-the-people), [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renowned) · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Ignored by the People](/Tarnholm/ris-wiki/wiki/traits-i#ignored-by-the-people), [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renowned) · never on 16 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -18,11 +18,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher** — This man's many victories have made him popular and respected, but also a target in the eyes of his jealous compatriots.
+**Vanquisher**: This man's many victories have made him popular and respected, but also a target in the eyes of his jealous compatriots.
 
-**Great Vanquisher** — Although this man is adored by the public for his victories, this has not endeared him to everyone.
+**Great Vanquisher**: Although this man is adored by the public for his victories, this has not endeared him to everyone.
 
-**Conqueror** — If you kill a man you're a murderer. Kill many and you're a hero. Kill them all and you're favoured by the Gods, or just dangerously unbalanced!
+**Conqueror**: If you kill a man you're a murderer. Kill many and you're a hero. Kill them all and you're favoured by the Gods, or just dangerously unbalanced!
 
 
 </details>
@@ -37,7 +37,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Epigonus of Pergamum](/Tarnholm/ris-wiki/wiki/ancillaries-e#epigonus-of-pergamum), [Military Tribune](/Tarnholm/ris-wiki/wiki/ancillaries-m#military-tribune).
 
 <details>
-<summary>How it is gained — after a battle, on capturing a settlement, on capturing a wonder, when his faction destroys another</summary>
+<summary>How it is gained: after a battle, on capturing a settlement, on capturing a wonder, when his faction destroys another</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -94,14 +94,14 @@ Retinue whose arrival is tied to this trait: [Epigonus of Pergamum](/Tarnholm/ri
 
 ### Vanquisher of Athenae
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > The heart of Graecia now beats under Roman rule! Athenae, with its countless temples dedicated to Athena (or Minerva, as we call her), is ours. While the Persici once dared to desecrate this sacred place, we Romans will show respect, earning the gods' favor and extinguishing any remaining fires of resistance in the hearts of the Graeci. The sons of Aeneas have proven themselves worthy, and the gods will see to our continued success!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -113,7 +113,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Vanquisher of Britons
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -123,9 +123,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of Britons** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Britons, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of Britons**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Britons, his first step towards receiving a Triumphus in Rome!
 
-**Conqueror of Britain** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man has broken the backs of the Britons, and deserves the acclamation of the Senate in a Triumphus!
+**Conqueror of Britain**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man has broken the backs of the Britons, and deserves the acclamation of the Senate in a Triumphus!
 
 
 </details>
@@ -138,7 +138,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on capturing a settlement, on enslaving a captured city</summary>
+<summary>How it is gained: after a battle, on capturing a settlement, on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -175,7 +175,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Vanquisher of Carthaginians
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -185,9 +185,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of Carthaginians** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Carthaginians, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of Carthaginians**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Carthaginians, his first step towards receiving a Triumphus in Rome!
 
-**Conqueror of the Carthaginians** — This man has broken the backs of the Carthaginians and brought eternal glory to Rome! His victories against Rome's greatest enemy have earned him immortal fame, his name shall be spoken with great respect and admiration in the Forum for generations to come. The people shall sing his praises in the streets, and his deeds will be remembered for all eternity.
+**Conqueror of the Carthaginians**: This man has broken the backs of the Carthaginians and brought eternal glory to Rome! His victories against Rome's greatest enemy have earned him immortal fame, his name shall be spoken with great respect and admiration in the Forum for generations to come. The people shall sing his praises in the streets, and his deeds will be remembered for all eternity.
 
 
 </details>
@@ -200,7 +200,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
+<summary>How it is gained: after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -214,7 +214,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Vanquisher of Germans
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -224,9 +224,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of Germans** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Germans, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of Germans**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Germans, his first step towards receiving a Triumphus in Rome!
 
-**Conqueror of Germania** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man has broken the backs of the Germans, and deserves the acclamation of the Senate in a Triumphus!
+**Conqueror of Germania**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man has broken the backs of the Germans, and deserves the acclamation of the Senate in a Triumphus!
 
 
 </details>
@@ -239,7 +239,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on capturing a settlement, on enslaving a captured city</summary>
+<summary>How it is gained: after a battle, on capturing a settlement, on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -278,7 +278,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Vanquisher of Macedonians
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -288,9 +288,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of Macedonians** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Macedonians, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of Macedonians**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Macedonians, his first step towards receiving a Triumphus in Rome!
 
-**Conqueror of Macedonia** — This man has crushed the heirs of Alexander and brought the spoils of Macedonia's to Rome! By defeating their feared phalanx and vanquishing the successors of the great conqueror, he has proven Roman supremacy over the greatest military tradition of the East.
+**Conqueror of Macedonia**: This man has crushed the heirs of Alexander and brought the spoils of Macedonia's to Rome! By defeating their feared phalanx and vanquishing the successors of the great conqueror, he has proven Roman supremacy over the greatest military tradition of the East.
 
 
 </details>
@@ -303,7 +303,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
+<summary>How it is gained: after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -317,7 +317,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Vanquisher of the Achaeans
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -327,9 +327,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of the Achaeans** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Achaeans, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of the Achaeans**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Achaeans, his first step towards receiving a Triumphus in Rome!
 
-**Conqueror of Achaea** — This man has subjugated Greece and crushed the Achaean League! By defeating their armies and conquering their cities, he has proven Roman supremacy over Greece.
+**Conqueror of Achaea**: This man has subjugated Greece and crushed the Achaean League! By defeating their armies and conquering their cities, he has proven Roman supremacy over Greece.
 
 
 </details>
@@ -342,7 +342,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
+<summary>How it is gained: after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -356,7 +356,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Vanquisher of the Cretans
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -366,9 +366,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of the Cretans** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to conquer Crete, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of the Cretans**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to conquer Crete, his first step towards receiving a Triumphus in Rome!
 
-**Victor Creta** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man has broken the backs of the Cretan cities, and deserves the acclamation of the Senate in a Triumphus!
+**Victor Creta**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man has broken the backs of the Cretan cities, and deserves the acclamation of the Senate in a Triumphus!
 
 
 </details>
@@ -381,7 +381,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — on capturing a settlement, after a battle, on enslaving a captured city</summary>
+<summary>How it is gained: on capturing a settlement, after a battle, on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -402,7 +402,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Vanquisher of the Dacians
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -412,9 +412,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of the Dacians** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Dacian barbarians, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of the Dacians**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Dacian barbarians, his first step towards receiving a Triumphus in Rome!
 
-**Victor over Dacia** — This man has defeated the fierce mountain warriors of Dacia and brought eternal glory to Rome! By conquering the gold-rich lands beyond the Danube and subduing the wild falx-wielding tribes, he has expanded Rome's dominion into these barbarian lands.
+**Victor over Dacia**: This man has defeated the fierce mountain warriors of Dacia and brought eternal glory to Rome! By conquering the gold-rich lands beyond the Danube and subduing the wild falx-wielding tribes, he has expanded Rome's dominion into these barbarian lands.
 
 
 </details>
@@ -427,7 +427,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
+<summary>How it is gained: after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -441,7 +441,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Vanquisher of the Gallaeci
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -451,9 +451,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of the Gallaeci** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Gallaeci, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of the Gallaeci**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Gallaeci, his first step towards receiving a Triumphus in Rome!
 
-**Victor Gallaeci** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man has broken the backs of the Gallaeci, and deserves the acclamation of the Senate in a Triumphus!
+**Victor Gallaeci**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man has broken the backs of the Gallaeci, and deserves the acclamation of the Senate in a Triumphus!
 
 
 </details>
@@ -466,7 +466,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — on capturing a settlement, after a battle</summary>
+<summary>How it is gained: on capturing a settlement, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -479,7 +479,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Vanquisher of the Galli
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -489,9 +489,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of the Galli** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Galli, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of the Galli**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Galli, his first step towards receiving a Triumphus in Rome!
 
-**Victor Galliae** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man has broken the backs of the Galli, and deserves the acclamation of the Senate in a Triumphus!
+**Victor Galliae**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man has broken the backs of the Galli, and deserves the acclamation of the Senate in a Triumphus!
 
 
 </details>
@@ -504,7 +504,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on capturing a settlement, on enslaving a captured city</summary>
+<summary>How it is gained: after a battle, on capturing a settlement, on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -534,7 +534,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Vanquisher of the Ligurians
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -544,9 +544,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of the Ligurians** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Ligurian tribes, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of the Ligurians**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Ligurian tribes, his first step towards receiving a Triumphus in Rome!
 
-**Conqueror of the Ligurians** — By defeating them in battle, conquering their cities, and binding them in the chains of slavery, this man has broken the backs of the Ligurians, and deserves the acclamation of the Senate in a Triumphus!
+**Conqueror of the Ligurians**: By defeating them in battle, conquering their cities, and binding them in the chains of slavery, this man has broken the backs of the Ligurians, and deserves the acclamation of the Senate in a Triumphus!
 
 
 </details>
@@ -559,7 +559,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
+<summary>How it is gained: after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -574,7 +574,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Vanquisher of the Messapians
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -584,9 +584,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of the Messapians** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the strong Messapians, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of the Messapians**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the strong Messapians, his first step towards receiving a Triumphus in Rome!
 
-**Victor Messapii** — By defeating them in battle, conquering their cities, and binding them in the chains of slavery, this man has broken the backs of the Messapians, and deserves the acclamation of the Senate in a Triumphus!
+**Victor Messapii**: By defeating them in battle, conquering their cities, and binding them in the chains of slavery, this man has broken the backs of the Messapians, and deserves the acclamation of the Senate in a Triumphus!
 
 
 </details>
@@ -599,7 +599,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
+<summary>How it is gained: after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -614,7 +614,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Vanquisher of the Numidians
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -624,9 +624,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of the Numidians** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Numidians, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of the Numidians**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Numidians, his first step towards receiving a Triumphus in Rome!
 
-**Victor Numidiae** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man has broken the backs of the Numidian tribes, and deserves the acclamation of the Senate in a Triumphus!
+**Victor Numidiae**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man has broken the backs of the Numidian tribes, and deserves the acclamation of the Senate in a Triumphus!
 
 
 </details>
@@ -639,7 +639,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on enslaving a captured city</summary>
+<summary>How it is gained: after a battle, on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -654,7 +654,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Vanquisher of the Parthians
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -664,9 +664,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of the Parthians** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Parthians, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of the Parthians**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Parthians, his first step towards receiving a Triumphus in Rome!
 
-**Victor over Parthia** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man has broken the backs of the Parthians, and deserves the acclamation of the Senate in a Triumphus!
+**Victor over Parthia**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man has broken the backs of the Parthians, and deserves the acclamation of the Senate in a Triumphus!
 
 
 </details>
@@ -679,7 +679,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on enslaving a captured city</summary>
+<summary>How it is gained: after a battle, on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -692,7 +692,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Vanquisher of the Picentes
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -702,9 +702,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of the Picentes** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Picentes, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of the Picentes**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Picentes, his first step towards receiving a Triumphus in Rome!
 
-**Victor Picentes** — By defeating them in battle, conquering their cities, and binding them in the chains of slavery, this man has broken the backs of the Picentes, and deserves the acclamation of the Senate in a Triumphus!
+**Victor Picentes**: By defeating them in battle, conquering their cities, and binding them in the chains of slavery, this man has broken the backs of the Picentes, and deserves the acclamation of the Senate in a Triumphus!
 
 
 </details>
@@ -717,7 +717,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
+<summary>How it is gained: after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -731,7 +731,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Vanquisher of the Ptolemaics
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -741,9 +741,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of the Ptolemaics** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Ptolemaics, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of the Ptolemaics**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Ptolemaics, his first step towards receiving a Triumphus in Rome!
 
-**Conqueror of Egypt** — This man has crushed the heirs of Alexander and brought the spoils of Egypt to Rome! By defeating their armies, conquering their cities and vanquishing the successors of the great conqueror, he has proven Roman supremacy over the rulers of Egypt.
+**Conqueror of Egypt**: This man has crushed the heirs of Alexander and brought the spoils of Egypt to Rome! By defeating their armies, conquering their cities and vanquishing the successors of the great conqueror, he has proven Roman supremacy over the rulers of Egypt.
 
 
 </details>
@@ -756,7 +756,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
+<summary>How it is gained: after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -770,7 +770,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Vanquisher of the Sardinians
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -780,9 +780,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of the Sardinians** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Sardinians, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of the Sardinians**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the hated Sardinians, his first step towards receiving a Triumphus in Rome!
 
-**Victor Sardi** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man has broken the backs of the Sardinians, and deserves the acclamation of the Senate in a Triumphus!
+**Victor Sardi**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man has broken the backs of the Sardinians, and deserves the acclamation of the Senate in a Triumphus!
 
 
 </details>
@@ -795,7 +795,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
+<summary>How it is gained: after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -810,7 +810,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Vanquisher of the Sarsinates
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -820,9 +820,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of the Sarsinates** — By defeating them in battle, taking their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Sarsinates, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of the Sarsinates**: By defeating them in battle, taking their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Sarsinates, his first step towards receiving a Triumphus in Rome!
 
-**Victor Sarsinates** — By defeating them in battle, taking their cities, and binding them in the chains of slavery, this man has subjugated the last of the Umbrian people before the might of Rome, and now deserves the acclamation of the Senate in a Triumphus!
+**Victor Sarsinates**: By defeating them in battle, taking their cities, and binding them in the chains of slavery, this man has subjugated the last of the Umbrian people before the might of Rome, and now deserves the acclamation of the Senate in a Triumphus!
 
 
 </details>
@@ -835,7 +835,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -847,7 +847,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Vanquisher of the Seleucids
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -857,9 +857,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of the Seleucids** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Seleucids, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of the Seleucids**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Seleucids, his first step towards receiving a Triumphus in Rome!
 
-**Victor over Seleucids** — This man has broken the backs of the Seleucids, and deserves the acclamation of the Senate in a Triumphus!
+**Victor over Seleucids**: This man has broken the backs of the Seleucids, and deserves the acclamation of the Senate in a Triumphus!
 
 
 </details>
@@ -872,7 +872,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
+<summary>How it is gained: after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -886,7 +886,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Vanquisher of the Syracusans
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -896,9 +896,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of the Syracusans** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Syracusans of Sicily, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of the Syracusans**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Syracusans of Sicily, his first step towards receiving a Triumphus in Rome!
 
-**Conqueror of Syracuse** — By defeating them in battle, conquering their cities, and binding them in the chains of slavery, this man has broken the backs of the Greeks of Syracuse, and deserves the acclamation of the Senate in a Triumphus!
+**Conqueror of Syracuse**: By defeating them in battle, conquering their cities, and binding them in the chains of slavery, this man has broken the backs of the Greeks of Syracuse, and deserves the acclamation of the Senate in a Triumphus!
 
 
 </details>
@@ -911,7 +911,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
+<summary>How it is gained: after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -925,7 +925,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Vanquisher of the Volsinii
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -935,9 +935,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Vanquisher of the Volsinii** — By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Volsinii, his first step towards receiving a Triumphus in Rome!
+**Vanquisher of the Volsinii**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the Volsinii, his first step towards receiving a Triumphus in Rome!
 
-**Victor Volsinii** — By defeating them in battle, conquering the last of the Etruscan strongholds, and binding them in the chains of slavery, this man has imposed the will of Roman on the last of the Etruscans, and now deserves the acclamation of the Senate in a Triumphus!
+**Victor Volsinii**: By defeating them in battle, conquering the last of the Etruscan strongholds, and binding them in the chains of slavery, this man has imposed the will of Roman on the last of the Etruscans, and now deserves the acclamation of the Senate in a Triumphus!
 
 
 </details>
@@ -950,7 +950,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
+<summary>How it is gained: after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -971,7 +971,7 @@ Appears on every character, agents included · pulls against [Italic Culture](/T
 > This man is a Venetic, hailing from the coastal lands, a son of the shores. He knows how to navigate both the seas and the tricky politics of his people, one wrong move and you’re swimming with the fish.
 
 <details>
-<summary>How it is gained — when the agent is trained, when offered for adoption, when offered for marriage, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when the agent is trained, when offered for adoption, when offered for marriage, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -997,7 +997,7 @@ Appears on every character, agents included.
 > With more 'friends' than anyone could count and fluency in dozen languages, this man knows how to blend in, charm the crowd, and disappear faster than a thief at the market.
 
 <details>
-<summary>How it is gained — when the agent is trained</summary>
+<summary>How it is gained: when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1010,7 +1010,7 @@ Appears on every character, agents included.
 
 ### Vexillum
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1021,11 +1021,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Vexillum** — This man has been awarded the Vexillum, a silver emblem or a standard matching the Legion's banner, given for valour in battle.
+**Vexillum**: This man has been awarded the Vexillum, a silver emblem or a standard matching the Legion's banner, given for valour in battle.
 
-**Second Vexilla** — This man has been awarded the Vexillum, a silver emblem or a standard matching the Legion's banner, given for valour in battle.
+**Second Vexilla**: This man has been awarded the Vexillum, a silver emblem or a standard matching the Legion's banner, given for valour in battle.
 
-**Third Vexilla** — This man has been awarded the Vexillum, a silver emblem or a standard matching the Legion's banner, given for valour in battle.
+**Third Vexilla**: This man has been awarded the Vexillum, a silver emblem or a standard matching the Legion's banner, given for valour in battle.
 
 
 </details>
@@ -1038,7 +1038,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1060,7 +1060,7 @@ Appears on every character, agents included · pulls against [Deep Sleeper](/Tar
 > This man sleeps with one eye open, or so the rumours go. He is so alert that most assassins think twice before attempting anything under his watch.
 
 <details>
-<summary>How it is gained — at the start of the character's turn, at the end of the character's turn</summary>
+<summary>How it is gained: at the start of the character's turn, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|

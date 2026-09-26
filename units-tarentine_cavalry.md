@@ -32,7 +32,7 @@ The "Tarantines" are typical of traditional Greek cavalry, in that they used jav
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 11 against 10.
+> Its **secondary** attack is the stronger one: 11 against 10.
 
 | | Primary | Secondary |
 |---|---|---|

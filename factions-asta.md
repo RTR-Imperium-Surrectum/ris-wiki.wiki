@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian)
-- **1** settlement
-- capital **Asta**
+- **[1 settlement](#starting-settlements)**
+- capital **[Asta](/Tarnholm/ris-wiki/wiki/settlements-Asta)**
 - **6,000** people
-- **2** characters
-- **15** faction units
-- **433** regional units
+- **[2 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Asta begins with **1 settlement** and **6,000** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Asta](/Tarnholm/ris-wiki/wiki/settlements-Asta), in [Hasta](/Tarnholm/ris-wiki/wiki/regions-Hasta)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Magistrates' Court (Civic)](/Tarnholm/ris-wiki/wiki/buildings-justice_court), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Salt Refiner (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Tannery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
+**[Asta](/Tarnholm/ris-wiki/wiki/settlements-Asta), in [Hasta](/Tarnholm/ris-wiki/wiki/regions-Hasta)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Magistrates' Court (Civic)](/Tarnholm/ris-wiki/wiki/buildings-justice_court), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Salt Refiner (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Tannery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 
@@ -54,6 +54,12 @@ Asta's homeland is **1** region. Only there can it install the [Homeland](/Tarnh
 ![Homeland of Asta](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-ccdaad85efd5.webp)
 
 [Hasta](/Tarnholm/ris-wiki/wiki/regions-Hasta)
+
+## Starting diplomacy
+
+Asta begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

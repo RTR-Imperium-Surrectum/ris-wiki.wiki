@@ -42,7 +42,7 @@ The golden age of Issa, like so many others, came to an end during the Roman civ
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 10 against 6.
+> Its **secondary** attack is the stronger one: 10 against 6.
 
 | | Primary | Secondary |
 |---|---|---|

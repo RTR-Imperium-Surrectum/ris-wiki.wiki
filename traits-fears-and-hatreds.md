@@ -3,7 +3,7 @@
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 **259** traits from the ethnic module: characters who campaign against a people long
-enough come to hate them — or fear them. Hatred sharpens combat against that people;
+enough come to hate them, or fear them. Hatred sharpens combat against that people;
 fear blunts it. Each pair pulls against the other, so a character drifts toward one pole.
 
 ## The traits

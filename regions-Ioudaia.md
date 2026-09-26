@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Jerusalem](/Tarnholm/ris-wiki/wiki/settlements-Jerusalem)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
+**Its settlement is [Jerusalem](/Tarnholm/ris-wiki/wiki/settlements-Jerusalem)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) 85%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 15% · **Trade goods:** Olives ×3, Stone ×3, Fruits ×2, Glass

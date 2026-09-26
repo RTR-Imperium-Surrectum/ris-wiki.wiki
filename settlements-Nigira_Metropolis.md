@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Nigiria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Septentrionalis)**, held at the campaign start by [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)) — **their capital**.
+The settlement of the region of **[Nigiria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Septentrionalis)**, held at the campaign start by [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,300 · **Buildings:** 9
 
@@ -43,7 +43,7 @@ The settlement of the region of **[Nigiria Septentrionalis](/Tarnholm/ris-wiki/w
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_light_cavalry.png" alt="" width="41" height="56"> | [**Kushite Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-kushite_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,341 | 540 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_spearmen.png" alt="" width="41" height="56"> | [**Kushite Spearmen**](/Tarnholm/ris-wiki/wiki/units-kushite_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,486 | 544 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

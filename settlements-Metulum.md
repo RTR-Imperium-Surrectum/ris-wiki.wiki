@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapodia)**, held at the campaign start by [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**.
+The settlement of the region of **[Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapodia)**, held at the campaign start by [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,300 · **Buildings:** 9
 
@@ -45,15 +45,15 @@ The settlement of the region of **[Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapo
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_peltasts.png" alt="" width="41" height="56"> | [**Slave Javelinmen**](/Tarnholm/ris-wiki/wiki/units-illyrian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 806 | 295 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_slingers.png" alt="" width="41" height="56"> | [**Slave Slingers**](/Tarnholm/ris-wiki/wiki/units-illyrian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
 
-**1 more unit is raised here once something changes** — greyed out below, grouped by what each is waiting on.
+**1 more unit is raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on the [Iapodian Swordsmen Reform](/Tarnholm/ris-wiki/wiki/reforms-iapodian_reform)** — 1 unit
+**Waiting on the [Iapodian Swordsmen Reform](/Tarnholm/ris-wiki/wiki/reforms-iapodian_reform)** (1 unit)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iapodian_swordsmen.png" alt="" width="41" height="56"> | [**Iapodian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-iapodian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,875 | 686 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

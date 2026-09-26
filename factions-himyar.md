@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab)
-- **3** settlements
-- capital **Sapphar**
+- **[3 settlements](#starting-settlements)**
+- capital **[Sapphar](/Tarnholm/ris-wiki/wiki/settlements-Sapphar)**
 - **5,900** people
-- **2** characters
-- **20** faction units
-- **432** regional units
+- **[2 characters](#starting-characters)**
+- **[20 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -45,11 +45,11 @@ Himyar begins with **3 settlements** and **5,900** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Sapphar](/Tarnholm/ris-wiki/wiki/settlements-Sapphar), in [Homeritis](/Tarnholm/ris-wiki/wiki/regions-Homeritis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Sapphar](/Tarnholm/ris-wiki/wiki/settlements-Sapphar), in [Homeritis](/Tarnholm/ris-wiki/wiki/regions-Homeritis)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Mesala](/Tarnholm/ris-wiki/wiki/settlements-Mesala), in [Anatolike Homeritis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Homeritis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Mesala](/Tarnholm/ris-wiki/wiki/settlements-Mesala), in [Anatolike Homeritis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Homeritis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
-**[Arabias Emporion](/Tarnholm/ris-wiki/wiki/settlements-Arabias_Emporion), in [Eudaimon Arabia](/Tarnholm/ris-wiki/wiki/regions-Eudaimon_Arabia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Arabias Emporion](/Tarnholm/ris-wiki/wiki/settlements-Arabias_Emporion), in [Eudaimon Arabia](/Tarnholm/ris-wiki/wiki/regions-Eudaimon_Arabia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 
@@ -60,6 +60,14 @@ Himyar's homeland is **3** regions. Only there can it install the [Homeland](/Ta
 ![Homeland of Himyar](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-9f03f626af7d.webp)
 
 [Anatolike Homeritis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Homeritis) · [Eudaimon Arabia](/Tarnholm/ris-wiki/wiki/regions-Eudaimon_Arabia) · [Homeritis](/Tarnholm/ris-wiki/wiki/regions-Homeritis)
+
+## Starting diplomacy
+
+**Allied with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/hadhramaut.png" alt="" width="24" height="24" style="vertical-align:middle"> Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/minaeans.png" alt="" width="24" height="24" style="vertical-align:middle"> Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/qataban.png" alt="" width="24" height="24" style="vertical-align:middle"> Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban)
+
+**At war with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/saba.png" alt="" width="24" height="24" style="vertical-align:middle"> Saba](/Tarnholm/ris-wiki/wiki/factions-saba)
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

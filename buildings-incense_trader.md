@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-4 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Incense Resin Collectors (Urban) → Incense Trader (Urban) → Incense Caravan (Urban) → Incense Exports (Urban)**
 
@@ -40,7 +40,7 @@ Incense not only perfumes the temples but also lines the pockets of those cunnin
 | Minimum settlement | large town |
 | Upgrades to | Incense Trader (Urban) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Incense](/Tarnholm/ris-wiki/wiki/goods-incense)
@@ -73,7 +73,7 @@ The city smells sweeter, and the coin purse heavier, but with great aroma comes 
 | Minimum settlement | city |
 | Upgrades to | Incense Caravan (Urban) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Incense](/Tarnholm/ris-wiki/wiki/goods-incense)
@@ -104,7 +104,7 @@ The sheer scale of this operation may turn heads, just try not to sneeze.
 | Minimum settlement | large city |
 | Upgrades to | Incense Exports (Urban) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Incense](/Tarnholm/ris-wiki/wiki/goods-incense)
@@ -136,7 +136,7 @@ This has become the land where incense travels far and wide, filling foreign lan
 | Build time | 12 turns |
 | Minimum settlement | huge city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Incense](/Tarnholm/ris-wiki/wiki/goods-incense)

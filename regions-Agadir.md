@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Gades](/Tarnholm/ris-wiki/wiki/settlements-Gades)**, held at the campaign start by [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)) — **their capital**. That page has the town —
+**Its settlement is [Gades](/Tarnholm/ris-wiki/wiki/settlements-Gades)**, held at the campaign start by [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 80%, [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 20% · **Trade goods:** Fish ×5, Flax ×3, Pottery ×3, Purple Dye ×2, Salt ×2

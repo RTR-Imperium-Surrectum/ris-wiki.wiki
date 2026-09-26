@@ -87,7 +87,7 @@ offered by **5 pools** covering **21 regions**, at **3,538–3,954 dn** to hire 
 
 ![Where Mercenary Illyrian Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-ee035355da9c.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) · [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) · [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos).
 

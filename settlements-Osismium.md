@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Osismia](/Tarnholm/ris-wiki/wiki/regions-Osismia)**, held at the campaign start by [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
+The settlement of the region of **[Osismia](/Tarnholm/ris-wiki/wiki/regions-Osismia)**, held at the campaign start by [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,900 · **Buildings:** 12
 
@@ -59,7 +59,7 @@ The settlement of the region of **[Osismia](/Tarnholm/ris-wiki/wiki/regions-Osis
 
 </details>
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

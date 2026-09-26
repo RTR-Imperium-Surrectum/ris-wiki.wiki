@@ -7,7 +7,7 @@ Part of the Anatolian group. Held in **7** of 1,305 regions · its people live i
 
 ## Where it is on the map
 
-**7** of the 1,305 regions hold this belief — **0.5%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**7** of the 1,305 regions hold this belief, **0.5%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Anatolian group. Held in **7** of 1,305 regions · its people live i
 | Minority | 1 | 14% |
 
 <details>
-<summary>Majority — 6 regions</summary>
+<summary>Majority: 6 regions</summary>
 
 [Arinna](/Tarnholm/ris-wiki/wiki/regions-Arinna) · [Lykia](/Tarnholm/ris-wiki/wiki/regions-Lykia) · [Myros](/Tarnholm/ris-wiki/wiki/regions-Myros) · [Telmessis](/Tarnholm/ris-wiki/wiki/regions-Telmessis) · [Tlawa](/Tarnholm/ris-wiki/wiki/regions-Tlawa) · [Tsenmure](/Tarnholm/ris-wiki/wiki/regions-Tsenmure)
 
 </details>
 
 <details>
-<summary>Minority — 1 region</summary>
+<summary>Minority: 1 region</summary>
 
 [Phaselia](/Tarnholm/ris-wiki/wiki/regions-Phaselia)
 
@@ -66,7 +66,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

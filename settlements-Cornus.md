@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Balaria](/Tarnholm/ris-wiki/wiki/regions-Balaria)**, held at the campaign start by [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)) — **their capital**.
+The settlement of the region of **[Balaria](/Tarnholm/ris-wiki/wiki/regions-Balaria)**, held at the campaign start by [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,200 · **Buildings:** 11
 
@@ -55,7 +55,7 @@ The settlement of the region of **[Balaria](/Tarnholm/ris-wiki/wiki/regions-Bala
 
 </details>
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

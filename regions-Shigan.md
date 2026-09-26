@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Siga](/Tarnholm/ris-wiki/wiki/settlements-Siga)**, held at the campaign start by [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)) — **their capital**. That page has the town —
+**Its settlement is [Siga](/Tarnholm/ris-wiki/wiki/settlements-Siga)**, held at the campaign start by [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 60%, [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 40% · **Trade goods:** Horses ×2, Sheep ×2, Olives

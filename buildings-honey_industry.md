@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-4 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Beekepers (Rural) → Mead Brewer (Rural) → Wax Workshop (Rural) → Honey and Wax Exports (Rural)**
 
@@ -42,7 +42,7 @@ A small price to pay for such sweetness!
 | Minimum settlement | town |
 | Upgrades to | Mead Brewer (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
 - Only one rural industry building per settlement: no other may already be built or being built here
@@ -73,7 +73,7 @@ So, as you sip your mead, remember: someone had to wrestle a few hundred bees fo
 | Minimum settlement | large town |
 | Upgrades to | Wax Workshop (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -105,7 +105,7 @@ This has truly become a sweet empire of hives producing liquid gold that even th
 | Minimum settlement | city |
 | Upgrades to | Honey and Wax Exports (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -139,7 +139,7 @@ The bees may be small, but their impact is mighty, they’ve made this region fa
 | Build time | 6 turns |
 | Minimum settlement | large city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)

@@ -7,7 +7,7 @@ Part of the Arab group. Held in **83** of 1,305 regions · its people live in **
 
 ## Where it is on the map
 
-**83** of the 1,305 regions hold this belief — **6.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**83** of the 1,305 regions hold this belief, **6.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Arab group. Held in **83** of 1,305 regions · its people live in **
 | Minority | 13 | 16% |
 
 <details>
-<summary>Majority — 70 regions</summary>
+<summary>Majority: 70 regions</summary>
 
 [Aboukaia-Leanitaia](/Tarnholm/ris-wiki/wiki/regions-Aboukaia-Leanitaia) · [Adramitia](/Tarnholm/ris-wiki/wiki/regions-Adramitia) · [Agraia-Agoubenia](/Tarnholm/ris-wiki/wiki/regions-Agraia-Agoubenia) · [Aidaia](/Tarnholm/ris-wiki/wiki/regions-Aidaia) · [Ailanitos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ailanitos_Kolpos) · [Aisitaia](/Tarnholm/ris-wiki/wiki/regions-Aisitaia) · [Anatolike Chatramonitaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chatramonitaia) · [Anatolike Homeritis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Homeritis) · [Anatolike Omanitis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Omanitis) · [Arabike Aigyptos](/Tarnholm/ris-wiki/wiki/regions-Arabike_Aigyptos) · [Auranitis](/Tarnholm/ris-wiki/wiki/regions-Auranitis) · [Banizomeneia](/Tarnholm/ris-wiki/wiki/regions-Banizomeneia) · [Boreia Minaia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Minaia) · [Chaldaia](/Tarnholm/ris-wiki/wiki/regions-Chaldaia) · [Chattenia](/Tarnholm/ris-wiki/wiki/regions-Chattenia) · [Chrysorrhoas](/Tarnholm/ris-wiki/wiki/regions-Chrysorrhoas) · [Dioskoridou Nesos](/Tarnholm/ris-wiki/wiki/regions-Dioskoridou_Nesos) · [Elisaria](/Tarnholm/ris-wiki/wiki/regions-Elisaria) · [Entos Smyrnophoros](/Tarnholm/ris-wiki/wiki/regions-Entos_Smyrnophoros) · [Erythra Thalassa](/Tarnholm/ris-wiki/wiki/regions-Erythra_Thalassa) · [Eudaimon Arabia](/Tarnholm/ris-wiki/wiki/regions-Eudaimon_Arabia) · [Gazaia](/Tarnholm/ris-wiki/wiki/regions-Gazaia) · [Gerrhaia](/Tarnholm/ris-wiki/wiki/regions-Gerrhaia) · [Haribut](/Tarnholm/ris-wiki/wiki/regions-Haribut) · [Hesperos Arabia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Arabia) · [Hesperos Chattenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chattenia) · [Homeritis](/Tarnholm/ris-wiki/wiki/regions-Homeritis) · [Ikaros](/Tarnholm/ris-wiki/wiki/regions-Ikaros) · [Iobaritaia](/Tarnholm/ris-wiki/wiki/regions-Iobaritaia) · [Kassanitis](/Tarnholm/ris-wiki/wiki/regions-Kassanitis) · [Katharrheia](/Tarnholm/ris-wiki/wiki/regions-Katharrheia) · [Kattabaneia](/Tarnholm/ris-wiki/wiki/regions-Kattabaneia) · [Kauchabenia](/Tarnholm/ris-wiki/wiki/regions-Kauchabenia) · [Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia) · [Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat) · [Libanophoria](/Tarnholm/ris-wiki/wiki/regions-Libanophoria) · [Manahiytim](/Tarnholm/ris-wiki/wiki/regions-Manahiytim) · [Mapharitis](/Tarnholm/ris-wiki/wiki/regions-Mapharitis) · [Marda](/Tarnholm/ris-wiki/wiki/regions-Marda) · [Martenia-Orchenia](/Tarnholm/ris-wiki/wiki/regions-Martenia-Orchenia) · [Massyas](/Tarnholm/ris-wiki/wiki/regions-Massyas) · [Nagran](/Tarnholm/ris-wiki/wiki/regions-Nagran) · [Nalhan](/Tarnholm/ris-wiki/wiki/regions-Nalhan) · [Nashaq](/Tarnholm/ris-wiki/wiki/regions-Nashaq) · [Notia Elisaria](/Tarnholm/ris-wiki/wiki/regions-Notia_Elisaria) · [Notia Lechienia](/Tarnholm/ris-wiki/wiki/regions-Notia_Lechienia) · [Notia Omanitis](/Tarnholm/ris-wiki/wiki/regions-Notia_Omanitis) · [Notia Sarakenia](/Tarnholm/ris-wiki/wiki/regions-Notia_Sarakenia) · [Omana Kolpos](/Tarnholm/ris-wiki/wiki/regions-Omana_Kolpos) · [Omanitis](/Tarnholm/ris-wiki/wiki/regions-Omanitis) · [Palmyrene](/Tarnholm/ris-wiki/wiki/regions-Palmyrene) · [Pharanitaia](/Tarnholm/ris-wiki/wiki/regions-Pharanitaia) · [Qarnawu](/Tarnholm/ris-wiki/wiki/regions-Qarnawu) · [Raqemo](/Tarnholm/ris-wiki/wiki/regions-Raqemo) · [Raybun](/Tarnholm/ris-wiki/wiki/regions-Raybun) · [Rhaabenia-Masania](/Tarnholm/ris-wiki/wiki/regions-Rhaabenia-Masania) · [Rhambaia](/Tarnholm/ris-wiki/wiki/regions-Rhambaia) · [Sabaia](/Tarnholm/ris-wiki/wiki/regions-Sabaia) · [Sabaike Aithiopia](/Tarnholm/ris-wiki/wiki/regions-Sabaike_Aithiopia) · [Sachalites Kolpos](/Tarnholm/ris-wiki/wiki/regions-Sachalites_Kolpos) · [Sarakenia](/Tarnholm/ris-wiki/wiki/regions-Sarakenia) · [Skenitaia](/Tarnholm/ris-wiki/wiki/regions-Skenitaia) · [Swirwakh](/Tarnholm/ris-wiki/wiki/regions-Swirwakh) · [Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia) · [Tingene](/Tarnholm/ris-wiki/wiki/regions-Tingene) · [Trachonitis](/Tarnholm/ris-wiki/wiki/regions-Trachonitis) · [Tylos](/Tarnholm/ris-wiki/wiki/regions-Tylos) · [Yathil](/Tarnholm/ris-wiki/wiki/regions-Yathil) · [Yathrib](/Tarnholm/ris-wiki/wiki/regions-Yathrib) · [Zabadaia](/Tarnholm/ris-wiki/wiki/regions-Zabadaia)
 
 </details>
 
 <details>
-<summary>Minority — 13 regions</summary>
+<summary>Minority: 13 regions</summary>
 
 [Abilene](/Tarnholm/ris-wiki/wiki/regions-Abilene) · [Ankobaritis](/Tarnholm/ris-wiki/wiki/regions-Ankobaritis) · [Arka](/Tarnholm/ris-wiki/wiki/regions-Arka) · [Boreia Trogodytike](/Tarnholm/ris-wiki/wiki/regions-Boreia_Trogodytike) · [Deire](/Tarnholm/ris-wiki/wiki/regions-Deire) · [Epi Theron](/Tarnholm/ris-wiki/wiki/regions-Epi_Theron) · [Heroon Kolpos](/Tarnholm/ris-wiki/wiki/regions-Heroon_Kolpos) · [Idoumaia](/Tarnholm/ris-wiki/wiki/regions-Idoumaia) · [Madabitis](/Tarnholm/ris-wiki/wiki/regions-Madabitis) · [Nikephoreia](/Tarnholm/ris-wiki/wiki/regions-Nikephoreia) · [Orchoe](/Tarnholm/ris-wiki/wiki/regions-Orchoe) · [Pelousiake](/Tarnholm/ris-wiki/wiki/regions-Pelousiake) · [Rabat Xaman](/Tarnholm/ris-wiki/wiki/regions-Rabat_Xaman)
 
@@ -156,7 +156,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

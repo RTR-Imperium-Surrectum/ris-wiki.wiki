@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Torone](/Tarnholm/ris-wiki/wiki/settlements-Torone)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town —
+**Its settlement is [Torone](/Tarnholm/ris-wiki/wiki/settlements-Torone)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 100% · **Trade goods:** Pitch, Bitumen & Tars ×3, Stone

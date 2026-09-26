@@ -42,7 +42,7 @@ The settlement of the region of **[Paralia](/Tarnholm/ris-wiki/wiki/regions-Para
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/asian_slingers.png" alt="" width="41" height="56"> | [**Asian Slingers**](/Tarnholm/ris-wiki/wiki/units-asian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 916 | 335 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/judaean_spearmen.png" alt="" width="41" height="56"> | [**Judaean Spearmen**](/Tarnholm/ris-wiki/wiki/units-judaean_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,768 | 647 |
 
-**14 more units once the building is up** — greyed out, with what each needs.
+**14 more units once the building is up**, greyed out, with what each needs.
 
 <details>
 <summary>14 units this settlement raises once you build for them</summary>

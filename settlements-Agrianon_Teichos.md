@@ -34,7 +34,7 @@ The settlement of the region of **[Agriania](/Tarnholm/ris-wiki/wiki/regions-Agr
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_peltasts.png" alt="" width="41" height="56"> | [**Thracian Peltasts**](/Tarnholm/ris-wiki/wiki/units-thracian_peltasts) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,029 | 377 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_slingers.png" alt="" width="41" height="56"> | [**Thracian Slingers**](/Tarnholm/ris-wiki/wiki/units-thracian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 912 | 334 |
 
-**13 more units once the building is up** — greyed out, with what each needs.
+**13 more units once the building is up**, greyed out, with what each needs.
 
 <details>
 <summary>13 units this settlement raises once you build for them</summary>

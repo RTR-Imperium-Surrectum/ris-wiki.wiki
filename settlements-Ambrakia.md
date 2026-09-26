@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ambrakikos_Kolpos)**, held at the campaign start by [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)) — **their capital**.
+The settlement of the region of **[Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ambrakikos_Kolpos)**, held at the campaign start by [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,600 · **Buildings:** 14
 
@@ -60,16 +60,16 @@ The settlement of the region of **[Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/re
 
 </details>
 
-**2 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
+**2 more units are raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on the [Epirote Reforms](/Tarnholm/ris-wiki/wiki/reforms-epirus_reforms)** — 2 units
+**Waiting on the [Epirote Reforms](/Tarnholm/ris-wiki/wiki/reforms-epirus_reforms)** (2 units)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aspidophoroi.png" alt="" width="41" height="56"> | [**Aspidophoroi**](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,004 | 807 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="" width="41" height="56"> | [**Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,107 | 848 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Insubria](/Tarnholm/ris-wiki/wiki/regions-Insubria)**, held at the campaign start by [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
+The settlement of the region of **[Insubria](/Tarnholm/ris-wiki/wiki/regions-Insubria)**, held at the campaign start by [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,400 · **Buildings:** 13
 
@@ -60,7 +60,7 @@ The settlement of the region of **[Insubria](/Tarnholm/ris-wiki/wiki/regions-Ins
 
 </details>
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

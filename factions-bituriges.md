@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **3** settlements
-- capital **Avaricum**
+- **[3 settlements](#starting-settlements)**
+- capital **[Avaricum](/Tarnholm/ris-wiki/wiki/settlements-Avaricum)**
 - **7,500** people
-- **2** characters
-- **19** faction units
-- **431** regional units
+- **[2 characters](#starting-characters)**
+- **[19 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -45,11 +45,11 @@ Bituriges begins with **3 settlements** and **7,500** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Avaricum](/Tarnholm/ris-wiki/wiki/settlements-Avaricum), in [Biturigia](/Tarnholm/ris-wiki/wiki/regions-Biturigia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Avaricum](/Tarnholm/ris-wiki/wiki/settlements-Avaricum), in [Biturigia](/Tarnholm/ris-wiki/wiki/regions-Biturigia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Argentomagus](/Tarnholm/ris-wiki/wiki/settlements-Argentomagus), in [Biturigia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Biturigia_Meridionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
+**[Argentomagus](/Tarnholm/ris-wiki/wiki/settlements-Argentomagus), in [Biturigia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Biturigia_Meridionalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
-**[Leprosum](/Tarnholm/ris-wiki/wiki/settlements-Leprosum), in [Biturigia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Biturigia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Leprosum](/Tarnholm/ris-wiki/wiki/settlements-Leprosum), in [Biturigia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Biturigia_Occidentalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -60,6 +60,14 @@ Bituriges's homeland is **3** regions. Only there can it install the [Homeland](
 ![Homeland of Bituriges](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-f8860e66782b.webp)
 
 [Biturigia](/Tarnholm/ris-wiki/wiki/regions-Biturigia) · [Biturigia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Biturigia_Meridionalis) · [Biturigia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Biturigia_Occidentalis)
+
+## Starting diplomacy
+
+**Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/aedui.png" alt="" width="24" height="24" style="vertical-align:middle"> Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/arverni.png" alt="" width="24" height="24" style="vertical-align:middle"> Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

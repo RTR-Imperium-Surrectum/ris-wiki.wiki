@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Sulphur Mine (Industry) → Extensive Sulphur Mine (Industry) → Sulphur Fumigant Exports (Industry)**
 
@@ -35,7 +35,7 @@ Miners brave toxic fumes and volcanic lava (the worst job, really) to harvest th
 | Minimum settlement | large town |
 | Upgrades to | Extensive Sulphur Mine (Industry) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
@@ -52,8 +52,8 @@ Miners brave toxic fumes and volcanic lava (the worst job, really) to harvest th
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +3 taxable income — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Tax bonus is due to local slave trade or factionwide supply — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +3 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
@@ -76,7 +76,7 @@ Scrapping the volcanic vents has long since exhausted all the surface deposits a
 | Minimum settlement | city |
 | Upgrades to | Sulphur Fumigant Exports (Industry) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
@@ -93,8 +93,8 @@ Scrapping the volcanic vents has long since exhausted all the surface deposits a
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +8 taxable income — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Tax bonus is due to local slave trade or factionwide supply — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +8 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
@@ -116,7 +116,7 @@ Meanwhile the miners here, many of them children and the enslaved, breathe poiso
 | Build time | 6 turns |
 | Minimum settlement | large city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
@@ -135,8 +135,8 @@ Meanwhile the miners here, many of them children and the enslaved, breathe poiso
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +10 taxable income — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
-- Tax bonus is due to local slave trade or factionwide supply — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +10 taxable income, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply, only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 

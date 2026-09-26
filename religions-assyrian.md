@@ -7,7 +7,7 @@ Part of the Assyrian group. Held in **43** of 1,305 regions · its people live i
 
 ## Where it is on the map
 
-**43** of the 1,305 regions hold this belief — **3.3%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**43** of the 1,305 regions hold this belief, **3.3%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Assyrian group. Held in **43** of 1,305 regions · its people live i
 | Minority | 23 | 53% |
 
 <details>
-<summary>Majority — 20 regions</summary>
+<summary>Majority: 20 regions</summary>
 
 [Abilene](/Tarnholm/ris-wiki/wiki/regions-Abilene) · [Arbelitis](/Tarnholm/ris-wiki/wiki/regions-Arbelitis) · [Arrhapachitis](/Tarnholm/ris-wiki/wiki/regions-Arrhapachitis) · [Artakene](/Tarnholm/ris-wiki/wiki/regions-Artakene) · [Assyria](/Tarnholm/ris-wiki/wiki/regions-Assyria) · [Bambyke](/Tarnholm/ris-wiki/wiki/regions-Bambyke) · [Damashq](/Tarnholm/ris-wiki/wiki/regions-Damashq) · [Emesene](/Tarnholm/ris-wiki/wiki/regions-Emesene) · [Hesperos Sophene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Sophene) · [Kato Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kato_Kommagene) · [Khalab](/Tarnholm/ris-wiki/wiki/regions-Khalab) · [Khamat](/Tarnholm/ris-wiki/wiki/regions-Khamat) · [Kharranu](/Tarnholm/ris-wiki/wiki/regions-Kharranu) · [Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kommagene) · [Madabitis](/Tarnholm/ris-wiki/wiki/regions-Madabitis) · [Massyas Pedion](/Tarnholm/ris-wiki/wiki/regions-Massyas_Pedion) · [Mygdonia-Syria](/Tarnholm/ris-wiki/wiki/regions-Mygdonia-Syria) · [Ninawa](/Tarnholm/ris-wiki/wiki/regions-Ninawa) · [Peraia](/Tarnholm/ris-wiki/wiki/regions-Peraia) · [Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene)
 
 </details>
 
 <details>
-<summary>Minority — 23 regions</summary>
+<summary>Minority: 23 regions</summary>
 
 [Anatolike Chalybonitis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chalybonitis) · [Anthemousia](/Tarnholm/ris-wiki/wiki/regions-Anthemousia) · [Apamene](/Tarnholm/ris-wiki/wiki/regions-Apamene) · [Apolloniatis-Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Apolloniatis-Mesopotamia) · [Arka](/Tarnholm/ris-wiki/wiki/regions-Arka) · [Ashqalon](/Tarnholm/ris-wiki/wiki/regions-Ashqalon) · [Belos](/Tarnholm/ris-wiki/wiki/regions-Belos) · [Chrysorrhoas](/Tarnholm/ris-wiki/wiki/regions-Chrysorrhoas) · [Gaulanitis](/Tarnholm/ris-wiki/wiki/regions-Gaulanitis) · [Gordyene](/Tarnholm/ris-wiki/wiki/regions-Gordyene) · [Kyrrhestike](/Tarnholm/ris-wiki/wiki/regions-Kyrrhestike) · [Leuke Akte](/Tarnholm/ris-wiki/wiki/regions-Leuke_Akte) · [Massyas](/Tarnholm/ris-wiki/wiki/regions-Massyas) · [Nikephoreia](/Tarnholm/ris-wiki/wiki/regions-Nikephoreia) · [Notia Gordyene](/Tarnholm/ris-wiki/wiki/regions-Notia_Gordyene) · [Ombites Nomos](/Tarnholm/ris-wiki/wiki/regions-Ombites_Nomos) · [Osrhoene](/Tarnholm/ris-wiki/wiki/regions-Osrhoene) · [Palmyrene](/Tarnholm/ris-wiki/wiki/regions-Palmyrene) · [Pieria-Syria](/Tarnholm/ris-wiki/wiki/regions-Pieria-Syria) · [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria) · [Tingene](/Tarnholm/ris-wiki/wiki/regions-Tingene) · [Trachonitis](/Tarnholm/ris-wiki/wiki/regions-Trachonitis) · [Zeugma-Euphrates](/Tarnholm/ris-wiki/wiki/regions-Zeugma-Euphrates)
 
@@ -86,7 +86,7 @@ Part of the Assyrian group. Held in **43** of 1,305 regions · its people live i
 
 </details>
 
-In **3** regions its people live but do not hold the belief — [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat).
+In **3** regions its people live but do not hold the belief: [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat).
 
 ## Who follows it
 

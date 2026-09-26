@@ -30,7 +30,7 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 15 against 13.
+> Its **secondary** attack is the stronger one: 15 against 13.
 
 | | Primary | Secondary |
 |---|---|---|

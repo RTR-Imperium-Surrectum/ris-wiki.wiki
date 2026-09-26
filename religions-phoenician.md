@@ -7,7 +7,7 @@ Part of the Phoenician group. Held in **88** of 1,305 regions · its people live
 
 ## Where it is on the map
 
-**88** of the 1,305 regions hold this belief — **6.7%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**88** of the 1,305 regions hold this belief, **6.7%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Phoenician group. Held in **88** of 1,305 regions · its people live
 | Minority | 32 | 36% |
 
 <details>
-<summary>Majority — 56 regions</summary>
+<summary>Majority: 56 regions</summary>
 
 [Adrumet](/Tarnholm/ris-wiki/wiki/regions-Adrumet) · [Agadir](/Tarnholm/ris-wiki/wiki/regions-Agadir) · [Ake](/Tarnholm/ris-wiki/wiki/regions-Ake) · [Arik](/Tarnholm/ris-wiki/wiki/regions-Arik) · [Arka](/Tarnholm/ris-wiki/wiki/regions-Arka) · [Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat) · [Ashdud](/Tarnholm/ris-wiki/wiki/regions-Ashdud) · [Ashqalon](/Tarnholm/ris-wiki/wiki/regions-Ashqalon) · [Aspis](/Tarnholm/ris-wiki/wiki/regions-Aspis) · [Ay-Khol](/Tarnholm/ris-wiki/wiki/regions-Ay-Khol) · [Baliares Maiores](/Tarnholm/ris-wiki/wiki/regions-Baliares_Maiores) · [Bastetania Maritima](/Tarnholm/ris-wiki/wiki/regions-Bastetania_Maritima) · [Beruta](/Tarnholm/ris-wiki/wiki/regions-Beruta) · [Boreia Palaistine](/Tarnholm/ris-wiki/wiki/regions-Boreia_Palaistine) · [Bracheion](/Tarnholm/ris-wiki/wiki/regions-Bracheion) · [Calpe](/Tarnholm/ris-wiki/wiki/regions-Calpe) · [Epichos](/Tarnholm/ris-wiki/wiki/regions-Epichos) · [Epikrateia](/Tarnholm/ris-wiki/wiki/regions-Epikrateia) · [Gadaris](/Tarnholm/ris-wiki/wiki/regions-Gadaris) · [Gebal](/Tarnholm/ris-wiki/wiki/regions-Gebal) · [Idoumaia](/Tarnholm/ris-wiki/wiki/regions-Idoumaia) · [Ikosim](/Tarnholm/ris-wiki/wiki/regions-Ikosim) · [Karaly](/Tarnholm/ris-wiki/wiki/regions-Karaly) · [Kitiy](/Tarnholm/ris-wiki/wiki/regions-Kitiy) · [Kyrnos](/Tarnholm/ris-wiki/wiki/regions-Kyrnos) · [Lepqi Adir](/Tarnholm/ris-wiki/wiki/regions-Lepqi_Adir) · [Lepqi Zaxyirt](/Tarnholm/ris-wiki/wiki/regions-Lepqi_Zaxyirt) · [Liksho](/Tarnholm/ris-wiki/wiki/regions-Liksho) · [Malaka](/Tarnholm/ris-wiki/wiki/regions-Malaka) · [Maleth](/Tarnholm/ris-wiki/wiki/regions-Maleth) · [Maqoma Zaxyir](/Tarnholm/ris-wiki/wiki/regions-Maqoma_Zaxyir) · [Olbiana-Sardinia](/Tarnholm/ris-wiki/wiki/regions-Olbiana-Sardinia) · [Qart-Khadasht](/Tarnholm/ris-wiki/wiki/regions-Qart-Khadasht) · [Qart-Khadasht biShardana](/Tarnholm/ris-wiki/wiki/regions-Qart-Khadasht_biShardana) · [Qart-Khadasht Zaxyir](/Tarnholm/ris-wiki/wiki/regions-Qart-Khadasht_Zaxyir) · [Rabat Xaman](/Tarnholm/ris-wiki/wiki/regions-Rabat_Xaman) · [Rush Adir](/Tarnholm/ris-wiki/wiki/regions-Rush_Adir) · [Rushikade](/Tarnholm/ris-wiki/wiki/regions-Rushikade) · [Salda](/Tarnholm/ris-wiki/wiki/regions-Salda) · [Shigan](/Tarnholm/ris-wiki/wiki/regions-Shigan) · [Sulky](/Tarnholm/ris-wiki/wiki/regions-Sulky) · [Syrtis](/Tarnholm/ris-wiki/wiki/regions-Syrtis) · [Thapsos](/Tarnholm/ris-wiki/wiki/regions-Thapsos) · [Thipaxatan](/Tarnholm/ris-wiki/wiki/regions-Thipaxatan) · [Ting](/Tarnholm/ris-wiki/wiki/regions-Ting) · [Tunesia](/Tarnholm/ris-wiki/wiki/regions-Tunesia) · [Ubusia](/Tarnholm/ris-wiki/wiki/regions-Ubusia) · [Woyxat](/Tarnholm/ris-wiki/wiki/regions-Woyxat) · [Xatiq](/Tarnholm/ris-wiki/wiki/regions-Xatiq) · [Xupon](/Tarnholm/ris-wiki/wiki/regions-Xupon) · [Xupon Zaxyir](/Tarnholm/ris-wiki/wiki/regions-Xupon_Zaxyir) · [Zabrutuxun](/Tarnholm/ris-wiki/wiki/regions-Zabrutuxun) · [Zekzi](/Tarnholm/ris-wiki/wiki/regions-Zekzi) · [Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun) · [Ziz](/Tarnholm/ris-wiki/wiki/regions-Ziz) · [Zur](/Tarnholm/ris-wiki/wiki/regions-Zur)
 
 </details>
 
 <details>
-<summary>Minority — 32 regions</summary>
+<summary>Minority: 32 regions</summary>
 
 [Abilene](/Tarnholm/ris-wiki/wiki/regions-Abilene) · [Aestuarium Baeticum](/Tarnholm/ris-wiki/wiki/regions-Aestuarium_Baeticum) · [Altiburosh](/Tarnholm/ris-wiki/wiki/regions-Altiburosh) · [Amathousia](/Tarnholm/ris-wiki/wiki/regions-Amathousia) · [Apamene](/Tarnholm/ris-wiki/wiki/regions-Apamene) · [Ay-Bushim](/Tarnholm/ris-wiki/wiki/regions-Ay-Bushim) · [Bebaxal](/Tarnholm/ris-wiki/wiki/regions-Bebaxal) · [Celticia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Meridionalis) · [Corsicosardinia](/Tarnholm/ris-wiki/wiki/regions-Corsicosardinia) · [Gazaia](/Tarnholm/ris-wiki/wiki/regions-Gazaia) · [Hasta](/Tarnholm/ris-wiki/wiki/regions-Hasta) · [Kirthan](/Tarnholm/ris-wiki/wiki/regions-Kirthan) · [Leuke Akte](/Tarnholm/ris-wiki/wiki/regions-Leuke_Akte) · [Madabitis](/Tarnholm/ris-wiki/wiki/regions-Madabitis) · [Maktarxim](/Tarnholm/ris-wiki/wiki/regions-Maktarxim) · [Massylia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Massylia_Occidentalis) · [Massylia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Massylia_Septentrionalis) · [Mastienia](/Tarnholm/ris-wiki/wiki/regions-Mastienia) · [Mauretania](/Tarnholm/ris-wiki/wiki/regions-Mauretania) · [Mauretania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Mauretania_Orientalis) · [Mauretania Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Mauretania_Septentrionalis) · [Maxya-Ausea](/Tarnholm/ris-wiki/wiki/regions-Maxya-Ausea) · [Nicivia-Suburburia](/Tarnholm/ris-wiki/wiki/regions-Nicivia-Suburburia) · [Paphia](/Tarnholm/ris-wiki/wiki/regions-Paphia) · [Peraia](/Tarnholm/ris-wiki/wiki/regions-Peraia) · [Pieria-Syria](/Tarnholm/ris-wiki/wiki/regions-Pieria-Syria) · [Salamina](/Tarnholm/ris-wiki/wiki/regions-Salamina) · [Shaxalat](/Tarnholm/ris-wiki/wiki/regions-Shaxalat) · [Sikelia](/Tarnholm/ris-wiki/wiki/regions-Sikelia) · [Tobgaxag](/Tarnholm/ris-wiki/wiki/regions-Tobgaxag) · [Vagensia](/Tarnholm/ris-wiki/wiki/regions-Vagensia) · [Zama Meizon](/Tarnholm/ris-wiki/wiki/regions-Zama_Meizon)
 
@@ -136,7 +136,7 @@ Part of the Phoenician group. Held in **88** of 1,305 regions · its people live
 
 </details>
 
-In **8** regions its people live but do not hold the belief — [Macaea](/Tarnholm/ris-wiki/wiki/regions-Macaea), [Musulamia](/Tarnholm/ris-wiki/wiki/regions-Musulamia), [Massylia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Massylia_Meridionalis), [Contestania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Contestania_Orientalis), [Thasos](/Tarnholm/ris-wiki/wiki/regions-Thasos), [Aipeia](/Tarnholm/ris-wiki/wiki/regions-Aipeia), [Khalab](/Tarnholm/ris-wiki/wiki/regions-Khalab), [Hesperos Arabia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Arabia).
+In **8** regions its people live but do not hold the belief: [Macaea](/Tarnholm/ris-wiki/wiki/regions-Macaea), [Musulamia](/Tarnholm/ris-wiki/wiki/regions-Musulamia), [Massylia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Massylia_Meridionalis), [Contestania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Contestania_Orientalis), [Thasos](/Tarnholm/ris-wiki/wiki/regions-Thasos), [Aipeia](/Tarnholm/ris-wiki/wiki/regions-Aipeia), [Khalab](/Tarnholm/ris-wiki/wiki/regions-Khalab), [Hesperos Arabia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Arabia).
 
 ## Who follows it
 
@@ -164,7 +164,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

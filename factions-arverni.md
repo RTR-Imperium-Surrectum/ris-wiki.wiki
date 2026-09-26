@@ -19,12 +19,12 @@
 - difficulty **Medium**
 - **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **3** settlements
-- capital **Arvernium**
+- **[3 settlements](#starting-settlements)**
+- capital **[Arvernium](/Tarnholm/ris-wiki/wiki/settlements-Arvernium)**
 - **10,000** people
-- **4** characters
-- **20** faction units
-- **429** regional units
+- **[4 characters](#starting-characters)**
+- **[20 faction units](#faction-units)**
+- **[429 regional units](#regional-units)**
 
 </div>
 
@@ -59,11 +59,11 @@ Arverni begins with **3 settlements** and **10,000** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Arvernium](/Tarnholm/ris-wiki/wiki/settlements-Arvernium), in [Arvernia](/Tarnholm/ris-wiki/wiki/regions-Arvernia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Amphora Maker (Urban)](/Tarnholm/ris-wiki/wiki/buildings-pottery_production), [Sawmill (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
+**[Arvernium](/Tarnholm/ris-wiki/wiki/settlements-Arvernium), in [Arvernia](/Tarnholm/ris-wiki/wiki/regions-Arvernia)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Amphora Maker (Urban)](/Tarnholm/ris-wiki/wiki/buildings-pottery_production), [Sawmill (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
-**[Indiciacum](/Tarnholm/ris-wiki/wiki/settlements-Indiciacum), in [Vellavia-Eleutetia](/Tarnholm/ris-wiki/wiki/regions-Vellavia-Eleutetia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
+**[Indiciacum](/Tarnholm/ris-wiki/wiki/settlements-Indiciacum), in [Vellavia-Eleutetia](/Tarnholm/ris-wiki/wiki/regions-Vellavia-Eleutetia)**: [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
-**[Eborolacum](/Tarnholm/ris-wiki/wiki/settlements-Eborolacum), in [Arvernia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Arvernia_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Eborolacum](/Tarnholm/ris-wiki/wiki/settlements-Eborolacum), in [Arvernia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Arvernia_Septentrionalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -74,6 +74,14 @@ Arverni's homeland is **2** regions. Only there can it install the [Homeland](/T
 ![Homeland of Arverni](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-ce41f25ede31.webp)
 
 [Arvernia](/Tarnholm/ris-wiki/wiki/regions-Arvernia) · [Arvernia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Arvernia_Septentrionalis)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bituriges.png" alt="" width="24" height="24" style="vertical-align:middle"> Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

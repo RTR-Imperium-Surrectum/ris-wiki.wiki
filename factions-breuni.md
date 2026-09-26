@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **1** settlement
-- capital **Veldidena**
+- **[1 settlement](#starting-settlements)**
+- capital **[Veldidena](/Tarnholm/ris-wiki/wiki/settlements-Veldidena)**
 - **3,500** people
-- **2** characters
-- **18** faction units
-- **435** regional units
+- **[2 characters](#starting-characters)**
+- **[18 faction units](#faction-units)**
+- **[435 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Breuni begins with **1 settlement** and **3,500** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Veldidena](/Tarnholm/ris-wiki/wiki/settlements-Veldidena), in [Breunia](/Tarnholm/ris-wiki/wiki/regions-Breunia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Veldidena](/Tarnholm/ris-wiki/wiki/settlements-Veldidena), in [Breunia](/Tarnholm/ris-wiki/wiki/regions-Breunia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 
@@ -54,6 +54,12 @@ Breuni's homeland is **1** region. Only there can it install the [Homeland](/Tar
 ![Homeland of Breuni](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-7d19b9f79eaf.webp)
 
 [Breunia](/Tarnholm/ris-wiki/wiki/regions-Breunia)
+
+## Starting diplomacy
+
+Breuni begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

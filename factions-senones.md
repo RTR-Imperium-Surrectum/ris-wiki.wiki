@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **3** settlements
-- capital **Agedincum**
+- **[3 settlements](#starting-settlements)**
+- capital **[Agedincum](/Tarnholm/ris-wiki/wiki/settlements-Agedincum)**
 - **8,900** people
-- **2** characters
-- **19** faction units
-- **431** regional units
+- **[2 characters](#starting-characters)**
+- **[19 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -45,11 +45,11 @@ Senones begins with **3 settlements** and **8,900** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Agedincum](/Tarnholm/ris-wiki/wiki/settlements-Agedincum), in [Senonia](/Tarnholm/ris-wiki/wiki/regions-Senonia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Grain Export Silos (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Brewing Quarter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-grain_industry)
+**[Agedincum](/Tarnholm/ris-wiki/wiki/settlements-Agedincum), in [Senonia](/Tarnholm/ris-wiki/wiki/regions-Senonia)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Grain Export Silos (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Brewing Quarter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-grain_industry)
 
-**[Senonium](/Tarnholm/ris-wiki/wiki/settlements-Senonium), in [Senonia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Senonia_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Senonium](/Tarnholm/ris-wiki/wiki/settlements-Senonium), in [Senonia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Senonia_Septentrionalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Eburobriga](/Tarnholm/ris-wiki/wiki/settlements-Eburobriga), in [Senonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Senonia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Eburobriga](/Tarnholm/ris-wiki/wiki/settlements-Eburobriga), in [Senonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Senonia_Orientalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -60,6 +60,14 @@ Senones's homeland is **3** regions. Only there can it install the [Homeland](/T
 ![Homeland of Senones](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-364000a0f7f4.webp)
 
 [Senonia](/Tarnholm/ris-wiki/wiki/regions-Senonia) · [Senonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Senonia_Orientalis) · [Senonia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Senonia_Septentrionalis)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/aedui.png" alt="" width="24" height="24" style="vertical-align:middle"> Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Segobrigia](/Tarnholm/ris-wiki/wiki/regions-Segobrigia)**, held at the campaign start by [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
+The settlement of the region of **[Segobrigia](/Tarnholm/ris-wiki/wiki/regions-Segobrigia)**, held at the campaign start by [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,200 · **Buildings:** 13
 
@@ -49,7 +49,7 @@ The settlement of the region of **[Segobrigia](/Tarnholm/ris-wiki/wiki/regions-S
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,343 | 541 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/salluvian_swordsmen.png" alt="" width="41" height="56"> | [**Salluvian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-salluvian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,974 | 722 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

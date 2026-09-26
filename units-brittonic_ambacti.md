@@ -30,7 +30,7 @@ This unit needs a description.
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 18 against 15.
+> Its **secondary** attack is the stronger one: 18 against 15.
 
 | | Primary | Secondary |
 |---|---|---|

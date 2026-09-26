@@ -88,7 +88,7 @@ offered by **3 pools** covering **24 regions**, at **4,281–4,774 dn** to hire 
 
 ![Where Mercenary Paionian Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-79d21d82401b.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians).
 

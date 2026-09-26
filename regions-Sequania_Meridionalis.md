@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Brenodurum](/Tarnholm/ris-wiki/wiki/settlements-Brenodurum)**, held at the campaign start by [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
+**Its settlement is [Brenodurum](/Tarnholm/ris-wiki/wiki/settlements-Brenodurum)**, held at the campaign start by [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Iron ×2, Livestock ×2, Gold, Silver

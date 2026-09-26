@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-2 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+2 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **River Ports → Inland Trade centre**
 
@@ -32,7 +32,7 @@ River Ports played an important role in the economy of the ancient world. Most o
 | Minimum settlement | large town |
 | Upgrades to | Inland Trade centre |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has a [Navigable river](/Tarnholm/ris-wiki/wiki/tags-hazards-and-river-trade#navigable-river)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -45,10 +45,10 @@ River Ports played an important role in the economy of the ancient world. Most o
 <details>
 <summary>Show 4 effects that apply only in some circumstances</summary>
 
-- trade level +1 — except when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
-- +1 trade income — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain), [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), [Stone](/Tarnholm/ris-wiki/wiki/goods-stone) or [Marble](/Tarnholm/ris-wiki/wiki/goods-marble), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
-- Additional trade bonus due to bulk resources: grain, timber, stone, marble — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain), [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), [Stone](/Tarnholm/ris-wiki/wiki/goods-stone) or [Marble](/Tarnholm/ris-wiki/wiki/goods-marble)
-- Due to extreme climate this building's effects are disabled during winter — only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- trade level +1, except when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- +1 trade income, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain), [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), [Stone](/Tarnholm/ris-wiki/wiki/goods-stone) or [Marble](/Tarnholm/ris-wiki/wiki/goods-marble), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- Additional trade bonus due to bulk resources: grain, timber, stone, marble, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain), [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), [Stone](/Tarnholm/ris-wiki/wiki/goods-stone) or [Marble](/Tarnholm/ris-wiki/wiki/goods-marble)
+- Due to extreme climate this building's effects are disabled during winter, only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
 
 </details>
 
@@ -66,7 +66,7 @@ The growth of fluvial trade led the Romans to improve their infrastructure. The 
 | Build time | 6 turns |
 | Minimum settlement | city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has a [Navigable river](/Tarnholm/ris-wiki/wiki/tags-hazards-and-river-trade#navigable-river)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -79,11 +79,11 @@ The growth of fluvial trade led the Romans to improve their infrastructure. The 
 <details>
 <summary>Show 5 effects that apply only in some circumstances</summary>
 
-- trade level +2 — except when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
-- +1 trade income — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain), [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), [Stone](/Tarnholm/ris-wiki/wiki/goods-stone) or [Marble](/Tarnholm/ris-wiki/wiki/goods-marble), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
-- +1 population growth — except when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
-- Additional trade bonus due to bulk resources: grain, timber, stone, marble — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain), [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), [Stone](/Tarnholm/ris-wiki/wiki/goods-stone) or [Marble](/Tarnholm/ris-wiki/wiki/goods-marble)
-- Due to extreme climate this building's effects are disabled during winter — only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- trade level +2, except when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- +1 trade income, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain), [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), [Stone](/Tarnholm/ris-wiki/wiki/goods-stone) or [Marble](/Tarnholm/ris-wiki/wiki/goods-marble), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- +1 population growth, except when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- Additional trade bonus due to bulk resources: grain, timber, stone, marble, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain), [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), [Stone](/Tarnholm/ris-wiki/wiki/goods-stone) or [Marble](/Tarnholm/ris-wiki/wiki/goods-marble)
+- Due to extreme climate this building's effects are disabled during winter, only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
 
 </details>
 

@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian)
-- **1** settlement
-- capital **Parnon Taphai**
+- **[1 settlement](#starting-settlements)**
+- capital **[Parnon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Parnon_Taphai)**
 - **4,400** people
-- **3** characters
-- **16** faction units
-- **432** regional units
+- **[3 characters](#starting-characters)**
+- **[16 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -53,7 +53,7 @@ Parni begins with **1 settlement** and **4,400** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Parnon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Parnon_Taphai), in [Parnia](/Tarnholm/ris-wiki/wiki/regions-Parnia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Parnon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Parnon_Taphai), in [Parnia](/Tarnholm/ris-wiki/wiki/regions-Parnia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 
@@ -64,6 +64,14 @@ Parni's homeland is **9** regions. Only there can it install the [Homeland](/Tar
 ![Homeland of Parni](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-c2e3cf2990f9.webp)
 
 [Apauarktikene](/Tarnholm/ris-wiki/wiki/regions-Apauarktikene) · [Komisene](/Tarnholm/ris-wiki/wiki/regions-Komisene) · [Nisaia](/Tarnholm/ris-wiki/wiki/regions-Nisaia) · [Notia Parthia](/Tarnholm/ris-wiki/wiki/regions-Notia_Parthia) · [Parnia](/Tarnholm/ris-wiki/wiki/regions-Parnia) · [Parthia](/Tarnholm/ris-wiki/wiki/regions-Parthia) · [Rhagiane](/Tarnholm/ris-wiki/wiki/regions-Rhagiane) · [Tapyria-Kyrtia](/Tarnholm/ris-wiki/wiki/regions-Tapyria-Kyrtia) · [Xandia-Paria](/Tarnholm/ris-wiki/wiki/regions-Xandia-Paria)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chorasmia.png" alt="" width="24" height="24" style="vertical-align:middle"> Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

@@ -47,15 +47,15 @@ The settlement of the region of **[Sindike](/Tarnholm/ris-wiki/wiki/regions-Sind
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/taurian_archers.png" alt="" width="41" height="56"> | [**Taurian Archers**](/Tarnholm/ris-wiki/wiki/units-taurian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,291 | 473 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/taurian_skirmishers.png" alt="" width="41" height="56"> | [**Taurian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-taurian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 823 | 301 |
 
-**1 more unit is raised here once something changes** — greyed out below, grouped by what each is waiting on.
+**1 more unit is raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on the [Bosporan Thureos Reform](/Tarnholm/ris-wiki/wiki/reforms-bosporan_reforms_1)** — 1 unit
+**Waiting on the [Bosporan Thureos Reform](/Tarnholm/ris-wiki/wiki/reforms-bosporan_reforms_1)** (1 unit)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56"> | [**Thureophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,513 | 609 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

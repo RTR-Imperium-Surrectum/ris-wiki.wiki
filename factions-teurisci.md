@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **2** settlements
-- capital **Teuriscium**
+- **[2 settlements](#starting-settlements)**
+- capital **[Teuriscium](/Tarnholm/ris-wiki/wiki/settlements-Teuriscium)**
 - **4,000** people
-- **2** characters
-- **18** faction units
-- **435** regional units
+- **[2 characters](#starting-characters)**
+- **[18 faction units](#faction-units)**
+- **[435 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Teurisci begins with **2 settlements** and **4,000** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Teuriscium](/Tarnholm/ris-wiki/wiki/settlements-Teuriscium), in [Teuriscia](/Tarnholm/ris-wiki/wiki/regions-Teuriscia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Teuriscium](/Tarnholm/ris-wiki/wiki/settlements-Teuriscium), in [Teuriscia](/Tarnholm/ris-wiki/wiki/regions-Teuriscia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Oppidum Teuriscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Teuriscorum), in [Teuriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Teuriscia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Hemp Farm (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation)
+**[Oppidum Teuriscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Teuriscorum), in [Teuriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Teuriscia_Occidentalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Hemp Farm (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation)
 
 </details>
 
@@ -57,6 +57,14 @@ Teurisci's homeland is **2** regions. Only there can it install the [Homeland](/
 ![Homeland of Teurisci](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-b0c9d47a6682.webp)
 
 [Teuriscia](/Tarnholm/ris-wiki/wiki/regions-Teuriscia) · [Teuriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Teuriscia_Occidentalis)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/taurisci.png" alt="" width="24" height="24" style="vertical-align:middle"> Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

@@ -30,7 +30,7 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 16 against 15.
+> Its **secondary** attack is the stronger one: 16 against 15.
 
 | | Primary | Secondary |
 |---|---|---|

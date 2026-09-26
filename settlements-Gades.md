@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Agadir](/Tarnholm/ris-wiki/wiki/regions-Agadir)**, held at the campaign start by [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)) — **their capital**.
+The settlement of the region of **[Agadir](/Tarnholm/ris-wiki/wiki/regions-Agadir)**, held at the campaign start by [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)), **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 7,800 · **Buildings:** 13
 
@@ -57,16 +57,16 @@ The settlement of the region of **[Agadir](/Tarnholm/ris-wiki/wiki/regions-Agadi
 
 </details>
 
-**2 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
+**2 more units are raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on the [Barcid Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_2)** — 2 units
+**Waiting on the [Barcid Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_2)** (2 units)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/african_infantry.png" alt="" width="41" height="56"> | [**African Infantry**](/Tarnholm/ris-wiki/wiki/units-african_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,572 | 941 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/carthaginian_lonchophoroi.png" alt="" width="41" height="56"> | [**Carthaginian Lonchophoroi**](/Tarnholm/ris-wiki/wiki/units-carthaginian_lonchophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,209 | 808 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

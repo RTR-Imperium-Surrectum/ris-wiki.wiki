@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paphlagonia)**, held at the campaign start by [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia) ([Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian)) — **their capital**.
+The settlement of the region of **[Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paphlagonia)**, held at the campaign start by [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia) ([Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,200 · **Buildings:** 9
 
@@ -43,7 +43,7 @@ The settlement of the region of **[Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_cavalry.png" alt="" width="41" height="56"> | [**Paphlagonian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,795 | 723 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paphlagonian_slingers.png" alt="" width="41" height="56"> | [**Paphlagonian Slingers**](/Tarnholm/ris-wiki/wiki/units-paphlagonian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 913 | 334 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

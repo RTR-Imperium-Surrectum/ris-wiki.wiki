@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Caledonia](/Tarnholm/ris-wiki/wiki/regions-Caledonia)**, held at the campaign start by [Caledonii](/Tarnholm/ris-wiki/wiki/factions-caledonii) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)) — **their capital**.
+The settlement of the region of **[Caledonia](/Tarnholm/ris-wiki/wiki/regions-Caledonia)**, held at the campaign start by [Caledonii](/Tarnholm/ris-wiki/wiki/factions-caledonii) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,200 · **Buildings:** 11
 
@@ -47,7 +47,7 @@ The settlement of the region of **[Caledonia](/Tarnholm/ris-wiki/wiki/regions-Ca
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_spearmen.png" alt="" width="41" height="56"> | [**Brittonic Spearmen**](/Tarnholm/ris-wiki/wiki/units-brittonic_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,493 | 546 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/caledonian_swordsman.png" alt="" width="41" height="56"> | [**Caledonian Swordsmen**](/Tarnholm/ris-wiki/wiki/units-caledonian_swordsman) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,564 | 572 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

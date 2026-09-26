@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Elateia](/Tarnholm/ris-wiki/wiki/settlements-Elateia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Elateia](/Tarnholm/ris-wiki/wiki/settlements-Elateia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) 100% · **Trade goods:** Sheep ×2, Spices ×2

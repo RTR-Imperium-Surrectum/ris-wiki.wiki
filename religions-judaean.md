@@ -7,7 +7,7 @@ Part of the Judaean group. Held in **10** of 1,305 regions · its people live in
 
 ## Where it is on the map
 
-**10** of the 1,305 regions hold this belief — **0.8%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**10** of the 1,305 regions hold this belief, **0.8%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Judaean group. Held in **10** of 1,305 regions · its people live in
 | Minority | 7 | 70% |
 
 <details>
-<summary>Majority — 3 regions</summary>
+<summary>Majority: 3 regions</summary>
 
 [Ioudaia](/Tarnholm/ris-wiki/wiki/regions-Ioudaia) · [Paralia](/Tarnholm/ris-wiki/wiki/regions-Paralia) · [Shamerayin](/Tarnholm/ris-wiki/wiki/regions-Shamerayin)
 
 </details>
 
 <details>
-<summary>Minority — 7 regions</summary>
+<summary>Minority: 7 regions</summary>
 
 [Ano Persia](/Tarnholm/ris-wiki/wiki/regions-Ano_Persia) · [Ashdud](/Tarnholm/ris-wiki/wiki/regions-Ashdud) · [Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Idoumaia](/Tarnholm/ris-wiki/wiki/regions-Idoumaia) · [Madabitis](/Tarnholm/ris-wiki/wiki/regions-Madabitis) · [Ombites Nomos](/Tarnholm/ris-wiki/wiki/regions-Ombites_Nomos) · [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria)
 
@@ -46,7 +46,7 @@ Part of the Judaean group. Held in **10** of 1,305 regions · its people live in
 | [Ombites Nomos](/Tarnholm/ris-wiki/wiki/regions-Ombites_Nomos) | 10% |
 | [Abilene](/Tarnholm/ris-wiki/wiki/regions-Abilene) | 5% |
 
-In **1** region its people live but do not hold the belief — [Abilene](/Tarnholm/ris-wiki/wiki/regions-Abilene).
+In **1** region its people live but do not hold the belief: [Abilene](/Tarnholm/ris-wiki/wiki/regions-Abilene).
 
 ## Who follows it
 
@@ -70,7 +70,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

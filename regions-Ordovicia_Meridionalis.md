@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Oppidum Ordovicum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Ordovicum)**, held at the campaign start by [Ordovices](/Tarnholm/ris-wiki/wiki/factions-ordovices) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)). That page has the town —
+**Its settlement is [Oppidum Ordovicum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Ordovicum)**, held at the campaign start by [Ordovices](/Tarnholm/ris-wiki/wiki/factions-ordovices) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Honey ×2, Lead ×2, Silver

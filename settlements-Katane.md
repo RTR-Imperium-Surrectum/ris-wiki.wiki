@@ -48,7 +48,7 @@ The settlement of the region of **[Katania](/Tarnholm/ris-wiki/wiki/regions-Kata
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/syracusan_hoplites.png" alt="" width="41" height="56"> | [**Syracusan Hoplites**](/Tarnholm/ris-wiki/wiki/units-syracusan_hoplites) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,676 | 613 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/syracusan_neaniskoi.png" alt="" width="41" height="56"> | [**Syracusan Neaniskoi**](/Tarnholm/ris-wiki/wiki/units-syracusan_neaniskoi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,313 | 481 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

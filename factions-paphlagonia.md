@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/paphlagonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian)
-- **1** settlement
-- capital **Gangra**
+- **[1 settlement](#starting-settlements)**
+- capital **[Gangra](/Tarnholm/ris-wiki/wiki/settlements-Gangra)**
 - **3,200** people
-- **2** characters
-- **11** faction units
-- **434** regional units
+- **[2 characters](#starting-characters)**
+- **[11 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Paphlagonia begins with **1 settlement** and **3,200** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Gangra](/Tarnholm/ris-wiki/wiki/settlements-Gangra), in [Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paphlagonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Gangra](/Tarnholm/ris-wiki/wiki/settlements-Gangra), in [Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paphlagonia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 
@@ -54,6 +54,14 @@ Paphlagonia's homeland is **3** regions. Only there can it install the [Homeland
 ![Homeland of Paphlagonia](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-38457c1952ec.webp)
 
 [Boreia Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Paphlagonia) · [Kimiatene](/Tarnholm/ris-wiki/wiki/regions-Kimiatene) · [Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paphlagonia)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/seleucid.png" alt="" width="24" height="24" style="vertical-align:middle"> Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

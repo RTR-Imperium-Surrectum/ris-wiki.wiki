@@ -37,7 +37,7 @@ The settlement of the region of **[Salda](/Tarnholm/ris-wiki/wiki/regions-Salda)
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_light_infantry.png" alt="" width="41" height="56"> | [**Numidian Light Infantry**](/Tarnholm/ris-wiki/wiki/units-numidian_light_infantry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,606 | 588 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_slingers.png" alt="" width="41" height="56"> | [**Numidian Slingers**](/Tarnholm/ris-wiki/wiki/units-numidian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,276 | 467 |
 
-**8 more units once the building is up** — greyed out, with what each needs.
+**8 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

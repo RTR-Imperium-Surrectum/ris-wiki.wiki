@@ -44,16 +44,16 @@ The settlement of the region of **[Peucetia](/Tarnholm/ris-wiki/wiki/regions-Peu
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_principes_early.png" alt="" width="41" height="56"> | [**Principes (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_principes_early) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,373 | 503 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_rorarii.png" alt="" width="41" height="56"> | [**Rorarii**](/Tarnholm/ris-wiki/wiki/units-roman_rorarii) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 804 | 294 |
 
-**2 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
+**2 more units are raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on the [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms)** — 2 units
+**Waiting on the [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms)** (2 units)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legionary_cohort.png" alt="" width="41" height="56"> | [**Legionary Cohort**](/Tarnholm/ris-wiki/wiki/units-legionary_cohort) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,725 | 631 |
 |  | [**Leves Armaturae**](/Tarnholm/ris-wiki/wiki/units-roman_leves_armaturae) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 887 | 325 |
 
-**5 more units once the building is up** — greyed out, with what each needs.
+**5 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Boiodurum](/Tarnholm/ris-wiki/wiki/settlements-Boiodurum)**, held at the campaign start by [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
+**Its settlement is [Boiodurum](/Tarnholm/ris-wiki/wiki/settlements-Boiodurum)**, held at the campaign start by [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Copper ×2, Timber ×2, Amber, Stone

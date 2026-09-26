@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Roads → Paved Roads → Highways**
 
@@ -35,7 +35,7 @@ Military engineers improve these ancient ways a little with simple bridges, a st
 | Minimum settlement | town |
 | Upgrades to | Paved Roads |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
@@ -47,7 +47,7 @@ Military engineers improve these ancient ways a little with simple bridges, a st
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- Due to extreme climate this building's effects are disabled during winter — only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- Due to extreme climate this building's effects are disabled during winter, only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
 
 </details>
 
@@ -64,7 +64,7 @@ These improved roads allow armies to assemble and then meet approaching enemies 
 | Minimum settlement | city |
 | Upgrades to | Highways |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You do not play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) or [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) faction
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -77,7 +77,7 @@ These improved roads allow armies to assemble and then meet approaching enemies 
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- Due to extreme climate this building's effects are disabled during winter — only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- Due to extreme climate this building's effects are disabled during winter, only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
 
 </details>
 
@@ -97,7 +97,7 @@ The straight-line simplicity of these roads hides the genius that has gone into 
 | Build time | 8 turns |
 | Minimum settlement | large city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) or [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -110,7 +110,7 @@ The straight-line simplicity of these roads hides the genius that has gone into 
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- Due to extreme climate this building's effects are disabled during winter — only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- Due to extreme climate this building's effects are disabled during winter, only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
 
 </details>
 

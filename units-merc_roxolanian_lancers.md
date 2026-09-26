@@ -83,7 +83,7 @@ offered by **2 pools** covering **8 regions**, at **6,828–7,600 dn** to hire a
 
 ![Where Mercenary Saka Noble Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-c433074a1110.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria).
 

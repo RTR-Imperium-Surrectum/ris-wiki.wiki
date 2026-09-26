@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Naskos](/Tarnholm/ris-wiki/wiki/settlements-Naskos)**, held at the campaign start by [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)). That page has the town —
+**Its settlement is [Naskos](/Tarnholm/ris-wiki/wiki/settlements-Naskos)**, held at the campaign start by [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Livestock ×2, Perfumes & Medicinal Herbs ×2, Spices

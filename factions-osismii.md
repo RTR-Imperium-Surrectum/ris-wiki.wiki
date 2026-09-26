@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **1** settlement
-- capital **Osismium**
+- **[1 settlement](#starting-settlements)**
+- capital **[Osismium](/Tarnholm/ris-wiki/wiki/settlements-Osismium)**
 - **6,900** people
-- **2** characters
-- **19** faction units
-- **431** regional units
+- **[2 characters](#starting-characters)**
+- **[19 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Osismii begins with **1 settlement** and **6,900** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Osismium](/Tarnholm/ris-wiki/wiki/settlements-Osismium), in [Osismia](/Tarnholm/ris-wiki/wiki/regions-Osismia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production)
+**[Osismium](/Tarnholm/ris-wiki/wiki/settlements-Osismium), in [Osismia](/Tarnholm/ris-wiki/wiki/regions-Osismia)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production)
 
 </details>
 
@@ -54,6 +54,14 @@ Osismii's homeland is **1** region. Only there can it install the [Homeland](/Ta
 ![Homeland of Osismii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-dd615830ae88.webp)
 
 [Osismia](/Tarnholm/ris-wiki/wiki/regions-Osismia)
+
+## Starting diplomacy
+
+**Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/aulerci.png" alt="" width="24" height="24" style="vertical-align:middle"> Aulerci](/Tarnholm/ris-wiki/wiki/factions-aulerci) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/dumnonii.png" alt="" width="24" height="24" style="vertical-align:middle"> Dumnonii](/Tarnholm/ris-wiki/wiki/factions-dumnonii)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

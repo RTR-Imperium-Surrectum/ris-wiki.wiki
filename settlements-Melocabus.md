@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Usipetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Usipetia_Vetus)**, held at the campaign start by [Usipetes](/Tarnholm/ris-wiki/wiki/factions-usipetes) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
+The settlement of the region of **[Usipetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Usipetia_Vetus)**, held at the campaign start by [Usipetes](/Tarnholm/ris-wiki/wiki/factions-usipetes) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,000 · **Buildings:** 11
 
@@ -58,7 +58,7 @@ The settlement of the region of **[Usipetia Vetus](/Tarnholm/ris-wiki/wiki/regio
 
 </details>
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

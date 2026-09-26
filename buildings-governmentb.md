@@ -27,7 +27,7 @@ The advantages are the balance between low cost and income, and access to both s
 | Build time | 1 turn |
 | Minimum settlement | town |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Only one government building per settlement: no other may already be built or being built here
 - This settlement is not your capital
@@ -39,7 +39,7 @@ The advantages are the balance between low cost and income, and access to both s
 - -2 trade income
 - +1 public order (happiness)
 
-**Religious belief** — spreads 51 beliefs, by how much depending on what the region already believes.
+**Religious belief:** spreads 51 beliefs, by how much depending on what the region already believes.
 
 <details>
 <summary>Show the 51 beliefs</summary>
@@ -98,7 +98,7 @@ The advantages are the balance between low cost and income, and access to both s
 
 </details>
 
-**Recruitment** — unlocks 422 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 422 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 <details>
 <summary>Show the 422 units</summary>
@@ -528,6 +528,6 @@ The advantages are the balance between low cost and income, and access to both s
 
 </details>
 
-> **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately: this is not reversible by demolition in every case.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

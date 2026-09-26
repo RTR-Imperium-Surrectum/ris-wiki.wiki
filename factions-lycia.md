@@ -21,8 +21,8 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/lycian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian)
 - **0** settlements
 - **0** characters
-- **16** faction units
-- **431** regional units
+- **[16 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -37,6 +37,12 @@ Lycian League's homeland is **6** regions. Only there can it install the [Homela
 ![Homeland of Lycian League](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-b37ec46329a5.webp)
 
 [Arinna](/Tarnholm/ris-wiki/wiki/regions-Arinna) · [Lykia](/Tarnholm/ris-wiki/wiki/regions-Lykia) · [Myros](/Tarnholm/ris-wiki/wiki/regions-Myros) · [Telmessis](/Tarnholm/ris-wiki/wiki/regions-Telmessis) · [Tlawa](/Tarnholm/ris-wiki/wiki/regions-Tlawa) · [Tsenmure](/Tarnholm/ris-wiki/wiki/regions-Tsenmure)
+
+## Starting diplomacy
+
+Lycian League begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Reforms
 

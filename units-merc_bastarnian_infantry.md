@@ -80,7 +80,7 @@ offered by **2 pools** covering **34 regions**, at **3,093–3,464 dn** to hire 
 
 ![Where Mercenary Bastarnian Infantry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-07cff6abdd59.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid).
 

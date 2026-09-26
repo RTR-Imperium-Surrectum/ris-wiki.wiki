@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian)
-- **1** settlement
-- capital **Edeta**
+- **[1 settlement](#starting-settlements)**
+- capital **[Edeta](/Tarnholm/ris-wiki/wiki/settlements-Edeta)**
 - **3,700** people
-- **3** characters
-- **15** faction units
-- **433** regional units
+- **[3 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -59,7 +59,7 @@ Edeta begins with **1 settlement** and **3,700** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Edeta](/Tarnholm/ris-wiki/wiki/settlements-Edeta), in [Edetania](/Tarnholm/ris-wiki/wiki/regions-Edetania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
+**[Edeta](/Tarnholm/ris-wiki/wiki/settlements-Edeta), in [Edetania](/Tarnholm/ris-wiki/wiki/regions-Edetania)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Beekepers (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry)
 
 </details>
 
@@ -70,6 +70,12 @@ Edeta's homeland is **1** region. Only there can it install the [Homeland](/Tarn
 ![Homeland of Edeta](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-bccaa4b27e80.webp)
 
 [Edetania](/Tarnholm/ris-wiki/wiki/regions-Edetania)
+
+## Starting diplomacy
+
+Edeta begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

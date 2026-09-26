@@ -30,7 +30,7 @@ The settlement of the region of **[Boreia Skordiskia](/Tarnholm/ris-wiki/wiki/re
 
 _Nothing can be raised here at the campaign start._
 
-**5 more units once the building is up** — greyed out, with what each needs.
+**5 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

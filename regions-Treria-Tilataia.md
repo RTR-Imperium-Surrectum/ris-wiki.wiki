@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Serdike](/Tarnholm/ris-wiki/wiki/settlements-Serdike)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Serdike](/Tarnholm/ris-wiki/wiki/settlements-Serdike)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 45%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 40%, [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) 15% · **Trade goods:** Gold ×2, Livestock ×2, Glass

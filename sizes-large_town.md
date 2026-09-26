@@ -22,7 +22,7 @@ These numbers are the same for every culture.
 
 ## What it unlocks
 
-### Building levels first buildable here — 80
+### Building levels first buildable here (80)
 
 **80** building levels need at least this size, so they are the buildings a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **128** building levels are available at this size.
 
@@ -114,13 +114,13 @@ These numbers are the same for every culture.
 
 </details>
 
-### Units first raisable here — 0
+### Units first raisable here (0)
 
 _No unit first becomes raisable at this size. 745 units are raisable at this size, every one of them from lower down the ladder._
 
 ## At the campaign start
 
-At the start of the campaign **481** of the 1,305 settlements are this size — 36.9% of them. 177 of those are a faction's capital.
+At the start of the campaign **481** of the 1,305 settlements are this size, 36.9% of them. 177 of those are a faction's capital.
 
 <details>
 <summary>Who holds them (195 factions)</summary>

@@ -7,7 +7,7 @@ Part of the Anatolian group. Held in **20** of 1,305 regions · its people live 
 
 ## Where it is on the map
 
-**20** of the 1,305 regions hold this belief — **1.5%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**20** of the 1,305 regions hold this belief, **1.5%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Anatolian group. Held in **20** of 1,305 regions · its people live 
 | Minority | 4 | 20% |
 
 <details>
-<summary>Majority — 16 regions</summary>
+<summary>Majority: 16 regions</summary>
 
 [Gadilonitis](/Tarnholm/ris-wiki/wiki/regions-Gadilonitis) · [Garsaouritis](/Tarnholm/ris-wiki/wiki/regions-Garsaouritis) · [Hieratikos Pontos](/Tarnholm/ris-wiki/wiki/regions-Hieratikos_Pontos) · [Kamisene](/Tarnholm/ris-wiki/wiki/regions-Kamisene) · [Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia) · [Kappadokike Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kappadokike_Kilikia) · [Kappadoxia](/Tarnholm/ris-wiki/wiki/regions-Kappadoxia) · [Kataonia](/Tarnholm/ris-wiki/wiki/regions-Kataonia) · [Melitene](/Tarnholm/ris-wiki/wiki/regions-Melitene) · [Morimene-Chammanene](/Tarnholm/ris-wiki/wiki/regions-Morimene-Chammanene) · [Phanaroia](/Tarnholm/ris-wiki/wiki/regions-Phanaroia) · [Pimolisene](/Tarnholm/ris-wiki/wiki/regions-Pimolisene) · [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos) · [Saraouene-Laouiniasene](/Tarnholm/ris-wiki/wiki/regions-Saraouene-Laouiniasene) · [Tyanitis](/Tarnholm/ris-wiki/wiki/regions-Tyanitis) · [Zelitis](/Tarnholm/ris-wiki/wiki/regions-Zelitis)
 
 </details>
 
 <details>
-<summary>Minority — 4 regions</summary>
+<summary>Minority: 4 regions</summary>
 
 [Hesperos Sophene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Sophene) · [Kato Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kato_Kommagene) · [Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kommagene) · [Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene)
 
@@ -63,7 +63,7 @@ Part of the Anatolian group. Held in **20** of 1,305 regions · its people live 
 
 </details>
 
-In **3** regions its people live but do not hold the belief — [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Themiskyra Pedion](/Tarnholm/ris-wiki/wiki/regions-Themiskyra_Pedion).
+In **3** regions its people live but do not hold the belief: [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Themiskyra Pedion](/Tarnholm/ris-wiki/wiki/regions-Themiskyra_Pedion).
 
 ## Who follows it
 
@@ -83,7 +83,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

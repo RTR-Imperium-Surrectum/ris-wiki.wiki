@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Lucania](/Tarnholm/ris-wiki/wiki/regions-Lucania)**, held at the campaign start by [Lucanians](/Tarnholm/ris-wiki/wiki/factions-lucanians) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)) — **their capital**.
+The settlement of the region of **[Lucania](/Tarnholm/ris-wiki/wiki/regions-Lucania)**, held at the campaign start by [Lucanians](/Tarnholm/ris-wiki/wiki/factions-lucanians) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,500 · **Buildings:** 10
 
@@ -46,7 +46,7 @@ The settlement of the region of **[Lucania](/Tarnholm/ris-wiki/wiki/regions-Luca
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_thureophoroi.png" alt="" width="41" height="56"> | [**Oscan Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-oscan_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,528 | 559 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_spearmen_southern.png" alt="" width="41" height="56"> | [**Southern Oscan Spearmen**](/Tarnholm/ris-wiki/wiki/units-oscan_spearmen_southern) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,394 | 510 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

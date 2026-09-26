@@ -109,7 +109,7 @@ offered by **1 pool** covering **1 region**, at **3,664 dn** to hire and **0 exp
 
 ![Where Mercenary Taurian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-2701ffa7e6e9.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 1 region where this unit appears in a mercenary pool</summary>

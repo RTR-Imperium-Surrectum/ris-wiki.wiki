@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Madaba](/Tarnholm/ris-wiki/wiki/settlements-Madaba)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Madaba](/Tarnholm/ris-wiki/wiki/settlements-Madaba)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 40%, [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) 30%, [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 20%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 10% · **Trade goods:** Pitch, Bitumen & Tars ×4, Salt ×2, Sheep

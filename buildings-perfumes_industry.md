@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Herb gatherer (Urban) → Perfume Maker (Urban) → Medicine and Perfume Export (Urban)**
 
@@ -39,7 +39,7 @@ Whether it's for a sore throat, a nasty fever, or just a “bad day” after bat
 | Minimum settlement | large town |
 | Upgrades to | Perfume Maker (Urban) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes)
@@ -73,7 +73,7 @@ If you like smelling rich and fancy (or just want to mask the smell of city life
 | Minimum settlement | city |
 | Upgrades to | Medicine and Perfume Export (Urban) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes)
@@ -100,7 +100,7 @@ In this extensive workshop both medicines and perfumes are produced from the her
 | Build time | 6 turns |
 | Minimum settlement | large city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes)

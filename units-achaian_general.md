@@ -42,7 +42,7 @@ This makes the inferiority of the early Achaian horsemen very clear. Though equi
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 14 against 13.
+> Its **secondary** attack is the stronger one: 14 against 13.
 
 | | Primary | Secondary |
 |---|---|---|

@@ -19,12 +19,12 @@
 - difficulty **Difficult**
 - **[Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan)
-- **2** settlements
-- capital **Thugga**
+- **[2 settlements](#starting-settlements)**
+- capital **[Thugga](/Tarnholm/ris-wiki/wiki/settlements-Thugga)**
 - **5,000** people
-- **3** characters
-- **12** faction units
-- **434** regional units
+- **[3 characters](#starting-characters)**
+- **[12 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -56,9 +56,9 @@ Massylii begins with **2 settlements** and **5,000** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Thugga](/Tarnholm/ris-wiki/wiki/settlements-Thugga), in [Tobgaxag](/Tarnholm/ris-wiki/wiki/regions-Tobgaxag)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
+**[Thugga](/Tarnholm/ris-wiki/wiki/settlements-Thugga), in [Tobgaxag](/Tarnholm/ris-wiki/wiki/regions-Tobgaxag)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
-**[Zama](/Tarnholm/ris-wiki/wiki/settlements-Zama), in [Zama Meizon](/Tarnholm/ris-wiki/wiki/regions-Zama_Meizon)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Zama](/Tarnholm/ris-wiki/wiki/settlements-Zama), in [Zama Meizon](/Tarnholm/ris-wiki/wiki/regions-Zama_Meizon)**: [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -69,6 +69,14 @@ Massylii's homeland is **2** regions. Only there can it install the [Homeland](/
 ![Homeland of Massylii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-afe970e32daa.webp)
 
 [Tobgaxag](/Tarnholm/ris-wiki/wiki/regions-Tobgaxag) · [Zama Meizon](/Tarnholm/ris-wiki/wiki/regions-Zama_Meizon)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/carthage.png" alt="" width="24" height="24" style="vertical-align:middle"> Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

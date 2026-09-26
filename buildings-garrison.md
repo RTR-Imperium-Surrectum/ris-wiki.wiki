@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Local Garrisons → Waystations and Garrisons → Permanent Military Garrisons**
 
@@ -39,7 +39,7 @@ A conquered land is never truly pacified until Rome’s will is firmly establish
 | Minimum settlement | town |
 | Upgrades to | Waystations and Garrisons |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - No level of [Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) is built or being built here
@@ -51,19 +51,19 @@ A conquered land is never truly pacified until Rome’s will is firmly establish
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +2 public order (law) — only when the region's terrain is not [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
-- +3 public order (law) — only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
-- Additional law bonus in terrain types: hills, mountain valleys, mountains (these terrains have an inherent law penalty) — only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- +2 public order (law), only when the region's terrain is not [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- +3 public order (law), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- Additional law bonus in terrain types: hills, mountain valleys, mountains (these terrains have an inherent law penalty), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
 
 </details>
 
-**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 - Celtic Light Cavalry
 - Celtic Spearmen
 - Celtic Swordsmen
 
-> **Excludes:** building this rules out Training Grounds. Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Training Grounds. Choose deliberately: this is not reversible by demolition in every case.
 
 ## Waystations and Garrisons
 
@@ -84,7 +84,7 @@ Within these walls, battle-hardened legionaries stand ready to stamp out unrest 
 | Minimum settlement | large town |
 | Upgrades to | Permanent Military Garrisons |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb)
 - No level of [Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) is built or being built here
@@ -96,20 +96,20 @@ Within these walls, battle-hardened legionaries stand ready to stamp out unrest 
 <details>
 <summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +4 public order (law) — only when the region's terrain is not [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
-- +5 public order (law) — only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills) or [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley)
-- +6 public order (law) — only when the region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
-- Additional law bonus in terrain types: hills, mountain valleys, mountains (these terrains have an inherent law penalty) — only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- +4 public order (law), only when the region's terrain is not [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- +5 public order (law), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills) or [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley)
+- +6 public order (law), only when the region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- Additional law bonus in terrain types: hills, mountain valleys, mountains (these terrains have an inherent law penalty), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
 
 </details>
 
-**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 - Celtic Light Cavalry
 - Celtic Spearmen
 - Celtic Swordsmen
 
-> **Excludes:** building this rules out Training Grounds. Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Training Grounds. Choose deliberately: this is not reversible by demolition in every case.
 
 ## Permanent Military Garrisons
 
@@ -129,7 +129,7 @@ More than simple defenses, these camps impose order upon the local populace. Wat
 | Build time | 8 turns |
 | Minimum settlement | city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)
 - No level of [Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) is built or being built here
@@ -141,19 +141,19 @@ More than simple defenses, these camps impose order upon the local populace. Wat
 <details>
 <summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +6 public order (law) — only when the region's terrain is not [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
-- +7 public order (law) — only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills) or [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley)
-- +8 public order (law) — only when the region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
-- Additional law bonus in terrain types: hills, mountain valleys, mountains (these terrains have an inherent law penalty) — only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- +6 public order (law), only when the region's terrain is not [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- +7 public order (law), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills) or [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley)
+- +8 public order (law), only when the region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- Additional law bonus in terrain types: hills, mountain valleys, mountains (these terrains have an inherent law penalty), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
 
 </details>
 
-**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 - Celtic Light Cavalry (1 experience)
 - Celtic Spearmen (1 experience)
 - Celtic Swordsmen (1 experience)
 
-> **Excludes:** building this rules out Training Grounds. Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Training Grounds. Choose deliberately: this is not reversible by demolition in every case.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

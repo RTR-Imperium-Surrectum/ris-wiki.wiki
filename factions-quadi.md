@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
-- **1** settlement
-- capital **Redintuinum**
+- **[1 settlement](#starting-settlements)**
+- capital **[Redintuinum](/Tarnholm/ris-wiki/wiki/settlements-Redintuinum)**
 - **2,500** people
-- **2** characters
-- **17** faction units
-- **440** regional units
+- **[2 characters](#starting-characters)**
+- **[17 faction units](#faction-units)**
+- **[440 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Quadi begins with **1 settlement** and **2,500** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Redintuinum](/Tarnholm/ris-wiki/wiki/settlements-Redintuinum), in [Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions-Quadia_Vetus)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Redintuinum](/Tarnholm/ris-wiki/wiki/settlements-Redintuinum), in [Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions-Quadia_Vetus)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 
@@ -54,6 +54,12 @@ Quadi's homeland is **1** region. Only there can it install the [Homeland](/Tarn
 ![Homeland of Quadi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-c765c7c16733.webp)
 
 [Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions-Quadia_Vetus)
+
+## Starting diplomacy
+
+Quadi begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

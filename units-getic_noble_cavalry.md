@@ -30,7 +30,7 @@ The heavy cavalry of the Getae was equipped in a manner akin to the Sarmatians, 
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 14 against 12.
+> Its **secondary** attack is the stronger one: 14 against 12.
 
 | | Primary | Secondary |
 |---|---|---|

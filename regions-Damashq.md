@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Damascus](/Tarnholm/ris-wiki/wiki/settlements-Damascus)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
+**Its settlement is [Damascus](/Tarnholm/ris-wiki/wiki/settlements-Damascus)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 90%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 10% · **Trade goods:** Fruits ×3, Perfumes & Medicinal Herbs ×3, Grapes ×3, Gemstones, Silk

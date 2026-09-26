@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Maroneia](/Tarnholm/ris-wiki/wiki/settlements-Maroneia)**, held at the campaign start by [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
+**Its settlement is [Maroneia](/Tarnholm/ris-wiki/wiki/settlements-Maroneia)**, held at the campaign start by [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 95%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 5% · **Trade goods:** Grapes ×4, Timber ×2, Wild Animals ×2, Copper, Marble

@@ -18,12 +18,12 @@
 
 - **[Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan)
-- **2** settlements
-- capital **Castrum Gaetulorum**
+- **[2 settlements](#starting-settlements)**
+- capital **[Castrum Gaetulorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Gaetulorum)**
 - **3,900** people
-- **2** characters
-- **12** faction units
-- **434** regional units
+- **[2 characters](#starting-characters)**
+- **[12 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -43,9 +43,9 @@ Musulamii begins with **2 settlements** and **3,900** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Castrum Gaetulorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Gaetulorum), in [Gaetulia](/Tarnholm/ris-wiki/wiki/regions-Gaetulia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Castrum Gaetulorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Gaetulorum), in [Gaetulia](/Tarnholm/ris-wiki/wiki/regions-Gaetulia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Miglis](/Tarnholm/ris-wiki/wiki/settlements-Miglis), in [Gaetulia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Gaetulia_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
+**[Miglis](/Tarnholm/ris-wiki/wiki/settlements-Miglis), in [Gaetulia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Gaetulia_Septentrionalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
 
 </details>
 
@@ -56,6 +56,12 @@ Musulamii's homeland is **5** regions. Only there can it install the [Homeland](
 ![Homeland of Musulamii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-f962b270adfc.webp)
 
 [Gaetulia](/Tarnholm/ris-wiki/wiki/regions-Gaetulia) · [Gaetulia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Gaetulia_Septentrionalis) · [Melanogaetulia](/Tarnholm/ris-wiki/wiki/regions-Melanogaetulia) · [Musulamia](/Tarnholm/ris-wiki/wiki/regions-Musulamia) · [Nicivia-Suburburia](/Tarnholm/ris-wiki/wiki/regions-Nicivia-Suburburia)
+
+## Starting diplomacy
+
+Musulamii begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

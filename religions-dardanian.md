@@ -7,7 +7,7 @@ Part of the Illyrian group. Held in **5** of 1,305 regions · its people live in
 
 ## Where it is on the map
 
-**5** of the 1,305 regions hold this belief — **0.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**5** of the 1,305 regions hold this belief, **0.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Illyrian group. Held in **5** of 1,305 regions · its people live in
 | Minority | 1 | 20% |
 
 <details>
-<summary>Majority — 4 regions</summary>
+<summary>Majority: 4 regions</summary>
 
 [Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania) · [Dardania](/Tarnholm/ris-wiki/wiki/regions-Dardania) · [Galabria](/Tarnholm/ris-wiki/wiki/regions-Galabria) · [Naissitania](/Tarnholm/ris-wiki/wiki/regions-Naissitania)
 
 </details>
 
 <details>
-<summary>Minority — 1 region</summary>
+<summary>Minority: 1 region</summary>
 
 [Axios](/Tarnholm/ris-wiki/wiki/regions-Axios)
 
@@ -64,7 +64,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **2** settlements
-- capital **Eburonium**
+- **[2 settlements](#starting-settlements)**
+- capital **[Eburonium](/Tarnholm/ris-wiki/wiki/settlements-Eburonium)**
 - **4,100** people
-- **2** characters
-- **20** faction units
-- **430** regional units
+- **[2 characters](#starting-characters)**
+- **[20 faction units](#faction-units)**
+- **[430 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Eburones begins with **2 settlements** and **4,100** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Eburonium](/Tarnholm/ris-wiki/wiki/settlements-Eburonium), in [Eburonia](/Tarnholm/ris-wiki/wiki/regions-Eburonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Eburonium](/Tarnholm/ris-wiki/wiki/settlements-Eburonium), in [Eburonia](/Tarnholm/ris-wiki/wiki/regions-Eburonia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Oppidum Eburonum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eburonum), in [Eburonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eburonia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
+**[Oppidum Eburonum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eburonum), in [Eburonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eburonia_Orientalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 
@@ -57,6 +57,14 @@ Eburones's homeland is **2** regions. Only there can it install the [Homeland](/
 ![Homeland of Eburones](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-89d01c992a09.webp)
 
 [Eburonia](/Tarnholm/ris-wiki/wiki/regions-Eburonia) · [Eburonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eburonia_Orientalis)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/treveri.png" alt="" width="24" height="24" style="vertical-align:middle"> Treveri](/Tarnholm/ris-wiki/wiki/factions-treveri)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

@@ -7,7 +7,7 @@ Part of the Armenian group. Held in **19** of 1,305 regions · its people live i
 
 ## Where it is on the map
 
-**19** of the 1,305 regions hold this belief — **1.5%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**19** of the 1,305 regions hold this belief, **1.5%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Armenian group. Held in **19** of 1,305 regions · its people live i
 | Minority | 8 | 42% |
 
 <details>
-<summary>Majority — 11 regions</summary>
+<summary>Majority: 11 regions</summary>
 
 [Akilisene](/Tarnholm/ris-wiki/wiki/regions-Akilisene) · [Ano Araxes](/Tarnholm/ris-wiki/wiki/regions-Ano_Araxes) · [Ano Euphrates](/Tarnholm/ris-wiki/wiki/regions-Ano_Euphrates) · [Basoropeda](/Tarnholm/ris-wiki/wiki/regions-Basoropeda) · [Boreia Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Lychnitis) · [Karanitis](/Tarnholm/ris-wiki/wiki/regions-Karanitis) · [Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Lychnitis) · [Megale Armenia](/Tarnholm/ris-wiki/wiki/regions-Megale_Armenia) · [Mikra Armenia](/Tarnholm/ris-wiki/wiki/regions-Mikra_Armenia) · [Sakasene](/Tarnholm/ris-wiki/wiki/regions-Sakasene) · [Taronitis](/Tarnholm/ris-wiki/wiki/regions-Taronitis)
 
 </details>
 
 <details>
-<summary>Minority — 8 regions</summary>
+<summary>Minority: 8 regions</summary>
 
 [Gordyene](/Tarnholm/ris-wiki/wiki/regions-Gordyene) · [Hesperos Sophene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Sophene) · [Kamisene](/Tarnholm/ris-wiki/wiki/regions-Kamisene) · [Kato Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kato_Kommagene) · [Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kommagene) · [Notia Gordyene](/Tarnholm/ris-wiki/wiki/regions-Notia_Gordyene) · [Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene) · [Syspiritis](/Tarnholm/ris-wiki/wiki/regions-Syspiritis)
 
@@ -61,7 +61,7 @@ Part of the Armenian group. Held in **19** of 1,305 regions · its people live i
 
 </details>
 
-In **2** regions its people live but do not hold the belief — [Melitene](/Tarnholm/ris-wiki/wiki/regions-Melitene), [Armenian Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Armenian_Rebels_Region).
+In **2** regions its people live but do not hold the belief: [Melitene](/Tarnholm/ris-wiki/wiki/regions-Melitene), [Armenian Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Armenian_Rebels_Region).
 
 ## Who follows it
 
@@ -88,7 +88,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Parnon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Parnon_Taphai)**, held at the campaign start by [Parni](/Tarnholm/ris-wiki/wiki/factions-parni) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)) — **their capital**. That page has the town —
+**Its settlement is [Parnon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Parnon_Taphai)**, held at the campaign start by [Parni](/Tarnholm/ris-wiki/wiki/factions-parni) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 100% · **Trade goods:** Camels ×2, Horses ×2, Dyes

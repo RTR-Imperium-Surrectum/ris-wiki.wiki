@@ -49,7 +49,7 @@ The settlement of the region of **[Lynkestis-Eordaia](/Tarnholm/ris-wiki/wiki/re
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,740 | 637 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56"> | [**Thureophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,513 | 609 |
 
-**8 more units once the building is up** — greyed out, with what each needs.
+**8 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

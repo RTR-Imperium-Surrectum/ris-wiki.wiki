@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-5 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+5 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Cisterns (Sanitation) → Sewers (Sanitation) → Public Baths (Sanitation) → Aqueduct (Sanitation) → Great Bathhouse (Sanitation)**
 
@@ -35,7 +35,7 @@ Clean, or at least clean-ish, drinking water is the primary requirement for huma
 | Minimum settlement | town |
 | Upgrades to | Sewers (Sanitation) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - Only one sanitation building per settlement: no other may already be built or being built here
@@ -49,9 +49,9 @@ Clean, or at least clean-ish, drinking water is the primary requirement for huma
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- From tier 3 onwards this line will gain +1 health due to local lead or lead supply — only when you do not play a [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), and the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), and either the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
-- This building cannot be upgraded past tier 2 as the region lacks a reliable water source — only when the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs) and you do not play a [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)
-- This building can be fully upgraded due to a reliable water source present in the region — only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs) and you do not play a [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)
+- From tier 3 onwards this line will gain +1 health due to local lead or lead supply, only when you do not play a [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), and the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), and either the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
+- This building cannot be upgraded past tier 2 as the region lacks a reliable water source, only when the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs) and you do not play a [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)
+- This building can be fully upgraded due to a reliable water source present in the region, only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs) and you do not play a [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)
 
 </details>
 
@@ -68,7 +68,7 @@ Sewers efficiently wash away the filth and rubbish from a settlement, making the
 | Minimum settlement | large town |
 | Upgrades to | Public Baths (Sanitation) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - Only one sanitation building per settlement: no other may already be built or being built here
@@ -83,9 +83,9 @@ Sewers efficiently wash away the filth and rubbish from a settlement, making the
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- From tier 3 onwards this line will gain +1 health due to local lead or lead supply — only when you do not play a [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), and the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), and either the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
-- This building cannot be upgraded past tier 2 as the region lacks a reliable water source — only when the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs) and you do not play a [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)
-- This building can be fully upgraded due to a reliable water source present in the region — only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs) and you do not play a [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)
+- From tier 3 onwards this line will gain +1 health due to local lead or lead supply, only when you do not play a [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), and the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), and either the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
+- This building cannot be upgraded past tier 2 as the region lacks a reliable water source, only when the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs) and you do not play a [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)
+- This building can be fully upgraded due to a reliable water source present in the region, only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs) and you do not play a [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) or [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)
 
 </details>
 
@@ -104,7 +104,7 @@ Public baths are often among the most magnificent of public buildings, and inclu
 | Minimum settlement | city |
 | Upgrades to | Aqueduct (Sanitation) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs)
@@ -118,14 +118,14 @@ Public baths are often among the most magnificent of public buildings, and inclu
 <details>
 <summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +4 population health — only when the region has no [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) and no [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built anywhere in your empire
-- +5 population health — only when the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
-- This includes +1 health (0.5 growth & 5 public order) due to lead — only when the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
-- This building can be fully upgraded due to a reliable water source present in the region — only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs)
+- +4 population health, only when the region has no [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) and no [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built anywhere in your empire
+- +5 population health, only when the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
+- This includes +1 health (0.5 growth & 5 public order) due to lead, only when the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
+- This building can be fully upgraded due to a reliable water source present in the region, only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs)
 
 </details>
 
-**Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
+**Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
 - [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +2
 
@@ -144,7 +144,7 @@ The aqueduct supplies fresh, clean water to the city throughout the year. Apart 
 | Minimum settlement | large city |
 | Upgrades to | Great Bathhouse (Sanitation) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs)
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
@@ -158,14 +158,14 @@ The aqueduct supplies fresh, clean water to the city throughout the year. Apart 
 <details>
 <summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +6 population health — only when the region has no [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) and no [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built anywhere in your empire
-- +7 population health — only when the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
-- This includes +1 health (0.5 growth & 5 public order) due to lead — only when the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
-- This building can be fully upgraded due to a reliable water source present in the region — only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs)
+- +6 population health, only when the region has no [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) and no [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built anywhere in your empire
+- +7 population health, only when the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
+- This includes +1 health (0.5 growth & 5 public order) due to lead, only when the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
+- This building can be fully upgraded due to a reliable water source present in the region, only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs)
 
 </details>
 
-**Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
+**Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
 - [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +2
 
@@ -183,7 +183,7 @@ This huge monumental bathhouse is more than a place to get clean. Its a place wh
 | Build time | 16 turns |
 | Minimum settlement | huge city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
 - The region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs)
@@ -197,13 +197,13 @@ This huge monumental bathhouse is more than a place to get clean. Its a place wh
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +7 population health — only when the region has no [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) and no [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built anywhere in your empire
-- +8 population health — only when the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
-- This includes +1 health (0.5 growth & 5 public order) due to lead — only when the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
+- +7 population health, only when the region has no [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) and no [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built anywhere in your empire
+- +8 population health, only when the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
+- This includes +1 health (0.5 growth & 5 public order) due to lead, only when the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
 
 </details>
 
-**Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
+**Religious belief:** spreads 1 belief, by how much depending on what the region already believes.
 
 - [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +4
 

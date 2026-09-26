@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Galabrion Teichos](/Tarnholm/ris-wiki/wiki/settlements-Galabrion_Teichos)**, held at the campaign start by [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)). That page has the town —
+**Its settlement is [Galabrion Teichos](/Tarnholm/ris-wiki/wiki/settlements-Galabrion_Teichos)**, held at the campaign start by [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) 100% · **Trade goods:** Coal, Grain, Livestock

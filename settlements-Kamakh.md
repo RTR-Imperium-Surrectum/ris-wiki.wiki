@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Mikra Armenia](/Tarnholm/ris-wiki/wiki/regions-Mikra_Armenia)**, held at the campaign start by [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)) — **their capital**.
+The settlement of the region of **[Mikra Armenia](/Tarnholm/ris-wiki/wiki/regions-Mikra_Armenia)**, held at the campaign start by [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,600 · **Buildings:** 9
 
@@ -54,7 +54,7 @@ The settlement of the region of **[Mikra Armenia](/Tarnholm/ris-wiki/wiki/region
 
 </details>
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

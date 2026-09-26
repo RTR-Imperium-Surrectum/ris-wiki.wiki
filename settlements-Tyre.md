@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Zur](/Tarnholm/ris-wiki/wiki/regions-Zur)**, held at the campaign start by [Tyre](/Tarnholm/ris-wiki/wiki/factions-tyre) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)) — **their capital**.
+The settlement of the region of **[Zur](/Tarnholm/ris-wiki/wiki/regions-Zur)**, held at the campaign start by [Tyre](/Tarnholm/ris-wiki/wiki/factions-tyre) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)), **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,000 · **Buildings:** 14
 
@@ -52,7 +52,7 @@ The settlement of the region of **[Zur](/Tarnholm/ris-wiki/wiki/regions-Zur)**, 
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_noble_cavalry.png" alt="" width="41" height="56"> | [**Persian Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-persian_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,773 | 1,116 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_takabara.png" alt="" width="41" height="56"> | [**Persian Takabara**](/Tarnholm/ris-wiki/wiki/units-persian_takabara) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,534 | 561 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

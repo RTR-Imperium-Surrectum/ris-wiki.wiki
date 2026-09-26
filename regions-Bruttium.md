@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Consentia](/Tarnholm/ris-wiki/wiki/settlements-Consentia)**, held at the campaign start by [Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)) — **their capital**. That page has the town —
+**Its settlement is [Consentia](/Tarnholm/ris-wiki/wiki/settlements-Consentia)**, held at the campaign start by [Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Pitch, Bitumen & Tars ×3, Copper ×2, Timber ×2, Sheep, Grapes

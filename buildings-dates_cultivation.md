@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Date Palm Plantation (Rural) → Palm Wine Maker (Rural) → Date & Palm Wine Market (Rural)**
 
@@ -41,7 +41,7 @@ Though modest in size, it keeps both bellies and markets content, ensuring there
 | Minimum settlement | town |
 | Upgrades to | Palm Wine Maker (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
 - Only one rural industry building per settlement: no other may already be built or being built here
@@ -70,7 +70,7 @@ With alcohol now in the offering, expect more caravans to stop by and perhaps li
 | Minimum settlement | large town |
 | Upgrades to | Date & Palm Wine Market (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -83,9 +83,9 @@ With alcohol now in the offering, expect more caravans to stop by and perhaps li
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +1 population growth — only when the region's water source is not [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
-- +2 population growth — only when the region's water source is [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
-- Additional growth bonus 0.5% due to this being an oasis region — only when the region's water source is [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
+- +1 population growth, only when the region's water source is not [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
+- +2 population growth, only when the region's water source is [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
+- Additional growth bonus 0.5% due to this being an oasis region, only when the region's water source is [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
 
 </details>
 
@@ -111,7 +111,7 @@ The workers toil, the palms sway, and the wealth flows in. Just don’t let the 
 | Build time | 6 turns |
 | Minimum settlement | city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -124,9 +124,9 @@ The workers toil, the palms sway, and the wealth flows in. Just don’t let the 
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +1 population growth — only when the region's water source is not [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
-- +2 population growth — only when the region's water source is [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
-- Additional growth bonus 0.5% due to this being an oasis region — only when the region's water source is [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
+- +1 population growth, only when the region's water source is not [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
+- +2 population growth, only when the region's water source is [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
+- Additional growth bonus 0.5% due to this being an oasis region, only when the region's water source is [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
 
 </details>
 

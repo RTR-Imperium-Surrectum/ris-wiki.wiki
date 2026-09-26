@@ -30,7 +30,7 @@ Sakae were the name given to many tribes, the vast majority of which were locate
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 11 against 10.
+> Its **secondary** attack is the stronger one: 11 against 10.
 
 | | Primary | Secondary |
 |---|---|---|
@@ -85,7 +85,7 @@ offered by **1 pool** covering **7 regions**, at **4,810 dn** to hire and **1 ex
 
 ![Where Mercenary Saka Horse Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-9b7abccac6f3.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 7 regions where this unit appears in a mercenary pool</summary>

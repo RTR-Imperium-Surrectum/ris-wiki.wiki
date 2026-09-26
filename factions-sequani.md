@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **3** settlements
-- capital **Vesontio**
+- **[3 settlements](#starting-settlements)**
+- capital **[Vesontio](/Tarnholm/ris-wiki/wiki/settlements-Vesontio)**
 - **8,000** people
-- **2** characters
-- **19** faction units
-- **431** regional units
+- **[2 characters](#starting-characters)**
+- **[19 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -45,11 +45,11 @@ Sequani begins with **3 settlements** and **8,000** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Vesontio](/Tarnholm/ris-wiki/wiki/settlements-Vesontio), in [Sequania](/Tarnholm/ris-wiki/wiki/regions-Sequania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Tannery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry)
+**[Vesontio](/Tarnholm/ris-wiki/wiki/settlements-Vesontio), in [Sequania](/Tarnholm/ris-wiki/wiki/regions-Sequania)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Tannery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry)
 
-**[Brenodurum](/Tarnholm/ris-wiki/wiki/settlements-Brenodurum), in [Sequania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Meridionalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Brenodurum](/Tarnholm/ris-wiki/wiki/settlements-Brenodurum), in [Sequania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Meridionalis)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Turicum](/Tarnholm/ris-wiki/wiki/settlements-Turicum), in [Sequania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
+**[Turicum](/Tarnholm/ris-wiki/wiki/settlements-Turicum), in [Sequania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Orientalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
 </details>
 
@@ -60,6 +60,12 @@ Sequani's homeland is **3** regions. Only there can it install the [Homeland](/T
 ![Homeland of Sequani](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-90250f4c313b.webp)
 
 [Sequania](/Tarnholm/ris-wiki/wiki/regions-Sequania) · [Sequania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Meridionalis) · [Sequania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Orientalis)
+
+## Starting diplomacy
+
+Sequani begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

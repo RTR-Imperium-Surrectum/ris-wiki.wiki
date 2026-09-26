@@ -80,7 +80,7 @@ offered by **4 pools** covering **16 regions**, at **2,923–3,273 dn** to hire 
 
 ![Where Mercenary Galatian Warband can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-42261b070b28.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 

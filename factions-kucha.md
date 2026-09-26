@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian)
-- **1** settlement
-- capital **Kushi**
+- **[1 settlement](#starting-settlements)**
+- capital **[Kushi](/Tarnholm/ris-wiki/wiki/settlements-Kushi)**
 - **3,800** people
-- **2** characters
-- **10** faction units
-- **438** regional units
+- **[2 characters](#starting-characters)**
+- **[10 faction units](#faction-units)**
+- **[438 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Kucha begins with **1 settlement** and **3,800** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Kushi](/Tarnholm/ris-wiki/wiki/settlements-Kushi), in [Gusan](/Tarnholm/ris-wiki/wiki/regions-Gusan)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
+**[Kushi](/Tarnholm/ris-wiki/wiki/settlements-Kushi), in [Gusan](/Tarnholm/ris-wiki/wiki/regions-Gusan)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
 </details>
 
@@ -54,6 +54,12 @@ Kucha's homeland is **1** region. Only there can it install the [Homeland](/Tarn
 ![Homeland of Kucha](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-004608c11c2f.webp)
 
 [Gusan](/Tarnholm/ris-wiki/wiki/regions-Gusan)
+
+## Starting diplomacy
+
+Kucha begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

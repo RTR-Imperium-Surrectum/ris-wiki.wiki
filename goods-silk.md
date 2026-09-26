@@ -16,7 +16,7 @@
 ## What it does
 
 
-- **Lets you build** — 4 building levels: [Silk Trader (Urban)](/Tarnholm/ris-wiki/wiki/buildings-silk_trader), [Silk Caravan (Urban)](/Tarnholm/ris-wiki/wiki/buildings-silk_trader), [Silk Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-silk_trader), [Silk Trade Route (Urban)](/Tarnholm/ris-wiki/wiki/buildings-silk_trader)
+- **Lets you build:** 4 building levels: [Silk Trader (Urban)](/Tarnholm/ris-wiki/wiki/buildings-silk_trader), [Silk Caravan (Urban)](/Tarnholm/ris-wiki/wiki/buildings-silk_trader), [Silk Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-silk_trader), [Silk Trade Route (Urban)](/Tarnholm/ris-wiki/wiki/buildings-silk_trader)
 
 ## Where it is found
 

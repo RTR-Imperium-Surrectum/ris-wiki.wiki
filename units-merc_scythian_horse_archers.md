@@ -83,7 +83,7 @@ offered by **3 pools** covering **14 regions**, at **4,431–4,952 dn** to hire 
 
 ![Where Mercenary Scythian Horse Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-9008d431db46.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) · [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse).
 

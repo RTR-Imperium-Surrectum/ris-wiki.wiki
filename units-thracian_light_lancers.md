@@ -30,7 +30,7 @@ In December 2000, an impressive Thracian tomb chamber was found at Alexandrovo i
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 11 against 10.
+> Its **secondary** attack is the stronger one: 11 against 10.
 
 | | Primary | Secondary |
 |---|---|---|

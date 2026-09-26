@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Trinakria](/Tarnholm/ris-wiki/wiki/regions-Trinakria)**, held at the campaign start by [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
+The settlement of the region of **[Trinakria](/Tarnholm/ris-wiki/wiki/regions-Trinakria)**, held at the campaign start by [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
 **Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 11,000 · **Buildings:** 18
 
@@ -55,15 +55,15 @@ The settlement of the region of **[Trinakria](/Tarnholm/ris-wiki/wiki/regions-Tr
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/syracusan_hoplites.png" alt="" width="41" height="56"> | [**Syracusan Hoplites**](/Tarnholm/ris-wiki/wiki/units-syracusan_hoplites) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,676 | 613 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/syracusan_neaniskoi.png" alt="" width="41" height="56"> | [**Syracusan Neaniskoi**](/Tarnholm/ris-wiki/wiki/units-syracusan_neaniskoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,313 | 481 |
 
-**1 more unit is raised here once something changes** — greyed out below, grouped by what each is waiting on.
+**1 more unit is raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on the [Syracusan Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-syracuse_reforms_2)** — 1 unit
+**Waiting on the [Syracusan Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-syracuse_reforms_2)** (1 unit)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/syracusan_aspidophoroi.png" alt="" width="41" height="56"> | [**Syracusan Aspidophoroi**](/Tarnholm/ris-wiki/wiki/units-syracusan_aspidophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,474 | 996 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

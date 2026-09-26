@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Oppidum Eraviscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eraviscorum)**, held at the campaign start by [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
+**Its settlement is [Oppidum Eraviscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eraviscorum)**, held at the campaign start by [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Grapes ×2, Fruits, Iron

@@ -6,7 +6,7 @@
 
 </div>
 
-**Who gets it:** [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) and [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) — once it fires it applies to all of them at once
+**Who gets it:** [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) and [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable); once it fires it applies to all of them at once
 
 > The continuous wars of our Republic have shown the limits of our levy system and stretched it to its breaking point. The traditional property requirements for military service have left us with a severe manpower crisis, unable to call upon sufficient man to enlist in the various armies needed to protect Rome's borders. 
 > 

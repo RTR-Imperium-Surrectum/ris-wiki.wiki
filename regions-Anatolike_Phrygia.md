@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Toriaion](/Tarnholm/ris-wiki/wiki/settlements-Toriaion)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
+**Its settlement is [Toriaion](/Tarnholm/ris-wiki/wiki/settlements-Toriaion)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Lycaonian](/Tarnholm/ris-wiki/wiki/religions-lycaonian) 60%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 40% · **Trade goods:** Sheep, Stone

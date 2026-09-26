@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan)
-- **3** settlements
-- capital **Garama**
+- **[3 settlements](#starting-settlements)**
+- capital **[Garama](/Tarnholm/ris-wiki/wiki/settlements-Garama)**
 - **7,900** people
-- **2** characters
-- **12** faction units
-- **434** regional units
+- **[2 characters](#starting-characters)**
+- **[12 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -45,11 +45,11 @@ Garamantes begins with **3 settlements** and **7,900** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Garama](/Tarnholm/ris-wiki/wiki/settlements-Garama), in [Garamantia](/Tarnholm/ris-wiki/wiki/regions-Garamantia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Qanat Network (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Garama](/Tarnholm/ris-wiki/wiki/settlements-Garama), in [Garamantia](/Tarnholm/ris-wiki/wiki/regions-Garamantia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Qanat Network (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Bedirum](/Tarnholm/ris-wiki/wiki/settlements-Bedirum), in [Garamantia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
+**[Bedirum](/Tarnholm/ris-wiki/wiki/settlements-Bedirum), in [Garamantia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Occidentalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
-**[Sabae](/Tarnholm/ris-wiki/wiki/settlements-Sabae), in [Garamantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism)
+**[Sabae](/Tarnholm/ris-wiki/wiki/settlements-Sabae), in [Garamantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Orientalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism)
 
 </details>
 
@@ -60,6 +60,12 @@ Garamantes's homeland is **3** regions. Only there can it install the [Homeland]
 ![Homeland of Garamantes](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-3faa491b62e6.webp)
 
 [Garamantia](/Tarnholm/ris-wiki/wiki/regions-Garamantia) · [Garamantia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Occidentalis) · [Garamantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Orientalis)
+
+## Starting diplomacy
+
+Garamantes begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

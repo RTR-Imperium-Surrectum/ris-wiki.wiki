@@ -12,7 +12,7 @@ overcrowding starts. These pages say what each rung does, one page per size.
 
 **Population** is what it takes to reach the rung; **ceiling** is the population above which
 overcrowding starts. Both are the same for all 22 cultures. **Builds** and **units** are what
-*first* becomes available at that size — the cumulative figures are on each page.
+*first* becomes available at that size; the cumulative figures are on each page.
 
 | | Size | Population | Ceiling | Builds | Units | At the start |
 |:-:|---|---:|---:|---:|---:|---:|
@@ -28,11 +28,11 @@ overcrowding starts. Both are the same for all 22 cultures. **Builds** and **uni
 ## How the map is distributed
 
 At the start of the campaign there are **1,305** settlements.
-**Village** is a rung no settlement starts on — it exists in the rules and nowhere on the map at turn 0.
+**Village** is a rung no settlement starts on; it exists in the rules and nowhere on the map at turn 0.
 
 Culture is the owning faction's.
 
-Read the largest row with care: **Free Peoples** alone holds **500** settlements — 38% of the map — and that faction's culture is [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), so every one of them counts on that row. It is unclaimed ground, not a people.
+Read the largest row with care: **Free Peoples** alone holds **500** settlements (38% of the map), and that faction's culture is [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), so every one of them counts on that row. It is unclaimed ground, not a people.
 
 <div class="nodeal">
 

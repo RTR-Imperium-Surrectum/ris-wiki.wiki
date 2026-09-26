@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sauromaton Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sauromaton_Taphai)**, held at the campaign start by [Royal Sarmatians](/Tarnholm/ris-wiki/wiki/factions-royal_sarmatians) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)). That page has the town —
+**Its settlement is [Sauromaton Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sauromaton_Taphai)**, held at the campaign start by [Royal Sarmatians](/Tarnholm/ris-wiki/wiki/factions-royal_sarmatians) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 100% · **Trade goods:** Horses ×4, Livestock ×2, Sheep ×2, Fish

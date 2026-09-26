@@ -90,7 +90,7 @@ offered by **1 pool** covering **1 region**, at **4,415 dn** to hire and **2 exp
 
 ![Where Mercenary Elian Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-877d64a74689.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 1 region where this unit appears in a mercenary pool</summary>

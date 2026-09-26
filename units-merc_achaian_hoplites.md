@@ -80,7 +80,7 @@ offered by **2 pools** covering **9 regions**, at **3,390–3,797 dn** to hire a
 
 ![Where Mercenary Achaian Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-7dafbcf841e4.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria).
 

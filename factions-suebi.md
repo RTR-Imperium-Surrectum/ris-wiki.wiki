@@ -19,12 +19,12 @@
 - difficulty **Difficult**
 - **[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
-- **1** settlement
-- capital **Susudata**
+- **[1 settlement](#starting-settlements)**
+- capital **[Susudata](/Tarnholm/ris-wiki/wiki/settlements-Susudata)**
 - **4,600** people
-- **3** characters
-- **17** faction units
-- **440** regional units
+- **[3 characters](#starting-characters)**
+- **[17 faction units](#faction-units)**
+- **[440 regional units](#regional-units)**
 
 </div>
 
@@ -65,7 +65,7 @@ Semnones begins with **1 settlement** and **4,600** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Susudata](/Tarnholm/ris-wiki/wiki/settlements-Susudata), in [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Forest Gardening (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
+**[Susudata](/Tarnholm/ris-wiki/wiki/settlements-Susudata), in [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Forest Gardening (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
 </details>
 
@@ -76,6 +76,14 @@ Semnones's homeland is **1** region. Only there can it install the [Homeland](/T
 ![Homeland of Semnones](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-22347584f1e9.webp)
 
 [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cimbri.png" alt="" width="24" height="24" style="vertical-align:middle"> Cimbri](/Tarnholm/ris-wiki/wiki/factions-cimbri)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

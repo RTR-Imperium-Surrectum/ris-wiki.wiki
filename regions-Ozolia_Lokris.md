@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Naupaktos](/Tarnholm/ris-wiki/wiki/settlements-Naupaktos)**, held at the campaign start by [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
+**Its settlement is [Naupaktos](/Tarnholm/ris-wiki/wiki/settlements-Naupaktos)**, held at the campaign start by [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) 100% · **Trade goods:** Pitch, Bitumen & Tars, Timber

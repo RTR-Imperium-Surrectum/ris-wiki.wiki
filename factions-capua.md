@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic)
-- **1** settlement
-- capital **Capua**
+- **[1 settlement](#starting-settlements)**
+- capital **[Capua](/Tarnholm/ris-wiki/wiki/settlements-Capua)**
 - **9,000** people
-- **2** characters
-- **11** faction units
-- **434** regional units
+- **[2 characters](#starting-characters)**
+- **[11 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Capua begins with **1 settlement** and **9,000** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Capua](/Tarnholm/ris-wiki/wiki/settlements-Capua), in [Campania](/Tarnholm/ris-wiki/wiki/regions-Campania)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Grain Export Silos (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Physician's Clinics (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Magistrates' Court (Civic)](/Tarnholm/ris-wiki/wiki/buildings-justice_court), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Pottery Kiln (Urban)](/Tarnholm/ris-wiki/wiki/buildings-pottery_production), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
+**[Capua](/Tarnholm/ris-wiki/wiki/settlements-Capua), in [Campania](/Tarnholm/ris-wiki/wiki/regions-Campania)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Grain Export Silos (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Physician's Clinics (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Magistrates' Court (Civic)](/Tarnholm/ris-wiki/wiki/buildings-justice_court), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Pottery Kiln (Urban)](/Tarnholm/ris-wiki/wiki/buildings-pottery_production), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 
@@ -54,6 +54,14 @@ Capua's homeland is **1** region. Only there can it install the [Homeland](/Tarn
 ![Homeland of Capua](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-5acc6a21e45c.webp)
 
 [Campania](/Tarnholm/ris-wiki/wiki/regions-Campania)
+
+## Starting diplomacy
+
+**Allied with** (4): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_rebels_1.png" alt="" width="24" height="24" style="vertical-align:middle"> Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_rebels_2.png" alt="" width="24" height="24" style="vertical-align:middle"> Roman Rebels (second civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/romans_julii.png" alt="" width="24" height="24" style="vertical-align:middle"> Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_senate.png" alt="" width="24" height="24" style="vertical-align:middle"> The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Olane](/Tarnholm/ris-wiki/wiki/settlements-Olane)**, held at the campaign start by [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)). That page has the town —
+**Its settlement is [Olane](/Tarnholm/ris-wiki/wiki/settlements-Olane)**, held at the campaign start by [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) 100% · **Trade goods:** Stone ×3, Dyes ×2, Grapes

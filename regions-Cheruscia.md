@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Ascalingium](/Tarnholm/ris-wiki/wiki/settlements-Ascalingium)**, held at the campaign start by [Cherusci](/Tarnholm/ris-wiki/wiki/factions-cherusci) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**. That page has the town —
+**Its settlement is [Ascalingium](/Tarnholm/ris-wiki/wiki/settlements-Ascalingium)**, held at the campaign start by [Cherusci](/Tarnholm/ris-wiki/wiki/factions-cherusci) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 100% · **Trade goods:** Grain, Iron, Pottery

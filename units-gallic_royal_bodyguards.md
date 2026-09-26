@@ -30,7 +30,7 @@ A Celtic royal surrounds himself with fierce warriors as a personal guard. These
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 15 against 12.
+> Its **secondary** attack is the stronger one: 15 against 12.
 
 | | Primary | Secondary |
 |---|---|---|

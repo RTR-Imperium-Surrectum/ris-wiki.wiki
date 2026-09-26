@@ -10,7 +10,7 @@
 
 | | |
 |---|---|
-| Kind | **Slaves** — taken by enslaving the people of a conquered settlement. |
+| Kind | **Slaves:** taken by enslaving the people of a conquered settlement. |
 | Trade value | **1** |
 | Groups | [live goods](/Tarnholm/ris-wiki/wiki/trade-goods#groups), [slaves](/Tarnholm/ris-wiki/wiki/trade-goods#groups) |
 | Depletable | yes, exhausted after 10 turns, 1,000 population per unit |
@@ -24,7 +24,7 @@ Slaves come from enslaving the people of a settlement you capture. They are shar
 
 **1,306** sites on the map, 1,306 in total quantity, across **1,305** regions.
 
-It is on **every region on the map**, so its presence says nothing about a region — only a surplus does. 1 region has more than one, and a region page lists it only where there is a surplus.
+It is on **every region on the map**, so its presence says nothing about a region; only a surplus does. 1 region has more than one, and a region page lists it only where there is a surplus.
 
 <details>
 <summary>Who holds those regions at the campaign start (220 factions)</summary>

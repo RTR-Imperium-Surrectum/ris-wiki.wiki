@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Boihaemum](/Tarnholm/ris-wiki/wiki/regions-Boihaemum)**, held at the campaign start by [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
+The settlement of the region of **[Boihaemum](/Tarnholm/ris-wiki/wiki/regions-Boihaemum)**, held at the campaign start by [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,600 · **Buildings:** 12
 
@@ -60,7 +60,7 @@ The settlement of the region of **[Boihaemum](/Tarnholm/ris-wiki/wiki/regions-Bo
 
 </details>
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

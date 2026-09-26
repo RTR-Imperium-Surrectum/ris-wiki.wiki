@@ -99,7 +99,7 @@ offered by **2 pools** covering **12 regions**, at **6,656–7,408 dn** to hire 
 
 ![Where Mercenary Knossian Hippeis (Late) can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-98765a463643.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon).
 

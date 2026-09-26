@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Basilike Brenaia](/Tarnholm/ris-wiki/wiki/regions-Odrysia)**, held at the campaign start by [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**.
+The settlement of the region of **[Basilike Brenaia](/Tarnholm/ris-wiki/wiki/regions-Odrysia)**, held at the campaign start by [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,200 · **Buildings:** 9
 
@@ -46,7 +46,7 @@ The settlement of the region of **[Basilike Brenaia](/Tarnholm/ris-wiki/wiki/reg
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_shieldbearers.png" alt="" width="41" height="56"> | [**Thracian Shieldbearers**](/Tarnholm/ris-wiki/wiki/units-thracian_shieldbearers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,984 | 726 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_slingers.png" alt="" width="41" height="56"> | [**Thracian Slingers**](/Tarnholm/ris-wiki/wiki/units-thracian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 912 | 334 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

@@ -30,7 +30,7 @@ Celtic chariots were a form of warfare that the Romans had serious problems with
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 27 against 14.
+> Its **secondary** attack is the stronger one: 27 against 14.
 
 | | Primary | Secondary |
 |---|---|---|

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Atmonium](/Tarnholm/ris-wiki/wiki/settlements-Atmonium)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Atmonium](/Tarnholm/ris-wiki/wiki/settlements-Atmonium)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 100% · **Trade goods:** Amber ×3, Honey ×3, Fish ×2

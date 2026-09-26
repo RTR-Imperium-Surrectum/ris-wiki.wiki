@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian)
-- **2** settlements
-- capital **Atanagrus**
+- **[2 settlements](#starting-settlements)**
+- capital **[Atanagrus](/Tarnholm/ris-wiki/wiki/settlements-Atanagrus)**
 - **4,100** people
-- **2** characters
-- **15** faction units
-- **433** regional units
+- **[2 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Ilergetes begins with **2 settlements** and **4,100** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Atanagrus](/Tarnholm/ris-wiki/wiki/settlements-Atanagrus), in [Ilergetia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Ilergetia_Orientalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Atanagrus](/Tarnholm/ris-wiki/wiki/settlements-Atanagrus), in [Ilergetia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Ilergetia_Orientalis)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Ilerda](/Tarnholm/ris-wiki/wiki/settlements-Ilerda), in [Ilergetia](/Tarnholm/ris-wiki/wiki/regions-Ilergetia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
+**[Ilerda](/Tarnholm/ris-wiki/wiki/settlements-Ilerda), in [Ilergetia](/Tarnholm/ris-wiki/wiki/regions-Ilergetia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
 </details>
 
@@ -57,6 +57,14 @@ Ilergetes's homeland is **2** regions. Only there can it install the [Homeland](
 ![Homeland of Ilergetes](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-bda2c331c3e0.webp)
 
 [Ilergetia](/Tarnholm/ris-wiki/wiki/regions-Ilergetia) · [Ilergetia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Ilergetia_Orientalis)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lacetani.png" alt="" width="24" height="24" style="vertical-align:middle"> Lacetani](/Tarnholm/ris-wiki/wiki/factions-lacetani)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

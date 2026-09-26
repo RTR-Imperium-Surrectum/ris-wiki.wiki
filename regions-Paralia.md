@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Ioppe](/Tarnholm/ris-wiki/wiki/settlements-Ioppe)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
+**Its settlement is [Ioppe](/Tarnholm/ris-wiki/wiki/settlements-Ioppe)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) 80%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 20% · **Trade goods:** Olives ×2, Stone ×2, Grain, Livestock

@@ -42,7 +42,7 @@ Polybios describes the division of the cavalry into Hipparchiai, Ilai and Oulamo
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 13 against 12.
+> Its **secondary** attack is the stronger one: 13 against 12.
 
 | | Primary | Secondary |
 |---|---|---|

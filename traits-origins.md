@@ -3,8 +3,8 @@
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 **579** birthplace stamps: "From" a city for family members, "Native of" a city for
-agents. Most carry no stat effects at all — they exist so a character's biography names
-a home — and the handful that do are border-city stamps with a loyalty edge.
+agents. Most carry no stat effects at all (they exist so a character's biography names
+a home), and the handful that do are border-city stamps with a loyalty edge.
 
 ## The traits
 

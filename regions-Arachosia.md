@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Alexandreia-Arachosia](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Arachosia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Alexandreia-Arachosia](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Arachosia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 80%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 20% · **Trade goods:** Elephants ×2, Hemp ×2, Pottery, Silk, Silver, Tin

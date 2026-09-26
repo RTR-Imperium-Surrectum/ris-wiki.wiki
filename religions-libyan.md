@@ -7,7 +7,7 @@ Part of the Libyan group. Held in **72** of 1,305 regions · its people live in 
 
 ## Where it is on the map
 
-**72** of the 1,305 regions hold this belief — **5.5%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**72** of the 1,305 regions hold this belief, **5.5%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Libyan group. Held in **72** of 1,305 regions · its people live in 
 | Minority | 28 | 39% |
 
 <details>
-<summary>Majority — 44 regions</summary>
+<summary>Majority: 44 regions</summary>
 
 [Altiburosh](/Tarnholm/ris-wiki/wiki/regions-Altiburosh) · [Ammonia](/Tarnholm/ris-wiki/wiki/regions-Ammonia) · [Atarantia-Gindania](/Tarnholm/ris-wiki/wiki/regions-Atarantia-Gindania) · [Autololia](/Tarnholm/ris-wiki/wiki/regions-Autololia) · [Baniuraea](/Tarnholm/ris-wiki/wiki/regions-Baniuraea) · [Bebaxal](/Tarnholm/ris-wiki/wiki/regions-Bebaxal) · [Boreia Libya](/Tarnholm/ris-wiki/wiki/regions-Boreia_Libya) · [Daraea](/Tarnholm/ris-wiki/wiki/regions-Daraea) · [Deutera Oasis](/Tarnholm/ris-wiki/wiki/regions-Deutera_Oasis) · [Gaetulia](/Tarnholm/ris-wiki/wiki/regions-Gaetulia) · [Gaetulia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Gaetulia_Septentrionalis) · [Garamantia](/Tarnholm/ris-wiki/wiki/regions-Garamantia) · [Garamantia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Occidentalis) · [Garamantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Orientalis) · [Giria](/Tarnholm/ris-wiki/wiki/regions-Giria) · [Kirthan](/Tarnholm/ris-wiki/wiki/regions-Kirthan) · [Macaea](/Tarnholm/ris-wiki/wiki/regions-Macaea) · [Machlya](/Tarnholm/ris-wiki/wiki/regions-Machlya) · [Maktarxim](/Tarnholm/ris-wiki/wiki/regions-Maktarxim) · [Marmarike](/Tarnholm/ris-wiki/wiki/regions-Marmarike) · [Masaesylia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Masaesylia_Septentrionalis) · [Massylia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Massylia_Meridionalis) · [Massylia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Massylia_Occidentalis) · [Massylia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Massylia_Septentrionalis) · [Mauretania](/Tarnholm/ris-wiki/wiki/regions-Mauretania) · [Mauretania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Mauretania_Meridionalis) · [Mauretania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Mauretania_Orientalis) · [Mauretania Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Mauretania_Septentrionalis) · [Maxya-Ausea](/Tarnholm/ris-wiki/wiki/regions-Maxya-Ausea) · [Melanogaetulia](/Tarnholm/ris-wiki/wiki/regions-Melanogaetulia) · [Musulamia](/Tarnholm/ris-wiki/wiki/regions-Musulamia) · [Nasamonia](/Tarnholm/ris-wiki/wiki/regions-Nasamonia) · [Nicivia-Suburburia](/Tarnholm/ris-wiki/wiki/regions-Nicivia-Suburburia) · [Notia Libya](/Tarnholm/ris-wiki/wiki/regions-Notia_Libya) · [Pharusia](/Tarnholm/ris-wiki/wiki/regions-Pharusia) · [Phazania](/Tarnholm/ris-wiki/wiki/regions-Phazania) · [Prote Oasis](/Tarnholm/ris-wiki/wiki/regions-Prote_Oasis) · [Psyllia](/Tarnholm/ris-wiki/wiki/regions-Psyllia) · [Shaxalat](/Tarnholm/ris-wiki/wiki/regions-Shaxalat) · [Suburporia](/Tarnholm/ris-wiki/wiki/regions-Suburporia) · [Tobgaxag](/Tarnholm/ris-wiki/wiki/regions-Tobgaxag) · [Vagensia](/Tarnholm/ris-wiki/wiki/regions-Vagensia) · [Zama Meizon](/Tarnholm/ris-wiki/wiki/regions-Zama_Meizon) · [Zygantia-Zauecia](/Tarnholm/ris-wiki/wiki/regions-Zygantia-Zauecia)
 
 </details>
 
 <details>
-<summary>Minority — 28 regions</summary>
+<summary>Minority: 28 regions</summary>
 
 [Adrumet](/Tarnholm/ris-wiki/wiki/regions-Adrumet) · [Ay-Khol](/Tarnholm/ris-wiki/wiki/regions-Ay-Khol) · [Bracheion](/Tarnholm/ris-wiki/wiki/regions-Bracheion) · [Epichos](/Tarnholm/ris-wiki/wiki/regions-Epichos) · [Euesperidai](/Tarnholm/ris-wiki/wiki/regions-Euesperidai) · [Hesperos Aigyptos](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Aigyptos) · [Ikosim](/Tarnholm/ris-wiki/wiki/regions-Ikosim) · [Kyrenaike](/Tarnholm/ris-wiki/wiki/regions-Kyrenaike) · [Lepqi Adir](/Tarnholm/ris-wiki/wiki/regions-Lepqi_Adir) · [Lepqi Zaxyirt](/Tarnholm/ris-wiki/wiki/regions-Lepqi_Zaxyirt) · [Liksho](/Tarnholm/ris-wiki/wiki/regions-Liksho) · [Maqoma Zaxyir](/Tarnholm/ris-wiki/wiki/regions-Maqoma_Zaxyir) · [Qart-Khadasht](/Tarnholm/ris-wiki/wiki/regions-Qart-Khadasht) · [Rush Adir](/Tarnholm/ris-wiki/wiki/regions-Rush_Adir) · [Rushikade](/Tarnholm/ris-wiki/wiki/regions-Rushikade) · [Salda](/Tarnholm/ris-wiki/wiki/regions-Salda) · [Shigan](/Tarnholm/ris-wiki/wiki/regions-Shigan) · [Syrtis](/Tarnholm/ris-wiki/wiki/regions-Syrtis) · [Thapsos](/Tarnholm/ris-wiki/wiki/regions-Thapsos) · [Thipaxatan](/Tarnholm/ris-wiki/wiki/regions-Thipaxatan) · [Ting](/Tarnholm/ris-wiki/wiki/regions-Ting) · [Tunesia](/Tarnholm/ris-wiki/wiki/regions-Tunesia) · [Ubusia](/Tarnholm/ris-wiki/wiki/regions-Ubusia) · [Woyxat](/Tarnholm/ris-wiki/wiki/regions-Woyxat) · [Xatiq](/Tarnholm/ris-wiki/wiki/regions-Xatiq) · [Xupon](/Tarnholm/ris-wiki/wiki/regions-Xupon) · [Xupon Zaxyir](/Tarnholm/ris-wiki/wiki/regions-Xupon_Zaxyir) · [Zabrutuxun](/Tarnholm/ris-wiki/wiki/regions-Zabrutuxun)
 
@@ -116,7 +116,7 @@ Part of the Libyan group. Held in **72** of 1,305 regions · its people live in 
 
 </details>
 
-In **4** regions its people live but do not hold the belief — [Barke](/Tarnholm/ris-wiki/wiki/regions-Barke), [Hesperos Kyrenaike](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Kyrenaike), [Taucheira](/Tarnholm/ris-wiki/wiki/regions-Taucheira), [Desertum](/Tarnholm/ris-wiki/wiki/regions-Desertum).
+In **4** regions its people live but do not hold the belief: [Barke](/Tarnholm/ris-wiki/wiki/regions-Barke), [Hesperos Kyrenaike](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Kyrenaike), [Taucheira](/Tarnholm/ris-wiki/wiki/regions-Taucheira), [Desertum](/Tarnholm/ris-wiki/wiki/regions-Desertum).
 
 ## Who follows it
 
@@ -146,7 +146,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

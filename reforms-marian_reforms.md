@@ -6,7 +6,7 @@
 
 </div>
 
-**Who gets it:** [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) and [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) — once it fires it applies to all of them at once
+**Who gets it:** [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) and [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable); once it fires it applies to all of them at once
 
 > In the long years of campaigning under him, the troops of Gaius Marius have become professional soldiers. This also means that all Roman foot soldiers have been armoured in a uniform way. Furthermore, they are now carrying their equipment themselves (hence the nickname muli mariani, Marius' mules), but fare more importantly, will serve for 16 years on average and receive a land allottment for their retirement afterwards. This will certainly bring about problems...
 > 

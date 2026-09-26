@@ -6,7 +6,7 @@
 
 ## Mercenaries
 
-**328 of these units are mercenaries** — hired from a regional pool on
+**328 of these units are mercenaries**, hired from a regional pool on
 the map, not recruited from a building.
 
 ## By class
@@ -20,7 +20,7 @@ the map, not recruited from a building.
 
 ## Full roster
 
-**Defence** is the total the game shows — armour, defence skill and shield added together —
+**Defence** is the total the game shows (armour, defence skill and shield added together),
 not the defence skill on its own. **Men** is the base size; the game scales it by your
 unit-size setting.
 

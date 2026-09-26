@@ -7,7 +7,7 @@ Part of the Anatolian group. Held in **3** of 1,305 regions · its people live i
 
 ## Where it is on the map
 
-**3** of the 1,305 regions hold this belief — **0.2%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**3** of the 1,305 regions hold this belief, **0.2%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Anatolian group. Held in **3** of 1,305 regions · its people live i
 | Minority | 2 | 67% |
 
 <details>
-<summary>Majority — 1 region</summary>
+<summary>Majority: 1 region</summary>
 
 [Pamphylia](/Tarnholm/ris-wiki/wiki/regions-Pamphylia)
 
 </details>
 
 <details>
-<summary>Minority — 2 regions</summary>
+<summary>Minority: 2 regions</summary>
 
 [Estwediys](/Tarnholm/ris-wiki/wiki/regions-Estwediys) · [Hesperos Pamphylia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Pamphylia)
 

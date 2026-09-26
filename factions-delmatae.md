@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/delmato_pannonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian)
-- **2** settlements
-- capital **Delmium**
+- **[2 settlements](#starting-settlements)**
+- capital **[Delmium](/Tarnholm/ris-wiki/wiki/settlements-Delmium)**
 - **4,900** people
-- **3** characters
-- **15** faction units
-- **432** regional units
+- **[3 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Delmatae begins with **2 settlements** and **4,900** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Delmium](/Tarnholm/ris-wiki/wiki/settlements-Delmium), in [Delmatia](/Tarnholm/ris-wiki/wiki/regions-Delmatia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production)
+**[Delmium](/Tarnholm/ris-wiki/wiki/settlements-Delmium), in [Delmatia](/Tarnholm/ris-wiki/wiki/regions-Delmatia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Stone Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production)
 
-**[Promona](/Tarnholm/ris-wiki/wiki/settlements-Promona), in [Ditionia](/Tarnholm/ris-wiki/wiki/regions-Ditionia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Promona](/Tarnholm/ris-wiki/wiki/settlements-Promona), in [Ditionia](/Tarnholm/ris-wiki/wiki/regions-Ditionia)**: [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -57,6 +57,12 @@ Delmatae's homeland is **1** region. Only there can it install the [Homeland](/T
 ![Homeland of Delmatae](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-3c0b9e3f28ec.webp)
 
 [Delmatia](/Tarnholm/ris-wiki/wiki/regions-Delmatia)
+
+## Starting diplomacy
+
+Delmatae begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

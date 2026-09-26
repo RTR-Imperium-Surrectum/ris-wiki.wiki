@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician)
-- **1** settlement
-- capital **Gades**
+- **[1 settlement](#starting-settlements)**
+- capital **[Gades](/Tarnholm/ris-wiki/wiki/settlements-Gades)**
 - **7,800** people
-- **2** characters
-- **20** faction units
-- **432** regional units
+- **[2 characters](#starting-characters)**
+- **[20 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Gades begins with **1 settlement** and **7,800** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Gades](/Tarnholm/ris-wiki/wiki/settlements-Gades), in [Agadir](/Tarnholm/ris-wiki/wiki/regions-Agadir)** — [State Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint), [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Murex Snail Collectors (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Temple of Herakles-Melqart at Gades](/Tarnholm/ris-wiki/wiki/buildings-temples_unique), [Seasonal Pasture Rotation (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism), [Salted Fish Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish)
+**[Gades](/Tarnholm/ris-wiki/wiki/settlements-Gades), in [Agadir](/Tarnholm/ris-wiki/wiki/regions-Agadir)**: [State Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint), [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Murex Snail Collectors (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Temple of Herakles-Melqart at Gades](/Tarnholm/ris-wiki/wiki/buildings-temples_unique), [Seasonal Pasture Rotation (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism), [Salted Fish Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish)
 
 </details>
 
@@ -54,6 +54,14 @@ Gades's homeland is **1** region. Only there can it install the [Homeland](/Tarn
 ![Homeland of Gades](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-ee66bfc88c42.webp)
 
 [Agadir](/Tarnholm/ris-wiki/wiki/regions-Agadir)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/carthage.png" alt="" width="24" height="24" style="vertical-align:middle"> Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

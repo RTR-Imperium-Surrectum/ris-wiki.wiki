@@ -30,7 +30,7 @@ The Celts were excellent swordsmen and feared throughout Europe and the Mediterr
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 9 against 6.
+> Its **secondary** attack is the stronger one: 9 against 6.
 
 | | Primary | Secondary |
 |---|---|---|

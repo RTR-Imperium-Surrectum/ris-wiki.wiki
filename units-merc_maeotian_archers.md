@@ -98,7 +98,7 @@ offered by **1 pool** covering **2 regions**, at **4,151 dn** to hire and **0 ex
 
 ![Where Mercenary Maeotian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-7faabc453e52.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 2 regions where this unit appears in a mercenary pool</summary>

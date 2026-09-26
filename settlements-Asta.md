@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Hasta](/Tarnholm/ris-wiki/wiki/regions-Hasta)**, held at the campaign start by [Asta](/Tarnholm/ris-wiki/wiki/factions-asta) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)) — **their capital**.
+The settlement of the region of **[Hasta](/Tarnholm/ris-wiki/wiki/regions-Hasta)**, held at the campaign start by [Asta](/Tarnholm/ris-wiki/wiki/factions-asta) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)), **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,000 · **Buildings:** 15
 
@@ -53,7 +53,7 @@ The settlement of the region of **[Hasta](/Tarnholm/ris-wiki/wiki/regions-Hasta)
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_heavy_cavalry.png" alt="" width="41" height="56"> | [**Scutarii Cavalry**](/Tarnholm/ris-wiki/wiki/units-iberian_heavy_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,270 | 914 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_heavy_swordsmen.png" alt="" width="41" height="56"> | [**Scutarii Spearmen**](/Tarnholm/ris-wiki/wiki/units-iberian_heavy_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,676 | 613 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

@@ -99,7 +99,7 @@ offered by **4 pools** covering **11 regions**, at **3,256–3,647 dn** to hire 
 
 ![Where Mercenary Lycian Marines can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-765aa9ec16f4.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes).
 

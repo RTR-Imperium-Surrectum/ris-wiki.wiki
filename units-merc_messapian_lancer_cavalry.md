@@ -75,7 +75,7 @@ offered by **1 pool** covering **7 regions**, at **4,892 dn** to hire and **2 ex
 
 ![Where Mercenary Messapian Lancer Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-145f52927f6a.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 7 regions where this unit appears in a mercenary pool</summary>

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Bazira-Ora](/Tarnholm/ris-wiki/wiki/settlements-Bazira-Ora)**, held at the campaign start by [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)). That page has the town —
+**Its settlement is [Bazira-Ora](/Tarnholm/ris-wiki/wiki/settlements-Bazira-Ora)**, held at the campaign start by [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) 70%, [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) 15%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 10%, [Indo-Greek](/Tarnholm/ris-wiki/wiki/religions-indo_greek) 5% · **Trade goods:** Perfumes & Medicinal Herbs ×5, Gemstones ×3, Flax, Marble

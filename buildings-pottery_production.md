@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Pottery Kiln (Urban) → Amphora Maker (Urban) → Fine Pottery Factory (Urban)**
 
@@ -41,7 +41,7 @@ In this region, pottery is in its infancy. The small workshop bustles, producing
 | Minimum settlement | large town |
 | Upgrades to | Amphora Maker (Urban) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Pottery](/Tarnholm/ris-wiki/wiki/goods-pottery)
@@ -73,7 +73,7 @@ Now, with expanded workshops and larger kilns, pottery production is booming. Th
 | Minimum settlement | city |
 | Upgrades to | Fine Pottery Factory (Urban) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Pottery](/Tarnholm/ris-wiki/wiki/goods-pottery)
@@ -104,7 +104,7 @@ If it's clay, we certainly make it.
 | Build time | 9 turns |
 | Minimum settlement | large city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Pottery](/Tarnholm/ris-wiki/wiki/goods-pottery)

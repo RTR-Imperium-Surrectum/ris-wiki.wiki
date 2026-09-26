@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **1** settlement
-- capital **Ivernis**
+- **[1 settlement](#starting-settlements)**
+- capital **[Ivernis](/Tarnholm/ris-wiki/wiki/settlements-Ivernis)**
 - **1,900** people
-- **2** characters
-- **13** faction units
-- **437** regional units
+- **[2 characters](#starting-characters)**
+- **[13 faction units](#faction-units)**
+- **[437 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Iverni begins with **1 settlement** and **1,900** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Ivernis](/Tarnholm/ris-wiki/wiki/settlements-Ivernis), in [Ivernia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Ivernia_Meridionalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism)
+**[Ivernis](/Tarnholm/ris-wiki/wiki/settlements-Ivernis), in [Ivernia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Ivernia_Meridionalis)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism)
 
 </details>
 
@@ -54,6 +54,12 @@ Iverni's homeland is **1** region. Only there can it install the [Homeland](/Tar
 ![Homeland of Iverni](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-cc1b0c5e92b8.webp)
 
 [Ivernia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Ivernia_Meridionalis)
+
+## Starting diplomacy
+
+Iverni begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

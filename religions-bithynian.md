@@ -7,7 +7,7 @@ Part of the Thracian group. Held in **5** of 1,305 regions · its people live in
 
 ## Where it is on the map
 
-**5** of the 1,305 regions hold this belief — **0.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**5** of the 1,305 regions hold this belief, **0.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Thracian group. Held in **5** of 1,305 regions · its people live in
 | Minority | 3 | 60% |
 
 <details>
-<summary>Majority — 2 regions</summary>
+<summary>Majority: 2 regions</summary>
 
 [Bithynia](/Tarnholm/ris-wiki/wiki/regions-Bithynia) · [Thynia](/Tarnholm/ris-wiki/wiki/regions-Thynia)
 
 </details>
 
 <details>
-<summary>Minority — 3 regions</summary>
+<summary>Minority: 3 regions</summary>
 
 [Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos) · [Notia Bithynia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bithynia) · [Salone](/Tarnholm/ris-wiki/wiki/regions-Salone)
 
@@ -42,7 +42,7 @@ Part of the Thracian group. Held in **5** of 1,305 regions · its people live in
 | [Salone](/Tarnholm/ris-wiki/wiki/regions-Salone) | 10% |
 | [Astia](/Tarnholm/ris-wiki/wiki/regions-Astia) | 5% |
 
-In **2** regions its people live but do not hold the belief — [Astia](/Tarnholm/ris-wiki/wiki/regions-Astia), [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia).
+In **2** regions its people live but do not hold the belief: [Astia](/Tarnholm/ris-wiki/wiki/regions-Astia), [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia).
 
 ## Who follows it
 
@@ -66,7 +66,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

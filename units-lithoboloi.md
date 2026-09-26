@@ -30,7 +30,7 @@ In the ancient world, artillery was a weapon of the Greek and later on, the Roma
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 30 against 6.
+> Its **secondary** attack is the stronger one: 30 against 6.
 
 | | Primary | Secondary |
 |---|---|---|

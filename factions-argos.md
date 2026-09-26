@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
-- **2** settlements
-- capital **Argos**
+- **[2 settlements](#starting-settlements)**
+- capital **[Argos](/Tarnholm/ris-wiki/wiki/settlements-Argos)**
 - **6,300** people
-- **3** characters
-- **15** faction units
-- **434** regional units
+- **[3 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Argos begins with **2 settlements** and **6,300** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Argos](/Tarnholm/ris-wiki/wiki/settlements-Argos), in [Argolis](/Tarnholm/ris-wiki/wiki/regions-Argolis)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Sanctuary of Asklepios](/Tarnholm/ris-wiki/wiki/buildings-temples_unique), [Herb gatherer (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Argos](/Tarnholm/ris-wiki/wiki/settlements-Argos), in [Argolis](/Tarnholm/ris-wiki/wiki/regions-Argolis)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Sanctuary of Asklepios](/Tarnholm/ris-wiki/wiki/buildings-temples_unique), [Herb gatherer (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Prasiai](/Tarnholm/ris-wiki/wiki/settlements-Prasiai), in [Brasiai](/Tarnholm/ris-wiki/wiki/regions-Brasiai)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Prasiai](/Tarnholm/ris-wiki/wiki/settlements-Prasiai), in [Brasiai](/Tarnholm/ris-wiki/wiki/regions-Brasiai)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 </details>
 
@@ -57,6 +57,12 @@ Argos's homeland is **1** region. Only there can it install the [Homeland](/Tarn
 ![Homeland of Argos](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-664f5da4bf86.webp)
 
 [Argolis](/Tarnholm/ris-wiki/wiki/regions-Argolis)
+
+## Starting diplomacy
+
+Argos begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

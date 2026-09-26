@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Mastia](/Tarnholm/ris-wiki/wiki/settlements-Mastia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Mastia](/Tarnholm/ris-wiki/wiki/settlements-Mastia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 90%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 10% · **Trade goods:** Hemp ×4, Silver ×4, Fish ×3, Lead ×3, Pottery ×2, Gold, Slave Trade

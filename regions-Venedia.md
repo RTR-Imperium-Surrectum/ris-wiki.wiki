@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Venedium](/Tarnholm/ris-wiki/wiki/settlements-Venedium)**, held at the campaign start by [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**. That page has the town —
+**Its settlement is [Venedium](/Tarnholm/ris-wiki/wiki/settlements-Venedium)**, held at the campaign start by [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) 100% · **Trade goods:** Amber ×2, Wild Animals ×2

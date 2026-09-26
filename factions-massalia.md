@@ -19,12 +19,12 @@
 - difficulty **Medium**
 - **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
-- **3** settlements
-- capital **Massalia**
+- **[3 settlements](#starting-settlements)**
+- capital **[Massalia](/Tarnholm/ris-wiki/wiki/settlements-Massalia)**
 - **9,700** people
-- **5** characters
-- **16** faction units
-- **431** regional units
+- **[5 characters](#starting-characters)**
+- **[16 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -57,11 +57,11 @@ Massalia begins with **3 settlements** and **9,700** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Massalia](/Tarnholm/ris-wiki/wiki/settlements-Massalia), in [Segobrigia](/Tarnholm/ris-wiki/wiki/regions-Segobrigia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Salted Fish Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
+**[Massalia](/Tarnholm/ris-wiki/wiki/settlements-Massalia), in [Segobrigia](/Tarnholm/ris-wiki/wiki/regions-Segobrigia)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Salted Fish Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
-**[Antipolis](/Tarnholm/ris-wiki/wiki/settlements-Antipolis), in [Hellenike Dekiataia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Dekiataia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Antipolis](/Tarnholm/ris-wiki/wiki/settlements-Antipolis), in [Hellenike Dekiataia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Dekiataia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
-**[Agathe](/Tarnholm/ris-wiki/wiki/settlements-Agathe), in [Hellenike Arekomikia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Arekomikia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
+**[Agathe](/Tarnholm/ris-wiki/wiki/settlements-Agathe), in [Hellenike Arekomikia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Arekomikia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 
@@ -72,6 +72,14 @@ Massalia's homeland is **3** regions. Only there can it install the [Homeland](/
 ![Homeland of Massalia](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-077ec8d092b1.webp)
 
 [Hellenike Arekomikia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Arekomikia) · [Hellenike Dekiataia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Dekiataia) · [Segobrigia](/Tarnholm/ris-wiki/wiki/regions-Segobrigia)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/emporion.png" alt="" width="24" height="24" style="vertical-align:middle"> Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

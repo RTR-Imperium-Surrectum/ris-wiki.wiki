@@ -44,7 +44,7 @@ Through the years of facing these beasts of war in battles, Hellenistic generals
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 15 against 6.
+> Its **secondary** attack is the stronger one: 15 against 6.
 
 | | Primary | Secondary |
 |---|---|---|

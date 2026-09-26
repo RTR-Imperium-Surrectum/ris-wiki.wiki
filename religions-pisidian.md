@@ -7,7 +7,7 @@ Part of the Anatolian group. Held in **8** of 1,305 regions · its people live i
 
 ## Where it is on the map
 
-**8** of the 1,305 regions hold this belief — **0.6%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**8** of the 1,305 regions hold this belief, **0.6%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,7 +15,7 @@ Part of the Anatolian group. Held in **8** of 1,305 regions · its people live i
 | Minority | — | 0% |
 
 <details>
-<summary>Majority — 8 regions</summary>
+<summary>Majority: 8 regions</summary>
 
 [Etennia-Kotennia](/Tarnholm/ris-wiki/wiki/regions-Etennia-Kotennia) · [Eurymedoneia](/Tarnholm/ris-wiki/wiki/regions-Eurymedoneia) · [Hesperos Pisidia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Pisidia) · [Homonadia-Oroandia](/Tarnholm/ris-wiki/wiki/regions-Homonadia-Oroandia) · [Kibyratis](/Tarnholm/ris-wiki/wiki/regions-Kibyratis) · [Milyas](/Tarnholm/ris-wiki/wiki/regions-Milyas) · [Petnelissos](/Tarnholm/ris-wiki/wiki/regions-Petnelissos) · [Pisidia](/Tarnholm/ris-wiki/wiki/regions-Pisidia)
 
@@ -35,7 +35,7 @@ Part of the Anatolian group. Held in **8** of 1,305 regions · its people live i
 | [Eurymedoneia](/Tarnholm/ris-wiki/wiki/regions-Eurymedoneia) | 60% |
 | [Hesperos Pisidia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Pisidia) | 60% |
 
-**1** region holds the belief without its people living there — [Homonadia-Oroandia](/Tarnholm/ris-wiki/wiki/regions-Homonadia-Oroandia).
+**1** region holds the belief without its people living there: [Homonadia-Oroandia](/Tarnholm/ris-wiki/wiki/regions-Homonadia-Oroandia).
 
 ## Who follows it
 
@@ -59,7 +59,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

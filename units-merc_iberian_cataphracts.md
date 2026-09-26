@@ -30,7 +30,7 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 17 against 15.
+> Its **secondary** attack is the stronger one: 17 against 15.
 
 | | Primary | Secondary |
 |---|---|---|
@@ -81,7 +81,7 @@ offered by **1 pool** covering **2 regions**, at **9,054 dn** to hire and **3 ex
 
 ![Where Mercenary Albanian Cataphracts can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-ccc671d2a074.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 2 regions where this unit appears in a mercenary pool</summary>

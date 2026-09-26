@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Elephant Hunters (Rural) → Ivory Workshop (Rural) → Ivory Trader (Rural)**
 
@@ -39,7 +39,7 @@ Ivory is the symbol of wealth and status; every gleaming tusk whispers of audaci
 | Minimum settlement | town |
 | Upgrades to | Ivory Workshop (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
@@ -69,7 +69,7 @@ Sculptures of mythic heroes, divine figures, and luxurious ornaments emerge from
 | Minimum settlement | large town |
 | Upgrades to | Ivory Trader (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
@@ -97,7 +97,7 @@ Ivory has a way of proclaiming status, and the more a patron spends, the more th
 | Build time | 6 turns |
 | Minimum settlement | city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)

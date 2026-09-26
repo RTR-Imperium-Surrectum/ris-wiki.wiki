@@ -22,7 +22,7 @@ These numbers are the same for every culture.
 
 ## What it unlocks
 
-### Building levels first buildable here — 1
+### Building levels first buildable here (1)
 
 One building level needs at least this size, so it is the building a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **1** building level is available at this size.
 
@@ -30,7 +30,7 @@ One building level needs at least this size, so it is the building a settlement 
 |:-:|---|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_house.png" alt="" width="64"> | [**Governor's House**](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 
-### Units first raisable here — 0
+### Units first raisable here (0)
 
 _No unit first becomes raisable at this size. None of them can be raised at this size at all._
 

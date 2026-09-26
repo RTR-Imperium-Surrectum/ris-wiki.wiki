@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
-- **1** settlement
-- capital **Frisium**
+- **[1 settlement](#starting-settlements)**
+- capital **[Frisium](/Tarnholm/ris-wiki/wiki/settlements-Frisium)**
 - **2,400** people
-- **2** characters
-- **17** faction units
-- **441** regional units
+- **[2 characters](#starting-characters)**
+- **[17 faction units](#faction-units)**
+- **[441 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Frisii begins with **1 settlement** and **2,400** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Frisium](/Tarnholm/ris-wiki/wiki/settlements-Frisium), in [Frisia](/Tarnholm/ris-wiki/wiki/regions-Frisia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Seasonal Pasture Rotation (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Frisium](/Tarnholm/ris-wiki/wiki/settlements-Frisium), in [Frisia](/Tarnholm/ris-wiki/wiki/regions-Frisia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Seasonal Pasture Rotation (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 
@@ -54,6 +54,12 @@ Frisii's homeland is **1** region. Only there can it install the [Homeland](/Tar
 ![Homeland of Frisii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-90baca555c6d.webp)
 
 [Frisia](/Tarnholm/ris-wiki/wiki/regions-Frisia)
+
+## Starting diplomacy
+
+Frisii begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

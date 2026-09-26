@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions-Quadia_Vetus)**, held at the campaign start by [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**.
+The settlement of the region of **[Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions-Quadia_Vetus)**, held at the campaign start by [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,500 · **Buildings:** 9
 
@@ -41,7 +41,7 @@ The settlement of the region of **[Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/suebian_bodyguard.png" alt="" width="41" height="56"> | [**Suebian Bodyguard (Frameae and Swords)**](/Tarnholm/ris-wiki/wiki/units-suebian_bodyguard) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,917 | 74 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/suebian_freemen_cavalry.png" alt="" width="41" height="56"> | [**Suebian Freemen Cavalry**](/Tarnholm/ris-wiki/wiki/units-suebian_freemen_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,177 | 876 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

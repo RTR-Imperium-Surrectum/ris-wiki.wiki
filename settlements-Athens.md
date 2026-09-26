@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Attike](/Tarnholm/ris-wiki/wiki/regions-Attike)**, held at the campaign start by [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
+The settlement of the region of **[Attike](/Tarnholm/ris-wiki/wiki/regions-Attike)**, held at the campaign start by [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
 **Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 9,500 · **Buildings:** 16
 
@@ -60,16 +60,16 @@ The settlement of the region of **[Attike](/Tarnholm/ris-wiki/wiki/regions-Attik
 
 </details>
 
-**2 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
+**2 more units are raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on the [Athenian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-athens_reforms_2)** — 2 units
+**Waiting on the [Athenian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-athens_reforms_2)** (2 units)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aspidophoroi.png" alt="" width="41" height="56"> | [**Aspidophoroi**](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,474 | 996 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/tarentine_cavalry.png" alt="" width="41" height="56"> | [**Tarantine Cavalry**](/Tarnholm/ris-wiki/wiki/units-tarentine_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,980 | 797 |
 
-**4 more units once the building is up** — greyed out, with what each needs.
+**4 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

@@ -44,7 +44,7 @@ The settlement of the region of **[Kapisene](/Tarnholm/ris-wiki/wiki/regions-Kap
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56"> | [**Greek Slingers**](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 916 | 335 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,343 | 541 |
 
-**16 more units once the building is up** — greyed out, with what each needs.
+**16 more units once the building is up**, greyed out, with what each needs.
 
 <details>
 <summary>16 units this settlement raises once you build for them</summary>

@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
-- **2** settlements
-- capital **Rhodes**
+- **[2 settlements](#starting-settlements)**
+- capital **[Rhodes](/Tarnholm/ris-wiki/wiki/settlements-Rhodes)**
 - **10,600** people
-- **4** characters
-- **17** faction units
-- **434** regional units
+- **[4 characters](#starting-characters)**
+- **[17 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -80,9 +80,9 @@ Rhodes begins with **2 settlements** and **10,600** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Rhodes](/Tarnholm/ris-wiki/wiki/settlements-Rhodes), in [Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos)** — [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Forum](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Dockyard](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [State Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint), [Large Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Large Glass Reworking Shop (Urban)](/Tarnholm/ris-wiki/wiki/buildings-glass_production)
+**[Rhodes](/Tarnholm/ris-wiki/wiki/settlements-Rhodes), in [Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos)**: [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Forum](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Dockyard](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [State Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint), [Large Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Large Glass Reworking Shop (Urban)](/Tarnholm/ris-wiki/wiki/buildings-glass_production)
 
-**[Lindos](/Tarnholm/ris-wiki/wiki/settlements-Lindos), in [Notios Rhodos](/Tarnholm/ris-wiki/wiki/regions-Notios_Rhodos)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
+**[Lindos](/Tarnholm/ris-wiki/wiki/settlements-Lindos), in [Notios Rhodos](/Tarnholm/ris-wiki/wiki/regions-Notios_Rhodos)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
 </details>
 
@@ -93,6 +93,14 @@ Rhodes's homeland is **2** regions. Only there can it install the [Homeland](/Ta
 ![Homeland of Rhodes](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-14039ee41386.webp)
 
 [Notios Rhodos](/Tarnholm/ris-wiki/wiki/regions-Notios_Rhodos) · [Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sinope.png" alt="" width="24" height="24" style="vertical-align:middle"> Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

@@ -7,7 +7,7 @@ Part of the Thracian group. Held in **72** of 1,305 regions · its people live i
 
 ## Where it is on the map
 
-**72** of the 1,305 regions hold this belief — **5.5%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**72** of the 1,305 regions hold this belief, **5.5%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Thracian group. Held in **72** of 1,305 regions · its people live i
 | Minority | 19 | 26% |
 
 <details>
-<summary>Majority — 53 regions</summary>
+<summary>Majority: 53 regions</summary>
 
 [Agriania](/Tarnholm/ris-wiki/wiki/regions-Agriania) · [Aigyssia](/Tarnholm/ris-wiki/wiki/regions-Aigyssia) · [Albocensia](/Tarnholm/ris-wiki/wiki/regions-Albocensia) · [Albocensia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Albocensia_Orientalis) · [Ansamenia](/Tarnholm/ris-wiki/wiki/regions-Ansamenia) · [Apula](/Tarnholm/ris-wiki/wiki/regions-Apula) · [Artakia](/Tarnholm/ris-wiki/wiki/regions-Artakia) · [Astia](/Tarnholm/ris-wiki/wiki/regions-Astia) · [Basilike Brenaia](/Tarnholm/ris-wiki/wiki/regions-Odrysia) · [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike) · [Biephia](/Tarnholm/ris-wiki/wiki/regions-Biephia) · [Biessia](/Tarnholm/ris-wiki/wiki/regions-Biessia) · [Bisaltia-Krestonia](/Tarnholm/ris-wiki/wiki/regions-Bisaltia-Krestonia) · [Brenaia](/Tarnholm/ris-wiki/wiki/regions-Brenaia) · [Buridavensia](/Tarnholm/ris-wiki/wiki/regions-Buridavensia) · [Buridavensia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Buridavensia_Meridionalis) · [Carpiania](/Tarnholm/ris-wiki/wiki/regions-Carpiania) · [Caucoensia](/Tarnholm/ris-wiki/wiki/regions-Caucoensia) · [Ceiagisia](/Tarnholm/ris-wiki/wiki/regions-Ceiagisia) · [Coisstobocia](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia) · [Coisstobocia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Meridionalis) · [Coisstobocia Transmontana](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Transmontana) · [Cotensia](/Tarnholm/ris-wiki/wiki/regions-Cotensia) · [Dacia](/Tarnholm/ris-wiki/wiki/regions-Dacia) · [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike) · [Diotike](/Tarnholm/ris-wiki/wiki/regions-Diotike) · [Eumolpia](/Tarnholm/ris-wiki/wiki/regions-Eumolpia) · [Getaia](/Tarnholm/ris-wiki/wiki/regions-Getaia) · [Hebros](/Tarnholm/ris-wiki/wiki/regions-Hebros) · [Hellenike Bistonia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Bistonia) · [Hesperos Getaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Getaia) · [Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia) · [Kainia](/Tarnholm/ris-wiki/wiki/regions-Kainia) · [Koilaletia](/Tarnholm/ris-wiki/wiki/regions-Koilaletia) · [Korelia](/Tarnholm/ris-wiki/wiki/regions-Korelia) · [Krobyzia](/Tarnholm/ris-wiki/wiki/regions-Krobyzia) · [Kyrmianaia-Nipsaia](/Tarnholm/ris-wiki/wiki/regions-Kyrmianaia-Nipsaia) · [Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia) · [Napocaea](/Tarnholm/ris-wiki/wiki/regions-Napocaea) · [Piephigia](/Tarnholm/ris-wiki/wiki/regions-Piephigia) · [Potulatensia](/Tarnholm/ris-wiki/wiki/regions-Potulatensia) · [Predavensia](/Tarnholm/ris-wiki/wiki/regions-Predavensia) · [Pyrogeria](/Tarnholm/ris-wiki/wiki/regions-Pyrogeria) · [Ratiariai](/Tarnholm/ris-wiki/wiki/regions-Ratiariai) · [Rhatacensia](/Tarnholm/ris-wiki/wiki/regions-Rhatacensia) · [Saldensia](/Tarnholm/ris-wiki/wiki/regions-Saldensia) · [Sapaia-Bistonia](/Tarnholm/ris-wiki/wiki/regions-Sapaia-Bistonia) · [Sensia](/Tarnholm/ris-wiki/wiki/regions-Sensia) · [Sintike-Odomantike](/Tarnholm/ris-wiki/wiki/regions-Sintike-Odomantike) · [Skaia](/Tarnholm/ris-wiki/wiki/regions-Skaia) · [Treria-Tilataia](/Tarnholm/ris-wiki/wiki/regions-Treria-Tilataia) · [Trogodytaia](/Tarnholm/ris-wiki/wiki/regions-Trogodytaia) · [Tyragetia](/Tarnholm/ris-wiki/wiki/regions-Tyragetia)
 
 </details>
 
 <details>
-<summary>Minority — 19 regions</summary>
+<summary>Minority: 19 regions</summary>
 
 [Ambronia](/Tarnholm/ris-wiki/wiki/regions-Ambronia) · [Anartophractia](/Tarnholm/ris-wiki/wiki/regions-Anartophractia) · [Antheia](/Tarnholm/ris-wiki/wiki/regions-Antheia) · [Arpia](/Tarnholm/ris-wiki/wiki/regions-Arpia) · [Britolagia](/Tarnholm/ris-wiki/wiki/regions-Britolagia) · [Datos](/Tarnholm/ris-wiki/wiki/regions-Datos) · [Halmyris](/Tarnholm/ris-wiki/wiki/regions-Halmyris) · [Kallatia](/Tarnholm/ris-wiki/wiki/regions-Kallatia) · [Mesambria](/Tarnholm/ris-wiki/wiki/regions-Mesambria) · [Naissitania](/Tarnholm/ris-wiki/wiki/regions-Naissitania) · [Odessia](/Tarnholm/ris-wiki/wiki/regions-Odessia) · [Samothrake](/Tarnholm/ris-wiki/wiki/regions-Samothrake) · [Teuriscia](/Tarnholm/ris-wiki/wiki/regions-Teuriscia) · [Thasos](/Tarnholm/ris-wiki/wiki/regions-Thasos) · [Thynia](/Tarnholm/ris-wiki/wiki/regions-Thynia) · [Tranipsia-Melanditaia](/Tarnholm/ris-wiki/wiki/regions-Tranipsia-Melanditaia) · [Triballia](/Tarnholm/ris-wiki/wiki/regions-Triballia) · [Tyle](/Tarnholm/ris-wiki/wiki/regions-Tyle) · [Tyrasia](/Tarnholm/ris-wiki/wiki/regions-Tyrasia)
 
@@ -124,7 +124,7 @@ Part of the Thracian group. Held in **72** of 1,305 regions · its people live i
 
 </details>
 
-In **12** regions its people live but do not hold the belief — [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia), [Kardia](/Tarnholm/ris-wiki/wiki/regions-Kardia), [Bosporos](/Tarnholm/ris-wiki/wiki/regions-Bosporos), [Tomea](/Tarnholm/ris-wiki/wiki/regions-Tomea), [Hesperos Triballia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Triballia), [Thraikie Propontis](/Tarnholm/ris-wiki/wiki/regions-Thraikie_Propontis), [Briantike-Korpilike](/Tarnholm/ris-wiki/wiki/regions-Briantike-Korpilike), [Poltymbria](/Tarnholm/ris-wiki/wiki/regions-Poltymbria), [Elaiousa](/Tarnholm/ris-wiki/wiki/regions-Elaiousa), [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Amphaxitis](/Tarnholm/ris-wiki/wiki/regions-Amphaxitis), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus).
+In **12** regions its people live but do not hold the belief: [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia), [Kardia](/Tarnholm/ris-wiki/wiki/regions-Kardia), [Bosporos](/Tarnholm/ris-wiki/wiki/regions-Bosporos), [Tomea](/Tarnholm/ris-wiki/wiki/regions-Tomea), [Hesperos Triballia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Triballia), [Thraikie Propontis](/Tarnholm/ris-wiki/wiki/regions-Thraikie_Propontis), [Briantike-Korpilike](/Tarnholm/ris-wiki/wiki/regions-Briantike-Korpilike), [Poltymbria](/Tarnholm/ris-wiki/wiki/regions-Poltymbria), [Elaiousa](/Tarnholm/ris-wiki/wiki/regions-Elaiousa), [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Amphaxitis](/Tarnholm/ris-wiki/wiki/regions-Amphaxitis), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus).
 
 ## Who follows it
 
@@ -158,7 +158,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

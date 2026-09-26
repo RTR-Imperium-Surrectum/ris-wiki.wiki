@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
-- **1** settlement
-- capital **Acragas**
+- **[1 settlement](#starting-settlements)**
+- capital **[Acragas](/Tarnholm/ris-wiki/wiki/settlements-Acragas)**
 - **5,200** people
-- **3** characters
-- **13** faction units
-- **434** regional units
+- **[3 characters](#starting-characters)**
+- **[13 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -53,7 +53,7 @@ Acragas begins with **1 settlement** and **5,200** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Acragas](/Tarnholm/ris-wiki/wiki/settlements-Acragas), in [Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Grain Export Silos (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Sulphur Mine (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry), [Milling District (Urban)](/Tarnholm/ris-wiki/wiki/buildings-grain_industry), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Acragas](/Tarnholm/ris-wiki/wiki/settlements-Acragas), in [Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Grain Export Silos (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Sulphur Mine (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry), [Milling District (Urban)](/Tarnholm/ris-wiki/wiki/buildings-grain_industry), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 
@@ -64,6 +64,12 @@ Acragas's homeland is **1** region. Only there can it install the [Homeland](/Ta
 ![Homeland of Acragas](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-ada70ec4a8ed.webp)
 
 [Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas)
+
+## Starting diplomacy
+
+Acragas begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

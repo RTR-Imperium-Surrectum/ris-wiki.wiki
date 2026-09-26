@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Lindos](/Tarnholm/ris-wiki/wiki/settlements-Lindos)**, held at the campaign start by [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
+**Its settlement is [Lindos](/Tarnholm/ris-wiki/wiki/settlements-Lindos)**, held at the campaign start by [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 100% · **Trade goods:** Grapes ×4, Fish ×2, Honey ×2, Stone ×2

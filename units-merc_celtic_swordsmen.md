@@ -30,7 +30,7 @@ The Celts were excellent swordsmen and feared throughout Europe and the Mediterr
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 9 against 6.
+> Its **secondary** attack is the stronger one: 9 against 6.
 
 | | Primary | Secondary |
 |---|---|---|
@@ -85,7 +85,7 @@ offered by **1 pool** covering **187 regions**, at **2,588 dn** to hire and **0 
 
 ![Where Mercenary Sword Warband can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-1afeb1786647.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 187 regions where this unit appears in a mercenary pool</summary>

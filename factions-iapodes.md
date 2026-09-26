@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/delmato_pannonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian)
-- **2** settlements
-- capital **Metulum**
+- **[2 settlements](#starting-settlements)**
+- capital **[Metulum](/Tarnholm/ris-wiki/wiki/settlements-Metulum)**
 - **5,300** people
-- **3** characters
-- **15** faction units
-- **432** regional units
+- **[3 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Iapodes begins with **2 settlements** and **5,300** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Metulum](/Tarnholm/ris-wiki/wiki/settlements-Metulum), in [Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapodia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Metulum](/Tarnholm/ris-wiki/wiki/settlements-Metulum), in [Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapodia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Argyruntum](/Tarnholm/ris-wiki/wiki/settlements-Argyruntum), in [Sinus Liburnicus](/Tarnholm/ris-wiki/wiki/regions-Sinus_Liburnicus)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Land Clearance (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
+**[Argyruntum](/Tarnholm/ris-wiki/wiki/settlements-Argyruntum), in [Sinus Liburnicus](/Tarnholm/ris-wiki/wiki/regions-Sinus_Liburnicus)**: [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Land Clearance (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 
@@ -57,6 +57,12 @@ Iapodes's homeland is **1** region. Only there can it install the [Homeland](/Ta
 ![Homeland of Iapodes](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-61d0430ad43f.webp)
 
 [Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapodia)
+
+## Starting diplomacy
+
+Iapodes begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

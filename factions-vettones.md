@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **2** settlements
-- capital **Vettonium**
+- **[2 settlements](#starting-settlements)**
+- capital **[Vettonium](/Tarnholm/ris-wiki/wiki/settlements-Vettonium)**
 - **4,000** people
-- **2** characters
-- **15** faction units
-- **433** regional units
+- **[2 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Vettones begins with **2 settlements** and **4,000** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Vettonium](/Tarnholm/ris-wiki/wiki/settlements-Vettonium), in [Vettonia Montana](/Tarnholm/ris-wiki/wiki/regions-Vettonia_Montana)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Vettonium](/Tarnholm/ris-wiki/wiki/settlements-Vettonium), in [Vettonia Montana](/Tarnholm/ris-wiki/wiki/regions-Vettonia_Montana)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Mirobriga](/Tarnholm/ris-wiki/wiki/settlements-Mirobriga), in [Vettonia](/Tarnholm/ris-wiki/wiki/regions-Vettonia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Mirobriga](/Tarnholm/ris-wiki/wiki/settlements-Mirobriga), in [Vettonia](/Tarnholm/ris-wiki/wiki/regions-Vettonia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 
@@ -57,6 +57,14 @@ Vettones's homeland is **5** regions. Only there can it install the [Homeland](/
 ![Homeland of Vettones](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-7386e2f22534.webp)
 
 [Helmantike](/Tarnholm/ris-wiki/wiki/regions-Helmantike) · [Vettonia](/Tarnholm/ris-wiki/wiki/regions-Vettonia) · [Vettonia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Vettonia_Meridionalis) · [Vettonia Montana](/Tarnholm/ris-wiki/wiki/regions-Vettonia_Montana) · [Vettonia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Vettonia_Septentrionalis)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lusitani.png" alt="" width="24" height="24" style="vertical-align:middle"> Lusitanians](/Tarnholm/ris-wiki/wiki/factions-lusitani)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

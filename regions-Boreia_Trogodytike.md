@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Berenike-Trogodytike](/Tarnholm/ris-wiki/wiki/settlements-Berenike-Trogodytike)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
+**Its settlement is [Berenike-Trogodytike](/Tarnholm/ris-wiki/wiki/settlements-Berenike-Trogodytike)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) 40%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 25%, [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 20%, [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) 15% · **Trade goods:** Gemstones ×4, Copper ×2, Incense ×2, Spices ×2, Dyes, Glass, Lead

@@ -32,7 +32,7 @@ The ancient city of Pergamon lay in the South West of a landscape called Mysia, 
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 13 against 12.
+> Its **secondary** attack is the stronger one: 13 against 12.
 
 | | Primary | Secondary |
 |---|---|---|

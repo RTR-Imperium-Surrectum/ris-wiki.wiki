@@ -60,7 +60,7 @@ Greek slingers used a long sling, and in war the ammunition was ideally lead sho
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 10 against 6.
+> Its **secondary** attack is the stronger one: 10 against 6.
 
 | | Primary | Secondary |
 |---|---|---|

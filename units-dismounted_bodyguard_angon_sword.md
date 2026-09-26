@@ -32,7 +32,7 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 19 against 18.
+> Its **secondary** attack is the stronger one: 19 against 18.
 
 | | Primary | Secondary |
 |---|---|---|

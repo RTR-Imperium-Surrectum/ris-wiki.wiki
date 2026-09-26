@@ -97,7 +97,7 @@ offered by **9 pools** covering **25 regions**, at **2,778–3,112 dn** to hire 
 
 ![Where Mercenary Pisidian Javelinmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-c75b7855982f.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) · [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) · [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 

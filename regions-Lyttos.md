@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Lyktos](/Tarnholm/ris-wiki/wiki/settlements-Lyktos)**, held at the campaign start by [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**. That page has the town —
+**Its settlement is [Lyktos](/Tarnholm/ris-wiki/wiki/settlements-Lyktos)**, held at the campaign start by [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 100% · **Trade goods:** Fruits ×2, Livestock ×2

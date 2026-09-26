@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Nervium](/Tarnholm/ris-wiki/wiki/settlements-Nervium)**, held at the campaign start by [Nervii](/Tarnholm/ris-wiki/wiki/factions-nervii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**. That page has the town —
+**Its settlement is [Nervium](/Tarnholm/ris-wiki/wiki/settlements-Nervium)**, held at the campaign start by [Nervii](/Tarnholm/ris-wiki/wiki/factions-nervii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 80%, [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 20% · **Trade goods:** Livestock ×2, Pottery ×2, Grain

@@ -16,7 +16,7 @@
 ## What it does
 
 
-- **Lets you build** — 4 building levels: [Incense Resin Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Incense Trader (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Incense Caravan (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Incense Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader)
+- **Lets you build:** 4 building levels: [Incense Resin Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Incense Trader (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Incense Caravan (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader), [Incense Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-incense_trader)
 
 ## Where it is found
 

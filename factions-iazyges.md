@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian)
-- **1** settlement
-- capital **Kremnoi**
+- **[1 settlement](#starting-settlements)**
+- capital **[Kremnoi](/Tarnholm/ris-wiki/wiki/settlements-Kremnoi)**
 - **2,900** people
-- **2** characters
-- **12** faction units
-- **438** regional units
+- **[2 characters](#starting-characters)**
+- **[12 faction units](#faction-units)**
+- **[438 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Iazyges begins with **1 settlement** and **2,900** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Kremnoi](/Tarnholm/ris-wiki/wiki/settlements-Kremnoi), in [Iazygia](/Tarnholm/ris-wiki/wiki/regions-Iazygia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Kremnoi](/Tarnholm/ris-wiki/wiki/settlements-Kremnoi), in [Iazygia](/Tarnholm/ris-wiki/wiki/regions-Iazygia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 
@@ -54,6 +54,14 @@ Iazyges's homeland is **1** region. Only there can it install the [Homeland](/Ta
 ![Homeland of Iazyges](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-9e0b28c1fdaf.webp)
 
 [Iazygia](/Tarnholm/ris-wiki/wiki/regions-Iazygia)
+
+## Starting diplomacy
+
+**Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/rhoxolani.png" alt="" width="24" height="24" style="vertical-align:middle"> Rhoxolani](/Tarnholm/ris-wiki/wiki/factions-rhoxolani) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/royal_sarmatians.png" alt="" width="24" height="24" style="vertical-align:middle"> Royal Sarmatians](/Tarnholm/ris-wiki/wiki/factions-royal_sarmatians)
+
+**At war with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/royal_scythians.png" alt="" width="24" height="24" style="vertical-align:middle"> Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians)
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

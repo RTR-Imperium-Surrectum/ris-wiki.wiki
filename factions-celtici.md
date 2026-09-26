@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **2** settlements
-- capital **Ebora**
+- **[2 settlements](#starting-settlements)**
+- capital **[Ebora](/Tarnholm/ris-wiki/wiki/settlements-Ebora)**
 - **4,800** people
-- **2** characters
-- **15** faction units
-- **433** regional units
+- **[2 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Celtici begins with **2 settlements** and **4,800** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Ebora](/Tarnholm/ris-wiki/wiki/settlements-Ebora), in [Celticia](/Tarnholm/ris-wiki/wiki/regions-Celticia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Marble Pit (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Dyes Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production)
+**[Ebora](/Tarnholm/ris-wiki/wiki/settlements-Ebora), in [Celticia](/Tarnholm/ris-wiki/wiki/regions-Celticia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Marble Pit (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Dyes Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production)
 
-**[Nertobriga Celticorum](/Tarnholm/ris-wiki/wiki/settlements-Nertobriga_Celticorum), in [Celticia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Nertobriga Celticorum](/Tarnholm/ris-wiki/wiki/settlements-Nertobriga_Celticorum), in [Celticia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Orientalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -57,6 +57,12 @@ Celtici's homeland is **5** regions. Only there can it install the [Homeland](/T
 ![Homeland of Celtici](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-b33f45187527.webp)
 
 [Celticia](/Tarnholm/ris-wiki/wiki/regions-Celticia) · [Celticia Maritima](/Tarnholm/ris-wiki/wiki/regions-Celticia_Maritima) · [Celticia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Meridionalis) · [Celticia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Occidentalis) · [Celticia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Orientalis)
+
+## Starting diplomacy
+
+Celtici begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

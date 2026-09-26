@@ -1,4 +1,4 @@
-# Retinue — B
+# Retinue: B
 
 [← all retinue](/Tarnholm/ris-wiki/wiki/ancillaries) · [all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -23,7 +23,7 @@ Acquisition is tied to the trait: [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ig
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -36,7 +36,7 @@ Acquisition is tied to the trait: [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ig
 
 ### Bad Copper Trader
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/easterner_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never for 8 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/easterner_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never for 8 of the cultures.
 
 **Effects:** -1 Influence, +3 Trading
 
@@ -52,7 +52,7 @@ Acquisition is tied to the trait: [Poor Trader](/Tarnholm/ris-wiki/wiki/traits-p
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -73,7 +73,7 @@ Acquisition is tied to the trait: [Poor Trader](/Tarnholm/ris-wiki/wiki/traits-p
 Acquisition is tied to traits: [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible), [Filthy Minded](/Tarnholm/ris-wiki/wiki/traits-f#filthy-minded).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -102,7 +102,7 @@ Acquisition is tied to the trait: [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#re
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -130,7 +130,7 @@ Acquisition is tied to the trait: [Pillager](/Tarnholm/ris-wiki/wiki/traits-p#pi
 </details>
 
 <details>
-<summary>How it is gained — on enslaving a captured city</summary>
+<summary>How it is gained: on enslaving a captured city</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -161,7 +161,7 @@ Acquisition is tied to the trait: [Pillager](/Tarnholm/ris-wiki/wiki/traits-p#pi
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -191,7 +191,7 @@ Acquisition is tied to the trait: [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -212,7 +212,7 @@ Acquisition is tied to the trait: [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern
 Acquisition is tied to traits: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -238,7 +238,7 @@ Acquisition is tied to traits: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#rever
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -259,7 +259,7 @@ Acquisition is tied to traits: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#rever
 Acquisition is tied to the trait: [Likes the Dark](/Tarnholm/ris-wiki/wiki/traits-l#likes-the-dark).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained: ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -289,7 +289,7 @@ Acquisition is tied to the trait: [Lover of Beauty](/Tarnholm/ris-wiki/wiki/trai
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -312,7 +312,7 @@ Acquisition is tied to the trait: [Lover of Beauty](/Tarnholm/ris-wiki/wiki/trai
 > This beggar has a talent for blending in, appearing harmless as he gathers knowledge from those who think they’re safe.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -340,7 +340,7 @@ Acquisition is tied to the trait: [Understanding of Logistics](/Tarnholm/ris-wik
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -367,7 +367,7 @@ Acquisition is tied to the trait: [Understanding of Logistics](/Tarnholm/ris-wik
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -379,7 +379,7 @@ Acquisition is tied to the trait: [Understanding of Logistics](/Tarnholm/ris-wik
 
 ### Berossus
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/easterner_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Astrologer](/Tarnholm/ris-wiki/wiki/ancillaries-a#astrologer), [Historian](/Tarnholm/ris-wiki/wiki/ancillaries-h#historian) · never for 11 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/easterner_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Astrologer](/Tarnholm/ris-wiki/wiki/ancillaries-a#astrologer), [Historian](/Tarnholm/ris-wiki/wiki/ancillaries-h#historian) · never for 11 of the cultures.
 
 **Effects:** +2 Management, +1 Influence
 
@@ -395,7 +395,7 @@ Acquisition is tied to the trait: [Philosophically Inclined](/Tarnholm/ris-wiki/
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -421,7 +421,7 @@ Acquisition is tied to the trait: [Philosophically Inclined](/Tarnholm/ris-wiki/
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -435,7 +435,7 @@ Acquisition is tied to the trait: [Philosophically Inclined](/Tarnholm/ris-wiki/
 
 ### Bilistiche
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/chariot_woman.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never for 15 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/chariot_woman.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never for 15 of the cultures.
 
 **Effects:** +2 Fertility, +1 Influence
 
@@ -449,7 +449,7 @@ Acquisition is tied to the trait: [Philosophically Inclined](/Tarnholm/ris-wiki/
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -477,7 +477,7 @@ Acquisition is tied to traits: [Confident Attacker](/Tarnholm/ris-wiki/wiki/trai
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -493,7 +493,7 @@ Acquisition is tied to traits: [Confident Attacker](/Tarnholm/ris-wiki/wiki/trai
 
 ### Bion of Borysthenes
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Satirist](/Tarnholm/ris-wiki/wiki/ancillaries-s#satirist), [Talented Slave](/Tarnholm/ris-wiki/wiki/ancillaries-t#talented-slave) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Satirist](/Tarnholm/ris-wiki/wiki/ancillaries-s#satirist), [Talented Slave](/Tarnholm/ris-wiki/wiki/ancillaries-t#talented-slave) · never for 13 of the cultures.
 
 **Effects:** +1 Management, +2 Unrest
 
@@ -507,7 +507,7 @@ Acquisition is tied to traits: [Confident Attacker](/Tarnholm/ris-wiki/wiki/trai
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -526,7 +526,7 @@ Acquisition is tied to traits: [Confident Attacker](/Tarnholm/ris-wiki/wiki/trai
 > With fire in his forge and iron in his hands, this man bends metal to his will. He may sacrifice the purity of nature for iron and steel, but who cares? You can’t win wars with flowers.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -539,7 +539,7 @@ Acquisition is tied to traits: [Confident Attacker](/Tarnholm/ris-wiki/wiki/trai
 
 ### Blind Poet
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/hooded_figure_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Poisoner](/Tarnholm/ris-wiki/wiki/ancillaries-p#poisoner), [Beggar](/Tarnholm/ris-wiki/wiki/ancillaries-b#beggar) · never for 7 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/hooded_figure_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Poisoner](/Tarnholm/ris-wiki/wiki/ancillaries-p#poisoner), [Beggar](/Tarnholm/ris-wiki/wiki/ancillaries-b#beggar) · never for 7 of the cultures.
 
 **Effects:** +1 Subterfuge
 
@@ -553,7 +553,7 @@ Acquisition is tied to traits: [Confident Attacker](/Tarnholm/ris-wiki/wiki/trai
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -574,7 +574,7 @@ Acquisition is tied to traits: [Confident Attacker](/Tarnholm/ris-wiki/wiki/trai
 Acquisition is tied to the trait: [Pawn of the Gods](/Tarnholm/ris-wiki/wiki/traits-p#pawn-of-the-gods).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -612,7 +612,7 @@ _Granted by events._
 > Great men have better things to do than dress themselves and clean their own armour.
 
 <details>
-<summary>How it is gained — on enslaving a captured city</summary>
+<summary>How it is gained: on enslaving a captured city</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -633,7 +633,7 @@ _Granted by events._
 Acquisition is tied to the trait: [Watchful](/Tarnholm/ris-wiki/wiki/traits-w#watchful).
 
 <details>
-<summary>How it is gained — on surviving an assassination attempt, ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained: on surviving an assassination attempt, ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -661,7 +661,7 @@ Acquisition is tied to the trait: [Watchful](/Tarnholm/ris-wiki/wiki/traits-w#wa
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -689,7 +689,7 @@ Acquisition is tied to the trait: [Watchful](/Tarnholm/ris-wiki/wiki/traits-w#wa
 Acquisition is tied to the trait: [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -718,7 +718,7 @@ Acquisition is tied to the trait: [Social Drinker](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -744,7 +744,7 @@ Acquisition is tied to the trait: [Social Drinker](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|

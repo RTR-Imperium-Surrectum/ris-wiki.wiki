@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **2** settlements
-- capital **Bononia**
+- **[2 settlements](#starting-settlements)**
+- capital **[Bononia](/Tarnholm/ris-wiki/wiki/settlements-Bononia)**
 - **11,800** people
-- **2** characters
-- **20** faction units
-- **430** regional units
+- **[2 characters](#starting-characters)**
+- **[20 faction units](#faction-units)**
+- **[430 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Cisalpine Boii begins with **2 settlements** and **11,800** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Bononia](/Tarnholm/ris-wiki/wiki/settlements-Bononia), in [Boia](/Tarnholm/ris-wiki/wiki/regions-Boia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Grain Export Silos (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Blacksmith (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Brewing Quarter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-grain_industry)
+**[Bononia](/Tarnholm/ris-wiki/wiki/settlements-Bononia), in [Boia](/Tarnholm/ris-wiki/wiki/regions-Boia)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Grain Export Silos (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Blacksmith (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Brewing Quarter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-grain_industry)
 
-**[Mutina](/Tarnholm/ris-wiki/wiki/settlements-Mutina), in [Boia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Boia_Occidentalis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production)
+**[Mutina](/Tarnholm/ris-wiki/wiki/settlements-Mutina), in [Boia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Boia_Occidentalis)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production)
 
 </details>
 
@@ -57,6 +57,14 @@ Cisalpine Boii's homeland is **6** regions. Only there can it install the [Homel
 ![Homeland of Cisalpine Boii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-684c5b004186.webp)
 
 [Boia](/Tarnholm/ris-wiki/wiki/regions-Boia) · [Boia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Boia_Occidentalis) · [Boihaemum](/Tarnholm/ris-wiki/wiki/regions-Boihaemum) · [Boihaemum Meridionale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Meridionale) · [Boihaemum Occidentale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Occidentale) · [Boihaemum Orientale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Orientale)
+
+## Starting diplomacy
+
+**Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/boii.png" alt="" width="24" height="24" style="vertical-align:middle"> Boii](/Tarnholm/ris-wiki/wiki/factions-boii) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/insubres.png" alt="" width="24" height="24" style="vertical-align:middle"> Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

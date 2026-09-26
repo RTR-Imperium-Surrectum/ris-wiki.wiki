@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian)
-- **2** settlements
-- capital **Buridava**
+- **[2 settlements](#starting-settlements)**
+- capital **[Buridava](/Tarnholm/ris-wiki/wiki/settlements-Buridava)**
 - **7,500** people
-- **2** characters
-- **14** faction units
-- **433** regional units
+- **[2 characters](#starting-characters)**
+- **[14 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Buri begins with **2 settlements** and **7,500** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Buridava](/Tarnholm/ris-wiki/wiki/settlements-Buridava), in [Buridavensia](/Tarnholm/ris-wiki/wiki/regions-Buridavensia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Salt Refiner (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Fruit Dryer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry)
+**[Buridava](/Tarnholm/ris-wiki/wiki/settlements-Buridava), in [Buridavensia](/Tarnholm/ris-wiki/wiki/regions-Buridavensia)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Salt Refiner (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Fruit Dryer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry)
 
-**[Arcinna](/Tarnholm/ris-wiki/wiki/settlements-Arcinna), in [Buridavensia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Buridavensia_Meridionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Arcinna](/Tarnholm/ris-wiki/wiki/settlements-Arcinna), in [Buridavensia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Buridavensia_Meridionalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -57,6 +57,12 @@ Buri's homeland is **2** regions. Only there can it install the [Homeland](/Tarn
 ![Homeland of Buri](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-bb5f587c3899.webp)
 
 [Buridavensia](/Tarnholm/ris-wiki/wiki/regions-Buridavensia) · [Buridavensia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Buridavensia_Meridionalis)
+
+## Starting diplomacy
+
+Buri begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

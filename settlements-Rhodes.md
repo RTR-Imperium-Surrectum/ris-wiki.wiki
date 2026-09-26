@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos)**, held at the campaign start by [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
+The settlement of the region of **[Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos)**, held at the campaign start by [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
 **Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 8,600 · **Buildings:** 13
 
@@ -51,21 +51,21 @@ The settlement of the region of **[Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodo
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/rhodian_slingers.png" alt="" width="41" height="56"> | [**Rhodian Slingers**](/Tarnholm/ris-wiki/wiki/units-rhodian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,770 | 648 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_trireme.png" alt="" width="41" height="56"> | [**Triremes**](/Tarnholm/ris-wiki/wiki/units-naval_trireme) | [Dockyard](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | 756 | 188 |
 
-**2 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
+**2 more units are raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on the [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-rhodes_reforms_1)** — 1 unit
+**Waiting on the [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-rhodes_reforms_1)** (1 unit)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,740 | 637 |
 
-**Waiting on the [The Cavalry Decree](/Tarnholm/ris-wiki/wiki/reforms-rhodes_reforms_2)** — 1 unit
+**Waiting on the [The Cavalry Decree](/Tarnholm/ris-wiki/wiki/reforms-rhodes_reforms_2)** (1 unit)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aspidophoroi.png" alt="" width="41" height="56"> | [**Aspidophoroi**](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,004 | 807 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sesamos](/Tarnholm/ris-wiki/wiki/settlements-Sesamos)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Sesamos](/Tarnholm/ris-wiki/wiki/settlements-Sesamos)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 80%, [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) 20% · **Trade goods:** Timber ×3, Fruits ×2, Perfumes & Medicinal Herbs, Pitch, Bitumen & Tars, Grapes

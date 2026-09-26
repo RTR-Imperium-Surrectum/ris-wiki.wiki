@@ -37,7 +37,7 @@ The settlement of the region of **[Dodekaschoinos](/Tarnholm/ris-wiki/wiki/regio
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nubian_cavalry.png" alt="" width="41" height="56"> | [**Nubian Cavalry**](/Tarnholm/ris-wiki/wiki/units-nubian_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,593 | 641 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nubian_spearmen.png" alt="" width="41" height="56"> | [**Nubian Spearmen**](/Tarnholm/ris-wiki/wiki/units-nubian_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,492 | 546 |
 
-**14 more units once the building is up** — greyed out, with what each needs.
+**14 more units once the building is up**, greyed out, with what each needs.
 
 <details>
 <summary>14 units this settlement raises once you build for them</summary>

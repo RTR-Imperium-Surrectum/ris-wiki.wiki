@@ -19,12 +19,12 @@
 - difficulty **Difficult**
 - **[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **2** settlements
-- capital **Oxthracae**
+- **[2 settlements](#starting-settlements)**
+- capital **[Oxthracae](/Tarnholm/ris-wiki/wiki/settlements-Oxthracae)**
 - **7,800** people
-- **3** characters
-- **15** faction units
-- **433** regional units
+- **[3 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -58,9 +58,9 @@ Lusitanians begins with **2 settlements** and **7,800** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Oxthracae](/Tarnholm/ris-wiki/wiki/settlements-Oxthracae), in [Lusitania](/Tarnholm/ris-wiki/wiki/regions-Lusitania)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
+**[Oxthracae](/Tarnholm/ris-wiki/wiki/settlements-Oxthracae), in [Lusitania](/Tarnholm/ris-wiki/wiki/regions-Lusitania)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
-**[Oppidum Lusitanorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Lusitanorum), in [Lusitania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Lusitania_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Oppidum Lusitanorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Lusitanorum), in [Lusitania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Lusitania_Orientalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 
@@ -71,6 +71,14 @@ Lusitanians's homeland is **5** regions. Only there can it install the [Homeland
 ![Homeland of Lusitanians](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-2915b196ba21.webp)
 
 [Lusitania](/Tarnholm/ris-wiki/wiki/regions-Lusitania) · [Lusitania Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Lusitania_Occidentalis) · [Lusitania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Lusitania_Orientalis) · [Tagia](/Tarnholm/ris-wiki/wiki/regions-Tagia) · [Turdulorum Oppida](/Tarnholm/ris-wiki/wiki/regions-Turdulorum_Oppida)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/vettones.png" alt="" width="24" height="24" style="vertical-align:middle"> Vettones](/Tarnholm/ris-wiki/wiki/factions-vettones)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

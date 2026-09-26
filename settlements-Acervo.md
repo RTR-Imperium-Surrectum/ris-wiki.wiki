@@ -28,7 +28,7 @@ The settlement of the region of **[Tauriscia Occidentalis](/Tarnholm/ris-wiki/wi
 
 _Nothing can be raised here at the campaign start._
 
-**6 more units once the building is up** — greyed out, with what each needs.
+**6 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

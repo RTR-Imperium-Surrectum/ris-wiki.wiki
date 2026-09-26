@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Riusiava](/Tarnholm/ris-wiki/wiki/settlements-Riusiava)**, held at the campaign start by [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
+**Its settlement is [Riusiava](/Tarnholm/ris-wiki/wiki/settlements-Riusiava)**, held at the campaign start by [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Hemp, Pitch, Bitumen & Tars, Sheep

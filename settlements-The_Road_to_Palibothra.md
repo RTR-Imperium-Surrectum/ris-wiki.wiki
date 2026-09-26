@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[The Road to Palibothra](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Palibothra)**, held at the campaign start by [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)) — **their capital**.
+The settlement of the region of **[The Road to Palibothra](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Palibothra)**, held at the campaign start by [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)), **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 11,000 · **Buildings:** 13
 
@@ -57,7 +57,7 @@ The settlement of the region of **[The Road to Palibothra](/Tarnholm/ris-wiki/wi
 
 </details>
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

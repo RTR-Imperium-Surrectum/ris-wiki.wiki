@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Priene](/Tarnholm/ris-wiki/wiki/settlements-Priene)**, held at the campaign start by [Priene](/Tarnholm/ris-wiki/wiki/factions-priene) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**. That page has the town —
+**Its settlement is [Priene](/Tarnholm/ris-wiki/wiki/settlements-Priene)**, held at the campaign start by [Priene](/Tarnholm/ris-wiki/wiki/factions-priene) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 100% · **Trade goods:** Fish, Grain, Timber

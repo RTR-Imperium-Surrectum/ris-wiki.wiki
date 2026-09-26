@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian)
-- **2** settlements
-- capital **Seuthopolis**
+- **[2 settlements](#starting-settlements)**
+- capital **[Seuthopolis](/Tarnholm/ris-wiki/wiki/settlements-Seuthopolis)**
 - **5,200** people
-- **6** characters
-- **15** faction units
-- **434** regional units
+- **[6 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -62,9 +62,9 @@ Odrysian Kingdom begins with **2 settlements** and **5,200** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Seuthopolis](/Tarnholm/ris-wiki/wiki/settlements-Seuthopolis), in [Basilike Brenaia](/Tarnholm/ris-wiki/wiki/regions-Odrysia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Seuthopolis](/Tarnholm/ris-wiki/wiki/settlements-Seuthopolis), in [Basilike Brenaia](/Tarnholm/ris-wiki/wiki/regions-Odrysia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Beroia-Thraike](/Tarnholm/ris-wiki/wiki/settlements-Beroia-Thraike), in [Pyrogeria](/Tarnholm/ris-wiki/wiki/regions-Pyrogeria)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Beroia-Thraike](/Tarnholm/ris-wiki/wiki/settlements-Beroia-Thraike), in [Pyrogeria](/Tarnholm/ris-wiki/wiki/regions-Pyrogeria)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -75,6 +75,14 @@ Odrysian Kingdom's homeland is **6** regions. Only there can it install the [Hom
 ![Homeland of Odrysian Kingdom](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-ae6c1001f365.webp)
 
 [Basilike Brenaia](/Tarnholm/ris-wiki/wiki/regions-Odrysia) · [Brenaia](/Tarnholm/ris-wiki/wiki/regions-Brenaia) · [Eumolpia](/Tarnholm/ris-wiki/wiki/regions-Eumolpia) · [Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia) · [Koilaletia](/Tarnholm/ris-wiki/wiki/regions-Koilaletia) · [Pyrogeria](/Tarnholm/ris-wiki/wiki/regions-Pyrogeria)
+
+## Starting diplomacy
+
+**Allied with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/asti.png" alt="" width="24" height="24" style="vertical-align:middle"> Asti](/Tarnholm/ris-wiki/wiki/factions-asti) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cabyle.png" alt="" width="24" height="24" style="vertical-align:middle"> Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/seleucid.png" alt="" width="24" height="24" style="vertical-align:middle"> Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid)
+
+**At war with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/galatians.png" alt="" width="24" height="24" style="vertical-align:middle"> Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/tylis.png" alt="" width="24" height="24" style="vertical-align:middle"> Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis)
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

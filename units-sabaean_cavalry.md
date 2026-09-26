@@ -26,7 +26,7 @@
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 10 against 8.
+> Its **secondary** attack is the stronger one: 10 against 8.
 
 | | Primary | Secondary |
 |---|---|---|

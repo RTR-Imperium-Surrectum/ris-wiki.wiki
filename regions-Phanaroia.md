@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Kabeira](/Tarnholm/ris-wiki/wiki/settlements-Kabeira)**, held at the campaign start by [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)). That page has the town —
+**Its settlement is [Kabeira](/Tarnholm/ris-wiki/wiki/settlements-Kabeira)**, held at the campaign start by [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) 95%, [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 5% · **Trade goods:** Copper ×2, Gemstones ×2, Wild Animals ×2, Grapes ×2, Perfumes & Medicinal Herbs

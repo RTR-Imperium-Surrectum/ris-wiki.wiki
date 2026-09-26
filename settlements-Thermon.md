@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aitolia)**, held at the campaign start by [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
+The settlement of the region of **[Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aitolia)**, held at the campaign start by [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,500 · **Buildings:** 11
 
@@ -46,22 +46,22 @@ The settlement of the region of **[Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aito
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_thureophoroi.png" alt="" width="41" height="56"> | [**Aitolian Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-aitolian_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,572 | 575 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56"> | [**Greek Archers**](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,082 | 396 |
 
-**3 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
+**3 more units are raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on the [Aitolian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_1)** — 2 units
+**Waiting on the [Aitolian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_1)** (2 units)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_aspidophoroi.png" alt="" width="41" height="56"> | [**Aitolian Aspidophoroi**](/Tarnholm/ris-wiki/wiki/units-aitolian_aspidophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,507 | 1,009 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/aitolian_thorakitai.png" alt="" width="41" height="56"> | [**Aitolian Thorakitai**](/Tarnholm/ris-wiki/wiki/units-aitolian_thorakitai) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,829 | 669 |
 
-**Waiting on the [The Knossian Treaty](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_2)** — 1 unit
+**Waiting on the [The Knossian Treaty](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_2)** (1 unit)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/neo_cretan_archers.png" alt="" width="41" height="56"> | [**Neocretan Archers**](/Tarnholm/ris-wiki/wiki/units-neo_cretan_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,591 | 582 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

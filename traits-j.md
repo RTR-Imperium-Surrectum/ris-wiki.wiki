@@ -1,4 +1,4 @@
-# Traits — J
+# Traits: J
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -7,14 +7,14 @@
 
 ### Jealous
 
-Appears on family members — generals, governors, leaders · pulls against [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy), [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Humble](/Tarnholm/ris-wiki/wiki/traits-h#humble) · at most **60** characters may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy), [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Humble](/Tarnholm/ris-wiki/wiki/traits-h#humble) · at most **60** characters may hold it.
 
 **Effects:** -1 Influence, -1 Personal Security
 
 > This man is an insecure and jealous sort, whether it regards his marriage or his peers, his lack of satisfaction and sometimes outright spiteful behavior makes him an unlikeable person.
 
 <details>
-<summary>How it is gained — on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -52,11 +52,11 @@ Appears on every character, agents included · **3** levels · pulls against [It
 <details>
 <summary>What the game says at each level</summary>
 
-**Judaean Roots** — This man is Judaean, a descendant of a proud people who know how to survive under the rule of empires and still keep their own traditions intact.
+**Judaean Roots**: This man is Judaean, a descendant of a proud people who know how to survive under the rule of empires and still keep their own traditions intact.
 
-**True Judaean** — A true Judaean, he embodies the spirit of the ancients, but don't expect him to part any seas.
+**True Judaean**: A true Judaean, he embodies the spirit of the ancients, but don't expect him to part any seas.
 
-**Respected Judaean** — This man is revered among Judaeans for his wisdom. He’s also extremely hard to bribe, which is probably why people respect him so much. Truth be told, he knows the secret to public order and good farming, you just need the right commandments (and bribes).
+**Respected Judaean**: This man is revered among Judaeans for his wisdom. He’s also extremely hard to bribe, which is probably why people respect him so much. Truth be told, he knows the secret to public order and good farming, you just need the right commandments (and bribes).
 
 
 </details>
@@ -64,7 +64,7 @@ Appears on every character, agents included · **3** levels · pulls against [It
 Retinue whose arrival is tied to this trait: [Antigonus of Sokho](/Tarnholm/ris-wiki/wiki/ancillaries-a#antigonus-of-sokho), [Artapanus of Alexandria](/Tarnholm/ris-wiki/wiki/ancillaries-a#artapanus-of-alexandria), [Hillel the Elder](/Tarnholm/ris-wiki/wiki/ancillaries-h#hillel-the-elder).
 
 <details>
-<summary>How it is gained — on coming of age, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
+<summary>How it is gained: on coming of age, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -117,7 +117,7 @@ Retinue whose arrival is tied to this trait: [Antigonus of Sokho](/Tarnholm/ris-
 
 ### Judgemental
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Impartial Judge](/Tarnholm/ris-wiki/wiki/traits-i#impartial-judge), [Lenient Judge](/Tarnholm/ris-wiki/wiki/traits-l#lenient-judge). Once it reaches **Misguided** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Impartial Judge](/Tarnholm/ris-wiki/wiki/traits-i#impartial-judge), [Lenient Judge](/Tarnholm/ris-wiki/wiki/traits-l#lenient-judge). Once it reaches **Misguided** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -128,11 +128,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Judgemental** — Decisions made by this man do not always seem entirely fair to the people.
+**Judgemental**: Decisions made by this man do not always seem entirely fair to the people.
 
-**Misguided** — This man makes decisions that are neither fair nor just, and yet he has no shame as a result.
+**Misguided**: This man makes decisions that are neither fair nor just, and yet he has no shame as a result.
 
-**Unjust** — This man's name has become a byword for injustice, and he almost revels in his ability to be wrong-headed.
+**Unjust**: This man's name has become a byword for injustice, and he almost revels in his ability to be wrong-headed.
 
 
 </details>
@@ -140,7 +140,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Artapanus of Alexandria](/Tarnholm/ris-wiki/wiki/ancillaries-a#artapanus-of-alexandria).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, on coming of age, when a brother is adopted, on enslaving a captured city</summary>
+<summary>How it is gained: ending a turn in a settlement, on coming of age, when a brother is adopted, on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -162,7 +162,7 @@ Retinue whose arrival is tied to this trait: [Artapanus of Alexandria](/Tarnholm
 
 ### Jurist
 
-Appears on family members — generals, governors, leaders · at most **10** characters may hold it · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **10** characters may hold it · never on 16 of the cultures.
 
 **Effects:** +1 Law
 
@@ -176,7 +176,7 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -188,14 +188,14 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 
 ### Just Despoiler
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +2 Training Units, +1 Troop Morale, -20 Looting
 
 > This man is known for generously distributing the spoils of war among his soldiers, and justly rewarding both the officers and soldiers who most distinguished themselves in battle. It makes him popular among the army and men are eager to serve under his command.
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn, after a battle</summary>
+<summary>How it is gained and lost: at the end of the character's turn, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|

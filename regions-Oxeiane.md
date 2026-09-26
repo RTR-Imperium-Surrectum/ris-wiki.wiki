@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Alexandreia-Oxeiane](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Oxeiane)**, held at the campaign start by [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
+**Its settlement is [Alexandreia-Oxeiane](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Oxeiane)**, held at the campaign start by [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 40%, [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) 30%, [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 30% · **Trade goods:** Iron ×2, Wild Animals ×2, Camels

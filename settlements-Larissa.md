@@ -48,7 +48,7 @@ The settlement of the region of **[Thessalia](/Tarnholm/ris-wiki/wiki/regions-Th
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thessalian_peltast.png" alt="" width="41" height="56"> | [**Thessalian Peltasts**](/Tarnholm/ris-wiki/wiki/units-thessalian_peltast) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,034 | 378 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="" width="41" height="56"> | [**Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 2,107 | 848 |
 
-**15 more units once the building is up** — greyed out, with what each needs.
+**15 more units once the building is up**, greyed out, with what each needs.
 
 <details>
 <summary>15 units this settlement raises once you build for them</summary>

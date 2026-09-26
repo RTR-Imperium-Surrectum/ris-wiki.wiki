@@ -1,4 +1,4 @@
-# Traits — T
+# Traits: T
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -7,7 +7,7 @@
 
 ### Tamias
 
-Appears on family members — generals, governors, leaders · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 16 of the cultures.
 
 **Effects:** +10 Tax Collection
 
@@ -21,7 +21,7 @@ Appears on family members — generals, governors, leaders · never on 16 of the
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -33,7 +33,7 @@ Appears on family members — generals, governors, leaders · never on 16 of the
 
 ### Tanaisan
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Tanaisan** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Tanaisan** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Tanais_
 
@@ -52,7 +52,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Tarentine
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Tarentine** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Tarentine** it cannot drop back.
 
 **Effects:** +5 Trading · grants the epithet _of Tarentum_
 
@@ -85,7 +85,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -117,14 +117,14 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Taste for Government
 
-Appears on family members — generals, governors, leaders · pulls against [Lenient Supervisor](/Tarnholm/ris-wiki/wiki/traits-l#lenient-supervisor), [Homesick Administrator](/Tarnholm/ris-wiki/wiki/traits-h#homesick-administrator) · at most **45** characters may hold it. Once it reaches **Taste for Government** it cannot drop back.
+Appears on family members (generals, governors, leaders) · pulls against [Lenient Supervisor](/Tarnholm/ris-wiki/wiki/traits-l#lenient-supervisor), [Homesick Administrator](/Tarnholm/ris-wiki/wiki/traits-h#homesick-administrator) · at most **45** characters may hold it. Once it reaches **Taste for Government** it cannot drop back.
 
 **Effects:** +1 Management, +5 Trading
 
 > This man loves the hustle and bustle of city life. Whether it’s negotiating with merchants or planning parades, he’s in his best element. The busy streets, the clamor of the market, the clink of coins, and the daily negotiations bring him profound satisfaction, evident in everything he does.
 
 <details>
-<summary>How it is gained — on holding games, on coming of age, ending a turn in a settlement, when a unit is trained in the governed city</summary>
+<summary>How it is gained: on holding games, on coming of age, ending a turn in a settlement, when a unit is trained in the governed city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -177,7 +177,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -203,7 +203,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Tedious Speaker
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Outstanding Speaker](/Tarnholm/ris-wiki/wiki/traits-o#outstanding-speaker), [Fluent Speaker](/Tarnholm/ris-wiki/wiki/traits-f#fluent-speaker), [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes), [Inspiring Presence](/Tarnholm/ris-wiki/wiki/traits-i#inspiring-presence). Once it reaches **Boring Beyond Belief** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Outstanding Speaker](/Tarnholm/ris-wiki/wiki/traits-o#outstanding-speaker), [Fluent Speaker](/Tarnholm/ris-wiki/wiki/traits-f#fluent-speaker), [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes), [Inspiring Presence](/Tarnholm/ris-wiki/wiki/traits-i#inspiring-presence). Once it reaches **Boring Beyond Belief** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -215,19 +215,19 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Tedious Speaker** — This man’s speeches are so dry and repetitive that one might question if he’s trying to put his audience to sleep.
+**Tedious Speaker**: This man’s speeches are so dry and repetitive that one might question if he’s trying to put his audience to sleep.
 
-**Boring Speaker** — There are few things as painful as enduring this man’s speeches. Some people should not be allowed to speak in public. This is just such a man.
+**Boring Speaker**: There are few things as painful as enduring this man’s speeches. Some people should not be allowed to speak in public. This is just such a man.
 
-**Boring Beyond Belief** — No matter how superb his logic, this man's tedious speechifying puts all his listeners into a coma! They would rather risk the plague than another hour of his tedious rhetoric.
+**Boring Beyond Belief**: No matter how superb his logic, this man's tedious speechifying puts all his listeners into a coma! They would rather risk the plague than another hour of his tedious rhetoric.
 
-**Boring Little Tit** — This man’s speeches are so agonizingly boring that his listeners often consider the sweet release of death as an alternative to more hours of this torture.
+**Boring Little Tit**: This man’s speeches are so agonizingly boring that his listeners often consider the sweet release of death as an alternative to more hours of this torture.
 
 
 </details>
 
 <details>
-<summary>How it is gained — when offered for adoption, when offered for marriage, on coming of age, ending a turn in a settlement</summary>
+<summary>How it is gained: when offered for adoption, when offered for marriage, on coming of age, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -261,7 +261,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -284,7 +284,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Teichon Epistates
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 16 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -294,9 +294,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Teichon Epistates** — This character has hired a secondary archon responsible for maintaining the walls, oxybeleis and Lithoboloi Katapeltai which are an inherent part of a walled settlement's defensive abilities.
+**Teichon Epistates**: This character has hired a secondary archon responsible for maintaining the walls, oxybeleis and Lithoboloi Katapeltai which are an inherent part of a walled settlement's defensive abilities.
 
-**Teichon Epistates** — This character has hired a secondary archon responsible for maintaining the walls, oxybeleis and Lithoboloi Katapeltai which are an inherent part of a walled settlement's defensive abilities. The improvement of this city's walls to stone have required a larger workforce under this official's care.
+**Teichon Epistates**: This character has hired a secondary archon responsible for maintaining the walls, oxybeleis and Lithoboloi Katapeltai which are an inherent part of a walled settlement's defensive abilities. The improvement of this city's walls to stone have required a larger workforce under this official's care.
 
 
 </details>
@@ -309,7 +309,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -341,14 +341,14 @@ _Granted by events, at birth or by inheritance._
 
 ### Tempestuous Wife
 
-Appears on family members — generals, governors, leaders · at most **5** characters may hold it.
+Appears on family members (generals, governors, leaders) · at most **5** characters may hold it.
 
 **Effects:** -1 Influence
 
 > Like Socrates' wife, this man's spouse has a temper that would make even the calmest person think twice before intervening. They say that one day, after a particularly fierce argument, Socrate's wife poured a bucket of water over his head. Socrates calmly remarked, "After thunder comes the rain."
 
 <details>
-<summary>How it is gained — on marriage, when offered for adoption, when offered for marriage, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: on marriage, when offered for adoption, when offered for marriage, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -375,7 +375,7 @@ Appears on family members — generals, governors, leaders · at most **5** char
 
 ### Temple Despoiler
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** -1 Influence, +1 Unrest, +20 Looting
 
@@ -387,14 +387,14 @@ _Granted by events, at birth or by inheritance._
 
 ### Temple Tax Officer
 
-Appears on family members — generals, governors, leaders · pulls against [Recruiting Officer](/Tarnholm/ris-wiki/wiki/traits-r#recruiting-officer) · at most **8** characters may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Recruiting Officer](/Tarnholm/ris-wiki/wiki/traits-r#recruiting-officer) · at most **8** characters may hold it.
 
 **Effects:** +5 Tax Collection
 
 > This man has been elected as one of the "30 men in charge of taxes". His job entailes overseeing religious matters: setting the prices of the temples and priests according to their respective types of rituals and sacrificed animals. He is also in charge of taxing these services.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -426,7 +426,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Testy
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Cheerful](/Tarnholm/ris-wiki/wiki/traits-c#cheerful), [Calm](/Tarnholm/ris-wiki/wiki/traits-c#calm), [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy). Once it reaches **Cantankerous** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Cheerful](/Tarnholm/ris-wiki/wiki/traits-c#cheerful), [Calm](/Tarnholm/ris-wiki/wiki/traits-c#calm), [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy). Once it reaches **Cantankerous** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -437,11 +437,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Testy** — This man suffers from irrational bouts of irritation at the shortcomings of his underlings, finding something to grumble about in every situation. They suffer as a result.
+**Testy**: This man suffers from irrational bouts of irritation at the shortcomings of his underlings, finding something to grumble about in every situation. They suffer as a result.
 
-**Cantankerous** — Age is not a sufficient excuse for this man's niggling aggressiveness. His constant bad-temper has become as much a part of his uniform as his armor, and his troops are never sure if he’s about to lead them into battle or lecture them on the evils of lagging during patrols or sleeping while on guard duty.
+**Cantankerous**: Age is not a sufficient excuse for this man's niggling aggressiveness. His constant bad-temper has become as much a part of his uniform as his armor, and his troops are never sure if he’s about to lead them into battle or lecture them on the evils of lagging during patrols or sleeping while on guard duty.
 
-**Choleric** — This man has an excess of spleen that makes him easy to annoy and slow to forget a slight. His constant complaining and short temper keeps everyone on their toes, though they wish he would find something, anything, nice to say.
+**Choleric**: This man has an excess of spleen that makes him easy to annoy and slow to forget a slight. His constant complaining and short temper keeps everyone on their toes, though they wish he would find something, anything, nice to say.
 
 
 </details>
@@ -449,7 +449,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Leech](/Tarnholm/ris-wiki/wiki/ancillaries-l#leech-leech2).
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption as a man of the hour, when offered for adoption, on coming of age</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption as a man of the hour, when offered for adoption, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -500,7 +500,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -520,7 +520,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Thaumatopoios
 
-Appears on family members — generals, governors, leaders · **2** levels · pulls against [Hydraulikos](/Tarnholm/ris-wiki/wiki/traits-h#hydraulikos), [Sphairopoios](/Tarnholm/ris-wiki/wiki/traits-s#sphairopoios) · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · pulls against [Hydraulikos](/Tarnholm/ris-wiki/wiki/traits-h#hydraulikos), [Sphairopoios](/Tarnholm/ris-wiki/wiki/traits-s#sphairopoios) · never on 16 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -530,9 +530,9 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Thaumatopoios** — The name means, literally, 'miracle maker-worker'. This man occupies his spare time in temples creating clockwork-like mechanisms that bedazzle crowds and bring visiters from far away.
+**Thaumatopoios**: The name means, literally, 'miracle maker-worker'. This man occupies his spare time in temples creating clockwork-like mechanisms that bedazzle crowds and bring visiters from far away.
 
-**Advanced Thaumatopoios** — This man advanced in his tinkering to the point where he experiments with steam and water powered mechanisms to drive his marvelous machines that dazzle crowds in the temples of our city.
+**Advanced Thaumatopoios**: This man advanced in his tinkering to the point where he experiments with steam and water powered mechanisms to drive his marvelous machines that dazzle crowds in the temples of our city.
 
 
 </details>
@@ -545,7 +545,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -558,7 +558,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 
 ### The New Gallatia
 
-Appears on family members — generals, governors, leaders · at most **4** characters may hold it · never on 13 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **4** characters may hold it · never on 13 of the cultures.
 
 **Effects:** +10 Trading, +1 Influence
 
@@ -572,7 +572,7 @@ Appears on family members — generals, governors, leaders · at most **4** char
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -584,7 +584,7 @@ Appears on family members — generals, governors, leaders · at most **4** char
 
 ### The People's Assembly
 
-Appears on family members — generals, governors, leaders · pulls against [Pentarch](/Tarnholm/ris-wiki/wiki/traits-p#pentarch-pentarchies), [Council of the One Hundred and Four](/Tarnholm/ris-wiki/wiki/traits-c#council-of-the-one-hundred-and-four), [Shophet](/Tarnholm/ris-wiki/wiki/traits-s#shophet), [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat), [Elder](/Tarnholm/ris-wiki/wiki/traits-e#elder) · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Pentarch](/Tarnholm/ris-wiki/wiki/traits-p#pentarch-pentarchies), [Council of the One Hundred and Four](/Tarnholm/ris-wiki/wiki/traits-c#council-of-the-one-hundred-and-four), [Shophet](/Tarnholm/ris-wiki/wiki/traits-s#shophet), [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat), [Elder](/Tarnholm/ris-wiki/wiki/traits-e#elder) · never on 17 of the cultures.
 
 **Effects:** no stat effects
 
@@ -600,7 +600,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pen
 Retinue whose arrival is tied to this trait: [Leader of the Popular Assembly](/Tarnholm/ris-wiki/wiki/ancillaries-l#leader-of-the-popular-assembly).
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -612,7 +612,7 @@ Retinue whose arrival is tied to this trait: [Leader of the Popular Assembly](/T
 
 ### The People’s Champion
 
-Appears on family members — generals, governors, leaders · at most **5** characters may hold it · never on 13 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **5** characters may hold it · never on 13 of the cultures.
 
 **Effects:** -2 Unrest, +1 Influence
 
@@ -626,7 +626,7 @@ Appears on family members — generals, governors, leaders · at most **5** char
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -652,7 +652,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -694,7 +694,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Theophoretos of Ma
 
-Appears on family members — generals, governors, leaders · pulls against [Follower of Zeus Labraundios](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-zeus-labraundios), [Follower of Sinuri](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-sinuri), [Follower of Koloënian Artemis](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-kolo-nian-artemis), [Follower of Zeus Chrysaoreus](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-zeus-chrysaoreus), [Follower of Kybêlê](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-kyb-l) · at most **3** characters may hold it · never on 15 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Follower of Zeus Labraundios](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-zeus-labraundios), [Follower of Sinuri](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-sinuri), [Follower of Koloënian Artemis](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-kolo-nian-artemis), [Follower of Zeus Chrysaoreus](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-zeus-chrysaoreus), [Follower of Kybêlê](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-kyb-l) · at most **3** characters may hold it · never on 15 of the cultures.
 
 **Effects:** +1 Command, -1 Influence
 
@@ -708,7 +708,7 @@ Appears on family members — generals, governors, leaders · pulls against [Fol
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -720,7 +720,7 @@ Appears on family members — generals, governors, leaders · pulls against [Fol
 
 ### Theos
 
-Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **2** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence, +2 Law · grants the epithet _Theos_
 
@@ -734,7 +734,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -746,7 +746,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 ### Theosebes
 
-Appears on family members — generals, governors, leaders · at most **4** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **4** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence, +1 Troop Morale · grants the epithet _Theosebes_
 
@@ -760,7 +760,7 @@ Appears on family members — generals, governors, leaders · at most **4** char
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -786,7 +786,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -828,7 +828,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Thessalian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Thessalian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Thessalian** it cannot drop back.
 
 **Effects:** +1 Cavalry Command · grants the epithet _of Thessaly_
 
@@ -861,7 +861,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -887,7 +887,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Thracian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Thracian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Thracian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Thracian_
 
@@ -917,17 +917,17 @@ Appears on every character, agents included · **3** levels · pulls against [It
 <details>
 <summary>What the game says at each level</summary>
 
-**Thracian Culture** — This man is Thracian by birth. Raised in a world where everyone’s either a warrior or a horse, he’s got a battle axe and he knows how to use it. His battle cry sounds like he's welcoming death.
+**Thracian Culture**: This man is Thracian by birth. Raised in a world where everyone’s either a warrior or a horse, he’s got a battle axe and he knows how to use it. His battle cry sounds like he's welcoming death.
 
-**True Thracian** — A true Thracian, he loves attacking as much as he loves drinking, maybe even more. Just don’t leave him defending anything, he’d rather charge headfirst into danger.
+**True Thracian**: A true Thracian, he loves attacking as much as he loves drinking, maybe even more. Just don’t leave him defending anything, he’d rather charge headfirst into danger.
 
-**Respected Thracian** — This man is a hero among Thracians, known for leading fierce charges and celebrating victories with enough wine to fill the Aegean. He’s also surprisingly good at making people happy, at least, until the hangover kicks in.
+**Respected Thracian**: This man is a hero among Thracians, known for leading fierce charges and celebrating victories with enough wine to fill the Aegean. He’s also surprisingly good at making people happy, at least, until the hangover kicks in.
 
 
 </details>
 
 <details>
-<summary>How it is gained — when the agent is trained, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
+<summary>How it is gained: when the agent is trained, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -999,7 +999,7 @@ Appears on every character, agents included · **3** levels · pulls against [It
 
 ### Thracian Slave Trader
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Freed from Slavery](/Tarnholm/ris-wiki/wiki/traits-f#freed-from-slavery-thracian-freedman) · at most **6** characters may hold it · never on 14 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Freed from Slavery](/Tarnholm/ris-wiki/wiki/traits-f#freed-from-slavery-thracian-freedman) · at most **6** characters may hold it · never on 14 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1010,11 +1010,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Thracian Slave Trader** — This man is a Thracian who partakes in buying and selling humans as slaves, especially to Greeks, who have for centuries enabled such depredation between the Thracian tribes for their own gains.
+**Thracian Slave Trader**: This man is a Thracian who partakes in buying and selling humans as slaves, especially to Greeks, who have for centuries enabled such depredation between the Thracian tribes for their own gains.
 
-**Thracian Slaver** — This man is a Thracian who partakes in capturing human beings to sell them as slaves for profit; especially to Greeks, who have for centuries enabled such depredation between Thracian tribes for their own gains.
+**Thracian Slaver**: This man is a Thracian who partakes in capturing human beings to sell them as slaves for profit; especially to Greeks, who have for centuries enabled such depredation between Thracian tribes for their own gains.
 
-**Thracian Slave Raider** — This man is a Thracian who specialises in capturing human beings to sell them as slaves for profit, especially to Greeks, who have for centuries enabled such depredation between Thracian tribes for their own gains.
+**Thracian Slave Raider**: This man is a Thracian who specialises in capturing human beings to sell them as slaves for profit, especially to Greeks, who have for centuries enabled such depredation between Thracian tribes for their own gains.
 
 
 </details>
@@ -1027,7 +1027,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage, on enslaving a captured city</summary>
+<summary>How it is gained: when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage, on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1097,7 +1097,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1158,7 +1158,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Time for a New Basileus
 
-Appears on family members — generals, governors, leaders · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 17 of the cultures.
 
 **Effects:** no stat effects
 
@@ -1172,7 +1172,7 @@ Appears on family members — generals, governors, leaders · never on 17 of the
 </details>
 
 <details>
-<summary>How it is gained and lost — on becoming faction leader, at the end of the character's turn</summary>
+<summary>How it is gained and lost: on becoming faction leader, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1185,7 +1185,7 @@ Appears on family members — generals, governors, leaders · never on 17 of the
 
 ### Time for a New Basileus (New Ptolemaic King)
 
-Appears on family members — generals, governors, leaders · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 17 of the cultures.
 
 **Effects:** no stat effects
 
@@ -1199,7 +1199,7 @@ Appears on family members — generals, governors, leaders · never on 17 of the
 </details>
 
 <details>
-<summary>How it is gained and lost — on becoming faction leader, at the end of the character's turn</summary>
+<summary>How it is gained and lost: on becoming faction leader, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1212,7 +1212,7 @@ Appears on family members — generals, governors, leaders · never on 17 of the
 
 ### Time for a New Basileus (New Seleucid King)
 
-Appears on family members — generals, governors, leaders · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 17 of the cultures.
 
 **Effects:** no stat effects
 
@@ -1226,7 +1226,7 @@ Appears on family members — generals, governors, leaders · never on 17 of the
 </details>
 
 <details>
-<summary>How it is gained and lost — on becoming faction leader, at the end of the character's turn</summary>
+<summary>How it is gained and lost: on becoming faction leader, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1239,7 +1239,7 @@ Appears on family members — generals, governors, leaders · never on 17 of the
 
 ### Tolerates Local Culture
 
-Appears on family members — generals, governors, leaders · **2** levels · pulls against [Encourages Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#encourages-local-culture) · never on 10 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · pulls against [Encourages Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#encourages-local-culture) · never on 10 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1249,9 +1249,9 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Tolerates Local Culture** — This man decided to tolerate the local culture, even if he is clearly not enthusiastic about it. While his scarce allowances may have satisfied a few, most natives are displeased with the governor's cold-heartedness towards them.
+**Tolerates Local Culture**: This man decided to tolerate the local culture, even if he is clearly not enthusiastic about it. While his scarce allowances may have satisfied a few, most natives are displeased with the governor's cold-heartedness towards them.
 
-**Persecutes Local Culture** — This man has decreed that the local culture of the region he is governing is not worthy of consideration among civilized people. He then started to seize the treasures of temples dedicated to indigenous gods, and banned all natives from higher offices in the region, which are now reserved only to his most trusted men. This conduct has triggered the ire of both the common folk and the nobles.
+**Persecutes Local Culture**: This man has decreed that the local culture of the region he is governing is not worthy of consideration among civilized people. He then started to seize the treasures of temples dedicated to indigenous gods, and banned all natives from higher offices in the region, which are now reserved only to his most trusted men. This conduct has triggered the ire of both the common folk and the nobles.
 
 
 </details>
@@ -1264,7 +1264,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 </details>
 
 <details>
-<summary>How it is gained and lost — ending a turn in a settlement</summary>
+<summary>How it is gained and lost: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1305,7 +1305,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Tomb Builder's Patron
 
-Appears on family members — generals, governors, leaders · at most **10** characters may hold it · never on 18 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **10** characters may hold it · never on 18 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -1319,7 +1319,7 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1332,7 +1332,7 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 
 ### Tomb Builder's Patron (Oscan Tomb Patron)
 
-Appears on family members — generals, governors, leaders · at most **5** characters may hold it · never on 18 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **5** characters may hold it · never on 18 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -1346,7 +1346,7 @@ Appears on family members — generals, governors, leaders · at most **5** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1369,7 +1369,7 @@ Appears on family members — generals, governors, leaders · at most **5** char
 
 ### Tomean
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Tomean** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Tomean** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Tomis_
 
@@ -1421,7 +1421,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1444,7 +1444,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Torques
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1455,11 +1455,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Torques** — This man has been awarded the Torques, a neck ring or necklace of various materials. The first recorded instance of it's origin was when Titus Manlius volunteered to fight a Gallic champion at the Via Salaria over the river Anio, and subsequently defeated the man in personal combat. He took the torques (a necklace) from his fallen foe's body.
+**Torques**: This man has been awarded the Torques, a neck ring or necklace of various materials. The first recorded instance of it's origin was when Titus Manlius volunteered to fight a Gallic champion at the Via Salaria over the river Anio, and subsequently defeated the man in personal combat. He took the torques (a necklace) from his fallen foe's body.
 
-**Bis Torquatus** — This man has been awarded the Torques, a neck ring or necklace of various materials. The first recorded instance of it's origin was when Titus Manlius volunteered to fight a Gallic champion at the Via Salaria over the river Anio, and subsequently defeated the man in personal combat. He took the torques (a necklace) from his fallen foe's body.
+**Bis Torquatus**: This man has been awarded the Torques, a neck ring or necklace of various materials. The first recorded instance of it's origin was when Titus Manlius volunteered to fight a Gallic champion at the Via Salaria over the river Anio, and subsequently defeated the man in personal combat. He took the torques (a necklace) from his fallen foe's body.
 
-**Ter Torquatus** — This man has been awarded the Torques, a neck ring or necklace of various materials. The first recorded instance of it's origin was when Titus Manlius volunteered to fight a Gallic champion at the Via Salaria over the river Anio, and subsequently defeated the man in personal combat. He took the torques (a necklace) from his fallen foe's body.
+**Ter Torquatus**: This man has been awarded the Torques, a neck ring or necklace of various materials. The first recorded instance of it's origin was when Titus Manlius volunteered to fight a Gallic champion at the Via Salaria over the river Anio, and subsequently defeated the man in personal combat. He took the torques (a necklace) from his fallen foe's body.
 
 
 </details>
@@ -1472,7 +1472,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1491,7 +1491,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Traditionalist
 
-Appears on family members — generals, governors, leaders · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 21 of the cultures.
 
 **Effects:** +1 Law
 
@@ -1505,7 +1505,7 @@ Appears on family members — generals, governors, leaders · never on 21 of the
 </details>
 
 <details>
-<summary>How it is gained — when a building completes in the governed city</summary>
+<summary>How it is gained: when a building completes in the governed city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1531,7 +1531,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1595,7 +1595,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Trapezian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Trapezian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Trapezian** it cannot drop back.
 
 **Effects:** +5 Trading · grants the epithet _of Trapezus_
 
@@ -1628,7 +1628,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1654,14 +1654,14 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Treasury Administrator
 
-Appears on family members — generals, governors, leaders · at most **10** characters may hold it.
+Appears on family members (generals, governors, leaders) · at most **10** characters may hold it.
 
 **Effects:** +1 Influence, +10 Tax Collection
 
 > This man has been appointed as one of the Mehashebim accountants/administrators by the Shopetim and is now responsible for the treasury and the administration of public funds. He also has the authority to fine the inhabitants of Carthage for misconduct.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1681,7 +1681,7 @@ Appears on every character, agents included · pulls against [Italic Culture](/T
 > This man is Triballian. He has mastered the art of hitting things very hard and people prefer him to be far away when he swings.
 
 <details>
-<summary>How it is gained — when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage, at the start of the character's turn</summary>
+<summary>How it is gained: when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1737,7 +1737,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Tribune of the Plebs
 
-Appears on family members — generals, governors, leaders · pulls against [Former Tribune of the Plebs](/Tarnholm/ris-wiki/wiki/traits-f#former-tribune-of-the-plebs) · at most **10** characters may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Former Tribune of the Plebs](/Tarnholm/ris-wiki/wiki/traits-f#former-tribune-of-the-plebs) · at most **10** characters may hold it · never on 21 of the cultures.
 
 **Effects:** +1 Influence, +1 Law
 
@@ -1751,7 +1751,7 @@ Appears on family members — generals, governors, leaders · pulls against [For
 </details>
 
 <details>
-<summary>How it is gained — at the start of the character's turn</summary>
+<summary>How it is gained: at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1765,7 +1765,7 @@ Appears on family members — generals, governors, leaders · pulls against [For
 
 ### Tribunita Potestas
 
-Appears on family members — generals, governors, leaders · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 21 of the cultures.
 
 **Effects:** +1 Law
 
@@ -1779,7 +1779,7 @@ Appears on family members — generals, governors, leaders · never on 21 of the
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1791,7 +1791,7 @@ Appears on family members — generals, governors, leaders · never on 21 of the
 
 ### Tribunus Angusticlavius
 
-Appears on family members — generals, governors, leaders · pulls against [Praefectus Alae (Prefect of the Wing)](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-alae-prefect-of-the-wing), [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Praefectus Alae (Prefect of the Wing)](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-alae-prefect-of-the-wing), [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 17 of the cultures.
 
 **Effects:** -1 Infantry Command, -1 Influence
 
@@ -1805,7 +1805,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pra
 </details>
 
 <details>
-<summary>How it is gained — at the start of the character's turn, at the end of the character's turn</summary>
+<summary>How it is gained: at the start of the character's turn, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1819,7 +1819,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pra
 
 ### Tribunus Cohortis
 
-Appears on family members — generals, governors, leaders · pulls against [Praefectus Alae (Prefect of the Wing)](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-alae-prefect-of-the-wing), [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Praefectus Alae (Prefect of the Wing)](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-alae-prefect-of-the-wing), [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 17 of the cultures.
 
 **Effects:** +1 Infantry Command
 
@@ -1833,7 +1833,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pra
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1845,7 +1845,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pra
 
 ### Tribunus Militi
 
-Appears on family members — generals, governors, leaders · pulls against [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
 
 **Effects:** +1 Personal Security
 
@@ -1859,7 +1859,7 @@ Appears on family members — generals, governors, leaders · pulls against [Leg
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1877,7 +1877,7 @@ Appears on family members — generals, governors, leaders · pulls against [Leg
 
 ### Trigamous
 
-Appears on family members — generals, governors, leaders · pulls against [Polygamous](/Tarnholm/ris-wiki/wiki/traits-p#polygamous) · at most **70** characters may hold it · never on 15 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Polygamous](/Tarnholm/ris-wiki/wiki/traits-p#polygamous) · at most **70** characters may hold it · never on 15 of the cultures.
 
 **Effects:** +2 Fertility
 
@@ -1891,7 +1891,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pol
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1903,7 +1903,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pol
 
 ### Triphylian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Triphylian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Triphylian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Triphylian_
 
@@ -1922,7 +1922,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Triumphal Procession
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** no stat effects
 
@@ -1934,7 +1934,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Triumphator
 
-Appears on family members — generals, governors, leaders · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 21 of the cultures.
 
 **Effects:** +10 Movement Points
 
@@ -1948,7 +1948,7 @@ Appears on family members — generals, governors, leaders · never on 21 of the
 </details>
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn, ending a turn in a settlement, when selected</summary>
+<summary>How it is gained and lost: at the end of the character's turn, ending a turn in a settlement, when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1980,7 +1980,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2022,7 +2022,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Troubled Mind
 
-Appears on family members — generals, governors, leaders · **4** levels · at most **30** characters may hold it. Once it reaches **Dysfunctional** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **4** levels · at most **30** characters may hold it. Once it reaches **Dysfunctional** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2034,13 +2034,13 @@ Appears on family members — generals, governors, leaders · **4** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Troubled Mind** — Some say he's seen too much. Others say he's been speaking too many times to a tree. Either way, whether from the stress of command or witnessing too many battlefield horrors, something seems to be missing where good judgment used to live.
+**Troubled Mind**: Some say he's seen too much. Others say he's been speaking too many times to a tree. Either way, whether from the stress of command or witnessing too many battlefield horrors, something seems to be missing where good judgment used to live.
 
-**Dysfunctional** — This man's mental faculties have deteriorated to the point where coherent communication has become difficult. His erratic behaviour and disconnected speech make it nearly impossible for subordinates to understand or follow his instructions, while others simply avoid direct contact whenever possible.
+**Dysfunctional**: This man's mental faculties have deteriorated to the point where coherent communication has become difficult. His erratic behaviour and disconnected speech make it nearly impossible for subordinates to understand or follow his instructions, while others simply avoid direct contact whenever possible.
 
-**Delusional** — This man has taken to living inside a giant amphora. He now lives in terror of the coming of the 'Great Wine Pressing'. He is convinced that this will strike in the hours of darkness.
+**Delusional**: This man has taken to living inside a giant amphora. He now lives in terror of the coming of the 'Great Wine Pressing'. He is convinced that this will strike in the hours of darkness.
 
-**Complete Mental Collapse** — This man's mind has succumbed entirely to madness, leaving him incapable of rational thought or coherent action. His bizarre behaviour and complete loss of social awareness make him unfit for any position of responsibility. The scribes have given up recording his orders and now just draw confused faces in the margins.
+**Complete Mental Collapse**: This man's mind has succumbed entirely to madness, leaving him incapable of rational thought or coherent action. His bizarre behaviour and complete loss of social awareness make him unfit for any position of responsibility. The scribes have given up recording his orders and now just draw confused faces in the margins.
 
 
 </details>
@@ -2048,7 +2048,7 @@ Appears on family members — generals, governors, leaders · **4** levels · at
 Retinue whose arrival is tied to this trait: [Imaginary Friend](/Tarnholm/ris-wiki/wiki/ancillaries-i#imaginary-friend), [Pet Sheep](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-sheep), [Pet Sheep](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-sheep-inflatable-sheep), [Pyromaniac](/Tarnholm/ris-wiki/wiki/ancillaries-p#pyromaniac), [Spear of Achilles](/Tarnholm/ris-wiki/wiki/ancillaries-s#spear-of-achilles).
 
 <details>
-<summary>How it is gained — on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2103,7 +2103,7 @@ Retinue whose arrival is tied to this trait: [Imaginary Friend](/Tarnholm/ris-wi
 
 ### Trustworthy
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible), [Financially Irregular](/Tarnholm/ris-wiki/wiki/traits-f#financially-irregular), [Untruthful](/Tarnholm/ris-wiki/wiki/traits-u#untruthful), [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer), [Jealous](/Tarnholm/ris-wiki/wiki/traits-j#jealous), [Scandalous Favoritism](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-favoritism), [Surrounded by His Inner Circle](/Tarnholm/ris-wiki/wiki/traits-s#surrounded-by-his-inner-circle), [Notorious Nepotist](/Tarnholm/ris-wiki/wiki/traits-n#notorious-nepotist), [Abusive Tendencies](/Tarnholm/ris-wiki/wiki/traits-a#abusive-tendencies). Once it reaches **Honest** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible), [Financially Irregular](/Tarnholm/ris-wiki/wiki/traits-f#financially-irregular), [Untruthful](/Tarnholm/ris-wiki/wiki/traits-u#untruthful), [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer), [Jealous](/Tarnholm/ris-wiki/wiki/traits-j#jealous), [Scandalous Favoritism](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-favoritism), [Surrounded by His Inner Circle](/Tarnholm/ris-wiki/wiki/traits-s#surrounded-by-his-inner-circle), [Notorious Nepotist](/Tarnholm/ris-wiki/wiki/traits-n#notorious-nepotist), [Abusive Tendencies](/Tarnholm/ris-wiki/wiki/traits-a#abusive-tendencies). Once it reaches **Honest** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2114,11 +2114,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Trustworthy** — This man is regarded as trustworthy and fair by all who know him.
+**Trustworthy**: This man is regarded as trustworthy and fair by all who know him.
 
-**Honest** — This man couldn’t tell a lie if his life depended on it. He is blessed with a reputation for honesty and straightforwardness in all his dealings.
+**Honest**: This man couldn’t tell a lie if his life depended on it. He is blessed with a reputation for honesty and straightforwardness in all his dealings.
 
-**Upright** — This man can be relied on to do the 'right thing' no matter how personally unpleasant or costly it might be for his career.
+**Upright**: This man can be relied on to do the 'right thing' no matter how personally unpleasant or costly it might be for his career.
 
 
 </details>
@@ -2126,7 +2126,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Marcus Porcius Cato Censorius](/Tarnholm/ris-wiki/wiki/ancillaries-m#marcus-porcius-cato-censorius), [Panaetius](/Tarnholm/ris-wiki/wiki/ancillaries-p#panaetius), [Priest of Armazd](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Asha Vahishta](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Brigindo](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Candamius](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Jupiter](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Sabazios](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Serapis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Tabiti](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Woden](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Athena](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods).
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour, at the start of the character's turn</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2189,7 +2189,7 @@ Retinue whose arrival is tied to this trait: [Marcus Porcius Cato Censorius](/Ta
 
 ### Tryphon
 
-Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **2** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence, -1 Management · grants the epithet _Tryphon_
 
@@ -2203,7 +2203,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2215,14 +2215,14 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 ### Turdetanian Elders Liberated
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** no stat effects
 
 > The capture of a wealthy Turdetanian city saw prominent magistrates and magnates of the Turdetani taken into our custody. Renowned for their vast mineral wealth, the city elders quickly organized a large ransom.
 
 <details>
-<summary>How it is gained and lost — on enslaving a captured city, when selected</summary>
+<summary>How it is gained and lost: on enslaving a captured city, when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2255,14 +2255,14 @@ _Granted by events, at birth or by inheritance._
 
 ### Tylis Reclaimed!
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > In the north of Thrace, there was a bastion of Celtic power, from Tylis came raiding parties, demands for tribute and submission. But, that is no more, as a Thracian now sits atop its throne at this new stronghold of Thracian power!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2307,7 +2307,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2347,7 +2347,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|

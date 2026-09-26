@@ -7,7 +7,7 @@ Part of the Anatolian group. Held in **8** of 1,305 regions · its people live i
 
 ## Where it is on the map
 
-**8** of the 1,305 regions hold this belief — **0.6%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**8** of the 1,305 regions hold this belief, **0.6%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Anatolian group. Held in **8** of 1,305 regions · its people live i
 | Minority | 4 | 50% |
 
 <details>
-<summary>Majority — 4 regions</summary>
+<summary>Majority: 4 regions</summary>
 
 [Euantheia](/Tarnholm/ris-wiki/wiki/regions-Euantheia) · [Kaystros](/Tarnholm/ris-wiki/wiki/regions-Kaystros) · [Lydia](/Tarnholm/ris-wiki/wiki/regions-Lydia) · [Sipylos](/Tarnholm/ris-wiki/wiki/regions-Sipylos)
 
 </details>
 
 <details>
-<summary>Minority — 4 regions</summary>
+<summary>Minority: 4 regions</summary>
 
 [Ionia](/Tarnholm/ris-wiki/wiki/regions-Ionia) · [Kibyratis](/Tarnholm/ris-wiki/wiki/regions-Kibyratis) · [Mlaundos](/Tarnholm/ris-wiki/wiki/regions-Mlaundos) · [Pelopeia](/Tarnholm/ris-wiki/wiki/regions-Pelopeia)
 
@@ -45,7 +45,7 @@ Part of the Anatolian group. Held in **8** of 1,305 regions · its people live i
 | [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike) | 5% |
 | [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus) | 5% |
 
-In **2** regions its people live but do not hold the belief — [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus).
+In **2** regions its people live but do not hold the belief: [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus).
 
 ## Who follows it
 

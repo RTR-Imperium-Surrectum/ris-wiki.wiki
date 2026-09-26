@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Tanais](/Tarnholm/ris-wiki/wiki/settlements-Tanais)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Tanais](/Tarnholm/ris-wiki/wiki/settlements-Tanais)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 60%, [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) 40% · **Trade goods:** Slave Trade ×3, Wild Animals ×3, Fish ×2, Horses ×2, Silk ×2

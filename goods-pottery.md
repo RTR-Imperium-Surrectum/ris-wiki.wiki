@@ -16,7 +16,7 @@
 ## What it does
 
 
-- **Lets you build** — 3 building levels: [Pottery Kiln (Urban)](/Tarnholm/ris-wiki/wiki/buildings-pottery_production), [Amphora Maker (Urban)](/Tarnholm/ris-wiki/wiki/buildings-pottery_production), [Fine Pottery Factory (Urban)](/Tarnholm/ris-wiki/wiki/buildings-pottery_production)
+- **Lets you build:** 3 building levels: [Pottery Kiln (Urban)](/Tarnholm/ris-wiki/wiki/buildings-pottery_production), [Amphora Maker (Urban)](/Tarnholm/ris-wiki/wiki/buildings-pottery_production), [Fine Pottery Factory (Urban)](/Tarnholm/ris-wiki/wiki/buildings-pottery_production)
 
 ## Where it is found
 

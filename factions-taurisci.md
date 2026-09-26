@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **5** settlements
-- capital **Poetovio**
+- **[5 settlements](#starting-settlements)**
+- capital **[Poetovio](/Tarnholm/ris-wiki/wiki/settlements-Poetovio)**
 - **11,700** people
-- **2** characters
-- **19** faction units
-- **431** regional units
+- **[2 characters](#starting-characters)**
+- **[19 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -47,15 +47,15 @@ Taurisci begins with **5 settlements** and **11,700** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Poetovio](/Tarnholm/ris-wiki/wiki/settlements-Poetovio), in [Tauriscia](/Tarnholm/ris-wiki/wiki/regions-Tauriscia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production)
+**[Poetovio](/Tarnholm/ris-wiki/wiki/settlements-Poetovio), in [Tauriscia](/Tarnholm/ris-wiki/wiki/regions-Tauriscia)**: [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production)
 
-**[Acervo](/Tarnholm/ris-wiki/wiki/settlements-Acervo), in [Tauriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Acervo](/Tarnholm/ris-wiki/wiki/settlements-Acervo), in [Tauriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Occidentalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Nauportos](/Tarnholm/ris-wiki/wiki/settlements-Nauportos), in [Tauriscia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Meridionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Nauportos](/Tarnholm/ris-wiki/wiki/settlements-Nauportos), in [Tauriscia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Meridionalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Ara Bona](/Tarnholm/ris-wiki/wiki/settlements-Ara_Bona), in [Tauriscia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Ara Bona](/Tarnholm/ris-wiki/wiki/settlements-Ara_Bona), in [Tauriscia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Orientalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Tauriscium](/Tarnholm/ris-wiki/wiki/settlements-Tauriscium), in [Tauriscia Centralis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Centralis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Tauriscium](/Tarnholm/ris-wiki/wiki/settlements-Tauriscium), in [Tauriscia Centralis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Centralis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -66,6 +66,14 @@ Taurisci's homeland is **6** regions. Only there can it install the [Homeland](/
 ![Homeland of Taurisci](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-23389b0963fb.webp)
 
 [Hercuniatia](/Tarnholm/ris-wiki/wiki/regions-Hercuniatia) · [Tauriscia](/Tarnholm/ris-wiki/wiki/regions-Tauriscia) · [Tauriscia Centralis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Centralis) · [Tauriscia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Meridionalis) · [Tauriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Occidentalis) · [Tauriscia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Orientalis)
+
+## Starting diplomacy
+
+**Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/norici.png" alt="" width="24" height="24" style="vertical-align:middle"> Norici](/Tarnholm/ris-wiki/wiki/factions-norici) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/teurisci.png" alt="" width="24" height="24" style="vertical-align:middle"> Teurisci](/Tarnholm/ris-wiki/wiki/factions-teurisci)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

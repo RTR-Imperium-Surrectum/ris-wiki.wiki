@@ -44,7 +44,7 @@ The settlement of the region of **[Ikaros](/Tarnholm/ris-wiki/wiki/regions-Ikaro
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/median_spearmen.png" alt="" width="41" height="56"> | [**Median Spearmen**](/Tarnholm/ris-wiki/wiki/units-median_spearmen) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,670 | 611 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/persian_takabara.png" alt="" width="41" height="56"> | [**Persian Takabara**](/Tarnholm/ris-wiki/wiki/units-persian_takabara) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,534 | 561 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

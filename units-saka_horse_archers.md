@@ -30,7 +30,7 @@ Sakae were the name given to many tribes, the vast majority of which were locate
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 11 against 10.
+> Its **secondary** attack is the stronger one: 11 against 10.
 
 | | Primary | Secondary |
 |---|---|---|

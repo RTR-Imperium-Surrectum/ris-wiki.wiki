@@ -30,7 +30,7 @@ Protected by iron helmets and metal chainmail as well as a reinforced thureos sh
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 18 against 15.
+> Its **secondary** attack is the stronger one: 18 against 15.
 
 | | Primary | Secondary |
 |---|---|---|

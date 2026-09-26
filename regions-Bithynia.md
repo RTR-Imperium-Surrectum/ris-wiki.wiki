@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Nikomedia](/Tarnholm/ris-wiki/wiki/settlements-Nikomedia)**, held at the campaign start by [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)). That page has the town —
+**Its settlement is [Nikomedia](/Tarnholm/ris-wiki/wiki/settlements-Nikomedia)**, held at the campaign start by [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) 70%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 30% · **Trade goods:** Timber ×4, Grapes ×2, Olives, Perfumes & Medicinal Herbs, Sheep

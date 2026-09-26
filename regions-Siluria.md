@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Ratostabius](/Tarnholm/ris-wiki/wiki/settlements-Ratostabius)**, held at the campaign start by [Silures](/Tarnholm/ris-wiki/wiki/factions-silures) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)) — **their capital**. That page has the town —
+**Its settlement is [Ratostabius](/Tarnholm/ris-wiki/wiki/settlements-Ratostabius)**, held at the campaign start by [Silures](/Tarnholm/ris-wiki/wiki/factions-silures) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Sheep ×3, Coal ×2, Timber ×2, Lead, Pottery

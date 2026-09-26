@@ -38,7 +38,7 @@ The settlement of the region of **[Umbria](/Tarnholm/ris-wiki/wiki/regions-Umbri
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_light_spearmen.png" alt="" width="41" height="56"> | [**Umbrian Light Spearmen**](/Tarnholm/ris-wiki/wiki/units-umbrian_light_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,393 | 510 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/umbrian_skirmishers.png" alt="" width="41" height="56"> | [**Umbrian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-umbrian_skirmishers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 732 | 268 |
 
-**9 more units once the building is up** — greyed out, with what each needs.
+**9 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

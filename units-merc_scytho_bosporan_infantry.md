@@ -90,7 +90,7 @@ offered by **1 pool** covering **3 regions**, at **3,195 dn** to hire and **0 ex
 
 ![Where Mercenary Scytho-Bosporan Infantry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-ca2f6ff1ff55.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 3 regions where this unit appears in a mercenary pool</summary>

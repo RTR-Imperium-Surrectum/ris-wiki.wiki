@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-4 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Grain Imports (Food trade) → Large Grain Imports (Food trade) → Grain Import Network (Food trade) → Huge Grain Import Network (Food trade)**
 
@@ -40,7 +40,7 @@ For a few extra coins, even the most rebellious citizen is content to wait in li
 | Minimum settlement | town |
 | Upgrades to | Large Grain Imports (Food trade) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 - Your empire has grain points not yet spent on imports (and fewer than 16 already are)
@@ -58,7 +58,7 @@ For a few extra coins, even the most rebellious citizen is content to wait in li
 - Current grain points: the card shows your empire's current figure
 - Of which spent on imports: the card shows your empire's current figure
 
-> **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately: this is not reversible by demolition in every case.
 
 ## Large Grain Imports (Food trade)
 
@@ -81,7 +81,7 @@ The people may not notice the rising costs, but the city’s leaders certainly d
 | Minimum settlement | large town |
 | Upgrades to | Grain Import Network (Food trade) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 - Your empire has grain points not yet spent on imports (and fewer than 16 already are)
@@ -99,7 +99,7 @@ The people may not notice the rising costs, but the city’s leaders certainly d
 - Current grain points: the card shows your empire's current figure
 - Of which spent on imports: the card shows your empire's current figure
 
-> **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately: this is not reversible by demolition in every case.
 
 ## Grain Import Network (Food trade)
 
@@ -120,7 +120,7 @@ It’s almost enough to make one forget the astronomical costs. The coffers may 
 | Minimum settlement | city |
 | Upgrades to | Huge Grain Import Network (Food trade) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 - Your empire has grain points not yet spent on imports (and fewer than 16 already are)
@@ -138,7 +138,7 @@ It’s almost enough to make one forget the astronomical costs. The coffers may 
 - Current grain points: the card shows your empire's current figure
 - Of which spent on imports: the card shows your empire's current figure
 
-> **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately: this is not reversible by demolition in every case.
 
 ## Huge Grain Import Network (Food trade)
 
@@ -154,7 +154,7 @@ Some regions are so fertile that they produce grain in abundance. Exporting exce
 | Build time | 1 turn |
 | Minimum settlement | large city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 - Your empire has grain points not yet spent on imports (and fewer than 16 already are)
@@ -172,6 +172,6 @@ Some regions are so fertile that they produce grain in abundance. Exporting exce
 - Current grain points: the card shows your empire's current figure
 - Of which spent on imports: the card shows your empire's current figure
 
-> **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately: this is not reversible by demolition in every case.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

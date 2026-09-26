@@ -7,7 +7,7 @@ Part of the Hellenic group. Held in **21** of 1,305 regions · its people live i
 
 ## Where it is on the map
 
-**21** of the 1,305 regions hold this belief — **1.6%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**21** of the 1,305 regions hold this belief, **1.6%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Hellenic group. Held in **21** of 1,305 regions · its people live i
 | Minority | 5 | 24% |
 
 <details>
-<summary>Majority — 16 regions</summary>
+<summary>Majority: 16 regions</summary>
 
 [Achaia Phthiotis](/Tarnholm/ris-wiki/wiki/regions-Achaia_Phthiotis) · [Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boiotia) · [Histiaiotis](/Tarnholm/ris-wiki/wiki/regions-Histiaiotis) · [Lesbos](/Tarnholm/ris-wiki/wiki/regions-Lesbos) · [Magnesia](/Tarnholm/ris-wiki/wiki/regions-Magnesia) · [Maiandros](/Tarnholm/ris-wiki/wiki/regions-Maiandros) · [Methymnia](/Tarnholm/ris-wiki/wiki/regions-Methymnia) · [Pelasgiotis](/Tarnholm/ris-wiki/wiki/regions-Pelasgiotis) · [Perrhaibia](/Tarnholm/ris-wiki/wiki/regions-Perrhaibia) · [Phrykonis](/Tarnholm/ris-wiki/wiki/regions-Phrykonis) · [Poimandris](/Tarnholm/ris-wiki/wiki/regions-Poimandris) · [Poltymbria](/Tarnholm/ris-wiki/wiki/regions-Poltymbria) · [Thebai](/Tarnholm/ris-wiki/wiki/regions-Thebai) · [Thessalia](/Tarnholm/ris-wiki/wiki/regions-Thessalia) · [Thessaliotis](/Tarnholm/ris-wiki/wiki/regions-Thessaliotis) · [Troias](/Tarnholm/ris-wiki/wiki/regions-Troias)
 
 </details>
 
 <details>
-<summary>Minority — 5 regions</summary>
+<summary>Minority: 5 regions</summary>
 
 [Adramyttenos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Adramyttenos_Kolpos) · [Hebros](/Tarnholm/ris-wiki/wiki/regions-Hebros) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Kapisene](/Tarnholm/ris-wiki/wiki/regions-Kapisene) · [Menelaites-Prosopites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Menelaites-Prosopites_Nomoi)
 
@@ -65,7 +65,7 @@ Part of the Hellenic group. Held in **21** of 1,305 regions · its people live i
 
 </details>
 
-In **4** regions its people live but do not hold the belief — [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Boreia Sittakene](/Tarnholm/ris-wiki/wiki/regions-Boreia_Sittakene).
+In **4** regions its people live but do not hold the belief: [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Boreia Sittakene](/Tarnholm/ris-wiki/wiki/regions-Boreia_Sittakene).
 
 ## Who follows it
 
@@ -90,7 +90,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

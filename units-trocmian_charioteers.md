@@ -30,7 +30,7 @@ The Trocmi were a Gallic people in northeast Galatia, one of the three old commu
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 27 against 14.
+> Its **secondary** attack is the stronger one: 27 against 14.
 
 | | Primary | Secondary |
 |---|---|---|

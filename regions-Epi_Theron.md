@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Ptolemais-Theron](/Tarnholm/ris-wiki/wiki/settlements-Ptolemais-Theron)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
+**Its settlement is [Ptolemais-Theron](/Tarnholm/ris-wiki/wiki/settlements-Ptolemais-Theron)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 60%, [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 40% · **Trade goods:** Elephants ×2, Wild Animals ×2, Incense

@@ -30,7 +30,7 @@ These men are Pisidians in general
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 14 against 12.
+> Its **secondary** attack is the stronger one: 14 against 12.
 
 | | Primary | Secondary |
 |---|---|---|

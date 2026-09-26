@@ -27,7 +27,7 @@ The advantages are the low cost of installing this government, the public order 
 | Build time | 1 turn |
 | Minimum settlement | town |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Only one government building per settlement: no other may already be built or being built here
 - This settlement is not your capital
@@ -40,7 +40,7 @@ The advantages are the low cost of installing this government, the public order 
 - +1 public order (law)
 - +2 public order (happiness)
 
-**Religious belief** — spreads 51 beliefs, by how much depending on what the region already believes.
+**Religious belief:** spreads 51 beliefs, by how much depending on what the region already believes.
 
 <details>
 <summary>Show the 51 beliefs</summary>
@@ -99,6 +99,6 @@ The advantages are the low cost of installing this government, the public order 
 
 </details>
 
-> **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately: this is not reversible by demolition in every case.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

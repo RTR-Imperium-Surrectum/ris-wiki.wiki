@@ -32,7 +32,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 14 against 12.
+> Its **secondary** attack is the stronger one: 14 against 12.
 
 | | Primary | Secondary |
 |---|---|---|

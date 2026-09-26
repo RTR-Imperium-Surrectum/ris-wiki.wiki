@@ -44,7 +44,7 @@ The serpent for a hand."
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 15 against 6.
+> Its **secondary** attack is the stronger one: 15 against 6.
 
 | | Primary | Secondary |
 |---|---|---|

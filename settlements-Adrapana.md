@@ -41,7 +41,7 @@ The settlement of the region of **[Sagartia](/Tarnholm/ris-wiki/wiki/regions-Sag
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sogdian_mounted_javelineers.png" alt="" width="41" height="56"> | [**Median Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-sogdian_mounted_javelineers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,409 | 567 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/median_spearmen.png" alt="" width="41" height="56"> | [**Median Spearmen**](/Tarnholm/ris-wiki/wiki/units-median_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,670 | 611 |
 
-**10 more units once the building is up** — greyed out, with what each needs.
+**10 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

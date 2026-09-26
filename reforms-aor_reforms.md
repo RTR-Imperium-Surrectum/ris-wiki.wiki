@@ -6,7 +6,7 @@
 
 </div>
 
-**Who gets it:** every faction — once it fires it applies to all of them at once
+**Who gets it:** every faction; once it fires it applies to all of them at once
 
 > Over recent decades, many peoples have been inspired to adopt new weapons or to innovate their combat styles through encounters with foreigners on the battlefield. From this moment onwards, they will be available to you as AoR units when you conquer their homelands across the board! 
 > 

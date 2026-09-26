@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Kabyle](/Tarnholm/ris-wiki/wiki/settlements-Kabyle)**, held at the campaign start by [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**. That page has the town —
+**Its settlement is [Kabyle](/Tarnholm/ris-wiki/wiki/settlements-Kabyle)**, held at the campaign start by [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 60%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 40% · **Trade goods:** Iron ×2, Fruits, Pottery

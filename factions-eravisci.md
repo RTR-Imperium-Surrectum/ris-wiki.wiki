@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **4** settlements
-- capital **Aquincum**
+- **[4 settlements](#starting-settlements)**
+- capital **[Aquincum](/Tarnholm/ris-wiki/wiki/settlements-Aquincum)**
 - **7,900** people
-- **2** characters
-- **19** faction units
-- **431** regional units
+- **[2 characters](#starting-characters)**
+- **[19 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -46,13 +46,13 @@ Eravisci begins with **4 settlements** and **7,900** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Aquincum](/Tarnholm/ris-wiki/wiki/settlements-Aquincum), in [Eraviscia](/Tarnholm/ris-wiki/wiki/regions-Eraviscia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Aquincum](/Tarnholm/ris-wiki/wiki/settlements-Aquincum), in [Eraviscia](/Tarnholm/ris-wiki/wiki/regions-Eraviscia)**: [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Oppidum Eraviscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eraviscorum), in [Eraviscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
+**[Oppidum Eraviscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eraviscorum), in [Eraviscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Occidentalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
-**[Bormanum](/Tarnholm/ris-wiki/wiki/settlements-Bormanum), in [Eraviscia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Orientalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Bormanum](/Tarnholm/ris-wiki/wiki/settlements-Bormanum), in [Eraviscia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Orientalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Eraviscium](/Tarnholm/ris-wiki/wiki/settlements-Eraviscium), in [Eraviscia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Septentrionalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Eraviscium](/Tarnholm/ris-wiki/wiki/settlements-Eraviscium), in [Eraviscia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Septentrionalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -63,6 +63,12 @@ Eravisci's homeland is **4** regions. Only there can it install the [Homeland](/
 ![Homeland of Eravisci](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-19620e4ffb75.webp)
 
 [Eraviscia](/Tarnholm/ris-wiki/wiki/regions-Eraviscia) · [Eraviscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Occidentalis) · [Eraviscia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Orientalis) · [Eraviscia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Septentrionalis)
+
+## Starting diplomacy
+
+Eravisci begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

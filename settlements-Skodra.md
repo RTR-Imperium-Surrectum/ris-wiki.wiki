@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Labeataia](/Tarnholm/ris-wiki/wiki/regions-Labeataia)**, held at the campaign start by [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**.
+The settlement of the region of **[Labeataia](/Tarnholm/ris-wiki/wiki/regions-Labeataia)**, held at the campaign start by [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,800 · **Buildings:** 11
 
@@ -48,7 +48,7 @@ The settlement of the region of **[Labeataia](/Tarnholm/ris-wiki/wiki/regions-La
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_warband.png" alt="" width="41" height="56"> | [**Southern Illyrian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-illyrian_warband) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,020 | 373 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/southern_illyrian_spearmen.png" alt="" width="41" height="56"> | [**Southern Illyrian Spearmen**](/Tarnholm/ris-wiki/wiki/units-southern_illyrian_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,659 | 607 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Koutatision](/Tarnholm/ris-wiki/wiki/settlements-Koutatision)**, held at the campaign start by [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)) — **their capital**. That page has the town —
+**Its settlement is [Koutatision](/Tarnholm/ris-wiki/wiki/settlements-Koutatision)**, held at the campaign start by [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) 100% · **Trade goods:** Timber ×3, Copper ×2, Pitch, Bitumen & Tars ×2, Fruits, Marble

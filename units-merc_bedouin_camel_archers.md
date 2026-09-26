@@ -26,7 +26,7 @@
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 9 against 7.
+> Its **secondary** attack is the stronger one: 9 against 7.
 
 | | Primary | Secondary |
 |---|---|---|
@@ -81,7 +81,7 @@ offered by **2 pools** covering **24 regions**, at **5,079 dn** to hire and **2 
 
 ![Where Mercenary Bedouin Camel Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-50985cab3728.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 24 regions where this unit appears in a mercenary pool</summary>

@@ -7,7 +7,7 @@ Part of the Thracian group. Held in **4** of 1,305 regions · its people live in
 
 ## Where it is on the map
 
-**4** of the 1,305 regions hold this belief — **0.3%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**4** of the 1,305 regions hold this belief, **0.3%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Thracian group. Held in **4** of 1,305 regions · its people live in
 | Minority | 2 | 50% |
 
 <details>
-<summary>Majority — 2 regions</summary>
+<summary>Majority: 2 regions</summary>
 
 [Hesperos Triballia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Triballia) · [Triballia](/Tarnholm/ris-wiki/wiki/regions-Triballia)
 
 </details>
 
 <details>
-<summary>Minority — 2 regions</summary>
+<summary>Minority: 2 regions</summary>
 
 [Koilaletia](/Tarnholm/ris-wiki/wiki/regions-Koilaletia) · [Treria-Tilataia](/Tarnholm/ris-wiki/wiki/regions-Treria-Tilataia)
 
@@ -43,7 +43,7 @@ Part of the Thracian group. Held in **4** of 1,305 regions · its people live in
 | [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike) | 5% |
 | [Skaia](/Tarnholm/ris-wiki/wiki/regions-Skaia) | 5% |
 
-In **4** regions its people live but do not hold the belief — [Ratiariai](/Tarnholm/ris-wiki/wiki/regions-Ratiariai), [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike), [Skaia](/Tarnholm/ris-wiki/wiki/regions-Skaia), [Artakia](/Tarnholm/ris-wiki/wiki/regions-Artakia).
+In **4** regions its people live but do not hold the belief: [Ratiariai](/Tarnholm/ris-wiki/wiki/regions-Ratiariai), [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike), [Skaia](/Tarnholm/ris-wiki/wiki/regions-Skaia), [Artakia](/Tarnholm/ris-wiki/wiki/regions-Artakia).
 
 ## Who follows it
 
@@ -67,7 +67,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

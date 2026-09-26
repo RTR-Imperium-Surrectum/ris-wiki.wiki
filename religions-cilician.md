@@ -7,7 +7,7 @@ Part of the Anatolian group. Held in **11** of 1,305 regions · its people live 
 
 ## Where it is on the map
 
-**11** of the 1,305 regions hold this belief — **0.8%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**11** of the 1,305 regions hold this belief, **0.8%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Anatolian group. Held in **11** of 1,305 regions · its people live 
 | Minority | 1 | 9% |
 
 <details>
-<summary>Majority — 10 regions</summary>
+<summary>Majority: 10 regions</summary>
 
 [Anatolike Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tracheiotis) · [Boreia Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Tracheiotis) · [Dolicheia](/Tarnholm/ris-wiki/wiki/regions-Dolicheia) · [Hesperos Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Tracheiotis) · [Issikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Issikos_Kolpos) · [Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kilikia) · [Mallotis](/Tarnholm/ris-wiki/wiki/regions-Mallotis) · [Notia Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Notia_Tracheiotis) · [Pyramos](/Tarnholm/ris-wiki/wiki/regions-Pyramos) · [Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Tracheiotis)
 
 </details>
 
 <details>
-<summary>Minority — 1 region</summary>
+<summary>Minority: 1 region</summary>
 
 [Mese Kilikia](/Tarnholm/ris-wiki/wiki/regions-Mese_Kilikia)
 
@@ -53,7 +53,7 @@ Part of the Anatolian group. Held in **11** of 1,305 regions · its people live 
 
 </details>
 
-In **2** regions its people live but do not hold the belief — [Khalab](/Tarnholm/ris-wiki/wiki/regions-Khalab), [Cilicians Region](/Tarnholm/ris-wiki/wiki/regions-Cilicians_Region).
+In **2** regions its people live but do not hold the belief: [Khalab](/Tarnholm/ris-wiki/wiki/regions-Khalab), [Cilicians Region](/Tarnholm/ris-wiki/wiki/regions-Cilicians_Region).
 
 ## Who follows it
 
@@ -77,7 +77,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

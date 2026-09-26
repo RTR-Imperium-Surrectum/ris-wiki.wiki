@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Mutina](/Tarnholm/ris-wiki/wiki/settlements-Mutina)**, held at the campaign start by [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
+**Its settlement is [Mutina](/Tarnholm/ris-wiki/wiki/settlements-Mutina)**, held at the campaign start by [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Pottery ×3, Sheep ×3, Grain ×2

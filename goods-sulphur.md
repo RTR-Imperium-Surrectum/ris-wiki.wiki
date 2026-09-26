@@ -15,9 +15,9 @@
 ## What it does
 
 
-- **Lets you build** — 3 building levels: [Sulphur Mine (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry), [Extensive Sulphur Mine (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry), [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry)
-- **Bonuses where it is present** — farming level +2 (Farms); farming level +3 (Farms+1); farming level +4 (Farms+2); farming level +5 (Farms+3); farming level +6 (Farms+4); population health +3 (Physician's Clinics (Healing)); population health +4 to +5 (Healing Sanctuary (Healing))
-- **Bonuses only where it is absent** — farming level +1 (Farms); farming level +2 (Farms+1); farming level +3 (Farms+2); farming level +4 (Farms+3); farming level +5 (Farms+4); population health +2 (Physician's Clinics (Healing)); population health +3 to +4 (Healing Sanctuary (Healing))
+- **Lets you build:** 3 building levels: [Sulphur Mine (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry), [Extensive Sulphur Mine (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry), [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry)
+- **Bonuses where it is present:** farming level +2 (Farms); farming level +3 (Farms+1); farming level +4 (Farms+2); farming level +5 (Farms+3); farming level +6 (Farms+4); population health +3 (Physician's Clinics (Healing)); population health +4 to +5 (Healing Sanctuary (Healing))
+- **Bonuses only where it is absent:** farming level +1 (Farms); farming level +2 (Farms+1); farming level +3 (Farms+2); farming level +4 (Farms+3); farming level +5 (Farms+4); population health +2 (Physician's Clinics (Healing)); population health +3 to +4 (Healing Sanctuary (Healing))
 
 ## Where it is found
 

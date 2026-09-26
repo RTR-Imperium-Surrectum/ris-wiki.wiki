@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Kreonion](/Tarnholm/ris-wiki/wiki/settlements-Kreonion)**, held at the campaign start by [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)). That page has the town —
+**Its settlement is [Kreonion](/Tarnholm/ris-wiki/wiki/settlements-Kreonion)**, held at the campaign start by [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) 100% · **Trade goods:** Wild Animals ×2, Iron

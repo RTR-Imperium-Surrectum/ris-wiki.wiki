@@ -30,7 +30,7 @@ The Sacred Band Cavalry were modelled on the heavy cavalry of Alexander the Grea
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 13 against 12.
+> Its **secondary** attack is the stronger one: 13 against 12.
 
 | | Primary | Secondary |
 |---|---|---|

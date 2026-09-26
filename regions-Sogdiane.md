@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Marakanda](/Tarnholm/ris-wiki/wiki/settlements-Marakanda)**, held at the campaign start by [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
+**Its settlement is [Marakanda](/Tarnholm/ris-wiki/wiki/settlements-Marakanda)**, held at the campaign start by [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 85%, [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) 15% · **Trade goods:** Silk ×4, Horses ×3, Fruits ×2, Pottery ×2, Spices ×2, Sulphur ×2, Tin

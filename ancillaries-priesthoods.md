@@ -2,7 +2,7 @@
 
 [← all retinue](/Tarnholm/ris-wiki/wiki/ancillaries) · [all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**285** of the retinue are priests and priestesses — one per cult and city, from the
+**285** of the retinue are priests and priestesses, one per cult and city, from the
 Priest of Amun to the Priestess of Vesta. Each joins a character through temple and
 belief conditions and carries a small bonus.
 

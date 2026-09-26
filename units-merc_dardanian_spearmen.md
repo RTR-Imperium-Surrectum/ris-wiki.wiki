@@ -90,7 +90,7 @@ offered by **2 pools** covering **13 regions**, at **3,312–3,709 dn** to hire 
 
 ![Where Mercenary Dardanian Spearmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-b7fce6ae1f42.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia).
 

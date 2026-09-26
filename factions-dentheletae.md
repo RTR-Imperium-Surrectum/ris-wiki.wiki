@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian)
-- **1** settlement
-- capital **Pautalia**
+- **[1 settlement](#starting-settlements)**
+- capital **[Pautalia](/Tarnholm/ris-wiki/wiki/settlements-Pautalia)**
 - **2,600** people
-- **2** characters
-- **14** faction units
-- **433** regional units
+- **[2 characters](#starting-characters)**
+- **[14 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Dentheletae begins with **1 settlement** and **2,600** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Pautalia](/Tarnholm/ris-wiki/wiki/settlements-Pautalia), in [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
+**[Pautalia](/Tarnholm/ris-wiki/wiki/settlements-Pautalia), in [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 
@@ -54,6 +54,12 @@ Dentheletae's homeland is **1** region. Only there can it install the [Homeland]
 ![Homeland of Dentheletae](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-8554df72905a.webp)
 
 [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike)
+
+## Starting diplomacy
+
+Dentheletae begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

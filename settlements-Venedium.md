@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Venedia](/Tarnholm/ris-wiki/wiki/regions-Venedia)**, held at the campaign start by [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**.
+The settlement of the region of **[Venedia](/Tarnholm/ris-wiki/wiki/regions-Venedia)**, held at the campaign start by [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,300 · **Buildings:** 11
 
@@ -38,7 +38,7 @@ The settlement of the region of **[Venedia](/Tarnholm/ris-wiki/wiki/regions-Vene
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/venedic_woodsmen.png" alt="" width="41" height="56"> | [**Venedic Infantry**](/Tarnholm/ris-wiki/wiki/units-venedic_woodsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,528 | 559 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

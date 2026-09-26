@@ -18,8 +18,8 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
 - **0** settlements
 - **0** characters
-- **3** faction units
-- **441** regional units
+- **[3 faction units](#faction-units)**
+- **[441 regional units](#regional-units)**
 
 </div>
 
@@ -40,6 +40,12 @@
 > But now the time has come to shake off the Macedonian burden and to show their new king Antigonos Gonatas what a true Greek is made of! The benign king Ptolemaios II offers aid to Athens and Sparta, and Chremonides, son of Eteokles from the Aithalidai, has demanded an alliance against Macedon. To him we must listen! The time has come to claim back our freedom and lead Hellas back into an age of glory! For this we must unite and finally put the quarrels among us aside! Old and new rivals alike, Aitolians and Achaians, Athenians and Lakedaimonians, must end the bloodshed and turn against the tyrants who rule our world. Our Hoplites must be armed, our skirmishers must be trained, and our finest warriors will already be eagerly awaiting the start of this epic battle.
 >
 > Yes, fight and you may die. Run and you'll live - at least a while. And dying in your beds many years from now, would you be willing to trade all the days from this day to that for one chance, just one chance to come back here and tell our enemies that they may take our lives, but they'll never take our freedom?! May Athena protect us - Greece will be free!
+
+## Starting diplomacy
+
+Greek City States begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Reforms
 

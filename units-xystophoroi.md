@@ -32,7 +32,7 @@ The Xystophoroi are a heavy cavalry unit named after their iconic weapon, the Xy
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 12 against 11.
+> Its **secondary** attack is the stronger one: 12 against 11.
 
 | | Primary | Secondary |
 |---|---|---|

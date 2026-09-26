@@ -38,7 +38,7 @@ The equipment of the Therapeia resembles that of the Hetairoi of Alexander the G
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 14 against 13.
+> Its **secondary** attack is the stronger one: 14 against 13.
 
 | | Primary | Secondary |
 |---|---|---|

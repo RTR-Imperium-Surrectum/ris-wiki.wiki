@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-4 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Silk Trader (Urban) → Silk Caravan (Urban) → Silk Market (Urban) → Silk Trade Route (Urban)**
 
@@ -38,7 +38,7 @@ This trader is not just selling fabric, he’s selling mystery, magic, and a hin
 | Minimum settlement | large town |
 | Upgrades to | Silk Caravan (Urban) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Silk](/Tarnholm/ris-wiki/wiki/goods-silk)
@@ -69,7 +69,7 @@ The caravan is a glimpse into the mystical East, with tales and treasures that e
 | Minimum settlement | city |
 | Upgrades to | Silk Market (Urban) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Silk](/Tarnholm/ris-wiki/wiki/goods-silk)
@@ -97,7 +97,7 @@ Amid the barter and banter, the city’s economy flourishes, with the market’s
 | Minimum settlement | large city |
 | Upgrades to | Silk Trade Route (Urban) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Silk](/Tarnholm/ris-wiki/wiki/goods-silk)
@@ -125,7 +125,7 @@ Nobles strut in shimmering attire, commoners whisper of riches beyond reach, and
 | Build time | 12 turns |
 | Minimum settlement | huge city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Silk](/Tarnholm/ris-wiki/wiki/goods-silk)

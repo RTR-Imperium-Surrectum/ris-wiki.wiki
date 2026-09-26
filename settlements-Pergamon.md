@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia)**, held at the campaign start by [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)) — **their capital**.
+The settlement of the region of **[Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia)**, held at the campaign start by [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)), **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 4,800 · **Buildings:** 15
 
@@ -51,16 +51,16 @@ The settlement of the region of **[Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaiki
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,343 | 541 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,740 | 637 |
 
-**2 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
+**2 more units are raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on the [Integration of the Mysians](/Tarnholm/ris-wiki/wiki/reforms-pergamon_reforms_1)** — 2 units
+**Waiting on the [Integration of the Mysians](/Tarnholm/ris-wiki/wiki/reforms-pergamon_reforms_1)** (2 units)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/mysian_archers.png" alt="" width="41" height="56"> | [**Mysian Archers**](/Tarnholm/ris-wiki/wiki/units-mysian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,255 | 459 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/mysian_javelineers.png" alt="" width="41" height="56"> | [**Mysian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-mysian_javelineers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 813 | 298 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

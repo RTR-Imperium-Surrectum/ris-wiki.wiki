@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab)
-- **2** settlements
-- capital **Egra**
+- **[2 settlements](#starting-settlements)**
+- capital **[Egra](/Tarnholm/ris-wiki/wiki/settlements-Egra)**
 - **3,800** people
-- **2** characters
-- **21** faction units
-- **432** regional units
+- **[2 characters](#starting-characters)**
+- **[21 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Lihyan begins with **2 settlements** and **3,800** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Egra](/Tarnholm/ris-wiki/wiki/settlements-Egra), in [Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Qanat Well (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
+**[Egra](/Tarnholm/ris-wiki/wiki/settlements-Egra), in [Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Qanat Well (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
 
-**[Ausara](/Tarnholm/ris-wiki/wiki/settlements-Ausara), in [Notia Lechienia](/Tarnholm/ris-wiki/wiki/regions-Notia_Lechienia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
+**[Ausara](/Tarnholm/ris-wiki/wiki/settlements-Ausara), in [Notia Lechienia](/Tarnholm/ris-wiki/wiki/regions-Notia_Lechienia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
 </details>
 
@@ -57,6 +57,14 @@ Lihyan's homeland is **2** regions. Only there can it install the [Homeland](/Ta
 ![Homeland of Lihyan](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-df061ec151ff.webp)
 
 [Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia) · [Notia Lechienia](/Tarnholm/ris-wiki/wiki/regions-Notia_Lechienia)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/thamud.png" alt="" width="24" height="24" style="vertical-align:middle"> Thamud](/Tarnholm/ris-wiki/wiki/factions-thamud)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Albania](/Tarnholm/ris-wiki/wiki/regions-Albania)**, held at the campaign start by [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)) — **their capital**.
+The settlement of the region of **[Albania](/Tarnholm/ris-wiki/wiki/regions-Albania)**, held at the campaign start by [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,300 · **Buildings:** 11
 
@@ -56,7 +56,7 @@ The settlement of the region of **[Albania](/Tarnholm/ris-wiki/wiki/regions-Alba
 
 </details>
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

@@ -1,4 +1,4 @@
-# Traits — K
+# Traits: K
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -40,7 +40,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -60,7 +60,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Kallinikos
 
-Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **2** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence · grants the epithet _Kallinikos_
 
@@ -74,7 +74,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -86,7 +86,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 ### Kalos
 
-Appears on family members — generals, governors, leaders · at most **4** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **4** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence · grants the epithet _Kalos_
 
@@ -100,7 +100,7 @@ Appears on family members — generals, governors, leaders · at most **4** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -126,7 +126,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -163,7 +163,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -203,7 +203,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -248,7 +248,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Kapnobates
 
-Appears on family members — generals, governors, leaders · at most **6** characters may hold it · never on 15 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **6** characters may hold it · never on 15 of the cultures.
 
 **Effects:** -1 Command, +1 Hit Points
 
@@ -262,7 +262,7 @@ Appears on family members — generals, governors, leaders · at most **6** char
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -274,7 +274,7 @@ Appears on family members — generals, governors, leaders · at most **6** char
 
 ### Karian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Karian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Karian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Karian_
 
@@ -326,7 +326,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -363,7 +363,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -422,7 +422,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -445,7 +445,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Keraunos
 
-Appears on family members — generals, governors, leaders · at most **4** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **4** characters may hold it · never on 17 of the cultures.
 
 **Effects:** no stat effects · grants the epithet _Keraunos_
 
@@ -459,7 +459,7 @@ Appears on family members — generals, governors, leaders · at most **4** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -485,7 +485,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -525,7 +525,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -565,7 +565,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -607,7 +607,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Kilikian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kilikian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kilikian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Kilikian_
 
@@ -626,14 +626,14 @@ _Granted by events, at birth or by inheritance._
 
 ### Killed a Man
 
-Appears on family members — generals, governors, leaders · at most **2** characters may hold it.
+Appears on family members (generals, governors, leaders) · at most **2** characters may hold it.
 
 **Effects:** -2 Influence · grants the epithet _the Murderer_
 
 > It’s no secret that he once killed an acquaintance after a minor disagreement with him. His anger got out of control and he snapped, running his sword into the man’s side, then walking away like nothing had happened. It certainly causes his servants to treat him very carefully when they deliver any bad news.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -646,7 +646,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 ### King
 
-Appears on family members — generals, governors, leaders · pulls against [King](/Tarnholm/ris-wiki/wiki/traits-k#king-greekleadersparta2) · at most **1** character may hold it · never on 14 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [King](/Tarnholm/ris-wiki/wiki/traits-k#king-greekleadersparta2) · at most **1** character may hold it · never on 14 of the cultures.
 
 **Effects:** +1 Infantry Command, +1 Influence
 
@@ -660,7 +660,7 @@ Appears on family members — generals, governors, leaders · pulls against [Kin
 </details>
 
 <details>
-<summary>How it is gained and lost — at the start of the character's turn</summary>
+<summary>How it is gained and lost: at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -674,7 +674,7 @@ Appears on family members — generals, governors, leaders · pulls against [Kin
 
 ### King (GreekleaderSparta2)
 
-Appears on family members — generals, governors, leaders · pulls against [King](/Tarnholm/ris-wiki/wiki/traits-k#king) · at most **1** character may hold it · never on 14 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [King](/Tarnholm/ris-wiki/wiki/traits-k#king) · at most **1** character may hold it · never on 14 of the cultures.
 
 **Effects:** +1 Infantry Command, +1 Influence
 
@@ -688,7 +688,7 @@ Appears on family members — generals, governors, leaders · pulls against [Kin
 </details>
 
 <details>
-<summary>How it is gained and lost — at the start of the character's turn</summary>
+<summary>How it is gained and lost: at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -702,14 +702,14 @@ Appears on family members — generals, governors, leaders · pulls against [Kin
 
 ### King of Crete
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Command, +1 Law
 
 > The Cretan poleis have been finally united! Once more, Crete speaks with one voice, with its own destiny to forge. Whether ruled with great wisdom or great force, the throne of Minos is now occupied by a powerful ruler, and the destiny of the island is now only his to decide!
 
 <details>
-<summary>How it is gained — at the start of the character's turn, on becoming faction leader</summary>
+<summary>How it is gained: at the start of the character's turn, on becoming faction leader</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -722,7 +722,7 @@ Appears on family members — generals, governors, leaders.
 
 ### King of Illyria
 
-Appears on family members — generals, governors, leaders · never on 15 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 15 of the cultures.
 
 **Effects:** +1 Influence, +2 Training Units, +1 Law
 
@@ -736,7 +736,7 @@ Appears on family members — generals, governors, leaders · never on 15 of the
 </details>
 
 <details>
-<summary>How it is gained — at the start of the character's turn</summary>
+<summary>How it is gained: at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -750,14 +750,14 @@ Appears on family members — generals, governors, leaders · never on 15 of the
 
 ### King of Sardinia
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Law, +1 Command, +2 Influence
 
 > This man has accomplished what many thought impossible: he has united the fiercely independent, warring clans of the rugged interior and sweep down upon the foreign coastal occupiers. By conquering their cities and taking control over their ports, he has become the undisputed King of Sardinia!
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -769,14 +769,14 @@ Appears on family members — generals, governors, leaders.
 
 ### King of the Gauls
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > Ankyra has fallen! You have led your armies across Europe and into Asia Minor, following in the footsteps of the Gallic tribes who came before. By taking the main city of Galatia, you have claimed the title of King of the Gauls, securing your place as the ruler of these lands. The Galatians once marauded these lands, but now, under your rule, order has been restored.
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -788,7 +788,7 @@ Appears on family members — generals, governors, leaders.
 
 ### King of the Upper Satrapies
 
-Appears on family members — generals, governors, leaders · pulls against [Disinherited](/Tarnholm/ris-wiki/wiki/traits-d#disinherited), [Faction Leader](/Tarnholm/ris-wiki/wiki/traits-f#faction-leader) · at most **1** character may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Disinherited](/Tarnholm/ris-wiki/wiki/traits-d#disinherited), [Faction Leader](/Tarnholm/ris-wiki/wiki/traits-f#faction-leader) · at most **1** character may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence, +1 Command, +5 Movement Points
 
@@ -802,7 +802,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dis
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -828,7 +828,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -865,7 +865,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -907,7 +907,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Komogrammateus
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Epistates Komes](/Tarnholm/ris-wiki/wiki/traits-e#epistates-komes), [Ioeutes](/Tarnholm/ris-wiki/wiki/traits-i#ioeutes) · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Epistates Komes](/Tarnholm/ris-wiki/wiki/traits-e#epistates-komes), [Ioeutes](/Tarnholm/ris-wiki/wiki/traits-i#ioeutes) · never on 16 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -919,13 +919,13 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Komogrammateus** — This man is a village or town scribe. His duties are record keeping.
+**Komogrammateus**: This man is a village or town scribe. His duties are record keeping.
 
-**Grammateus Polis** — This man is a city record keeper. A Grammateus was a clerk or scribe employed by the Magistrates or the government. They were charged with keeping public records, and the decrees which were issued during their time in office.
+**Grammateus Polis**: This man is a city record keeper. A Grammateus was a clerk or scribe employed by the Magistrates or the government. They were charged with keeping public records, and the decrees which were issued during their time in office.
 
-**Topogrammateus** — This man is a regional record keeper, a clerk or scribe who has been appointed to greater responsibilities in overseeing a larger area of the nation. He is charged with keeping public records and the decrees which are issued during his time in office, as well as issues such as land ownership, and crop surveys.
+**Topogrammateus**: This man is a regional record keeper, a clerk or scribe who has been appointed to greater responsibilities in overseeing a larger area of the nation. He is charged with keeping public records and the decrees which are issued during his time in office, as well as issues such as land ownership, and crop surveys.
 
-**Basilikos Grammateus** — This man is now the 'Royal Scribe'. His responsibilities cover the oversight of all public records of the Kingdom.
+**Basilikos Grammateus**: This man is now the 'Royal Scribe'. His responsibilities cover the oversight of all public records of the Kingdom.
 
 
 </details>
@@ -938,7 +938,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -972,7 +972,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Korinthian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Korinthian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Korinthian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Korinthian_
 
@@ -1005,7 +1005,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1045,7 +1045,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1085,7 +1085,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1108,7 +1108,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Kretan
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kretan** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kretan** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Kretan_
 
@@ -1141,7 +1141,7 @@ Appears on every character, agents included · never on 14 of the cultures.
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1167,7 +1167,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1190,7 +1190,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Kypriot Greek
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kypriot Greek** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kypriot Greek** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Kypriot Greek_
 
@@ -1209,7 +1209,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Kyrenian
 
-Appears on family members — generals, governors, leaders · never on 17 of the cultures. Once it reaches **Kyrenian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · never on 17 of the cultures. Once it reaches **Kyrenian** it cannot drop back.
 
 **Effects:** +1 Health · grants the epithet _of Kyrene_
 
@@ -1261,7 +1261,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1298,7 +1298,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1335,7 +1335,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|

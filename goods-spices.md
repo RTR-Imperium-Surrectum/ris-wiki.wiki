@@ -15,7 +15,7 @@
 ## What it does
 
 
-- **Lets you build** — 3 building levels: [Spice Stall (Urban)](/Tarnholm/ris-wiki/wiki/buildings-spices_trading), [Aromas Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-spices_trading), [Spices Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-spices_trading)
+- **Lets you build:** 3 building levels: [Spice Stall (Urban)](/Tarnholm/ris-wiki/wiki/buildings-spices_trading), [Aromas Market (Urban)](/Tarnholm/ris-wiki/wiki/buildings-spices_trading), [Spices Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-spices_trading)
 
 ## Where it is found
 

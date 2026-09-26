@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Krobyzia](/Tarnholm/ris-wiki/wiki/regions-Krobyzia)**, held at the campaign start by [Crobyzi](/Tarnholm/ris-wiki/wiki/factions-crobyzi) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)) — **their capital**.
+The settlement of the region of **[Krobyzia](/Tarnholm/ris-wiki/wiki/regions-Krobyzia)**, held at the campaign start by [Crobyzi](/Tarnholm/ris-wiki/wiki/factions-crobyzi) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,700 · **Buildings:** 10
 
@@ -47,7 +47,7 @@ The settlement of the region of **[Krobyzia](/Tarnholm/ris-wiki/wiki/regions-Kro
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_royal_bodyguards.png" alt="" width="41" height="56"> | [**Getic Royal Bodyguards**](/Tarnholm/ris-wiki/wiki/units-getic_royal_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,105 | 77 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_slingers.png" alt="" width="41" height="56"> | [**Getic Slingers**](/Tarnholm/ris-wiki/wiki/units-getic_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 916 | 335 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

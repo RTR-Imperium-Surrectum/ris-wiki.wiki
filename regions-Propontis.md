@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Abydos](/Tarnholm/ris-wiki/wiki/settlements-Abydos)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
+**Its settlement is [Abydos](/Tarnholm/ris-wiki/wiki/settlements-Abydos)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 90%, [Mysian](/Tarnholm/ris-wiki/wiki/religions-mysian) 10% · **Trade goods:** Gold, Livestock

@@ -26,7 +26,7 @@
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 13 against 11.
+> Its **secondary** attack is the stronger one: 13 against 11.
 
 | | Primary | Secondary |
 |---|---|---|
@@ -77,7 +77,7 @@ offered by **1 pool** covering **11 regions**, at **6,142 dn** to hire and **3 e
 
 ![Where Mercenary Umbrian Heavy Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-1200fb9d9fdf.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 11 regions where this unit appears in a mercenary pool</summary>

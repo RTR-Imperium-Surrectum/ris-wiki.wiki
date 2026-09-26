@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Dyes Collectors (Urban) → Dye Works (Urban) → Dye Exports (Urban)**
 
@@ -39,7 +39,7 @@ Every hue tells a tale: madder red for the battle-tested, saffron yellow for the
 | Minimum settlement | large town |
 | Upgrades to | Dye Works (Urban) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Dyes](/Tarnholm/ris-wiki/wiki/goods-dyes)
@@ -72,7 +72,7 @@ Even the gods might envy the colours created within these walls, a vivid testame
 | Minimum settlement | city |
 | Upgrades to | Dye Exports (Urban) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Dyes](/Tarnholm/ris-wiki/wiki/goods-dyes)
@@ -99,7 +99,7 @@ In the extensive Dyeworks, skilled artisans practice their secrets of hue and sa
 | Build time | 6 turns |
 | Minimum settlement | large city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Dyes](/Tarnholm/ris-wiki/wiki/goods-dyes)

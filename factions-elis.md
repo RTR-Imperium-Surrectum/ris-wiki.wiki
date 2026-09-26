@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/northwest_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek)
-- **2** settlements
-- capital **Elis**
+- **[2 settlements](#starting-settlements)**
+- capital **[Elis](/Tarnholm/ris-wiki/wiki/settlements-Elis)**
 - **4,900** people
-- **3** characters
-- **15** faction units
-- **434** regional units
+- **[3 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Elis begins with **2 settlements** and **4,900** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Elis](/Tarnholm/ris-wiki/wiki/settlements-Elis)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
+**[Elis](/Tarnholm/ris-wiki/wiki/settlements-Elis)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
-**[Olympia](/Tarnholm/ris-wiki/wiki/settlements-Olympia), in [Pisatis](/Tarnholm/ris-wiki/wiki/regions-Pisatis)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
+**[Olympia](/Tarnholm/ris-wiki/wiki/settlements-Olympia), in [Pisatis](/Tarnholm/ris-wiki/wiki/regions-Pisatis)**: [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
 </details>
 
@@ -57,6 +57,14 @@ Elis's homeland is **1** region. Only there can it install the [Homeland](/Tarnh
 ![Homeland of Elis](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-877d64a74689.webp)
 
 [Elis](/Tarnholm/ris-wiki/wiki/regions-Elis)
+
+## Starting diplomacy
+
+**Allied with** (6): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/achaea.png" alt="" width="24" height="24" style="vertical-align:middle"> Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/aetolia.png" alt="" width="24" height="24" style="vertical-align:middle"> Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/athens.png" alt="" width="24" height="24" style="vertical-align:middle"> Athens](/Tarnholm/ris-wiki/wiki/factions-athens) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lyttos.png" alt="" width="24" height="24" style="vertical-align:middle"> Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ptolemaic.png" alt="" width="24" height="24" style="vertical-align:middle"> Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sparta.png" alt="" width="24" height="24" style="vertical-align:middle"> Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

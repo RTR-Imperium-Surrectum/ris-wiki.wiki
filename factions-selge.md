@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/pisidian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian)
-- **1** settlement
-- capital **Selge**
+- **[1 settlement](#starting-settlements)**
+- capital **[Selge](/Tarnholm/ris-wiki/wiki/settlements-Selge)**
 - **4,000** people
-- **2** characters
-- **14** faction units
-- **433** regional units
+- **[2 characters](#starting-characters)**
+- **[14 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Selge begins with **1 settlement** and **4,000** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Selge](/Tarnholm/ris-wiki/wiki/settlements-Selge), in [Eurymedoneia](/Tarnholm/ris-wiki/wiki/regions-Eurymedoneia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Herb gatherer (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
+**[Selge](/Tarnholm/ris-wiki/wiki/settlements-Selge), in [Eurymedoneia](/Tarnholm/ris-wiki/wiki/regions-Eurymedoneia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Herb gatherer (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry), [Olive Grove (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation)
 
 </details>
 
@@ -54,6 +54,12 @@ Selge's homeland is **1** region. Only there can it install the [Homeland](/Tarn
 ![Homeland of Selge](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-8818ba495b6a.webp)
 
 [Eurymedoneia](/Tarnholm/ris-wiki/wiki/regions-Eurymedoneia)
+
+## Starting diplomacy
+
+Selge begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

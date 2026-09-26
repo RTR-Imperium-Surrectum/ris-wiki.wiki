@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-4 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Small Papyrus Plantation (Rural) → Papyrus Maker (Rural) → Papyrus Press (Rural) → Papyrus Supply (Rural)**
 
@@ -40,7 +40,7 @@ A humble place, yet essential for writing all those complaints and declarations.
 | Minimum settlement | town |
 | Upgrades to | Papyrus Maker (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus)
 - Only one rural industry building per settlement: no other may already be built or being built here
@@ -69,7 +69,7 @@ With so much papyrus flowing, knowledge, and bureaucracy, spread faster than eve
 | Minimum settlement | large town |
 | Upgrades to | Papyrus Press (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -100,7 +100,7 @@ Civilization marches forward on rolls of papyrus! Surely, this is where papyrus 
 | Minimum settlement | city |
 | Upgrades to | Papyrus Supply (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -128,7 +128,7 @@ In every scroll, there’s a bit of your empire, and with every shipment, wealth
 | Build time | 10 turns |
 | Minimum settlement | large city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus)

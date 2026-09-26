@@ -7,7 +7,7 @@ Part of the Hellenic group. Held in **5** of 1,305 regions · its people live in
 
 ## Where it is on the map
 
-**5** of the 1,305 regions hold this belief — **0.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**5** of the 1,305 regions hold this belief, **0.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Hellenic group. Held in **5** of 1,305 regions · its people live in
 | Minority | 1 | 20% |
 
 <details>
-<summary>Majority — 4 regions</summary>
+<summary>Majority: 4 regions</summary>
 
 [Aipeia](/Tarnholm/ris-wiki/wiki/regions-Aipeia) · [Amathousia](/Tarnholm/ris-wiki/wiki/regions-Amathousia) · [Paphia](/Tarnholm/ris-wiki/wiki/regions-Paphia) · [Salamina](/Tarnholm/ris-wiki/wiki/regions-Salamina)
 
 </details>
 
 <details>
-<summary>Minority — 1 region</summary>
+<summary>Minority: 1 region</summary>
 
 [Kitiy](/Tarnholm/ris-wiki/wiki/regions-Kitiy)
 

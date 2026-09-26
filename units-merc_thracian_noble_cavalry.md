@@ -92,7 +92,7 @@ offered by **4 pools** covering **26 regions**, at **7,623–8,484 dn** to hire 
 
 ![Where Mercenary Thracian Noble Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-da7f329dba1d.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) · [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium).
 

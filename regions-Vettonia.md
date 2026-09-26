@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Mirobriga](/Tarnholm/ris-wiki/wiki/settlements-Mirobriga)**, held at the campaign start by [Vettones](/Tarnholm/ris-wiki/wiki/factions-vettones) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)). That page has the town —
+**Its settlement is [Mirobriga](/Tarnholm/ris-wiki/wiki/settlements-Mirobriga)**, held at the campaign start by [Vettones](/Tarnholm/ris-wiki/wiki/factions-vettones) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 70%, [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 30% · **Trade goods:** Horses ×2, Tin

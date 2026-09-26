@@ -36,7 +36,7 @@ At the centre of the scholarly debate on Thureophoroi has always been the questi
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 11 against 10.
+> Its **secondary** attack is the stronger one: 11 against 10.
 
 | | Primary | Secondary |
 |---|---|---|
@@ -91,7 +91,7 @@ offered by **1 pool** covering **17 regions**, at **3,070 dn** to hire and **0 e
 
 ![Where Mercenary Sicel Thureophoroi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-01fed91f72ed.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 17 regions where this unit appears in a mercenary pool</summary>

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Avaticium](/Tarnholm/ris-wiki/wiki/settlements-Avaticium)**, held at the campaign start by [Salluvii](/Tarnholm/ris-wiki/wiki/factions-salluvii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
+**Its settlement is [Avaticium](/Tarnholm/ris-wiki/wiki/settlements-Avaticium)**, held at the campaign start by [Salluvii](/Tarnholm/ris-wiki/wiki/factions-salluvii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Livestock ×2, Salt ×2, Stone ×2

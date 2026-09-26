@@ -29,7 +29,7 @@ The settlement of the region of **[Mese Ariane](/Tarnholm/ris-wiki/wiki/regions-
 
 _Nothing can be raised here at the campaign start._
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

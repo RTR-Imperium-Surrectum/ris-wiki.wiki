@@ -83,7 +83,7 @@ offered by **1 pool** covering **8 regions**, at **3,925 dn** to hire and **1 ex
 
 ![Where Mercenary Hyrkanian Horsemen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-8cdb36742b74.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 8 regions where this unit appears in a mercenary pool</summary>

@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
-- **3** settlements
-- capital **Emporion**
+- **[3 settlements](#starting-settlements)**
+- capital **[Emporion](/Tarnholm/ris-wiki/wiki/settlements-Emporion)**
 - **11,100** people
-- **4** characters
-- **12** faction units
-- **434** regional units
+- **[4 characters](#starting-characters)**
+- **[12 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -57,11 +57,11 @@ Emporion begins with **3 settlements** and **11,100** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Emporion](/Tarnholm/ris-wiki/wiki/settlements-Emporion), in [Emporitia](/Tarnholm/ris-wiki/wiki/regions-Emporitia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Marsh Drainage Channels (Crops)](/Tarnholm/ris-wiki/wiki/buildings-marsh_reclamation), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
+**[Emporion](/Tarnholm/ris-wiki/wiki/settlements-Emporion), in [Emporitia](/Tarnholm/ris-wiki/wiki/regions-Emporitia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Marsh Drainage Channels (Crops)](/Tarnholm/ris-wiki/wiki/buildings-marsh_reclamation), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
 
-**[Rhode](/Tarnholm/ris-wiki/wiki/settlements-Rhode), in [Rhodetia](/Tarnholm/ris-wiki/wiki/regions-Rhodetia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+**[Rhode](/Tarnholm/ris-wiki/wiki/settlements-Rhode), in [Rhodetia](/Tarnholm/ris-wiki/wiki/regions-Rhodetia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
-**[Oppidum Indicetum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Indicetum), in [Indicetia](/Tarnholm/ris-wiki/wiki/regions-Indicetia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
+**[Oppidum Indicetum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Indicetum), in [Indicetia](/Tarnholm/ris-wiki/wiki/regions-Indicetia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Dependency, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
 </details>
 
@@ -73,13 +73,21 @@ Emporion's homeland is **1** region. Only there can it install the [Homeland](/T
 
 [Emporitia](/Tarnholm/ris-wiki/wiki/regions-Emporitia)
 
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/massalia.png" alt="" width="24" height="24" style="vertical-align:middle"> Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
+
 ## Starting characters
 
 | Name | Role | Age |
 |---|---|---:|
 | Pythagoras | General | 38 |
 | Agathokles | General | 20 |
-| sub faction edeta | Basigerrhos | 34 |
+| Basigerrhos | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/edeta.png" alt="" width="24" height="24" style="vertical-align:middle"> Edeta](/Tarnholm/ris-wiki/wiki/factions-edeta) | 34 |
 | Kyprios | Admiral | 20 |
 
 ## Reforms

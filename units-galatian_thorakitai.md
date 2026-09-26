@@ -30,7 +30,7 @@ The Galatian Thorakitai are heavily armoured infantry, recruited from the Galati
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 16 against 15.
+> Its **secondary** attack is the stronger one: 16 against 15.
 
 | | Primary | Secondary |
 |---|---|---|

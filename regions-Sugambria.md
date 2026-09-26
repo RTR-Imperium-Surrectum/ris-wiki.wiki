@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sugambrium](/Tarnholm/ris-wiki/wiki/settlements-Sugambrium)**, held at the campaign start by [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**. That page has the town —
+**Its settlement is [Sugambrium](/Tarnholm/ris-wiki/wiki/settlements-Sugambrium)**, held at the campaign start by [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 75%, [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 25% · **Trade goods:** Iron ×3, Lead, Pitch, Bitumen & Tars, Silver

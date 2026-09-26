@@ -15,9 +15,9 @@
 ## What it does
 
 
-- **Lets you build** — 3 building levels: [Dyes Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production), [Dye Works (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production), [Dye Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production)
-- **Bonuses where it is present** — trade income +3 (Textile Factory (Urban)); trade income +3 to +4 (Luxury Clothiers Quarter(Urban))
-- **Bonuses only where it is absent** — trade income +2 (Textile Factory (Urban)); trade income +2 to +3 (Luxury Clothiers Quarter(Urban))
+- **Lets you build:** 3 building levels: [Dyes Collectors (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production), [Dye Works (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production), [Dye Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production)
+- **Bonuses where it is present:** trade income +3 (Textile Factory (Urban)); trade income +3 to +4 (Luxury Clothiers Quarter(Urban))
+- **Bonuses only where it is absent:** trade income +2 (Textile Factory (Urban)); trade income +2 to +3 (Luxury Clothiers Quarter(Urban))
 
 ## Where it is found
 

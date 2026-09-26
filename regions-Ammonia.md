@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Ammonion](/Tarnholm/ris-wiki/wiki/settlements-Ammonion)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Ammonion](/Tarnholm/ris-wiki/wiki/settlements-Ammonion)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 75%, [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) 15%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 5%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 5% · **Trade goods:** Dates ×2, Olives ×2, Salt ×2, Spices

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sakasenopolis](/Tarnholm/ris-wiki/wiki/settlements-Sakasenopolis)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Sakasenopolis](/Tarnholm/ris-wiki/wiki/settlements-Sakasenopolis)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) 100% · **Trade goods:** Fruits ×3, Tin ×2, Iron, Livestock, Olives

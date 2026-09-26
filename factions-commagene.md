@@ -19,8 +19,8 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian)
 - **0** settlements
 - **0** characters
-- **17** faction units
-- **431** regional units
+- **[17 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -35,6 +35,12 @@ Commagene's homeland is **2** regions. Only there can it install the [Homeland](
 ![Homeland of Commagene](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-228ee8106fc3.webp)
 
 [Kato Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kato_Kommagene) · [Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kommagene)
+
+## Starting diplomacy
+
+Commagene begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Reforms
 

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Pherai](/Tarnholm/ris-wiki/wiki/settlements-Pherai)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town —
+**Its settlement is [Pherai](/Tarnholm/ris-wiki/wiki/settlements-Pherai)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) 100% · **Trade goods:** Flax ×2, Horses ×2

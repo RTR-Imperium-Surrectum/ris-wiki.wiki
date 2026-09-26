@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia)**, held at the campaign start by [Lihyan](/Tarnholm/ris-wiki/wiki/factions-lihyan) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)) — **their capital**.
+The settlement of the region of **[Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia)**, held at the campaign start by [Lihyan](/Tarnholm/ris-wiki/wiki/factions-lihyan) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,200 · **Buildings:** 9
 
@@ -58,7 +58,7 @@ The settlement of the region of **[Lechienia](/Tarnholm/ris-wiki/wiki/regions-Le
 
 </details>
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

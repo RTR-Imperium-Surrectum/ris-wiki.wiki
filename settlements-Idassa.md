@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Liburnia](/Tarnholm/ris-wiki/wiki/regions-Liburnia)**, held at the campaign start by [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**.
+The settlement of the region of **[Liburnia](/Tarnholm/ris-wiki/wiki/regions-Liburnia)**, held at the campaign start by [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,800 · **Buildings:** 11
 
@@ -48,15 +48,15 @@ The settlement of the region of **[Liburnia](/Tarnholm/ris-wiki/wiki/regions-Lib
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_warband.png" alt="" width="41" height="56"> | [**Southern Illyrian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-illyrian_warband) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,020 | 373 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/southern_illyrian_spearmen.png" alt="" width="41" height="56"> | [**Southern Illyrian Spearmen**](/Tarnholm/ris-wiki/wiki/units-southern_illyrian_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,659 | 607 |
 
-**1 more unit is raised here once something changes** — greyed out below, grouped by what each is waiting on.
+**1 more unit is raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on the [Illyrian Thureophoroi Reform](/Tarnholm/ris-wiki/wiki/reforms-liburnian_reform)** — 1 unit
+**Waiting on the [Illyrian Thureophoroi Reform](/Tarnholm/ris-wiki/wiki/reforms-liburnian_reform)** (1 unit)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/liburnian_thureophoroi.png" alt="" width="41" height="56"> | [**Liburnian Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-liburnian_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,302 | 843 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Melite](/Tarnholm/ris-wiki/wiki/settlements-Melite)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town —
+**Its settlement is [Melite](/Tarnholm/ris-wiki/wiki/settlements-Melite)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 90%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 10% · **Trade goods:** Flax ×2, Wild Animals

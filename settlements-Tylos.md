@@ -44,7 +44,7 @@ The settlement of the region of **[Tylos](/Tarnholm/ris-wiki/wiki/regions-Tylos)
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_spearmen.png" alt="" width="41" height="56"> | [**Arab Spearmen**](/Tarnholm/ris-wiki/wiki/units-arab_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,648 | 603 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_warriors.png" alt="" width="41" height="56"> | [**Arab Warriors**](/Tarnholm/ris-wiki/wiki/units-arab_warriors) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,515 | 554 |
 
-**11 more units once the building is up** — greyed out, with what each needs.
+**11 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

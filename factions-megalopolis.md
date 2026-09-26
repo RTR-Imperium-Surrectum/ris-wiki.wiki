@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arcadian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian)
-- **1** settlement
-- capital **Megalopolis**
+- **[1 settlement](#starting-settlements)**
+- capital **[Megalopolis](/Tarnholm/ris-wiki/wiki/settlements-Megalopolis)**
 - **4,400** people
-- **1** character
-- **15** faction units
-- **434** regional units
+- **[1 character](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Megalopolis begins with **1 settlement** and **4,400** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Megalopolis](/Tarnholm/ris-wiki/wiki/settlements-Megalopolis), in [Arkadia](/Tarnholm/ris-wiki/wiki/regions-Arkadia)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Leatherworker (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Megalopolis](/Tarnholm/ris-wiki/wiki/settlements-Megalopolis), in [Arkadia](/Tarnholm/ris-wiki/wiki/regions-Arkadia)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Odeon (Leisure)](/Tarnholm/ris-wiki/wiki/buildings-theatres), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Leatherworker (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry), [Horse Breeder (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 
@@ -54,6 +54,12 @@ Megalopolis's homeland is **1** region. Only there can it install the [Homeland]
 ![Homeland of Megalopolis](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-d61f54fb23f9.webp)
 
 [Arkadia](/Tarnholm/ris-wiki/wiki/regions-Arkadia)
+
+## Starting diplomacy
+
+Megalopolis begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

@@ -16,8 +16,8 @@
 ## What it does
 
 
-- **Lets you build** — 3 building levels: [Marble Pit (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Marble Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Marble Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production)
-- **Bonuses where it is present** — trade income +1 (River Ports); trade income +1 (Inland Trade centre)
+- **Lets you build:** 3 building levels: [Marble Pit (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Marble Quarry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production), [Marble Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production)
+- **Bonuses where it is present:** trade income +1 (River Ports); trade income +1 (Inland Trade centre)
 
 ## Where it is found
 

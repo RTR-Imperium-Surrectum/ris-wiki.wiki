@@ -30,189 +30,189 @@ However, access to pure AOR units varies according to administrative structure: 
 <details>
 <summary>Show 179 effects that apply only in some circumstances</summary>
 
-- -5 taxable income — only when the settlement is under siege (this lingers for a few turns after a siege is lifted)
-- -5 trade income — only when the settlement is under siege (this lingers for a few turns after a siege is lifted)
-- trade level -10 — only when the settlement is under siege (this lingers for a few turns after a siege is lifted)
-- -5 population growth — only when the settlement is under siege (this lingers for a few turns after a siege is lifted)
-- -5 taxable income — only when the settlement has been under siege for 3 turns or more (this lingers for a few turns after a siege is lifted)
-- -5 population growth — only when the settlement has been under siege for 3 turns or more (this lingers for a few turns after a siege is lifted)
-- -5 taxable income — only when the settlement has been under siege for 5 turns or more (this lingers for a few turns after a siege is lifted)
-- -5 population growth — only when the settlement has been under siege for 5 turns or more (this lingers for a few turns after a siege is lifted)
-- -5 taxable income — only when the settlement has been under siege for 7 turns or more (this lingers for a few turns after a siege is lifted)
-- -5 population growth — only when the settlement has been under siege for 7 turns or more (this lingers for a few turns after a siege is lifted)
-- -5 taxable income — only when the settlement has been under siege for 8 turns or more (this lingers for a few turns after a siege is lifted)
-- -5 population growth — only when the settlement has been under siege for 8 turns or more (this lingers for a few turns after a siege is lifted)
-- -5 taxable income — only when the settlement has been under siege for 9 turns or more (this lingers for a few turns after a siege is lifted)
-- -5 population growth — only when the settlement has been under siege for 9 turns or more (this lingers for a few turns after a siege is lifted)
-- -10 trade income — only when the settlement is blockaded
-- -10 trade income — only when the settlement is blockaded
-- -5 population growth — only when the settlement is blockaded
-- +65 taxable income — only when your empire has 2 to 4 settlements and this settlement is your capital
-- +10 taxable income — only when your empire has 2 to 4 settlements, a government building is built or being built here and this settlement is not your capital
-- -2 trade income — only when your empire has 2 to 4 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- -1 trade income — only when your empire has 2 to 4 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +40 taxable income — only when your empire has 5 to 8 settlements and this settlement is your capital
-- +5 taxable income — only when your empire has 5 to 8 settlements, a government building is built or being built here and this settlement is not your capital
-- -3 trade income — only when your empire has 5 to 8 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- -1 trade income — only when your empire has 5 to 8 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +2 public order (law) — only when your empire has 5 to 8 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -3 public order (happiness) — only when your empire has 5 to 8 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +1 public order (law) — only when your empire has 5 to 8 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- -3 public order (happiness) — only when your empire has 5 to 8 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- +50 taxable income — only when your empire has 9 to 15 settlements and this settlement is your capital
-- -3 trade income — only when your empire has 9 to 15 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- -1 trade income — only when your empire has 9 to 15 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +3 public order (law) — only when your empire has 9 to 15 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -4 public order (happiness) — only when your empire has 9 to 15 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +2 public order (law) — only when your empire has 9 to 15 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- -4 public order (happiness) — only when your empire has 9 to 15 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- +40 taxable income — only when your empire has 16 to 29 settlements and this settlement is your capital
-- -10 taxable income — only when your empire has 16 to 29 settlements, a government building is built or being built here and this settlement is not your capital
-- -3 trade income — only when your empire has 16 to 29 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- -1 trade income — only when your empire has 16 to 29 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +4 public order (law) — only when your empire has 16 to 29 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -5 public order (happiness) — only when your empire has 16 to 29 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +3 public order (law) — only when your empire has 16 to 29 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- -5 public order (happiness) — only when your empire has 16 to 29 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- +30 taxable income — only when your empire has 30 to 50 settlements and this settlement is your capital
-- -20 taxable income — only when your empire has 30 to 50 settlements and this settlement is not your capital
-- -4 trade income — only when your empire has 30 to 50 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- -1 trade income — only when your empire has 30 to 50 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +4 public order (law) — only when your empire has 30 to 50 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -5 public order (happiness) — only when your empire has 30 to 50 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +3 public order (law) — only when your empire has 30 to 50 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- -5 public order (happiness) — only when your empire has 30 to 50 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- +25 taxable income — only when your empire has 51 to 100 settlements and this settlement is your capital
-- -30 taxable income — only when your empire has 51 to 100 settlements, a government building is built or being built here and this settlement is not your capital
-- -4 trade income — only when your empire has 51 to 100 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- -1 trade income — only when your empire has 51 to 100 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +5 public order (law) — only when your empire has 51 to 100 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -7 public order (happiness) — only when your empire has 51 to 100 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +4 public order (law) — only when your empire has 51 to 100 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- -7 public order (happiness) — only when your empire has 51 to 100 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- +20 taxable income — only when your empire has 101 to 200 settlements and this settlement is your capital
-- -40 taxable income — only when your empire has 101 to 200 settlements, a government building is built or being built here and this settlement is not your capital
-- -5 trade income — only when your empire has 101 to 200 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- -1 trade income — only when your empire has 101 to 200 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +6 public order (law) — only when your empire has 101 to 200 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -7 public order (happiness) — only when your empire has 101 to 200 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +5 public order (law) — only when your empire has 101 to 200 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- -7 public order (happiness) — only when your empire has 101 to 200 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- +15 taxable income — only when your empire has 201 to 400 settlements and this settlement is your capital
-- -50 taxable income — only when your empire has 201 to 400 settlements, a government building is built or being built here and this settlement is not your capital
-- -5 trade income — only when your empire has 201 to 400 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- -1 trade income — only when your empire has 201 to 400 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +6 public order (law) — only when your empire has 201 to 400 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -8 public order (happiness) — only when your empire has 201 to 400 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +5 public order (law) — only when your empire has 201 to 400 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -8 public order (happiness) — only when your empire has 201 to 400 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +20 taxable income — only when your empire has 401 or more settlements and this settlement is your capital
-- -60 taxable income — only when your empire has 401 or more settlements, a government building is built or being built here and this settlement is not your capital
-- -6 trade income — only when your empire has 401 or more settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- -1 trade income — only when your empire has 401 or more settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +6 public order (law) — only when your empire has 401 or more settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -8 public order (happiness) — only when your empire has 401 or more settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- +5 public order (law) — only when your empire has 401 or more settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- -8 public order (happiness) — only when your empire has 401 or more settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- -150 taxable income — only when none of [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here and no government building is built or being built here
-- -15 trade income — only when none of [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here and no government building is built or being built here
-- This region is part of your people's ancestral homeland — only when the region is your faction's own [homeland](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland)
-- Empire Size I: One settlement — only when your empire has 1 settlement
-- Empire Size II: 2 to 4 regions — only when your empire has 2 to 4 settlements
-- Empire Size III: 5 to 8 regions — only when your empire has 5 to 8 settlements
-- Empire Size IV: 9 to 15 regions — only when your empire has 9 to 15 settlements
-- Empire Size V: 16 to 29 regions — only when your empire has 16 to 29 settlements
-- Empire Size VI: 30 to 50 regions — only when your empire has 30 to 50 settlements
-- Empire Size VII: 51 to 100 regions — only when your empire has 51 to 100 settlements
-- Empire Size VIII: 101 to 200 regions — only when your empire has 101 to 200 settlements
-- Empire Size IX: 201 to 400 regions — only when your empire has 201 to 400 settlements
-- Empire Size X: 401 or more regions — only when your empire has 401 or more settlements
-- +2 population growth — only when this settlement is your capital and [Olive Oil Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) is built somewhere in your empire
-- construction cost bonus other +10 — only when this settlement is your capital and [Marble Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production) is built somewhere in your empire
-- extra construction points 1 — only when this settlement is your capital and [Stone Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) is built somewhere in your empire
-- -10 taxable income — only when this settlement is your capital and [Stone Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) is built somewhere in your empire
-- +2 population health — only when this settlement is your capital and [Honey and Wax Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) is built somewhere in your empire
-- +2 trade income — only when this settlement is your capital and [Jewellery Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-jewelry) is built somewhere in your empire
-- +2 trade income — only when this settlement is your capital and [Spices Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-spices_trading) is built somewhere in your empire
-- -2 population growth — only when the region's terrain is [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
-- -2 public order (happiness) — only when the region's terrain is [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
-- -1 public order (law) — only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley), [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest) or [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain)
-- -2 public order (law) — only when the region's terrain is [Steppe](/Tarnholm/ris-wiki/wiki/tags-terrain#steppe)
-- -4 public order (law) — only when the region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains) or [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert)
-- construction time bonus military -40 — only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine)
-- construction time bonus religious -40 — only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine)
-- construction time bonus defensive -40 — only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine)
-- construction time bonus other -40 — only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine)
-- construction time bonus military -20 — only when the region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and the region's terrain is [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) — or — the region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains) or [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
-- construction time bonus religious -20 — only when the region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and the region's terrain is [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) — or — the region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains) or [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
-- construction time bonus defensive -20 — only when the region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and the region's terrain is [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) — or — the region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains) or [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
-- construction time bonus other -20 — only when the region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and the region's terrain is [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) — or — the region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains) or [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
-- Terrain: Hills (-5% law) — only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills)
-- Terrain: Mountain valley (-5% law) — only when the region's terrain is [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley)
-- Terrain: Grassland — only when the region's terrain is [Grassland](/Tarnholm/ris-wiki/wiki/tags-terrain#grassland)
-- Terrain: River valley — only when the region's terrain is [River valley](/Tarnholm/ris-wiki/wiki/tags-terrain#river-valley)
-- Terrain: Mountains (-20% law and +20% constr. time) — only when the region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
-- Terrain: Desert (-20% law and +20% constr. time) — only when the region's terrain is [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert)
-- Terrain: Plateau — only when the region's terrain is [Plateau](/Tarnholm/ris-wiki/wiki/tags-terrain#plateau)
-- Terrain: Forest (-5% law) — only when the region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest)
-- Terrain: Floodplains — only when the region's terrain is [Floodplains delta](/Tarnholm/ris-wiki/wiki/tags-terrain#floodplains-delta)
-- Terrain: Small islands/Rocky coast — only when the region's terrain is [Small islands and rocky coast](/Tarnholm/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast)
-- Terrain: Wetlands (-2 health and +20% constr. time) — only when the region's terrain is [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
-- Terrain: Steppe (-10% law) — only when the region's terrain is [Steppe](/Tarnholm/ris-wiki/wiki/tags-terrain#steppe)
-- Terrain: Karst terrain (-5% law) — only when the region's terrain is [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain)
-- Climate: Mediterranean — only when the region's climate is [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean)
-- Climate: Continental — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental)
-- Climate: Oceanic — only when the region's climate is [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic)
-- Climate: Arid — only when the region's climate is [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid)
-- Climate: Cold semi-arid — only when the region's climate is [Cold semi arid](/Tarnholm/ris-wiki/wiki/tags-climate#cold-semi-arid)
-- Climate: Hot semi-arid — only when the region's climate is [Hot semi arid](/Tarnholm/ris-wiki/wiki/tags-climate#hot-semi-arid)
-- Climate: Dry sub-tropical — only when the region's climate is [Dry sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#dry-sub-tropical)
-- Climate: Humid sub-tropical — only when the region's climate is [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical)
-- Climate: Temperate — only when the region's climate is [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate)
-- Climate: Monsoon — only when the region's climate is [Monsoon](/Tarnholm/ris-wiki/wiki/tags-climate#monsoon)
-- Climate: Alpine (buildings disabled in winter, +20% constr. time) — only when the region's climate is [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine)
-- Climate: Sub-artic (buildings disabled in winter, +20% constr. time) — only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic)
-- Natural harbour level: Shipwright (tier 2) — only when the region has [natural harbour up to Shipwright](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright)
-- Natural harbour level: Trade Port (tier 1) — only when the region has [natural harbour up to Trade Port](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port)
-- Natural harbour level: Dockyard (tier 3) — only when the region has [natural harbour up to Dockyard](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-dockyard)
-- Natural harbour level: No sea port — only when the region has [no natural harbour](/Tarnholm/ris-wiki/wiki/tags-ports#no-natural-harbour)
-- Navigable river: This region can build riverports — only when the region has a [Navigable river](/Tarnholm/ris-wiki/wiki/tags-hazards-and-river-trade#navigable-river)
-- Watersource: River(s) — only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river)
-- Watersource: Spring(s) — only when the region's water source is [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs)
-- Watersource: Lake(s) — only when the region's water source is [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake)
-- Watersource: Aquifer(s) — only when the region's water source is [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer)
-- Watersource: Oasis — only when the region's water source is [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
-- -1 population growth — only when the region's fertility is [Farm level 1](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-1)
-- -2 population growth — only when the region's fertility is [Farm level 2](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-2)
-- -3 population growth — only when the region's fertility is [Farm level 3](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-3)
-- -4 population growth — only when the region's fertility is [Farm level 4](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-4)
-- -5 population growth — only when the region's fertility is [Farm level 5](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-5)
-- -6 population growth — only when the region's fertility is [Farm level 6](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-6)
-- -7 population growth — only when the region's fertility is [Farm level 7](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-7)
-- -8 population growth — only when the region's fertility is [Farm level 8](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-8)
-- -9 population growth — only when the region's fertility is [Farm level 9](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-9)
-- -10 population growth — only when the region's fertility is [Farm level 10](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-10)
-- -11 population growth — only when the region's fertility is [Farm level 11](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-11)
-- -12 population growth — only when the region's fertility is [Farm level 12](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-12)
-- -13 population growth — only when the region's fertility is [Farm level 13](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-13)
-- -14 population growth — only when the region's fertility is [Farm level 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-14)
-- +2 population growth — only when no level of [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) is built here
-- +1 population growth — only when [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -1 population growth — only when [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -2 population growth — only when [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -4 population growth — only when [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -5 population growth — only when [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
-- +75 taxable income — only when your empire has 1 settlement
-- +1 population growth — only when your empire has 2 to 4 settlements or your empire has 5 to 8 settlements
-- +1 population growth — only when your empire has 2 to 4 settlements or your empire has 5 to 8 settlements
-- +2 population growth — only when your empire has 16 to 29 settlements or your empire has 30 to 50 settlements
-- +2 population growth — only when your empire has 16 to 29 settlements or your empire has 30 to 50 settlements
-- +3 population growth — only when your empire has 101 to 200 settlements, or your empire has 201 to 400 settlements, or your empire has 401 or more settlements
-- +3 population growth — only when your empire has 101 to 200 settlements, or your empire has 201 to 400 settlements, or your empire has 401 or more settlements
+- -5 taxable income, only when the settlement is under siege (this lingers for a few turns after a siege is lifted)
+- -5 trade income, only when the settlement is under siege (this lingers for a few turns after a siege is lifted)
+- trade level -10, only when the settlement is under siege (this lingers for a few turns after a siege is lifted)
+- -5 population growth, only when the settlement is under siege (this lingers for a few turns after a siege is lifted)
+- -5 taxable income, only when the settlement has been under siege for 3 turns or more (this lingers for a few turns after a siege is lifted)
+- -5 population growth, only when the settlement has been under siege for 3 turns or more (this lingers for a few turns after a siege is lifted)
+- -5 taxable income, only when the settlement has been under siege for 5 turns or more (this lingers for a few turns after a siege is lifted)
+- -5 population growth, only when the settlement has been under siege for 5 turns or more (this lingers for a few turns after a siege is lifted)
+- -5 taxable income, only when the settlement has been under siege for 7 turns or more (this lingers for a few turns after a siege is lifted)
+- -5 population growth, only when the settlement has been under siege for 7 turns or more (this lingers for a few turns after a siege is lifted)
+- -5 taxable income, only when the settlement has been under siege for 8 turns or more (this lingers for a few turns after a siege is lifted)
+- -5 population growth, only when the settlement has been under siege for 8 turns or more (this lingers for a few turns after a siege is lifted)
+- -5 taxable income, only when the settlement has been under siege for 9 turns or more (this lingers for a few turns after a siege is lifted)
+- -5 population growth, only when the settlement has been under siege for 9 turns or more (this lingers for a few turns after a siege is lifted)
+- -10 trade income, only when the settlement is blockaded
+- -10 trade income, only when the settlement is blockaded
+- -5 population growth, only when the settlement is blockaded
+- +65 taxable income, only when your empire has 2 to 4 settlements and this settlement is your capital
+- +10 taxable income, only when your empire has 2 to 4 settlements, a government building is built or being built here and this settlement is not your capital
+- -2 trade income, only when your empire has 2 to 4 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- -1 trade income, only when your empire has 2 to 4 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +40 taxable income, only when your empire has 5 to 8 settlements and this settlement is your capital
+- +5 taxable income, only when your empire has 5 to 8 settlements, a government building is built or being built here and this settlement is not your capital
+- -3 trade income, only when your empire has 5 to 8 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- -1 trade income, only when your empire has 5 to 8 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +2 public order (law), only when your empire has 5 to 8 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -3 public order (happiness), only when your empire has 5 to 8 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +1 public order (law), only when your empire has 5 to 8 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- -3 public order (happiness), only when your empire has 5 to 8 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- +50 taxable income, only when your empire has 9 to 15 settlements and this settlement is your capital
+- -3 trade income, only when your empire has 9 to 15 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- -1 trade income, only when your empire has 9 to 15 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +3 public order (law), only when your empire has 9 to 15 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -4 public order (happiness), only when your empire has 9 to 15 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +2 public order (law), only when your empire has 9 to 15 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- -4 public order (happiness), only when your empire has 9 to 15 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- +40 taxable income, only when your empire has 16 to 29 settlements and this settlement is your capital
+- -10 taxable income, only when your empire has 16 to 29 settlements, a government building is built or being built here and this settlement is not your capital
+- -3 trade income, only when your empire has 16 to 29 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- -1 trade income, only when your empire has 16 to 29 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +4 public order (law), only when your empire has 16 to 29 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -5 public order (happiness), only when your empire has 16 to 29 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +3 public order (law), only when your empire has 16 to 29 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- -5 public order (happiness), only when your empire has 16 to 29 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- +30 taxable income, only when your empire has 30 to 50 settlements and this settlement is your capital
+- -20 taxable income, only when your empire has 30 to 50 settlements and this settlement is not your capital
+- -4 trade income, only when your empire has 30 to 50 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- -1 trade income, only when your empire has 30 to 50 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +4 public order (law), only when your empire has 30 to 50 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -5 public order (happiness), only when your empire has 30 to 50 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +3 public order (law), only when your empire has 30 to 50 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- -5 public order (happiness), only when your empire has 30 to 50 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- +25 taxable income, only when your empire has 51 to 100 settlements and this settlement is your capital
+- -30 taxable income, only when your empire has 51 to 100 settlements, a government building is built or being built here and this settlement is not your capital
+- -4 trade income, only when your empire has 51 to 100 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- -1 trade income, only when your empire has 51 to 100 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +5 public order (law), only when your empire has 51 to 100 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -7 public order (happiness), only when your empire has 51 to 100 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +4 public order (law), only when your empire has 51 to 100 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- -7 public order (happiness), only when your empire has 51 to 100 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- +20 taxable income, only when your empire has 101 to 200 settlements and this settlement is your capital
+- -40 taxable income, only when your empire has 101 to 200 settlements, a government building is built or being built here and this settlement is not your capital
+- -5 trade income, only when your empire has 101 to 200 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- -1 trade income, only when your empire has 101 to 200 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +6 public order (law), only when your empire has 101 to 200 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -7 public order (happiness), only when your empire has 101 to 200 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +5 public order (law), only when your empire has 101 to 200 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- -7 public order (happiness), only when your empire has 101 to 200 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- +15 taxable income, only when your empire has 201 to 400 settlements and this settlement is your capital
+- -50 taxable income, only when your empire has 201 to 400 settlements, a government building is built or being built here and this settlement is not your capital
+- -5 trade income, only when your empire has 201 to 400 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- -1 trade income, only when your empire has 201 to 400 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +6 public order (law), only when your empire has 201 to 400 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -8 public order (happiness), only when your empire has 201 to 400 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +5 public order (law), only when your empire has 201 to 400 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -8 public order (happiness), only when your empire has 201 to 400 settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +20 taxable income, only when your empire has 401 or more settlements and this settlement is your capital
+- -60 taxable income, only when your empire has 401 or more settlements, a government building is built or being built here and this settlement is not your capital
+- -6 trade income, only when your empire has 401 or more settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- -1 trade income, only when your empire has 401 or more settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +6 public order (law), only when your empire has 401 or more settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -8 public order (happiness), only when your empire has 401 or more settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- +5 public order (law), only when your empire has 401 or more settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- -8 public order (happiness), only when your empire has 401 or more settlements and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- -150 taxable income, only when none of [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here and no government building is built or being built here
+- -15 trade income, only when none of [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here and no government building is built or being built here
+- This region is part of your people's ancestral homeland, only when the region is your faction's own [homeland](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland)
+- Empire Size I: One settlement, only when your empire has 1 settlement
+- Empire Size II: 2 to 4 regions, only when your empire has 2 to 4 settlements
+- Empire Size III: 5 to 8 regions, only when your empire has 5 to 8 settlements
+- Empire Size IV: 9 to 15 regions, only when your empire has 9 to 15 settlements
+- Empire Size V: 16 to 29 regions, only when your empire has 16 to 29 settlements
+- Empire Size VI: 30 to 50 regions, only when your empire has 30 to 50 settlements
+- Empire Size VII: 51 to 100 regions, only when your empire has 51 to 100 settlements
+- Empire Size VIII: 101 to 200 regions, only when your empire has 101 to 200 settlements
+- Empire Size IX: 201 to 400 regions, only when your empire has 201 to 400 settlements
+- Empire Size X: 401 or more regions, only when your empire has 401 or more settlements
+- +2 population growth, only when this settlement is your capital and [Olive Oil Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) is built somewhere in your empire
+- construction cost bonus other +10, only when this settlement is your capital and [Marble Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production) is built somewhere in your empire
+- extra construction points 1, only when this settlement is your capital and [Stone Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) is built somewhere in your empire
+- -10 taxable income, only when this settlement is your capital and [Stone Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) is built somewhere in your empire
+- +2 population health, only when this settlement is your capital and [Honey and Wax Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) is built somewhere in your empire
+- +2 trade income, only when this settlement is your capital and [Jewellery Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-jewelry) is built somewhere in your empire
+- +2 trade income, only when this settlement is your capital and [Spices Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-spices_trading) is built somewhere in your empire
+- -2 population growth, only when the region's terrain is [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
+- -2 public order (happiness), only when the region's terrain is [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
+- -1 public order (law), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley), [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest) or [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain)
+- -2 public order (law), only when the region's terrain is [Steppe](/Tarnholm/ris-wiki/wiki/tags-terrain#steppe)
+- -4 public order (law), only when the region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains) or [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert)
+- construction time bonus military -40, only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine)
+- construction time bonus religious -40, only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine)
+- construction time bonus defensive -40, only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine)
+- construction time bonus other -40, only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine)
+- construction time bonus military -20, only when the region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and the region's terrain is [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert); or the region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains) or [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
+- construction time bonus religious -20, only when the region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and the region's terrain is [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert); or the region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains) or [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
+- construction time bonus defensive -20, only when the region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and the region's terrain is [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert); or the region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains) or [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
+- construction time bonus other -20, only when the region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and the region's terrain is [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert); or the region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains) or [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
+- Terrain: Hills (-5% law), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills)
+- Terrain: Mountain valley (-5% law), only when the region's terrain is [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley)
+- Terrain: Grassland, only when the region's terrain is [Grassland](/Tarnholm/ris-wiki/wiki/tags-terrain#grassland)
+- Terrain: River valley, only when the region's terrain is [River valley](/Tarnholm/ris-wiki/wiki/tags-terrain#river-valley)
+- Terrain: Mountains (-20% law and +20% constr. time), only when the region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- Terrain: Desert (-20% law and +20% constr. time), only when the region's terrain is [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert)
+- Terrain: Plateau, only when the region's terrain is [Plateau](/Tarnholm/ris-wiki/wiki/tags-terrain#plateau)
+- Terrain: Forest (-5% law), only when the region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest)
+- Terrain: Floodplains, only when the region's terrain is [Floodplains delta](/Tarnholm/ris-wiki/wiki/tags-terrain#floodplains-delta)
+- Terrain: Small islands/Rocky coast, only when the region's terrain is [Small islands and rocky coast](/Tarnholm/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast)
+- Terrain: Wetlands (-2 health and +20% constr. time), only when the region's terrain is [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
+- Terrain: Steppe (-10% law), only when the region's terrain is [Steppe](/Tarnholm/ris-wiki/wiki/tags-terrain#steppe)
+- Terrain: Karst terrain (-5% law), only when the region's terrain is [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain)
+- Climate: Mediterranean, only when the region's climate is [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean)
+- Climate: Continental, only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental)
+- Climate: Oceanic, only when the region's climate is [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic)
+- Climate: Arid, only when the region's climate is [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid)
+- Climate: Cold semi-arid, only when the region's climate is [Cold semi arid](/Tarnholm/ris-wiki/wiki/tags-climate#cold-semi-arid)
+- Climate: Hot semi-arid, only when the region's climate is [Hot semi arid](/Tarnholm/ris-wiki/wiki/tags-climate#hot-semi-arid)
+- Climate: Dry sub-tropical, only when the region's climate is [Dry sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#dry-sub-tropical)
+- Climate: Humid sub-tropical, only when the region's climate is [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical)
+- Climate: Temperate, only when the region's climate is [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate)
+- Climate: Monsoon, only when the region's climate is [Monsoon](/Tarnholm/ris-wiki/wiki/tags-climate#monsoon)
+- Climate: Alpine (buildings disabled in winter, +20% constr. time), only when the region's climate is [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine)
+- Climate: Sub-artic (buildings disabled in winter, +20% constr. time), only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic)
+- Natural harbour level: Shipwright (tier 2), only when the region has [natural harbour up to Shipwright](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright)
+- Natural harbour level: Trade Port (tier 1), only when the region has [natural harbour up to Trade Port](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port)
+- Natural harbour level: Dockyard (tier 3), only when the region has [natural harbour up to Dockyard](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-dockyard)
+- Natural harbour level: No sea port, only when the region has [no natural harbour](/Tarnholm/ris-wiki/wiki/tags-ports#no-natural-harbour)
+- Navigable river: This region can build riverports, only when the region has a [Navigable river](/Tarnholm/ris-wiki/wiki/tags-hazards-and-river-trade#navigable-river)
+- Watersource: River(s), only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river)
+- Watersource: Spring(s), only when the region's water source is [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs)
+- Watersource: Lake(s), only when the region's water source is [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake)
+- Watersource: Aquifer(s), only when the region's water source is [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer)
+- Watersource: Oasis, only when the region's water source is [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
+- -1 population growth, only when the region's fertility is [Farm level 1](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-1)
+- -2 population growth, only when the region's fertility is [Farm level 2](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-2)
+- -3 population growth, only when the region's fertility is [Farm level 3](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-3)
+- -4 population growth, only when the region's fertility is [Farm level 4](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-4)
+- -5 population growth, only when the region's fertility is [Farm level 5](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-5)
+- -6 population growth, only when the region's fertility is [Farm level 6](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-6)
+- -7 population growth, only when the region's fertility is [Farm level 7](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-7)
+- -8 population growth, only when the region's fertility is [Farm level 8](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-8)
+- -9 population growth, only when the region's fertility is [Farm level 9](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-9)
+- -10 population growth, only when the region's fertility is [Farm level 10](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-10)
+- -11 population growth, only when the region's fertility is [Farm level 11](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-11)
+- -12 population growth, only when the region's fertility is [Farm level 12](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-12)
+- -13 population growth, only when the region's fertility is [Farm level 13](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-13)
+- -14 population growth, only when the region's fertility is [Farm level 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-14)
+- +2 population growth, only when no level of [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) is built here
+- +1 population growth, only when [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -1 population growth, only when [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -2 population growth, only when [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -4 population growth, only when [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -5 population growth, only when [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- +75 taxable income, only when your empire has 1 settlement
+- +1 population growth, only when your empire has 2 to 4 settlements or your empire has 5 to 8 settlements
+- +1 population growth, only when your empire has 2 to 4 settlements or your empire has 5 to 8 settlements
+- +2 population growth, only when your empire has 16 to 29 settlements or your empire has 30 to 50 settlements
+- +2 population growth, only when your empire has 16 to 29 settlements or your empire has 30 to 50 settlements
+- +3 population growth, only when your empire has 101 to 200 settlements, or your empire has 201 to 400 settlements, or your empire has 401 or more settlements
+- +3 population growth, only when your empire has 101 to 200 settlements, or your empire has 201 to 400 settlements, or your empire has 401 or more settlements
 
 </details>
 
-**Religious belief** — spreads 51 beliefs, by how much depending on what the region already believes.
+**Religious belief:** spreads 51 beliefs, by how much depending on what the region already believes.
 
 <details>
 <summary>Show the 51 beliefs</summary>
@@ -271,7 +271,7 @@ However, access to pure AOR units varies according to administrative structure: 
 
 </details>
 
-**Recruitment** — unlocks 449 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 449 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 <details>
 <summary>Show the 449 units</summary>

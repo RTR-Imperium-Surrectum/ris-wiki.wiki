@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Lakonia](/Tarnholm/ris-wiki/wiki/regions-Lakonia)**, held at the campaign start by [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
+The settlement of the region of **[Lakonia](/Tarnholm/ris-wiki/wiki/regions-Lakonia)**, held at the campaign start by [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,200 · **Buildings:** 11
 
@@ -46,7 +46,7 @@ The settlement of the region of **[Lakonia](/Tarnholm/ris-wiki/wiki/regions-Lako
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_krypteia.png" alt="" width="41" height="56"> | [**Spartan Krypteia**](/Tarnholm/ris-wiki/wiki/units-spartan_krypteia) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,786 | 654 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/spartan_skiritai.png" alt="" width="41" height="56"> | [**Spartan Skiritai**](/Tarnholm/ris-wiki/wiki/units-spartan_skiritai) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,737 | 636 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

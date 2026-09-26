@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-5 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+5 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Farms → Farms+1 → Farms+2 → Farms+3 → Farms+4**
 
@@ -31,9 +31,9 @@ Costs in denarii, build time in turns.
 | Minimum settlement | town |
 | Upgrades to | Farms+1 |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
-- Depends on the region's terrain, climate, water source and resources; and on your faction — see the full conditions below
+- Depends on the region's terrain, climate, water source and resources; and on your faction (see the full conditions below)
 
 <details>
 <summary>Show the full conditions</summary>
@@ -69,9 +69,9 @@ Costs in denarii, build time in turns.
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +1 farming level — only when the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- +2 farming level — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- +1 trade income — only when the region has [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Dates](/Tarnholm/ris-wiki/wiki/goods-dates) or [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits)
+- +1 farming level, only when the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
+- +2 farming level, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
+- +1 trade income, only when the region has [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Dates](/Tarnholm/ris-wiki/wiki/goods-dates) or [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits)
 
 </details>
 
@@ -86,7 +86,7 @@ Costs in denarii, build time in turns.
 | Minimum settlement | large town |
 | Upgrades to | Farms+2 |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - The region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest) or [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands), or the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic), [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate) or [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), or the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
@@ -102,9 +102,9 @@ Costs in denarii, build time in turns.
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +2 farming level — only when the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- +3 farming level — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- +1 trade income — only when the region has [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Dates](/Tarnholm/ris-wiki/wiki/goods-dates) or [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits)
+- +2 farming level, only when the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
+- +3 farming level, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
+- +1 trade income, only when the region has [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Dates](/Tarnholm/ris-wiki/wiki/goods-dates) or [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits)
 
 </details>
 
@@ -119,7 +119,7 @@ Costs in denarii, build time in turns.
 | Minimum settlement | city |
 | Upgrades to | Farms+3 |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - The region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest) or [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands), or the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic), [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate) or [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), or the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
@@ -135,9 +135,9 @@ Costs in denarii, build time in turns.
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +3 farming level — only when the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- +4 farming level — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- +1 trade income — only when the region has [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Dates](/Tarnholm/ris-wiki/wiki/goods-dates) or [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits)
+- +3 farming level, only when the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
+- +4 farming level, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
+- +1 trade income, only when the region has [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Dates](/Tarnholm/ris-wiki/wiki/goods-dates) or [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits)
 
 </details>
 
@@ -152,7 +152,7 @@ Costs in denarii, build time in turns.
 | Minimum settlement | large city |
 | Upgrades to | Farms+4 |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - The region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest) or [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands), or the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic), [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate) or [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), or the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
@@ -168,9 +168,9 @@ Costs in denarii, build time in turns.
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +4 farming level — only when the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- +5 farming level — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- +1 trade income — only when the region has [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Dates](/Tarnholm/ris-wiki/wiki/goods-dates) or [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits)
+- +4 farming level, only when the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
+- +5 farming level, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
+- +1 trade income, only when the region has [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Dates](/Tarnholm/ris-wiki/wiki/goods-dates) or [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits)
 
 </details>
 
@@ -184,7 +184,7 @@ Costs in denarii, build time in turns.
 | Build time | 10 turns |
 | Minimum settlement | huge city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - The region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest) or [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands), or the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic), [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate) or [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), or the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
@@ -200,9 +200,9 @@ Costs in denarii, build time in turns.
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +5 farming level — only when the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- +6 farming level — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- +1 trade income — only when the region has [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Dates](/Tarnholm/ris-wiki/wiki/goods-dates) or [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits)
+- +5 farming level, only when the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
+- +6 farming level, only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
+- +1 trade income, only when the region has [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Dates](/Tarnholm/ris-wiki/wiki/goods-dates) or [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits)
 
 </details>
 

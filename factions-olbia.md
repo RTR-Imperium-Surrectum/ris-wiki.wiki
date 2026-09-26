@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
-- **1** settlement
-- capital **Olbia**
+- **[1 settlement](#starting-settlements)**
+- capital **[Olbia](/Tarnholm/ris-wiki/wiki/settlements-Olbia)**
 - **4,400** people
-- **3** characters
-- **15** faction units
-- **432** regional units
+- **[3 characters](#starting-characters)**
+- **[15 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Olbia begins with **1 settlement** and **4,400** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Olbia](/Tarnholm/ris-wiki/wiki/settlements-Olbia), in [Olbiana](/Tarnholm/ris-wiki/wiki/regions-Olbiana)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Reclamation Embankments (Crops)](/Tarnholm/ris-wiki/wiki/buildings-marsh_reclamation), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish)
+**[Olbia](/Tarnholm/ris-wiki/wiki/settlements-Olbia), in [Olbiana](/Tarnholm/ris-wiki/wiki/regions-Olbiana)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Reclamation Embankments (Crops)](/Tarnholm/ris-wiki/wiki/buildings-marsh_reclamation), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Saltworks (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Fish Salter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-salted_fish)
 
 </details>
 
@@ -54,6 +54,14 @@ Olbia's homeland is **1** region. Only there can it install the [Homeland](/Tarn
 ![Homeland of Olbia](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-43dfd6d80773.webp)
 
 [Olbiana](/Tarnholm/ris-wiki/wiki/regions-Olbiana)
+
+## Starting diplomacy
+
+**Allied with** (5): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chersonesus.png" alt="" width="24" height="24" style="vertical-align:middle"> Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/histria.png" alt="" width="24" height="24" style="vertical-align:middle"> Histria](/Tarnholm/ris-wiki/wiki/factions-histria) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/miletus.png" alt="" width="24" height="24" style="vertical-align:middle"> Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/pentapolis.png" alt="" width="24" height="24" style="vertical-align:middle"> Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sinope.png" alt="" width="24" height="24" style="vertical-align:middle"> Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

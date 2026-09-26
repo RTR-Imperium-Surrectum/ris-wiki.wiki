@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Oppidum Eburonum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eburonum)**, held at the campaign start by [Eburones](/Tarnholm/ris-wiki/wiki/factions-eburones) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
+**Its settlement is [Oppidum Eburonum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eburonum)**, held at the campaign start by [Eburones](/Tarnholm/ris-wiki/wiki/factions-eburones) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 75%, [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 25% · **Trade goods:** Glass ×2, Timber ×2, Grain

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Kimiata](/Tarnholm/ris-wiki/wiki/settlements-Kimiata)**, held at the campaign start by [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)). That page has the town —
+**Its settlement is [Kimiata](/Tarnholm/ris-wiki/wiki/settlements-Kimiata)**, held at the campaign start by [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) 100% · **Trade goods:** Salt ×2, Timber ×2, Copper

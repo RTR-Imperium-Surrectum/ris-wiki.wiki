@@ -40,7 +40,7 @@ The settlement of the region of **[Arinna](/Tarnholm/ris-wiki/wiki/regions-Arinn
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lycian_drepanophoroi.png" alt="" width="41" height="56"> | [**Lycian Drepanophoroi**](/Tarnholm/ris-wiki/wiki/units-lycian_drepanophoroi) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,562 | 572 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lycian_infantry.png" alt="" width="41" height="56"> | [**Lycian Hoplites**](/Tarnholm/ris-wiki/wiki/units-lycian_infantry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,672 | 612 |
 
-**14 more units once the building is up** — greyed out, with what each needs.
+**14 more units once the building is up**, greyed out, with what each needs.
 
 <details>
 <summary>14 units this settlement raises once you build for them</summary>

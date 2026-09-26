@@ -36,7 +36,7 @@ Perhaps the single most impressive battle that these swordsmen would have taken 
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 18 against 15.
+> Its **secondary** attack is the stronger one: 18 against 15.
 
 | | Primary | Secondary |
 |---|---|---|

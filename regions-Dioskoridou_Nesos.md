@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Dioskoridous Kome](/Tarnholm/ris-wiki/wiki/settlements-Dioskoridous_Kome)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Dioskoridous Kome](/Tarnholm/ris-wiki/wiki/settlements-Dioskoridous_Kome)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 60%, [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) 20%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 20% · **Trade goods:** Perfumes & Medicinal Herbs ×2, Wild Animals ×2, Dyes

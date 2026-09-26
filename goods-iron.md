@@ -10,7 +10,7 @@
 
 | | |
 |---|---|
-| Kind | **Mined** — a mine can be built at the settlement that holds it. |
+| Kind | **Mined:** a mine can be built at the settlement that holds it. |
 | Tier | **3** |
 | Trade value | **1** |
 | Groups | [base minerals](/Tarnholm/ris-wiki/wiki/trade-goods#groups), [all minerals](/Tarnholm/ris-wiki/wiki/trade-goods#groups) |
@@ -19,9 +19,9 @@
 ## What it does
 
 
-- **Lets you build** — 9 building levels: [Blacksmith (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Toolmakers' Workshop (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Metalwork Artisans (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Metalworking District (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Deep Mining Complex (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry)
-- **Bonuses where it is present** — simple weapon upgrade +1 (Blacksmith (Industry)); bladed weapon upgrade +1 (Blacksmith (Industry)); missile weapon upgrade +1 (Blacksmith (Industry)); simple weapon upgrade +1 (Armourer (Industry)); bladed weapon upgrade +1 (Armourer (Industry)); missile weapon upgrade +1 (Armourer (Industry)); armour upgrade +1 (Armourer (Industry)); simple weapon upgrade +1 to +2 (Foundry (Industry)); bladed weapon upgrade +1 to +2 (Foundry (Industry)); missile weapon upgrade +1 (Foundry (Industry)); armour upgrade +1 (Foundry (Industry)); taxable income +10 (Toolmakers' Workshop (Industry)); taxable income +16 (Metalwork Artisans (Industry)); taxable income +24 (Metalworking District (Industry))
-- **Bonuses only where it is absent** — simple weapon upgrade +1 (Foundry (Industry)); bladed weapon upgrade +1 (Foundry (Industry)); taxable income +8 (Toolmakers' Workshop (Industry)); taxable income +12 (Metalwork Artisans (Industry)); taxable income +18 (Metalworking District (Industry))
+- **Lets you build:** 9 building levels: [Blacksmith (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Toolmakers' Workshop (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Metalwork Artisans (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Metalworking District (Industry)](/Tarnholm/ris-wiki/wiki/buildings-artisans), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Deep Mining Complex (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry)
+- **Bonuses where it is present:** simple weapon upgrade +1 (Blacksmith (Industry)); bladed weapon upgrade +1 (Blacksmith (Industry)); missile weapon upgrade +1 (Blacksmith (Industry)); simple weapon upgrade +1 (Armourer (Industry)); bladed weapon upgrade +1 (Armourer (Industry)); missile weapon upgrade +1 (Armourer (Industry)); armour upgrade +1 (Armourer (Industry)); simple weapon upgrade +1 to +2 (Foundry (Industry)); bladed weapon upgrade +1 to +2 (Foundry (Industry)); missile weapon upgrade +1 (Foundry (Industry)); armour upgrade +1 (Foundry (Industry)); taxable income +10 (Toolmakers' Workshop (Industry)); taxable income +16 (Metalwork Artisans (Industry)); taxable income +24 (Metalworking District (Industry))
+- **Bonuses only where it is absent:** simple weapon upgrade +1 (Foundry (Industry)); bladed weapon upgrade +1 (Foundry (Industry)); taxable income +8 (Toolmakers' Workshop (Industry)); taxable income +12 (Metalwork Artisans (Industry)); taxable income +18 (Metalworking District (Industry))
 
 ## Where it is found
 

@@ -30,7 +30,7 @@ Westward of the river Triton and adjoining upon the Auseans, are other Libyans w
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 27 against 8.
+> Its **secondary** attack is the stronger one: 27 against 8.
 
 | | Primary | Secondary |
 |---|---|---|

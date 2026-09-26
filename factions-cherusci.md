@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
-- **1** settlement
-- capital **Ascalingium**
+- **[1 settlement](#starting-settlements)**
+- capital **[Ascalingium](/Tarnholm/ris-wiki/wiki/settlements-Ascalingium)**
 - **2,900** people
-- **2** characters
-- **17** faction units
-- **441** regional units
+- **[2 characters](#starting-characters)**
+- **[17 faction units](#faction-units)**
+- **[441 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Cherusci begins with **1 settlement** and **2,900** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Ascalingium](/Tarnholm/ris-wiki/wiki/settlements-Ascalingium), in [Cheruscia](/Tarnholm/ris-wiki/wiki/regions-Cheruscia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Ascalingium](/Tarnholm/ris-wiki/wiki/settlements-Ascalingium), in [Cheruscia](/Tarnholm/ris-wiki/wiki/regions-Cheruscia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 </details>
 
@@ -54,6 +54,12 @@ Cherusci's homeland is **1** region. Only there can it install the [Homeland](/T
 ![Homeland of Cherusci](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-9e6f4466a97c.webp)
 
 [Cheruscia](/Tarnholm/ris-wiki/wiki/regions-Cheruscia)
+
+## Starting diplomacy
+
+Cherusci begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

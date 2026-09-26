@@ -27,7 +27,7 @@ The advantages are the unlocking the full economic potential of the region and r
 | Build time | 1 turn |
 | Minimum settlement | town |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Only one government building per settlement: no other may already be built or being built here
 - [Not Homeland region](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
@@ -39,15 +39,15 @@ The advantages are the unlocking the full economic potential of the region and r
 <details>
 <summary>Show 5 effects that apply only in some circumstances</summary>
 
-- -2 public order (happiness) — only when [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -3 public order (happiness) — only when [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -4 public order (happiness) — only when [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -5 public order (happiness) — only when [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
-- -6 public order (happiness) — only when [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+- -2 public order (happiness), only when [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -3 public order (happiness), only when [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -4 public order (happiness), only when [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -5 public order (happiness), only when [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -6 public order (happiness), only when [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
 
 </details>
 
-**Religious belief** — spreads 51 beliefs, by how much depending on what the region already believes.
+**Religious belief:** spreads 51 beliefs, by how much depending on what the region already believes.
 
 <details>
 <summary>Show the 51 beliefs</summary>
@@ -106,7 +106,7 @@ The advantages are the unlocking the full economic potential of the region and r
 
 </details>
 
-**Recruitment** — unlocks 689 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 689 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 <details>
 <summary>Show the 689 units</summary>
@@ -803,6 +803,6 @@ The advantages are the unlocking the full economic potential of the region and r
 
 </details>
 
-> **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately: this is not reversible by demolition in every case.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

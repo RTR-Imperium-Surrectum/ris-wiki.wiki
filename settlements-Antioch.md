@@ -58,15 +58,15 @@ The settlement of the region of **[Syria](/Tarnholm/ris-wiki/wiki/regions-Syria)
 
 </details>
 
-**1 more unit is raised here once something changes** — greyed out below, grouped by what each is waiting on.
+**1 more unit is raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on the [The Daphne Reforms](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_3)** — 1 unit
+**Waiting on the [The Daphne Reforms](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_3)** (1 unit)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/argyraspides_reformed.png" alt="" width="41" height="56"> | [**Seleucid Argyraspides (Reform Swordsmen)**](/Tarnholm/ris-wiki/wiki/units-argyraspides_reformed) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,668 | 976 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

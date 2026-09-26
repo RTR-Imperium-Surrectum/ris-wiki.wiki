@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian)
-- **1** settlement
-- capital **Kapidaua**
+- **[1 settlement](#starting-settlements)**
+- capital **[Kapidaua](/Tarnholm/ris-wiki/wiki/settlements-Kapidaua)**
 - **2,700** people
-- **2** characters
-- **14** faction units
-- **433** regional units
+- **[2 characters](#starting-characters)**
+- **[14 faction units](#faction-units)**
+- **[433 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Crobyzi begins with **1 settlement** and **2,700** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Kapidaua](/Tarnholm/ris-wiki/wiki/settlements-Kapidaua), in [Krobyzia](/Tarnholm/ris-wiki/wiki/regions-Krobyzia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hemp Farm (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation)
+**[Kapidaua](/Tarnholm/ris-wiki/wiki/settlements-Kapidaua), in [Krobyzia](/Tarnholm/ris-wiki/wiki/regions-Krobyzia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Hemp Farm (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation)
 
 </details>
 
@@ -54,6 +54,14 @@ Crobyzi's homeland is **1** region. Only there can it install the [Homeland](/Ta
 ![Homeland of Crobyzi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-e325f97c0574.webp)
 
 [Krobyzia](/Tarnholm/ris-wiki/wiki/regions-Krobyzia)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/getae.png" alt="" width="24" height="24" style="vertical-align:middle"> Getae](/Tarnholm/ris-wiki/wiki/factions-getae)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

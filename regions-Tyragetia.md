@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Tyragetaike Kome](/Tarnholm/ris-wiki/wiki/settlements-Tyragetaike_Kome)**, held at the campaign start by [Tyragetae](/Tarnholm/ris-wiki/wiki/factions-tyragetae) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)) — **their capital**. That page has the town —
+**Its settlement is [Tyragetaike Kome](/Tarnholm/ris-wiki/wiki/settlements-Tyragetaike_Kome)**, held at the campaign start by [Tyragetae](/Tarnholm/ris-wiki/wiki/factions-tyragetae) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 60%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 40% · **Trade goods:** Horses ×2, Amber, Livestock

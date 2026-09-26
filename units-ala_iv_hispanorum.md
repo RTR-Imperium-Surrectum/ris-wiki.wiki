@@ -30,7 +30,7 @@ Ala IV Hispanorum Campagonvm Equestrvs was an auxiliary unit of cavalry of Roman
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 13 against 10.
+> Its **secondary** attack is the stronger one: 13 against 10.
 
 | | Primary | Secondary |
 |---|---|---|

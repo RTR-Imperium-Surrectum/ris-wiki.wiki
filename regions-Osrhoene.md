@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Edessa](/Tarnholm/ris-wiki/wiki/settlements-Edessa)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
+**Its settlement is [Edessa](/Tarnholm/ris-wiki/wiki/settlements-Edessa)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 60%, [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 40% · **Trade goods:** Sheep ×3, Salt ×2, Dyes, Olives, Silk

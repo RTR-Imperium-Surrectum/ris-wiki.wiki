@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Spice Stall (Urban) → Aromas Market (Urban) → Spices Exports (Urban)**
 
@@ -37,7 +37,7 @@ While the supply may be modest, the impact on the local cuisine (and the trader�
 | Minimum settlement | large town |
 | Upgrades to | Aromas Market (Urban) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Spices](/Tarnholm/ris-wiki/wiki/goods-spices)
@@ -70,7 +70,7 @@ The traders are all too happy to benefit from the ever-growing hunger for rare f
 | Minimum settlement | city |
 | Upgrades to | Spices Exports (Urban) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Spices](/Tarnholm/ris-wiki/wiki/goods-spices)
@@ -99,7 +99,7 @@ The merchants’ coffers grow heavier with each shipment sent abroad, and the re
 | Build time | 8 turns |
 | Minimum settlement | large city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Spices](/Tarnholm/ris-wiki/wiki/goods-spices)

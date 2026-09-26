@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Nikaia](/Tarnholm/ris-wiki/wiki/settlements-Nikaia)**, held at the campaign start by [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**. That page has the town —
+**Its settlement is [Nikaia](/Tarnholm/ris-wiki/wiki/settlements-Nikaia)**, held at the campaign start by [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 70%, [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) 30% · **Trade goods:** Fruits ×2, Hemp ×2, Livestock ×2, Copper, Grain, Slave Trade

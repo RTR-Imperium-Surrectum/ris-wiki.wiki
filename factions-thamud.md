@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab)
-- **1** settlement
-- capital **Baklanaza**
+- **[1 settlement](#starting-settlements)**
+- capital **[Baklanaza](/Tarnholm/ris-wiki/wiki/settlements-Baklanaza)**
 - **2,700** people
-- **2** characters
-- **21** faction units
-- **432** regional units
+- **[2 characters](#starting-characters)**
+- **[21 faction units](#faction-units)**
+- **[432 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Thamud begins with **1 settlement** and **2,700** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Baklanaza](/Tarnholm/ris-wiki/wiki/settlements-Baklanaza), in [Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
+**[Baklanaza](/Tarnholm/ris-wiki/wiki/settlements-Baklanaza), in [Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Healer (Healing)](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Camel Herd (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade)
 
 </details>
 
@@ -54,6 +54,14 @@ Thamud's homeland is **1** region. Only there can it install the [Homeland](/Tar
 ![Homeland of Thamud](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-a18427076826.webp)
 
 [Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lihyan.png" alt="" width="24" height="24" style="vertical-align:middle"> Lihyan](/Tarnholm/ris-wiki/wiki/factions-lihyan)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

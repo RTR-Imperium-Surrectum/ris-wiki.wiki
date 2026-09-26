@@ -23,7 +23,7 @@ The pipes may leak a bit, but that’s just the price of progress.
 | Build time | 10 turns |
 | Minimum settlement | city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead)
@@ -45,28 +45,28 @@ The pipes may leak a bit, but that’s just the price of progress.
 <details>
 <summary>Show 22 effects that apply only in some circumstances</summary>
 
-- mine resource +3 — only when a government building is built or being built here
-- Mining income from coal: +15 per turn — only when the region has [Coal](/Tarnholm/ris-wiki/wiki/goods-coal), the region's [Coal](/Tarnholm/ris-wiki/wiki/goods-coal) quantity is 1 and a government building is built or being built here
-- Mining income from coal: +30 per turn — only when the region has [Coal](/Tarnholm/ris-wiki/wiki/goods-coal), the region's [Coal](/Tarnholm/ris-wiki/wiki/goods-coal) quantity is 2 and a government building is built or being built here
-- Mining income from copper: +30 per turn — only when the region has [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), the region's [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) quantity is 1 and a government building is built or being built here
-- Mining income from copper: +60 per turn — only when the region has [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), the region's [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) quantity is 2 and a government building is built or being built here
-- Mining income from copper: +90 per turn — only when the region has [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), the region's [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) quantity is 3 and a government building is built or being built here
-- Mining income from gold: +45 per turn — only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), the region's [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) quantity is 1 and a government building is built or being built here
-- Mining income from gold: +90 per turn — only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), the region's [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) quantity is 2 and a government building is built or being built here
-- Mining income from gold: +135 per turn — only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), the region's [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) quantity is 3 and a government building is built or being built here
-- Mining income from iron: +15 per turn — only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron), the region's [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) quantity is 1 and a government building is built or being built here
-- Mining income from iron: +30 per turn — only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron), the region's [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) quantity is 2 and a government building is built or being built here
-- Mining income from iron: +45 per turn — only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron), the region's [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) quantity is 3 and a government building is built or being built here
-- Mining income from lead: +15 per turn — only when the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead), the region's [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) quantity is 1 and a government building is built or being built here
-- Mining income from lead: +30 per turn — only when the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead), the region's [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) quantity is 2 and a government building is built or being built here
-- Mining income from lead: +45 per turn — only when the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead), the region's [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) quantity is 3 and a government building is built or being built here
-- Mining income from silver: +45 per turn — only when the region has [Silver](/Tarnholm/ris-wiki/wiki/goods-silver), the region's [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) quantity is 1 and a government building is built or being built here
-- Mining income from silver: +90 per turn — only when the region has [Silver](/Tarnholm/ris-wiki/wiki/goods-silver), the region's [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) quantity is 2 and a government building is built or being built here
-- Mining income from silver: +135 per turn — only when the region has [Silver](/Tarnholm/ris-wiki/wiki/goods-silver), the region's [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) quantity is 3 and a government building is built or being built here
-- Mining income from silver: +180 per turn — only when the region has [Silver](/Tarnholm/ris-wiki/wiki/goods-silver), the region's [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) quantity is 4 and a government building is built or being built here
-- Mining income from tin: +30 per turn — only when the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin), the region's [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) quantity is 1 and a government building is built or being built here
-- Mining income from tin: +60 per turn — only when the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin), the region's [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) quantity is 2 and a government building is built or being built here
-- Mining income from tin: +90 per turn — only when the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin), the region's [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) quantity is 3 and a government building is built or being built here
+- mine resource +3, only when a government building is built or being built here
+- Mining income from coal: +15 per turn, only when the region has [Coal](/Tarnholm/ris-wiki/wiki/goods-coal), the region's [Coal](/Tarnholm/ris-wiki/wiki/goods-coal) quantity is 1 and a government building is built or being built here
+- Mining income from coal: +30 per turn, only when the region has [Coal](/Tarnholm/ris-wiki/wiki/goods-coal), the region's [Coal](/Tarnholm/ris-wiki/wiki/goods-coal) quantity is 2 and a government building is built or being built here
+- Mining income from copper: +30 per turn, only when the region has [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), the region's [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) quantity is 1 and a government building is built or being built here
+- Mining income from copper: +60 per turn, only when the region has [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), the region's [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) quantity is 2 and a government building is built or being built here
+- Mining income from copper: +90 per turn, only when the region has [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), the region's [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) quantity is 3 and a government building is built or being built here
+- Mining income from gold: +45 per turn, only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), the region's [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) quantity is 1 and a government building is built or being built here
+- Mining income from gold: +90 per turn, only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), the region's [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) quantity is 2 and a government building is built or being built here
+- Mining income from gold: +135 per turn, only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), the region's [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) quantity is 3 and a government building is built or being built here
+- Mining income from iron: +15 per turn, only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron), the region's [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) quantity is 1 and a government building is built or being built here
+- Mining income from iron: +30 per turn, only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron), the region's [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) quantity is 2 and a government building is built or being built here
+- Mining income from iron: +45 per turn, only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron), the region's [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) quantity is 3 and a government building is built or being built here
+- Mining income from lead: +15 per turn, only when the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead), the region's [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) quantity is 1 and a government building is built or being built here
+- Mining income from lead: +30 per turn, only when the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead), the region's [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) quantity is 2 and a government building is built or being built here
+- Mining income from lead: +45 per turn, only when the region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead), the region's [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) quantity is 3 and a government building is built or being built here
+- Mining income from silver: +45 per turn, only when the region has [Silver](/Tarnholm/ris-wiki/wiki/goods-silver), the region's [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) quantity is 1 and a government building is built or being built here
+- Mining income from silver: +90 per turn, only when the region has [Silver](/Tarnholm/ris-wiki/wiki/goods-silver), the region's [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) quantity is 2 and a government building is built or being built here
+- Mining income from silver: +135 per turn, only when the region has [Silver](/Tarnholm/ris-wiki/wiki/goods-silver), the region's [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) quantity is 3 and a government building is built or being built here
+- Mining income from silver: +180 per turn, only when the region has [Silver](/Tarnholm/ris-wiki/wiki/goods-silver), the region's [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) quantity is 4 and a government building is built or being built here
+- Mining income from tin: +30 per turn, only when the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin), the region's [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) quantity is 1 and a government building is built or being built here
+- Mining income from tin: +60 per turn, only when the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin), the region's [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) quantity is 2 and a government building is built or being built here
+- Mining income from tin: +90 per turn, only when the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin), the region's [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) quantity is 3 and a government building is built or being built here
 
 </details>
 

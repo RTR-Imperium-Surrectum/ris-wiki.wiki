@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia)**, held at the campaign start by [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)) — **their capital**.
+The settlement of the region of **[Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia)**, held at the campaign start by [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,200 · **Buildings:** 12
 
@@ -49,9 +49,9 @@ The settlement of the region of **[Kappadokia](/Tarnholm/ris-wiki/wiki/regions-K
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_slingers.png" alt="" width="41" height="56"> | [**Cappadocian Slingers**](/Tarnholm/ris-wiki/wiki/units-cappadocian_slingers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 913 | 334 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_temple_servants.png" alt="" width="41" height="56"> | [**Cappadocian Temple Servants**](/Tarnholm/ris-wiki/wiki/units-cappadocian_temple_servants) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,399 | 512 |
 
-**4 more units are raised here once something changes** — greyed out below, grouped by what each is waiting on.
+**4 more units are raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on the [Cappadocian Cataphract Reforms](/Tarnholm/ris-wiki/wiki/reforms-cappadocia_reforms_3)** — 4 units
+**Waiting on the [Cappadocian Cataphract Reforms](/Tarnholm/ris-wiki/wiki/reforms-cappadocia_reforms_3)** (4 units)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
@@ -60,7 +60,7 @@ The settlement of the region of **[Kappadokia](/Tarnholm/ris-wiki/wiki/regions-K
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_general_late.png" alt="" width="41" height="56"> | [**Cappadocian General's Bodyguard (Late)**](/Tarnholm/ris-wiki/wiki/units-cappadocian_general_late) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,402 | 82 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_noble_cavalry.png" alt="" width="41" height="56"> | [**Cappadocian Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-cappadocian_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,782 | 1,120 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

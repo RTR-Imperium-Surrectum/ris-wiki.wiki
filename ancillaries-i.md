@@ -1,4 +1,4 @@
-# Retinue — I
+# Retinue: I
 
 [← all retinue](/Tarnholm/ris-wiki/wiki/ancillaries) · [all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -14,7 +14,7 @@
 > This General has formed an alliance with an Iberian minor king or aristocrat that attended the assembly in the New City to represent his lands and interests of the Assembly. Is he a real friend? Is he a mere hostage? Or, does he have his own reasons to collaborate? It does not matter. His current influence, as ally, will be useful when issues related with tribute and contribution of soldiers arise in the assembly.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -26,7 +26,7 @@
 
 ### Iberian Auletris
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/auletris.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Iberian Auletris](/Tarnholm/ris-wiki/wiki/ancillaries-i#iberian-auletris-iberian-auletrisb), [Iberian Noble Wife](/Tarnholm/ris-wiki/wiki/ancillaries-i#iberian-noble-wife).
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/auletris.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Iberian Auletris](/Tarnholm/ris-wiki/wiki/ancillaries-i#iberian-auletris-iberian-auletrisb), [Iberian Noble Wife](/Tarnholm/ris-wiki/wiki/ancillaries-i#iberian-noble-wife).
 
 **Effects:** +1 Influence, -1 Unrest
 
@@ -35,7 +35,7 @@
 Acquisition is tied to traits: [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -48,7 +48,7 @@ Acquisition is tied to traits: [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits
 
 ### Iberian Auletris (Iberian auletrisb)
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/auletris.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Iberian Auletris](/Tarnholm/ris-wiki/wiki/ancillaries-i#iberian-auletris), [Iberian Noble Wife](/Tarnholm/ris-wiki/wiki/ancillaries-i#iberian-noble-wife).
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/auletris.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Iberian Auletris](/Tarnholm/ris-wiki/wiki/ancillaries-i#iberian-auletris), [Iberian Noble Wife](/Tarnholm/ris-wiki/wiki/ancillaries-i#iberian-noble-wife).
 
 **Effects:** +1 Influence, -1 Unrest
 
@@ -57,7 +57,7 @@ Acquisition is tied to traits: [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits
 Acquisition is tied to traits: [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -77,7 +77,7 @@ Acquisition is tied to traits: [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits
 > Her father begged for mercy, but now his daughter belongs to me. It is the price of power. I have assured him that her dignity will be respected. In spite of that, many men will look upon her with desire. If her father remains loyal to us, his children will not be dishonored. But in case he tries to rebel, the most terrible fate will fall upon her.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -105,7 +105,7 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/Tarnholm/ris-wiki/w
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -127,7 +127,7 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/Tarnholm/ris-wiki/w
 > Seeing that the prospects of this man are now brighter than his own people, this Iberian noble and his entourage of relatives, friends and clients have come to an understanding with each other and joined this general. Thus, after addressing some words of encouragement and promising support against their traditional enemies, as well as suitable gifts of friendship, this man welcomed their advances and made a formal alliance with them.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -146,7 +146,7 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/Tarnholm/ris-wiki/w
 > After emerging victorious on the battlefield, this man has subdued his enemy and taken from him the most important of his daughters. She is now this man's hostage and her fate awaits her to dwell indefinitely in this man's home. Crestfallen and subdued, this woman ensures that her relatives, this man's enemies, lose ambition in their eyes and keep their swords sheathed.
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -167,7 +167,7 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/Tarnholm/ris-wiki/w
 > Having distinguished himself among his peers, either by his diplomatic eloquence or his courage on the battlefield, this man has been presented with a beautiful maiden as a gift from an allied community. With this gift, this community hopes to gain this man's eternal friendship and influence in the hard times to come.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -188,7 +188,7 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/Tarnholm/ris-wiki/w
 Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — on marriage</summary>
+<summary>How it is gained: on marriage</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -210,7 +210,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 Acquisition is tied to traits: [Archon of Hibera](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits), [Archon of Gades](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits), [Archon of Mastia](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits), [Archon of Toletum](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — on marriage</summary>
+<summary>How it is gained: on marriage</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -240,7 +240,7 @@ Acquisition is tied to traits: [Archon of Hibera](/Tarnholm/ris-wiki/wiki/traits
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -285,7 +285,7 @@ _Granted by events._
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -344,7 +344,7 @@ _Granted by events._
 Acquisition is tied to the trait: [Feeling Poorly](/Tarnholm/ris-wiki/wiki/traits-f#feeling-poorly).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -363,7 +363,7 @@ Acquisition is tied to the trait: [Feeling Poorly](/Tarnholm/ris-wiki/wiki/trait
 > Following a less-than-glorious defeat, this Illyrian noble, along with his loyal entourage, decided to switch allegiances to the victorious general, pledging their swords in return for future protection and favour.
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -382,7 +382,7 @@ Acquisition is tied to the trait: [Feeling Poorly](/Tarnholm/ris-wiki/wiki/trait
 > This man has agreed a marriage between a woman from his family and this Illyrian noble. This union, both matrimonial and diplomatic, ensures his influence grows and that relations with a key part of the Illyrian aristocracy remain cordial. It also gives him the edge when fighting Illyrians on the battlefield.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -401,7 +401,7 @@ Acquisition is tied to the trait: [Feeling Poorly](/Tarnholm/ris-wiki/wiki/trait
 > This Illyrian seems to enjoy switching sides as much as he enjoys pillaging. Lucky for you, he has decided that he prefers the look of your coins more than his cousin’s friendship.
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -429,7 +429,7 @@ Acquisition is tied to the trait: [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -457,7 +457,7 @@ Acquisition is tied to the trait: [Apprentice Trader](/Tarnholm/ris-wiki/wiki/tr
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -470,7 +470,7 @@ Acquisition is tied to the trait: [Apprentice Trader](/Tarnholm/ris-wiki/wiki/tr
 
 ### Indibil
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Veteran Officer](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-officer), [Barbarian Hostage](/Tarnholm/ris-wiki/wiki/ancillaries-b#barbarian-hostage) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/barbarian_beardy_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Veteran Officer](/Tarnholm/ris-wiki/wiki/ancillaries-v#veteran-officer), [Barbarian Hostage](/Tarnholm/ris-wiki/wiki/ancillaries-b#barbarian-hostage) · never for 13 of the cultures.
 
 **Effects:** +1 Defence, +1 Combat vs Phoenician, +1 Influence
 
@@ -498,7 +498,7 @@ _Granted by events._
 Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -524,7 +524,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, ending a turn in a settlement</summary>
+<summary>How it is gained: at the end of the character's turn, ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -553,7 +553,7 @@ Acquisition is tied to traits: [Engineer](/Tarnholm/ris-wiki/wiki/traits-e#engin
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -568,7 +568,7 @@ Acquisition is tied to traits: [Engineer](/Tarnholm/ris-wiki/wiki/traits-e#engin
 
 ### Isidore of Charax
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/easterner_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Geographer](/Tarnholm/ris-wiki/wiki/ancillaries-g#geographer), [Bematist](/Tarnholm/ris-wiki/wiki/ancillaries-b#bematist) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/easterner_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Geographer](/Tarnholm/ris-wiki/wiki/ancillaries-g#geographer), [Bematist](/Tarnholm/ris-wiki/wiki/ancillaries-b#bematist) · never for 13 of the cultures.
 
 **Effects:** +1 Combat vs Caucasian, +10 Trading
 
@@ -584,7 +584,7 @@ Acquisition is tied to the trait: [Good Scout](/Tarnholm/ris-wiki/wiki/traits-g#
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -596,7 +596,7 @@ Acquisition is tied to the trait: [Good Scout](/Tarnholm/ris-wiki/wiki/traits-g#
 
 ### Italic Cuirass
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/carthaginian_cuirass.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/carthaginian_cuirass.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time).
 
 **Effects:** +1 Hit Points
 
@@ -605,7 +605,7 @@ Acquisition is tied to the trait: [Good Scout](/Tarnholm/ris-wiki/wiki/traits-g#
 Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -617,7 +617,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 
 ### Italic Helmet
 
-**unique** — one in the world at a time.
+**unique** (one in the world at a time).
 
 **Effects:** +1 Influence, +1 Hit Points
 
@@ -626,7 +626,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
@@ -638,7 +638,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 
 ### Iunius Pennus
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/roman_official_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** — one in the world at a time · never alongside [Dubious Judge](/Tarnholm/ris-wiki/wiki/ancillaries-d#dubious-judge), [Tribune of the Plebs](/Tarnholm/ris-wiki/wiki/ancillaries-t#tribune-of-the-plebs-tribune-of-the-plebs) · never for 19 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/roman_official_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Dubious Judge](/Tarnholm/ris-wiki/wiki/ancillaries-d#dubious-judge), [Tribune of the Plebs](/Tarnholm/ris-wiki/wiki/ancillaries-t#tribune-of-the-plebs-tribune-of-the-plebs) · never for 19 of the cultures.
 
 **Effects:** +1 Management, -2 Troop Morale
 
@@ -654,7 +654,7 @@ Acquisition is tied to the trait: [Italic Culture](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|

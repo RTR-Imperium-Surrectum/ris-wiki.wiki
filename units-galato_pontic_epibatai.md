@@ -42,7 +42,7 @@ These Galato-Pontic Epibatai (marines) have been equipped with little body armou
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 15 against 6.
+> Its **secondary** attack is the stronger one: 15 against 6.
 
 | | Primary | Secondary |
 |---|---|---|

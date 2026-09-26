@@ -42,7 +42,7 @@ As the case of the mercenary commander Polykrates of Argos at Raphia shows, the 
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 14 against 13.
+> Its **secondary** attack is the stronger one: 14 against 13.
 
 | | Primary | Secondary |
 |---|---|---|

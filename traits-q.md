@@ -1,4 +1,4 @@
-# Traits — Q
+# Traits: Q
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -7,7 +7,7 @@
 
 ### Quaestor
 
-Appears on family members — generals, governors, leaders · pulls against [Former Quaestor](/Tarnholm/ris-wiki/wiki/traits-f#former-quaestor), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · at most **12** characters may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Former Quaestor](/Tarnholm/ris-wiki/wiki/traits-f#former-quaestor), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · at most **12** characters may hold it · never on 21 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -21,7 +21,7 @@ Appears on family members — generals, governors, leaders · pulls against [For
 </details>
 
 <details>
-<summary>How it is gained — on taking office, at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained: on taking office, at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|

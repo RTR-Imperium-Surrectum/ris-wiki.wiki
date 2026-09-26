@@ -7,7 +7,7 @@ Part of the Hellenic group. Held in **18** of 1,305 regions · its people live i
 
 ## Where it is on the map
 
-**18** of the 1,305 regions hold this belief — **1.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**18** of the 1,305 regions hold this belief, **1.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Hellenic group. Held in **18** of 1,305 regions · its people live i
 | Minority | 16 | 89% |
 
 <details>
-<summary>Majority — 2 regions</summary>
+<summary>Majority: 2 regions</summary>
 
 [Anatolike Baktriane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Baktriane) · [Boreia Baktriane](/Tarnholm/ris-wiki/wiki/regions-Boreia_Baktriane)
 
 </details>
 
 <details>
-<summary>Minority — 16 regions</summary>
+<summary>Minority: 16 regions</summary>
 
 [Anatolike Assakenia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Assakenia) · [Anatolike Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chorasmene) · [Ano Baktriane](/Tarnholm/ris-wiki/wiki/regions-Ano_Baktriane) · [Aspasia](/Tarnholm/ris-wiki/wiki/regions-Aspasia) · [Assakenia](/Tarnholm/ris-wiki/wiki/regions-Assakenia) · [Baktriane](/Tarnholm/ris-wiki/wiki/regions-Baktriane) · [Darapsia](/Tarnholm/ris-wiki/wiki/regions-Darapsia) · [Gandaritis](/Tarnholm/ris-wiki/wiki/regions-Gandaritis) · [Hesperos Assakenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Assakenia) · [Kapisene](/Tarnholm/ris-wiki/wiki/regions-Kapisene) · [Kyreschata](/Tarnholm/ris-wiki/wiki/regions-Kyreschata) · [Mardyenia](/Tarnholm/ris-wiki/wiki/regions-Mardyenia) · [Oxeiane](/Tarnholm/ris-wiki/wiki/regions-Oxeiane) · [Oxos](/Tarnholm/ris-wiki/wiki/regions-Oxos) · [Paropamisadai](/Tarnholm/ris-wiki/wiki/regions-Paropamisadai) · [Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Sogdiane)
 
@@ -60,7 +60,7 @@ Part of the Hellenic group. Held in **18** of 1,305 regions · its people live i
 
 </details>
 
-In **2** regions its people live but do not hold the belief — [Gouraia](/Tarnholm/ris-wiki/wiki/regions-Gouraia), [Anatolike Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Sogdiane).
+In **2** regions its people live but do not hold the belief: [Gouraia](/Tarnholm/ris-wiki/wiki/regions-Gouraia), [Anatolike Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Sogdiane).
 
 ## Who follows it
 
@@ -84,7 +84,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

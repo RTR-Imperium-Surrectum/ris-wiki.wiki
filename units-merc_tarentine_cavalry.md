@@ -30,7 +30,7 @@ The "Tarantines" are typical of traditional Greek cavalry, in that they used jav
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 11 against 10.
+> Its **secondary** attack is the stronger one: 11 against 10.
 
 | | Primary | Secondary |
 |---|---|---|
@@ -85,7 +85,7 @@ offered by **13 pools** covering **76 regions**, at **4,002–4,472 dn** to hire
 
 ![Where Mercenary Tarantine Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5c62c0f568c0.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) · [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus).
 

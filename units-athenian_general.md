@@ -30,7 +30,7 @@ Even the Athenians have to admit, after all, that the Macedonian way of wars has
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 14 against 13.
+> Its **secondary** attack is the stronger one: 14 against 13.
 
 | | Primary | Secondary |
 |---|---|---|

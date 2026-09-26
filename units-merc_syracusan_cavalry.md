@@ -44,7 +44,7 @@ Hieron would defeat the Mamertines with these horsemen (Syll.3 427seq.), later u
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 13 against 11.
+> Its **secondary** attack is the stronger one: 13 against 11.
 
 | | Primary | Secondary |
 |---|---|---|

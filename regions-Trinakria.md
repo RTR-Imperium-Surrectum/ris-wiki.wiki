@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Syracuse](/Tarnholm/ris-wiki/wiki/settlements-Syracuse)**, held at the campaign start by [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**. That page has the town —
+**Its settlement is [Syracuse](/Tarnholm/ris-wiki/wiki/settlements-Syracuse)**, held at the campaign start by [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 70%, [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 30% · **Trade goods:** Olives ×3, Stone ×3, Grain ×2, Livestock ×2, Pottery ×2

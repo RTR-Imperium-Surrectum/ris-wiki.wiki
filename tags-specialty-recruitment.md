@@ -55,7 +55,7 @@ any other recruitment zone.
 |---|---|
 | [**Euzonoi**](/Tarnholm/ris-wiki/wiki/units-euzonoi) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 
-- Carrying this zone **withholds 1** unit that a broader zone would otherwise give — that is how the generic rosters step aside for a local one.
+- Carrying this zone **withholds 1** unit that a broader zone would otherwise give; that is how the generic rosters step aside for a local one.
 
 <details>
 <summary>Regions in this zone (60)</summary>
@@ -75,7 +75,7 @@ any other recruitment zone.
 | [**Oscan Heavy Skirmishers**](/Tarnholm/ris-wiki/wiki/units-oscan_heavy_skirmisher) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [**Southern Oscan Spearmen**](/Tarnholm/ris-wiki/wiki/units-oscan_spearmen_southern) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 
-- Carrying this zone **withholds 1** unit that a broader zone would otherwise give — that is how the generic rosters step aside for a local one.
+- Carrying this zone **withholds 1** unit that a broader zone would otherwise give; that is how the generic rosters step aside for a local one.
 
 <details>
 <summary>Regions in this zone (5)</summary>
@@ -94,7 +94,7 @@ any other recruitment zone.
 |---|---|
 | [**Thracian Hillmen**](/Tarnholm/ris-wiki/wiki/units-thracian_hillmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 
-- Carrying this zone **withholds 1** unit that a broader zone would otherwise give — that is how the generic rosters step aside for a local one.
+- Carrying this zone **withholds 1** unit that a broader zone would otherwise give; that is how the generic rosters step aside for a local one.
 
 <details>
 <summary>Regions in this zone (5)</summary>

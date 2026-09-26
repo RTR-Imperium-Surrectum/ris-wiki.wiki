@@ -7,7 +7,7 @@ Part of the Anatolian group. Held in **8** of 1,305 regions · its people live i
 
 ## Where it is on the map
 
-**8** of the 1,305 regions hold this belief — **0.6%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**8** of the 1,305 regions hold this belief, **0.6%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Anatolian group. Held in **8** of 1,305 regions · its people live i
 | Minority | 5 | 63% |
 
 <details>
-<summary>Majority — 3 regions</summary>
+<summary>Majority: 3 regions</summary>
 
 [Adramyttenos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Adramyttenos_Kolpos) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Mysia](/Tarnholm/ris-wiki/wiki/regions-Mysia)
 
 </details>
 
 <details>
-<summary>Minority — 5 regions</summary>
+<summary>Minority: 5 regions</summary>
 
 [Ano Troias](/Tarnholm/ris-wiki/wiki/regions-Ano_Troias) · [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos) · [Pityoussa](/Tarnholm/ris-wiki/wiki/regions-Pityoussa) · [Propontis](/Tarnholm/ris-wiki/wiki/regions-Propontis) · [Troias](/Tarnholm/ris-wiki/wiki/regions-Troias)
 

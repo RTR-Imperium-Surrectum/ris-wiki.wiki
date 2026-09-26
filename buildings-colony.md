@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-2 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+2 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Small Colony → Large Colony**
 
@@ -40,7 +40,7 @@ This level enables factional recruitment outside the unit's homeland up to tier 
 | Minimum settlement | town |
 | Upgrades to | Large Colony |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb)
 - [Not Homeland region](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
@@ -53,12 +53,12 @@ This level enables factional recruitment outside the unit's homeland up to tier 
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
 
-- This colony can never be upgraded as the terrain or climate is not suitable for a large colony (desert, mountains, subarctic, alpine, arid without water access) — only when the region's terrain is [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains), or the region's climate is [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) or [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic)
-- This colony can never be upgraded as the terrain or climate is not suitable for a large colony (desert, mountains, subarctic, alpine, arid without water access) — only when the region's climate is [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid), the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake), [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis) or [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer) and the region's terrain is not [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- This colony can never be upgraded as the terrain or climate is not suitable for a large colony (desert, mountains, subarctic, alpine, arid without water access), only when the region's terrain is [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains), or the region's climate is [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) or [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic)
+- This colony can never be upgraded as the terrain or climate is not suitable for a large colony (desert, mountains, subarctic, alpine, arid without water access), only when the region's climate is [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid), the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake), [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis) or [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer) and the region's terrain is not [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
 
 </details>
 
-**Religious belief** — spreads 41 beliefs, by how much depending on what the region already believes.
+**Religious belief:** spreads 41 beliefs, by how much depending on what the region already believes.
 
 <details>
 <summary>Show the 41 beliefs</summary>
@@ -107,7 +107,7 @@ This level enables factional recruitment outside the unit's homeland up to tier 
 
 </details>
 
-> **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately: this is not reversible by demolition in every case.
 
 ## Large Colony
 
@@ -129,16 +129,16 @@ During the 1st century BC, large numbers of coloniae were also founded in Spain 
 | Build time | 10 turns |
 | Minimum settlement | large town |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Not Homeland region](/Tarnholm/ris-wiki/wiki/buildings-governmentd), the region's terrain is not [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains) and the region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic), [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) or [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid) — or — the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Not Homeland region](/Tarnholm/ris-wiki/wiki/buildings-governmentd), the region's terrain is not [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains) and the region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic), [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) or [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid); or the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
 
 **What it does**
 
 - +2 trade income
 - +10 taxable income
 
-**Religious belief** — spreads 41 beliefs, by how much depending on what the region already believes.
+**Religious belief:** spreads 41 beliefs, by how much depending on what the region already believes.
 
 <details>
 <summary>Show the 41 beliefs</summary>
@@ -187,6 +187,6 @@ During the 1st century BC, large numbers of coloniae were also founded in Spain 
 
 </details>
 
-> **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately: this is not reversible by demolition in every case.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

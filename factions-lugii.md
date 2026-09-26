@@ -19,12 +19,12 @@
 - difficulty **Medium**
 - **[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
-- **5** settlements
-- capital **Leucaristus**
+- **[5 settlements](#starting-settlements)**
+- capital **[Leucaristus](/Tarnholm/ris-wiki/wiki/settlements-Leucaristus)**
 - **11,200** people
-- **3** characters
-- **18** faction units
-- **440** regional units
+- **[3 characters](#starting-characters)**
+- **[18 faction units](#faction-units)**
+- **[440 regional units](#regional-units)**
 
 </div>
 
@@ -59,15 +59,15 @@ Lugii begins with **5 settlements** and **11,200** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Leucaristus](/Tarnholm/ris-wiki/wiki/settlements-Leucaristus), in [Naharvalia](/Tarnholm/ris-wiki/wiki/regions-Naharvalia)** — [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Leucaristus](/Tarnholm/ris-wiki/wiki/settlements-Leucaristus), in [Naharvalia](/Tarnholm/ris-wiki/wiki/regions-Naharvalia)**: [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Helveconium](/Tarnholm/ris-wiki/wiki/settlements-Helveconium), in [Helveconia](/Tarnholm/ris-wiki/wiki/regions-Helveconia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Helveconium](/Tarnholm/ris-wiki/wiki/settlements-Helveconium), in [Helveconia](/Tarnholm/ris-wiki/wiki/regions-Helveconia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
-**[Harium](/Tarnholm/ris-wiki/wiki/settlements-Harium), in [Haria](/Tarnholm/ris-wiki/wiki/regions-Haria)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
+**[Harium](/Tarnholm/ris-wiki/wiki/settlements-Harium), in [Haria](/Tarnholm/ris-wiki/wiki/regions-Haria)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Hunting Grounds (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters)
 
-**[Manimium](/Tarnholm/ris-wiki/wiki/settlements-Manimium), in [Manimia](/Tarnholm/ris-wiki/wiki/regions-Manimia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Manimium](/Tarnholm/ris-wiki/wiki/settlements-Manimium), in [Manimia](/Tarnholm/ris-wiki/wiki/regions-Manimia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
-**[Helisium](/Tarnholm/ris-wiki/wiki/settlements-Helisium), in [Helisia](/Tarnholm/ris-wiki/wiki/regions-Helisia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Helisium](/Tarnholm/ris-wiki/wiki/settlements-Helisium), in [Helisia](/Tarnholm/ris-wiki/wiki/regions-Helisia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Mast Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-forest_pastoralism), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -78,6 +78,14 @@ Lugii's homeland is **5** regions. Only there can it install the [Homeland](/Tar
 ![Homeland of Lugii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-20de49bc4751.webp)
 
 [Haria](/Tarnholm/ris-wiki/wiki/regions-Haria) · [Helisia](/Tarnholm/ris-wiki/wiki/regions-Helisia) · [Helveconia](/Tarnholm/ris-wiki/wiki/regions-Helveconia) · [Manimia](/Tarnholm/ris-wiki/wiki/regions-Manimia) · [Naharvalia](/Tarnholm/ris-wiki/wiki/regions-Naharvalia)
+
+## Starting diplomacy
+
+**Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/boii.png" alt="" width="24" height="24" style="vertical-align:middle"> Boii](/Tarnholm/ris-wiki/wiki/factions-boii) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/scordisci.png" alt="" width="24" height="24" style="vertical-align:middle"> Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

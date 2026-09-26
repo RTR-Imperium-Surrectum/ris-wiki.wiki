@@ -50,7 +50,7 @@ Pharnakes I of Pontos eventually captured the city by surprise in 183 BC, despit
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 10 against 6.
+> Its **secondary** attack is the stronger one: 10 against 6.
 
 | | Primary | Secondary |
 |---|---|---|

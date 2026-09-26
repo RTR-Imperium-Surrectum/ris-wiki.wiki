@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-4 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+4 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Olive Grove (Rural) → Olive Press (Rural) → Olive Oil Mill (Rural) → Olive Oil Exports (Rural)**
 
@@ -40,7 +40,7 @@ Olive oil was common in ancient Greek, Punic and Roman cuisine. According to Her
 | Minimum settlement | town |
 | Upgrades to | Olive Press (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil)
 - Only one rural industry building per settlement: no other may already be built or being built here
@@ -67,7 +67,7 @@ Once the realm of lone craftsmen and their families, oil production here has swe
 | Minimum settlement | large town |
 | Upgrades to | Olive Oil Mill (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -98,7 +98,7 @@ Now, the demand from foreign lands, noble households, and the finest kitchens ke
 | Minimum settlement | city |
 | Upgrades to | Olive Oil Exports (Rural) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region has [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
@@ -128,7 +128,7 @@ Whether it’s used to anoint kings or to make even the most barbarian of diets 
 | Build time | 8 turns |
 | Minimum settlement | large city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil)

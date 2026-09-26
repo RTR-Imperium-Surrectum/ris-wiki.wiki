@@ -93,7 +93,7 @@ offered by **1 pool** covering **12 regions**, at **3,483 dn** to hire and **1 e
 
 ![Where Mercenary Dardanian Light Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-51a02f4e02bb.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 12 regions where this unit appears in a mercenary pool</summary>

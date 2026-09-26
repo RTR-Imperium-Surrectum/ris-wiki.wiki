@@ -30,7 +30,7 @@ The ancient city of Pergamon lay in the South West of a landscape called Mysia, 
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 13 against 12.
+> Its **secondary** attack is the stronger one: 13 against 12.
 
 | | Primary | Secondary |
 |---|---|---|
@@ -81,7 +81,7 @@ offered by **2 pools** covering **10 regions**, at **6,320–7,035 dn** to hire 
 
 ![Where Mercenary Mysian Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-675a23197cbe.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia).
 

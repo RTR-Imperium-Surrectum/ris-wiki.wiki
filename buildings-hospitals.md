@@ -2,7 +2,7 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+3 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
 **Local Healer (Healing) → Physician's Clinics (Healing) → Healing Sanctuary (Healing)**
 
@@ -35,9 +35,9 @@ A local medicus is trained in simple remedies, setting broken bones, and stitchi
 | Minimum settlement | town |
 | Upgrades to | Physician's Clinics (Healing) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
-- Only one sanitation building per settlement: no other may already be built or being built here, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here — or — [Any Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+- Only one sanitation building per settlement: no other may already be built or being built here, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
@@ -47,7 +47,7 @@ A local medicus is trained in simple remedies, setting broken bones, and stitchi
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- From tier 2 onwards this line will gain bonus health from medicinal herbs, fruits, honey, pitch, or sulphur — only when the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) — or — [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire
+- From tier 2 onwards this line will gain bonus health from medicinal herbs, fruits, honey, pitch, or sulphur, only when the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur); or [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire
 
 </details>
 
@@ -68,9 +68,9 @@ So, as Rome’s armies march ever onward, its need for organized medical care gr
 | Minimum settlement | large town |
 | Upgrades to | Healing Sanctuary (Healing) |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
-- You do not play a [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) or [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here — or — [Any Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+- You do not play a [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) or [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
@@ -79,9 +79,9 @@ So, as Rome’s armies march ever onward, its need for organized medical care gr
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +2 population health — only when the region has none of [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) and no [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built anywhere in your empire
-- +3 population health — only when the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) — or — [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire
-- Additional +1 health (0.5 growth & 5 public order) from medicinal herbs or local fruits, honey, pitch, or sulphur — only when the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) — or — [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire
+- +2 population health, only when the region has none of [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) and no [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built anywhere in your empire
+- +3 population health, only when the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur); or [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire
+- Additional +1 health (0.5 growth & 5 public order) from medicinal herbs or local fruits, honey, pitch, or sulphur, only when the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur); or [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire
 
 </details>
 
@@ -101,7 +101,7 @@ Historically, the establishment of the Asclepieion at Rome was also triggered by
 | Build time | 6 turns |
 | Minimum settlement | city |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - You do not play a [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) or [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
@@ -115,13 +115,13 @@ Historically, the establishment of the Asclepieion at Rome was also triggered by
 <details>
 <summary>Show 7 effects that apply only in some circumstances</summary>
 
-- +3 population health — only when the region has none of [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) and no [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built anywhere in your empire
-- +4 population health — only when (the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes) — or — [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire), and the region has none of [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- +4 population health — only when the region has no [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), no [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built anywhere in your empire and the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- +5 population health — only when (the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes) — or — [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire), and the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- Additional +1 health (0.5 growth & 5 public order) from medicinal herbs or local fruits, honey, pitch, or sulphur — only when (the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes) — or — [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire), and the region has none of [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- Additional +1 health (0.5 growth & 5 public order) from medicinal herbs or local fruits, honey, pitch, or sulphur — only when the region has no [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), no [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built anywhere in your empire and the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
-- Additional +2 health (1 growth & 10 public order) from medicinal herbs and a secondary local resource, fruits, honey, pitch, or sulphur — only when (the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes) — or — [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire), and the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
+- +3 population health, only when the region has none of [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) and no [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built anywhere in your empire
+- +4 population health, only when (the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes); or [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire), and the region has none of [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
+- +4 population health, only when the region has no [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), no [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built anywhere in your empire and the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
+- +5 population health, only when (the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes); or [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire), and the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
+- Additional +1 health (0.5 growth & 5 public order) from medicinal herbs or local fruits, honey, pitch, or sulphur, only when (the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes); or [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire), and the region has none of [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
+- Additional +1 health (0.5 growth & 5 public order) from medicinal herbs or local fruits, honey, pitch, or sulphur, only when the region has no [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes), no [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built anywhere in your empire and the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
+- Additional +2 health (1 growth & 10 public order) from medicinal herbs and a secondary local resource, fruits, honey, pitch, or sulphur, only when (the region has [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes); or [Medicine and Perfume Export (Urban)](/Tarnholm/ris-wiki/wiki/buildings-perfumes_industry) is built somewhere in your empire), and the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur)
 
 </details>
 

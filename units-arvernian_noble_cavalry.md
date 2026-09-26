@@ -32,7 +32,7 @@ Before Caesar marched against all Gaul, the nobility had trained and ridden cava
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 15 against 12.
+> Its **secondary** attack is the stronger one: 15 against 12.
 
 | | Primary | Secondary |
 |---|---|---|

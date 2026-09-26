@@ -30,7 +30,7 @@ Pisidian Cavalry.
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 12 against 10.
+> Its **secondary** attack is the stronger one: 12 against 10.
 
 | | Primary | Secondary |
 |---|---|---|

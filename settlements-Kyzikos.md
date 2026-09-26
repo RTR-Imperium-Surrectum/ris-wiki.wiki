@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos)**, held at the campaign start by [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
+The settlement of the region of **[Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos)**, held at the campaign start by [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 4,500 · **Buildings:** 14
 
@@ -50,15 +50,15 @@ The settlement of the region of **[Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,740 | 637 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="" width="41" height="56"> | [**Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,107 | 848 |
 
-**1 more unit is raised here once something changes** — greyed out below, grouped by what each is waiting on.
+**1 more unit is raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
-**Waiting on the [Kyzikan Aspidophoroi Reforms](/Tarnholm/ris-wiki/wiki/reforms-kyzikan_aspidophoroi_reforms)** — 1 unit
+**Waiting on the [Kyzikan Aspidophoroi Reforms](/Tarnholm/ris-wiki/wiki/reforms-kyzikan_aspidophoroi_reforms)** (1 unit)
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kyzikan_aspidophoroi.png" alt="" width="41" height="56"> | [**Kyzikan Aspidophoroi**](/Tarnholm/ris-wiki/wiki/units-kyzikan_aspidophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,086 | 840 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

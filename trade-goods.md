@@ -6,7 +6,7 @@ A trade good is a resource placed on the campaign map at a fixed spot. Whoever h
 region around it has it, and it does three things: it is worth trade income, it may let the
 settlement build something, and it may let the region raise troops nobody else can.
 
-RIS has **42** of them, on 5,547 sites — between them they reach **every one of the 1,305 regions**, because one of them is on all of them.
+RIS has **42** of them, on 5,547 sites; between them they reach **every one of the 1,305 regions**, because one of them is on all of them.
 
 [Slaves](/Tarnholm/ris-wiki/wiki/goods-slaves) is needed by no building or unit.
 

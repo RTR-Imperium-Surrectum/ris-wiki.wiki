@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat)**, held at the campaign start by [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)) — **their capital**.
+The settlement of the region of **[Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat)**, held at the campaign start by [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,100 · **Buildings:** 11
 
@@ -59,7 +59,7 @@ The settlement of the region of **[Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhab
 
 </details>
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

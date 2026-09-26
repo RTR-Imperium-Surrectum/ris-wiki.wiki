@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Zargidava](/Tarnholm/ris-wiki/wiki/settlements-Zargidava)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Zargidava](/Tarnholm/ris-wiki/wiki/settlements-Zargidava)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 100% · **Trade goods:** Honey ×2, Grain, Pitch, Bitumen & Tars, Stone

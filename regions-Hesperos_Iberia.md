@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Iberopolis](/Tarnholm/ris-wiki/wiki/settlements-Iberopolis)**, held at the campaign start by [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)). That page has the town —
+**Its settlement is [Iberopolis](/Tarnholm/ris-wiki/wiki/settlements-Iberopolis)**, held at the campaign start by [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) 100% · **Trade goods:** Grain ×2, Grapes ×2, Flax

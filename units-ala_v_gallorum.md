@@ -30,7 +30,7 @@ This ala is known to have existed from the time of Augustus or perhaps Caesar, i
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 13 against 10.
+> Its **secondary** attack is the stronger one: 13 against 10.
 
 | | Primary | Secondary |
 |---|---|---|

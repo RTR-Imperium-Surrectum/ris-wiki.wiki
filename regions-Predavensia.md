@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Predavensium](/Tarnholm/ris-wiki/wiki/settlements-Predavensium)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Predavensium](/Tarnholm/ris-wiki/wiki/settlements-Predavensium)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 70%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 30% · **Trade goods:** Gold ×3, Silver ×2, Timber ×2, Wild Animals ×2

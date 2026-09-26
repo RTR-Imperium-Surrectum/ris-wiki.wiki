@@ -83,7 +83,7 @@ offered by **2 pools** covering **6 regions**, at **2,303–2,579 dn** to hire a
 
 ![Where Mercenary Galatian Skirmishers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-47d79256a3b9.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid).
 

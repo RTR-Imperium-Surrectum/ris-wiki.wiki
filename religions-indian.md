@@ -7,7 +7,7 @@ Part of the Indian group. Held in **34** of 1,305 regions · its people live in 
 
 ## Where it is on the map
 
-**34** of the 1,305 regions hold this belief — **2.6%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
+**34** of the 1,305 regions hold this belief, **2.6%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -15,14 +15,14 @@ Part of the Indian group. Held in **34** of 1,305 regions · its people live in 
 | Minority | 2 | 6% |
 
 <details>
-<summary>Majority — 32 regions</summary>
+<summary>Majority: 32 regions</summary>
 
 [Abastania](/Tarnholm/ris-wiki/wiki/regions-Abastania) · [Adraistaia](/Tarnholm/ris-wiki/wiki/regions-Adraistaia) · [Agalassia](/Tarnholm/ris-wiki/wiki/regions-Agalassia) · [Anatolike Assakenia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Assakenia) · [Arbia](/Tarnholm/ris-wiki/wiki/regions-Arbia) · [Arsa](/Tarnholm/ris-wiki/wiki/regions-Arsa) · [Aspasia](/Tarnholm/ris-wiki/wiki/regions-Aspasia) · [Assakenia](/Tarnholm/ris-wiki/wiki/regions-Assakenia) · [Audoumbaria](/Tarnholm/ris-wiki/wiki/regions-Audoumbaria) · [Chatriaia](/Tarnholm/ris-wiki/wiki/regions-Chatriaia) · [Gandaritis](/Tarnholm/ris-wiki/wiki/regions-Gandaritis) · [Glausaia](/Tarnholm/ris-wiki/wiki/regions-Glausaia) · [Gouraia](/Tarnholm/ris-wiki/wiki/regions-Gouraia) · [Hesperos Assakenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Assakenia) · [Hydaspes](/Tarnholm/ris-wiki/wiki/regions-Hydaspes) · [Indos](/Tarnholm/ris-wiki/wiki/regions-Indos) · [Kaspeiraia](/Tarnholm/ris-wiki/wiki/regions-Kaspeiraia) · [Kathaia](/Tarnholm/ris-wiki/wiki/regions-Kathaia) · [Kounindia](/Tarnholm/ris-wiki/wiki/regions-Kounindia) · [Mallia](/Tarnholm/ris-wiki/wiki/regions-Mallia) · [Mousikania](/Tarnholm/ris-wiki/wiki/regions-Mousikania) · [Pandoouia](/Tarnholm/ris-wiki/wiki/regions-Pandoouia) · [Patalene](/Tarnholm/ris-wiki/wiki/regions-Patalene) · [Portikania](/Tarnholm/ris-wiki/wiki/regions-Portikania) · [Samboia](/Tarnholm/ris-wiki/wiki/regions-Samboia) · [Sibia](/Tarnholm/ris-wiki/wiki/regions-Sibia) · [Sogdia-Indos](/Tarnholm/ris-wiki/wiki/regions-Sogdia-Indos) · [Sopeitheia](/Tarnholm/ris-wiki/wiki/regions-Sopeitheia) · [Sydrakaia](/Tarnholm/ris-wiki/wiki/regions-Sydrakaia) · [Syrastrene](/Tarnholm/ris-wiki/wiki/regions-Syrastrene) · [The Road to Methora](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Methora) · [The Road to Palibothra](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Palibothra)
 
 </details>
 
 <details>
-<summary>Minority — 2 regions</summary>
+<summary>Minority: 2 regions</summary>
 
 [Dioskoridou Nesos](/Tarnholm/ris-wiki/wiki/regions-Dioskoridou_Nesos) · [Kapisene](/Tarnholm/ris-wiki/wiki/regions-Kapisene)
 
@@ -76,7 +76,7 @@ Part of the Indian group. Held in **34** of 1,305 regions · its people live in 
 
 </details>
 
-In **2** regions its people live but do not hold the belief — [Gedrosia](/Tarnholm/ris-wiki/wiki/regions-Gedrosia), [Oreitaia](/Tarnholm/ris-wiki/wiki/regions-Oreitaia).
+In **2** regions its people live but do not hold the belief: [Gedrosia](/Tarnholm/ris-wiki/wiki/regions-Gedrosia), [Oreitaia](/Tarnholm/ris-wiki/wiki/regions-Oreitaia).
 
 ## Who follows it
 
@@ -101,7 +101,7 @@ These buildings strengthen the belief where it is already held. How much they ad
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
+These buildings add the belief only where it is **not** held yet; that is how it spreads to new regions:
 
 | Where | What |
 |---|---|

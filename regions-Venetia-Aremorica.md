@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Venetium](/Tarnholm/ris-wiki/wiki/settlements-Venetium)**, held at the campaign start by [Veneti (Gauls)](/Tarnholm/ris-wiki/wiki/factions-veneti_gallia) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**. That page has the town —
+**Its settlement is [Venetium](/Tarnholm/ris-wiki/wiki/settlements-Venetium)**, held at the campaign start by [Veneti (Gauls)](/Tarnholm/ris-wiki/wiki/factions-veneti_gallia) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Salt ×3, Timber ×3, Lead ×2, Tin ×2

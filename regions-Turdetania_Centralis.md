@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Carmo](/Tarnholm/ris-wiki/wiki/settlements-Carmo)**, held at the campaign start by [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)) — **their capital**. That page has the town —
+**Its settlement is [Carmo](/Tarnholm/ris-wiki/wiki/settlements-Carmo)**, held at the campaign start by [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 100% · **Trade goods:** Olives ×4, Grain ×2, Pottery

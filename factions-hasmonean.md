@@ -19,8 +19,8 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/judaean.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean)
 - **0** settlements
 - **0** characters
-- **15** faction units
-- **431** regional units
+- **[15 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -35,6 +35,12 @@ Hasmonean Kingdom's homeland is **1** region. Only there can it install the [Hom
 ![Homeland of Hasmonean Kingdom](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-40b7146f2ded.webp)
 
 [Ioudaia](/Tarnholm/ris-wiki/wiki/regions-Ioudaia)
+
+## Starting diplomacy
+
+Hasmonean Kingdom begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Reforms
 

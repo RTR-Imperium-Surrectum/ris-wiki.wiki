@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Trapezous](/Tarnholm/ris-wiki/wiki/settlements-Trapezous)**, held at the campaign start by [Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**. That page has the town —
+**Its settlement is [Trapezous](/Tarnholm/ris-wiki/wiki/settlements-Trapezous)**, held at the campaign start by [Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 80%, [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) 20% · **Trade goods:** Timber ×3, Fish, Silk, Grapes

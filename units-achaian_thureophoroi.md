@@ -44,7 +44,7 @@ Therefore, these men are equipped with normal-sized Thureos shields, javelins an
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 12 against 11.
+> Its **secondary** attack is the stronger one: 12 against 11.
 
 | | Primary | Secondary |
 |---|---|---|

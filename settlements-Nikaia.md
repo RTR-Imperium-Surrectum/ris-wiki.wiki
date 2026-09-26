@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Notia Bithynia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bithynia)**, held at the campaign start by [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**.
+The settlement of the region of **[Notia Bithynia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bithynia)**, held at the campaign start by [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,000 · **Buildings:** 11
 
@@ -48,7 +48,7 @@ The settlement of the region of **[Notia Bithynia](/Tarnholm/ris-wiki/wiki/regio
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_infantry_guard.png" alt="" width="41" height="56"> | [**Thracian Infantry Guard**](/Tarnholm/ris-wiki/wiki/units-thracian_infantry_guard) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,119 | 776 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thracian_peltasts.png" alt="" width="41" height="56"> | [**Thracian Peltasts**](/Tarnholm/ris-wiki/wiki/units-thracian_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,029 | 377 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

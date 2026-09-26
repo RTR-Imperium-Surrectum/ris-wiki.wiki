@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Binagara](/Tarnholm/ris-wiki/wiki/settlements-Binagara)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Binagara](/Tarnholm/ris-wiki/wiki/settlements-Binagara)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) 80%, [Indo-Greek](/Tarnholm/ris-wiki/wiki/religions-indo_greek) 20% · **Trade goods:** Dates ×3, Honey ×3, Dyes ×2, Livestock ×2, Spices ×2

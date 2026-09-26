@@ -27,7 +27,7 @@ This form of government is only available in specific regions per factions, othe
 | Build time | 1 turn |
 | Minimum settlement | town |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - The region is your faction's own [homeland](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland)
 - Only one government building per settlement: no other may already be built or being built here
@@ -41,11 +41,11 @@ This form of government is only available in specific regions per factions, othe
 <details>
 <summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +1 population growth — only when [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- +1 population growth, only when [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
-**Religious belief** — spreads 42 beliefs, by how much depending on what the region already believes.
+**Religious belief:** spreads 42 beliefs, by how much depending on what the region already believes.
 
 <details>
 <summary>Show the 42 beliefs</summary>
@@ -95,7 +95,7 @@ This form of government is only available in specific regions per factions, othe
 
 </details>
 
-**Recruitment** — unlocks 690 units. Which of them you can actually raise depends on your faction, your government and the region.
+**Recruitment:** unlocks 690 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 <details>
 <summary>Show the 690 units</summary>

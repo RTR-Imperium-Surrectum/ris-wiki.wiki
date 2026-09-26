@@ -27,7 +27,7 @@ By constructing this building, your garrison will withdraw from this settlement 
 | Build time | 1 turn |
 | Minimum settlement | town |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
 - Only one government building per settlement: no other may already be built or being built here
 - This settlement is not your capital
@@ -35,6 +35,6 @@ By constructing this building, your garrison will withdraw from this settlement 
 
 No direct effects.
 
-> **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately: this is not reversible by demolition in every case.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

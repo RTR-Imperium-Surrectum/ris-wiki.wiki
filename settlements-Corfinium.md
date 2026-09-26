@@ -35,7 +35,7 @@ The settlement of the region of **[Paelignia-Marsica](/Tarnholm/ris-wiki/wiki/re
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabellian_slingers.png" alt="" width="41" height="56"> | [**Sabellian Slingers**](/Tarnholm/ris-wiki/wiki/units-sabellian_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,160 | 425 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabellian_spearmen.png" alt="" width="41" height="56"> | [**Sabellian Spearmen**](/Tarnholm/ris-wiki/wiki/units-sabellian_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,480 | 542 |
 
-**9 more units once the building is up** — greyed out, with what each needs.
+**9 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

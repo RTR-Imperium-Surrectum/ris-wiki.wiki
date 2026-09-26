@@ -95,7 +95,7 @@ offered by **2 pools** covering **18 regions**, at **3,272 dn** to hire and **0 
 
 ![Where Mercenary Cappadocian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-3cdfaeaafe29.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 18 regions where this unit appears in a mercenary pool</summary>

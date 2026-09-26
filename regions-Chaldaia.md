@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Charmande](/Tarnholm/ris-wiki/wiki/settlements-Charmande)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
+**Its settlement is [Charmande](/Tarnholm/ris-wiki/wiki/settlements-Charmande)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 90%, [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) 10% · **Trade goods:** Pitch, Bitumen & Tars ×4, Horses

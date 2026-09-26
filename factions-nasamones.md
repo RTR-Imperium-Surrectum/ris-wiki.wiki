@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan)
-- **2** settlements
-- capital **Augila**
+- **[2 settlements](#starting-settlements)**
+- capital **[Augila](/Tarnholm/ris-wiki/wiki/settlements-Augila)**
 - **3,600** people
-- **2** characters
-- **12** faction units
-- **434** regional units
+- **[2 characters](#starting-characters)**
+- **[12 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -44,9 +44,9 @@ Nasamones begins with **2 settlements** and **3,600** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Augila](/Tarnholm/ris-wiki/wiki/settlements-Augila), in [Nasamonia](/Tarnholm/ris-wiki/wiki/regions-Nasamonia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
+**[Augila](/Tarnholm/ris-wiki/wiki/settlements-Augila), in [Nasamonia](/Tarnholm/ris-wiki/wiki/regions-Nasamonia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
 
-**[Castrum Psyllorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Psyllorum), in [Psyllia](/Tarnholm/ris-wiki/wiki/regions-Psyllia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
+**[Castrum Psyllorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Psyllorum), in [Psyllia](/Tarnholm/ris-wiki/wiki/regions-Psyllia)**: [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region)
 
 </details>
 
@@ -57,6 +57,12 @@ Nasamones's homeland is **1** region. Only there can it install the [Homeland](/
 ![Homeland of Nasamones](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-e12dd5cacf7e.webp)
 
 [Nasamonia](/Tarnholm/ris-wiki/wiki/regions-Nasamonia)
+
+## Starting diplomacy
+
+Nasamones begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

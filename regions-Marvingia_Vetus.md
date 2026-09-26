@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Marvingium](/Tarnholm/ris-wiki/wiki/settlements-Marvingium)**, held at the campaign start by [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)). That page has the town —
+**Its settlement is [Marvingium](/Tarnholm/ris-wiki/wiki/settlements-Marvingium)**, held at the campaign start by [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 85%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 15% · **Trade goods:** Salt ×3, Honey ×2, Flax

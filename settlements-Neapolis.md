@@ -42,7 +42,7 @@ The settlement of the region of **[Parthenope](/Tarnholm/ris-wiki/wiki/regions-P
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_light_cavalry.png" alt="" width="41" height="56"> | [**Oscan Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-oscan_light_cavalry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,444 | 581 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_spearmen.png" alt="" width="41" height="56"> | [**Oscan Spearmen**](/Tarnholm/ris-wiki/wiki/units-oscan_spearmen) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,394 | 510 |
 
-**9 more units once the building is up** — greyed out, with what each needs.
+**9 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

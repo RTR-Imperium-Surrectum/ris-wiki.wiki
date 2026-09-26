@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Poetovio](/Tarnholm/ris-wiki/wiki/settlements-Poetovio)**, held at the campaign start by [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**. That page has the town —
+**Its settlement is [Poetovio](/Tarnholm/ris-wiki/wiki/settlements-Poetovio)**, held at the campaign start by [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**. That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 70%, [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) 30% · **Trade goods:** Sheep ×3, Amber ×2, Grapes

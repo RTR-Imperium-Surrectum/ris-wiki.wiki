@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Tecelia](/Tarnholm/ris-wiki/wiki/settlements-Tecelia)**, held at the campaign start by [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)). That page has the town —
+**Its settlement is [Tecelia](/Tarnholm/ris-wiki/wiki/settlements-Tecelia)**, held at the campaign start by [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 100% · **Trade goods:** Flax, Livestock

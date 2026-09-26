@@ -30,7 +30,7 @@ The Sardi tribes were the fiercely independent, indigenous inhabitants of Sardin
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 10 against 8.
+> Its **secondary** attack is the stronger one: 10 against 8.
 
 | | Primary | Secondary |
 |---|---|---|
@@ -85,7 +85,7 @@ offered by **3 pools** covering **11 regions**, at **3,148–3,511 dn** to hire 
 
 ![Where Mercenary Sardinian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-7150cf5b89ab.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 

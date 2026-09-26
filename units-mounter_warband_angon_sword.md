@@ -32,7 +32,7 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 17 against 15.
+> Its **secondary** attack is the stronger one: 17 against 15.
 
 | | Primary | Secondary |
 |---|---|---|

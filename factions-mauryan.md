@@ -19,12 +19,12 @@
 - difficulty **Medium**
 - **[Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/indian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Indian](/Tarnholm/ris-wiki/wiki/religions-indian)
-- **6** settlements
-- capital **The Road to Palibothra**
+- **[6 settlements](#starting-settlements)**
+- capital **[The Road to Palibothra](/Tarnholm/ris-wiki/wiki/settlements-The_Road_to_Palibothra)**
 - **35,700** people
-- **1** character
-- **17** faction units
-- **431** regional units
+- **[1 character](#starting-characters)**
+- **[17 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -62,17 +62,17 @@ Maurya Empire begins with **6 settlements** and **35,700** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[The Road to Palibothra](/Tarnholm/ris-wiki/wiki/settlements-The_Road_to_Palibothra)** — [Local Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-autonomous_mint), [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Assart Clearings (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Large Glass Reworking Shop (Urban)](/Tarnholm/ris-wiki/wiki/buildings-glass_production)
+**[The Road to Palibothra](/Tarnholm/ris-wiki/wiki/settlements-The_Road_to_Palibothra)**: [Local Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-autonomous_mint), [Small Treasury](/Tarnholm/ris-wiki/wiki/buildings-capital_treasury), [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Assart Clearings (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Large Glass Reworking Shop (Urban)](/Tarnholm/ris-wiki/wiki/buildings-glass_production)
 
-**[The Road to Methora](/Tarnholm/ris-wiki/wiki/settlements-The_Road_to_Methora)** — [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Assart Clearings (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Spice Stall (Urban)](/Tarnholm/ris-wiki/wiki/buildings-spices_trading), [Ivory Workshop (Rural)](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade)
+**[The Road to Methora](/Tarnholm/ris-wiki/wiki/settlements-The_Road_to_Methora)**: [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Assart Clearings (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Spice Stall (Urban)](/Tarnholm/ris-wiki/wiki/buildings-spices_trading), [Ivory Workshop (Rural)](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade)
 
-**[Audoumbara](/Tarnholm/ris-wiki/wiki/settlements-Audoumbara), in [Audoumbaria](/Tarnholm/ris-wiki/wiki/regions-Audoumbaria)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Elephant Hunters (Rural)](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade)
+**[Audoumbara](/Tarnholm/ris-wiki/wiki/settlements-Audoumbara), in [Audoumbaria](/Tarnholm/ris-wiki/wiki/regions-Audoumbaria)**: [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Elephant Hunters (Rural)](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade)
 
-**[Pimprama](/Tarnholm/ris-wiki/wiki/settlements-Pimprama), in [Adraistaia](/Tarnholm/ris-wiki/wiki/regions-Adraistaia)** — [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Direct Rule, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Assart Clearings (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Brewing Quarter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-grain_industry)
+**[Pimprama](/Tarnholm/ris-wiki/wiki/settlements-Pimprama), in [Adraistaia](/Tarnholm/ris-wiki/wiki/regions-Adraistaia)**: [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses), Direct Rule, [Sewers (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Assart Clearings (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Brewing Quarter (Urban)](/Tarnholm/ris-wiki/wiki/buildings-grain_industry)
 
-**[Sangala](/Tarnholm/ris-wiki/wiki/settlements-Sangala), in [Kathaia](/Tarnholm/ris-wiki/wiki/regions-Kathaia)** — [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry)
+**[Sangala](/Tarnholm/ris-wiki/wiki/settlements-Sangala), in [Kathaia](/Tarnholm/ris-wiki/wiki/regions-Kathaia)**: [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-agroforestry)
 
-**[Kounindapolis](/Tarnholm/ris-wiki/wiki/settlements-Kounindapolis), in [Kounindia](/Tarnholm/ris-wiki/wiki/regions-Kounindia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Elephant Hunters (Rural)](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade)
+**[Kounindapolis](/Tarnholm/ris-wiki/wiki/settlements-Kounindapolis), in [Kounindia](/Tarnholm/ris-wiki/wiki/regions-Kounindia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Direct Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Slash and Burn (Crops)](/Tarnholm/ris-wiki/wiki/buildings-shifting_cultivation), [Elephant Hunters (Rural)](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade)
 
 </details>
 
@@ -83,6 +83,14 @@ Maurya Empire's homeland is **2** regions. Only there can it install the [Homela
 ![Homeland of Maurya Empire](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-f9228b9ba8dc.webp)
 
 [The Road to Methora](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Methora) · [The Road to Palibothra](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Palibothra)
+
+## Starting diplomacy
+
+**At war with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/indians.png" alt="" width="24" height="24" style="vertical-align:middle"> Indians](/Tarnholm/ris-wiki/wiki/factions-indians)
+
+Allied to no one.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

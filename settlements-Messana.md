@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Mamertina](/Tarnholm/ris-wiki/wiki/regions-Mamertina)**, held at the campaign start by [Mamertines](/Tarnholm/ris-wiki/wiki/factions-mamertines) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)) — **their capital**.
+The settlement of the region of **[Mamertina](/Tarnholm/ris-wiki/wiki/regions-Mamertina)**, held at the campaign start by [Mamertines](/Tarnholm/ris-wiki/wiki/factions-mamertines) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,100 · **Buildings:** 11
 
@@ -45,7 +45,7 @@ The settlement of the region of **[Mamertina](/Tarnholm/ris-wiki/wiki/regions-Ma
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_light_cavalry.png" alt="" width="41" height="56"> | [**Oscan Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-oscan_light_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,444 | 581 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/oscan_spearmen.png" alt="" width="41" height="56"> | [**Oscan Spearmen**](/Tarnholm/ris-wiki/wiki/units-oscan_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,394 | 510 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

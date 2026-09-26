@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Halikarnassos](/Tarnholm/ris-wiki/wiki/settlements-Halikarnassos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
+**Its settlement is [Halikarnassos](/Tarnholm/ris-wiki/wiki/settlements-Halikarnassos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 60%, [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) 40% · **Trade goods:** Fish ×2, Fruits ×2, Timber, Grapes

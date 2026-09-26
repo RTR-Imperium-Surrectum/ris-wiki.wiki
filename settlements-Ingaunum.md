@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Ingaunia](/Tarnholm/ris-wiki/wiki/regions-Ingaunia)**, held at the campaign start by [Ingauni](/Tarnholm/ris-wiki/wiki/factions-ingauni) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
+The settlement of the region of **[Ingaunia](/Tarnholm/ris-wiki/wiki/regions-Ingaunia)**, held at the campaign start by [Ingauni](/Tarnholm/ris-wiki/wiki/factions-ingauni) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,600 · **Buildings:** 12
 
@@ -59,7 +59,7 @@ The settlement of the region of **[Ingaunia](/Tarnholm/ris-wiki/wiki/regions-Ing
 
 </details>
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

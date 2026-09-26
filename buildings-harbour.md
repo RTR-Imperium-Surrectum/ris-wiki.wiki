@@ -23,9 +23,9 @@ This building allows constructing one level above the max natural port level. Se
 | Build time | 6 turns |
 | Minimum settlement | large town |
 
-**Requirements** — all of these must hold before this level can be built.
+**Requirements:** all of these must hold before this level can be built.
 
-- Depends on the region's harbour and what is built here — see the full conditions below
+- Depends on the region's harbour and what is built here (see the full conditions below)
 
 <details>
 <summary>Show the full conditions</summary>
@@ -53,12 +53,12 @@ This building allows constructing one level above the max natural port level. Se
 <details>
 <summary>Show 3 effects that apply only in some circumstances</summary>
 
-- Enables building a Trade Port (tier 1) in this region which would otherwise not be able to build a seaport — only when the region has [no natural harbour](/Tarnholm/ris-wiki/wiki/tags-ports#no-natural-harbour)
-- Enables building a Shipwright (tier 2) in this region which would otherwise be limited to tier 1 — only when the region has [natural harbour up to Trade Port](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port)
-- Enables building a Dockyard (tier 3) in this region which would otherwise be limited to tier 2 — only when the region has [natural harbour up to Shipwright](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright)
+- Enables building a Trade Port (tier 1) in this region which would otherwise not be able to build a seaport, only when the region has [no natural harbour](/Tarnholm/ris-wiki/wiki/tags-ports#no-natural-harbour)
+- Enables building a Shipwright (tier 2) in this region which would otherwise be limited to tier 1, only when the region has [natural harbour up to Trade Port](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port)
+- Enables building a Dockyard (tier 3) in this region which would otherwise be limited to tier 2, only when the region has [natural harbour up to Shipwright](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright)
 
 </details>
 
-> **Excludes:** building this rules out River Ports at River Ports or above. Choose deliberately — this is not reversible by demolition in every case.
+> **Excludes:** building this rules out River Ports at River Ports or above. Choose deliberately: this is not reversible by demolition in every case.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

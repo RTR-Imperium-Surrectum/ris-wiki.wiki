@@ -30,7 +30,7 @@ Spartan cavalry did exist, but these were not the Spartan elite themselves: whil
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 10 against 8.
+> Its **secondary** attack is the stronger one: 10 against 8.
 
 | | Primary | Secondary |
 |---|---|---|

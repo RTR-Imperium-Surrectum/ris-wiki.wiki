@@ -64,7 +64,7 @@ Chariots had a long history in the East. As warfare changed, so did their form a
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 17 against 13.
+> Its **secondary** attack is the stronger one: 17 against 13.
 
 | | Primary | Secondary |
 |---|---|---|
@@ -120,7 +120,7 @@ offered by **1 pool** covering **8 regions**, at **11,658 dn** to hire and **3 e
 
 ![Where Mercenary Pontic Scythed Chariots can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5b2f0b85c899.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 <details>
 <summary>The 8 regions where this unit appears in a mercenary pool</summary>

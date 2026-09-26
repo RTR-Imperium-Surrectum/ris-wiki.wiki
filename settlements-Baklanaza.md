@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia)**, held at the campaign start by [Thamud](/Tarnholm/ris-wiki/wiki/factions-thamud) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)) — **their capital**.
+The settlement of the region of **[Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia)**, held at the campaign start by [Thamud](/Tarnholm/ris-wiki/wiki/factions-thamud) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,700 · **Buildings:** 10
 
@@ -59,7 +59,7 @@ The settlement of the region of **[Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-T
 
 </details>
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

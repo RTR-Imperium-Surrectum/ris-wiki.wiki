@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**63** traits that appear only on diplomats, spies and assassins — the skill ladders
+**63** traits that appear only on diplomats, spies and assassins: the skill ladders
 and habits of the characters who work alone. Traits open to every character type,
 agents included, are in the main dictionary.
 
@@ -15,7 +15,7 @@ Appears on diplomats · at most **3** characters may hold it.
 > This man's wife is considered upright, and a good example of what feminine behaviour should be.
 
 <details>
-<summary>How it is gained — at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -38,15 +38,15 @@ Appears on spies · **2** levels · pulls against [Foolish Conspirator](/Tarnhol
 <details>
 <summary>What the game says at each level</summary>
 
-**Agent of Chaos** — This spy has mastered the art of inciting revolts, knowing precisely which rumours to incite and which lies to encourage. His skills allow him to turn even the most loyal city against its masters.
+**Agent of Chaos**: This spy has mastered the art of inciting revolts, knowing precisely which rumours to incite and which lies to encourage. His skills allow him to turn even the most loyal city against its masters.
 
-**Master of Insurrections** — Having orchestrated revolts from the shadows for years, this man is the right person to destroy a city from within. Whether through manipulation of the masses or outright sabotage, his presence alone is enough to spark a revolution.
+**Master of Insurrections**: Having orchestrated revolts from the shadows for years, this man is the right person to destroy a city from within. Whether through manipulation of the masses or outright sabotage, his presence alone is enough to spark a revolution.
 
 
 </details>
 
 <details>
-<summary>How it is gained — insurrection</summary>
+<summary>How it is gained: insurrection</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -69,17 +69,17 @@ Appears on diplomats · **3** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Bilingual** — This man speaks both his people's tongue, plus another foreign one which makes it useful when negotiating treaties.
+**Bilingual**: This man speaks both his people's tongue, plus another foreign one which makes it useful when negotiating treaties.
 
-**Multilingual** — This man can speak fluently in several languages, making his work in foreign cities and kingdoms much more effective.
+**Multilingual**: This man can speak fluently in several languages, making his work in foreign cities and kingdoms much more effective.
 
-**Translator** — This man is fluent in most major dialects throughout Europe, Africa, Asia Minor and the Middle East.
+**Translator**: This man is fluent in most major dialects throughout Europe, Africa, Asia Minor and the Middle East.
 
 
 </details>
 
 <details>
-<summary>How it is gained — when the agent is trained</summary>
+<summary>How it is gained: when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -105,19 +105,19 @@ Appears on diplomats · **4** levels · pulls against [Tactful](/Tarnholm/ris-wi
 <details>
 <summary>What the game says at each level</summary>
 
-**Bland Negotiator** — This man doesn't offend anyone...and doesn't impress them either.
+**Bland Negotiator**: This man doesn't offend anyone...and doesn't impress them either.
 
-**Tactless Negotiator** — Lacking skill in the way he deals with most situations, this man has a talent for saying the exact wrong thing at the worst possible time.
+**Tactless Negotiator**: Lacking skill in the way he deals with most situations, this man has a talent for saying the exact wrong thing at the worst possible time.
 
-**Discourteous** — Foreign manners and customs are not to this man's taste, and he lets foreigners know this in no uncertain terms.
+**Discourteous**: Foreign manners and customs are not to this man's taste, and he lets foreigners know this in no uncertain terms.
 
-**Undiplomatic** — This man has a talent for saying exactly the wrong thing when negotiating even the most delicate of treaties.
+**Undiplomatic**: This man has a talent for saying exactly the wrong thing when negotiating even the most delicate of treaties.
 
 
 </details>
 
 <details>
-<summary>How it is gained and lost — on a bribery mission, on a diplomatic mission</summary>
+<summary>How it is gained and lost: on a bribery mission, on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -139,7 +139,7 @@ Appears on diplomats · at most **1** character may hold it.
 > This well-meaning diplomat organized a meeting with an Iberian chief, neglecting to mention the armed Carthaginian escorts who were just a little too eager to greet their guests. He inadvertently turned a diplomatic gathering into a confusing encounter, leaving the Celtiberians both concerned and amused, and earning him a reputation for unexpected surprises.
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -158,7 +158,7 @@ Appears on diplomats · at most **1** character may hold it.
 > In a bid to earn the respect of the fierce Celtiberians, this diplomat found himself thrust into a mock duel, with his sword in hand. Contrary to what was expected, he emerged victorious, to the audience’s amusement. Now, he’s a celebrated figure in Celtiberian halls, known as the “Champion".
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -181,17 +181,17 @@ Appears on diplomats · **3** levels · pulls against [Tolerant](/Tarnholm/ris-w
 <details>
 <summary>What the game says at each level</summary>
 
-**Cultural Beliefs** — When one grows up being subjected to only one culture, accepting the others is always very difficult.
+**Cultural Beliefs**: When one grows up being subjected to only one culture, accepting the others is always very difficult.
 
-**Intolerant to Other Cultures** — This man is intolerant enough of other cultures to the point of constantly mocking their traditions and customs.
+**Intolerant to Other Cultures**: This man is intolerant enough of other cultures to the point of constantly mocking their traditions and customs.
 
-**Hates Other Cultures** — This man hates other cultures to the point of using their traditions and customs as derogatory terms.
+**Hates Other Cultures**: This man hates other cultures to the point of using their traditions and customs as derogatory terms.
 
 
 </details>
 
 <details>
-<summary>How it is gained — when the agent is trained, at the end of the character's turn</summary>
+<summary>How it is gained: when the agent is trained, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -218,15 +218,15 @@ Appears on assassins · **5** levels · pulls against [Inept Poisoner](/Tarnholm
 <details>
 <summary>What the game says at each level</summary>
 
-**Cutthroat** — People die. Sometimes this man just happens to be nearby when it happens.
+**Cutthroat**: People die. Sometimes this man just happens to be nearby when it happens.
 
-**Murderer** — Killing has become second nature to this man. He has no qualms about removing 'targets'.
+**Murderer**: Killing has become second nature to this man. He has no qualms about removing 'targets'.
 
-**Superior Assassin** — Is this man an assassin, or do targets conveniently die when he is near? Who can tell?
+**Superior Assassin**: Is this man an assassin, or do targets conveniently die when he is near? Who can tell?
 
-**Expert Assassin** — If you want a nice clean job, or have a particularly difficult assignment, this is your man.
+**Expert Assassin**: If you want a nice clean job, or have a particularly difficult assignment, this is your man.
 
-**Master Assassin** — A true master brings art to his work. This man's art is sudden death, and his targets don’t even have time to realize they’ve been marked for death.
+**Master Assassin**: A true master brings art to his work. This man's art is sudden death, and his targets don’t even have time to realize they’ve been marked for death.
 
 
 </details>
@@ -234,7 +234,7 @@ Appears on assassins · **5** levels · pulls against [Inept Poisoner](/Tarnholm
 Retinue whose arrival is tied to this trait: [Famed Champion](/Tarnholm/ris-wiki/wiki/ancillaries-f#famed-champion), [Poisoner](/Tarnholm/ris-wiki/wiki/ancillaries-p#poisoner), [Sicilian Exile](/Tarnholm/ris-wiki/wiki/ancillaries-s#sicilian-exile).
 
 <details>
-<summary>How it is gained — on an assassination mission</summary>
+<summary>How it is gained: on an assassination mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -253,7 +253,7 @@ Appears on diplomats.
 > Some terrible rumors about this man sexual life have emerged and until now, he has been unable to completely supress them all.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -277,17 +277,17 @@ Appears on diplomats · **3** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Diplomatic Talent** — This man has shown a natural talent for tact and diplomacy since birth.
+**Diplomatic Talent**: This man has shown a natural talent for tact and diplomacy since birth.
 
-**Natural Born Diplomat** — This man was born with a talent for persuasion and diplomacy. He has potential.
+**Natural Born Diplomat**: This man was born with a talent for persuasion and diplomacy. He has potential.
 
-**Diplomatic Genius** — This man is a born genius with languages, negotiation, tact and diplomacy. With experience he could become a master of his art.
+**Diplomatic Genius**: This man is a born genius with languages, negotiation, tact and diplomacy. With experience he could become a master of his art.
 
 
 </details>
 
 <details>
-<summary>How it is gained — when the agent is trained</summary>
+<summary>How it is gained: when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -308,7 +308,7 @@ Appears on diplomats · at most **2** characters may hold it.
 > This Greek has adopted the barbaric Makedonian custom of drinking wine unmixed with water. Proper Greeks dilute their wine with water, but he drinks it straight like some northern barbarian, sipping unmixed wine until he can barely stand.
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -327,7 +327,7 @@ Appears on diplomats.
 > Good News! A new baby has been born and it is a girl. For sure she will bring honour to her family!
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -347,7 +347,7 @@ Appears on diplomats · at most **1** character may hold it.
 > Known for squeezing the lifeblood from his enemies, this man issues harsh demands that leave little room for counter-offers. After all, negotiation, in his mind, is simply another form of conquest.
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -366,7 +366,7 @@ Appears on diplomats.
 > This man has participated in many military campaigns, and has a result, he has more military training than most of his peers.
 
 <details>
-<summary>How it is gained — when the agent is trained</summary>
+<summary>How it is gained: when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -389,17 +389,17 @@ Appears on diplomats · **3** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Fresh Diplomat** — Having being recently chosen by his people as their envoy, this man is full of enthusiasm and good intentions. He’s not entirely sure which fork to use at a banquet or how to spot a poisoned chalice, but by the gods, he will learn.
+**Fresh Diplomat**: Having being recently chosen by his people as their envoy, this man is full of enthusiasm and good intentions. He’s not entirely sure which fork to use at a banquet or how to spot a poisoned chalice, but by the gods, he will learn.
 
-**Experienced Diplomat** — After surviving countless banquets and discussing numerous diplomatic deals, this man has developed the charm and posture needed for real diplomacy. His once-naive enthusiasm has been tempered by the harsh realities of negotiation.
+**Experienced Diplomat**: After surviving countless banquets and discussing numerous diplomatic deals, this man has developed the charm and posture needed for real diplomacy. His once-naive enthusiasm has been tempered by the harsh realities of negotiation.
 
-**Elder Statesman** — This man has slowed down a bit, with advancing age and declining health. He has accrued a certain wisdom through the years, however, and his opinions are given due respect.
+**Elder Statesman**: This man has slowed down a bit, with advancing age and declining health. He has accrued a certain wisdom through the years, however, and his opinions are given due respect.
 
 
 </details>
 
 <details>
-<summary>How it is gained — when the agent is trained, at the end of the character's turn, ending a turn in a settlement, on a diplomatic mission</summary>
+<summary>How it is gained: when the agent is trained, at the end of the character's turn, ending a turn in a settlement, on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -437,7 +437,7 @@ Appears on diplomats · at most **1** character may hold it · never on 1 of the
 </details>
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -463,7 +463,7 @@ Appears on diplomats · at most **1** character may hold it · never on 1 of the
 </details>
 
 <details>
-<summary>How it is gained — on a bribery mission</summary>
+<summary>How it is gained: on a bribery mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -483,7 +483,7 @@ Appears on diplomats · at most **1** character may hold it.
 > Hoping to win over a Roman envoy, this diplomat thought it wise to reciprocate a gift of fine wine with Carthaginian honeyed dates. However, the Romans found the sweetness overwhelming and baffling, leaving him with the title “The Honey-Giver”. He learned the hard way that not all gifts are equally appreciated.
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -506,17 +506,17 @@ Appears on assassins · **3** levels · pulls against [Cutthroat](/Tarnholm/ris-
 <details>
 <summary>What the game says at each level</summary>
 
-**Inept Poisoner** — This man shows little appetite for the business of assassination as his victims show little inclination to die!
+**Inept Poisoner**: This man shows little appetite for the business of assassination as his victims show little inclination to die!
 
-**Clumsy Assassin** — This man would like to think he helps people into the afterlife. He's lying to himself.
+**Clumsy Assassin**: This man would like to think he helps people into the afterlife. He's lying to himself.
 
-**Useless Assassin** — A greater danger to himself than any target, this man shouldn't be allowed to play with sharp objects.
+**Useless Assassin**: A greater danger to himself than any target, this man shouldn't be allowed to play with sharp objects.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on an assassination mission</summary>
+<summary>How it is gained: on an assassination mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -542,7 +542,7 @@ Appears on diplomats · at most **1** character may hold it · never on 3 of the
 </details>
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -564,7 +564,7 @@ Appears on diplomats · at most **1** character may hold it.
 > In an unfortunate slip of the tongue, this diplomat unwittingly insulted his Iberian hosts by remarking how “primitive” their coinage appeared while talking with Carthaginian friends which was overheard by others.
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -590,7 +590,7 @@ Appears on diplomats · at most **1** character may hold it · never on 3 of the
 </details>
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -610,7 +610,7 @@ Appears on diplomats.
 > While negotiating a treaty, this man was discovered lying about the issue in question in order to get a more favourable agreement for him.
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -629,7 +629,7 @@ Appears on diplomats · at most **1** character may hold it.
 > Hoping to impress a Libyan chieftain, this diplomat presented a live lion as a gift, thinking it would symbolize strength and respect. What he didn’t anticipate was that the lion had a mind of its own and a liking for running amok. As the magnificent beast darted through the camp, chaos erupted, and rather than respect, the chieftain's laughter rang loud and clear. Forever remembered as the “Lion Diplomat,” he gained a reputation for courage, and for bringing a bit too much excitement to the negotiations.
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -649,7 +649,7 @@ Appears on diplomats · pulls against [Retired Ambassador](/Tarnholm/ris-wiki/wi
 > This diplomat has turned this city into his residence for meetings and important discussion; this gives the inhabitants an impression of the power of their rulers, and enemies who attempt to sway them may find it more difficult. Also, his assistants and allies in town provide him with additional security and information that he would not receive if traveling.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -668,7 +668,7 @@ Appears on diplomats.
 > Sadly, a few days after giving birth to the child, the baby passed away... Many women died in pregnancy and childbirth, and infants who were born often did not survive the first few months.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -688,7 +688,7 @@ Appears on diplomats · at most **1** character may hold it.
 > While negotiating with Thracian emissaries and participating in countless toasts, this man emerged from the festivities with a foggy memory and a renewed sense of camaraderie. Though he hardly remembers the night, the Thracians now consider him one of their own.
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -707,7 +707,7 @@ Appears on diplomats · at most **3** characters may hold it.
 > Truly, his wife is a beauty to behold, but must she counsel her husband on all his affairs? And what a better way to undermine the authority of a man than to ridicule him for being under a woman’s thumb? His reputation suffer as a result.
 
 <details>
-<summary>How it is gained — at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -727,7 +727,7 @@ Appears on diplomats · at most **3** characters may hold it.
 > No union is more profound than marriage, for it embodies the highest ideals of love, fidelity, devotion, sacrifice, and family.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -754,7 +754,7 @@ Appears on diplomats · at most **1** character may hold it · never on 3 of the
 </details>
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -780,7 +780,7 @@ Appears on diplomats · at most **1** character may hold it · never on 3 of the
 </details>
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -799,7 +799,7 @@ Appears on diplomats.
 > While on a diplomat mission, this man encountered a very attractive woman and made her his lover. The relationship is stable but the couple does not live together openly and the relationship is mostly a secret. Regardless, this man is happy and this is having a positive effect on the way he treats other people.
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -821,15 +821,15 @@ Appears on diplomats · **2** levels · at most **4** characters may hold it.
 <details>
 <summary>What the game says at each level</summary>
 
-**Object of Rumors** — Be it true or not, many whisper in the streets that this man has committed some terrible deeds...
+**Object of Rumors**: Be it true or not, many whisper in the streets that this man has committed some terrible deeds...
 
-**Discredited Envoy** — Multiple witnesses have claimed that this man is worse than a thief. His reputation has fallen faster than the price of olive oil during harvest season.
+**Discredited Envoy**: Multiple witnesses have claimed that this man is worse than a thief. His reputation has fallen faster than the price of olive oil during harvest season.
 
 
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -853,17 +853,17 @@ Appears on diplomats · **3** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Outgoing** — A naturally social skill, this man has a friendly personality and everywhere he goes, he makes a new friend!
+**Outgoing**: A naturally social skill, this man has a friendly personality and everywhere he goes, he makes a new friend!
 
-**Gregarious Diplomat** — A naturally social person, this man’s ability to form alliances is as natural as breathing.
+**Gregarious Diplomat**: A naturally social person, this man’s ability to form alliances is as natural as breathing.
 
-**Manipulator of the Masses** — This man is an expert in public speeches, he can make the people love or hate whomever he chooses.
+**Manipulator of the Masses**: This man is an expert in public speeches, he can make the people love or hate whomever he chooses.
 
 
 </details>
 
 <details>
-<summary>How it is gained — when the agent is trained, ending a turn in a settlement, on a diplomatic mission</summary>
+<summary>How it is gained: when the agent is trained, ending a turn in a settlement, on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -891,7 +891,7 @@ Appears on diplomats · never on 21 of the cultures.
 </details>
 
 <details>
-<summary>How it is gained — when the agent is trained</summary>
+<summary>How it is gained: when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -910,7 +910,7 @@ Appears on diplomats · at most **4** characters may hold it.
 > By some stroke of fortune, this man survived a vicious plague that swept through the army. He now has no fear for himself, for the same man is never attacked twice, never at least fatally. And such persons not only receive the congratulations of others, but themselves also, in the elation of the moment, half entertain the vain hope that they are, for the future, safe from any disease whatsoever.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -933,17 +933,17 @@ Appears on diplomats · **3** levels · pulls against [Strong Language](/Tarnhol
 <details>
 <summary>What the game says at each level</summary>
 
-**Plausible** — This man can make many outrageous proposals seem perfectly reasonable.
+**Plausible**: This man can make many outrageous proposals seem perfectly reasonable.
 
-**Slick** — This man could talk the hind legs off a wild ass and make it believe he was the beast's best friend.
+**Slick**: This man could talk the hind legs off a wild ass and make it believe he was the beast's best friend.
 
-**Smooth Talker** — This man could talk the birds down from the sky and convince them they wanted to be grounded all along.
+**Smooth Talker**: This man could talk the birds down from the sky and convince them they wanted to be grounded all along.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on coming of age, on a bribery mission, ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained: on coming of age, on a bribery mission, ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -969,17 +969,17 @@ Appears on spies · **3** levels · pulls against [Sneaky](/Tarnholm/ris-wiki/wi
 <details>
 <summary>What the game says at each level</summary>
 
-**Poor Spy** — It's all part of a quest for knowledge, not actual spying as such, honest!
+**Poor Spy**: It's all part of a quest for knowledge, not actual spying as such, honest!
 
-**Inferior Spy** — The arts of spying are far from being this man's forte. He might as well carry a big sign with "I'm a Spy!" written on it.
+**Inferior Spy**: The arts of spying are far from being this man's forte. He might as well carry a big sign with "I'm a Spy!" written on it.
 
-**Useless Spy** — The attempts of this man to be a spy are pathetic, almost embarrassing, which may be the only thing that saves him from death at the hands of his 'victims'.
+**Useless Spy**: The attempts of this man to be a spy are pathetic, almost embarrassing, which may be the only thing that saves him from death at the hands of his 'victims'.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on a spying mission</summary>
+<summary>How it is gained: on a spying mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -998,7 +998,7 @@ Appears on diplomats · at most **2** characters may hold it.
 > The Gods of fertility be praised! This man's wife is expecting a child!
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1021,7 +1021,7 @@ Appears on diplomats.
 > Good News! This man's wife gave birth to a healthy boy! Such a happy moment deserves to be commemorated!
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1048,7 +1048,7 @@ Appears on diplomats · at most **1** character may hold it · never on 1 of the
 </details>
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1074,7 +1074,7 @@ Appears on diplomats · at most **1** character may hold it · never on 4 of the
 </details>
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1094,7 +1094,7 @@ Appears on diplomats.
 > Powerful people often seek out to meet with him, in order to know his interesting views of the world and ask for some trustworthy advices. Even his enemies ask for tips before they stab him in the back.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, on a diplomatic mission</summary>
+<summary>How it is gained: ending a turn in a settlement, on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1115,7 +1115,7 @@ Appears on diplomats · pulls against [Local Ambassador](/Tarnholm/ris-wiki/wiki
 > Having packed his finest robes and last bottle of wine, this man has retired from politics.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1134,7 +1134,7 @@ Appears on diplomats · at most **5** characters may hold it.
 > This man's wife is adored by those who know her, she impresses every guest at your house and even the common folk speak fondly of her.
 
 <details>
-<summary>How it is gained — at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1161,7 +1161,7 @@ Appears on diplomats · at most **1** character may hold it · never on 1 of the
 </details>
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1181,7 +1181,7 @@ Appears on diplomats · at most **2** characters may hold it.
 > This man's wife has been sick for a while and appears to have difficulty falling pregnant.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1202,7 +1202,7 @@ Appears on assassins.
 > Raised near the docks of Carthage, pirates and smugglers are his allies when it comes to sneaky business at sea, and they’re always ready to raid an enemy ship or slip through a blockade unnoticed, in exchange for a cut of the loot.
 
 <details>
-<summary>How it is gained — when the agent is trained</summary>
+<summary>How it is gained: when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1227,15 +1227,15 @@ Appears on spies · **5** levels · pulls against [Poor Spy](/Tarnholm/ris-wiki/
 <details>
 <summary>What the game says at each level</summary>
 
-**Sneaky** — It's not spying, it's a quest for knowledge! Besides, who wouldn't want to know what their enemies eat for breakfast?
+**Sneaky**: It's not spying, it's a quest for knowledge! Besides, who wouldn't want to know what their enemies eat for breakfast?
 
-**Good Spy** — This man has a taste for reading other people's correspondence, stealing their secrets, and occasionally, poorly written love letters.
+**Good Spy**: This man has a taste for reading other people's correspondence, stealing their secrets, and occasionally, poorly written love letters.
 
-**Superior Spy** — The art of espionage is no mystery to this man, and neither are the secrets of his enemies!
+**Superior Spy**: The art of espionage is no mystery to this man, and neither are the secrets of his enemies!
 
-**Expert Spy** — This man is expert in all the skills useful to a spy, and has useful contacts in all sorts of places.
+**Expert Spy**: This man is expert in all the skills useful to a spy, and has useful contacts in all sorts of places.
 
-**Master Spy** — This man is a master of his trade, and would be legendary were it not for the fact he's just as good at covering his tracks.
+**Master Spy**: This man is a master of his trade, and would be legendary were it not for the fact he's just as good at covering his tracks.
 
 
 </details>
@@ -1243,7 +1243,7 @@ Appears on spies · **5** levels · pulls against [Poor Spy](/Tarnholm/ris-wiki/
 Retinue whose arrival is tied to this trait: [Accomplice](/Tarnholm/ris-wiki/wiki/ancillaries-a#accomplice), [Clever Monkey](/Tarnholm/ris-wiki/wiki/ancillaries-c#clever-monkey), [Guide](/Tarnholm/ris-wiki/wiki/ancillaries-g#guide), [Herbalist](/Tarnholm/ris-wiki/wiki/ancillaries-h#herbalist).
 
 <details>
-<summary>How it is gained — on a spying mission, insurrection</summary>
+<summary>How it is gained: on a spying mission, insurrection</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1269,17 +1269,17 @@ Appears on spies · **3** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Spying Talent** — From a young age, this man had a natural gift for going unnoticed, whether sneaking out of chores or spying on rival families. Now he puts his talent to use on more important matters.
+**Spying Talent**: From a young age, this man had a natural gift for going unnoticed, whether sneaking out of chores or spying on rival families. Now he puts his talent to use on more important matters.
 
-**Natural Born Spy** — Always the first to know what everyone else was up to, this man was born with a talent for getting in to places he should not be, and not getting caught. Now, with proper training, he can become a master at it.
+**Natural Born Spy**: Always the first to know what everyone else was up to, this man was born with a talent for getting in to places he should not be, and not getting caught. Now, with proper training, he can become a master at it.
 
-**Natural Spying Prodigy** — A true prodigy in the art of deception, this man talent for espionage is truly great, and with experience, he could become unstoppable.
+**Natural Spying Prodigy**: A true prodigy in the art of deception, this man talent for espionage is truly great, and with experience, he could become unstoppable.
 
 
 </details>
 
 <details>
-<summary>How it is gained — when the agent is trained</summary>
+<summary>How it is gained: when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1304,17 +1304,17 @@ Appears on diplomats · **3** levels · at most **5** characters may hold it.
 <details>
 <summary>What the game says at each level</summary>
 
-**Suggestive Wife** — Though never caught in the act, rumours are circulating about this man's wife, particularly his wife and her supposed lovers…
+**Suggestive Wife**: Though never caught in the act, rumours are circulating about this man's wife, particularly his wife and her supposed lovers…
 
-**Adulterous Wife** — This man's wife engages in sexual relations with her male lover and it seems that everybody knows besides her own husband.
+**Adulterous Wife**: This man's wife engages in sexual relations with her male lover and it seems that everybody knows besides her own husband.
 
-**Scandalous Wife** — Rumours about his adulterous wife have spread and this man is now being mocked by his political rivals for his wife seemingly huge amount of love affairs.
+**Scandalous Wife**: Rumours about his adulterous wife have spread and this man is now being mocked by his political rivals for his wife seemingly huge amount of love affairs.
 
 
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1345,21 +1345,21 @@ Appears on diplomats · **5** levels · pulls against [Bland Negotiator](/Tarnho
 <details>
 <summary>What the game says at each level</summary>
 
-**Tactful** — Diplomacy is a strength of this man's character. His ability to handle complex negotiations without starting a war is a skill that few possess.
+**Tactful**: Diplomacy is a strength of this man's character. His ability to handle complex negotiations without starting a war is a skill that few possess.
 
-**Courteous** — This man shows every sign of maturing into a shrewd and competent diplomatic negotiator.
+**Courteous**: This man shows every sign of maturing into a shrewd and competent diplomatic negotiator.
 
-**Diplomatic** — There are few diplomatic niceties that elude this man.
+**Diplomatic**: There are few diplomatic niceties that elude this man.
 
-**Flawless Diplomatic** — This man is the consummate diplomat, urbane and assured in all circumstances.
+**Flawless Diplomatic**: This man is the consummate diplomat, urbane and assured in all circumstances.
 
-**Expert Diplomat** — This man has mastered the art of diplomacy and tackles the most difficult negotiations with ease.
+**Expert Diplomat**: This man has mastered the art of diplomacy and tackles the most difficult negotiations with ease.
 
 
 </details>
 
 <details>
-<summary>How it is gained and lost — on a bribery mission, on a diplomatic mission, ending a turn in a settlement</summary>
+<summary>How it is gained and lost: on a bribery mission, on a diplomatic mission, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1387,17 +1387,17 @@ Appears on assassins · **3** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Talent for Assassination** — This man has shown a disturbing natural talent for quietly killing and getting away with it.
+**Talent for Assassination**: This man has shown a disturbing natural talent for quietly killing and getting away with it.
 
-**Natural Born Assassin** — This man was born with a talent for moving in and out of places without a trace, and leaving fresh corpses in his path.
+**Natural Born Assassin**: This man was born with a talent for moving in and out of places without a trace, and leaving fresh corpses in his path.
 
-**Assassination Genius** — This man is a born genius when it comes to moving unseen, getting close to people, and killing silently. With experience he could become a true killer.
+**Assassination Genius**: This man is a born genius when it comes to moving unseen, getting close to people, and killing silently. With experience he could become a true killer.
 
 
 </details>
 
 <details>
-<summary>How it is gained — when the agent is trained</summary>
+<summary>How it is gained: when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1423,15 +1423,15 @@ Appears on diplomats · **2** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Talks Over Wine** — This diplomat believes that treaties go down smoother with a fine old wine, and his negotiating skills improve after just the right amount of wine...but not too much.
+**Talks Over Wine**: This diplomat believes that treaties go down smoother with a fine old wine, and his negotiating skills improve after just the right amount of wine...but not too much.
 
-**Drunkard** — This man has a fondness for strong drink, but sometimes he celebrates a deal a little too early. He sometimes appears in diplomatic meetings speaking nonsense or without being able to walk at all.
+**Drunkard**: This man has a fondness for strong drink, but sometimes he celebrates a deal a little too early. He sometimes appears in diplomatic meetings speaking nonsense or without being able to walk at all.
 
 
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1457,7 +1457,7 @@ Appears on diplomats · at most **1** character may hold it · never on 1 of the
 </details>
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1480,17 +1480,17 @@ Appears on diplomats · **3** levels · pulls against [Cultural Beliefs](/Tarnho
 <details>
 <summary>What the game says at each level</summary>
 
-**Tolerant** — Growing up in an area without a truly dominant culture has made this man sensitive to what offends followers of different cultures.
+**Tolerant**: Growing up in an area without a truly dominant culture has made this man sensitive to what offends followers of different cultures.
 
-**Respects other Cultures** — He may find the basis of some cultures to be flawed, but he will not make the mistake of telling people so.
+**Respects other Cultures**: He may find the basis of some cultures to be flawed, but he will not make the mistake of telling people so.
 
-**Open to all Cultures** — This man offers total respect to the beliefs and customs of the cultures of those he encounters, even if they are totally contrary to his own.
+**Open to all Cultures**: This man offers total respect to the beliefs and customs of the cultures of those he encounters, even if they are totally contrary to his own.
 
 
 </details>
 
 <details>
-<summary>How it is gained — when the agent is trained, at the end of the character's turn</summary>
+<summary>How it is gained: when the agent is trained, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1512,7 +1512,7 @@ Appears on diplomats.
 > This man seems to be always a step behind others on the most recent news.
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1531,7 +1531,7 @@ Appears on diplomats.
 > This man seems to not have or at least show any sigh of having moral standards! While it may be something bad, it seems that he is able to get better deals when negotiating...
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1550,7 +1550,7 @@ Appears on diplomats.
 > This man lives according to very high moral standards and people can expect him to always to his best!
 
 <details>
-<summary>How it is gained — when the agent is trained, at the end of the character's turn</summary>
+<summary>How it is gained: when the agent is trained, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1572,7 +1572,7 @@ Appears on diplomats.
 Retinue whose arrival is tied to this trait: [Translator](/Tarnholm/ris-wiki/wiki/ancillaries-t#translator).
 
 <details>
-<summary>How it is gained — when the agent is trained</summary>
+<summary>How it is gained: when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1594,9 +1594,9 @@ Appears on diplomats · **2** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Well-informed** — Generally knows what's going on in the world.
+**Well-informed**: Generally knows what's going on in the world.
 
-**Knows Everything** — This man is known as an authority on all the major events that shape the future of the world.
+**Knows Everything**: This man is known as an authority on all the major events that shape the future of the world.
 
 
 </details>
@@ -1604,7 +1604,7 @@ Appears on diplomats · **2** levels.
 Retinue whose arrival is tied to this trait: [Translator](/Tarnholm/ris-wiki/wiki/ancillaries-t#translator).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, on a diplomatic mission</summary>
+<summary>How it is gained: ending a turn in a settlement, on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1624,7 +1624,7 @@ Appears on diplomats.
 > The beggining of a new life and the end of another! Such a terrible fate. Many women died in pregnancy and childbirth, and infants who were born often did not survive the first few months.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1644,7 +1644,7 @@ Appears on diplomats · at most **1** character may hold it.
 > In a bid to earn the respect of the powerful Romans, this envoy wrapped himself in wolf skins, confusing the Romans with such an omen of victory. He's now known as the “Wolf Diplomat”, a title that makes him a popular guest with the Romans.
 
 <details>
-<summary>How it is gained — on a diplomatic mission</summary>
+<summary>How it is gained: on a diplomatic mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|

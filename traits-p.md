@@ -1,4 +1,4 @@
-# Traits — P
+# Traits: P
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -14,7 +14,7 @@ Appears on every character, agents included · pulls against [Italic Culture](/T
 > This man is Paeonian. He knows how to handle a spear, and you don't want to know how.
 
 <details>
-<summary>How it is gained — when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage, at the start of the character's turn</summary>
+<summary>How it is gained: when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -71,7 +71,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Paioninan
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Paioninan** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Paioninan** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Paioninan_
 
@@ -90,7 +90,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Pamphylian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Pamphylian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Pamphylian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Pamphylian_
 
@@ -116,7 +116,7 @@ Appears on every character, agents included · pulls against [Italic Culture](/T
 > This man is Pamphylian by birth. He’s well-versed in the art of sailing and complaining about the price of olive oil.
 
 <details>
-<summary>How it is gained — when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
+<summary>How it is gained: when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -130,7 +130,7 @@ Appears on every character, agents included · pulls against [Italic Culture](/T
 
 ### Pamphylian Greek
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Pamphylian Greek** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Pamphylian Greek** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Pamphylian Greek_
 
@@ -156,7 +156,7 @@ Appears on every character, agents included · pulls against [Dorian Culture](/T
 > This man is Pamphylian Greek by birth. Born by the sea, he’s a mix of trader, sailor, and occasional philosopher.
 
 <details>
-<summary>How it is gained — on coming of age</summary>
+<summary>How it is gained: on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -168,7 +168,7 @@ Appears on every character, agents included · pulls against [Dorian Culture](/T
 
 ### Panathenaionikes
 
-Appears on family members — generals, governors, leaders · pulls against [Attended the Panathenaia](/Tarnholm/ris-wiki/wiki/traits-a#attended-the-panathenaia), [Winter](/Tarnholm/ris-wiki/wiki/traits-w#winter) · at most **5** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Attended the Panathenaia](/Tarnholm/ris-wiki/wiki/traits-a#attended-the-panathenaia), [Winter](/Tarnholm/ris-wiki/wiki/traits-w#winter) · at most **5** characters may hold it · never on 17 of the cultures.
 
 **Effects:** -1 Unrest, +1 Influence
 
@@ -184,7 +184,7 @@ Appears on family members — generals, governors, leaders · pulls against [Att
 Retinue whose arrival is tied to this trait: [Panathenaic Amphora](/Tarnholm/ris-wiki/wiki/ancillaries-p#panathenaic-amphora).
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -198,7 +198,7 @@ Retinue whose arrival is tied to this trait: [Panathenaic Amphora](/Tarnholm/ris
 
 ### Panathenaionikes Statue
 
-Appears on family members — generals, governors, leaders · at most **15** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **15** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -212,7 +212,7 @@ Appears on family members — generals, governors, leaders · at most **15** cha
 </details>
 
 <details>
-<summary>How it is gained — at the start of the character's turn</summary>
+<summary>How it is gained: at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -224,7 +224,7 @@ Appears on family members — generals, governors, leaders · at most **15** cha
 
 ### Panticapaeumite
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Panticapaeumite** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Panticapaeumite** it cannot drop back.
 
 **Effects:** +5 Trading · grants the epithet _of Panticapaeum_
 
@@ -262,7 +262,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Paphlagonian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Paphlagonian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Paphlagonian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Paphlagonian_
 
@@ -290,7 +290,7 @@ Appears on every character, agents included · pulls against [Italic Culture](/T
 Retinue whose arrival is tied to this trait: [Wild Mule](/Tarnholm/ris-wiki/wiki/ancillaries-w#wild-mule).
 
 <details>
-<summary>How it is gained — when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
+<summary>How it is gained: when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -318,7 +318,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -372,7 +372,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Partly Redeemed
 
-Appears on family members — generals, governors, leaders · **2** levels · pulls against [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 6 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · pulls against [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 6 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -382,9 +382,9 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Partly Redeemed** — Regaining a lost Eagle goes some way to removing the stain on this man's record. Even so it is not forgotten.
+**Partly Redeemed**: Regaining a lost Eagle goes some way to removing the stain on this man's record. Even so it is not forgotten.
 
-**Mostly Redeemed** — Regaining two Eagles goes a long way to restoring this man's stained reputation, but the people are not quick to forgive.
+**Mostly Redeemed**: Regaining two Eagles goes a long way to restoring this man's stained reputation, but the people are not quick to forgive.
 
 
 </details>
@@ -397,7 +397,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — recaptured legionary eagle</summary>
+<summary>How it is gained: recaptured legionary eagle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -409,7 +409,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 
 ### Passed Agoge
 
-Appears on family members — generals, governors, leaders · pulls against [Failed Agoge](/Tarnholm/ris-wiki/wiki/traits-f#failed-agoge) · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Failed Agoge](/Tarnholm/ris-wiki/wiki/traits-f#failed-agoge) · never on 17 of the cultures.
 
 **Effects:** no stat effects
 
@@ -428,14 +428,14 @@ _Granted by events, at birth or by inheritance._
 
 ### Passed Under the Yoke
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** -3 Influence, -1 Command, +2 Unrest
 
 > This general’s army has suffered the ultimate humiliation, an abhorrence to Roman dignitas. He has surrendered his army to the enemy, and been made to pass under the oxen’s yoke made by the enemy’s spears. The whole of the City is in an uproar over this ultimate of humiliations, and the plebs are demanding blood in vengeance. This loss will taint his family for generations to come.\n\n Very early Roman or Etruscan armies would have their defeated enemies stripped of their arms and armor and forced them to march beneath a yoke made of crossed spears. This forced the defeated men to kneel as they passed beneath it, as if to a king, which was the ultimate humiliation.\n\n Unfortunately, Rome's enemies adopted the idea as well, with the result that from time to time a Roman army was forced to pass beneath the yoke. To do this was an intolerable humiliation, so much so that the Senate would have preferred an army to fight to the last man than suffer such a fate.
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -448,14 +448,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Passionate Hunter
 
-Appears on family members — generals, governors, leaders · pulls against [Mighty Hunter](/Tarnholm/ris-wiki/wiki/traits-m#mighty-hunter), [Heroic Huntsman](/Tarnholm/ris-wiki/wiki/traits-h#heroic-huntsman), [Hunting Disaster](/Tarnholm/ris-wiki/wiki/traits-h#hunting-disaster), [Wounded While Hunting](/Tarnholm/ris-wiki/wiki/traits-w#wounded-while-hunting), [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator), [Feeling Poorly](/Tarnholm/ris-wiki/wiki/traits-f#feeling-poorly), [Lily-Livered](/Tarnholm/ris-wiki/wiki/traits-l#lily-livered), [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Calm](/Tarnholm/ris-wiki/wiki/traits-c#calm), [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy), [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Rather Lazy](/Tarnholm/ris-wiki/wiki/traits-r#rather-lazy), [Socially Awkward](/Tarnholm/ris-wiki/wiki/traits-s#socially-awkward), [Resolute Governor](/Tarnholm/ris-wiki/wiki/traits-r#resolute-governor), [Focused](/Tarnholm/ris-wiki/wiki/traits-f#focused) · at most **2** characters may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Mighty Hunter](/Tarnholm/ris-wiki/wiki/traits-m#mighty-hunter), [Heroic Huntsman](/Tarnholm/ris-wiki/wiki/traits-h#heroic-huntsman), [Hunting Disaster](/Tarnholm/ris-wiki/wiki/traits-h#hunting-disaster), [Wounded While Hunting](/Tarnholm/ris-wiki/wiki/traits-w#wounded-while-hunting), [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator), [Feeling Poorly](/Tarnholm/ris-wiki/wiki/traits-f#feeling-poorly), [Lily-Livered](/Tarnholm/ris-wiki/wiki/traits-l#lily-livered), [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Calm](/Tarnholm/ris-wiki/wiki/traits-c#calm), [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy), [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Rather Lazy](/Tarnholm/ris-wiki/wiki/traits-r#rather-lazy), [Socially Awkward](/Tarnholm/ris-wiki/wiki/traits-s#socially-awkward), [Resolute Governor](/Tarnholm/ris-wiki/wiki/traits-r#resolute-governor), [Focused](/Tarnholm/ris-wiki/wiki/traits-f#focused) · at most **2** characters may hold it.
 
 **Effects:** +2 Line of Sight, +1 Ambush, -1 Management
 
 > This man seems to care for little else beyond hunting and appears to resent anything that keeps him away from his sport. As companions, he chooses those expert in the sport rather than wise men that would help a ruler. He is able put some of his experiences as a huntsman to good use in war, but at times he forgets he is not facing deer as enemies. His people receives abundant meat, but suffer from the neglect of other affairs. Also, he is making himself more prone to "hunting accidents".
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -469,7 +469,7 @@ Appears on family members — generals, governors, leaders · pulls against [Mig
 
 ### Patellae
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -480,11 +480,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Patellae** — This man has been awarded the Patella, a set of small discs of glass, paste or metal, sometimes painted or stamped.
+**Patellae**: This man has been awarded the Patella, a set of small discs of glass, paste or metal, sometimes painted or stamped.
 
-**Second Patellae** — This man has been awarded the Patella, a set of small discs of glass, paste or metal, sometimes painted or stamped.
+**Second Patellae**: This man has been awarded the Patella, a set of small discs of glass, paste or metal, sometimes painted or stamped.
 
-**Third Patellae** — This man has been awarded the Patella, a set of small discs of glass, paste or metal, sometimes painted or stamped.
+**Third Patellae**: This man has been awarded the Patella, a set of small discs of glass, paste or metal, sometimes painted or stamped.
 
 
 </details>
@@ -497,7 +497,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -517,7 +517,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Patrician
 
-Appears on family members — generals, governors, leaders · pulls against [Equestrian](/Tarnholm/ris-wiki/wiki/traits-e#equestrian), [Plebeian](/Tarnholm/ris-wiki/wiki/traits-p#plebeian) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Equestrian](/Tarnholm/ris-wiki/wiki/traits-e#equestrian), [Plebeian](/Tarnholm/ris-wiki/wiki/traits-p#plebeian) · never on 21 of the cultures.
 
 **Effects:** +2 Personal Security
 
@@ -533,7 +533,7 @@ Appears on family members — generals, governors, leaders · pulls against [Equ
 Retinue whose arrival is tied to this trait: [Valerius Catullus](/Tarnholm/ris-wiki/wiki/ancillaries-v#valerius-catullus).
 
 <details>
-<summary>How it is gained — at the start of the character's turn, on coming of age, when offered for adoption, when offered for marriage</summary>
+<summary>How it is gained: at the start of the character's turn, on coming of age, when offered for adoption, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -554,14 +554,14 @@ Retinue whose arrival is tied to this trait: [Valerius Catullus](/Tarnholm/ris-w
 
 ### Patriot Despoiler
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** -1 Troop Morale, +25 Looting
 
 > This man rigidly believes that the spoils of war belong solely to the State. Every captured spoil is meticulously cataloged and shipped directly back to the capital treasury. While some praise his virtue, his bureaucratic approach denies his men the rewards of victory, leaving them frustrated.
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn, after a battle</summary>
+<summary>How it is gained and lost: at the end of the character's turn, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -575,14 +575,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Patron of Artemis Potamia and Soteria
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence, +2 Local Popularity
 
 > This man has sponsored the festival of Artemis Potamia and Soteria in Syrakousai, providing bread, wine and amusement to its people in the goddess's honour.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -594,14 +594,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Patron of the Ptolemaieia
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +2 Influence, +1 Troop Morale, +2 Local Popularity
 
 > Having presided over and funded the magnificent Ptolemaieia festival in Alexandria, this man prestige is celebrated throughout the Hellenistic world, inspiring his troops and increasing his public influence!
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -613,7 +613,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Pawn of the Gods
 
-Appears on family members — generals, governors, leaders · **3** levels. Once it reaches **Falling Sickness** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels. Once it reaches **Falling Sickness** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -624,11 +624,11 @@ Appears on family members — generals, governors, leaders · **3** levels. Once
 <details>
 <summary>What the game says at each level</summary>
 
-**Pawn of the Gods** — This man’s life is clearly in the hands of the gods. Unfortunately, the gods seem to be playing a game of dice with it, and no one’s quite sure whether he’s winning or losing.
+**Pawn of the Gods**: This man’s life is clearly in the hands of the gods. Unfortunately, the gods seem to be playing a game of dice with it, and no one’s quite sure whether he’s winning or losing.
 
-**Falling Sickness** — Chosen by the gods for greatness, or at least for spectacular fall from grace. This man’s sudden collapses to the ground are either divine trances or a very dramatic way of avoiding doing any work.
+**Falling Sickness**: Chosen by the gods for greatness, or at least for spectacular fall from grace. This man’s sudden collapses to the ground are either divine trances or a very dramatic way of avoiding doing any work.
 
-**Touched by the Gods** — The gods have their eye on this man, though whether it's out of affection or amusement is anyone’s guess. His fate is bound for greatness… or at the very least, a front-row seat to disaster.
+**Touched by the Gods**: The gods have their eye on this man, though whether it's out of affection or amusement is anyone’s guess. His fate is bound for greatness… or at the very least, a front-row seat to disaster.
 
 
 </details>
@@ -636,7 +636,7 @@ Appears on family members — generals, governors, leaders · **3** levels. Once
 Retinue whose arrival is tied to this trait: [Blind Prophet](/Tarnholm/ris-wiki/wiki/ancillaries-b#blind-prophet), [Healer](/Tarnholm/ris-wiki/wiki/ancillaries-h#healer).
 
 <details>
-<summary>How it is gained — on coming of age, at the end of the character's turn, ending a turn in a settlement</summary>
+<summary>How it is gained: on coming of age, at the end of the character's turn, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -688,7 +688,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Pentarch
 
-Appears on family members — generals, governors, leaders · pulls against [Pentarch](/Tarnholm/ris-wiki/wiki/traits-p#pentarch-pentarchies) · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Pentarch](/Tarnholm/ris-wiki/wiki/traits-p#pentarch-pentarchies) · never on 17 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -702,7 +702,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pen
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -714,7 +714,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pen
 
 ### Pentarch (Pentarchies)
 
-Appears on family members — generals, governors, leaders · pulls against [The People's Assembly](/Tarnholm/ris-wiki/wiki/traits-t#the-people-s-assembly), [Shophet](/Tarnholm/ris-wiki/wiki/traits-s#shophet), [Pentarch](/Tarnholm/ris-wiki/wiki/traits-p#pentarch) · at most **5** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [The People's Assembly](/Tarnholm/ris-wiki/wiki/traits-t#the-people-s-assembly), [Shophet](/Tarnholm/ris-wiki/wiki/traits-s#shophet), [Pentarch](/Tarnholm/ris-wiki/wiki/traits-p#pentarch) · at most **5** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence, +1 Law
 
@@ -728,7 +728,7 @@ Appears on family members — generals, governors, leaders · pulls against [The
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -742,14 +742,14 @@ Appears on family members — generals, governors, leaders · pulls against [The
 
 ### People-Pleaser
 
-Appears on family members — generals, governors, leaders · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · at most **1** character may hold it.
 
 **Effects:** -2 Unrest, -1 Law, -1 Command
 
 > This man is so desperate to be liked by everyone that he ends up agreeing to every suggestion, no matter how ridiculous. His lack of conviction makes him an easy target for manipulation.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -763,14 +763,14 @@ Appears on family members — generals, governors, leaders · at most **1** char
 
 ### Perfectionist
 
-Appears on family members — generals, governors, leaders · at most **10** characters may hold it.
+Appears on family members (generals, governors, leaders) · at most **10** characters may hold it.
 
 **Effects:** -2 Influence, -1 Troop Morale, +1 Unrest, +10 Tax Collection, +2 Management
 
 > This man wants everything to be perfect and demands the highest standards possible at all times! His attempts to control situations and people often leads to several problems and conflicts in his life.
 
 <details>
-<summary>How it is gained — on coming of age, when offered for adoption, when offered for marriage, at the end of the character's turn</summary>
+<summary>How it is gained: on coming of age, when offered for adoption, when offered for marriage, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -786,7 +786,7 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 
 ### Pergamene
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Pergamene** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Pergamene** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Pergamon_
 
@@ -819,7 +819,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -853,7 +853,7 @@ Appears on every character, agents included · pulls against [Spartiates](/Tarnh
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -865,7 +865,7 @@ Appears on every character, agents included · pulls against [Spartiates](/Tarnh
 
 ### Perrhaibian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Perrhaibian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Perrhaibian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Perrhaibian_
 
@@ -884,7 +884,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Pezon Taksies
 
-Appears on family members — generals, governors, leaders · pulls against [Eutaksian](/Tarnholm/ris-wiki/wiki/traits-e#eutaksian) · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Eutaksian](/Tarnholm/ris-wiki/wiki/traits-e#eutaksian) · never on 16 of the cultures.
 
 **Effects:** +2 Movement Points
 
@@ -898,7 +898,7 @@ Appears on family members — generals, governors, leaders · pulls against [Eut
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -910,7 +910,7 @@ Appears on family members — generals, governors, leaders · pulls against [Eut
 
 ### Phalerae
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -921,11 +921,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Phalerae** — This man has been awarded the Phalerae, a set of small discs of glass, paste or metal, sometimes painted or stamped, commonly of nine, but seven and five are also attested.
+**Phalerae**: This man has been awarded the Phalerae, a set of small discs of glass, paste or metal, sometimes painted or stamped, commonly of nine, but seven and five are also attested.
 
-**Second Phalerae** — This man has been awarded the Phalerae, a set of small discs of glass, paste or metal, sometimes painted or stamped, commonly of nine, but seven and five are also attested.
+**Second Phalerae**: This man has been awarded the Phalerae, a set of small discs of glass, paste or metal, sometimes painted or stamped, commonly of nine, but seven and five are also attested.
 
-**Third Phalerae** — This man has been awarded the Phalerae, a set of small discs of glass, paste or metal, sometimes painted or stamped, commonly of nine, but seven and five are also attested.
+**Third Phalerae**: This man has been awarded the Phalerae, a set of small discs of glass, paste or metal, sometimes painted or stamped, commonly of nine, but seven and five are also attested.
 
 
 </details>
@@ -938,7 +938,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -978,7 +978,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Phanagorian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Phanagorian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Phanagorian** it cannot drop back.
 
 **Effects:** +5 Trading · grants the epithet _of Phanagoria_
 
@@ -1011,7 +1011,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1051,7 +1051,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1074,7 +1074,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Philadelphos
 
-Appears on family members — generals, governors, leaders · at most **4** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **4** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence · grants the epithet _Philadelphos_
 
@@ -1088,7 +1088,7 @@ Appears on family members — generals, governors, leaders · at most **4** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1100,7 +1100,7 @@ Appears on family members — generals, governors, leaders · at most **4** char
 
 ### Philellenos
 
-Appears on family members — generals, governors, leaders · at most **5** characters may hold it · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **5** characters may hold it · never on 16 of the cultures.
 
 **Effects:** no stat effects · grants the epithet _Philellenos_
 
@@ -1114,7 +1114,7 @@ Appears on family members — generals, governors, leaders · at most **5** char
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1127,7 +1127,7 @@ Appears on family members — generals, governors, leaders · at most **5** char
 
 ### Philhellenos
 
-Appears on family members — generals, governors, leaders · pulls against [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn), [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant), [Mishellene](/Tarnholm/ris-wiki/wiki/traits-m#mishellene). Once it reaches **Philhellenos** it cannot drop back.
+Appears on family members (generals, governors, leaders) · pulls against [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn), [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant), [Mishellene](/Tarnholm/ris-wiki/wiki/traits-m#mishellene). Once it reaches **Philhellenos** it cannot drop back.
 
 **Effects:** +1 Influence
 
@@ -1136,7 +1136,7 @@ Appears on family members — generals, governors, leaders · pulls against [Unw
 Retinue whose arrival is tied to this trait: [Greek Architect](/Tarnholm/ris-wiki/wiki/ancillaries-g#greek-architect).
 
 <details>
-<summary>How it is gained — on coming of age, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
+<summary>How it is gained: on coming of age, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1186,7 +1186,7 @@ Retinue whose arrival is tied to this trait: [Greek Architect](/Tarnholm/ris-wik
 
 ### Philometor
 
-Appears on family members — generals, governors, leaders · at most **4** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **4** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence · grants the epithet _Philometor_
 
@@ -1200,7 +1200,7 @@ Appears on family members — generals, governors, leaders · at most **4** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1212,7 +1212,7 @@ Appears on family members — generals, governors, leaders · at most **4** char
 
 ### Philopator
 
-Appears on family members — generals, governors, leaders · at most **4** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **4** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence · grants the epithet _Philopator_
 
@@ -1226,7 +1226,7 @@ Appears on family members — generals, governors, leaders · at most **4** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1238,7 +1238,7 @@ Appears on family members — generals, governors, leaders · at most **4** char
 
 ### Philopatris
 
-Appears on family members — generals, governors, leaders · at most **3** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **3** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence, +10 Bribe Resistance · grants the epithet _Philopatris_
 
@@ -1252,7 +1252,7 @@ Appears on family members — generals, governors, leaders · at most **3** char
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1264,7 +1264,7 @@ Appears on family members — generals, governors, leaders · at most **3** char
 
 ### Philorhomaios
 
-Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **2** characters may hold it · never on 16 of the cultures.
 
 **Effects:** no stat effects · grants the epithet _Philorhomaios_
 
@@ -1278,7 +1278,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained: ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1292,14 +1292,14 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 ### Philos
 
-Appears on family members — generals, governors, leaders · pulls against [Setepenrameriamen](/Tarnholm/ris-wiki/wiki/traits-s#setepenrameriamen) · at most **10** characters may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Setepenrameriamen](/Tarnholm/ris-wiki/wiki/traits-s#setepenrameriamen) · at most **10** characters may hold it.
 
 **Effects:** +1 Influence, +10 Bribe Resistance
 
 > This man is among the Philoi, the closest friends and advisers of the Pharaoh and thus part of his inner circle. Being part of the Philoi is a great boon to any man.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1312,7 +1312,7 @@ Appears on family members — generals, governors, leaders · pulls against [Set
 
 ### Philos Tou Basileus
 
-Appears on family members — generals, governors, leaders · at most **15** characters may hold it · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **15** characters may hold it · never on 16 of the cultures.
 
 **Effects:** +1 Command, +1 Influence
 
@@ -1326,7 +1326,7 @@ Appears on family members — generals, governors, leaders · at most **15** cha
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1338,7 +1338,7 @@ Appears on family members — generals, governors, leaders · at most **15** cha
 
 ### Philosophically Inclined
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · never on 13 of the cultures. Once it reaches **Philosophically Inclined** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · never on 13 of the cultures. Once it reaches **Philosophically Inclined** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1349,11 +1349,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Philosophically Inclined** — This man's reading and study have given him a good understanding of the complex problems of existence itself.
+**Philosophically Inclined**: This man's reading and study have given him a good understanding of the complex problems of existence itself.
 
-**Philosopher** — This man has sought out knowledge and learning for its own sake, but the skills he has can be used for mundane matters.
+**Philosopher**: This man has sought out knowledge and learning for its own sake, but the skills he has can be used for mundane matters.
 
-**Abstruse Philosopher** — This man has a deep understanding of philosophy, so much so that his reasoning is almost impenetrable to lesser men.
+**Abstruse Philosopher**: This man has a deep understanding of philosophy, so much so that his reasoning is almost impenetrable to lesser men.
 
 
 </details>
@@ -1368,7 +1368,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Antigonus of Carystus](/Tarnholm/ris-wiki/wiki/ancillaries-a#antigonus-of-carystus), [Berossus](/Tarnholm/ris-wiki/wiki/ancillaries-b#berossus), [Chrysippus](/Tarnholm/ris-wiki/wiki/ancillaries-c#chrysippus), [Eratosthenes](/Tarnholm/ris-wiki/wiki/ancillaries-e#eratosthenes), [Philo of Larissa](/Tarnholm/ris-wiki/wiki/ancillaries-p#philo-of-larissa), [Philosopher](/Tarnholm/ris-wiki/wiki/ancillaries-p#philosopher), [Publius Nigidius Figulus](/Tarnholm/ris-wiki/wiki/ancillaries-p#publius-nigidius-figulus).
 
 <details>
-<summary>How it is gained — on coming of age, ending a turn in a settlement</summary>
+<summary>How it is gained: on coming of age, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1412,11 +1412,11 @@ Appears on every character, agents included · **3** levels · pulls against [It
 <details>
 <summary>What the game says at each level</summary>
 
-**Phoenician Culture** — This man is proud of his rich Cannanite/Phoenician cultural heritage. He never misses a chance to casually dominate the Mediterranean.
+**Phoenician Culture**: This man is proud of his rich Cannanite/Phoenician cultural heritage. He never misses a chance to casually dominate the Mediterranean.
 
-**True Phoenician** — With sea salt in his veins and a talent for reading the stars, this man is a true Phoenician.
+**True Phoenician**: With sea salt in his veins and a talent for reading the stars, this man is a true Phoenician.
 
-**Respected Pillar of Phoenician Society** — Regarded as a pillar of the Cannanite/Phoenician society, this man commands the utmost respect and admiration among his peers.
+**Respected Pillar of Phoenician Society**: Regarded as a pillar of the Cannanite/Phoenician society, this man commands the utmost respect and admiration among his peers.
 
 
 </details>
@@ -1424,7 +1424,7 @@ Appears on every character, agents included · **3** levels · pulls against [It
 Retinue whose arrival is tied to this trait: [Trade Union Leader](/Tarnholm/ris-wiki/wiki/ancillaries-t#trade-union-leader), [Tribune Judge](/Tarnholm/ris-wiki/wiki/ancillaries-t#tribune-judge).
 
 <details>
-<summary>How it is gained — when the agent is trained, when offered for adoption, when offered for marriage, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when the agent is trained, when offered for adoption, when offered for marriage, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1484,7 +1484,7 @@ Retinue whose arrival is tied to this trait: [Trade Union Leader](/Tarnholm/ris-
 
 ### Phokian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Phokian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Phokian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Phokian_
 
@@ -1503,7 +1503,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Phrygian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Phrygian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Phrygian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Phrygian_
 
@@ -1529,7 +1529,7 @@ Appears on every character, agents included · pulls against [Italic Culture](/T
 > This man is a Phrygian by birth. He carries the legends of his people wherever he goes, even if no one asked.
 
 <details>
-<summary>How it is gained — when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
+<summary>How it is gained: when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1543,7 +1543,7 @@ Appears on every character, agents included · pulls against [Italic Culture](/T
 
 ### Phthiotian Achaian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Phthiotian Achaian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Phthiotian Achaian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Phthiotian Achaian_
 
@@ -1562,7 +1562,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Physkon
 
-Appears on family members — generals, governors, leaders · at most **10** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **10** characters may hold it · never on 17 of the cultures.
 
 **Effects:** -1 Influence · grants the epithet _Physkon_
 
@@ -1576,7 +1576,7 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1607,14 +1607,14 @@ _Granted by events, at birth or by inheritance._
 
 ### Picky Eater
 
-Appears on family members — generals, governors, leaders · pulls against [Frugal](/Tarnholm/ris-wiki/wiki/traits-f#frugal), [Lover of Feasts](/Tarnholm/ris-wiki/wiki/traits-l#lover-of-feasts) · at most **3** characters may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Frugal](/Tarnholm/ris-wiki/wiki/traits-f#frugal), [Lover of Feasts](/Tarnholm/ris-wiki/wiki/traits-l#lover-of-feasts) · at most **3** characters may hold it.
 
 **Effects:** +1 Hit Points, -1 Influence, +1 Public Security
 
 > This general refuses to eat anything that isn’t prepared exactly to his liking, leading to frequent complaints and long dinners.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1626,7 +1626,7 @@ Appears on family members — generals, governors, leaders · pulls against [Fru
 
 ### Pillager
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Poor Raider](/Tarnholm/ris-wiki/wiki/traits-p#poor-raider).
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Poor Raider](/Tarnholm/ris-wiki/wiki/traits-p#poor-raider).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1637,11 +1637,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Pillager** — This man has a talent for pillaging, treating it less as a cruel necessity and more as a fun distraction. To him, the destruction of enemy cities is just another good day’s work.
+**Pillager**: This man has a talent for pillaging, treating it less as a cruel necessity and more as a fun distraction. To him, the destruction of enemy cities is just another good day’s work.
 
-**Plunderer** — This man finds no greater joy than stripping the enemy lands of their wealth, encouraging his men as they plunder to their hearts' content.
+**Plunderer**: This man finds no greater joy than stripping the enemy lands of their wealth, encouraging his men as they plunder to their hearts' content.
 
-**Despoiler** — This man has turned looting in to an art form, systematically pillaging and destroying to achieve the maximum effect. He strips enemy lands bare, leaving nothing but ashes in his path.
+**Despoiler**: This man has turned looting in to an art form, systematically pillaging and destroying to achieve the maximum effect. He strips enemy lands bare, leaving nothing but ashes in his path.
 
 
 </details>
@@ -1649,7 +1649,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Autaritus](/Tarnholm/ris-wiki/wiki/ancillaries-a#autaritus), [Barbarian Slave](/Tarnholm/ris-wiki/wiki/ancillaries-b#barbarian-slave), [Egyptian Slave](/Tarnholm/ris-wiki/wiki/ancillaries-e#egyptian-slave), [Lagoras](/Tarnholm/ris-wiki/wiki/ancillaries-l#lagoras), [Master of Archers](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-of-archers), [Renowned Archer](/Tarnholm/ris-wiki/wiki/ancillaries-r#renowned-archer).
 
 <details>
-<summary>How it is gained — leader ordered sabotage, governor building destroyed, on enslaving a captured city, on devastating land</summary>
+<summary>How it is gained: leader ordered sabotage, governor building destroyed, on enslaving a captured city, on devastating land</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1665,7 +1665,7 @@ Retinue whose arrival is tied to this trait: [Autaritus](/Tarnholm/ris-wiki/wiki
 
 ### Pirate
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Poor Raider](/Tarnholm/ris-wiki/wiki/traits-p#poor-raider) · at most **15** characters may hold it.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Poor Raider](/Tarnholm/ris-wiki/wiki/traits-p#poor-raider) · at most **15** characters may hold it.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1676,17 +1676,17 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Pirate** — This man prefers to live his life with the wind against his chest and free of the yolk of others.
+**Pirate**: This man prefers to live his life with the wind against his chest and free of the yolk of others.
 
-**Infamous Pirate** — His deeds are echoed throughout the ports and cities of the Mediterranean. His flag spells death.
+**Infamous Pirate**: His deeds are echoed throughout the ports and cities of the Mediterranean. His flag spells death.
 
-**Legendary Pirate** — The dawn comes and the first waves bring blood and ashe on the shores wherever he throts. His scores only matched by his thirst for more, this man has earned his reputation.
+**Legendary Pirate**: The dawn comes and the first waves bring blood and ashe on the shores wherever he throts. His scores only matched by his thirst for more, this man has earned his reputation.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on enslaving a captured city, on devastating land</summary>
+<summary>How it is gained: on enslaving a captured city, on devastating land</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1718,7 +1718,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Pisidian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Pisidian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Pisidian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Pisidian_
 
@@ -1746,7 +1746,7 @@ Appears on every character, agents included · pulls against [Italic Culture](/T
 Retinue whose arrival is tied to this trait: [Priest of Zeus Solymeus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Styrax Fragrance Producer](/Tarnholm/ris-wiki/wiki/ancillaries-s#styrax-fragrance-producer), [Styrax Javelin Maker](/Tarnholm/ris-wiki/wiki/ancillaries-s#styrax-javelin-maker).
 
 <details>
-<summary>How it is gained — when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
+<summary>How it is gained: when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1774,7 +1774,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1800,7 +1800,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Plain
 
-Appears on family members — generals, governors, leaders · **5** levels · pulls against [Good Looking](/Tarnholm/ris-wiki/wiki/traits-g#good-looking). Once it reaches **Plain** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **5** levels · pulls against [Good Looking](/Tarnholm/ris-wiki/wiki/traits-g#good-looking). Once it reaches **Plain** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1813,21 +1813,21 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Plain** — This man's appearance, though unremarkable, doesn't interfere with his ambitions, he’s well aware that there are more important things than looks. After all, not everyone can be a statue-worthy hero, and he’s perfectly fine with that. At least his personality doesn’t frighten the horses.
+**Plain**: This man's appearance, though unremarkable, doesn't interfere with his ambitions, he’s well aware that there are more important things than looks. After all, not everyone can be a statue-worthy hero, and he’s perfectly fine with that. At least his personality doesn’t frighten the horses.
 
-**Homely** — Some call him ugly, but he insists he's just 'ruggedly handsome.' Unfortunately, it seems the world is blind to his unique charm, leaving him to win hearts through sheer persistence, or at least silence his critics with a glare.
+**Homely**: Some call him ugly, but he insists he's just 'ruggedly handsome.' Unfortunately, it seems the world is blind to his unique charm, leaving him to win hearts through sheer persistence, or at least silence his critics with a glare.
 
-**Ugly** — This man would like to think of himself as "rugged", but "as ugly as the north end of a pig going south" would be closer to the truth. While he tries his best to compensate with wit and bravery, the odds are not in his favor.
+**Ugly**: This man would like to think of himself as "rugged", but "as ugly as the north end of a pig going south" would be closer to the truth. While he tries his best to compensate with wit and bravery, the odds are not in his favor.
 
-**Repellent** — His face is a force of nature, and not in a good way. Even a well-timed joke or persuading speech can’t distract from the unfortunate truth, that his appearance, while unique, is not one that endears him to others, no matter how kind his heart or how sharp his mind is.
+**Repellent**: His face is a force of nature, and not in a good way. Even a well-timed joke or persuading speech can’t distract from the unfortunate truth, that his appearance, while unique, is not one that endears him to others, no matter how kind his heart or how sharp his mind is.
 
-**Scares Small Children** — When he enters a room, children flee and grown men avoid his eyes. There’s ugly, and then there’s this, an appearance so shocking it makes young children cry at the mere sight of him, and even the bravest of adults struggle to maintain eye contact. Some say even statues tremble in his presence.
+**Scares Small Children**: When he enters a room, children flee and grown men avoid his eyes. There’s ugly, and then there’s this, an appearance so shocking it makes young children cry at the mere sight of him, and even the bravest of adults struggle to maintain eye contact. Some say even statues tremble in his presence.
 
 
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour, on coming of age</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1858,7 +1858,7 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 
 ### Plebeian
 
-Appears on family members — generals, governors, leaders · pulls against [Equestrian](/Tarnholm/ris-wiki/wiki/traits-e#equestrian), [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Equestrian](/Tarnholm/ris-wiki/wiki/traits-e#equestrian), [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) · never on 21 of the cultures.
 
 **Effects:** -1 Influence
 
@@ -1872,7 +1872,7 @@ Appears on family members — generals, governors, leaders · pulls against [Equ
 </details>
 
 <details>
-<summary>How it is gained — at the start of the character's turn, on coming of age, when offered for adoption, when offered for marriage</summary>
+<summary>How it is gained: at the start of the character's turn, on coming of age, when offered for adoption, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1923,17 +1923,17 @@ Appears on every character, agents included · **3** levels · pulls against [Fo
 <details>
 <summary>What the game says at each level</summary>
 
-**Plotter** — Plots and schemes come naturally to this man, much like breathing...
+**Plotter**: Plots and schemes come naturally to this man, much like breathing...
 
-**Schemer** — This man indulges his conspiratorial urges, even when there is no need! Some men play dice, this one plays with lives.
+**Schemer**: This man indulges his conspiratorial urges, even when there is no need! Some men play dice, this one plays with lives.
 
-**Conspirator** — This man’s right hand would scheme against his left, but he’d likely forget which hand was which halfway through the plot.
+**Conspirator**: This man’s right hand would scheme against his left, but he’d likely forget which hand was which halfway through the plot.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on a spying mission, on a sabotage mission, insurrection, when the agent is trained</summary>
+<summary>How it is gained: on a spying mission, on a sabotage mission, insurrection, when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1950,7 +1950,7 @@ Appears on every character, agents included · **3** levels · pulls against [Fo
 
 ### Pogon
 
-Appears on family members — generals, governors, leaders · at most **3** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **3** characters may hold it · never on 17 of the cultures.
 
 **Effects:** no stat effects · grants the epithet _Pogon_
 
@@ -1964,7 +1964,7 @@ Appears on family members — generals, governors, leaders · at most **3** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1977,7 +1977,7 @@ Appears on family members — generals, governors, leaders · at most **3** char
 
 ### Poietes
 
-Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **2** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence · grants the epithet _Poietes_
 
@@ -1991,7 +1991,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2003,7 +2003,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 ### Poliorketes
 
-Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **2** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +2 Siege Attack · grants the epithet _Poliorketes_
 
@@ -2017,7 +2017,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2029,7 +2029,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 ### Political Enemies
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Rivals Prone to Misfortunes](/Tarnholm/ris-wiki/wiki/traits-r#rivals-prone-to-misfortunes) · never on 13 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Rivals Prone to Misfortunes](/Tarnholm/ris-wiki/wiki/traits-r#rivals-prone-to-misfortunes) · never on 13 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2040,11 +2040,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Political Enemies** — This man’s success has drawn more than just admirers, his peers have started to actively conspire against him. Political plots and backroom deals have become the norm as they try to destroy his political career.
+**Political Enemies**: This man’s success has drawn more than just admirers, his peers have started to actively conspire against him. Political plots and backroom deals have become the norm as they try to destroy his political career.
 
-**Destroyed Reputation** — Vicious rumors and accusations have been spread about this man by his political enemies, highly damaging his public image. Now the locals are all talking about his “questionable” actions.
+**Destroyed Reputation**: Vicious rumors and accusations have been spread about this man by his political enemies, highly damaging his public image. Now the locals are all talking about his “questionable” actions.
 
-**Retired from Public Life** — Having fallen from grace and endured public shame, this man has been forced into a bitter retirement from public life. Stripped of his former glory, he now stays in the shadows, his presence a reminder of past failures or injustices done to him. In his heart, he has resentment rather than peace.
+**Retired from Public Life**: Having fallen from grace and endured public shame, this man has been forced into a bitter retirement from public life. Stripped of his former glory, he now stays in the shadows, his presence a reminder of past failures or injustices done to him. In his heart, he has resentment rather than peace.
 
 
 </details>
@@ -2057,7 +2057,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, after a battle</summary>
+<summary>How it is gained: at the end of the character's turn, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2077,7 +2077,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Political General
 
-Appears on family members — generals, governors, leaders · pulls against [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer) · at most **1** character may hold it · never on 12 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer) · at most **1** character may hold it · never on 12 of the cultures.
 
 **Effects:** -1 Command, +1 Influence
 
@@ -2093,7 +2093,7 @@ Appears on family members — generals, governors, leaders · pulls against [Ded
 Retinue whose arrival is tied to this trait: [Orator](/Tarnholm/ris-wiki/wiki/ancillaries-o#orator).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2106,7 +2106,7 @@ Retinue whose arrival is tied to this trait: [Orator](/Tarnholm/ris-wiki/wiki/an
 
 ### Polygamous
 
-Appears on family members — generals, governors, leaders · at most **50** characters may hold it · never on 15 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **50** characters may hold it · never on 15 of the cultures.
 
 **Effects:** +3 Fertility
 
@@ -2120,7 +2120,7 @@ Appears on family members — generals, governors, leaders · at most **50** cha
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2146,7 +2146,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2166,14 +2166,14 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Pontic Princes Ransomed
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** no stat effects
 
 > Following our conquest of a Pontic city, high-born dynasts of the Mithridatic royal line fell into our hands. Anxious to preserve their bloodline, the Pontic court dispatched an embassy bearing gifs of silver, gold, and fine silk garments. Once our men verified the payment, our general formally removed their chains, allowing the Pontic princes to return to their palaces.
 
 <details>
-<summary>How it is gained and lost — on enslaving a captured city, when selected</summary>
+<summary>How it is gained and lost: on enslaving a captured city, when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2200,7 +2200,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2223,7 +2223,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Poor Ambusher
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Good Ambusher](/Tarnholm/ris-wiki/wiki/traits-g#good-ambusher).
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Good Ambusher](/Tarnholm/ris-wiki/wiki/traits-g#good-ambusher).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2234,17 +2234,17 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Poor Ambusher** — The element of surprise tends to come as a bit of a surprise to this man when it really counts, such as when setting up an ambush.
+**Poor Ambusher**: The element of surprise tends to come as a bit of a surprise to this man when it really counts, such as when setting up an ambush.
 
-**Rotten Ambusher** — Seldom has this man triumphed during an ambush. His hamfisted attempts at cunning plans rarely come to fruition.
+**Rotten Ambusher**: Seldom has this man triumphed during an ambush. His hamfisted attempts at cunning plans rarely come to fruition.
 
-**Pathetic Ambusher** — This man couldn't organise the proverbial "nosh-up in a vomitorium", let alone a surprise attack under cover of darkness.
+**Pathetic Ambusher**: This man couldn't organise the proverbial "nosh-up in a vomitorium", let alone a surprise attack under cover of darkness.
 
 
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on coming of age, ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained: after a battle, on coming of age, ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2270,7 +2270,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Poor Cavalry Commander
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Skilled Cavalry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-cavalry-commander).
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Skilled Cavalry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-cavalry-commander).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2281,17 +2281,17 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Poor Cavalry Commander** — This man shows little skill when placed in command of cavalry. His riders would be better off taking advice from their horses.
+**Poor Cavalry Commander**: This man shows little skill when placed in command of cavalry. His riders would be better off taking advice from their horses.
 
-**Inferior Cavalry Commander** — This man lacks even rudimentary knowledge about cavalry tactics, making him a risk to all.
+**Inferior Cavalry Commander**: This man lacks even rudimentary knowledge about cavalry tactics, making him a risk to all.
 
-**Useless Cavalry Commander** — This man's lack of talent when given command of cavalry soldiers is disheartening and potentially lethal!
+**Useless Cavalry Commander**: This man's lack of talent when given command of cavalry soldiers is disheartening and potentially lethal!
 
 
 </details>
 
 <details>
-<summary>How it is gained and lost — after a battle, on coming of age, at the end of the character's turn, ending a turn in a settlement</summary>
+<summary>How it is gained and lost: after a battle, on coming of age, at the end of the character's turn, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2318,7 +2318,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Poor Disciplinarian
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer), [Forced Marching Expert](/Tarnholm/ris-wiki/wiki/traits-f#forced-marching-expert). Once it reaches **Too Considerate** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer), [Forced Marching Expert](/Tarnholm/ris-wiki/wiki/traits-f#forced-marching-expert). Once it reaches **Too Considerate** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2329,17 +2329,17 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Poor Disciplinarian** — A kind word and a smile do not win battles. This man would do well to learn this simple fact.
+**Poor Disciplinarian**: A kind word and a smile do not win battles. This man would do well to learn this simple fact.
 
-**Too Considerate** — This man puts his personal popularity with the rank and file above getting the job done properly. Discipline suffers.
+**Too Considerate**: This man puts his personal popularity with the rank and file above getting the job done properly. Discipline suffers.
 
-**Kills With Kindness** — Too concerned for the comfort of his soldiers, this man is a popular but ineffectual leader.
+**Kills With Kindness**: Too concerned for the comfort of his soldiers, this man is a popular but ineffectual leader.
 
 
 </details>
 
 <details>
-<summary>How it is gained — after a battle, on coming of age, ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained: after a battle, on coming of age, ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2364,7 +2364,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Poor Infantry Commander
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Skilled Infantry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-infantry-commander).
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Skilled Infantry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-infantry-commander).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2375,17 +2375,17 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Poor Infantry Commander** — This commander struggles with the fundamentals of infantry deployment, often positioning his men in vulnerable formations that sacrifice their natural advantages.
+**Poor Infantry Commander**: This commander struggles with the fundamentals of infantry deployment, often positioning his men in vulnerable formations that sacrifice their natural advantages.
 
-**Inferior Infantry Commander** — If there was an award for getting infantry tactics wrong, this man would win it. His soldiers grow increasingly reluctant to hold position, knowing their commander's poor judgment often places them in untenable situations without clear purpose or escape route.
+**Inferior Infantry Commander**: If there was an award for getting infantry tactics wrong, this man would win it. His soldiers grow increasingly reluctant to hold position, knowing their commander's poor judgment often places them in untenable situations without clear purpose or escape route.
 
-**Useless Infantry Commander** — This man’s lack of leadership has his troops wondering if they’re part of a plot to lose the battle on purpose. His terrible understanding of formations, timing, and battlefield positioning consistently transforms advantageous situations into disasters.
+**Useless Infantry Commander**: This man’s lack of leadership has his troops wondering if they’re part of a plot to lose the battle on purpose. His terrible understanding of formations, timing, and battlefield positioning consistently transforms advantageous situations into disasters.
 
 
 </details>
 
 <details>
-<summary>How it is gained and lost — after a battle, on coming of age, at the end of the character's turn, ending a turn in a settlement</summary>
+<summary>How it is gained and lost: after a battle, on coming of age, at the end of the character's turn, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2418,7 +2418,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Poor Planner
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Understanding of Logistics](/Tarnholm/ris-wiki/wiki/traits-u#understanding-of-logistics), [Forced Marching Expert](/Tarnholm/ris-wiki/wiki/traits-f#forced-marching-expert).
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Understanding of Logistics](/Tarnholm/ris-wiki/wiki/traits-u#understanding-of-logistics), [Forced Marching Expert](/Tarnholm/ris-wiki/wiki/traits-f#forced-marching-expert).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2429,17 +2429,17 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Poor Planner** — This man's bad understanding of logistics frequently leaves his army poorly supplied and underfed. His soldiers often march on empty stomachs, forced to forage or go without food.
+**Poor Planner**: This man's bad understanding of logistics frequently leaves his army poorly supplied and underfed. His soldiers often march on empty stomachs, forced to forage or go without food.
 
-**Disorganized Planner** — This man's inability to manage supplies forces his troops to march slower, tire faster, and fight with empty stomachs, while his enemies easily outmanoeuvre him.
+**Disorganized Planner**: This man's inability to manage supplies forces his troops to march slower, tire faster, and fight with empty stomachs, while his enemies easily outmanoeuvre him.
 
-**Logistical Nightmare** — This man has a complete lack of understanding when it comes to supply lines and provisions. His poor planning ensures that troops under his command are often hungry and demoralized on the march, a weakness as bad as poor battlefield tactics when on campaign.
+**Logistical Nightmare**: This man has a complete lack of understanding when it comes to supply lines and provisions. His poor planning ensures that troops under his command are often hungry and demoralized on the march, a weakness as bad as poor battlefield tactics when on campaign.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on coming of age, at the end of the character's turn, when offered for marriage, when offered for adoption</summary>
+<summary>How it is gained: on coming of age, at the end of the character's turn, when offered for marriage, when offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2458,7 +2458,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Poor Raider
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Promising Raider](/Tarnholm/ris-wiki/wiki/traits-p#promising-raider), [Pillager](/Tarnholm/ris-wiki/wiki/traits-p#pillager).
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Promising Raider](/Tarnholm/ris-wiki/wiki/traits-p#promising-raider), [Pillager](/Tarnholm/ris-wiki/wiki/traits-p#pillager).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2469,17 +2469,17 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Poor Raider** — This man has shown little promise as a raider, though it is still too early to judge how lacking he will be...
+**Poor Raider**: This man has shown little promise as a raider, though it is still too early to judge how lacking he will be...
 
-**Uninspiring Raider** — This man is a truly uninspiring raid leader. His men know how unlikely they are to see any loot, and have little confidence in him. Many wonder why he continues to lead raids...
+**Uninspiring Raider**: This man is a truly uninspiring raid leader. His men know how unlikely they are to see any loot, and have little confidence in him. Many wonder why he continues to lead raids...
 
-**Horrid Raider** — This man is a truly awful raid leader. The few times he has produced loot, it was ill-distributed, and he has likely known more defeat and failure in this area than any form of success. At the very least, his lack of talent in this area has led him to focus more on trade than the raid; as relying solely on raiding would leave him impoverished. He may be skilled in other areas, but leading raids is something he is atrocious at.
+**Horrid Raider**: This man is a truly awful raid leader. The few times he has produced loot, it was ill-distributed, and he has likely known more defeat and failure in this area than any form of success. At the very least, his lack of talent in this area has led him to focus more on trade than the raid; as relying solely on raiding would leave him impoverished. He may be skilled in other areas, but leading raids is something he is atrocious at.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on devastating land, on enslaving a captured city, after a battle, on capturing a settlement</summary>
+<summary>How it is gained: on devastating land, on enslaving a captured city, after a battle, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2501,7 +2501,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Poor Trader
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader). Once it reaches **Inferior Trader** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader). Once it reaches **Inferior Trader** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2512,11 +2512,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Poor Trader** — This man has no real interest in trade, and the creation of wealth suffers as a result.
+**Poor Trader**: This man has no real interest in trade, and the creation of wealth suffers as a result.
 
-**Inferior Trader** — To this man, trade is a matter for the lower classes, and he cannot be bothered to sully his hands with it.
+**Inferior Trader**: To this man, trade is a matter for the lower classes, and he cannot be bothered to sully his hands with it.
 
-**Appalling Trader** — This man has an aversion to the filthy matter of trade, and does much to discourage merchants.
+**Appalling Trader**: This man has an aversion to the filthy matter of trade, and does much to discourage merchants.
 
 
 </details>
@@ -2524,7 +2524,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Bad Copper Trader](/Tarnholm/ris-wiki/wiki/ancillaries-b#bad-copper-trader).
 
 <details>
-<summary>How it is gained — on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2545,7 +2545,7 @@ Retinue whose arrival is tied to this trait: [Bad Copper Trader](/Tarnholm/ris-w
 
 ### Popular Patron
 
-Appears on family members — generals, governors, leaders · at most **4** characters may hold it · never on 18 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **4** characters may hold it · never on 18 of the cultures.
 
 **Effects:** -1 Unrest, +1 Influence
 
@@ -2559,7 +2559,7 @@ Appears on family members — generals, governors, leaders · at most **4** char
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2572,7 +2572,7 @@ Appears on family members — generals, governors, leaders · at most **4** char
 
 ### Popularis Sympathiser
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) · never on 21 of the cultures. Once it reaches **Staunch Popularis** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) · never on 21 of the cultures. Once it reaches **Staunch Popularis** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2584,13 +2584,13 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Popularis Sympathiser** — This man has begun to take a quiet interest in the hardships of ordinary Romans such as the price of grain, the landless veterans, the grievances of the poor. He has not yet acted on these sympathies in any meaningful way, but he no longer looks away from them either, and his friends among the old families have started to notice a certain restlessness in him.
+**Popularis Sympathiser**: This man has begun to take a quiet interest in the hardships of ordinary Romans such as the price of grain, the landless veterans, the grievances of the poor. He has not yet acted on these sympathies in any meaningful way, but he no longer looks away from them either, and his friends among the old families have started to notice a certain restlessness in him.
 
-**Popularis** — This man now belongs to the Popularis, who "favour the people", the popular assemblies, as opposed to the Optimates and the Senate. He thinks those governed should have more say in their governance, especially if that means weakening the power of the Nobiles.
+**Popularis**: This man now belongs to the Popularis, who "favour the people", the popular assemblies, as opposed to the Optimates and the Senate. He thinks those governed should have more say in their governance, especially if that means weakening the power of the Nobiles.
 
-**Staunch Popularis** — This man is now fully committed to the cause of the Popularis, who "favour the people", the popular assemblies, as opposed to the Optimates and the Senate. He thinks those governed should have more say in their governance, and speaks of the dignity of the common citizen as a cause worth risking his career, and perhaps his life, to defend.
+**Staunch Popularis**: This man is now fully committed to the cause of the Popularis, who "favour the people", the popular assemblies, as opposed to the Optimates and the Senate. He thinks those governed should have more say in their governance, and speaks of the dignity of the common citizen as a cause worth risking his career, and perhaps his life, to defend.
 
-**Diehard Popularis** — This man has concluded that the Republic's institutions will never grant the people what they are owed, and that half-measures and patient petitioning have failed. He is prepared to break with precedent, defy the Senate outright, and risk everything, his office, his standing, his life, for the cause he has made his own. Men like him are remembered either as liberators or as the men who tore the Republic apart, and history has not yet decided which he will be.
+**Diehard Popularis**: This man has concluded that the Republic's institutions will never grant the people what they are owed, and that half-measures and patient petitioning have failed. He is prepared to break with precedent, defy the Senate outright, and risk everything, his office, his standing, his life, for the cause he has made his own. Men like him are remembered either as liberators or as the men who tore the Republic apart, and history has not yet decided which he will be.
 
 
 </details>
@@ -2603,7 +2603,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, on coming of age, when offered for marriage, when offered for adoption</summary>
+<summary>How it is gained: at the end of the character's turn, on coming of age, when offered for marriage, when offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2663,14 +2663,14 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 
 ### Populist Despoiler
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** -1 Troop Morale, +1 Unrest
 
 > In vain is this man distributing the spoils of war among his soldiers. It makes them neither more satisfied nor him more respected. Everyone knows that he rewards more those who flatter him most, rather than those who fight most bravely.
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn, after a battle</summary>
+<summary>How it is gained and lost: at the end of the character's turn, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2698,7 +2698,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2724,7 +2724,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Potential Unifier
 
-Appears on family members — generals, governors, leaders · **2** levels · never on 14 of the cultures. Once it reaches **Hegemon of Thrace** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **2** levels · never on 14 of the cultures. Once it reaches **Hegemon of Thrace** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2734,9 +2734,9 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Potential Unifier** — This ruler comes to power with the tribes disunited. Does he have the might and command skills to bring them all under his rule?
+**Potential Unifier**: This ruler comes to power with the tribes disunited. Does he have the might and command skills to bring them all under his rule?
 
-**Hegemon of Thrace** — Herodotus once wrote that if ever the people of Thrace would be unified, then they would become the most powerful state in the world. Now that has at last been achieved. By his deeds, this man is the Hegemon of Thrace, and all the world will tremble under the might of the united Thracians. May the arrogant Hellenes regret the day they called us barbaroi!
+**Hegemon of Thrace**: Herodotus once wrote that if ever the people of Thrace would be unified, then they would become the most powerful state in the world. Now that has at last been achieved. By his deeds, this man is the Hegemon of Thrace, and all the world will tremble under the might of the united Thracians. May the arrogant Hellenes regret the day they called us barbaroi!
 
 
 </details>
@@ -2749,7 +2749,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — on becoming faction leader, at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained: on becoming faction leader, at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2796,7 +2796,7 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Praefectus Aegypto
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2807,11 +2807,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Praefectus Aegypto** — This man is the Prefect of Egypt, established as a province in 30 BC, after Octavian defeated his rival Mark Antony, deposed Queen Cleopatra VII, and annexed the Ptolemaic kingdom of Egypt. The province encompasses most of modern-day Egypt except for the Sinai Peninsula (which would later be conquered by Trajan). Egypt would come to serve as a major producer of grain for the empire. As a province it was ruled by a prefect instead of the traditional senatorial governor of other Roman provinces. The prefect was a man of equestrian rank and was appointed by the Emperor. From the reign of Nero onward Egypt enjoyed an era of prosperity which lasted a century. Much trouble was caused by religious conflicts between the Greeks and the Jews, particularly in Alexandria, which after the destruction of Jerusalem in 70 AD became the world centre of Jewish religion and culture. \nThe effect of the Roman conquest was at first to strengthen the position of the Greeks and of Hellenism against Egyptian influences. The Romans introduced important changes in the administrative system, aimed at achieving a high level of efficiency and maximizing revenue. The duties of the prefect of Egypt combined responsibility for military security through command of the legions and cohorts, for the organization of finance and taxation, and for the administration of justice.
+**Praefectus Aegypto**: This man is the Prefect of Egypt, established as a province in 30 BC, after Octavian defeated his rival Mark Antony, deposed Queen Cleopatra VII, and annexed the Ptolemaic kingdom of Egypt. The province encompasses most of modern-day Egypt except for the Sinai Peninsula (which would later be conquered by Trajan). Egypt would come to serve as a major producer of grain for the empire. As a province it was ruled by a prefect instead of the traditional senatorial governor of other Roman provinces. The prefect was a man of equestrian rank and was appointed by the Emperor. From the reign of Nero onward Egypt enjoyed an era of prosperity which lasted a century. Much trouble was caused by religious conflicts between the Greeks and the Jews, particularly in Alexandria, which after the destruction of Jerusalem in 70 AD became the world centre of Jewish religion and culture. \nThe effect of the Roman conquest was at first to strengthen the position of the Greeks and of Hellenism against Egyptian influences. The Romans introduced important changes in the administrative system, aimed at achieving a high level of efficiency and maximizing revenue. The duties of the prefect of Egypt combined responsibility for military security through command of the legions and cohorts, for the organization of finance and taxation, and for the administration of justice.
 
-**Praefectus Aegypto** — This man is the Prefect of Egypt, established as a province in 30 BC, after Octavian defeated his rival Mark Antony, deposed Queen Cleopatra VII, and annexed the Ptolemaic kingdom of Egypt. The province encompasses most of modern-day Egypt except for the Sinai Peninsula (which would later be conquered by Trajan). Egypt would come to serve as a major producer of grain for the empire. As a province it was ruled by a prefect instead of the traditional senatorial governor of other Roman provinces. The prefect was a man of equestrian rank and was appointed by the Emperor. From the reign of Nero onward Egypt enjoyed an era of prosperity which lasted a century. Much trouble was caused by religious conflicts between the Greeks and the Jews, particularly in Alexandria, which after the destruction of Jerusalem in 70 AD became the world centre of Jewish religion and culture. \nThe effect of the Roman conquest was at first to strengthen the position of the Greeks and of Hellenism against Egyptian influences. The Romans introduced important changes in the administrative system, aimed at achieving a high level of efficiency and maximizing revenue. The duties of the prefect of Egypt combined responsibility for military security through command of the legions and cohorts, for the organization of finance and taxation, and for the administration of justice.
+**Praefectus Aegypto**: This man is the Prefect of Egypt, established as a province in 30 BC, after Octavian defeated his rival Mark Antony, deposed Queen Cleopatra VII, and annexed the Ptolemaic kingdom of Egypt. The province encompasses most of modern-day Egypt except for the Sinai Peninsula (which would later be conquered by Trajan). Egypt would come to serve as a major producer of grain for the empire. As a province it was ruled by a prefect instead of the traditional senatorial governor of other Roman provinces. The prefect was a man of equestrian rank and was appointed by the Emperor. From the reign of Nero onward Egypt enjoyed an era of prosperity which lasted a century. Much trouble was caused by religious conflicts between the Greeks and the Jews, particularly in Alexandria, which after the destruction of Jerusalem in 70 AD became the world centre of Jewish religion and culture. \nThe effect of the Roman conquest was at first to strengthen the position of the Greeks and of Hellenism against Egyptian influences. The Romans introduced important changes in the administrative system, aimed at achieving a high level of efficiency and maximizing revenue. The duties of the prefect of Egypt combined responsibility for military security through command of the legions and cohorts, for the organization of finance and taxation, and for the administration of justice.
 
-**Praefectus Aegypto** — This man is the Prefect of Egypt, established as a province in 30 BC, after Octavian defeated his rival Mark Antony, deposed Queen Cleopatra VII, and annexed the Ptolemaic kingdom of Egypt. The province encompasses most of modern-day Egypt except for the Sinai Peninsula (which would later be conquered by Trajan). Egypt would come to serve as a major producer of grain for the empire. As a province it was ruled by a prefect instead of the traditional senatorial governor of other Roman provinces. The prefect was a man of equestrian rank and was appointed by the Emperor. From the reign of Nero onward Egypt enjoyed an era of prosperity which lasted a century. Much trouble was caused by religious conflicts between the Greeks and the Jews, particularly in Alexandria, which after the destruction of Jerusalem in 70 AD became the world centre of Jewish religion and culture. \nThe effect of the Roman conquest was at first to strengthen the position of the Greeks and of Hellenism against Egyptian influences. The Romans introduced important changes in the administrative system, aimed at achieving a high level of efficiency and maximizing revenue. The duties of the prefect of Egypt combined responsibility for military security through command of the legions and cohorts, for the organization of finance and taxation, and for the administration of justice.
+**Praefectus Aegypto**: This man is the Prefect of Egypt, established as a province in 30 BC, after Octavian defeated his rival Mark Antony, deposed Queen Cleopatra VII, and annexed the Ptolemaic kingdom of Egypt. The province encompasses most of modern-day Egypt except for the Sinai Peninsula (which would later be conquered by Trajan). Egypt would come to serve as a major producer of grain for the empire. As a province it was ruled by a prefect instead of the traditional senatorial governor of other Roman provinces. The prefect was a man of equestrian rank and was appointed by the Emperor. From the reign of Nero onward Egypt enjoyed an era of prosperity which lasted a century. Much trouble was caused by religious conflicts between the Greeks and the Jews, particularly in Alexandria, which after the destruction of Jerusalem in 70 AD became the world centre of Jewish religion and culture. \nThe effect of the Roman conquest was at first to strengthen the position of the Greeks and of Hellenism against Egyptian influences. The Romans introduced important changes in the administrative system, aimed at achieving a high level of efficiency and maximizing revenue. The duties of the prefect of Egypt combined responsibility for military security through command of the legions and cohorts, for the organization of finance and taxation, and for the administration of justice.
 
 
 </details>
@@ -2824,7 +2824,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2839,7 +2839,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Praefectus Alae (Prefect of the Wing)
 
-Appears on family members — generals, governors, leaders · pulls against [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 17 of the cultures.
 
 **Effects:** +1 Cavalry Command, +1 Infantry Command
 
@@ -2853,7 +2853,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pra
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2866,7 +2866,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pra
 
 ### Praefectus Augusti Iudaeae
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2877,11 +2877,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Praefectus Augusti Iudaeae** — This man is the Imperial Prefect of Judea, which isn't a senatorial province, nor an imperial province, but instead a "satellite of Syria", governed by a prefect who is a knight of the Equestrian Order.\nIn in 4 CE, a messianic revolt erupted in Judea because of Archelaus's incompetence; the revolt was brutally crushed by the Legate of Syria, Publius Quinctilius Varus, who occupied Jerusalem and crucified 2000 Jewish rebels. Because of his failure to properly rule Judea, in 6 CE Archelaus was removed from his post by Augustus and Judea, Samaria and Idumea came under direct Roman administration; the Roman governor was given authority to punish by execution, while the general population also began to be taxed by Rome.\nJudea’s revenue was of little importance to the Roman treasury, but it controlled the land and coastal sea routes to the "bread basket" of Egypt and was a buffer against the Parthian Empire. The capital was also moved from Jerusalem to Caesarea Maritima.\nBetween 41 and 44 CE, Judea regained its nominal autonomy when Herod Agrippa was made “King of the Jews” by the emperor Claudius. Following Agrippa's death in 44, the province returned to direct Roman control, incorporating Agrippa's personal territories of Galilee and Peraea, under a row of procurators, but from 70 until 135 Judea's rebelliousness required a governing Roman legate capable of commanding legions.
+**Praefectus Augusti Iudaeae**: This man is the Imperial Prefect of Judea, which isn't a senatorial province, nor an imperial province, but instead a "satellite of Syria", governed by a prefect who is a knight of the Equestrian Order.\nIn in 4 CE, a messianic revolt erupted in Judea because of Archelaus's incompetence; the revolt was brutally crushed by the Legate of Syria, Publius Quinctilius Varus, who occupied Jerusalem and crucified 2000 Jewish rebels. Because of his failure to properly rule Judea, in 6 CE Archelaus was removed from his post by Augustus and Judea, Samaria and Idumea came under direct Roman administration; the Roman governor was given authority to punish by execution, while the general population also began to be taxed by Rome.\nJudea’s revenue was of little importance to the Roman treasury, but it controlled the land and coastal sea routes to the "bread basket" of Egypt and was a buffer against the Parthian Empire. The capital was also moved from Jerusalem to Caesarea Maritima.\nBetween 41 and 44 CE, Judea regained its nominal autonomy when Herod Agrippa was made “King of the Jews” by the emperor Claudius. Following Agrippa's death in 44, the province returned to direct Roman control, incorporating Agrippa's personal territories of Galilee and Peraea, under a row of procurators, but from 70 until 135 Judea's rebelliousness required a governing Roman legate capable of commanding legions.
 
-**Praefectus Augusti Iudaeae** — This man is the Imperial Prefect of Judea, which isn't a senatorial province, nor an imperial province, but instead a "satellite of Syria", governed by a prefect who is a knight of the Equestrian Order.\nIn in 4 CE, a messianic revolt erupted in Judea because of Archelaus's incompetence; the revolt was brutally crushed by the Legate of Syria, Publius Quinctilius Varus, who occupied Jerusalem and crucified 2000 Jewish rebels. Because of his failure to properly rule Judea, in 6 CE Archelaus was removed from his post by Augustus and Judea, Samaria and Idumea came under direct Roman administration; the Roman governor was given authority to punish by execution, while the general population also began to be taxed by Rome.\nJudea’s revenue was of little importance to the Roman treasury, but it controlled the land and coastal sea routes to the "bread basket" of Egypt and was a buffer against the Parthian Empire. The capital was also moved from Jerusalem to Caesarea Maritima.\nBetween 41 and 44 CE, Judea regained its nominal autonomy when Herod Agrippa was made “King of the Jews” by the emperor Claudius. Following Agrippa's death in 44, the province returned to direct Roman control, incorporating Agrippa's personal territories of Galilee and Peraea, under a row of procurators, but from 70 until 135 Judea's rebelliousness required a governing Roman legate capable of commanding legions.
+**Praefectus Augusti Iudaeae**: This man is the Imperial Prefect of Judea, which isn't a senatorial province, nor an imperial province, but instead a "satellite of Syria", governed by a prefect who is a knight of the Equestrian Order.\nIn in 4 CE, a messianic revolt erupted in Judea because of Archelaus's incompetence; the revolt was brutally crushed by the Legate of Syria, Publius Quinctilius Varus, who occupied Jerusalem and crucified 2000 Jewish rebels. Because of his failure to properly rule Judea, in 6 CE Archelaus was removed from his post by Augustus and Judea, Samaria and Idumea came under direct Roman administration; the Roman governor was given authority to punish by execution, while the general population also began to be taxed by Rome.\nJudea’s revenue was of little importance to the Roman treasury, but it controlled the land and coastal sea routes to the "bread basket" of Egypt and was a buffer against the Parthian Empire. The capital was also moved from Jerusalem to Caesarea Maritima.\nBetween 41 and 44 CE, Judea regained its nominal autonomy when Herod Agrippa was made “King of the Jews” by the emperor Claudius. Following Agrippa's death in 44, the province returned to direct Roman control, incorporating Agrippa's personal territories of Galilee and Peraea, under a row of procurators, but from 70 until 135 Judea's rebelliousness required a governing Roman legate capable of commanding legions.
 
-**Praefectus Augusti Iudaeae** — This man is the Imperial Prefect of Judea, which isn't a senatorial province, nor an imperial province, but instead a "satellite of Syria", governed by a prefect who is a knight of the Equestrian Order.\nIn in 4 CE, a messianic revolt erupted in Judea because of Archelaus's incompetence; the revolt was brutally crushed by the Legate of Syria, Publius Quinctilius Varus, who occupied Jerusalem and crucified 2000 Jewish rebels. Because of his failure to properly rule Judea, in 6 CE Archelaus was removed from his post by Augustus and Judea, Samaria and Idumea came under direct Roman administration; the Roman governor was given authority to punish by execution, while the general population also began to be taxed by Rome.\nJudea’s revenue was of little importance to the Roman treasury, but it controlled the land and coastal sea routes to the "bread basket" of Egypt and was a buffer against the Parthian Empire. The capital was also moved from Jerusalem to Caesarea Maritima.\nBetween 41 and 44 CE, Judea regained its nominal autonomy when Herod Agrippa was made “King of the Jews” by the emperor Claudius. Following Agrippa's death in 44, the province returned to direct Roman control, incorporating Agrippa's personal territories of Galilee and Peraea, under a row of procurators, but from 70 until 135 Judea's rebelliousness required a governing Roman legate capable of commanding legions.
+**Praefectus Augusti Iudaeae**: This man is the Imperial Prefect of Judea, which isn't a senatorial province, nor an imperial province, but instead a "satellite of Syria", governed by a prefect who is a knight of the Equestrian Order.\nIn in 4 CE, a messianic revolt erupted in Judea because of Archelaus's incompetence; the revolt was brutally crushed by the Legate of Syria, Publius Quinctilius Varus, who occupied Jerusalem and crucified 2000 Jewish rebels. Because of his failure to properly rule Judea, in 6 CE Archelaus was removed from his post by Augustus and Judea, Samaria and Idumea came under direct Roman administration; the Roman governor was given authority to punish by execution, while the general population also began to be taxed by Rome.\nJudea’s revenue was of little importance to the Roman treasury, but it controlled the land and coastal sea routes to the "bread basket" of Egypt and was a buffer against the Parthian Empire. The capital was also moved from Jerusalem to Caesarea Maritima.\nBetween 41 and 44 CE, Judea regained its nominal autonomy when Herod Agrippa was made “King of the Jews” by the emperor Claudius. Following Agrippa's death in 44, the province returned to direct Roman control, incorporating Agrippa's personal territories of Galilee and Peraea, under a row of procurators, but from 70 until 135 Judea's rebelliousness required a governing Roman legate capable of commanding legions.
 
 
 </details>
@@ -2894,7 +2894,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2909,7 +2909,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Praefectus Augusti Mesopotamiae
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2920,11 +2920,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Praefectus Augusti Mesopotamiae** — This man is the Imperial Prefect of Mesopotamia.\nIn 113 Emperor Trajan (r. 98-117) launched a war against Rome's long-time eastern rival, the Parthian Empire. In 114, he conquered Armenia, which was made into a province, and by the end of 115 he had conquered northern Mesopotamia. This too was organized as a province in early 116 when coins were minted to celebrate the fact.\nLater in the same year, Trajan marched into central and southern Mesopotamia (enlarging and completing the province of Mesopotamia) and across the river Tigris to Adiabene, which he annexed into another Roman province Assyria.\n\nBut he did not stop there. In the last months of 116, he captured the great Persian city of Susa, deposed the Parthian king Osroes I and put his own puppet ruler Parthamaspates on the Parthian throne. Never again would the Roman Empire advance so far to the east.\nAs soon as Trajan died, his successor Hadrian (r. 117-138) relinquished his conquests east of the Euphrates river, which again became the Roman Empire's eastern boundary.\n\nNow your turn has come. Will you try and keep the region under your control, or will this be too much of a burden for your Empire?
+**Praefectus Augusti Mesopotamiae**: This man is the Imperial Prefect of Mesopotamia.\nIn 113 Emperor Trajan (r. 98-117) launched a war against Rome's long-time eastern rival, the Parthian Empire. In 114, he conquered Armenia, which was made into a province, and by the end of 115 he had conquered northern Mesopotamia. This too was organized as a province in early 116 when coins were minted to celebrate the fact.\nLater in the same year, Trajan marched into central and southern Mesopotamia (enlarging and completing the province of Mesopotamia) and across the river Tigris to Adiabene, which he annexed into another Roman province Assyria.\n\nBut he did not stop there. In the last months of 116, he captured the great Persian city of Susa, deposed the Parthian king Osroes I and put his own puppet ruler Parthamaspates on the Parthian throne. Never again would the Roman Empire advance so far to the east.\nAs soon as Trajan died, his successor Hadrian (r. 117-138) relinquished his conquests east of the Euphrates river, which again became the Roman Empire's eastern boundary.\n\nNow your turn has come. Will you try and keep the region under your control, or will this be too much of a burden for your Empire?
 
-**Praefectus Augusti Mesopotamiae** — This man is the Imperial Prefect of Mesopotamia.\nIn 113 Emperor Trajan (r. 98-117) launched a war against Rome's long-time eastern rival, the Parthian Empire. In 114, he conquered Armenia, which was made into a province, and by the end of 115 he had conquered northern Mesopotamia. This too was organized as a province in early 116 when coins were minted to celebrate the fact.\nLater in the same year, Trajan marched into central and southern Mesopotamia (enlarging and completing the province of Mesopotamia) and across the river Tigris to Adiabene, which he annexed into another Roman province Assyria.\n\nBut he did not stop there. In the last months of 116, he captured the great Persian city of Susa, deposed the Parthian king Osroes I and put his own puppet ruler Parthamaspates on the Parthian throne. Never again would the Roman Empire advance so far to the east.\nAs soon as Trajan died, his successor Hadrian (r. 117-138) relinquished his conquests east of the Euphrates river, which again became the Roman Empire's eastern boundary.\n\nNow your turn has come. Will you try and keep the region under your control, or will this be too much of a burden for your Empire?
+**Praefectus Augusti Mesopotamiae**: This man is the Imperial Prefect of Mesopotamia.\nIn 113 Emperor Trajan (r. 98-117) launched a war against Rome's long-time eastern rival, the Parthian Empire. In 114, he conquered Armenia, which was made into a province, and by the end of 115 he had conquered northern Mesopotamia. This too was organized as a province in early 116 when coins were minted to celebrate the fact.\nLater in the same year, Trajan marched into central and southern Mesopotamia (enlarging and completing the province of Mesopotamia) and across the river Tigris to Adiabene, which he annexed into another Roman province Assyria.\n\nBut he did not stop there. In the last months of 116, he captured the great Persian city of Susa, deposed the Parthian king Osroes I and put his own puppet ruler Parthamaspates on the Parthian throne. Never again would the Roman Empire advance so far to the east.\nAs soon as Trajan died, his successor Hadrian (r. 117-138) relinquished his conquests east of the Euphrates river, which again became the Roman Empire's eastern boundary.\n\nNow your turn has come. Will you try and keep the region under your control, or will this be too much of a burden for your Empire?
 
-**Praefectus Augusti Mesopotamiae** — This man is the Imperial Prefect of Mesopotamia.\nIn 113 Emperor Trajan (r. 98-117) launched a war against Rome's long-time eastern rival, the Parthian Empire. In 114, he conquered Armenia, which was made into a province, and by the end of 115 he had conquered northern Mesopotamia. This too was organized as a province in early 116 when coins were minted to celebrate the fact.\nLater in the same year, Trajan marched into central and southern Mesopotamia (enlarging and completing the province of Mesopotamia) and across the river Tigris to Adiabene, which he annexed into another Roman province Assyria.\n\nBut he did not stop there. In the last months of 116, he captured the great Persian city of Susa, deposed the Parthian king Osroes I and put his own puppet ruler Parthamaspates on the Parthian throne. Never again would the Roman Empire advance so far to the east.\nAs soon as Trajan died, his successor Hadrian (r. 117-138) relinquished his conquests east of the Euphrates river, which again became the Roman Empire's eastern boundary.\n\nNow your turn has come. Will you try and keep the region under your control, or will this be too much of a burden for your Empire?
+**Praefectus Augusti Mesopotamiae**: This man is the Imperial Prefect of Mesopotamia.\nIn 113 Emperor Trajan (r. 98-117) launched a war against Rome's long-time eastern rival, the Parthian Empire. In 114, he conquered Armenia, which was made into a province, and by the end of 115 he had conquered northern Mesopotamia. This too was organized as a province in early 116 when coins were minted to celebrate the fact.\nLater in the same year, Trajan marched into central and southern Mesopotamia (enlarging and completing the province of Mesopotamia) and across the river Tigris to Adiabene, which he annexed into another Roman province Assyria.\n\nBut he did not stop there. In the last months of 116, he captured the great Persian city of Susa, deposed the Parthian king Osroes I and put his own puppet ruler Parthamaspates on the Parthian throne. Never again would the Roman Empire advance so far to the east.\nAs soon as Trajan died, his successor Hadrian (r. 117-138) relinquished his conquests east of the Euphrates river, which again became the Roman Empire's eastern boundary.\n\nNow your turn has come. Will you try and keep the region under your control, or will this be too much of a burden for your Empire?
 
 
 </details>
@@ -2937,7 +2937,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2952,7 +2952,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Praefectus Castrorum
 
-Appears on family members — generals, governors, leaders · pulls against [Decurion](/Tarnholm/ris-wiki/wiki/traits-d#decurion), [Praefectus Cohortis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-cohortis), [Tribunus Cohortis](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-cohortis), [Tribunus Angusticlavius](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-angusticlavius), [Praefectus Alae (Prefect of the Wing)](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-alae-prefect-of-the-wing), [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Decurion](/Tarnholm/ris-wiki/wiki/traits-d#decurion), [Praefectus Cohortis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-cohortis), [Tribunus Cohortis](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-cohortis), [Tribunus Angusticlavius](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-angusticlavius), [Praefectus Alae (Prefect of the Wing)](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-alae-prefect-of-the-wing), [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
 
 **Effects:** +1 Law, +1 Troop Morale, +5 Bribe Resistance
 
@@ -2966,7 +2966,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dec
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2979,7 +2979,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dec
 
 ### Praefectus Cohortis
 
-Appears on family members — generals, governors, leaders · pulls against [Tribunus Cohortis](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-cohortis), [Tribunus Angusticlavius](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-angusticlavius), [Praefectus Alae (Prefect of the Wing)](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-alae-prefect-of-the-wing), [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Tribunus Cohortis](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-cohortis), [Tribunus Angusticlavius](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-angusticlavius), [Praefectus Alae (Prefect of the Wing)](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-alae-prefect-of-the-wing), [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 17 of the cultures.
 
 **Effects:** +1 Infantry Command
 
@@ -2993,7 +2993,7 @@ Appears on family members — generals, governors, leaders · pulls against [Tri
 </details>
 
 <details>
-<summary>How it is gained — after a battle, at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained: after a battle, at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3007,7 +3007,7 @@ Appears on family members — generals, governors, leaders · pulls against [Tri
 
 ### Praefectus Legionis
 
-Appears on family members — generals, governors, leaders · pulls against [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 17 of the cultures.
 
 **Effects:** +2 Cavalry Command, +1 Infantry Command
 
@@ -3021,7 +3021,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pra
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3034,7 +3034,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pra
 
 ### Praefectus Praetorio
 
-Appears on family members — generals, governors, leaders · pulls against [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 17 of the cultures.
 
 **Effects:** +1 Cavalry Command, +2 Infantry Command
 
@@ -3048,7 +3048,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pra
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3061,7 +3061,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pra
 
 ### Praetor
 
-Appears on family members — generals, governors, leaders · pulls against [Propraetor](/Tarnholm/ris-wiki/wiki/traits-p#propraetor), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · at most **2** characters may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Propraetor](/Tarnholm/ris-wiki/wiki/traits-p#propraetor), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · at most **2** characters may hold it · never on 21 of the cultures.
 
 **Effects:** +1 Influence, +1 Law, +1 Command
 
@@ -3075,7 +3075,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pro
 </details>
 
 <details>
-<summary>How it is gained — on taking office, at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained: on taking office, at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3096,14 +3096,14 @@ Appears on family members — generals, governors, leaders · pulls against [Pro
 
 ### Prefers the Countryside
 
-Appears on family members — generals, governors, leaders · pulls against [Enjoys Urban Life](/Tarnholm/ris-wiki/wiki/traits-e#enjoys-urban-life), [Local Raider](/Tarnholm/ris-wiki/wiki/traits-l#local-raider) · at most **5** characters may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Enjoys Urban Life](/Tarnholm/ris-wiki/wiki/traits-e#enjoys-urban-life), [Local Raider](/Tarnholm/ris-wiki/wiki/traits-l#local-raider) · at most **5** characters may hold it.
 
 **Effects:** +2 Defence, +1 Management
 
 > This man dislikes the chaos of the city and prefers the peace of the countryside. He lives in a fortified villa, surrounded by his followers, where he guards his land, and hosts great feasts, complete with wild hunts and far too much mead.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3116,7 +3116,7 @@ Appears on family members — generals, governors, leaders · pulls against [Enj
 
 ### Preoccupied
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Focused](/Tarnholm/ris-wiki/wiki/traits-f#focused), [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · at most **40** characters may hold it.
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Focused](/Tarnholm/ris-wiki/wiki/traits-f#focused), [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · at most **40** characters may hold it.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3128,19 +3128,19 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Preoccupied** — This man always seems to have something else on his mind, while he still manages to handle his duties most of the time it is obvious that he would often rather be doing something else.
+**Preoccupied**: This man always seems to have something else on his mind, while he still manages to handle his duties most of the time it is obvious that he would often rather be doing something else.
 
-**Distracted** — His head might not be in the clouds but it’s certainly keeping the birds company. He still manages to drag himself back to earth often enough to keep the essentials in hand but many of his lesser responsibilities are usually forgotten.
+**Distracted**: His head might not be in the clouds but it’s certainly keeping the birds company. He still manages to drag himself back to earth often enough to keep the essentials in hand but many of his lesser responsibilities are usually forgotten.
 
-**Distant** — It is obvious that this man has other interests and just doesn’t really care about fulfilling his duties. He sees such things as burdens and deals with them only when absolutely necessary.
+**Distant**: It is obvious that this man has other interests and just doesn’t really care about fulfilling his duties. He sees such things as burdens and deals with them only when absolutely necessary.
 
-**Oblivious** — His body is present, but his mind seems have left its proper domicile. He rarely even knows what’s going on around him, much less what he is supposed to do about it. He is both amusing and infuriating, but at least he seems to be happy.
+**Oblivious**: His body is present, but his mind seems have left its proper domicile. He rarely even knows what’s going on around him, much less what he is supposed to do about it. He is both amusing and infuriating, but at least he seems to be happy.
 
 
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained: ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3156,7 +3156,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 
 ### Previous Hostage of Carthage
 
-Appears on family members — generals, governors, leaders · at most **10** characters may hold it · never on 14 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **10** characters may hold it · never on 14 of the cultures.
 
 **Effects:** +1 Combat vs Carthage, +1 Management, -1 Influence
 
@@ -3170,7 +3170,7 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 </details>
 
 <details>
-<summary>How it is gained — on coming of age, when offered for marriage, when offered for adoption</summary>
+<summary>How it is gained: on coming of age, when offered for marriage, when offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3187,7 +3187,7 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 
 ### Previous Hostage of Carthage (Hostage Carthage Libya)
 
-Appears on family members — generals, governors, leaders · at most **5** characters may hold it · never on 14 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **5** characters may hold it · never on 14 of the cultures.
 
 **Effects:** +1 Combat vs Carthage, +1 Management, -1 Influence
 
@@ -3201,7 +3201,7 @@ Appears on family members — generals, governors, leaders · at most **5** char
 </details>
 
 <details>
-<summary>How it is gained — on coming of age, when offered for marriage, when offered for adoption</summary>
+<summary>How it is gained: on coming of age, when offered for marriage, when offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3218,7 +3218,7 @@ Appears on family members — generals, governors, leaders · at most **5** char
 
 ### Previous Hostage of Rome
 
-Appears on family members — generals, governors, leaders · at most **8** characters may hold it · never on 12 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **8** characters may hold it · never on 12 of the cultures.
 
 **Effects:** +1 Combat vs Rome, +1 Management, -1 Influence
 
@@ -3232,7 +3232,7 @@ Appears on family members — generals, governors, leaders · at most **8** char
 </details>
 
 <details>
-<summary>How it is gained — on coming of age, when offered for marriage</summary>
+<summary>How it is gained: on coming of age, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3274,7 +3274,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3311,7 +3311,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3337,14 +3337,14 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Priest of Alexandros
 
-Appears on family members — generals, governors, leaders · pulls against [Former Priest of Alexandros](/Tarnholm/ris-wiki/wiki/traits-f#former-priest-of-alexandros) · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Former Priest of Alexandros](/Tarnholm/ris-wiki/wiki/traits-f#former-priest-of-alexandros) · at most **1** character may hold it.
 
 **Effects:** +1 Influence, +10 Bribe Resistance
 
 > This man holds the title of priest of Alexandros, the head priest of all Aigyptian priesthoods and close confidant of the Pharaoh and his name will be counted with the Pharaoh in any official documents and counting of years. Truly, a great honour.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3356,7 +3356,7 @@ Appears on family members — generals, governors, leaders · pulls against [For
 
 ### Priest of the Perasian Artemis
 
-Appears on family members — generals, governors, leaders · pulls against [Follower of Zeus Labraundios](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-zeus-labraundios), [Follower of Sinuri](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-sinuri), [Follower of Koloënian Artemis](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-kolo-nian-artemis), [Follower of Zeus Chrysaoreus](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-zeus-chrysaoreus), [Follower of Kybêlê](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-kyb-l) · at most **1** character may hold it · never on 15 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Follower of Zeus Labraundios](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-zeus-labraundios), [Follower of Sinuri](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-sinuri), [Follower of Koloënian Artemis](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-kolo-nian-artemis), [Follower of Zeus Chrysaoreus](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-zeus-chrysaoreus), [Follower of Kybêlê](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-kyb-l) · at most **1** character may hold it · never on 15 of the cultures.
 
 **Effects:** +1 Influence, -1 Unrest
 
@@ -3370,7 +3370,7 @@ Appears on family members — generals, governors, leaders · pulls against [Fol
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3382,7 +3382,7 @@ Appears on family members — generals, governors, leaders · pulls against [Fol
 
 ### Priest of the Temple of the Venasian Zeus
 
-Appears on family members — generals, governors, leaders · pulls against [Follower of Zeus Labraundios](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-zeus-labraundios), [Follower of Sinuri](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-sinuri), [Follower of Koloënian Artemis](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-kolo-nian-artemis), [Follower of Zeus Chrysaoreus](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-zeus-chrysaoreus), [Follower of Kybêlê](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-kyb-l) · at most **1** character may hold it · never on 15 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Follower of Zeus Labraundios](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-zeus-labraundios), [Follower of Sinuri](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-sinuri), [Follower of Koloënian Artemis](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-kolo-nian-artemis), [Follower of Zeus Chrysaoreus](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-zeus-chrysaoreus), [Follower of Kybêlê](/Tarnholm/ris-wiki/wiki/traits-f#follower-of-kyb-l) · at most **1** character may hold it · never on 15 of the cultures.
 
 **Effects:** +1 Influence, -1 Unrest
 
@@ -3396,7 +3396,7 @@ Appears on family members — generals, governors, leaders · pulls against [Fol
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3408,7 +3408,7 @@ Appears on family members — generals, governors, leaders · pulls against [Fol
 
 ### Primus Pilus
 
-Appears on family members — generals, governors, leaders · pulls against [Praefectus Castrorum](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-castrorum), [Decurion](/Tarnholm/ris-wiki/wiki/traits-d#decurion), [Praefectus Cohortis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-cohortis), [Tribunus Cohortis](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-cohortis), [Tribunus Angusticlavius](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-angusticlavius), [Praefectus Alae (Prefect of the Wing)](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-alae-prefect-of-the-wing), [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Praefectus Castrorum](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-castrorum), [Decurion](/Tarnholm/ris-wiki/wiki/traits-d#decurion), [Praefectus Cohortis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-cohortis), [Tribunus Cohortis](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-cohortis), [Tribunus Angusticlavius](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-angusticlavius), [Praefectus Alae (Prefect of the Wing)](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-alae-prefect-of-the-wing), [Praefectus Legionis](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-legionis), [Praefectus Praetorio](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-praetorio), [Procurator Sexegenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-sexegenarius), [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
 
 **Effects:** +1 Troop Morale, +5 Bribe Resistance
 
@@ -3422,7 +3422,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pra
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3435,7 +3435,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pra
 
 ### Princeps
 
-Appears on family members — generals, governors, leaders · never on 14 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 14 of the cultures.
 
 **Effects:** +1 Command, +2 Personal Security, +1 Influence, +1 Law, +1 Hit Points, +9 Electability
 
@@ -3449,7 +3449,7 @@ Appears on family members — generals, governors, leaders · never on 14 of the
 </details>
 
 <details>
-<summary>How it is gained — on becoming faction leader</summary>
+<summary>How it is gained: on becoming faction leader</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3461,7 +3461,7 @@ Appears on family members — generals, governors, leaders · never on 14 of the
 
 ### Princeps Senatus
 
-Appears on family members — generals, governors, leaders · pulls against [Former Censor](/Tarnholm/ris-wiki/wiki/traits-f#former-censor), [Former Princeps Senatus](/Tarnholm/ris-wiki/wiki/traits-f#former-princeps-senatus) · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Former Censor](/Tarnholm/ris-wiki/wiki/traits-f#former-censor), [Former Princeps Senatus](/Tarnholm/ris-wiki/wiki/traits-f#former-princeps-senatus) · at most **1** character may hold it · never on 21 of the cultures.
 
 **Effects:** +2 Influence, +1 Law
 
@@ -3475,7 +3475,7 @@ Appears on family members — generals, governors, leaders · pulls against [For
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3490,14 +3490,14 @@ Appears on family members — generals, governors, leaders · pulls against [For
 
 ### Pro-Carthaginian
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +10 Trading
 
 > This man favours collaboration with Carthage when designing his community's local strategies. According to him, allowing the use of local ports by Carthage and accepting and maintaining Carthaginian garrisons in times of turmoil is beneficial to the stability, security, and progress of Gades.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3517,14 +3517,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Pro-Carthaginian (Pro Numidian Carthaginian)
 
-Appears on family members — generals, governors, leaders · pulls against [Despises Carthaginian Ways](/Tarnholm/ris-wiki/wiki/traits-fears-and-hatreds#the-traits).
+Appears on family members (generals, governors, leaders) · pulls against [Despises Carthaginian Ways](/Tarnholm/ris-wiki/wiki/traits-fears-and-hatreds#the-traits).
 
 **Effects:** -1 Combat vs Carthage
 
 > This man thinks that Carthaginians aren't the enemy but allies and that Numidians should benefit from them through all the possible ways based on the mutual collaboration and marriage alliances.
 
 <details>
-<summary>How it is gained — on coming of age, when offered for adoption, when offered for marriage</summary>
+<summary>How it is gained: on coming of age, when offered for adoption, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3538,7 +3538,7 @@ Appears on family members — generals, governors, leaders · pulls against [Des
 
 ### Proconsul
 
-Appears on family members — generals, governors, leaders · pulls against [Consul](/Tarnholm/ris-wiki/wiki/traits-c#consul), [Censor](/Tarnholm/ris-wiki/wiki/traits-c#censor), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Consul](/Tarnholm/ris-wiki/wiki/traits-c#consul), [Censor](/Tarnholm/ris-wiki/wiki/traits-c#censor), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
 
 **Effects:** +2 Influence, +2 Management
 
@@ -3552,7 +3552,7 @@ Appears on family members — generals, governors, leaders · pulls against [Con
 </details>
 
 <details>
-<summary>How it is gained — at the start of the character's turn</summary>
+<summary>How it is gained: at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3565,7 +3565,7 @@ Appears on family members — generals, governors, leaders · pulls against [Con
 
 ### Proconsul Africae Proconsulari
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3576,11 +3576,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Proconsul Africae Proconsulari** — This man is the Proconsul of Africa Proconsularis, established in the most fertile part of what was formerly Carthaginian territory, after the Romans defeated Carthage in the Third Punic War. Utica was formed as the administrative capital, being awarded for its loyalty with a territorial increase stretching from Carthage to Hippo. Called the ‘granary of the empire’, North Africa, produced around one million tons of cereals each year, one-quarter of which was exported.
+**Proconsul Africae Proconsulari**: This man is the Proconsul of Africa Proconsularis, established in the most fertile part of what was formerly Carthaginian territory, after the Romans defeated Carthage in the Third Punic War. Utica was formed as the administrative capital, being awarded for its loyalty with a territorial increase stretching from Carthage to Hippo. Called the ‘granary of the empire’, North Africa, produced around one million tons of cereals each year, one-quarter of which was exported.
 
-**Proconsul Africae Proconsulari** — This man is the Proconsul of Africa Proconsularis, established in the most fertile part of what was formerly Carthaginian territory, after the Romans defeated Carthage in the Third Punic War. Utica was formed as the administrative capital, being awarded for its loyalty with a territorial increase stretching from Carthage to Hippo. Called the ‘granary of the empire’, North Africa, produced around one million tons of cereals each year, one-quarter of which was exported.
+**Proconsul Africae Proconsulari**: This man is the Proconsul of Africa Proconsularis, established in the most fertile part of what was formerly Carthaginian territory, after the Romans defeated Carthage in the Third Punic War. Utica was formed as the administrative capital, being awarded for its loyalty with a territorial increase stretching from Carthage to Hippo. Called the ‘granary of the empire’, North Africa, produced around one million tons of cereals each year, one-quarter of which was exported.
 
-**Proconsul Africae Proconsulari** — This man is the Proconsul of Africa Proconsularis, established in the most fertile part of what was formerly Carthaginian territory, after the Romans defeated Carthage in the Third Punic War. Utica was formed as the administrative capital, being awarded for its loyalty with a territorial increase stretching from Carthage to Hippo. Called the ‘granary of the empire’, North Africa, produced around one million tons of cereals each year, one-quarter of which was exported.
+**Proconsul Africae Proconsulari**: This man is the Proconsul of Africa Proconsularis, established in the most fertile part of what was formerly Carthaginian territory, after the Romans defeated Carthage in the Third Punic War. Utica was formed as the administrative capital, being awarded for its loyalty with a territorial increase stretching from Carthage to Hippo. Called the ‘granary of the empire’, North Africa, produced around one million tons of cereals each year, one-quarter of which was exported.
 
 
 </details>
@@ -3593,7 +3593,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3608,7 +3608,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Proconsul Asiae
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3619,11 +3619,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Proconsul Asiae** — This man is the Proconsul of Asia, created after Antiochos the Great had to give up Asia when the Romans crushed his army at the battle of Magnesia in 190 BC. After the Treaty of Apamea (188 BC), the entire territory was surrendered to Rome and placed under the control of a client king of Pergamon. With no apparent heir, Attalus III of Pergamon, having been a close ally, chose to bequeath his kingdom to Rome. Upon Attalus’s passing, in 133 BC, Manius Aquillius formally established the region as Asia province.
+**Proconsul Asiae**: This man is the Proconsul of Asia, created after Antiochos the Great had to give up Asia when the Romans crushed his army at the battle of Magnesia in 190 BC. After the Treaty of Apamea (188 BC), the entire territory was surrendered to Rome and placed under the control of a client king of Pergamon. With no apparent heir, Attalus III of Pergamon, having been a close ally, chose to bequeath his kingdom to Rome. Upon Attalus’s passing, in 133 BC, Manius Aquillius formally established the region as Asia province.
 
-**Proconsul Asiae** — This man is the Proconsul of Asia, created after Antiochos the Great had to give up Asia when the Romans crushed his army at the battle of Magnesia in 190 BC. After the Treaty of Apamea (188 BC), the entire territory was surrendered to Rome and placed under the control of a client king of Pergamon. With no apparent heir, Attalus III of Pergamon, having been a close ally, chose to bequeath his kingdom to Rome. Upon Attalus’s passing, in 133 BC, Manius Aquillius formally established the region as Asia province.
+**Proconsul Asiae**: This man is the Proconsul of Asia, created after Antiochos the Great had to give up Asia when the Romans crushed his army at the battle of Magnesia in 190 BC. After the Treaty of Apamea (188 BC), the entire territory was surrendered to Rome and placed under the control of a client king of Pergamon. With no apparent heir, Attalus III of Pergamon, having been a close ally, chose to bequeath his kingdom to Rome. Upon Attalus’s passing, in 133 BC, Manius Aquillius formally established the region as Asia province.
 
-**Proconsul Asiae** — This man is the Proconsul of Asia, created after Antiochos the Great had to give up Asia when the Romans crushed his army at the battle of Magnesia in 190 BC. After the Treaty of Apamea (188 BC), the entire territory was surrendered to Rome and placed under the control of a client king of Pergamon. With no apparent heir, Attalus III of Pergamon, having been a close ally, chose to bequeath his kingdom to Rome. Upon Attalus’s passing, in 133 BC, Manius Aquillius formally established the region as Asia province.
+**Proconsul Asiae**: This man is the Proconsul of Asia, created after Antiochos the Great had to give up Asia when the Romans crushed his army at the battle of Magnesia in 190 BC. After the Treaty of Apamea (188 BC), the entire territory was surrendered to Rome and placed under the control of a client king of Pergamon. With no apparent heir, Attalus III of Pergamon, having been a close ally, chose to bequeath his kingdom to Rome. Upon Attalus’s passing, in 133 BC, Manius Aquillius formally established the region as Asia province.
 
 
 </details>
@@ -3636,7 +3636,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3651,7 +3651,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Proconsul Galliae Comatae
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3662,11 +3662,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Proconsul Galliae Comatae** — This man is the Proconsul of Gallia Comata (Latin: Long-haired Gaul), also called Tres Galliae, (Three Gauls), in Roman antiquity, the land of Gaul that included the three provinces of Aquitania, bordered by the Bay of Biscay on the west and the Pyrenees on the south; Celtica (or Gallia Lugdunensis), with Lugdunum (Lyon) as its capital, on the eastern border of Gaul and extending northwest to include Brittany; and Belgica (or Gallia Belgica), in the north, where Trier and Reims were the chief towns and many of the people were Germanic in origin. The only garrison in this province was a single cohort at Lugdunum to guard the imperial mint, but the Rhine army could and did move rapidly into the Gallia Comata if trouble occurred.
+**Proconsul Galliae Comatae**: This man is the Proconsul of Gallia Comata (Latin: Long-haired Gaul), also called Tres Galliae, (Three Gauls), in Roman antiquity, the land of Gaul that included the three provinces of Aquitania, bordered by the Bay of Biscay on the west and the Pyrenees on the south; Celtica (or Gallia Lugdunensis), with Lugdunum (Lyon) as its capital, on the eastern border of Gaul and extending northwest to include Brittany; and Belgica (or Gallia Belgica), in the north, where Trier and Reims were the chief towns and many of the people were Germanic in origin. The only garrison in this province was a single cohort at Lugdunum to guard the imperial mint, but the Rhine army could and did move rapidly into the Gallia Comata if trouble occurred.
 
-**Proconsul Galliae Comatae** — This man is the Proconsul of Gallia Comata (Latin: Long-haired Gaul), also called Tres Galliae, (Three Gauls), in Roman antiquity, the land of Gaul that included the three provinces of Aquitania, bordered by the Bay of Biscay on the west and the Pyrenees on the south; Celtica (or Gallia Lugdunensis), with Lugdunum (Lyon) as its capital, on the eastern border of Gaul and extending northwest to include Brittany; and Belgica (or Gallia Belgica), in the north, where Trier and Reims were the chief towns and many of the people were Germanic in origin. The only garrison in this province was a single cohort at Lugdunum to guard the imperial mint, but the Rhine army could and did move rapidly into the Gallia Comata if trouble occurred.
+**Proconsul Galliae Comatae**: This man is the Proconsul of Gallia Comata (Latin: Long-haired Gaul), also called Tres Galliae, (Three Gauls), in Roman antiquity, the land of Gaul that included the three provinces of Aquitania, bordered by the Bay of Biscay on the west and the Pyrenees on the south; Celtica (or Gallia Lugdunensis), with Lugdunum (Lyon) as its capital, on the eastern border of Gaul and extending northwest to include Brittany; and Belgica (or Gallia Belgica), in the north, where Trier and Reims were the chief towns and many of the people were Germanic in origin. The only garrison in this province was a single cohort at Lugdunum to guard the imperial mint, but the Rhine army could and did move rapidly into the Gallia Comata if trouble occurred.
 
-**Proconsul Galliae Comatae** — This man is the Proconsul of Gallia Comata (Latin: Long-haired Gaul), also called Tres Galliae, (Three Gauls), in Roman antiquity, the land of Gaul that included the three provinces of Aquitania, bordered by the Bay of Biscay on the west and the Pyrenees on the south; Celtica (or Gallia Lugdunensis), with Lugdunum (Lyon) as its capital, on the eastern border of Gaul and extending northwest to include Brittany; and Belgica (or Gallia Belgica), in the north, where Trier and Reims were the chief towns and many of the people were Germanic in origin. The only garrison in this province was a single cohort at Lugdunum to guard the imperial mint, but the Rhine army could and did move rapidly into the Gallia Comata if trouble occurred.
+**Proconsul Galliae Comatae**: This man is the Proconsul of Gallia Comata (Latin: Long-haired Gaul), also called Tres Galliae, (Three Gauls), in Roman antiquity, the land of Gaul that included the three provinces of Aquitania, bordered by the Bay of Biscay on the west and the Pyrenees on the south; Celtica (or Gallia Lugdunensis), with Lugdunum (Lyon) as its capital, on the eastern border of Gaul and extending northwest to include Brittany; and Belgica (or Gallia Belgica), in the north, where Trier and Reims were the chief towns and many of the people were Germanic in origin. The only garrison in this province was a single cohort at Lugdunum to guard the imperial mint, but the Rhine army could and did move rapidly into the Gallia Comata if trouble occurred.
 
 
 </details>
@@ -3679,7 +3679,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained: ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3694,7 +3694,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Proconsul Senatorius Achaeae
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3705,11 +3705,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Proconsul Senatorius Achaeae** — This man is the Proconsul of the senatorial province of Achaea, controled by Rome since 146 BC when general Lucius Mummius sacked Corinth. There was peace until 88 BC, when Pontic king Mithridates VI began a campaign against Rome and obtained the support of many Greek City-States, but Lucius Cornelius Sulla crushed the rebellion and forced Mithridates out of Greece. Athens and Thebes were sacked and many artworks were destroyed or taken to Rome.\nAfter the defeat of Antony and Cleopatra, about 31 BC, Augustus separated Macedonia from Achaea, though it remained a Senatorial province, as under the Republic.\nThe land was devastated and remained so (with the exception of some larger cities) until Emperor Hadrian's restoration which triggered the Greek renaissance. He beautified Athens and restored many of the ruined Greek cities. The province remained prosperous and peaceful throughout Roman occupation. As it was a senatorial province, thus free from military men and legions, it was one of the most prestigious and sought-after provinces for senators to govern. Athens was the primary center of education for the imperial elite, rivaled only by Alexandria, and one of the most important cities in the Empire.
+**Proconsul Senatorius Achaeae**: This man is the Proconsul of the senatorial province of Achaea, controled by Rome since 146 BC when general Lucius Mummius sacked Corinth. There was peace until 88 BC, when Pontic king Mithridates VI began a campaign against Rome and obtained the support of many Greek City-States, but Lucius Cornelius Sulla crushed the rebellion and forced Mithridates out of Greece. Athens and Thebes were sacked and many artworks were destroyed or taken to Rome.\nAfter the defeat of Antony and Cleopatra, about 31 BC, Augustus separated Macedonia from Achaea, though it remained a Senatorial province, as under the Republic.\nThe land was devastated and remained so (with the exception of some larger cities) until Emperor Hadrian's restoration which triggered the Greek renaissance. He beautified Athens and restored many of the ruined Greek cities. The province remained prosperous and peaceful throughout Roman occupation. As it was a senatorial province, thus free from military men and legions, it was one of the most prestigious and sought-after provinces for senators to govern. Athens was the primary center of education for the imperial elite, rivaled only by Alexandria, and one of the most important cities in the Empire.
 
-**Proconsul Senatorius Achaeae** — This man is the Proconsul of the senatorial province of Achaea, controled by Rome since 146 BC when general Lucius Mummius sacked Corinth. There was peace until 88 BC, when Pontic king Mithridates VI began a campaign against Rome and obtained the support of many Greek City-States, but Lucius Cornelius Sulla crushed the rebellion and forced Mithridates out of Greece. Athens and Thebes were sacked and many artworks were destroyed or taken to Rome.\nAfter the defeat of Antony and Cleopatra, about 31 BC, Augustus separated Macedonia from Achaea, though it remained a Senatorial province, as under the Republic.\nThe land was devastated and remained so (with the exception of some larger cities) until Emperor Hadrian's restoration which triggered the Greek renaissance. He beautified Athens and restored many of the ruined Greek cities. The province remained prosperous and peaceful throughout Roman occupation. As it was a senatorial province, thus free from military men and legions, it was one of the most prestigious and sought-after provinces for senators to govern. Athens was the primary center of education for the imperial elite, rivaled only by Alexandria, and one of the most important cities in the Empire.
+**Proconsul Senatorius Achaeae**: This man is the Proconsul of the senatorial province of Achaea, controled by Rome since 146 BC when general Lucius Mummius sacked Corinth. There was peace until 88 BC, when Pontic king Mithridates VI began a campaign against Rome and obtained the support of many Greek City-States, but Lucius Cornelius Sulla crushed the rebellion and forced Mithridates out of Greece. Athens and Thebes were sacked and many artworks were destroyed or taken to Rome.\nAfter the defeat of Antony and Cleopatra, about 31 BC, Augustus separated Macedonia from Achaea, though it remained a Senatorial province, as under the Republic.\nThe land was devastated and remained so (with the exception of some larger cities) until Emperor Hadrian's restoration which triggered the Greek renaissance. He beautified Athens and restored many of the ruined Greek cities. The province remained prosperous and peaceful throughout Roman occupation. As it was a senatorial province, thus free from military men and legions, it was one of the most prestigious and sought-after provinces for senators to govern. Athens was the primary center of education for the imperial elite, rivaled only by Alexandria, and one of the most important cities in the Empire.
 
-**Proconsul Senatorius Achaeae** — This man is the Proconsul of the senatorial province of Achaea, controled by Rome since 146 BC when general Lucius Mummius sacked Corinth. There was peace until 88 BC, when Pontic king Mithridates VI began a campaign against Rome and obtained the support of many Greek City-States, but Lucius Cornelius Sulla crushed the rebellion and forced Mithridates out of Greece. Athens and Thebes were sacked and many artworks were destroyed or taken to Rome.\nAfter the defeat of Antony and Cleopatra, about 31 BC, Augustus separated Macedonia from Achaea, though it remained a Senatorial province, as under the Republic.\nThe land was devastated and remained so (with the exception of some larger cities) until Emperor Hadrian's restoration which triggered the Greek renaissance. He beautified Athens and restored many of the ruined Greek cities. The province remained prosperous and peaceful throughout Roman occupation. As it was a senatorial province, thus free from military men and legions, it was one of the most prestigious and sought-after provinces for senators to govern. Athens was the primary center of education for the imperial elite, rivaled only by Alexandria, and one of the most important cities in the Empire.
+**Proconsul Senatorius Achaeae**: This man is the Proconsul of the senatorial province of Achaea, controled by Rome since 146 BC when general Lucius Mummius sacked Corinth. There was peace until 88 BC, when Pontic king Mithridates VI began a campaign against Rome and obtained the support of many Greek City-States, but Lucius Cornelius Sulla crushed the rebellion and forced Mithridates out of Greece. Athens and Thebes were sacked and many artworks were destroyed or taken to Rome.\nAfter the defeat of Antony and Cleopatra, about 31 BC, Augustus separated Macedonia from Achaea, though it remained a Senatorial province, as under the Republic.\nThe land was devastated and remained so (with the exception of some larger cities) until Emperor Hadrian's restoration which triggered the Greek renaissance. He beautified Athens and restored many of the ruined Greek cities. The province remained prosperous and peaceful throughout Roman occupation. As it was a senatorial province, thus free from military men and legions, it was one of the most prestigious and sought-after provinces for senators to govern. Athens was the primary center of education for the imperial elite, rivaled only by Alexandria, and one of the most important cities in the Empire.
 
 
 </details>
@@ -3722,7 +3722,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3737,7 +3737,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Proconsul Senatorius Africae Proconsulari
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3748,11 +3748,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Proconsul Senatorius Africae Proconsulari** — This man is the Proconsul of the senatorial province of Africa, a senatorial province after 27 BC, when the Republic had transformed into an Empire. During the reign of Augustus, the seat of provincial government was moved to a since rebuilt Carthage, although Utica did not lose its status as one of the foremost cities in the province. Nearly a century after the fall of Carthage, a new "Roman Carthage" was built on the same site by Julius Caesar between 49 and 44 BC. It soon became the center of the province. By the first century, Carthago had grown to be the second-largest city in the western Roman Empire, with a peak population of 500,000.
+**Proconsul Senatorius Africae Proconsulari**: This man is the Proconsul of the senatorial province of Africa, a senatorial province after 27 BC, when the Republic had transformed into an Empire. During the reign of Augustus, the seat of provincial government was moved to a since rebuilt Carthage, although Utica did not lose its status as one of the foremost cities in the province. Nearly a century after the fall of Carthage, a new "Roman Carthage" was built on the same site by Julius Caesar between 49 and 44 BC. It soon became the center of the province. By the first century, Carthago had grown to be the second-largest city in the western Roman Empire, with a peak population of 500,000.
 
-**Proconsul Senatorius Africae Proconsulari** — This man is the Proconsul of the senatorial province of Africa, a senatorial province after 27 BC, when the Republic had transformed into an Empire. During the reign of Augustus, the seat of provincial government was moved to a since rebuilt Carthage, although Utica did not lose its status as one of the foremost cities in the province. Nearly a century after the fall of Carthage, a new "Roman Carthage" was built on the same site by Julius Caesar between 49 and 44 BC. It soon became the center of the province. By the first century, Carthago had grown to be the second-largest city in the western Roman Empire, with a peak population of 500,000.
+**Proconsul Senatorius Africae Proconsulari**: This man is the Proconsul of the senatorial province of Africa, a senatorial province after 27 BC, when the Republic had transformed into an Empire. During the reign of Augustus, the seat of provincial government was moved to a since rebuilt Carthage, although Utica did not lose its status as one of the foremost cities in the province. Nearly a century after the fall of Carthage, a new "Roman Carthage" was built on the same site by Julius Caesar between 49 and 44 BC. It soon became the center of the province. By the first century, Carthago had grown to be the second-largest city in the western Roman Empire, with a peak population of 500,000.
 
-**Proconsul Senatorius Africae Proconsulari** — This man is the Proconsul of the senatorial province of Africa, a senatorial province after 27 BC, when the Republic had transformed into an Empire. During the reign of Augustus, the seat of provincial government was moved to a since rebuilt Carthage, although Utica did not lose its status as one of the foremost cities in the province. Nearly a century after the fall of Carthage, a new "Roman Carthage" was built on the same site by Julius Caesar between 49 and 44 BC. It soon became the center of the province. By the first century, Carthago had grown to be the second-largest city in the western Roman Empire, with a peak population of 500,000.
+**Proconsul Senatorius Africae Proconsulari**: This man is the Proconsul of the senatorial province of Africa, a senatorial province after 27 BC, when the Republic had transformed into an Empire. During the reign of Augustus, the seat of provincial government was moved to a since rebuilt Carthage, although Utica did not lose its status as one of the foremost cities in the province. Nearly a century after the fall of Carthage, a new "Roman Carthage" was built on the same site by Julius Caesar between 49 and 44 BC. It soon became the center of the province. By the first century, Carthago had grown to be the second-largest city in the western Roman Empire, with a peak population of 500,000.
 
 
 </details>
@@ -3765,7 +3765,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained: ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3780,7 +3780,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Proconsul Senatorius Asiae
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3791,11 +3791,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Proconsul Senatorius Asiae** — This man is the Proconsul of the senatorial province of Asia. The proconsul spends much of his year-long term traveling throughout the province hearing cases and conducting other judicial business at each of the assize centres. The beginning of the principate of Augustus signaled the rise of new cities in Mysia, Lydia and Phrygia, and saw an important change in the role of existing provincial cities, which evolved from autonomous city-states to Imperial administrative centres. The province became an elaborate system of self-governing cities, each responsible for its own economics, taxes, and law in its territory. The reign of Augustus further signaled the start of urbanization of Asia province, as public building became the defining characteristic of a city.
+**Proconsul Senatorius Asiae**: This man is the Proconsul of the senatorial province of Asia. The proconsul spends much of his year-long term traveling throughout the province hearing cases and conducting other judicial business at each of the assize centres. The beginning of the principate of Augustus signaled the rise of new cities in Mysia, Lydia and Phrygia, and saw an important change in the role of existing provincial cities, which evolved from autonomous city-states to Imperial administrative centres. The province became an elaborate system of self-governing cities, each responsible for its own economics, taxes, and law in its territory. The reign of Augustus further signaled the start of urbanization of Asia province, as public building became the defining characteristic of a city.
 
-**Proconsul Senatorius Asiae** — This man is the Proconsul of the senatorial province of Asia. The proconsul spends much of his year-long term traveling throughout the province hearing cases and conducting other judicial business at each of the assize centres. The beginning of the principate of Augustus signaled the rise of new cities in Mysia, Lydia and Phrygia, and saw an important change in the role of existing provincial cities, which evolved from autonomous city-states to Imperial administrative centres. The province became an elaborate system of self-governing cities, each responsible for its own economics, taxes, and law in its territory. The reign of Augustus further signaled the start of urbanization of Asia province, as public building became the defining characteristic of a city.
+**Proconsul Senatorius Asiae**: This man is the Proconsul of the senatorial province of Asia. The proconsul spends much of his year-long term traveling throughout the province hearing cases and conducting other judicial business at each of the assize centres. The beginning of the principate of Augustus signaled the rise of new cities in Mysia, Lydia and Phrygia, and saw an important change in the role of existing provincial cities, which evolved from autonomous city-states to Imperial administrative centres. The province became an elaborate system of self-governing cities, each responsible for its own economics, taxes, and law in its territory. The reign of Augustus further signaled the start of urbanization of Asia province, as public building became the defining characteristic of a city.
 
-**Proconsul Senatorius Asiae** — This man is the Proconsul of the senatorial province of Asia. The proconsul spends much of his year-long term traveling throughout the province hearing cases and conducting other judicial business at each of the assize centres. The beginning of the principate of Augustus signaled the rise of new cities in Mysia, Lydia and Phrygia, and saw an important change in the role of existing provincial cities, which evolved from autonomous city-states to Imperial administrative centres. The province became an elaborate system of self-governing cities, each responsible for its own economics, taxes, and law in its territory. The reign of Augustus further signaled the start of urbanization of Asia province, as public building became the defining characteristic of a city.
+**Proconsul Senatorius Asiae**: This man is the Proconsul of the senatorial province of Asia. The proconsul spends much of his year-long term traveling throughout the province hearing cases and conducting other judicial business at each of the assize centres. The beginning of the principate of Augustus signaled the rise of new cities in Mysia, Lydia and Phrygia, and saw an important change in the role of existing provincial cities, which evolved from autonomous city-states to Imperial administrative centres. The province became an elaborate system of self-governing cities, each responsible for its own economics, taxes, and law in its territory. The reign of Augustus further signaled the start of urbanization of Asia province, as public building became the defining characteristic of a city.
 
 
 </details>
@@ -3808,7 +3808,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained: ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3823,7 +3823,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Proconsul Senatorius Baeticae
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3834,11 +3834,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Proconsul Senatorius Baeticae** — This man is the Proconsul of the senatorial province of Baetica, an adjectival form of Baetis, the Roman name for the Guadalquivir River, whose fertile valley forms one of the most important parts of the province. In the reorganization of the Empire, in 14 BC, Hispania was remade into three Imperial provinces. \nFortune smiled on rich Baetica, also called Baetica Felix, and a dynamic, upwardly-mobile social and economic middling stratum developed there, which absorbed freed slaves and far outnumbered the rich elite.\nThe Senatorial province of Baetica became so secure that no Roman legion was required to be permanently stationed there. The south of the Iberian peninsula was agriculturally rich, providing exports of wine, olive oil and the fermented fish sauce called garum that were staples of the Mediterranean diet. Baetica was rich and utterly Romanized, so that the Emperor Vespasian granted the Ius latii that extended the rights pertaining to Roman citizenship (latinitas) to the inhabitants of Hispania, an honour that secured the loyalty of the Baetian elite and its middle class.
+**Proconsul Senatorius Baeticae**: This man is the Proconsul of the senatorial province of Baetica, an adjectival form of Baetis, the Roman name for the Guadalquivir River, whose fertile valley forms one of the most important parts of the province. In the reorganization of the Empire, in 14 BC, Hispania was remade into three Imperial provinces. \nFortune smiled on rich Baetica, also called Baetica Felix, and a dynamic, upwardly-mobile social and economic middling stratum developed there, which absorbed freed slaves and far outnumbered the rich elite.\nThe Senatorial province of Baetica became so secure that no Roman legion was required to be permanently stationed there. The south of the Iberian peninsula was agriculturally rich, providing exports of wine, olive oil and the fermented fish sauce called garum that were staples of the Mediterranean diet. Baetica was rich and utterly Romanized, so that the Emperor Vespasian granted the Ius latii that extended the rights pertaining to Roman citizenship (latinitas) to the inhabitants of Hispania, an honour that secured the loyalty of the Baetian elite and its middle class.
 
-**Proconsul Senatorius Baeticae** — This man is the Proconsul of the senatorial province of Baetica, an adjectival form of Baetis, the Roman name for the Guadalquivir River, whose fertile valley forms one of the most important parts of the province. In the reorganization of the Empire, in 14 BC, Hispania was remade into three Imperial provinces. \nFortune smiled on rich Baetica, also called Baetica Felix, and a dynamic, upwardly-mobile social and economic middling stratum developed there, which absorbed freed slaves and far outnumbered the rich elite.\nThe Senatorial province of Baetica became so secure that no Roman legion was required to be permanently stationed there. The south of the Iberian peninsula was agriculturally rich, providing exports of wine, olive oil and the fermented fish sauce called garum that were staples of the Mediterranean diet. Baetica was rich and utterly Romanized, so that the Emperor Vespasian granted the Ius latii that extended the rights pertaining to Roman citizenship (latinitas) to the inhabitants of Hispania, an honour that secured the loyalty of the Baetian elite and its middle class.
+**Proconsul Senatorius Baeticae**: This man is the Proconsul of the senatorial province of Baetica, an adjectival form of Baetis, the Roman name for the Guadalquivir River, whose fertile valley forms one of the most important parts of the province. In the reorganization of the Empire, in 14 BC, Hispania was remade into three Imperial provinces. \nFortune smiled on rich Baetica, also called Baetica Felix, and a dynamic, upwardly-mobile social and economic middling stratum developed there, which absorbed freed slaves and far outnumbered the rich elite.\nThe Senatorial province of Baetica became so secure that no Roman legion was required to be permanently stationed there. The south of the Iberian peninsula was agriculturally rich, providing exports of wine, olive oil and the fermented fish sauce called garum that were staples of the Mediterranean diet. Baetica was rich and utterly Romanized, so that the Emperor Vespasian granted the Ius latii that extended the rights pertaining to Roman citizenship (latinitas) to the inhabitants of Hispania, an honour that secured the loyalty of the Baetian elite and its middle class.
 
-**Proconsul Senatorius Baeticae** — This man is the Proconsul of the senatorial province of Baetica, an adjectival form of Baetis, the Roman name for the Guadalquivir River, whose fertile valley forms one of the most important parts of the province. In the reorganization of the Empire, in 14 BC, Hispania was remade into three Imperial provinces. \nFortune smiled on rich Baetica, also called Baetica Felix, and a dynamic, upwardly-mobile social and economic middling stratum developed there, which absorbed freed slaves and far outnumbered the rich elite.\nThe Senatorial province of Baetica became so secure that no Roman legion was required to be permanently stationed there. The south of the Iberian peninsula was agriculturally rich, providing exports of wine, olive oil and the fermented fish sauce called garum that were staples of the Mediterranean diet. Baetica was rich and utterly Romanized, so that the Emperor Vespasian granted the Ius latii that extended the rights pertaining to Roman citizenship (latinitas) to the inhabitants of Hispania, an honour that secured the loyalty of the Baetian elite and its middle class.
+**Proconsul Senatorius Baeticae**: This man is the Proconsul of the senatorial province of Baetica, an adjectival form of Baetis, the Roman name for the Guadalquivir River, whose fertile valley forms one of the most important parts of the province. In the reorganization of the Empire, in 14 BC, Hispania was remade into three Imperial provinces. \nFortune smiled on rich Baetica, also called Baetica Felix, and a dynamic, upwardly-mobile social and economic middling stratum developed there, which absorbed freed slaves and far outnumbered the rich elite.\nThe Senatorial province of Baetica became so secure that no Roman legion was required to be permanently stationed there. The south of the Iberian peninsula was agriculturally rich, providing exports of wine, olive oil and the fermented fish sauce called garum that were staples of the Mediterranean diet. Baetica was rich and utterly Romanized, so that the Emperor Vespasian granted the Ius latii that extended the rights pertaining to Roman citizenship (latinitas) to the inhabitants of Hispania, an honour that secured the loyalty of the Baetian elite and its middle class.
 
 
 </details>
@@ -3851,7 +3851,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3866,7 +3866,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Proconsul Senatorius Bithyniae Pontoque
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3877,11 +3877,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Proconsul Senatorius Bithyniae Pontoque** — This man is the Proconsul of the senatorial province of Bithynia and Pontus.\nBithynia et Pontus was the name of a province of the Roman empire on the Black Sea coast of Anatolia. It was formed by the amalgamation of the former kingdoms of Bithynia (annexed by Rome 74 BC) and Pontus (annexed 64 BC). With the subjection of Pontus by Pompey in 64 BC little changed in the structuring of life, either for the oligarchies that controlled the cities or for the common people in cities or hinterland. The meaning of the name Pontus however underwent a change.\n\nPart of the kingdom was now annexed to the Roman Empire, being united with Bithynia in a double province called Pontus and Bithynia. After the reforms of Augustus, the province became senatorial. However, the eastern half of the old kingdom was administered as a client kingdom together with Colchis, its last king being Polemon II. (12 BC-74 AD). In AD 62 the country was constituted by Nero as a Roman province.
+**Proconsul Senatorius Bithyniae Pontoque**: This man is the Proconsul of the senatorial province of Bithynia and Pontus.\nBithynia et Pontus was the name of a province of the Roman empire on the Black Sea coast of Anatolia. It was formed by the amalgamation of the former kingdoms of Bithynia (annexed by Rome 74 BC) and Pontus (annexed 64 BC). With the subjection of Pontus by Pompey in 64 BC little changed in the structuring of life, either for the oligarchies that controlled the cities or for the common people in cities or hinterland. The meaning of the name Pontus however underwent a change.\n\nPart of the kingdom was now annexed to the Roman Empire, being united with Bithynia in a double province called Pontus and Bithynia. After the reforms of Augustus, the province became senatorial. However, the eastern half of the old kingdom was administered as a client kingdom together with Colchis, its last king being Polemon II. (12 BC-74 AD). In AD 62 the country was constituted by Nero as a Roman province.
 
-**Proconsul Senatorius Bithyniae Pontoque** — This man is the Proconsul of the senatorial province of Bithynia and Pontus.\nBithynia et Pontus was the name of a province of the Roman empire on the Black Sea coast of Anatolia. It was formed by the amalgamation of the former kingdoms of Bithynia (annexed by Rome 74 BC) and Pontus (annexed 64 BC). With the subjection of Pontus by Pompey in 64 BC little changed in the structuring of life, either for the oligarchies that controlled the cities or for the common people in cities or hinterland. The meaning of the name Pontus however underwent a change.\n\nPart of the kingdom was now annexed to the Roman Empire, being united with Bithynia in a double province called Pontus and Bithynia. After the reforms of Augustus, the province became senatorial. However, the eastern half of the old kingdom was administered as a client kingdom together with Colchis, its last king being Polemon II. (12 BC-74 AD). In AD 62 the country was constituted by Nero as a Roman province.
+**Proconsul Senatorius Bithyniae Pontoque**: This man is the Proconsul of the senatorial province of Bithynia and Pontus.\nBithynia et Pontus was the name of a province of the Roman empire on the Black Sea coast of Anatolia. It was formed by the amalgamation of the former kingdoms of Bithynia (annexed by Rome 74 BC) and Pontus (annexed 64 BC). With the subjection of Pontus by Pompey in 64 BC little changed in the structuring of life, either for the oligarchies that controlled the cities or for the common people in cities or hinterland. The meaning of the name Pontus however underwent a change.\n\nPart of the kingdom was now annexed to the Roman Empire, being united with Bithynia in a double province called Pontus and Bithynia. After the reforms of Augustus, the province became senatorial. However, the eastern half of the old kingdom was administered as a client kingdom together with Colchis, its last king being Polemon II. (12 BC-74 AD). In AD 62 the country was constituted by Nero as a Roman province.
 
-**Proconsul Senatorius Bithyniae Pontoque** — This man is the Proconsul of the senatorial province of Bithynia and Pontus.\nBithynia et Pontus was the name of a province of the Roman empire on the Black Sea coast of Anatolia. It was formed by the amalgamation of the former kingdoms of Bithynia (annexed by Rome 74 BC) and Pontus (annexed 64 BC). With the subjection of Pontus by Pompey in 64 BC little changed in the structuring of life, either for the oligarchies that controlled the cities or for the common people in cities or hinterland. The meaning of the name Pontus however underwent a change.\n\nPart of the kingdom was now annexed to the Roman Empire, being united with Bithynia in a double province called Pontus and Bithynia. After the reforms of Augustus, the province became senatorial. However, the eastern half of the old kingdom was administered as a client kingdom together with Colchis, its last king being Polemon II. (12 BC-74 AD). In AD 62 the country was constituted by Nero as a Roman province.
+**Proconsul Senatorius Bithyniae Pontoque**: This man is the Proconsul of the senatorial province of Bithynia and Pontus.\nBithynia et Pontus was the name of a province of the Roman empire on the Black Sea coast of Anatolia. It was formed by the amalgamation of the former kingdoms of Bithynia (annexed by Rome 74 BC) and Pontus (annexed 64 BC). With the subjection of Pontus by Pompey in 64 BC little changed in the structuring of life, either for the oligarchies that controlled the cities or for the common people in cities or hinterland. The meaning of the name Pontus however underwent a change.\n\nPart of the kingdom was now annexed to the Roman Empire, being united with Bithynia in a double province called Pontus and Bithynia. After the reforms of Augustus, the province became senatorial. However, the eastern half of the old kingdom was administered as a client kingdom together with Colchis, its last king being Polemon II. (12 BC-74 AD). In AD 62 the country was constituted by Nero as a Roman province.
 
 
 </details>
@@ -3894,7 +3894,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3909,7 +3909,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Proconsul Senatorius Ciliciae Cyproque
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3920,11 +3920,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Proconsul Senatorius Ciliciae Cyproque** — This man is the Proconsul of the senatorial province of Cilicia and Cyprus, reorganized by Julius Caesar in 47 BC, and in 27 BC by Augustus, who made further changes, reducing the province of Cilicia further. Cyprus was made a separate province; and Pamphylia with Isauria and Pisidia, after the death of Amyntas in 25 BC, was also made a separate province (the province of Galatia), to which Lycaonia was also attached. The result was that Cilicia was reduced to the original parts Campestris and Aspera, and renamed Syria-Cilicia Phoenice. From 22 BCE onwards, Cyprus was a senatorial province, divided into four districts centred around Paphus, Salamis, Amathus and Lapethus.
+**Proconsul Senatorius Ciliciae Cyproque**: This man is the Proconsul of the senatorial province of Cilicia and Cyprus, reorganized by Julius Caesar in 47 BC, and in 27 BC by Augustus, who made further changes, reducing the province of Cilicia further. Cyprus was made a separate province; and Pamphylia with Isauria and Pisidia, after the death of Amyntas in 25 BC, was also made a separate province (the province of Galatia), to which Lycaonia was also attached. The result was that Cilicia was reduced to the original parts Campestris and Aspera, and renamed Syria-Cilicia Phoenice. From 22 BCE onwards, Cyprus was a senatorial province, divided into four districts centred around Paphus, Salamis, Amathus and Lapethus.
 
-**Proconsul Senatorius Ciliciae Cyproque** — This man is the Proconsul of the senatorial province of Cilicia and Cyprus, reorganized by Julius Caesar in 47 BC, and in 27 BC by Augustus, who made further changes, reducing the province of Cilicia further. Cyprus was made a separate province; and Pamphylia with Isauria and Pisidia, after the death of Amyntas in 25 BC, was also made a separate province (the province of Galatia), to which Lycaonia was also attached. The result was that Cilicia was reduced to the original parts Campestris and Aspera, and renamed Syria-Cilicia Phoenice. From 22 BCE onwards, Cyprus was a senatorial province, divided into four districts centred around Paphus, Salamis, Amathus and Lapethus.
+**Proconsul Senatorius Ciliciae Cyproque**: This man is the Proconsul of the senatorial province of Cilicia and Cyprus, reorganized by Julius Caesar in 47 BC, and in 27 BC by Augustus, who made further changes, reducing the province of Cilicia further. Cyprus was made a separate province; and Pamphylia with Isauria and Pisidia, after the death of Amyntas in 25 BC, was also made a separate province (the province of Galatia), to which Lycaonia was also attached. The result was that Cilicia was reduced to the original parts Campestris and Aspera, and renamed Syria-Cilicia Phoenice. From 22 BCE onwards, Cyprus was a senatorial province, divided into four districts centred around Paphus, Salamis, Amathus and Lapethus.
 
-**Proconsul Senatorius Ciliciae Cyproque** — This man is the Proconsul of the senatorial province of Cilicia and Cyprus, reorganized by Julius Caesar in 47 BC, and in 27 BC by Augustus, who made further changes, reducing the province of Cilicia further. Cyprus was made a separate province; and Pamphylia with Isauria and Pisidia, after the death of Amyntas in 25 BC, was also made a separate province (the province of Galatia), to which Lycaonia was also attached. The result was that Cilicia was reduced to the original parts Campestris and Aspera, and renamed Syria-Cilicia Phoenice. From 22 BCE onwards, Cyprus was a senatorial province, divided into four districts centred around Paphus, Salamis, Amathus and Lapethus.
+**Proconsul Senatorius Ciliciae Cyproque**: This man is the Proconsul of the senatorial province of Cilicia and Cyprus, reorganized by Julius Caesar in 47 BC, and in 27 BC by Augustus, who made further changes, reducing the province of Cilicia further. Cyprus was made a separate province; and Pamphylia with Isauria and Pisidia, after the death of Amyntas in 25 BC, was also made a separate province (the province of Galatia), to which Lycaonia was also attached. The result was that Cilicia was reduced to the original parts Campestris and Aspera, and renamed Syria-Cilicia Phoenice. From 22 BCE onwards, Cyprus was a senatorial province, divided into four districts centred around Paphus, Salamis, Amathus and Lapethus.
 
 
 </details>
@@ -3937,7 +3937,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3952,7 +3952,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Proconsul Senatorius Corsicae Sardiniaeque
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3963,11 +3963,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Proconsul Senatorius Corsicae Sardiniaeque** — This man is the Proconsul of the senatorial province of Corsica and Sardinia.\nDuring the civil wars, as control of the islands became a strategic weapon in the hands of powerful generals, the wheat supply fed the armies of Sulla, Caesar and Octavian. Between 40 and 38 BC, Sextus Pompey captured Corsica and established strongholds on the island, from where he could threaten Italy with his pirate fleet, causing shortage of wheat supply in the capital. It was only after the battle of Naulochus in 36 BC, when Agrippa defeated Pompey’s fleet, that the islands were again under control of Augustus.\n\nThe Romans regarded both the islands and their people as backward and unhealthy, in all likelihood due to the long-standing presence of malaria. Strabo mentioned that the populations residing in the mountains were still not completely pacified during his time and eventually resorted to live off plunder, pillaging other Sardinian communities and sailing with their ships to raid the Etrurian shores.\nCorsica and Sardinia were kept in a scarcely urbanised state and came mostly to be used as places of exile. While neglected, the islands still provided Rome with much of the grain supply, wax, great number of sailors for her military fleets, while Sardinia was also one of the main suppliers of metal.
+**Proconsul Senatorius Corsicae Sardiniaeque**: This man is the Proconsul of the senatorial province of Corsica and Sardinia.\nDuring the civil wars, as control of the islands became a strategic weapon in the hands of powerful generals, the wheat supply fed the armies of Sulla, Caesar and Octavian. Between 40 and 38 BC, Sextus Pompey captured Corsica and established strongholds on the island, from where he could threaten Italy with his pirate fleet, causing shortage of wheat supply in the capital. It was only after the battle of Naulochus in 36 BC, when Agrippa defeated Pompey’s fleet, that the islands were again under control of Augustus.\n\nThe Romans regarded both the islands and their people as backward and unhealthy, in all likelihood due to the long-standing presence of malaria. Strabo mentioned that the populations residing in the mountains were still not completely pacified during his time and eventually resorted to live off plunder, pillaging other Sardinian communities and sailing with their ships to raid the Etrurian shores.\nCorsica and Sardinia were kept in a scarcely urbanised state and came mostly to be used as places of exile. While neglected, the islands still provided Rome with much of the grain supply, wax, great number of sailors for her military fleets, while Sardinia was also one of the main suppliers of metal.
 
-**Proconsul Senatorius Corsicae Sardiniaeque** — This man is the Proconsul of the senatorial province of Corsica and Sardinia.\nDuring the civil wars, as control of the islands became a strategic weapon in the hands of powerful generals, the wheat supply fed the armies of Sulla, Caesar and Octavian. Between 40 and 38 BC, Sextus Pompey captured Corsica and established strongholds on the island, from where he could threaten Italy with his pirate fleet, causing shortage of wheat supply in the capital. It was only after the battle of Naulochus in 36 BC, when Agrippa defeated Pompey’s fleet, that the islands were again under control of Augustus.\n\nThe Romans regarded both the islands and their people as backward and unhealthy, in all likelihood due to the long-standing presence of malaria. Strabo mentioned that the populations residing in the mountains were still not completely pacified during his time and eventually resorted to live off plunder, pillaging other Sardinian communities and sailing with their ships to raid the Etrurian shores.\nCorsica and Sardinia were kept in a scarcely urbanised state and came mostly to be used as places of exile. While neglected, the islands still provided Rome with much of the grain supply, wax, great number of sailors for her military fleets, while Sardinia was also one of the main suppliers of metal.
+**Proconsul Senatorius Corsicae Sardiniaeque**: This man is the Proconsul of the senatorial province of Corsica and Sardinia.\nDuring the civil wars, as control of the islands became a strategic weapon in the hands of powerful generals, the wheat supply fed the armies of Sulla, Caesar and Octavian. Between 40 and 38 BC, Sextus Pompey captured Corsica and established strongholds on the island, from where he could threaten Italy with his pirate fleet, causing shortage of wheat supply in the capital. It was only after the battle of Naulochus in 36 BC, when Agrippa defeated Pompey’s fleet, that the islands were again under control of Augustus.\n\nThe Romans regarded both the islands and their people as backward and unhealthy, in all likelihood due to the long-standing presence of malaria. Strabo mentioned that the populations residing in the mountains were still not completely pacified during his time and eventually resorted to live off plunder, pillaging other Sardinian communities and sailing with their ships to raid the Etrurian shores.\nCorsica and Sardinia were kept in a scarcely urbanised state and came mostly to be used as places of exile. While neglected, the islands still provided Rome with much of the grain supply, wax, great number of sailors for her military fleets, while Sardinia was also one of the main suppliers of metal.
 
-**Proconsul Senatorius Corsicae Sardiniaeque** — This man is the Proconsul of the senatorial province of Corsica and Sardinia.\nDuring the civil wars, as control of the islands became a strategic weapon in the hands of powerful generals, the wheat supply fed the armies of Sulla, Caesar and Octavian. Between 40 and 38 BC, Sextus Pompey captured Corsica and established strongholds on the island, from where he could threaten Italy with his pirate fleet, causing shortage of wheat supply in the capital. It was only after the battle of Naulochus in 36 BC, when Agrippa defeated Pompey’s fleet, that the islands were again under control of Augustus.\n\nThe Romans regarded both the islands and their people as backward and unhealthy, in all likelihood due to the long-standing presence of malaria. Strabo mentioned that the populations residing in the mountains were still not completely pacified during his time and eventually resorted to live off plunder, pillaging other Sardinian communities and sailing with their ships to raid the Etrurian shores.\nCorsica and Sardinia were kept in a scarcely urbanised state and came mostly to be used as places of exile. While neglected, the islands still provided Rome with much of the grain supply, wax, great number of sailors for her military fleets, while Sardinia was also one of the main suppliers of metal.
+**Proconsul Senatorius Corsicae Sardiniaeque**: This man is the Proconsul of the senatorial province of Corsica and Sardinia.\nDuring the civil wars, as control of the islands became a strategic weapon in the hands of powerful generals, the wheat supply fed the armies of Sulla, Caesar and Octavian. Between 40 and 38 BC, Sextus Pompey captured Corsica and established strongholds on the island, from where he could threaten Italy with his pirate fleet, causing shortage of wheat supply in the capital. It was only after the battle of Naulochus in 36 BC, when Agrippa defeated Pompey’s fleet, that the islands were again under control of Augustus.\n\nThe Romans regarded both the islands and their people as backward and unhealthy, in all likelihood due to the long-standing presence of malaria. Strabo mentioned that the populations residing in the mountains were still not completely pacified during his time and eventually resorted to live off plunder, pillaging other Sardinian communities and sailing with their ships to raid the Etrurian shores.\nCorsica and Sardinia were kept in a scarcely urbanised state and came mostly to be used as places of exile. While neglected, the islands still provided Rome with much of the grain supply, wax, great number of sailors for her military fleets, while Sardinia was also one of the main suppliers of metal.
 
 
 </details>
@@ -3980,7 +3980,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3995,7 +3995,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Proconsul Senatorius Cretae Cyrenaicaeque
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4006,11 +4006,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Proconsul Senatorius Cretae Cyrenaicaeque** — This man is the Proconsul of the senatorial province of Crete and Cyrenaica, a senatorial province of the Roman empire created in 20 BC. It comprises the island of Crete and the region of Cyrenaica in North Africa.\nPtolemy Apion, the last king of the Hellenistic Kingdom of Cyrenaica left his kingdom to the Roman Republic when he died childless in 96 BC. Rome readily accepted this inheritance from Ptolemy Apion but preferred to leave the administration to local rulers, rather than enforcing direct control. However, by the 70s BC, civil uprisings by Jewish settlers began to destabilise the province and the Senate was forced to take action.\nMarcus Antonius Creticus attacked Crete in 71 BC and was repelled. Rome sent Quintus Caecilius Metellus with three legions to the island and after a ferocious three-year campaign, Crete was conquered, with Metellus earning the agnomen "Creticus" for his efforts. Gortyn seems to have been pro-Roman and was rewarded by being made the capital of the joint province of Creta et Cyrenaica.
+**Proconsul Senatorius Cretae Cyrenaicaeque**: This man is the Proconsul of the senatorial province of Crete and Cyrenaica, a senatorial province of the Roman empire created in 20 BC. It comprises the island of Crete and the region of Cyrenaica in North Africa.\nPtolemy Apion, the last king of the Hellenistic Kingdom of Cyrenaica left his kingdom to the Roman Republic when he died childless in 96 BC. Rome readily accepted this inheritance from Ptolemy Apion but preferred to leave the administration to local rulers, rather than enforcing direct control. However, by the 70s BC, civil uprisings by Jewish settlers began to destabilise the province and the Senate was forced to take action.\nMarcus Antonius Creticus attacked Crete in 71 BC and was repelled. Rome sent Quintus Caecilius Metellus with three legions to the island and after a ferocious three-year campaign, Crete was conquered, with Metellus earning the agnomen "Creticus" for his efforts. Gortyn seems to have been pro-Roman and was rewarded by being made the capital of the joint province of Creta et Cyrenaica.
 
-**Proconsul Senatorius Cretae Cyrenaicaeque** — This man is the Proconsul of the senatorial province of Crete and Cyrenaica, a senatorial province of the Roman empire created in 20 BC. It comprises the island of Crete and the region of Cyrenaica in North Africa.\nPtolemy Apion, the last king of the Hellenistic Kingdom of Cyrenaica left his kingdom to the Roman Republic when he died childless in 96 BC. Rome readily accepted this inheritance from Ptolemy Apion but preferred to leave the administration to local rulers, rather than enforcing direct control. However, by the 70s BC, civil uprisings by Jewish settlers began to destabilise the province and the Senate was forced to take action.\nMarcus Antonius Creticus attacked Crete in 71 BC and was repelled. Rome sent Quintus Caecilius Metellus with three legions to the island and after a ferocious three-year campaign, Crete was conquered, with Metellus earning the agnomen "Creticus" for his efforts. Gortyn seems to have been pro-Roman and was rewarded by being made the capital of the joint province of Creta et Cyrenaica.
+**Proconsul Senatorius Cretae Cyrenaicaeque**: This man is the Proconsul of the senatorial province of Crete and Cyrenaica, a senatorial province of the Roman empire created in 20 BC. It comprises the island of Crete and the region of Cyrenaica in North Africa.\nPtolemy Apion, the last king of the Hellenistic Kingdom of Cyrenaica left his kingdom to the Roman Republic when he died childless in 96 BC. Rome readily accepted this inheritance from Ptolemy Apion but preferred to leave the administration to local rulers, rather than enforcing direct control. However, by the 70s BC, civil uprisings by Jewish settlers began to destabilise the province and the Senate was forced to take action.\nMarcus Antonius Creticus attacked Crete in 71 BC and was repelled. Rome sent Quintus Caecilius Metellus with three legions to the island and after a ferocious three-year campaign, Crete was conquered, with Metellus earning the agnomen "Creticus" for his efforts. Gortyn seems to have been pro-Roman and was rewarded by being made the capital of the joint province of Creta et Cyrenaica.
 
-**Proconsul Senatorius Cretae Cyrenaicaeque** — This man is the Proconsul of the senatorial province of Crete and Cyrenaica, a senatorial province of the Roman empire created in 20 BC. It comprises the island of Crete and the region of Cyrenaica in North Africa.\nPtolemy Apion, the last king of the Hellenistic Kingdom of Cyrenaica left his kingdom to the Roman Republic when he died childless in 96 BC. Rome readily accepted this inheritance from Ptolemy Apion but preferred to leave the administration to local rulers, rather than enforcing direct control. However, by the 70s BC, civil uprisings by Jewish settlers began to destabilise the province and the Senate was forced to take action.\nMarcus Antonius Creticus attacked Crete in 71 BC and was repelled. Rome sent Quintus Caecilius Metellus with three legions to the island and after a ferocious three-year campaign, Crete was conquered, with Metellus earning the agnomen "Creticus" for his efforts. Gortyn seems to have been pro-Roman and was rewarded by being made the capital of the joint province of Creta et Cyrenaica.
+**Proconsul Senatorius Cretae Cyrenaicaeque**: This man is the Proconsul of the senatorial province of Crete and Cyrenaica, a senatorial province of the Roman empire created in 20 BC. It comprises the island of Crete and the region of Cyrenaica in North Africa.\nPtolemy Apion, the last king of the Hellenistic Kingdom of Cyrenaica left his kingdom to the Roman Republic when he died childless in 96 BC. Rome readily accepted this inheritance from Ptolemy Apion but preferred to leave the administration to local rulers, rather than enforcing direct control. However, by the 70s BC, civil uprisings by Jewish settlers began to destabilise the province and the Senate was forced to take action.\nMarcus Antonius Creticus attacked Crete in 71 BC and was repelled. Rome sent Quintus Caecilius Metellus with three legions to the island and after a ferocious three-year campaign, Crete was conquered, with Metellus earning the agnomen "Creticus" for his efforts. Gortyn seems to have been pro-Roman and was rewarded by being made the capital of the joint province of Creta et Cyrenaica.
 
 
 </details>
@@ -4023,7 +4023,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4038,7 +4038,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Proconsul Senatorius Galliae Narbonensi
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4049,11 +4049,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Proconsul Senatorius Galliae Narbonensi** — This man is the Proconsul of the senatorial province of Gallia Narbonensis, from where Julius Caesar began his Gallic Wars. Caesar rebuilt Narbonne (the provincial capital) and built the cities of Forum Julium and Arles, while also granting citizenship to many communities in the province. In 49 BCE, the city of Massalia sided with the Pompeians during the civil war. After the war ended, Massalia lost all of its independence and was fully subject to Roman rule. After becoming Emperor, Augustus made Gallia Narbonensis a senatorial province governed by a Proconsul.\nBordering directly on Italy, control of the province gives the Roman state several advantages such as control of the land route between Italy and the Iberian peninsula and control of the lucrative trade routes of the Rhone valley through which flow commercial goods between Gaul and the trading centre of Massalia.
+**Proconsul Senatorius Galliae Narbonensi**: This man is the Proconsul of the senatorial province of Gallia Narbonensis, from where Julius Caesar began his Gallic Wars. Caesar rebuilt Narbonne (the provincial capital) and built the cities of Forum Julium and Arles, while also granting citizenship to many communities in the province. In 49 BCE, the city of Massalia sided with the Pompeians during the civil war. After the war ended, Massalia lost all of its independence and was fully subject to Roman rule. After becoming Emperor, Augustus made Gallia Narbonensis a senatorial province governed by a Proconsul.\nBordering directly on Italy, control of the province gives the Roman state several advantages such as control of the land route between Italy and the Iberian peninsula and control of the lucrative trade routes of the Rhone valley through which flow commercial goods between Gaul and the trading centre of Massalia.
 
-**Proconsul Senatorius Galliae Narbonensi** — This man is the Proconsul of the senatorial province of Gallia Narbonensis, from where Julius Caesar began his Gallic Wars. Caesar rebuilt Narbonne (the provincial capital) and built the cities of Forum Julium and Arles, while also granting citizenship to many communities in the province. In 49 BCE, the city of Massalia sided with the Pompeians during the civil war. After the war ended, Massalia lost all of its independence and was fully subject to Roman rule. After becoming Emperor, Augustus made Gallia Narbonensis a senatorial province governed by a Proconsul.\nBordering directly on Italy, control of the province gives the Roman state several advantages such as control of the land route between Italy and the Iberian peninsula and control of the lucrative trade routes of the Rhone valley through which flow commercial goods between Gaul and the trading centre of Massalia.
+**Proconsul Senatorius Galliae Narbonensi**: This man is the Proconsul of the senatorial province of Gallia Narbonensis, from where Julius Caesar began his Gallic Wars. Caesar rebuilt Narbonne (the provincial capital) and built the cities of Forum Julium and Arles, while also granting citizenship to many communities in the province. In 49 BCE, the city of Massalia sided with the Pompeians during the civil war. After the war ended, Massalia lost all of its independence and was fully subject to Roman rule. After becoming Emperor, Augustus made Gallia Narbonensis a senatorial province governed by a Proconsul.\nBordering directly on Italy, control of the province gives the Roman state several advantages such as control of the land route between Italy and the Iberian peninsula and control of the lucrative trade routes of the Rhone valley through which flow commercial goods between Gaul and the trading centre of Massalia.
 
-**Proconsul Senatorius Galliae Narbonensi** — This man is the Proconsul of the senatorial province of Gallia Narbonensis, from where Julius Caesar began his Gallic Wars. Caesar rebuilt Narbonne (the provincial capital) and built the cities of Forum Julium and Arles, while also granting citizenship to many communities in the province. In 49 BCE, the city of Massalia sided with the Pompeians during the civil war. After the war ended, Massalia lost all of its independence and was fully subject to Roman rule. After becoming Emperor, Augustus made Gallia Narbonensis a senatorial province governed by a Proconsul.\nBordering directly on Italy, control of the province gives the Roman state several advantages such as control of the land route between Italy and the Iberian peninsula and control of the lucrative trade routes of the Rhone valley through which flow commercial goods between Gaul and the trading centre of Massalia.
+**Proconsul Senatorius Galliae Narbonensi**: This man is the Proconsul of the senatorial province of Gallia Narbonensis, from where Julius Caesar began his Gallic Wars. Caesar rebuilt Narbonne (the provincial capital) and built the cities of Forum Julium and Arles, while also granting citizenship to many communities in the province. In 49 BCE, the city of Massalia sided with the Pompeians during the civil war. After the war ended, Massalia lost all of its independence and was fully subject to Roman rule. After becoming Emperor, Augustus made Gallia Narbonensis a senatorial province governed by a Proconsul.\nBordering directly on Italy, control of the province gives the Roman state several advantages such as control of the land route between Italy and the Iberian peninsula and control of the lucrative trade routes of the Rhone valley through which flow commercial goods between Gaul and the trading centre of Massalia.
 
 
 </details>
@@ -4066,7 +4066,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained: ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4081,7 +4081,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Proconsul Senatorius Macedoniae Epiroque
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4092,11 +4092,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Proconsul Senatorius Macedoniae Epiroque** — This man is the Proconsul of the senatorial province of Macedonia, one of the main arenas of the civil wars at the end of the Roman Republic. After Pompey left Italy at the onset of the Civil War, the fleeing senators set themselves up in Thessalonica as a senate in exile, until Caesar defeated Pompey at Pharsalus. In 42 BC, the Second Triumvirate defeated the forces of Brutus and Cassius at the battle of Philippi. Then, after the battle of Actium in 31 BC, Macedonia ultimatelly came under Octavian’s control.\nAugustus later split Greece (which became the province Achaea) from Macedonia. The establishment of new provinces to the north and the consolidation of Roman control in the Balkans in general led to a decline in the military importance of Macedonia to Rome, as the legions defending the northern border were henceforth based in Dalmatia, Moesia, and Thrace. Nevertheless, the province continued to provide a vital role in the transport of supplies from Italy to the northern and eastern borders of the Empire, as well as serving as a source of manpower.\n\nThe reign of Augustus began a long period of peace, prosperity and wealth for Macedonia, although its importance in the economic standing of the Roman world diminished when compared to its neighbor Asia Minor.
+**Proconsul Senatorius Macedoniae Epiroque**: This man is the Proconsul of the senatorial province of Macedonia, one of the main arenas of the civil wars at the end of the Roman Republic. After Pompey left Italy at the onset of the Civil War, the fleeing senators set themselves up in Thessalonica as a senate in exile, until Caesar defeated Pompey at Pharsalus. In 42 BC, the Second Triumvirate defeated the forces of Brutus and Cassius at the battle of Philippi. Then, after the battle of Actium in 31 BC, Macedonia ultimatelly came under Octavian’s control.\nAugustus later split Greece (which became the province Achaea) from Macedonia. The establishment of new provinces to the north and the consolidation of Roman control in the Balkans in general led to a decline in the military importance of Macedonia to Rome, as the legions defending the northern border were henceforth based in Dalmatia, Moesia, and Thrace. Nevertheless, the province continued to provide a vital role in the transport of supplies from Italy to the northern and eastern borders of the Empire, as well as serving as a source of manpower.\n\nThe reign of Augustus began a long period of peace, prosperity and wealth for Macedonia, although its importance in the economic standing of the Roman world diminished when compared to its neighbor Asia Minor.
 
-**Proconsul Senatorius Macedoniae Epiroque** — This man is the Proconsul of the senatorial province of Macedonia, one of the main arenas of the civil wars at the end of the Roman Republic. After Pompey left Italy at the onset of the Civil War, the fleeing senators set themselves up in Thessalonica as a senate in exile, until Caesar defeated Pompey at Pharsalus. In 42 BC, the Second Triumvirate defeated the forces of Brutus and Cassius at the battle of Philippi. Then, after the battle of Actium in 31 BC, Macedonia ultimatelly came under Octavian’s control.\nAugustus later split Greece (which became the province Achaea) from Macedonia. The establishment of new provinces to the north and the consolidation of Roman control in the Balkans in general led to a decline in the military importance of Macedonia to Rome, as the legions defending the northern border were henceforth based in Dalmatia, Moesia, and Thrace. Nevertheless, the province continued to provide a vital role in the transport of supplies from Italy to the northern and eastern borders of the Empire, as well as serving as a source of manpower.\n\nThe reign of Augustus began a long period of peace, prosperity and wealth for Macedonia, although its importance in the economic standing of the Roman world diminished when compared to its neighbor Asia Minor.
+**Proconsul Senatorius Macedoniae Epiroque**: This man is the Proconsul of the senatorial province of Macedonia, one of the main arenas of the civil wars at the end of the Roman Republic. After Pompey left Italy at the onset of the Civil War, the fleeing senators set themselves up in Thessalonica as a senate in exile, until Caesar defeated Pompey at Pharsalus. In 42 BC, the Second Triumvirate defeated the forces of Brutus and Cassius at the battle of Philippi. Then, after the battle of Actium in 31 BC, Macedonia ultimatelly came under Octavian’s control.\nAugustus later split Greece (which became the province Achaea) from Macedonia. The establishment of new provinces to the north and the consolidation of Roman control in the Balkans in general led to a decline in the military importance of Macedonia to Rome, as the legions defending the northern border were henceforth based in Dalmatia, Moesia, and Thrace. Nevertheless, the province continued to provide a vital role in the transport of supplies from Italy to the northern and eastern borders of the Empire, as well as serving as a source of manpower.\n\nThe reign of Augustus began a long period of peace, prosperity and wealth for Macedonia, although its importance in the economic standing of the Roman world diminished when compared to its neighbor Asia Minor.
 
-**Proconsul Senatorius Macedoniae Epiroque** — This man is the Proconsul of the senatorial province of Macedonia, one of the main arenas of the civil wars at the end of the Roman Republic. After Pompey left Italy at the onset of the Civil War, the fleeing senators set themselves up in Thessalonica as a senate in exile, until Caesar defeated Pompey at Pharsalus. In 42 BC, the Second Triumvirate defeated the forces of Brutus and Cassius at the battle of Philippi. Then, after the battle of Actium in 31 BC, Macedonia ultimatelly came under Octavian’s control.\nAugustus later split Greece (which became the province Achaea) from Macedonia. The establishment of new provinces to the north and the consolidation of Roman control in the Balkans in general led to a decline in the military importance of Macedonia to Rome, as the legions defending the northern border were henceforth based in Dalmatia, Moesia, and Thrace. Nevertheless, the province continued to provide a vital role in the transport of supplies from Italy to the northern and eastern borders of the Empire, as well as serving as a source of manpower.\n\nThe reign of Augustus began a long period of peace, prosperity and wealth for Macedonia, although its importance in the economic standing of the Roman world diminished when compared to its neighbor Asia Minor.
+**Proconsul Senatorius Macedoniae Epiroque**: This man is the Proconsul of the senatorial province of Macedonia, one of the main arenas of the civil wars at the end of the Roman Republic. After Pompey left Italy at the onset of the Civil War, the fleeing senators set themselves up in Thessalonica as a senate in exile, until Caesar defeated Pompey at Pharsalus. In 42 BC, the Second Triumvirate defeated the forces of Brutus and Cassius at the battle of Philippi. Then, after the battle of Actium in 31 BC, Macedonia ultimatelly came under Octavian’s control.\nAugustus later split Greece (which became the province Achaea) from Macedonia. The establishment of new provinces to the north and the consolidation of Roman control in the Balkans in general led to a decline in the military importance of Macedonia to Rome, as the legions defending the northern border were henceforth based in Dalmatia, Moesia, and Thrace. Nevertheless, the province continued to provide a vital role in the transport of supplies from Italy to the northern and eastern borders of the Empire, as well as serving as a source of manpower.\n\nThe reign of Augustus began a long period of peace, prosperity and wealth for Macedonia, although its importance in the economic standing of the Roman world diminished when compared to its neighbor Asia Minor.
 
 
 </details>
@@ -4109,7 +4109,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4124,7 +4124,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Proconsul Senatorius Siciliae
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4135,11 +4135,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Proconsul Senatorius Siciliae** — This man is the Proconsul of the senatorial province of Sicily.\nAfter the death of Julius Caesar, Sicily soon fell into the hands of Sextus Pompey, who began collecting proscribed individuals and slaves and carrying out various acts of piracy. It was only after the battle of Naulochus in 36 BC that his pirate navy was defeated by Agrippa, after which Sicily was harshly punished by Augustus and left devastated. The island became an imperial property, with Augustus settling his veterans in newly established coloniae -- at the end of his reorganisation of the empire, six Sicilian cities had become coloniae: Syracuse, Tauromenium, Panormus, Catania, Tyndaris, and Thermae Himerenses, while Messina, Lipara, and perhaps Lilybaion, Agregentum, and Halaesa were made into municipiae – a status significantly lower than that of colonia.\n\nThe influx of population represented by these foundations may have been intended to compensate for a demographic slump resulting from the war with Sextus Pompey, or from Augustus' excorciation of the island after his victory, but in any case the influx of Italian veterans played a decisive role in the diffusion of Latin language in Sicily.\nFiscally, the grain tithe (decuma) was replaced by the stipendium, a property tax, and there may also have been a poll tax introduced.
+**Proconsul Senatorius Siciliae**: This man is the Proconsul of the senatorial province of Sicily.\nAfter the death of Julius Caesar, Sicily soon fell into the hands of Sextus Pompey, who began collecting proscribed individuals and slaves and carrying out various acts of piracy. It was only after the battle of Naulochus in 36 BC that his pirate navy was defeated by Agrippa, after which Sicily was harshly punished by Augustus and left devastated. The island became an imperial property, with Augustus settling his veterans in newly established coloniae -- at the end of his reorganisation of the empire, six Sicilian cities had become coloniae: Syracuse, Tauromenium, Panormus, Catania, Tyndaris, and Thermae Himerenses, while Messina, Lipara, and perhaps Lilybaion, Agregentum, and Halaesa were made into municipiae – a status significantly lower than that of colonia.\n\nThe influx of population represented by these foundations may have been intended to compensate for a demographic slump resulting from the war with Sextus Pompey, or from Augustus' excorciation of the island after his victory, but in any case the influx of Italian veterans played a decisive role in the diffusion of Latin language in Sicily.\nFiscally, the grain tithe (decuma) was replaced by the stipendium, a property tax, and there may also have been a poll tax introduced.
 
-**Proconsul Senatorius Siciliae** — This man is the Proconsul of the senatorial province of Sicily.\nAfter the death of Julius Caesar, Sicily soon fell into the hands of Sextus Pompey, who began collecting proscribed individuals and slaves and carrying out various acts of piracy. It was only after the battle of Naulochus in 36 BC that his pirate navy was defeated by Agrippa, after which Sicily was harshly punished by Augustus and left devastated. The island became an imperial property, with Augustus settling his veterans in newly established coloniae -- at the end of his reorganisation of the empire, six Sicilian cities had become coloniae: Syracuse, Tauromenium, Panormus, Catania, Tyndaris, and Thermae Himerenses, while Messina, Lipara, and perhaps Lilybaion, Agregentum, and Halaesa were made into municipiae – a status significantly lower than that of colonia.\n\nThe influx of population represented by these foundations may have been intended to compensate for a demographic slump resulting from the war with Sextus Pompey, or from Augustus' excorciation of the island after his victory, but in any case the influx of Italian veterans played a decisive role in the diffusion of Latin language in Sicily.\nFiscally, the grain tithe (decuma) was replaced by the stipendium, a property tax, and there may also have been a poll tax introduced.
+**Proconsul Senatorius Siciliae**: This man is the Proconsul of the senatorial province of Sicily.\nAfter the death of Julius Caesar, Sicily soon fell into the hands of Sextus Pompey, who began collecting proscribed individuals and slaves and carrying out various acts of piracy. It was only after the battle of Naulochus in 36 BC that his pirate navy was defeated by Agrippa, after which Sicily was harshly punished by Augustus and left devastated. The island became an imperial property, with Augustus settling his veterans in newly established coloniae -- at the end of his reorganisation of the empire, six Sicilian cities had become coloniae: Syracuse, Tauromenium, Panormus, Catania, Tyndaris, and Thermae Himerenses, while Messina, Lipara, and perhaps Lilybaion, Agregentum, and Halaesa were made into municipiae – a status significantly lower than that of colonia.\n\nThe influx of population represented by these foundations may have been intended to compensate for a demographic slump resulting from the war with Sextus Pompey, or from Augustus' excorciation of the island after his victory, but in any case the influx of Italian veterans played a decisive role in the diffusion of Latin language in Sicily.\nFiscally, the grain tithe (decuma) was replaced by the stipendium, a property tax, and there may also have been a poll tax introduced.
 
-**Proconsul Senatorius Siciliae** — This man is the Proconsul of the senatorial province of Sicily.\nAfter the death of Julius Caesar, Sicily soon fell into the hands of Sextus Pompey, who began collecting proscribed individuals and slaves and carrying out various acts of piracy. It was only after the battle of Naulochus in 36 BC that his pirate navy was defeated by Agrippa, after which Sicily was harshly punished by Augustus and left devastated. The island became an imperial property, with Augustus settling his veterans in newly established coloniae -- at the end of his reorganisation of the empire, six Sicilian cities had become coloniae: Syracuse, Tauromenium, Panormus, Catania, Tyndaris, and Thermae Himerenses, while Messina, Lipara, and perhaps Lilybaion, Agregentum, and Halaesa were made into municipiae – a status significantly lower than that of colonia.\n\nThe influx of population represented by these foundations may have been intended to compensate for a demographic slump resulting from the war with Sextus Pompey, or from Augustus' excorciation of the island after his victory, but in any case the influx of Italian veterans played a decisive role in the diffusion of Latin language in Sicily.\nFiscally, the grain tithe (decuma) was replaced by the stipendium, a property tax, and there may also have been a poll tax introduced.
+**Proconsul Senatorius Siciliae**: This man is the Proconsul of the senatorial province of Sicily.\nAfter the death of Julius Caesar, Sicily soon fell into the hands of Sextus Pompey, who began collecting proscribed individuals and slaves and carrying out various acts of piracy. It was only after the battle of Naulochus in 36 BC that his pirate navy was defeated by Agrippa, after which Sicily was harshly punished by Augustus and left devastated. The island became an imperial property, with Augustus settling his veterans in newly established coloniae -- at the end of his reorganisation of the empire, six Sicilian cities had become coloniae: Syracuse, Tauromenium, Panormus, Catania, Tyndaris, and Thermae Himerenses, while Messina, Lipara, and perhaps Lilybaion, Agregentum, and Halaesa were made into municipiae – a status significantly lower than that of colonia.\n\nThe influx of population represented by these foundations may have been intended to compensate for a demographic slump resulting from the war with Sextus Pompey, or from Augustus' excorciation of the island after his victory, but in any case the influx of Italian veterans played a decisive role in the diffusion of Latin language in Sicily.\nFiscally, the grain tithe (decuma) was replaced by the stipendium, a property tax, and there may also have been a poll tax introduced.
 
 
 </details>
@@ -4152,7 +4152,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4167,14 +4167,14 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Procrastinator
 
-Appears on family members — generals, governors, leaders · pulls against [Focused](/Tarnholm/ris-wiki/wiki/traits-f#focused), [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined), [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer) · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Focused](/Tarnholm/ris-wiki/wiki/traits-f#focused), [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined), [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer) · at most **1** character may hold it.
 
 **Effects:** -1 Management, -1 Command, -2 Movement Points · grants the epithet _the Delayer_
 
 > Famous for his inability to make a decision, this man spends hours, if not days, deliberating over the smallest details, often leading to missed opportunities and frustrated officers.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4188,7 +4188,7 @@ Appears on family members — generals, governors, leaders · pulls against [Foc
 
 ### Procurator Augusti Cappadociae
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4199,11 +4199,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Procurator Augusti Cappadociae** — This man is the Imperial Procurator of Cappadocia, a province of the Roman empire in Anatolia with its capital at Caesarea (Mazaka, today Kayseri). The Cappadocians, supported by Rome against Mithridates VI of Pontus, elected a native lord, Ariobarzanes, to become king (93 BC). His dynasty came to an end when a certain Archelaus was installed in its stead by favour first of Antony and then of Octavian and maintained tributary relations until AD 17 when emperor Tiberius, on Archelaus' death in disgrace, reduced Cappadocia at last to a Roman province.\nUpon annexation, the province was governed by a governor of Equestrian rank with the title Procurator. The Procurators commanded only auxiliary military units and looked to the Senatorial ranked Imperial Legate of Syria for direction.\nFollowing the Roman civil war of 69, the Emperor Vespasian upgraded the province to Senatorial rank, making its governor equal in rank with that of Syria. As a Senatorial province during the middle of the second century AD, Cappadocia retained a permanent military garrison of three legions and several auxiliary units, totally over 28,000 troops. The military presence in Cappadocia served as an important response force against invasions from the Parthian Empire and allowed the Roman's easy intervention into the affairs of their client kingdom of Armenia.
+**Procurator Augusti Cappadociae**: This man is the Imperial Procurator of Cappadocia, a province of the Roman empire in Anatolia with its capital at Caesarea (Mazaka, today Kayseri). The Cappadocians, supported by Rome against Mithridates VI of Pontus, elected a native lord, Ariobarzanes, to become king (93 BC). His dynasty came to an end when a certain Archelaus was installed in its stead by favour first of Antony and then of Octavian and maintained tributary relations until AD 17 when emperor Tiberius, on Archelaus' death in disgrace, reduced Cappadocia at last to a Roman province.\nUpon annexation, the province was governed by a governor of Equestrian rank with the title Procurator. The Procurators commanded only auxiliary military units and looked to the Senatorial ranked Imperial Legate of Syria for direction.\nFollowing the Roman civil war of 69, the Emperor Vespasian upgraded the province to Senatorial rank, making its governor equal in rank with that of Syria. As a Senatorial province during the middle of the second century AD, Cappadocia retained a permanent military garrison of three legions and several auxiliary units, totally over 28,000 troops. The military presence in Cappadocia served as an important response force against invasions from the Parthian Empire and allowed the Roman's easy intervention into the affairs of their client kingdom of Armenia.
 
-**Procurator Augusti Cappadociae** — This man is the Imperial Procurator of Cappadocia, a province of the Roman empire in Anatolia with its capital at Caesarea (Mazaka, today Kayseri). The Cappadocians, supported by Rome against Mithridates VI of Pontus, elected a native lord, Ariobarzanes, to become king (93 BC). His dynasty came to an end when a certain Archelaus was installed in its stead by favour first of Antony and then of Octavian and maintained tributary relations until AD 17 when emperor Tiberius, on Archelaus' death in disgrace, reduced Cappadocia at last to a Roman province.\nUpon annexation, the province was governed by a governor of Equestrian rank with the title Procurator. The Procurators commanded only auxiliary military units and looked to the Senatorial ranked Imperial Legate of Syria for direction.\nFollowing the Roman civil war of 69, the Emperor Vespasian upgraded the province to Senatorial rank, making its governor equal in rank with that of Syria. As a Senatorial province during the middle of the second century AD, Cappadocia retained a permanent military garrison of three legions and several auxiliary units, totally over 28,000 troops. The military presence in Cappadocia served as an important response force against invasions from the Parthian Empire and allowed the Roman's easy intervention into the affairs of their client kingdom of Armenia.
+**Procurator Augusti Cappadociae**: This man is the Imperial Procurator of Cappadocia, a province of the Roman empire in Anatolia with its capital at Caesarea (Mazaka, today Kayseri). The Cappadocians, supported by Rome against Mithridates VI of Pontus, elected a native lord, Ariobarzanes, to become king (93 BC). His dynasty came to an end when a certain Archelaus was installed in its stead by favour first of Antony and then of Octavian and maintained tributary relations until AD 17 when emperor Tiberius, on Archelaus' death in disgrace, reduced Cappadocia at last to a Roman province.\nUpon annexation, the province was governed by a governor of Equestrian rank with the title Procurator. The Procurators commanded only auxiliary military units and looked to the Senatorial ranked Imperial Legate of Syria for direction.\nFollowing the Roman civil war of 69, the Emperor Vespasian upgraded the province to Senatorial rank, making its governor equal in rank with that of Syria. As a Senatorial province during the middle of the second century AD, Cappadocia retained a permanent military garrison of three legions and several auxiliary units, totally over 28,000 troops. The military presence in Cappadocia served as an important response force against invasions from the Parthian Empire and allowed the Roman's easy intervention into the affairs of their client kingdom of Armenia.
 
-**Procurator Augusti Cappadociae** — This man is the Imperial Procurator of Cappadocia, a province of the Roman empire in Anatolia with its capital at Caesarea (Mazaka, today Kayseri). The Cappadocians, supported by Rome against Mithridates VI of Pontus, elected a native lord, Ariobarzanes, to become king (93 BC). His dynasty came to an end when a certain Archelaus was installed in its stead by favour first of Antony and then of Octavian and maintained tributary relations until AD 17 when emperor Tiberius, on Archelaus' death in disgrace, reduced Cappadocia at last to a Roman province.\nUpon annexation, the province was governed by a governor of Equestrian rank with the title Procurator. The Procurators commanded only auxiliary military units and looked to the Senatorial ranked Imperial Legate of Syria for direction.\nFollowing the Roman civil war of 69, the Emperor Vespasian upgraded the province to Senatorial rank, making its governor equal in rank with that of Syria. As a Senatorial province during the middle of the second century AD, Cappadocia retained a permanent military garrison of three legions and several auxiliary units, totally over 28,000 troops. The military presence in Cappadocia served as an important response force against invasions from the Parthian Empire and allowed the Roman's easy intervention into the affairs of their client kingdom of Armenia.
+**Procurator Augusti Cappadociae**: This man is the Imperial Procurator of Cappadocia, a province of the Roman empire in Anatolia with its capital at Caesarea (Mazaka, today Kayseri). The Cappadocians, supported by Rome against Mithridates VI of Pontus, elected a native lord, Ariobarzanes, to become king (93 BC). His dynasty came to an end when a certain Archelaus was installed in its stead by favour first of Antony and then of Octavian and maintained tributary relations until AD 17 when emperor Tiberius, on Archelaus' death in disgrace, reduced Cappadocia at last to a Roman province.\nUpon annexation, the province was governed by a governor of Equestrian rank with the title Procurator. The Procurators commanded only auxiliary military units and looked to the Senatorial ranked Imperial Legate of Syria for direction.\nFollowing the Roman civil war of 69, the Emperor Vespasian upgraded the province to Senatorial rank, making its governor equal in rank with that of Syria. As a Senatorial province during the middle of the second century AD, Cappadocia retained a permanent military garrison of three legions and several auxiliary units, totally over 28,000 troops. The military presence in Cappadocia served as an important response force against invasions from the Parthian Empire and allowed the Roman's easy intervention into the affairs of their client kingdom of Armenia.
 
 
 </details>
@@ -4216,7 +4216,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4231,7 +4231,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Procurator Augusti Regno Bosporo
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4242,11 +4242,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Procurator Augusti Regno Bosporo** — This man is the Imperial Procurator of the Kingdom of Bosporos.\nMithridates VI. entrusted the Bosporus Cimmerius to his son Machares who however deserted to the Romans. Even when driven out of his own kingdom by Pompey, Mithridates VI. was strong enough to regain the Cimmerian Bosporus and Machares slew himself. Subsequently the Bosporans again rose in revolt under Pharnaces II. After the death of Mithridates VI. (63 BC), Pharnaces II. (63-47 BC) made his submission to Pompey, then tried to regain his dominion during the civil war, but was defeated by Roman Dictator Gaius Julius Caesar at Zela and was later killed by his former governor and son-in-law Asander. \nThe Bosporan Kingdom of Aspurgus was a "Client State" of the Roman Empire, helped by Roman garrisons. Aspurgus (8 BC-38 AD) founded a line of kings which endured with certain interruptions until 341. Aspurgus adopted the Roman name Tiberius Julius because he received Roman citizenship and enjoyed the patronage of the first two Roman Emperors, Augustus and Tiberius.\nThey carried on a perpetual war with the native tribes and in this were supported by their Roman suzerains who even lent the assistance of a garrison and a fleet. Control of this area brings with it the very real possibility of war with the Sarmatians, so it may be difficult to hold.
+**Procurator Augusti Regno Bosporo**: This man is the Imperial Procurator of the Kingdom of Bosporos.\nMithridates VI. entrusted the Bosporus Cimmerius to his son Machares who however deserted to the Romans. Even when driven out of his own kingdom by Pompey, Mithridates VI. was strong enough to regain the Cimmerian Bosporus and Machares slew himself. Subsequently the Bosporans again rose in revolt under Pharnaces II. After the death of Mithridates VI. (63 BC), Pharnaces II. (63-47 BC) made his submission to Pompey, then tried to regain his dominion during the civil war, but was defeated by Roman Dictator Gaius Julius Caesar at Zela and was later killed by his former governor and son-in-law Asander. \nThe Bosporan Kingdom of Aspurgus was a "Client State" of the Roman Empire, helped by Roman garrisons. Aspurgus (8 BC-38 AD) founded a line of kings which endured with certain interruptions until 341. Aspurgus adopted the Roman name Tiberius Julius because he received Roman citizenship and enjoyed the patronage of the first two Roman Emperors, Augustus and Tiberius.\nThey carried on a perpetual war with the native tribes and in this were supported by their Roman suzerains who even lent the assistance of a garrison and a fleet. Control of this area brings with it the very real possibility of war with the Sarmatians, so it may be difficult to hold.
 
-**Procurator Augusti Regno Bosporo** — This man is the Imperial Procurator of the Kingdom of Bosporos.\nMithridates VI. entrusted the Bosporus Cimmerius to his son Machares who however deserted to the Romans. Even when driven out of his own kingdom by Pompey, Mithridates VI. was strong enough to regain the Cimmerian Bosporus and Machares slew himself. Subsequently the Bosporans again rose in revolt under Pharnaces II. After the death of Mithridates VI. (63 BC), Pharnaces II. (63-47 BC) made his submission to Pompey, then tried to regain his dominion during the civil war, but was defeated by Roman Dictator Gaius Julius Caesar at Zela and was later killed by his former governor and son-in-law Asander. \nThe Bosporan Kingdom of Aspurgus was a "Client State" of the Roman Empire, helped by Roman garrisons. Aspurgus (8 BC-38 AD) founded a line of kings which endured with certain interruptions until 341. Aspurgus adopted the Roman name Tiberius Julius because he received Roman citizenship and enjoyed the patronage of the first two Roman Emperors, Augustus and Tiberius.\nThey carried on a perpetual war with the native tribes and in this were supported by their Roman suzerains who even lent the assistance of a garrison and a fleet. Control of this area brings with it the very real possibility of war with the Sarmatians, so it may be difficult to hold.
+**Procurator Augusti Regno Bosporo**: This man is the Imperial Procurator of the Kingdom of Bosporos.\nMithridates VI. entrusted the Bosporus Cimmerius to his son Machares who however deserted to the Romans. Even when driven out of his own kingdom by Pompey, Mithridates VI. was strong enough to regain the Cimmerian Bosporus and Machares slew himself. Subsequently the Bosporans again rose in revolt under Pharnaces II. After the death of Mithridates VI. (63 BC), Pharnaces II. (63-47 BC) made his submission to Pompey, then tried to regain his dominion during the civil war, but was defeated by Roman Dictator Gaius Julius Caesar at Zela and was later killed by his former governor and son-in-law Asander. \nThe Bosporan Kingdom of Aspurgus was a "Client State" of the Roman Empire, helped by Roman garrisons. Aspurgus (8 BC-38 AD) founded a line of kings which endured with certain interruptions until 341. Aspurgus adopted the Roman name Tiberius Julius because he received Roman citizenship and enjoyed the patronage of the first two Roman Emperors, Augustus and Tiberius.\nThey carried on a perpetual war with the native tribes and in this were supported by their Roman suzerains who even lent the assistance of a garrison and a fleet. Control of this area brings with it the very real possibility of war with the Sarmatians, so it may be difficult to hold.
 
-**Procurator Augusti Regno Bosporo** — This man is the Imperial Procurator of the Kingdom of Bosporos.\nMithridates VI. entrusted the Bosporus Cimmerius to his son Machares who however deserted to the Romans. Even when driven out of his own kingdom by Pompey, Mithridates VI. was strong enough to regain the Cimmerian Bosporus and Machares slew himself. Subsequently the Bosporans again rose in revolt under Pharnaces II. After the death of Mithridates VI. (63 BC), Pharnaces II. (63-47 BC) made his submission to Pompey, then tried to regain his dominion during the civil war, but was defeated by Roman Dictator Gaius Julius Caesar at Zela and was later killed by his former governor and son-in-law Asander. \nThe Bosporan Kingdom of Aspurgus was a "Client State" of the Roman Empire, helped by Roman garrisons. Aspurgus (8 BC-38 AD) founded a line of kings which endured with certain interruptions until 341. Aspurgus adopted the Roman name Tiberius Julius because he received Roman citizenship and enjoyed the patronage of the first two Roman Emperors, Augustus and Tiberius.\nThey carried on a perpetual war with the native tribes and in this were supported by their Roman suzerains who even lent the assistance of a garrison and a fleet. Control of this area brings with it the very real possibility of war with the Sarmatians, so it may be difficult to hold.
+**Procurator Augusti Regno Bosporo**: This man is the Imperial Procurator of the Kingdom of Bosporos.\nMithridates VI. entrusted the Bosporus Cimmerius to his son Machares who however deserted to the Romans. Even when driven out of his own kingdom by Pompey, Mithridates VI. was strong enough to regain the Cimmerian Bosporus and Machares slew himself. Subsequently the Bosporans again rose in revolt under Pharnaces II. After the death of Mithridates VI. (63 BC), Pharnaces II. (63-47 BC) made his submission to Pompey, then tried to regain his dominion during the civil war, but was defeated by Roman Dictator Gaius Julius Caesar at Zela and was later killed by his former governor and son-in-law Asander. \nThe Bosporan Kingdom of Aspurgus was a "Client State" of the Roman Empire, helped by Roman garrisons. Aspurgus (8 BC-38 AD) founded a line of kings which endured with certain interruptions until 341. Aspurgus adopted the Roman name Tiberius Julius because he received Roman citizenship and enjoyed the patronage of the first two Roman Emperors, Augustus and Tiberius.\nThey carried on a perpetual war with the native tribes and in this were supported by their Roman suzerains who even lent the assistance of a garrison and a fleet. Control of this area brings with it the very real possibility of war with the Sarmatians, so it may be difficult to hold.
 
 
 </details>
@@ -4259,7 +4259,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4274,7 +4274,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Procurator Augusti Thraciae
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4285,11 +4285,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Procurator Augusti Thraciae** — This man is the Imperial Procurator of Thracia.\nThe Odrysian kingdom of Thrace was ruled independentally by the native hellenized kings until the Roman civil war when they sided with Pompey. After the latter's defeat, Thrace was at least nominally a client state of Rome. The Odrysian kingdom of Thrace became a Roman client kingdom c. 20 BC, while the Greek city-states on the Black Sea coast came under Roman control as civitates foederatae ("allied" cities with internal autonomy). After the death of the Thracian king Rhoemetalces III in 46 AD and an unsuccessful anti-Roman revolt, the kingdom was annexed as the Roman province of Thracia.\n\nThe new province encompassed not only the lands of the former Odrysian realm, but also the north-eastern portion of the province of Macedonia as well as the islands of Thasos, Samothrace and Imbros in the Aegean Sea. To the north, Thracia bordered the province of Moesia; initially, the provincial boundary ran at a line north of the Haeumus Mountains, including the cities of Nicopolis ad Istrum and Marcianopolis in Thracia, but by the end of the 2nd century AD the border had moved south along the Haemus.\nThe province's first capital, where the Roman governor resided, was Heraclea Perinthus. \nThracia was an imperial province, headed initially by a procurator, and after 107/109 by a legatus Augusti pro praetore. Otherwise, the internal structure of the old Thracian kingdom was retained and only gradually superseded by Roman institutions.\nAs it was an interior province, far from the borders of the Empire, and having a major Roman road (Via Egnatia) that passed through the region, Thrace remained peaceful and prosperous until the Crisis of the Third Century.
+**Procurator Augusti Thraciae**: This man is the Imperial Procurator of Thracia.\nThe Odrysian kingdom of Thrace was ruled independentally by the native hellenized kings until the Roman civil war when they sided with Pompey. After the latter's defeat, Thrace was at least nominally a client state of Rome. The Odrysian kingdom of Thrace became a Roman client kingdom c. 20 BC, while the Greek city-states on the Black Sea coast came under Roman control as civitates foederatae ("allied" cities with internal autonomy). After the death of the Thracian king Rhoemetalces III in 46 AD and an unsuccessful anti-Roman revolt, the kingdom was annexed as the Roman province of Thracia.\n\nThe new province encompassed not only the lands of the former Odrysian realm, but also the north-eastern portion of the province of Macedonia as well as the islands of Thasos, Samothrace and Imbros in the Aegean Sea. To the north, Thracia bordered the province of Moesia; initially, the provincial boundary ran at a line north of the Haeumus Mountains, including the cities of Nicopolis ad Istrum and Marcianopolis in Thracia, but by the end of the 2nd century AD the border had moved south along the Haemus.\nThe province's first capital, where the Roman governor resided, was Heraclea Perinthus. \nThracia was an imperial province, headed initially by a procurator, and after 107/109 by a legatus Augusti pro praetore. Otherwise, the internal structure of the old Thracian kingdom was retained and only gradually superseded by Roman institutions.\nAs it was an interior province, far from the borders of the Empire, and having a major Roman road (Via Egnatia) that passed through the region, Thrace remained peaceful and prosperous until the Crisis of the Third Century.
 
-**Procurator Augusti Thraciae** — This man is the Imperial Procurator of Thracia.\nThe Odrysian kingdom of Thrace was ruled independentally by the native hellenized kings until the Roman civil war when they sided with Pompey. After the latter's defeat, Thrace was at least nominally a client state of Rome. The Odrysian kingdom of Thrace became a Roman client kingdom c. 20 BC, while the Greek city-states on the Black Sea coast came under Roman control as civitates foederatae ("allied" cities with internal autonomy). After the death of the Thracian king Rhoemetalces III in 46 AD and an unsuccessful anti-Roman revolt, the kingdom was annexed as the Roman province of Thracia.\n\nThe new province encompassed not only the lands of the former Odrysian realm, but also the north-eastern portion of the province of Macedonia as well as the islands of Thasos, Samothrace and Imbros in the Aegean Sea. To the north, Thracia bordered the province of Moesia; initially, the provincial boundary ran at a line north of the Haeumus Mountains, including the cities of Nicopolis ad Istrum and Marcianopolis in Thracia, but by the end of the 2nd century AD the border had moved south along the Haemus.\nThe province's first capital, where the Roman governor resided, was Heraclea Perinthus. \nThracia was an imperial province, headed initially by a procurator, and after 107/109 by a legatus Augusti pro praetore. Otherwise, the internal structure of the old Thracian kingdom was retained and only gradually superseded by Roman institutions.\nAs it was an interior province, far from the borders of the Empire, and having a major Roman road (Via Egnatia) that passed through the region, Thrace remained peaceful and prosperous until the Crisis of the Third Century.
+**Procurator Augusti Thraciae**: This man is the Imperial Procurator of Thracia.\nThe Odrysian kingdom of Thrace was ruled independentally by the native hellenized kings until the Roman civil war when they sided with Pompey. After the latter's defeat, Thrace was at least nominally a client state of Rome. The Odrysian kingdom of Thrace became a Roman client kingdom c. 20 BC, while the Greek city-states on the Black Sea coast came under Roman control as civitates foederatae ("allied" cities with internal autonomy). After the death of the Thracian king Rhoemetalces III in 46 AD and an unsuccessful anti-Roman revolt, the kingdom was annexed as the Roman province of Thracia.\n\nThe new province encompassed not only the lands of the former Odrysian realm, but also the north-eastern portion of the province of Macedonia as well as the islands of Thasos, Samothrace and Imbros in the Aegean Sea. To the north, Thracia bordered the province of Moesia; initially, the provincial boundary ran at a line north of the Haeumus Mountains, including the cities of Nicopolis ad Istrum and Marcianopolis in Thracia, but by the end of the 2nd century AD the border had moved south along the Haemus.\nThe province's first capital, where the Roman governor resided, was Heraclea Perinthus. \nThracia was an imperial province, headed initially by a procurator, and after 107/109 by a legatus Augusti pro praetore. Otherwise, the internal structure of the old Thracian kingdom was retained and only gradually superseded by Roman institutions.\nAs it was an interior province, far from the borders of the Empire, and having a major Roman road (Via Egnatia) that passed through the region, Thrace remained peaceful and prosperous until the Crisis of the Third Century.
 
-**Procurator Augusti Thraciae** — This man is the Imperial Procurator of Thracia.\nThe Odrysian kingdom of Thrace was ruled independentally by the native hellenized kings until the Roman civil war when they sided with Pompey. After the latter's defeat, Thrace was at least nominally a client state of Rome. The Odrysian kingdom of Thrace became a Roman client kingdom c. 20 BC, while the Greek city-states on the Black Sea coast came under Roman control as civitates foederatae ("allied" cities with internal autonomy). After the death of the Thracian king Rhoemetalces III in 46 AD and an unsuccessful anti-Roman revolt, the kingdom was annexed as the Roman province of Thracia.\n\nThe new province encompassed not only the lands of the former Odrysian realm, but also the north-eastern portion of the province of Macedonia as well as the islands of Thasos, Samothrace and Imbros in the Aegean Sea. To the north, Thracia bordered the province of Moesia; initially, the provincial boundary ran at a line north of the Haeumus Mountains, including the cities of Nicopolis ad Istrum and Marcianopolis in Thracia, but by the end of the 2nd century AD the border had moved south along the Haemus.\nThe province's first capital, where the Roman governor resided, was Heraclea Perinthus. \nThracia was an imperial province, headed initially by a procurator, and after 107/109 by a legatus Augusti pro praetore. Otherwise, the internal structure of the old Thracian kingdom was retained and only gradually superseded by Roman institutions.\nAs it was an interior province, far from the borders of the Empire, and having a major Roman road (Via Egnatia) that passed through the region, Thrace remained peaceful and prosperous until the Crisis of the Third Century.
+**Procurator Augusti Thraciae**: This man is the Imperial Procurator of Thracia.\nThe Odrysian kingdom of Thrace was ruled independentally by the native hellenized kings until the Roman civil war when they sided with Pompey. After the latter's defeat, Thrace was at least nominally a client state of Rome. The Odrysian kingdom of Thrace became a Roman client kingdom c. 20 BC, while the Greek city-states on the Black Sea coast came under Roman control as civitates foederatae ("allied" cities with internal autonomy). After the death of the Thracian king Rhoemetalces III in 46 AD and an unsuccessful anti-Roman revolt, the kingdom was annexed as the Roman province of Thracia.\n\nThe new province encompassed not only the lands of the former Odrysian realm, but also the north-eastern portion of the province of Macedonia as well as the islands of Thasos, Samothrace and Imbros in the Aegean Sea. To the north, Thracia bordered the province of Moesia; initially, the provincial boundary ran at a line north of the Haeumus Mountains, including the cities of Nicopolis ad Istrum and Marcianopolis in Thracia, but by the end of the 2nd century AD the border had moved south along the Haemus.\nThe province's first capital, where the Roman governor resided, was Heraclea Perinthus. \nThracia was an imperial province, headed initially by a procurator, and after 107/109 by a legatus Augusti pro praetore. Otherwise, the internal structure of the old Thracian kingdom was retained and only gradually superseded by Roman institutions.\nAs it was an interior province, far from the borders of the Empire, and having a major Roman road (Via Egnatia) that passed through the region, Thrace remained peaceful and prosperous until the Crisis of the Third Century.
 
 
 </details>
@@ -4302,7 +4302,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4317,7 +4317,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Procurator Centenarius
 
-Appears on family members — generals, governors, leaders · pulls against [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Senator](/Tarnholm/ris-wiki/wiki/traits-s#senator), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Senator](/Tarnholm/ris-wiki/wiki/traits-s#senator), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
 
 **Effects:** +2 Influence, +1 Management
 
@@ -4331,7 +4331,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pro
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4343,7 +4343,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pro
 
 ### Procurator Ducenarius
 
-Appears on family members — generals, governors, leaders · pulls against [Senator](/Tarnholm/ris-wiki/wiki/traits-s#senator), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Senator](/Tarnholm/ris-wiki/wiki/traits-s#senator), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
 
 **Effects:** +2 Influence, +2 Management
 
@@ -4357,7 +4357,7 @@ Appears on family members — generals, governors, leaders · pulls against [Sen
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4369,7 +4369,7 @@ Appears on family members — generals, governors, leaders · pulls against [Sen
 
 ### Procurator Iudaeae
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4380,11 +4380,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Procurator Iudaeae** — This man is the Procurator of Iudaea, established after the Third Mithridatic War, with Pompey's restructuring of the Hellenistic kingdoms in the East. Pompey remained there to secure the area and subsequently Judaea became a client state of Rome. The region at the time was not a peaceful place. Queen Salome Alexandra had recently died and her sons Hyrcanus II and Aristobulus II fought against each other in a civil war. In 63 BC Aristobulus was besieged in Jerusalem by his brother's armies. He sent an envoy to Marcus Aemilius Scaurus, Pompey's representative in the area. Aristobulus offered a massive bribe to be rescued, which Pompey promptly accepted. Afterwards Aristobulus accused Scaurus of extortion. Since Scaurus was Pompey's brother in law and protégée, the general retaliated by putting Hyrcanus in charge of the kingdom as Prince and High Priest. When Pompey was defeated by Julius Caesar, Hyrcanus was succeeded by his courtier Antipater the Idumaean also known as Antipas as the first Roman Procurator.\n\nBetween 57-55 BC Aulus Gabinius, proconsul of Syria, split the former Hasmonean Kingdom of Israel into five districts of Sanhedrin/Synedrion (councils of law). Both Caesar and Antipater were killed in 44 BC and the Idumean Herod the Great, Antipater's son, was designated "King of the Jews" by the Roman Senate in 40 BC, but didn't gain military control until 37 BC. During his reign the last representatives of the Maccabees were eliminated and the great port of Caesarea Maritima was built. He died in 4 BC and his kingdom was divided among his sons who became tetrarchs ("rulers of a quarter part").
+**Procurator Iudaeae**: This man is the Procurator of Iudaea, established after the Third Mithridatic War, with Pompey's restructuring of the Hellenistic kingdoms in the East. Pompey remained there to secure the area and subsequently Judaea became a client state of Rome. The region at the time was not a peaceful place. Queen Salome Alexandra had recently died and her sons Hyrcanus II and Aristobulus II fought against each other in a civil war. In 63 BC Aristobulus was besieged in Jerusalem by his brother's armies. He sent an envoy to Marcus Aemilius Scaurus, Pompey's representative in the area. Aristobulus offered a massive bribe to be rescued, which Pompey promptly accepted. Afterwards Aristobulus accused Scaurus of extortion. Since Scaurus was Pompey's brother in law and protégée, the general retaliated by putting Hyrcanus in charge of the kingdom as Prince and High Priest. When Pompey was defeated by Julius Caesar, Hyrcanus was succeeded by his courtier Antipater the Idumaean also known as Antipas as the first Roman Procurator.\n\nBetween 57-55 BC Aulus Gabinius, proconsul of Syria, split the former Hasmonean Kingdom of Israel into five districts of Sanhedrin/Synedrion (councils of law). Both Caesar and Antipater were killed in 44 BC and the Idumean Herod the Great, Antipater's son, was designated "King of the Jews" by the Roman Senate in 40 BC, but didn't gain military control until 37 BC. During his reign the last representatives of the Maccabees were eliminated and the great port of Caesarea Maritima was built. He died in 4 BC and his kingdom was divided among his sons who became tetrarchs ("rulers of a quarter part").
 
-**Procurator Iudaeae** — This man is the Procurator of Iudaea, established after the Third Mithridatic War, with Pompey's restructuring of the Hellenistic kingdoms in the East. Pompey remained there to secure the area and subsequently Judaea became a client state of Rome. The region at the time was not a peaceful place. Queen Salome Alexandra had recently died and her sons Hyrcanus II and Aristobulus II fought against each other in a civil war. In 63 BC Aristobulus was besieged in Jerusalem by his brother's armies. He sent an envoy to Marcus Aemilius Scaurus, Pompey's representative in the area. Aristobulus offered a massive bribe to be rescued, which Pompey promptly accepted. Afterwards Aristobulus accused Scaurus of extortion. Since Scaurus was Pompey's brother in law and protégée, the general retaliated by putting Hyrcanus in charge of the kingdom as Prince and High Priest. When Pompey was defeated by Julius Caesar, Hyrcanus was succeeded by his courtier Antipater the Idumaean also known as Antipas as the first Roman Procurator.\n\nBetween 57-55 BC Aulus Gabinius, proconsul of Syria, split the former Hasmonean Kingdom of Israel into five districts of Sanhedrin/Synedrion (councils of law). Both Caesar and Antipater were killed in 44 BC and the Idumean Herod the Great, Antipater's son, was designated "King of the Jews" by the Roman Senate in 40 BC, but didn't gain military control until 37 BC. During his reign the last representatives of the Maccabees were eliminated and the great port of Caesarea Maritima was built. He died in 4 BC and his kingdom was divided among his sons who became tetrarchs ("rulers of a quarter part").
+**Procurator Iudaeae**: This man is the Procurator of Iudaea, established after the Third Mithridatic War, with Pompey's restructuring of the Hellenistic kingdoms in the East. Pompey remained there to secure the area and subsequently Judaea became a client state of Rome. The region at the time was not a peaceful place. Queen Salome Alexandra had recently died and her sons Hyrcanus II and Aristobulus II fought against each other in a civil war. In 63 BC Aristobulus was besieged in Jerusalem by his brother's armies. He sent an envoy to Marcus Aemilius Scaurus, Pompey's representative in the area. Aristobulus offered a massive bribe to be rescued, which Pompey promptly accepted. Afterwards Aristobulus accused Scaurus of extortion. Since Scaurus was Pompey's brother in law and protégée, the general retaliated by putting Hyrcanus in charge of the kingdom as Prince and High Priest. When Pompey was defeated by Julius Caesar, Hyrcanus was succeeded by his courtier Antipater the Idumaean also known as Antipas as the first Roman Procurator.\n\nBetween 57-55 BC Aulus Gabinius, proconsul of Syria, split the former Hasmonean Kingdom of Israel into five districts of Sanhedrin/Synedrion (councils of law). Both Caesar and Antipater were killed in 44 BC and the Idumean Herod the Great, Antipater's son, was designated "King of the Jews" by the Roman Senate in 40 BC, but didn't gain military control until 37 BC. During his reign the last representatives of the Maccabees were eliminated and the great port of Caesarea Maritima was built. He died in 4 BC and his kingdom was divided among his sons who became tetrarchs ("rulers of a quarter part").
 
-**Procurator Iudaeae** — This man is the Procurator of Iudaea, established after the Third Mithridatic War, with Pompey's restructuring of the Hellenistic kingdoms in the East. Pompey remained there to secure the area and subsequently Judaea became a client state of Rome. The region at the time was not a peaceful place. Queen Salome Alexandra had recently died and her sons Hyrcanus II and Aristobulus II fought against each other in a civil war. In 63 BC Aristobulus was besieged in Jerusalem by his brother's armies. He sent an envoy to Marcus Aemilius Scaurus, Pompey's representative in the area. Aristobulus offered a massive bribe to be rescued, which Pompey promptly accepted. Afterwards Aristobulus accused Scaurus of extortion. Since Scaurus was Pompey's brother in law and protégée, the general retaliated by putting Hyrcanus in charge of the kingdom as Prince and High Priest. When Pompey was defeated by Julius Caesar, Hyrcanus was succeeded by his courtier Antipater the Idumaean also known as Antipas as the first Roman Procurator.\n\nBetween 57-55 BC Aulus Gabinius, proconsul of Syria, split the former Hasmonean Kingdom of Israel into five districts of Sanhedrin/Synedrion (councils of law). Both Caesar and Antipater were killed in 44 BC and the Idumean Herod the Great, Antipater's son, was designated "King of the Jews" by the Roman Senate in 40 BC, but didn't gain military control until 37 BC. During his reign the last representatives of the Maccabees were eliminated and the great port of Caesarea Maritima was built. He died in 4 BC and his kingdom was divided among his sons who became tetrarchs ("rulers of a quarter part").
+**Procurator Iudaeae**: This man is the Procurator of Iudaea, established after the Third Mithridatic War, with Pompey's restructuring of the Hellenistic kingdoms in the East. Pompey remained there to secure the area and subsequently Judaea became a client state of Rome. The region at the time was not a peaceful place. Queen Salome Alexandra had recently died and her sons Hyrcanus II and Aristobulus II fought against each other in a civil war. In 63 BC Aristobulus was besieged in Jerusalem by his brother's armies. He sent an envoy to Marcus Aemilius Scaurus, Pompey's representative in the area. Aristobulus offered a massive bribe to be rescued, which Pompey promptly accepted. Afterwards Aristobulus accused Scaurus of extortion. Since Scaurus was Pompey's brother in law and protégée, the general retaliated by putting Hyrcanus in charge of the kingdom as Prince and High Priest. When Pompey was defeated by Julius Caesar, Hyrcanus was succeeded by his courtier Antipater the Idumaean also known as Antipas as the first Roman Procurator.\n\nBetween 57-55 BC Aulus Gabinius, proconsul of Syria, split the former Hasmonean Kingdom of Israel into five districts of Sanhedrin/Synedrion (councils of law). Both Caesar and Antipater were killed in 44 BC and the Idumean Herod the Great, Antipater's son, was designated "King of the Jews" by the Roman Senate in 40 BC, but didn't gain military control until 37 BC. During his reign the last representatives of the Maccabees were eliminated and the great port of Caesarea Maritima was built. He died in 4 BC and his kingdom was divided among his sons who became tetrarchs ("rulers of a quarter part").
 
 
 </details>
@@ -4397,7 +4397,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4412,7 +4412,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Procurator Sexegenarius
 
-Appears on family members — generals, governors, leaders · pulls against [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Senator](/Tarnholm/ris-wiki/wiki/traits-s#senator), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Procurator Centenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-centenarius), [Procurator Ducenarius](/Tarnholm/ris-wiki/wiki/traits-p#procurator-ducenarius), [Senator](/Tarnholm/ris-wiki/wiki/traits-s#senator), [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi), [Legatus](/Tarnholm/ris-wiki/wiki/traits-l#legatus), [Legatus Legionis](/Tarnholm/ris-wiki/wiki/traits-l#legatus-legionis), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 17 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -4426,7 +4426,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pro
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4445,7 +4445,7 @@ Appears on every character, agents included.
 > This general is a great besieger, he destroys walls and assaults cities with the same ease that his children play at soldiers.
 
 <details>
-<summary>How it is gained — at the start of the character's turn</summary>
+<summary>How it is gained: at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4457,7 +4457,7 @@ Appears on every character, agents included.
 
 ### Promised Lands
 
-Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **2** characters may hold it · never on 17 of the cultures.
 
 **Effects:** -10 Tax Collection, -2 Influence, +1 Training Units, +1 Troop Morale, +1 Farming
 
@@ -4471,7 +4471,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4483,7 +4483,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 ### Promising Commander
 
-Appears on family members — generals, governors, leaders · **5** levels · pulls against [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander).
+Appears on family members (generals, governors, leaders) · **5** levels · pulls against [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4496,15 +4496,15 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Promising Commander** — This man shows the early spark of a competent military commander, gradually improving his skills and growing more confident in his role.
+**Promising Commander**: This man shows the early spark of a competent military commander, gradually improving his skills and growing more confident in his role.
 
-**Good Commander** — Victory after victory, this man has proven himself a competent military leader on the battlefield.
+**Good Commander**: Victory after victory, this man has proven himself a competent military leader on the battlefield.
 
-**Superior Commander** — This man has developed a talent for command, making him the sort of leader soldiers are proud to follow. Where his standard rises, victory soon follows.
+**Superior Commander**: This man has developed a talent for command, making him the sort of leader soldiers are proud to follow. Where his standard rises, victory soon follows.
 
-**Great Commander** — This man has an almost unsurpassed ability to command in battle and this confidence inspires his troops. His enemies pray to their gods when they hear he marches against them.
+**Great Commander**: This man has an almost unsurpassed ability to command in battle and this confidence inspires his troops. His enemies pray to their gods when they hear he marches against them.
 
-**Legendary Commander** — His proven ability to command in battle has made this man a legend among his troops, who see him as a giant among men. Future generations will invoke his name before battle as one calls upon the gods.
+**Legendary Commander**: His proven ability to command in battle has made this man a legend among his troops, who see him as a giant among men. Future generations will invoke his name before battle as one calls upon the gods.
 
 
 </details>
@@ -4512,7 +4512,7 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 Retinue whose arrival is tied to this trait: [Asclepiodotus the Philosopher](/Tarnholm/ris-wiki/wiki/ancillaries-a#asclepiodotus-the-philosopher), [Celtic Ally](/Tarnholm/ris-wiki/wiki/ancillaries-c#celtic-ally), [Scout](/Tarnholm/ris-wiki/wiki/ancillaries-s#scout).
 
 <details>
-<summary>How it is gained and lost — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour, at the end of the character's turn</summary>
+<summary>How it is gained and lost: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4584,7 +4584,7 @@ Retinue whose arrival is tied to this trait: [Asclepiodotus the Philosopher](/Ta
 
 ### Promising Raider
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Poor Raider](/Tarnholm/ris-wiki/wiki/traits-p#poor-raider).
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Poor Raider](/Tarnholm/ris-wiki/wiki/traits-p#poor-raider).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4595,17 +4595,17 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Promising Raider** — This man has shown some promise as a raider, though how truly skilled he is at this art remains unclear...
+**Promising Raider**: This man has shown some promise as a raider, though how truly skilled he is at this art remains unclear...
 
-**Accomplished Raider** — This man is an accomplished raider, and understands the implicit 'theory' and mechanisms behind raiding and acquiring booty from his enemies. While no legend at the art, he is well-respected amongst his peers and especially his men for his aptitude and experience in this area.
+**Accomplished Raider**: This man is an accomplished raider, and understands the implicit 'theory' and mechanisms behind raiding and acquiring booty from his enemies. While no legend at the art, he is well-respected amongst his peers and especially his men for his aptitude and experience in this area.
 
-**Great Raider** — This man's name is synonymous with raiding, pillaging and sacking, and the men who join him on his raids have total faith in him. He has total command of the mechanisms behind a successful raid, and is a true legend in the art of raiding. Inexperienced leaders of raiding bands and fellow raid leaders alike follow his fine example... Or are jealous of his immense success. Unfortunately, this penchant for raiding has come at the cost of trade, as he does not agree with trading with other peoples. Instead, he believes in raiding them!
+**Great Raider**: This man's name is synonymous with raiding, pillaging and sacking, and the men who join him on his raids have total faith in him. He has total command of the mechanisms behind a successful raid, and is a true legend in the art of raiding. Inexperienced leaders of raiding bands and fellow raid leaders alike follow his fine example... Or are jealous of his immense success. Unfortunately, this penchant for raiding has come at the cost of trade, as he does not agree with trading with other peoples. Instead, he believes in raiding them!
 
 
 </details>
 
 <details>
-<summary>How it is gained — on enslaving a captured city, on devastating land, at the end of the character's turn, after a battle</summary>
+<summary>How it is gained: on enslaving a captured city, on devastating land, at the end of the character's turn, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4629,7 +4629,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Propraetor
 
-Appears on family members — generals, governors, leaders · pulls against [Praetor](/Tarnholm/ris-wiki/wiki/traits-p#praetor), [Consul](/Tarnholm/ris-wiki/wiki/traits-c#consul), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Praetor](/Tarnholm/ris-wiki/wiki/traits-p#praetor), [Consul](/Tarnholm/ris-wiki/wiki/traits-c#consul), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures.
 
 **Effects:** +1 Influence, +1 Law, +1 Command
 
@@ -4643,7 +4643,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pra
 </details>
 
 <details>
-<summary>How it is gained — at the start of the character's turn</summary>
+<summary>How it is gained: at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4656,7 +4656,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pra
 
 ### Propraetor Bithyniae
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4667,11 +4667,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Propraetor Bithyniae** — This man is the Propraetor of Bithynia. In 74 BC, King Nicomedes died and, hoping to secure his kingdom from further Pontic aggression, bequeathed his kingdom to Rome. The Senate immediately voted to annex the kingdom as a province directly governed by the Republic, but it was only after 64 BC, as Pompey returned from the conclusion of the Third Mithridatic War, that Rome officially annexed Bithynia. As a Roman province, the boundaries of Bithynia frequently varied and for administrative purposes, it was commonly united with the province of Pontus.
+**Propraetor Bithyniae**: This man is the Propraetor of Bithynia. In 74 BC, King Nicomedes died and, hoping to secure his kingdom from further Pontic aggression, bequeathed his kingdom to Rome. The Senate immediately voted to annex the kingdom as a province directly governed by the Republic, but it was only after 64 BC, as Pompey returned from the conclusion of the Third Mithridatic War, that Rome officially annexed Bithynia. As a Roman province, the boundaries of Bithynia frequently varied and for administrative purposes, it was commonly united with the province of Pontus.
 
-**Propraetor Bithyniae** — This man is the Propraetor of Bithynia. In 74 BC, King Nicomedes died and, hoping to secure his kingdom from further Pontic aggression, bequeathed his kingdom to Rome. The Senate immediately voted to annex the kingdom as a province directly governed by the Republic, but it was only after 64 BC, as Pompey returned from the conclusion of the Third Mithridatic War, that Rome officially annexed Bithynia. As a Roman province, the boundaries of Bithynia frequently varied and for administrative purposes, it was commonly united with the province of Pontus.
+**Propraetor Bithyniae**: This man is the Propraetor of Bithynia. In 74 BC, King Nicomedes died and, hoping to secure his kingdom from further Pontic aggression, bequeathed his kingdom to Rome. The Senate immediately voted to annex the kingdom as a province directly governed by the Republic, but it was only after 64 BC, as Pompey returned from the conclusion of the Third Mithridatic War, that Rome officially annexed Bithynia. As a Roman province, the boundaries of Bithynia frequently varied and for administrative purposes, it was commonly united with the province of Pontus.
 
-**Propraetor Bithyniae** — This man is the Propraetor of Bithynia. In 74 BC, King Nicomedes died and, hoping to secure his kingdom from further Pontic aggression, bequeathed his kingdom to Rome. The Senate immediately voted to annex the kingdom as a province directly governed by the Republic, but it was only after 64 BC, as Pompey returned from the conclusion of the Third Mithridatic War, that Rome officially annexed Bithynia. As a Roman province, the boundaries of Bithynia frequently varied and for administrative purposes, it was commonly united with the province of Pontus.
+**Propraetor Bithyniae**: This man is the Propraetor of Bithynia. In 74 BC, King Nicomedes died and, hoping to secure his kingdom from further Pontic aggression, bequeathed his kingdom to Rome. The Senate immediately voted to annex the kingdom as a province directly governed by the Republic, but it was only after 64 BC, as Pompey returned from the conclusion of the Third Mithridatic War, that Rome officially annexed Bithynia. As a Roman province, the boundaries of Bithynia frequently varied and for administrative purposes, it was commonly united with the province of Pontus.
 
 
 </details>
@@ -4684,7 +4684,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4699,7 +4699,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Propraetor Ciliciae Cyproque
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4710,11 +4710,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Propraetor Ciliciae Cyproque** — This man is the Propraetor of Cilicia and Cyprus. Cilicia Trachea became the haunt of pirates who were only subdued by Pompey in 67 BC following the Battle of Korakesion, and Tarsus was made the capital of the Roman province of Cilicia. Cilicia Pedias became Roman territory in 103 BC, first conquered by Marcus Antonius Orator in his campaign against pirates, with Sulla acting as its first governor, foiling an invasion of Mithridates.
+**Propraetor Ciliciae Cyproque**: This man is the Propraetor of Cilicia and Cyprus. Cilicia Trachea became the haunt of pirates who were only subdued by Pompey in 67 BC following the Battle of Korakesion, and Tarsus was made the capital of the Roman province of Cilicia. Cilicia Pedias became Roman territory in 103 BC, first conquered by Marcus Antonius Orator in his campaign against pirates, with Sulla acting as its first governor, foiling an invasion of Mithridates.
 
-**Propraetor Ciliciae Cyproque** — This man is the Propraetor of Cilicia and Cyprus. Cilicia Trachea became the haunt of pirates who were only subdued by Pompey in 67 BC following the Battle of Korakesion, and Tarsus was made the capital of the Roman province of Cilicia. Cilicia Pedias became Roman territory in 103 BC, first conquered by Marcus Antonius Orator in his campaign against pirates, with Sulla acting as its first governor, foiling an invasion of Mithridates.
+**Propraetor Ciliciae Cyproque**: This man is the Propraetor of Cilicia and Cyprus. Cilicia Trachea became the haunt of pirates who were only subdued by Pompey in 67 BC following the Battle of Korakesion, and Tarsus was made the capital of the Roman province of Cilicia. Cilicia Pedias became Roman territory in 103 BC, first conquered by Marcus Antonius Orator in his campaign against pirates, with Sulla acting as its first governor, foiling an invasion of Mithridates.
 
-**Propraetor Ciliciae Cyproque** — This man is the Propraetor of Cilicia and Cyprus. Cilicia Trachea became the haunt of pirates who were only subdued by Pompey in 67 BC following the Battle of Korakesion, and Tarsus was made the capital of the Roman province of Cilicia. Cilicia Pedias became Roman territory in 103 BC, first conquered by Marcus Antonius Orator in his campaign against pirates, with Sulla acting as its first governor, foiling an invasion of Mithridates.
+**Propraetor Ciliciae Cyproque**: This man is the Propraetor of Cilicia and Cyprus. Cilicia Trachea became the haunt of pirates who were only subdued by Pompey in 67 BC following the Battle of Korakesion, and Tarsus was made the capital of the Roman province of Cilicia. Cilicia Pedias became Roman territory in 103 BC, first conquered by Marcus Antonius Orator in his campaign against pirates, with Sulla acting as its first governor, foiling an invasion of Mithridates.
 
 
 </details>
@@ -4727,7 +4727,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4742,7 +4742,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Propraetor Corsicae Sardiniaeque
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4753,11 +4753,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Propraetor Corsicae Sardiniaeque** — This man is the Propraetor of Corsica and Sardinia. Sardinia provided much of the grain supply during the time of the Roman Republic, while Corsica provided wax to the empire, as that was all that could be found on the island. Later, many generals tried to control the grain supply to gain control of the city of Rome.
+**Propraetor Corsicae Sardiniaeque**: This man is the Propraetor of Corsica and Sardinia. Sardinia provided much of the grain supply during the time of the Roman Republic, while Corsica provided wax to the empire, as that was all that could be found on the island. Later, many generals tried to control the grain supply to gain control of the city of Rome.
 
-**Propraetor Corsicae Sardiniaeque** — This man is the Propraetor of Corsica and Sardinia. Sardinia provided much of the grain supply during the time of the Roman Republic, while Corsica provided wax to the empire, as that was all that could be found on the island. Later, many generals tried to control the grain supply to gain control of the city of Rome.
+**Propraetor Corsicae Sardiniaeque**: This man is the Propraetor of Corsica and Sardinia. Sardinia provided much of the grain supply during the time of the Roman Republic, while Corsica provided wax to the empire, as that was all that could be found on the island. Later, many generals tried to control the grain supply to gain control of the city of Rome.
 
-**Propraetor Corsicae Sardiniaeque** — This man is the Propraetor of Corsica and Sardinia. Sardinia provided much of the grain supply during the time of the Roman Republic, while Corsica provided wax to the empire, as that was all that could be found on the island. Later, many generals tried to control the grain supply to gain control of the city of Rome.
+**Propraetor Corsicae Sardiniaeque**: This man is the Propraetor of Corsica and Sardinia. Sardinia provided much of the grain supply during the time of the Roman Republic, while Corsica provided wax to the empire, as that was all that could be found on the island. Later, many generals tried to control the grain supply to gain control of the city of Rome.
 
 
 </details>
@@ -4770,7 +4770,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4785,7 +4785,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Propraetor Galliae Cisalpinae
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4796,11 +4796,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Propraetor Galliae Cisalpinae** — This man is the Propraetor of Cisalpine Gaul (meaning Gaul on this side of the Alps), a geographical area in the territory of northern Italy mainly inhabited by Celts. Sometimes referred to as Gallia Citerior ("Hither Gaul"), Provincia Ariminum, or Gallia Togata ("Toga-wearing Gaul", indicating the region's early Romanization). Gallia Transpadana denoted that part of Cisalpine Gaul between the Padus (now the Po River) and the Alps, while Gallia Cispadana was the part to the south of the river.
+**Propraetor Galliae Cisalpinae**: This man is the Propraetor of Cisalpine Gaul (meaning Gaul on this side of the Alps), a geographical area in the territory of northern Italy mainly inhabited by Celts. Sometimes referred to as Gallia Citerior ("Hither Gaul"), Provincia Ariminum, or Gallia Togata ("Toga-wearing Gaul", indicating the region's early Romanization). Gallia Transpadana denoted that part of Cisalpine Gaul between the Padus (now the Po River) and the Alps, while Gallia Cispadana was the part to the south of the river.
 
-**Propraetor Galliae Cisalpinae** — This man is the Propraetor of Cisalpine Gaul (meaning Gaul on this side of the Alps), a geographical area in the territory of northern Italy mainly inhabited by Celts. Sometimes referred to as Gallia Citerior ("Hither Gaul"), Provincia Ariminum, or Gallia Togata ("Toga-wearing Gaul", indicating the region's early Romanization). Gallia Transpadana denoted that part of Cisalpine Gaul between the Padus (now the Po River) and the Alps, while Gallia Cispadana was the part to the south of the river.
+**Propraetor Galliae Cisalpinae**: This man is the Propraetor of Cisalpine Gaul (meaning Gaul on this side of the Alps), a geographical area in the territory of northern Italy mainly inhabited by Celts. Sometimes referred to as Gallia Citerior ("Hither Gaul"), Provincia Ariminum, or Gallia Togata ("Toga-wearing Gaul", indicating the region's early Romanization). Gallia Transpadana denoted that part of Cisalpine Gaul between the Padus (now the Po River) and the Alps, while Gallia Cispadana was the part to the south of the river.
 
-**Propraetor Galliae Cisalpinae** — This man is the Propraetor of Cisalpine Gaul (meaning Gaul on this side of the Alps), a geographical area in the territory of northern Italy mainly inhabited by Celts. Sometimes referred to as Gallia Citerior ("Hither Gaul"), Provincia Ariminum, or Gallia Togata ("Toga-wearing Gaul", indicating the region's early Romanization). Gallia Transpadana denoted that part of Cisalpine Gaul between the Padus (now the Po River) and the Alps, while Gallia Cispadana was the part to the south of the river.
+**Propraetor Galliae Cisalpinae**: This man is the Propraetor of Cisalpine Gaul (meaning Gaul on this side of the Alps), a geographical area in the territory of northern Italy mainly inhabited by Celts. Sometimes referred to as Gallia Citerior ("Hither Gaul"), Provincia Ariminum, or Gallia Togata ("Toga-wearing Gaul", indicating the region's early Romanization). Gallia Transpadana denoted that part of Cisalpine Gaul between the Padus (now the Po River) and the Alps, while Gallia Cispadana was the part to the south of the river.
 
 
 </details>
@@ -4813,7 +4813,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4828,7 +4828,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Propraetor Galliae Transalpinae
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4839,11 +4839,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Propraetor Galliae Transalpinae** — This man is the Propraetor of Gallia Transalpina, a Roman province since 121 BC. Its name was chosen to distinguish it from Cisalpine Gaul, the part of Gaul on the near side of the Alps to Rome.
+**Propraetor Galliae Transalpinae**: This man is the Propraetor of Gallia Transalpina, a Roman province since 121 BC. Its name was chosen to distinguish it from Cisalpine Gaul, the part of Gaul on the near side of the Alps to Rome.
 
-**Propraetor Galliae Transalpinae** — This man is the Propraetor of Gallia Transalpina, a Roman province since 121 BC. Its name was chosen to distinguish it from Cisalpine Gaul, the part of Gaul on the near side of the Alps to Rome.
+**Propraetor Galliae Transalpinae**: This man is the Propraetor of Gallia Transalpina, a Roman province since 121 BC. Its name was chosen to distinguish it from Cisalpine Gaul, the part of Gaul on the near side of the Alps to Rome.
 
-**Propraetor Galliae Transalpinae** — This man is the Propraetor of Gallia Transalpina, a Roman province since 121 BC. Its name was chosen to distinguish it from Cisalpine Gaul, the part of Gaul on the near side of the Alps to Rome.
+**Propraetor Galliae Transalpinae**: This man is the Propraetor of Gallia Transalpina, a Roman province since 121 BC. Its name was chosen to distinguish it from Cisalpine Gaul, the part of Gaul on the near side of the Alps to Rome.
 
 
 </details>
@@ -4856,7 +4856,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4871,7 +4871,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Propraetor Hispaniae Citeriori
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4882,11 +4882,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Propraetor Hispaniae Citeriori** — This man is the Propraetor of Hispania Citerior ("Nearer Hispania"), a region of Hispania roughly occupying the northeastern coast and the Ebro Valley of what is now Spain. Its capital is at Tarraco (modern Tarragona, Catalonia).
+**Propraetor Hispaniae Citeriori**: This man is the Propraetor of Hispania Citerior ("Nearer Hispania"), a region of Hispania roughly occupying the northeastern coast and the Ebro Valley of what is now Spain. Its capital is at Tarraco (modern Tarragona, Catalonia).
 
-**Propraetor Hispaniae Citeriori** — This man is the Propraetor of Hispania Citerior ("Nearer Hispania"), a region of Hispania roughly occupying the northeastern coast and the Ebro Valley of what is now Spain. Its capital is at Tarraco (modern Tarragona, Catalonia).
+**Propraetor Hispaniae Citeriori**: This man is the Propraetor of Hispania Citerior ("Nearer Hispania"), a region of Hispania roughly occupying the northeastern coast and the Ebro Valley of what is now Spain. Its capital is at Tarraco (modern Tarragona, Catalonia).
 
-**Propraetor Hispaniae Citeriori** — This man is the Propraetor of Hispania Citerior ("Nearer Hispania"), a region of Hispania roughly occupying the northeastern coast and the Ebro Valley of what is now Spain. Its capital is at Tarraco (modern Tarragona, Catalonia).
+**Propraetor Hispaniae Citeriori**: This man is the Propraetor of Hispania Citerior ("Nearer Hispania"), a region of Hispania roughly occupying the northeastern coast and the Ebro Valley of what is now Spain. Its capital is at Tarraco (modern Tarragona, Catalonia).
 
 
 </details>
@@ -4899,7 +4899,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4914,7 +4914,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Propraetor Hispaniae Ulteriori
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4925,11 +4925,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Propraetor Hispaniae Ulteriori** — This man is the Propraetor of Hispania Ulterior. In 197 BC, the peninsula was divided into two provinces because of the presence of two military forces during its conquest. These two regions were Hispania Citerior (Nearer Hispania) and Hispania Ulterior (Further Hispania). The boundary was generally along a line passing from Carthago Nova to the Cantabrian Sea.
+**Propraetor Hispaniae Ulteriori**: This man is the Propraetor of Hispania Ulterior. In 197 BC, the peninsula was divided into two provinces because of the presence of two military forces during its conquest. These two regions were Hispania Citerior (Nearer Hispania) and Hispania Ulterior (Further Hispania). The boundary was generally along a line passing from Carthago Nova to the Cantabrian Sea.
 
-**Propraetor Hispaniae Ulteriori** — This man is the Propraetor of Hispania Ulterior. In 197 BC, the peninsula was divided into two provinces because of the presence of two military forces during its conquest. These two regions were Hispania Citerior (Nearer Hispania) and Hispania Ulterior (Further Hispania). The boundary was generally along a line passing from Carthago Nova to the Cantabrian Sea.
+**Propraetor Hispaniae Ulteriori**: This man is the Propraetor of Hispania Ulterior. In 197 BC, the peninsula was divided into two provinces because of the presence of two military forces during its conquest. These two regions were Hispania Citerior (Nearer Hispania) and Hispania Ulterior (Further Hispania). The boundary was generally along a line passing from Carthago Nova to the Cantabrian Sea.
 
-**Propraetor Hispaniae Ulteriori** — This man is the Propraetor of Hispania Ulterior. In 197 BC, the peninsula was divided into two provinces because of the presence of two military forces during its conquest. These two regions were Hispania Citerior (Nearer Hispania) and Hispania Ulterior (Further Hispania). The boundary was generally along a line passing from Carthago Nova to the Cantabrian Sea.
+**Propraetor Hispaniae Ulteriori**: This man is the Propraetor of Hispania Ulterior. In 197 BC, the peninsula was divided into two provinces because of the presence of two military forces during its conquest. These two regions were Hispania Citerior (Nearer Hispania) and Hispania Ulterior (Further Hispania). The boundary was generally along a line passing from Carthago Nova to the Cantabrian Sea.
 
 
 </details>
@@ -4942,7 +4942,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -4957,7 +4957,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Propraetor Illyrico
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -4968,11 +4968,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Propraetor Illyrico** — This man is the Propraetor of Illyricum, established as a province after Octavian's wars in Illyricum in the period 35-33 BC. The first mention of the province of Illyricum occurs in the context of Augustan settlement of 27 BC, when it was assigned as a propraetorial province to imperial control.
+**Propraetor Illyrico**: This man is the Propraetor of Illyricum, established as a province after Octavian's wars in Illyricum in the period 35-33 BC. The first mention of the province of Illyricum occurs in the context of Augustan settlement of 27 BC, when it was assigned as a propraetorial province to imperial control.
 
-**Propraetor Illyrico** — This man is the Propraetor of Illyricum, established as a province after Octavian's wars in Illyricum in the period 35-33 BC. The first mention of the province of Illyricum occurs in the context of Augustan settlement of 27 BC, when it was assigned as a propraetorial province to imperial control.
+**Propraetor Illyrico**: This man is the Propraetor of Illyricum, established as a province after Octavian's wars in Illyricum in the period 35-33 BC. The first mention of the province of Illyricum occurs in the context of Augustan settlement of 27 BC, when it was assigned as a propraetorial province to imperial control.
 
-**Propraetor Illyrico** — This man is the Propraetor of Illyricum, established as a province after Octavian's wars in Illyricum in the period 35-33 BC. The first mention of the province of Illyricum occurs in the context of Augustan settlement of 27 BC, when it was assigned as a propraetorial province to imperial control.
+**Propraetor Illyrico**: This man is the Propraetor of Illyricum, established as a province after Octavian's wars in Illyricum in the period 35-33 BC. The first mention of the province of Illyricum occurs in the context of Augustan settlement of 27 BC, when it was assigned as a propraetorial province to imperial control.
 
 
 </details>
@@ -4985,7 +4985,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5000,7 +5000,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Propraetor Macedoniae
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -5011,11 +5011,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Propraetor Macedoniae** — This man is the Propraetor of Macedonia, established in 146 BC after the Roman general Quintus Caecilius Metellus defeated Andriscus of Macedon, the last King of Macedon in 148 BC, and after the four client republics (‘tetrarchies’) established by Rome in the region were dissolved. During the Republican period, the province was of great military significance, as the main bulwark protecting the Aegean region from attacks from the north.
+**Propraetor Macedoniae**: This man is the Propraetor of Macedonia, established in 146 BC after the Roman general Quintus Caecilius Metellus defeated Andriscus of Macedon, the last King of Macedon in 148 BC, and after the four client republics (‘tetrarchies’) established by Rome in the region were dissolved. During the Republican period, the province was of great military significance, as the main bulwark protecting the Aegean region from attacks from the north.
 
-**Propraetor Macedoniae** — This man is the Propraetor of Macedonia, established in 146 BC after the Roman general Quintus Caecilius Metellus defeated Andriscus of Macedon, the last King of Macedon in 148 BC, and after the four client republics (‘tetrarchies’) established by Rome in the region were dissolved. During the Republican period, the province was of great military significance, as the main bulwark protecting the Aegean region from attacks from the north.
+**Propraetor Macedoniae**: This man is the Propraetor of Macedonia, established in 146 BC after the Roman general Quintus Caecilius Metellus defeated Andriscus of Macedon, the last King of Macedon in 148 BC, and after the four client republics (‘tetrarchies’) established by Rome in the region were dissolved. During the Republican period, the province was of great military significance, as the main bulwark protecting the Aegean region from attacks from the north.
 
-**Propraetor Macedoniae** — This man is the Propraetor of Macedonia, established in 146 BC after the Roman general Quintus Caecilius Metellus defeated Andriscus of Macedon, the last King of Macedon in 148 BC, and after the four client republics (‘tetrarchies’) established by Rome in the region were dissolved. During the Republican period, the province was of great military significance, as the main bulwark protecting the Aegean region from attacks from the north.
+**Propraetor Macedoniae**: This man is the Propraetor of Macedonia, established in 146 BC after the Roman general Quintus Caecilius Metellus defeated Andriscus of Macedon, the last King of Macedon in 148 BC, and after the four client republics (‘tetrarchies’) established by Rome in the region were dissolved. During the Republican period, the province was of great military significance, as the main bulwark protecting the Aegean region from attacks from the north.
 
 
 </details>
@@ -5028,7 +5028,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5043,7 +5043,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Propraetor Siciliae
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -5054,11 +5054,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Propraetor Siciliae** — This man is the Propraetor of Sicily, the first province acquired by the Roman Republic, and organized in 241 BC as a propraetorial governed territory in the aftermath of the First Punic War. It includes Sicily and Malta. Regarded as a rural territory, it's extremely important for its grain fields, which are a mainstay of the food supply for the city of Rome.
+**Propraetor Siciliae**: This man is the Propraetor of Sicily, the first province acquired by the Roman Republic, and organized in 241 BC as a propraetorial governed territory in the aftermath of the First Punic War. It includes Sicily and Malta. Regarded as a rural territory, it's extremely important for its grain fields, which are a mainstay of the food supply for the city of Rome.
 
-**Propraetor Siciliae** — This man is the Propraetor of Sicily, the first province acquired by the Roman Republic, and organized in 241 BC as a propraetorial governed territory in the aftermath of the First Punic War. It includes Sicily and Malta. Regarded as a rural territory, it's extremely important for its grain fields, which are a mainstay of the food supply for the city of Rome.
+**Propraetor Siciliae**: This man is the Propraetor of Sicily, the first province acquired by the Roman Republic, and organized in 241 BC as a propraetorial governed territory in the aftermath of the First Punic War. It includes Sicily and Malta. Regarded as a rural territory, it's extremely important for its grain fields, which are a mainstay of the food supply for the city of Rome.
 
-**Propraetor Siciliae** — This man is the Propraetor of Sicily, the first province acquired by the Roman Republic, and organized in 241 BC as a propraetorial governed territory in the aftermath of the First Punic War. It includes Sicily and Malta. Regarded as a rural territory, it's extremely important for its grain fields, which are a mainstay of the food supply for the city of Rome.
+**Propraetor Siciliae**: This man is the Propraetor of Sicily, the first province acquired by the Roman Republic, and organized in 241 BC as a propraetorial governed territory in the aftermath of the First Punic War. It includes Sicily and Malta. Regarded as a rural territory, it's extremely important for its grain fields, which are a mainstay of the food supply for the city of Rome.
 
 
 </details>
@@ -5071,7 +5071,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5086,7 +5086,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Propraetor Syriae
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **1** character may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -5097,11 +5097,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Propraetor Syriae** — This man is the Propraetor of Syria, a province created by Pompey out of the remains of the once formidable Seleucid Empire, who saw the Seleucids as too troublesome to continue ruling the region, due to their constant civil wars.
+**Propraetor Syriae**: This man is the Propraetor of Syria, a province created by Pompey out of the remains of the once formidable Seleucid Empire, who saw the Seleucids as too troublesome to continue ruling the region, due to their constant civil wars.
 
-**Propraetor Syriae** — This man is the Propraetor of Syria, a province created by Pompey out of the remains of the once formidable Seleucid Empire, who saw the Seleucids as too troublesome to continue ruling the region, due to their constant civil wars.
+**Propraetor Syriae**: This man is the Propraetor of Syria, a province created by Pompey out of the remains of the once formidable Seleucid Empire, who saw the Seleucids as too troublesome to continue ruling the region, due to their constant civil wars.
 
-**Propraetor Syriae** — This man is the Propraetor of Syria, a province created by Pompey out of the remains of the once formidable Seleucid Empire, who saw the Seleucids as too troublesome to continue ruling the region, due to their constant civil wars.
+**Propraetor Syriae**: This man is the Propraetor of Syria, a province created by Pompey out of the remains of the once formidable Seleucid Empire, who saw the Seleucids as too troublesome to continue ruling the region, due to their constant civil wars.
 
 
 </details>
@@ -5114,7 +5114,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5129,14 +5129,14 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 
 ### Proscripted
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** -5 Influence, -5 Command, -5 Management
 
 > This man had been proscribed by his enemies. His name was published in public lists and not only was he stripped of citizenship, he was also marked as an outlaw, to be killed by any citizen with total legal immunity. His land, money, and houses were confiscated and sold at public auctions. His sons and grandsons shall lose citizenship rights and are banned from holding public office.
 
 <details>
-<summary>How it is gained — at the start of the character's turn</summary>
+<summary>How it is gained: at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5151,7 +5151,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Protector of Sanctuaries
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Local Popularity, +1 Influence, -10 Looting
 
@@ -5163,7 +5163,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Protector of the Frontier
 
-Appears on family members — generals, governors, leaders · pulls against [Fortune Seeker](/Tarnholm/ris-wiki/wiki/traits-f#fortune-seeker), [Frontier Dweller](/Tarnholm/ris-wiki/wiki/traits-f#frontier-dweller), [Hero of the Frontier](/Tarnholm/ris-wiki/wiki/traits-h#hero-of-the-frontier), [Feels Neglected](/Tarnholm/ris-wiki/wiki/traits-f#feels-neglected) · at most **2** characters may hold it · never on 10 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Fortune Seeker](/Tarnholm/ris-wiki/wiki/traits-f#fortune-seeker), [Frontier Dweller](/Tarnholm/ris-wiki/wiki/traits-f#frontier-dweller), [Hero of the Frontier](/Tarnholm/ris-wiki/wiki/traits-h#hero-of-the-frontier), [Feels Neglected](/Tarnholm/ris-wiki/wiki/traits-f#feels-neglected) · at most **2** characters may hold it · never on 10 of the cultures.
 
 **Effects:** +1 Personal Security, +1 Command
 
@@ -5177,7 +5177,7 @@ Appears on family members — generals, governors, leaders · pulls against [For
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5191,7 +5191,7 @@ Appears on family members — generals, governors, leaders · pulls against [For
 
 ### Proud Capuan
 
-Appears on family members — generals, governors, leaders · **2** levels.
+Appears on family members (generals, governors, leaders) · **2** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -5201,15 +5201,15 @@ Appears on family members — generals, governors, leaders · **2** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Proud Capuan** — Deeply proud of his Oscan heritage and no longer content with regional autonomy, this man actively plots to overthrow the Roman yoke. He is forming alliances among the Samnites, Lucanians, and Bruttians, using Capua’s treasury to finance anti-Roman factions. He openly claims that Capua will soon surpass Rome.
+**Proud Capuan**: Deeply proud of his Oscan heritage and no longer content with regional autonomy, this man actively plots to overthrow the Roman yoke. He is forming alliances among the Samnites, Lucanians, and Bruttians, using Capua’s treasury to finance anti-Roman factions. He openly claims that Capua will soon surpass Rome.
 
-**Hegemon of Italy** — Having broken the legions and taken control of the Senate, this man has achieved what was considered impossible and Capua is now the true centre of Mediterranean diplomacy, culture, and wealth. The Roman Senate has been reduced to a small council, while the Meddix of Capua dictates the fate of Italy!
+**Hegemon of Italy**: Having broken the legions and taken control of the Senate, this man has achieved what was considered impossible and Capua is now the true centre of Mediterranean diplomacy, culture, and wealth. The Roman Senate has been reduced to a small council, while the Meddix of Capua dictates the fate of Italy!
 
 
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained: ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5225,7 +5225,7 @@ Appears on family members — generals, governors, leaders · **2** levels.
 
 ### Proudly Scarred
 
-Appears on family members — generals, governors, leaders · **4** levels.
+Appears on family members (generals, governors, leaders) · **4** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -5237,13 +5237,13 @@ Appears on family members — generals, governors, leaders · **4** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Proudly Scarred** — This man carries the scars of his battles with pride, showing to others the risks he has taken to achieve victory.
+**Proudly Scarred**: This man carries the scars of his battles with pride, showing to others the risks he has taken to achieve victory.
 
-**Scarred** — This man carries many great scars, all honourably earned in battle.
+**Scarred**: This man carries many great scars, all honourably earned in battle.
 
-**Horribly Scarred** — This man has so many battle scars that children and pets shy away from him in horror. "Now THIS scar is from when I took an arrow to the..."
+**Horribly Scarred**: This man has so many battle scars that children and pets shy away from him in horror. "Now THIS scar is from when I took an arrow to the..."
 
-**Cruelly Scarred** — Fate, and his enemies, have dealt this man more than his fair share of cruel blows. Low blows too, but he prefers not to talk about those.
+**Cruelly Scarred**: Fate, and his enemies, have dealt this man more than his fair share of cruel blows. Low blows too, but he prefers not to talk about those.
 
 
 </details>
@@ -5251,7 +5251,7 @@ Appears on family members — generals, governors, leaders · **4** levels.
 Retinue whose arrival is tied to this trait: [Armourer](/Tarnholm/ris-wiki/wiki/ancillaries-a#armourer), [Artist](/Tarnholm/ris-wiki/wiki/ancillaries-a#artist), [Old Battle Companion](/Tarnholm/ris-wiki/wiki/ancillaries-o#old-battle-companion), [Priest of Agin](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Ares](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Hebeleysis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Maahes](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Mehr](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Mithra](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Rudianus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Runesocesius](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Sandan](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), and 3 more.
 
 <details>
-<summary>How it is gained — at the end of the character's turn, after a battle, when the general routs in battle</summary>
+<summary>How it is gained: at the end of the character's turn, after a battle, when the general routs in battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5273,7 +5273,7 @@ Retinue whose arrival is tied to this trait: [Armourer](/Tarnholm/ris-wiki/wiki/
 
 ### Prudent Commander
 
-Appears on family members — generals, governors, leaders · **5** levels · pulls against [Chancer](/Tarnholm/ris-wiki/wiki/traits-c#chancer), [Confident of Victory](/Tarnholm/ris-wiki/wiki/traits-c#confident-of-victory), [Over-Enthusiastic Charger](/Tarnholm/ris-wiki/wiki/traits-o#over-enthusiastic-charger), [Hasty Commander](/Tarnholm/ris-wiki/wiki/traits-h#hasty-commander).
+Appears on family members (generals, governors, leaders) · **5** levels · pulls against [Chancer](/Tarnholm/ris-wiki/wiki/traits-c#chancer), [Confident of Victory](/Tarnholm/ris-wiki/wiki/traits-c#confident-of-victory), [Over-Enthusiastic Charger](/Tarnholm/ris-wiki/wiki/traits-o#over-enthusiastic-charger), [Hasty Commander](/Tarnholm/ris-wiki/wiki/traits-h#hasty-commander).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -5286,21 +5286,21 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Prudent Commander** — Known for his cautiousness and slow marches while in campaign, this man prefers a war of maneuver and attrition against his enemies, rather than risky pitched battles.
+**Prudent Commander**: Known for his cautiousness and slow marches while in campaign, this man prefers a war of maneuver and attrition against his enemies, rather than risky pitched battles.
 
-**Cautious Commander** — This man has learned that the best battles are the ones won before they even begin. He prefers to scout, plan, and wait until the perfect opportunity arises.
+**Cautious Commander**: This man has learned that the best battles are the ones won before they even begin. He prefers to scout, plan, and wait until the perfect opportunity arises.
 
-**Very Cautious Commander** — This general knows that patience is the greatest virtue in battle, and that rushing in only benefits the enemy, so he’d rather scout, plan and wait until they make the first mistake.
+**Very Cautious Commander**: This general knows that patience is the greatest virtue in battle, and that rushing in only benefits the enemy, so he’d rather scout, plan and wait until they make the first mistake.
 
-**Extremely Cautious Commander** — This general avoids unnecessary engagements, planning every move to the last detail. Why fight a battle when you can simply wait out the enemy’s supplies?
+**Extremely Cautious Commander**: This general avoids unnecessary engagements, planning every move to the last detail. Why fight a battle when you can simply wait out the enemy’s supplies?
 
-**Overly Cautious Commander** — This general has gained a reputation for almost never making a move unless victory is absolutely certain, which tends to work but frustrates many who prefer to bring the war to the enemy.
+**Overly Cautious Commander**: This general has gained a reputation for almost never making a move unless victory is absolutely certain, which tends to work but frustrates many who prefer to bring the war to the enemy.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on withdrawing before battle, after a battle, at the end of the character's turn, on coming of age</summary>
+<summary>How it is gained: on withdrawing before battle, after a battle, at the end of the character's turn, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5337,14 +5337,14 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 
 ### Prudent Despoiler
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Management, +10 Looting
 
 > Although he took the biggest share of the spoils of war for himself, his soldiers saw it as a just reward for his conduct of the military campaign. For the sake of public good, the spoils taken after battle were discreetly taken away and sold, enriching both his personal estate and the state's coffers.
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn, after a battle</summary>
+<summary>How it is gained and lost: at the end of the character's turn, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5357,7 +5357,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Ptolemaic
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 9 of the cultures. Once it reaches **Ptolemaic** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 9 of the cultures. Once it reaches **Ptolemaic** it cannot drop back.
 
 **Effects:** +1 Influence, +1 Fertility
 
@@ -5371,7 +5371,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 </details>
 
 <details>
-<summary>How it is gained — on coming of age</summary>
+<summary>How it is gained: on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5383,7 +5383,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 ### Ptolemy of the Lysimachid Dynasty
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence · grants the epithet _the Son_
 
@@ -5395,14 +5395,14 @@ _Granted by events, at birth or by inheritance._
 
 ### Public Mourning in Carthage
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** -1 Troop Morale
 
 > Following the recent loss of a great number of Carthaginian citizens in battle, the city of Carthage has declared a period of public mourning to honour their memory. Now, the city walls are draped with black fabrics, a reminder of the lives lost. Citizens walk around in silence, and the marketplace feels quieter than ever. Those brave enough to laugh in public find themselves silenced by the stares of fellow citizens paying their respects.
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn, after a battle</summary>
+<summary>How it is gained and lost: at the end of the character's turn, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5415,14 +5415,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Public Romantic Life
 
-Appears on family members — generals, governors, leaders · pulls against [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy), [Scandalous Romantic](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-romantic) · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy), [Scandalous Romantic](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-romantic) · at most **1** character may hold it.
 
 **Effects:** -1 Influence, -1 Unrest
 
 > Whether it's passionate verses to foreign queens or intimate messages to senators' wives, this man's romantic life has become the talk of the city.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5434,7 +5434,7 @@ Appears on family members — generals, governors, leaders · pulls against [Fir
 
 ### Publicani - Minority Share Tax Farmer
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Lawyer](/Tarnholm/ris-wiki/wiki/traits-l#lawyer) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Lawyer](/Tarnholm/ris-wiki/wiki/traits-l#lawyer) · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -5445,11 +5445,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Publicani - Minority Share Tax Farmer** — Being a member of the Equestrian Order gives this man the right to collect taxes for the Roman state. The expense of buying a license for this has driven him to buy a minority stake in a societas (company). Although small, it will no doubt be very lucrative. Perhaps too soon for magisterial ambitions. Publicani are known primarily for their role as state contracted tax collectors. However, although this ended up being their primary function they often supply the army and supervise public building projects.
+**Publicani - Minority Share Tax Farmer**: Being a member of the Equestrian Order gives this man the right to collect taxes for the Roman state. The expense of buying a license for this has driven him to buy a minority stake in a societas (company). Although small, it will no doubt be very lucrative. Perhaps too soon for magisterial ambitions. Publicani are known primarily for their role as state contracted tax collectors. However, although this ended up being their primary function they often supply the army and supervise public building projects.
 
-**Publicani - Medium Share Tax Farmer** — This man has been able to acquire a larger share of the societas, meaning more revenue. With the increased wealth he may be able to run for a magisterial office.
+**Publicani - Medium Share Tax Farmer**: This man has been able to acquire a larger share of the societas, meaning more revenue. With the increased wealth he may be able to run for a magisterial office.
 
-**Publicani - Majority Share Tax Farmer** — Owning a very large share of the societas he is involved in, has amassed great wealth for this man. Although generally reviled by the majority of the population, he can easily afford to run for office and forge a path into the Senate.
+**Publicani - Majority Share Tax Farmer**: Owning a very large share of the societas he is involved in, has amassed great wealth for this man. Although generally reviled by the majority of the population, he can easily afford to run for office and forge a path into the Senate.
 
 
 </details>
@@ -5462,7 +5462,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, on coming of age, when offered for marriage, ending a turn in a settlement</summary>
+<summary>How it is gained: at the end of the character's turn, on coming of age, when offered for marriage, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5484,7 +5484,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Publicly Loyal
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Apparently Loyal](/Tarnholm/ris-wiki/wiki/traits-a#apparently-loyal). Once it reaches **Fanatically Loyal** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Apparently Loyal](/Tarnholm/ris-wiki/wiki/traits-a#apparently-loyal). Once it reaches **Fanatically Loyal** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -5496,13 +5496,13 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Publicly Loyal** — This man's loyalty is quietly admired, mostly by others.
+**Publicly Loyal**: This man's loyalty is quietly admired, mostly by others.
 
-**Proven Loyalties** — There are no real doubts as to this man's loyalties.
+**Proven Loyalties**: There are no real doubts as to this man's loyalties.
 
-**Loyal** — This man instinctively understands the concept of loyalty.
+**Loyal**: This man instinctively understands the concept of loyalty.
 
-**Fanatically Loyal** — This man's watchword is loyalty.
+**Fanatically Loyal**: This man's watchword is loyalty.
 
 
 </details>
@@ -5513,7 +5513,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Punisher Judge
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Lenient Judge](/Tarnholm/ris-wiki/wiki/traits-l#lenient-judge), [Impartial Judge](/Tarnholm/ris-wiki/wiki/traits-i#impartial-judge). Once it reaches **Punisher Judge** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Lenient Judge](/Tarnholm/ris-wiki/wiki/traits-l#lenient-judge), [Impartial Judge](/Tarnholm/ris-wiki/wiki/traits-i#impartial-judge). Once it reaches **Punisher Judge** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -5524,11 +5524,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Punisher Judge** — In this man's opinion true justice is about proper punishment of all the guilty.
+**Punisher Judge**: In this man's opinion true justice is about proper punishment of all the guilty.
 
-**Severe** — Justice and mercy are mutually exclusive in this man's eyes, regardless of the facts. Before stepping into his court, people have started making sacrifices in the temples not to appease the gods, but so that the gods may appease this man.
+**Severe**: Justice and mercy are mutually exclusive in this man's eyes, regardless of the facts. Before stepping into his court, people have started making sacrifices in the temples not to appease the gods, but so that the gods may appease this man.
 
-**Merciless Judge** — Anyone hoping for leniency from this man would have better luck pleading their case to a rock. In fact, the only people happy to see him are the executioners, who he keeps in regular work.
+**Merciless Judge**: Anyone hoping for leniency from this man would have better luck pleading their case to a rock. In fact, the only people happy to see him are the executioners, who he keeps in regular work.
 
 
 </details>
@@ -5536,7 +5536,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Erasistratus](/Tarnholm/ris-wiki/wiki/ancillaries-e#erasistratus), [Pet Lion](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-lion), [Zurvanist Priest](/Tarnholm/ris-wiki/wiki/ancillaries-z#zurvanist-priest).
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, on coming of age, when the governed city riots, when the governed city rebels</summary>
+<summary>How it is gained: ending a turn in a settlement, on coming of age, when the governed city riots, when the governed city rebels</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5563,14 +5563,14 @@ Retinue whose arrival is tied to this trait: [Erasistratus](/Tarnholm/ris-wiki/w
 
 ### Punisher of Capua
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence, +10 Looting
 
 > Capua made its choice when it opened its gates to our enemies, and now it paid the price. Its ruling class has been executed, its citizens enslaved, its land stripped and handed to Roman colonists. Rome does not forget betrayal, and it does not forgive it. Let every allied city remember what happened here.
 
 <details>
-<summary>How it is gained — on exterminating a captured city, on enslaving a captured city</summary>
+<summary>How it is gained: on exterminating a captured city, on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5590,7 +5590,7 @@ Appears on every character, agents included · pulls against [Carthaginian Arist
 > This man is the rare child of a Carthaginian citizen and one of the wealthy or reputable families of Bruttians under their command, brought into the Carthaginian side. Carthaginian culture is an important component of its ruling society and aristocracy, though such is not the case in some of their conquered territories.
 
 <details>
-<summary>How it is gained — when the agent is trained</summary>
+<summary>How it is gained: when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5610,7 +5610,7 @@ Appears on every character, agents included · pulls against [Carthaginian Arist
 > This man is the rare child of a Carthaginian citizen and one of the wealthy or reputable families of Campanian equestrians under their command, brought into the Carthaginian side. Carthaginian culture is an important component of its ruling society and aristocracy, though such is not the case in some of their conquered territories.
 
 <details>
-<summary>How it is gained — when the agent is trained</summary>
+<summary>How it is gained: when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5637,7 +5637,7 @@ Appears on every character, agents included · pulls against [Carthaginian Arist
 </details>
 
 <details>
-<summary>How it is gained — when the agent is trained</summary>
+<summary>How it is gained: when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5660,7 +5660,7 @@ Appears on every character, agents included · pulls against [Carthaginian Arist
 > Among the earliest trade partners of Carthage, the Iberians helped lay the foundation for Carthage’s profitable western routes. This man is descended from Iberian traders and warriors who maintained strong ties with Carthage, securing an honoured place within the Carthaginian world.
 
 <details>
-<summary>How it is gained — when the agent is trained</summary>
+<summary>How it is gained: when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5684,7 +5684,7 @@ Appears on every character, agents included · pulls against [Carthaginian Arist
 > The child of a Carthaginian citizen and a Libyan noblewoman, this man is familiar with both the formalities of Carthaginian politics and the subtleties of the Libyan tribes. Though he may look at home in silk robes, he’s got the skills of his Libyan kin, a trait that often takes his more urbane Punic peers by surprise.
 
 <details>
-<summary>How it is gained — when the agent is trained</summary>
+<summary>How it is gained: when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5722,7 +5722,7 @@ Appears on every character, agents included · pulls against [Carthaginian Arist
 > Though the chiefs of the Nuraghic towns and cities are not elevated to high positions in the Carthaginian administration, this man is the child of a rare union between Nuraghic chiefs and Carthaginian citizens. Raised, at least for a time, among the vast forests and hills of Sardinia, he is at home in rugged landscapes, and all too familiar with the methods of warfare. Although he holds Carthaginian beliefs, his roots make him more comfortable in the company of soldiers and scouts than among senators.
 
 <details>
-<summary>How it is gained — when the agent is trained</summary>
+<summary>How it is gained: when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5741,7 +5741,7 @@ Appears on every character, agents included · pulls against [Carthaginian Arist
 > In the ancient days of Carthaginian ascendancy, one of their closest allies and trading partners was the Italian Kingdom of Etruria, settled just North of their off and on Roman rivals. While the days of their kingdom are far in the past, a cultural memory of the relationship does exist, and wealthy members of Etrurian society are acceptable spouses for members of the new Carthaginian aristocracy arising on the peninsula.
 
 <details>
-<summary>How it is gained — when the agent is trained</summary>
+<summary>How it is gained: when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5761,7 +5761,7 @@ Appears on every character, agents included · pulls against [Carthaginian Arist
 > For hundreds of years, the Carthaginian people, merchants, senate, and armies have invested their energy and money in the great Sicilian Island, making its Western half, if nothing else, a stronghold of the Carthaginian cause. Despite a general atmosphere of tension and hostility with the Sicilian-Hellenes, many prominent Carthaginian citizens there occasionally might take a Sicilian-Greek for his wife.
 
 <details>
-<summary>How it is gained — when the agent is trained</summary>
+<summary>How it is gained: when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5773,7 +5773,7 @@ Appears on every character, agents included · pulls against [Carthaginian Arist
 
 ### Pylaimenian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 9 of the cultures. Once it reaches **Pylaimenian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 9 of the cultures. Once it reaches **Pylaimenian** it cannot drop back.
 
 **Effects:** +1 Influence, +1 Fertility
 
@@ -5792,7 +5792,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Pythionikes
 
-Appears on family members — generals, governors, leaders · pulls against [Winter](/Tarnholm/ris-wiki/wiki/traits-w#winter) · at most **5** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Winter](/Tarnholm/ris-wiki/wiki/traits-w#winter) · at most **5** characters may hold it · never on 17 of the cultures.
 
 **Effects:** -1 Unrest, +1 Influence
 
@@ -5806,7 +5806,7 @@ Appears on family members — generals, governors, leaders · pulls against [Win
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -5818,7 +5818,7 @@ Appears on family members — generals, governors, leaders · pulls against [Win
 
 ### Pythionikes Statue
 
-Appears on family members — generals, governors, leaders · at most **15** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **15** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -5832,7 +5832,7 @@ Appears on family members — generals, governors, leaders · at most **15** cha
 </details>
 
 <details>
-<summary>How it is gained — at the start of the character's turn</summary>
+<summary>How it is gained: at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|

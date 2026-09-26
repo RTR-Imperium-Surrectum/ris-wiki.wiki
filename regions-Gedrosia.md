@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Poura](/Tarnholm/ris-wiki/wiki/settlements-Poura)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Poura](/Tarnholm/ris-wiki/wiki/settlements-Poura)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 90%, [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) 5%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 5% · **Trade goods:** Copper ×2, Fish ×2, Incense ×2, Dates, Silk

@@ -47,7 +47,7 @@ The settlement of the region of **[Arik](/Tarnholm/ris-wiki/wiki/regions-Arik)**
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sicel_peltophoroi.png" alt="" width="41" height="56"> | [**Sicel Peltophoroi**](/Tarnholm/ris-wiki/wiki/units-sicel_peltophoroi) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 937 | 343 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sicel_thureophoroi.png" alt="" width="41" height="56"> | [**Sicel Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-sicel_thureophoroi) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,635 | 598 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

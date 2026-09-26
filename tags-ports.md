@@ -21,7 +21,7 @@ cannot take one, as they are already at the top.
 
 On **43** regions.
 
-- **Lets you build** — 1 building level: [Harbour Improvement](/Tarnholm/ris-wiki/wiki/buildings-harbour)
+- **Lets you build:** 1 building level: [Harbour Improvement](/Tarnholm/ris-wiki/wiki/buildings-harbour)
 
 <details>
 <summary>Regions with this harbour (43)</summary>
@@ -36,7 +36,7 @@ On **43** regions.
 
 On **173** regions.
 
-- **Lets you build** — 3 building levels: [Harbour Improvement](/Tarnholm/ris-wiki/wiki/buildings-harbour), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+- **Lets you build:** 3 building levels: [Harbour Improvement](/Tarnholm/ris-wiki/wiki/buildings-harbour), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 <details>
 <summary>Regions with this harbour (173)</summary>
@@ -51,7 +51,7 @@ On **173** regions.
 
 On **229** regions.
 
-- **Lets you build** — 5 building levels: [Harbour Improvement](/Tarnholm/ris-wiki/wiki/buildings-harbour), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Dockyard](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [The Cothon of Carthage](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+- **Lets you build:** 5 building levels: [Harbour Improvement](/Tarnholm/ris-wiki/wiki/buildings-harbour), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Dockyard](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [The Cothon of Carthage](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 <details>
 <summary>Regions with this harbour (229)</summary>
@@ -66,7 +66,7 @@ On **229** regions.
 
 On **88** regions.
 
-- **Lets you build** — 4 building levels: [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Dockyard](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [The Cothon of Carthage](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
+- **Lets you build:** 4 building levels: [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Dockyard](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [The Cothon of Carthage](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
 
 <details>
 <summary>Regions with this harbour (88)</summary>

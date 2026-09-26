@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Tsats](/Tarnholm/ris-wiki/wiki/settlements-Tsats)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
+**Its settlement is [Tsats](/Tarnholm/ris-wiki/wiki/settlements-Tsats)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 80%, [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 20% · **Trade goods:** Copper ×2, Horses ×2, Slave Trade

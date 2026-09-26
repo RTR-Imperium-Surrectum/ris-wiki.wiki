@@ -1,4 +1,4 @@
-# Traits — S
+# Traits: S
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
@@ -7,7 +7,7 @@
 
 ### Sacker of Cirta
 
-Appears on family members — generals, governors, leaders · never on 18 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 18 of the cultures.
 
 **Effects:** -1 Influence
 
@@ -21,7 +21,7 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 </details>
 
 <details>
-<summary>How it is gained — on enslaving a captured city</summary>
+<summary>How it is gained: on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -33,14 +33,14 @@ Appears on family members — generals, governors, leaders · never on 18 of the
 
 ### Sacrilege at Delphoi
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** -2 Influence
 
 > The gods do not forget, and neither do men. His total desecration of Delphoi has drawn the wrath of Apollo upon him, and those around him comment that his victories are empty and his glory tarnished. His own friends avoid looking at him, and his allies grow distant, fearing to share in the divine punishment that is to come.
 
 <details>
-<summary>How it is gained — on enslaving a captured city</summary>
+<summary>How it is gained: on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -52,7 +52,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Salinator
 
-Appears on family members — generals, governors, leaders · at most **1** character may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **1** character may hold it · never on 21 of the cultures.
 
 **Effects:** +2 Tax Collection · grants the epithet _Salinator_
 
@@ -66,7 +66,7 @@ Appears on family members — generals, governors, leaders · at most **1** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -78,7 +78,7 @@ Appears on family members — generals, governors, leaders · at most **1** char
 
 ### Salinator (Salinator Dynasty)
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 21 of the cultures.
 
 **Effects:** no stat effects · grants the epithet _Salinator_
 
@@ -92,7 +92,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 </details>
 
 <details>
-<summary>How it is gained — on coming of age</summary>
+<summary>How it is gained: on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -119,7 +119,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for adoption as a man of the hour, when offered for marriage, when offered for adoption</summary>
+<summary>How it is gained: when offered for adoption as a man of the hour, when offered for marriage, when offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -164,7 +164,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -204,7 +204,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -243,7 +243,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Sardisian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Sardisian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Sardisian** it cannot drop back.
 
 **Effects:** +2 Tax Collection · grants the epithet _of Sardis_
 
@@ -262,7 +262,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Sarissa Sitter
 
-Appears on family members — generals, governors, leaders · **2** levels · at most **3** characters may hold it.
+Appears on family members (generals, governors, leaders) · **2** levels · at most **3** characters may hold it.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -272,15 +272,15 @@ Appears on family members — generals, governors, leaders · **2** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Sarissa Sitter** — This man discovered persoanlly that standing too close to a Makedonian phalanx is a quick way to meet the gods, or at least brush shoulders with them. The sarissa, the famed long spear of the phalanx, left its mark on him, literally. While his comrades fought on, he found himself involuntarily wounded and reflecting on the poor life choices that led him to face a wall of spears. Now, he has a permanent limp and a new appreciation for long-range combat.
+**Sarissa Sitter**: This man discovered persoanlly that standing too close to a Makedonian phalanx is a quick way to meet the gods, or at least brush shoulders with them. The sarissa, the famed long spear of the phalanx, left its mark on him, literally. While his comrades fought on, he found himself involuntarily wounded and reflecting on the poor life choices that led him to face a wall of spears. Now, he has a permanent limp and a new appreciation for long-range combat.
 
-**Sarissa Enjoyer** — Poke me once, shame on you, poke me twice, shame on me! - This man has evaded death in front of a phalanx a second time. He now holds a peculiar place in history: a man so unlucky he keeps getting into these situations, yet so lucky he survived every time.
+**Sarissa Enjoyer**: Poke me once, shame on you, poke me twice, shame on me! - This man has evaded death in front of a phalanx a second time. He now holds a peculiar place in history: a man so unlucky he keeps getting into these situations, yet so lucky he survived every time.
 
 
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -295,7 +295,7 @@ Appears on family members — generals, governors, leaders · **2** levels · at
 
 ### Saved by Allies
 
-Appears on family members — generals, governors, leaders · pulls against [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced), [Saved by Allies](/Tarnholm/ris-wiki/wiki/traits-s#saved-by-allies), [Cleared by the Council](/Tarnholm/ris-wiki/wiki/traits-c#cleared-by-the-council), [Heavily Fined](/Tarnholm/ris-wiki/wiki/traits-h#heavily-fined), [Summoned to Carthage](/Tarnholm/ris-wiki/wiki/traits-s#summoned-to-carthage) · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced), [Saved by Allies](/Tarnholm/ris-wiki/wiki/traits-s#saved-by-allies), [Cleared by the Council](/Tarnholm/ris-wiki/wiki/traits-c#cleared-by-the-council), [Heavily Fined](/Tarnholm/ris-wiki/wiki/traits-h#heavily-fined), [Summoned to Carthage](/Tarnholm/ris-wiki/wiki/traits-s#summoned-to-carthage) · never on 17 of the cultures.
 
 **Effects:** -1 Influence
 
@@ -309,7 +309,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dis
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -325,7 +325,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dis
 
 ### Scandalous Favoritism
 
-Appears on family members — generals, governors, leaders · pulls against [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy), [Measures by Merit](/Tarnholm/ris-wiki/wiki/traits-m#measures-by-merit).
+Appears on family members (generals, governors, leaders) · pulls against [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy), [Measures by Merit](/Tarnholm/ris-wiki/wiki/traits-m#measures-by-merit).
 
 **Effects:** -1 Command, -1 Troop Morale
 
@@ -334,7 +334,7 @@ Appears on family members — generals, governors, leaders · pulls against [Fir
 Retinue whose arrival is tied to this trait: [Decorated Hero](/Tarnholm/ris-wiki/wiki/ancillaries-d#decorated-hero).
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -350,14 +350,14 @@ Retinue whose arrival is tied to this trait: [Decorated Hero](/Tarnholm/ris-wiki
 
 ### Scandalous Romantic
 
-Appears on family members — generals, governors, leaders · pulls against [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy), [Public Romantic Life](/Tarnholm/ris-wiki/wiki/traits-p#public-romantic-life) · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy), [Public Romantic Life](/Tarnholm/ris-wiki/wiki/traits-p#public-romantic-life) · at most **1** character may hold it.
 
 **Effects:** -1 Influence, -1 Unrest
 
 > This man has a appetite for romantic escapades that often put him in trouble. His love affairs are the talk of the town, and while his passion is undeniable, it’s also distracting, especially when the love letters pile up during a campaign. Let's just hope his enemies don't read them out loud during an Assembly.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -372,14 +372,14 @@ Appears on family members — generals, governors, leaders · pulls against [Fir
 
 ### Scandalous Supervisor
 
-Appears on family members — generals, governors, leaders · pulls against [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) · at most **2** characters may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) · at most **2** characters may hold it.
 
 **Effects:** -2 Influence, -10 Bribe Resistance, -20 Tax Collection, -2 Law
 
 > This man has been acused of allowing and encouraging the most appalling social injustices, cruelties, inequalities and corruption to happen in the city under his supervision! Now, is reputation is in tatters.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -394,7 +394,7 @@ Appears on family members — generals, governors, leaders · pulls against [Fir
 
 ### Scant Trust
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [No Enemies](/Tarnholm/ris-wiki/wiki/traits-n#no-enemies), [Careless](/Tarnholm/ris-wiki/wiki/traits-c#careless).
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [No Enemies](/Tarnholm/ris-wiki/wiki/traits-n#no-enemies), [Careless](/Tarnholm/ris-wiki/wiki/traits-c#careless).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -406,13 +406,13 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Scant Trust** — Trust is a rare coin in this man’s world, and he’s not in the business of spending it freely, not even on his own family.
+**Scant Trust**: Trust is a rare coin in this man’s world, and he’s not in the business of spending it freely, not even on his own family.
 
-**Suspicious** — He constantly suspects dark plots against him, and honestly, he might be right. The only thing worse than being paranoid is finding out you're not
+**Suspicious**: He constantly suspects dark plots against him, and honestly, he might be right. The only thing worse than being paranoid is finding out you're not
 
-**A Bit Paranoid** — This man trusts no one and nothing, except maybe his fruit baskets. He’s pretty sure they’re not part of the grand conspiracy, yet
+**A Bit Paranoid**: This man trusts no one and nothing, except maybe his fruit baskets. He’s pretty sure they’re not part of the grand conspiracy, yet
 
-**Paranoid** — This man has no doubts that "they" are out to get him, and that most of "us" aren't his friends either. He's convinced the world is plotting his downfall, and if he sees you looking at him, he’s already decided you're part of 'the plan'
+**Paranoid**: This man has no doubts that "they" are out to get him, and that most of "us" aren't his friends either. He's convinced the world is plotting his downfall, and if he sees you looking at him, he’s already decided you're part of 'the plan'
 
 
 </details>
@@ -420,7 +420,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 Retinue whose arrival is tied to this trait: [Foodtaster](/Tarnholm/ris-wiki/wiki/ancillaries-f#foodtaster), [Over-Protective Nanny](/Tarnholm/ris-wiki/wiki/ancillaries-o#over-protective-nanny), [Poisoner](/Tarnholm/ris-wiki/wiki/ancillaries-p#poisoner), [Scout](/Tarnholm/ris-wiki/wiki/ancillaries-s#scout).
 
 <details>
-<summary>How it is gained — on coming of age, when a brother is adopted, on surviving an assassination attempt, at the end of the character's turn</summary>
+<summary>How it is gained: on coming of age, when a brother is adopted, on surviving an assassination attempt, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -441,7 +441,7 @@ Retinue whose arrival is tied to this trait: [Foodtaster](/Tarnholm/ris-wiki/wik
 
 ### Scheming Negotiator
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) · never on 1 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) · never on 1 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -452,11 +452,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Scheming Negotiator** — A true master of manipulation, this man's employs cunning and deceit to outmaneuver adversaries, albeit not always successfully.
+**Scheming Negotiator**: A true master of manipulation, this man's employs cunning and deceit to outmaneuver adversaries, albeit not always successfully.
 
-**Deceiver** — Crafting intricate webs of deception, this man's expertly entangles foes in layers of deceit, often emerging victorious in negotiations.
+**Deceiver**: Crafting intricate webs of deception, this man's expertly entangles foes in layers of deceit, often emerging victorious in negotiations.
 
-**Great Manipulator** — Falsehood is a weapon in this man's armoury, one that he deploys with consummate skill to reshape reality with his lies in order to baffle enemies and rivals alike.
+**Great Manipulator**: Falsehood is a weapon in this man's armoury, one that he deploys with consummate skill to reshape reality with his lies in order to baffle enemies and rivals alike.
 
 
 </details>
@@ -469,7 +469,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, on coming of age, when ordered on a spying mission, when ordered to assassinate</summary>
+<summary>How it is gained: ending a turn in a settlement, on coming of age, when ordered on a spying mission, when ordered to assassinate</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -489,14 +489,14 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Scholarly Upbringing
 
-Appears on family members — generals, governors, leaders · pulls against [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn), [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · at most **15** characters may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn), [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · at most **15** characters may hold it.
 
 **Effects:** +1 Management, -1 Command
 
 > Since he could speak, this man has been raised surrounded by books, scrolls, and strict tutors who insisted in speaking only in Greek. While he didn’t enjoy much time outdoors, his sharp mind clearly makes up for this.
 
 <details>
-<summary>How it is gained — on coming of age</summary>
+<summary>How it is gained: on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -508,14 +508,14 @@ Appears on family members — generals, governors, leaders · pulls against [Unw
 
 ### Scourge of Athens
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** -1 Influence, +10 Looting
 
 > It takes a certain kind of man to look upon one of the greatest cities the world has ever known and destroy it. Athens, the undisputed centre of philosophy, democracy and culture of the Greek world now lies in ruins. This act of infamy has stained this man reputation and marked him as a villain among those who value civilisation.
 
 <details>
-<summary>How it is gained — on exterminating a captured city</summary>
+<summary>How it is gained: on exterminating a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -527,14 +527,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Scourge of Carthage
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence, +10 Looting
 
 > Carthago delenda est, Carthage must be destroyed. The Senate spoke those words for decades, and this man made them reality by reducing the city to ashes. He is now a hero of the Republic whose name will be celebrated for generations.
 
 <details>
-<summary>How it is gained — on exterminating a captured city</summary>
+<summary>How it is gained: on exterminating a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -546,14 +546,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Scourge of Corinth
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** -1 Influence, +10 Looting
 
 > Corinth, one of the wealthiest cities in the Greek world, has been erased from the earth. Its men put to the sword, its women and children sold into slavery, its treasures carried off to our capital. Others shall look at what happened to Corinth and think twice before they defy us!
 
 <details>
-<summary>How it is gained — on exterminating a captured city</summary>
+<summary>How it is gained: on exterminating a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -565,14 +565,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Scourge of Rome
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence, +10 Looting
 
 > Rome, the eternal city, has been put to the sword. Its temples burn, its remaining citizens enslaved, and its armies lie broken in the fields. Your name shall be celebrated for generations to come!
 
 <details>
-<summary>How it is gained — on exterminating a captured city, on enslaving a captured city</summary>
+<summary>How it is gained: on exterminating a captured city, on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -585,14 +585,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Scourge of Sparta
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** -1 Influence, +10 Looting
 
 > Sparta, the city that needed no walls because its sons were its walls, lies in ruins. No enemy had ever taken it. Until now. The news about Sparta destruction have left the Greek world horrified.
 
 <details>
-<summary>How it is gained — on exterminating a captured city, on enslaving a captured city</summary>
+<summary>How it is gained: on exterminating a captured city, on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -605,14 +605,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Scourge of Syracuse
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** -1 Influence, +10 Looting
 
 > It takes a certain kind of man to see such a magnificent city and destroy it completely. Syracuse, a city of engineers, thinkers, and warriors now reduced to ruins by this man's orders, its fall is mourned across the entire Greek world, bounding this man's name to an act of destruction that even his own people struggle to justify.
 
 <details>
-<summary>How it is gained — on exterminating a captured city</summary>
+<summary>How it is gained: on exterminating a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -635,17 +635,17 @@ Appears on every character, agents included · **3** levels · pulls against [It
 <details>
 <summary>What the game says at each level</summary>
 
-**Scythian Culture** — This man is Scythian. He looks at horses the way others look at treasure.
+**Scythian Culture**: This man is Scythian. He looks at horses the way others look at treasure.
 
-**True Scythian** — This man is Scythian. A true Scythian knows the ground is for enemies, not feet.
+**True Scythian**: This man is Scythian. A true Scythian knows the ground is for enemies, not feet.
 
-**Respected Scythian** — This man is Scythian, and even the horses respect him. That’s impressive.
+**Respected Scythian**: This man is Scythian, and even the horses respect him. That’s impressive.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on coming of age, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
+<summary>How it is gained: on coming of age, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -717,14 +717,14 @@ Appears on every character, agents included · **3** levels · pulls against [It
 
 ### Seasick
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** -1 Command, -1 Troop Morale
 
 > This man would rather fight in solid ground than spend another minute in this ship. He has grown tired of salted fish, vomiting oarsmen, and a captain who insists that the storm ahead is “just a breeze.”
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn</summary>
+<summary>How it is gained and lost: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -737,7 +737,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Second General of the Army
 
-Appears on family members — generals, governors, leaders · pulls against [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced), [General of the Army](/Tarnholm/ris-wiki/wiki/traits-g#general-of-the-army) · at most **4** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced), [General of the Army](/Tarnholm/ris-wiki/wiki/traits-g#general-of-the-army) · at most **4** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Command, +1 Influence, +10 Bribe Resistance, +2 Personal Security, +2 Training Units
 
@@ -751,7 +751,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dis
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -763,7 +763,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dis
 
 ### Second in Rome
 
-Appears on family members — generals, governors, leaders · never on 14 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 14 of the cultures.
 
 **Effects:** +1 Command, +2 Personal Security, +1 Influence, +1 Law, +1 Hit Points, +9 Electability
 
@@ -777,7 +777,7 @@ Appears on family members — generals, governors, leaders · never on 14 of the
 </details>
 
 <details>
-<summary>How it is gained — on becoming faction heir</summary>
+<summary>How it is gained: on becoming faction heir</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -791,7 +791,7 @@ Appears on family members — generals, governors, leaders · never on 14 of the
 
 ### Seduced by Campanian Luxuries
 
-Appears on family members — generals, governors, leaders · **2** levels · at most **3** characters may hold it.
+Appears on family members (generals, governors, leaders) · **2** levels · at most **3** characters may hold it.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -801,15 +801,15 @@ Appears on family members — generals, governors, leaders · **2** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Seduced by Campanian Luxuries** — This man has spent too much time enjoying the sweet life of Campania. The exceptionally sweet Falernian wines and the abundant, exquisite fruits have softened his resolve. He spends more time debating philosophy with local Greek tutors or relaxing in Oscan baths than inspecting his own army.
+**Seduced by Campanian Luxuries**: This man has spent too much time enjoying the sweet life of Campania. The exceptionally sweet Falernian wines and the abundant, exquisite fruits have softened his resolve. He spends more time debating philosophy with local Greek tutors or relaxing in Oscan baths than inspecting his own army.
 
-**Fully Oscanized** — This man has entirely adopted the ultra-luxurious, epicurean lifestyle of the high-born Campanian aristocracy. He refuses to sleep in a tent, wears foreign silk, and spends state funds on lavish tomb paintings dedicated to himself.
+**Fully Oscanized**: This man has entirely adopted the ultra-luxurious, epicurean lifestyle of the high-born Campanian aristocracy. He refuses to sleep in a tent, wears foreign silk, and spends state funds on lavish tomb paintings dedicated to himself.
 
 
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained: ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -823,7 +823,7 @@ Appears on family members — generals, governors, leaders · **2** levels · at
 
 ### Seeks to restore his honour
 
-Appears on family members — generals, governors, leaders · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 17 of the cultures.
 
 **Effects:** +1 Command
 
@@ -837,7 +837,7 @@ Appears on family members — generals, governors, leaders · never on 17 of the
 </details>
 
 <details>
-<summary>How it is gained — on coming of age</summary>
+<summary>How it is gained: on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -868,7 +868,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Seleucid
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 9 of the cultures. Once it reaches **Seleucid** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 9 of the cultures. Once it reaches **Seleucid** it cannot drop back.
 
 **Effects:** +1 Influence, +1 Fertility
 
@@ -884,7 +884,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 Retinue whose arrival is tied to this trait: [Epi ton epekeina tou Taurou pragmaton](/Tarnholm/ris-wiki/wiki/ancillaries-e#epi-ton-epekeina-tou-taurou-pragmaton).
 
 <details>
-<summary>How it is gained — on coming of age</summary>
+<summary>How it is gained: on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -896,7 +896,7 @@ Retinue whose arrival is tied to this trait: [Epi ton epekeina tou Taurou pragma
 
 ### Self Publicist
 
-Appears on family members — generals, governors, leaders · **3** levels · never on 3 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · never on 3 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -907,11 +907,11 @@ Appears on family members — generals, governors, leaders · **3** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Self Publicist** — This man has proven willing to tart himself about in return for modest financial reward.
+**Self Publicist**: This man has proven willing to tart himself about in return for modest financial reward.
 
-**Spin Doctor** — There are no shallows to which this man will not sink in his attempts at attracting the public's attention.
+**Spin Doctor**: There are no shallows to which this man will not sink in his attempts at attracting the public's attention.
 
-**Narcissist** — Always ready for some column inches, there is nothing that this man will not take on for cheap publicity.
+**Narcissist**: Always ready for some column inches, there is nothing that this man will not take on for cheap publicity.
 
 
 </details>
@@ -926,7 +926,7 @@ Appears on family members — generals, governors, leaders · **3** levels · ne
 Retinue whose arrival is tied to this trait: [Epic Composer](/Tarnholm/ris-wiki/wiki/ancillaries-e#epic-composer), [Exotic Pet](/Tarnholm/ris-wiki/wiki/ancillaries-e#exotic-pet).
 
 <details>
-<summary>How it is gained — when a brother is adopted</summary>
+<summary>How it is gained: when a brother is adopted</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -938,7 +938,7 @@ Retinue whose arrival is tied to this trait: [Epic Composer](/Tarnholm/ris-wiki/
 
 ### Selfish/Pessimistic
 
-Appears on family members — generals, governors, leaders · **9** levels.
+Appears on family members (generals, governors, leaders) · **9** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -955,29 +955,29 @@ Appears on family members — generals, governors, leaders · **9** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Selfish/Pessimistic** — What can be said about a man such as this? Perhaps his ability or his indispensability outweighs these disadvantages of selfishness and pessimism. He is more likely to use others for personal gain than to offer them help, and should be carefully watched for signs of treachery or corruption. This is not a bad way to behave, in his opinion. Everyone in this world is either exploiting others or is the one being exploited, and he doesn't want to be the former. He is also not one to take setbacks or failure lightly.
+**Selfish/Pessimistic**: What can be said about a man such as this? Perhaps his ability or his indispensability outweighs these disadvantages of selfishness and pessimism. He is more likely to use others for personal gain than to offer them help, and should be carefully watched for signs of treachery or corruption. This is not a bad way to behave, in his opinion. Everyone in this world is either exploiting others or is the one being exploited, and he doesn't want to be the former. He is also not one to take setbacks or failure lightly.
 
-**Selfish/Optimistic** — This man is sure that things will turn out right, and that luck is on his side. He does what he wants, believing he is on the right side of things. He may not be actively seeking to hurt others by his actions, but his carefree nature tends to result in him disregarding the feelings of others, or his prior engagements.
+**Selfish/Optimistic**: This man is sure that things will turn out right, and that luck is on his side. He does what he wants, believing he is on the right side of things. He may not be actively seeking to hurt others by his actions, but his carefree nature tends to result in him disregarding the feelings of others, or his prior engagements.
 
-**Considerate/Pessimistic** — This man cares about others and maybe even worries about them. He knows that the world is a cruel and unforgiving place, and that the strong and powerful are obligated to protect and assist the weak. He respects those who hold to these principles.
+**Considerate/Pessimistic**: This man cares about others and maybe even worries about them. He knows that the world is a cruel and unforgiving place, and that the strong and powerful are obligated to protect and assist the weak. He respects those who hold to these principles.
 
-**Kind/Optimistic** — This man's generosity knows no bounds. He believes people are basically good. He's the type of person who believes in doing what's right, no matter what, and he has the confidence that everything will end well. Needless to say, compassion isn't good for collecting taxes or sending men to their deaths.
+**Kind/Optimistic**: This man's generosity knows no bounds. He believes people are basically good. He's the type of person who believes in doing what's right, no matter what, and he has the confidence that everything will end well. Needless to say, compassion isn't good for collecting taxes or sending men to their deaths.
 
-**Individualistic/Optimistic** — This general’s laughter is as infectious as his schemes are devious. He sees the world as one great joke, with himself as the one that makes others laugh, or, more often, the one delivering the joke. His optimistic nature shields him from the consequences of his actions, which makes him both loved and hated by those who serve under him.
+**Individualistic/Optimistic**: This general’s laughter is as infectious as his schemes are devious. He sees the world as one great joke, with himself as the one that makes others laugh, or, more often, the one delivering the joke. His optimistic nature shields him from the consequences of his actions, which makes him both loved and hated by those who serve under him.
 
-**Friendly/Grounded** — This man is the guy you want to have a drink with after a long day. He’s down-to-earth, pragmatic, and always has a kind word to say. He knows that life has its ups and downs and isn’t shy about facing them head-on. His grounded attitude makes him a solid leader, and while he’s not one to lead any major reforms, he’s the kind of leader who’ll make sure everyone’s content with the way things are.
+**Friendly/Grounded**: This man is the guy you want to have a drink with after a long day. He’s down-to-earth, pragmatic, and always has a kind word to say. He knows that life has its ups and downs and isn’t shy about facing them head-on. His grounded attitude makes him a solid leader, and while he’s not one to lead any major reforms, he’s the kind of leader who’ll make sure everyone’s content with the way things are.
 
-**Indifferent/Balanced** — This man has a good laid-back attitude, and he’s pretty sure everything will work out in the end, probably. His approach to life is all about balance, making him equally likely to shrug off a victory as he would a defeat. While his calm attitude keeps things from getting too chaotic, it also means he might not be the most reliable when it comes to making tough decisions.
+**Indifferent/Balanced**: This man has a good laid-back attitude, and he’s pretty sure everything will work out in the end, probably. His approach to life is all about balance, making him equally likely to shrug off a victory as he would a defeat. While his calm attitude keeps things from getting too chaotic, it also means he might not be the most reliable when it comes to making tough decisions.
 
-**Egotistical/Depressed** — This man’s soul is clouded in a fog of melancholy, forever expecting doom to fall upon him. Though he carries an air of superiority, his never ending pessimism repels those around him, leaving him isolated in his own misery. His dismal outlook tempts him toward immoral acts, and he often drowns his sorrows in vices, from wine to deceit.
+**Egotistical/Depressed**: This man’s soul is clouded in a fog of melancholy, forever expecting doom to fall upon him. Though he carries an air of superiority, his never ending pessimism repels those around him, leaving him isolated in his own misery. His dismal outlook tempts him toward immoral acts, and he often drowns his sorrows in vices, from wine to deceit.
 
-**Magnanimous/Boundless Optimist** — This man's heart is practically overflowing with good intentions and belief that everything will turn out fine. He’s the kind of leader who will charge into battle with a smile, convinced that a good attitude will win the day. While his optimism is contagious, it can also lead to some questionable decisions, so be ready for the occasional brilliant success or, you know, complete disaster.
+**Magnanimous/Boundless Optimist**: This man's heart is practically overflowing with good intentions and belief that everything will turn out fine. He’s the kind of leader who will charge into battle with a smile, convinced that a good attitude will win the day. While his optimism is contagious, it can also lead to some questionable decisions, so be ready for the occasional brilliant success or, you know, complete disaster.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1063,7 +1063,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1086,7 +1086,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Semi-Native Conqueror
 
-Appears on family members — generals, governors, leaders · never on 13 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 13 of the cultures.
 
 **Effects:** +1 Management, -1 Influence
 
@@ -1100,7 +1100,7 @@ Appears on family members — generals, governors, leaders · never on 13 of the
 </details>
 
 <details>
-<summary>How it is gained — on coming of age</summary>
+<summary>How it is gained: on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1114,7 +1114,7 @@ Appears on family members — generals, governors, leaders · never on 13 of the
 
 ### Senator
 
-Appears on family members — generals, governors, leaders · pulls against [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures. Once it reaches **Senator** it cannot drop back.
+Appears on family members (generals, governors, leaders) · pulls against [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · never on 21 of the cultures. Once it reaches **Senator** it cannot drop back.
 
 **Effects:** +1 Influence
 
@@ -1128,7 +1128,7 @@ Appears on family members — generals, governors, leaders · pulls against [Imp
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1155,7 +1155,7 @@ Appears on family members — generals, governors, leaders · pulls against [Imp
 
 ### Senatorial Class
 
-Appears on family members — generals, governors, leaders · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 21 of the cultures.
 
 **Effects:** no stat effects
 
@@ -1169,7 +1169,7 @@ Appears on family members — generals, governors, leaders · never on 21 of the
 </details>
 
 <details>
-<summary>How it is gained — on coming of age, at the end of the character's turn, when offered for marriage, when offered for adoption</summary>
+<summary>How it is gained: on coming of age, at the end of the character's turn, when offered for marriage, when offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1194,7 +1194,7 @@ Appears on family members — generals, governors, leaders · never on 21 of the
 
 ### Senatorial Suspicion
 
-Appears on family members — generals, governors, leaders · **3** levels · at most **3** characters may hold it · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **3** levels · at most **3** characters may hold it · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1205,11 +1205,11 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Senatorial Suspicion** — This man growing influence or corrupt behaviour has not gone unnoticed by the Senate. Warnings about dangerous ambitions and abuse of power follows his name, making it harder for him to pass laws, gain support or even be allowed to celebrate triumphs.
+**Senatorial Suspicion**: This man growing influence or corrupt behaviour has not gone unnoticed by the Senate. Warnings about dangerous ambitions and abuse of power follows his name, making it harder for him to pass laws, gain support or even be allowed to celebrate triumphs.
 
-**High Senatorial Suspicion** — This man growing influence or corrupt behaviour has not gone unnoticed by the Senate who has now began formal observations on your recent actions. This will make it much harder for him to pass laws, gain support or even be allowed to celebrate triumphs.
+**High Senatorial Suspicion**: This man growing influence or corrupt behaviour has not gone unnoticed by the Senate who has now began formal observations on your recent actions. This will make it much harder for him to pass laws, gain support or even be allowed to celebrate triumphs.
 
-**Accused of Corruption by the Senate** — The Senate has brought charges of extortion and embezzlement against this man. While perhaps unfounded, the process will be arduous and costly.
+**Accused of Corruption by the Senate**: The Senate has brought charges of extortion and embezzlement against this man. While perhaps unfounded, the process will be arduous and costly.
 
 
 </details>
@@ -1222,7 +1222,7 @@ Appears on family members — generals, governors, leaders · **3** levels · at
 </details>
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn, ending a turn in a settlement, after a battle</summary>
+<summary>How it is gained and lost: at the end of the character's turn, ending a turn in a settlement, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1313,7 +1313,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for adoption as a man of the hour, when offered for marriage, when offered for adoption</summary>
+<summary>How it is gained: when offered for adoption as a man of the hour, when offered for marriage, when offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1371,14 +1371,14 @@ _Granted by events, at birth or by inheritance._
 
 ### Setepenrameriamen
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > This ruler is the Basileus to his Greek subjects and Pharaoh to his Aigyptian, but to the powerful native double priesthood, he is recalled by his throne name Setepenrameriamen: Chosen One of Amun, Beloved of Ra, King of Upper and Lower Egypt - wielder of the Nekakha and Heqat of the Two Kingdoms, of Osiris.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1390,7 +1390,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Settled in New Land
 
-Appears on family members — generals, governors, leaders · at most **10** characters may hold it · never on 13 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **10** characters may hold it · never on 13 of the cultures.
 
 **Effects:** +1 Farming, +1 Influence
 
@@ -1404,7 +1404,7 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1430,7 +1430,7 @@ Appears on every character, agents included · at most **2** characters may hold
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1442,14 +1442,14 @@ Appears on every character, agents included · at most **2** characters may hold
 
 ### Shameless Despoiler
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** -3 Troop Morale, -2 Training Units, +15 Looting
 
 > This man’s army might win glorious victories, but he keeps claiming nearly every last bit of the spoils for himself and his loyal friends. His soldiers are reluctant to serve under someone who steals from them what should be rightfully theirs.
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn, after a battle</summary>
+<summary>How it is gained and lost: at the end of the character's turn, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1462,7 +1462,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Shophet
 
-Appears on family members — generals, governors, leaders · pulls against [The People's Assembly](/Tarnholm/ris-wiki/wiki/traits-t#the-people-s-assembly) · at most **2** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [The People's Assembly](/Tarnholm/ris-wiki/wiki/traits-t#the-people-s-assembly) · at most **2** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence, +2 Law, +2 Personal Security, -1 Command
 
@@ -1476,7 +1476,7 @@ Appears on family members — generals, governors, leaders · pulls against [The
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1504,7 +1504,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1527,7 +1527,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Sidian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Sidian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Sidian** it cannot drop back.
 
 **Effects:** +5 Trading, -1 Law · grants the epithet _of Side_
 
@@ -1546,7 +1546,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Sikeliote
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Sikeliote** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Sikeliote** it cannot drop back.
 
 **Effects:** +2 Siege Defence · grants the epithet _the Sikeliote_
 
@@ -1565,7 +1565,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Sikyonian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Sikyonian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Sikyonian** it cannot drop back.
 
 **Effects:** +1 Influence · grants the epithet _of Sikyon_
 
@@ -1584,7 +1584,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Sikyonian (Sikyonian)
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Sikyonian** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Sikyonian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Sikyonian_
 
@@ -1617,7 +1617,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1643,7 +1643,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Sinopic
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Sinopic** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Sinopic** it cannot drop back.
 
 **Effects:** +2 Tax Collection · grants the epithet _of Sinope_
 
@@ -1719,7 +1719,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Siton
 
-Appears on family members — generals, governors, leaders · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 16 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -1733,7 +1733,7 @@ Appears on family members — generals, governors, leaders · never on 16 of the
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1759,7 +1759,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1782,7 +1782,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Skilled Cavalry Commander
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Poor Cavalry Commander](/Tarnholm/ris-wiki/wiki/traits-p#poor-cavalry-commander).
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Poor Cavalry Commander](/Tarnholm/ris-wiki/wiki/traits-p#poor-cavalry-commander).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1793,11 +1793,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Skilled Cavalry Commander** — This man has great insight into the best way to command cavalry in battle. His understanding of the terrain and timing allows his horsemen to execute maneuvers that other lesser leaders would not dare attempt.
+**Skilled Cavalry Commander**: This man has great insight into the best way to command cavalry in battle. His understanding of the terrain and timing allows his horsemen to execute maneuvers that other lesser leaders would not dare attempt.
 
-**Expert Cavalry Commander** — This man has a superior grasp of cavalry tactics, and his skills inspire confidence in all his followers. When his cavalry thunders across the field, enemies run at the sight.
+**Expert Cavalry Commander**: This man has a superior grasp of cavalry tactics, and his skills inspire confidence in all his followers. When his cavalry thunders across the field, enemies run at the sight.
 
-**Genius Cavalry Commander** — This man has a consummate grasp of cavalry tactics, and this instills confidence in the men he commands. His enemies can only stand horrified as his riders thunder down upon them.
+**Genius Cavalry Commander**: This man has a consummate grasp of cavalry tactics, and this instills confidence in the men he commands. His enemies can only stand horrified as his riders thunder down upon them.
 
 
 </details>
@@ -1805,7 +1805,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Finely Bred Horse](/Tarnholm/ris-wiki/wiki/ancillaries-f#finely-bred-horse), [Horse Breeder](/Tarnholm/ris-wiki/wiki/ancillaries-h#horse-breeder), [Horse Trader](/Tarnholm/ris-wiki/wiki/ancillaries-h#horse-trader), [Master of Horse](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-of-horse), [Noble Steed](/Tarnholm/ris-wiki/wiki/ancillaries-n#noble-steed), [Numidian Prince](/Tarnholm/ris-wiki/wiki/ancillaries-n#numidian-prince), [Priest of Argistis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Dioscuri](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Men](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Pharoah](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Sufax](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Vohu Manah](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), and 3 more.
 
 <details>
-<summary>How it is gained and lost — after a battle, on coming of age, at the end of the character's turn, when offered for adoption</summary>
+<summary>How it is gained and lost: after a battle, on coming of age, at the end of the character's turn, when offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1840,7 +1840,7 @@ Retinue whose arrival is tied to this trait: [Finely Bred Horse](/Tarnholm/ris-w
 
 ### Skilled Infantry Commander
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Poor Infantry Commander](/Tarnholm/ris-wiki/wiki/traits-p#poor-infantry-commander).
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Poor Infantry Commander](/Tarnholm/ris-wiki/wiki/traits-p#poor-infantry-commander).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1851,11 +1851,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Skilled Infantry Commander** — This man has a fine understanding of the best way to command infantry in battle.
+**Skilled Infantry Commander**: This man has a fine understanding of the best way to command infantry in battle.
 
-**Expert Infantry Commander** — This man methodical approach to infantry combat has transformed common soldiers into a disciplined fighting force capable of holding their ground against far superior numbers.
+**Expert Infantry Commander**: This man methodical approach to infantry combat has transformed common soldiers into a disciplined fighting force capable of holding their ground against far superior numbers.
 
-**Genius Infantry Commander** — This man has a superb grasp of infantry tactics, and this inspires confidence in the men he leads.
+**Genius Infantry Commander**: This man has a superb grasp of infantry tactics, and this inspires confidence in the men he leads.
 
 
 </details>
@@ -1863,7 +1863,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Master of Archers](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-of-archers).
 
 <details>
-<summary>How it is gained and lost — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour, after a battle</summary>
+<summary>How it is gained and lost: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1911,7 +1911,7 @@ Retinue whose arrival is tied to this trait: [Master of Archers](/Tarnholm/ris-w
 
 ### Skilled Tax Collector
 
-Appears on family members — generals, governors, leaders · **5** levels · pulls against [Worthless Taxman](/Tarnholm/ris-wiki/wiki/traits-w#worthless-taxman) · never on 1 of the cultures.
+Appears on family members (generals, governors, leaders) · **5** levels · pulls against [Worthless Taxman](/Tarnholm/ris-wiki/wiki/traits-w#worthless-taxman) · never on 1 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1924,15 +1924,15 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Skilled Tax Collector** — This man has developed a good ability to assess wealth and collect taxes efficiently. He knows when to press citizens for payment and when a gentler approach yields better results.
+**Skilled Tax Collector**: This man has developed a good ability to assess wealth and collect taxes efficiently. He knows when to press citizens for payment and when a gentler approach yields better results.
 
-**Tax Assessor** — This man has a talent for collecting taxes, and is honest enough to make sure that the money reaches the treasury.
+**Tax Assessor**: This man has a talent for collecting taxes, and is honest enough to make sure that the money reaches the treasury.
 
-**Efficient Taxman** — This man can accurately weigh a merchant's purse with a single look. He then ruthlessly takes half of it to pay taxes!
+**Efficient Taxman**: This man can accurately weigh a merchant's purse with a single look. He then ruthlessly takes half of it to pay taxes!
 
-**Cruelly Efficient Taxman** — This man has an ability to extract every spare coin in a city and put it in his treasury. His insistence on squeezing every last coin from the populace has made him wildly unpopular, though he insists it's all for the good of the state.
+**Cruelly Efficient Taxman**: This man has an ability to extract every spare coin in a city and put it in his treasury. His insistence on squeezing every last coin from the populace has made him wildly unpopular, though he insists it's all for the good of the state.
 
-**Merciless Taxman** — This man has perfected the art of extraction coins from the population to terrifying levels. He taxes grain before harvest, confiscates "luxury items" like cooking pots, and maintains detailed records of every citizen's possessions. The treasury overflows while the population lives in fear.
+**Merciless Taxman**: This man has perfected the art of extraction coins from the population to terrifying levels. He taxes grain before harvest, confiscates "luxury items" like cooking pots, and maintains detailed records of every citizen's possessions. The treasury overflows while the population lives in fear.
 
 
 </details>
@@ -1947,7 +1947,7 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 Retinue whose arrival is tied to this trait: [Procurator](/Tarnholm/ris-wiki/wiki/ancillaries-p#procurator).
 
 <details>
-<summary>How it is gained — on coming of age, when a building completes in the governed city, at the end of the character's turn</summary>
+<summary>How it is gained: on coming of age, when a building completes in the governed city, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1966,7 +1966,7 @@ Retinue whose arrival is tied to this trait: [Procurator](/Tarnholm/ris-wiki/wik
 
 ### Skilled Warrior
 
-Appears on family members — generals, governors, leaders · **4** levels · at most **20** characters may hold it.
+Appears on family members (generals, governors, leaders) · **4** levels · at most **20** characters may hold it.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1978,19 +1978,19 @@ Appears on family members — generals, governors, leaders · **4** levels · at
 <details>
 <summary>What the game says at each level</summary>
 
-**Skilled Warrior** — This man has distinguished himself in personal combat. He is fully capable of holding his own on the battlefield, and inspires those around him to fight with vigor.
+**Skilled Warrior**: This man has distinguished himself in personal combat. He is fully capable of holding his own on the battlefield, and inspires those around him to fight with vigor.
 
-**Great Warrior** — This man bears the scars of countless battles, each one proof of his skill. On the battlefield, his skill is the envy of lesser men and a comfort to those who fight at his side.
+**Great Warrior**: This man bears the scars of countless battles, each one proof of his skill. On the battlefield, his skill is the envy of lesser men and a comfort to those who fight at his side.
 
-**True Champion** — This man has become a true champion of the battlefield. His deeds are spoken of with pride, for he is the sword and shield of his people.
+**True Champion**: This man has become a true champion of the battlefield. His deeds are spoken of with pride, for he is the sword and shield of his people.
 
-**Achilles Reborn** — In the spirit of the ancient hero Achilles, this man’s feats in battle are worthy of epic tales. His valour and skill are unmatched.
+**Achilles Reborn**: In the spirit of the ancient hero Achilles, this man’s feats in battle are worthy of epic tales. His valour and skill are unmatched.
 
 
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2005,14 +2005,14 @@ Appears on family members — generals, governors, leaders · **4** levels · at
 
 ### Skirmish Loser
 
-Appears on family members — generals, governors, leaders · pulls against [Effect Removed](/Tarnholm/ris-wiki/wiki/traits-e#effect-removed) · at most **2** characters may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Effect Removed](/Tarnholm/ris-wiki/wiki/traits-e#effect-removed) · at most **2** characters may hold it.
 
 **Effects:** -1 Troop Morale, -1 Line of Sight
 
 > While on enemy territory, his army lost a minor skirmish battle against enemy forces which has decreased the morale of the army and some are now even afraid to face the enemy again...
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2047,7 +2047,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Small Client Network
 
-Appears on family members — generals, governors, leaders · **5** levels · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **5** levels · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2060,15 +2060,15 @@ Appears on family members — generals, governors, leaders · **5** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Small Client Network** — This man's influence extends no further than a small number of loyal clients, few in number but dependable in their allegiance. Despite his efforts, his renown remains confined to the shadows of greater men. Clients are the loyal supporters of prominent Roman families, standing by their patron in all ventures, whether in war or politics. In return, the Patronus protects and represents their political interests in the Senate or through the office he held, sometimes even defending them in court.
+**Small Client Network**: This man's influence extends no further than a small number of loyal clients, few in number but dependable in their allegiance. Despite his efforts, his renown remains confined to the shadows of greater men. Clients are the loyal supporters of prominent Roman families, standing by their patron in all ventures, whether in war or politics. In return, the Patronus protects and represents their political interests in the Senate or through the office he held, sometimes even defending them in court.
 
-**Medium Client Network** — This man’s influence has begun to grow, and with it, his network of clients, though he remains well aware that ambition can quickly turn allies into rivals. No longer merely an observer in the halls of power, he can now form his own personal guard, if necessary, and can push for higher political offices, knowing that he has the support of many.
+**Medium Client Network**: This man’s influence has begun to grow, and with it, his network of clients, though he remains well aware that ambition can quickly turn allies into rivals. No longer merely an observer in the halls of power, he can now form his own personal guard, if necessary, and can push for higher political offices, knowing that he has the support of many.
 
-**Large Client Network** — This man’s influence has grow significantly, and with it, his network of clients. While he remains well aware that ambition can quickly turn allies into rivals, he can now form his own personal guard and push for higher political offices, knowing that he has a large base of supporters.
+**Large Client Network**: This man’s influence has grow significantly, and with it, his network of clients. While he remains well aware that ambition can quickly turn allies into rivals, he can now form his own personal guard and push for higher political offices, knowing that he has a large base of supporters.
 
-**Vast Client Network** — With the acquisition of wealth comes power, and this man has expanded his client network to impressive proportions. Commanding enough loyalty among supporters to influence major decisions and bend the Senate in his favour, he is fast becoming one of the major players in Rome’s political chess game, though his influence must be carefully maintained if he wishes to avoid falling prey to the ambitions of others.
+**Vast Client Network**: With the acquisition of wealth comes power, and this man has expanded his client network to impressive proportions. Commanding enough loyalty among supporters to influence major decisions and bend the Senate in his favour, he is fast becoming one of the major players in Rome’s political chess game, though his influence must be carefully maintained if he wishes to avoid falling prey to the ambitions of others.
 
-**Huge Client Network** — One of the most influential persons in the Republic, this man has the support and loyalty of entire cities. He is a dangerous person to oppose, but a great ally to have! However, with such power comes danger, for the more influence one has, the more enemies one attracts. This man must be careful, for his alliances are both his greatest asset and his most precarious liability.
+**Huge Client Network**: One of the most influential persons in the Republic, this man has the support and loyalty of entire cities. He is a dangerous person to oppose, but a great ally to have! However, with such power comes danger, for the more influence one has, the more enemies one attracts. This man must be careful, for his alliances are both his greatest asset and his most precarious liability.
 
 
 </details>
@@ -2081,7 +2081,7 @@ Appears on family members — generals, governors, leaders · **5** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2103,7 +2103,7 @@ Appears on family members — generals, governors, leaders · **5** levels · ne
 
 ### Small Estate
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Burdened with Debt](/Tarnholm/ris-wiki/wiki/traits-b#burdened-with-debt) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Burdened with Debt](/Tarnholm/ris-wiki/wiki/traits-b#burdened-with-debt) · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2115,13 +2115,13 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Small Estate** — This man owns a small estate, reflecting the size of his wealth. A handful of slaves and freedmen work for him. Over the years, much of the land in Italy has become massive estates owned by those of senatorial status. Only a few men who are not of that status hold insignificant portions of land, forcing many poorer citizens into the urbanised areas to make a living since small farming has become unprofitable for them.\nThe main crops produced on these estates are grapes and olives, with wine and olive oil being the main exports from Italy.
+**Small Estate**: This man owns a small estate, reflecting the size of his wealth. A handful of slaves and freedmen work for him. Over the years, much of the land in Italy has become massive estates owned by those of senatorial status. Only a few men who are not of that status hold insignificant portions of land, forcing many poorer citizens into the urbanised areas to make a living since small farming has become unprofitable for them.\nThe main crops produced on these estates are grapes and olives, with wine and olive oil being the main exports from Italy.
 
-**Medium Estate** — This man owns a medium estate, reflecting the size of his wealth. The income from his land is growing, and he owns dozens of slaves to work the land. While his estates grow, so too does resentment among the people, who labour under heavy burdens and see the elite monopolize the land. This reduces opportunities for commoners, decreasing population growth and public order.
+**Medium Estate**: This man owns a medium estate, reflecting the size of his wealth. The income from his land is growing, and he owns dozens of slaves to work the land. While his estates grow, so too does resentment among the people, who labour under heavy burdens and see the elite monopolize the land. This reduces opportunities for commoners, decreasing population growth and public order.
 
-**Large Estate** — This man owns a large estate, reflecting the size of his wealth. The income from his land is great, and he owns hundreds of slaves to work the land. However, large estates lead to depopulation of rural areas as the land is hoarded by the wealthy.
+**Large Estate**: This man owns a large estate, reflecting the size of his wealth. The income from his land is great, and he owns hundreds of slaves to work the land. However, large estates lead to depopulation of rural areas as the land is hoarded by the wealthy.
 
-**Vast Estate** — This man owns one of the largest estates and it is a source of fierce pride. Thousands of slaves plant and harvest crops that bring him enormous profit. He is respected and envied for this great estates that now stretch as far as the eye can see, along with the misery of the people who work them. He’s grown fat on the backs of the poor, and the more he gains, the louder the discontent from the starving masses.
+**Vast Estate**: This man owns one of the largest estates and it is a source of fierce pride. Thousands of slaves plant and harvest crops that bring him enormous profit. He is respected and envied for this great estates that now stretch as far as the eye can see, along with the misery of the people who work them. He’s grown fat on the backs of the poor, and the more he gains, the louder the discontent from the starving masses.
 
 
 </details>
@@ -2134,7 +2134,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, when offered for adoption, when offered for adoption as a man of the hour, when a brother is adopted</summary>
+<summary>How it is gained: at the end of the character's turn, when offered for adoption, when offered for adoption as a man of the hour, when a brother is adopted</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2173,7 +2173,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2196,7 +2196,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Social Drinker
 
-Appears on family members — generals, governors, leaders · **6** levels · pulls against [Moderate Drinker](/Tarnholm/ris-wiki/wiki/traits-m#moderate-drinker). Once it reaches **Sot** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **6** levels · pulls against [Moderate Drinker](/Tarnholm/ris-wiki/wiki/traits-m#moderate-drinker). Once it reaches **Sot** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2210,17 +2210,17 @@ Appears on family members — generals, governors, leaders · **6** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Social Drinker** — Always first to celebrate after a hard day of conquest, he likes to spend time raising a cup (or several) with his men. It has some benefits.
+**Social Drinker**: Always first to celebrate after a hard day of conquest, he likes to spend time raising a cup (or several) with his men. It has some benefits.
 
-**Likes a Drink** — A good general must not be afraid to drink freely after a victory, or loss, or draw. This man is a dedicated drinker, and any benefits to his working relationships are outweighed by the constant hangovers.
+**Likes a Drink**: A good general must not be afraid to drink freely after a victory, or loss, or draw. This man is a dedicated drinker, and any benefits to his working relationships are outweighed by the constant hangovers.
 
-**Drunkard** — By the time the sun reaches its zenith, this man is often found falling from his saddle, more drunk than inspired. His duties have become mere distractions from his true passion, his next drink.
+**Drunkard**: By the time the sun reaches its zenith, this man is often found falling from his saddle, more drunk than inspired. His duties have become mere distractions from his true passion, his next drink.
 
-**Drunken Lout** — This man’s affinity for the bottle has taken a darker turn. Now an abusive drunkard, he waves his arms and insults with equal fervor, his drunken rants more feared than his battle orders.
+**Drunken Lout**: This man’s affinity for the bottle has taken a darker turn. Now an abusive drunkard, he waves his arms and insults with equal fervor, his drunken rants more feared than his battle orders.
 
-**Sot** — This man’s drinking habit has reached such depths that he often ends the night in his own filth. Those unfortunate enough to know him can’t decide whether to pity or despise him.
+**Sot**: This man’s drinking habit has reached such depths that he often ends the night in his own filth. Those unfortunate enough to know him can’t decide whether to pity or despise him.
 
-**Paralytic** — Even the Gods of wine would find this man's drinking habits disturbing. His capacity is bottomless, his waking moments are few and dominated by an insatiable thirst.
+**Paralytic**: Even the Gods of wine would find this man's drinking habits disturbing. His capacity is bottomless, his waking moments are few and dominated by an insatiable thirst.
 
 
 </details>
@@ -2228,7 +2228,7 @@ Appears on family members — generals, governors, leaders · **6** levels · pu
 Retinue whose arrival is tied to this trait: [Brewer](/Tarnholm/ris-wiki/wiki/ancillaries-b#brewer), [Cupbearer](/Tarnholm/ris-wiki/wiki/ancillaries-c#cupbearer), [Drinking Companion](/Tarnholm/ris-wiki/wiki/ancillaries-d#drinking-companion), [Drunken "Uncle"](/Tarnholm/ris-wiki/wiki/ancillaries-d#drunken-uncle), [Evil Mother-in-Law](/Tarnholm/ris-wiki/wiki/ancillaries-e#evil-mother-in-law), [Falernian Wine Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-f#falernian-wine-merchant), [Porcius Cato](/Tarnholm/ris-wiki/wiki/ancillaries-p#porcius-cato), [Slubberdegullion](/Tarnholm/ris-wiki/wiki/ancillaries-s#slubberdegullion), [Terrible Poet](/Tarnholm/ris-wiki/wiki/ancillaries-t#terrible-poet), [Thracian Musicians](/Tarnholm/ris-wiki/wiki/ancillaries-t#thracian-musicians), [Water-Drinking Servant](/Tarnholm/ris-wiki/wiki/ancillaries-w#water-drinking-servant), [Wine Horn](/Tarnholm/ris-wiki/wiki/ancillaries-w#wine-horn), and 4 more.
 
 <details>
-<summary>How it is gained — after a battle, when offered for adoption, when offered for marriage, ending a turn in a settlement</summary>
+<summary>How it is gained: after a battle, when offered for adoption, when offered for marriage, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2293,7 +2293,7 @@ Retinue whose arrival is tied to this trait: [Brewer](/Tarnholm/ris-wiki/wiki/an
 
 ### Socially Awkward
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Extroverted](/Tarnholm/ris-wiki/wiki/traits-e#extroverted), [Welcoming To Foreigners](/Tarnholm/ris-wiki/wiki/traits-w#welcoming-to-foreigners) · at most **40** characters may hold it. Once it reaches **Unapproachable** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Extroverted](/Tarnholm/ris-wiki/wiki/traits-e#extroverted), [Welcoming To Foreigners](/Tarnholm/ris-wiki/wiki/traits-w#welcoming-to-foreigners) · at most **40** characters may hold it. Once it reaches **Unapproachable** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2304,17 +2304,17 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Socially Awkward** — This man may be able to command an army, but put him in a social setting, and he starts repeating himself or making unusual pauses too many times. Whether it's making bizarre small talk or mistaking a noble’s wife for a servant, his social blunders are something funny to watch. Some fear that one day, he’ll accidentally insult a diplomat and start a war.
+**Socially Awkward**: This man may be able to command an army, but put him in a social setting, and he starts repeating himself or making unusual pauses too many times. Whether it's making bizarre small talk or mistaking a noble’s wife for a servant, his social blunders are something funny to watch. Some fear that one day, he’ll accidentally insult a diplomat and start a war.
 
-**Socially Distant** — This man takes no pleasure in idle conversation, preferring to keep his distance from the trivial concerns of lesser mortals. He has better things to do with his valuable time.
+**Socially Distant**: This man takes no pleasure in idle conversation, preferring to keep his distance from the trivial concerns of lesser mortals. He has better things to do with his valuable time.
 
-**Unapproachable** — This man goes out of his way to avoid any form of social engagement, retreating to his private chambers at the first opportunity. His isolation has become famous, with some even doubting if he remembers how to speak.
+**Unapproachable**: This man goes out of his way to avoid any form of social engagement, retreating to his private chambers at the first opportunity. His isolation has become famous, with some even doubting if he remembers how to speak.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2352,7 +2352,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Son of Gisqo
 
-Appears on family members — generals, governors, leaders · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 17 of the cultures.
 
 **Effects:** +1 Influence, +2 Fertility · grants the epithet _son of Gisqo_
 
@@ -2371,7 +2371,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Son of Hanno
 
-Appears on family members — generals, governors, leaders · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 17 of the cultures.
 
 **Effects:** +1 Influence, +1 Fertility · grants the epithet _son of Hanno_
 
@@ -2390,7 +2390,7 @@ _Granted by events, at birth or by inheritance._
 
 ### Son of Two Worlds
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 13 of the cultures.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 13 of the cultures.
 
 **Effects:** +1 Management, +1 Influence
 
@@ -2404,7 +2404,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 </details>
 
 <details>
-<summary>How it is gained — on coming of age</summary>
+<summary>How it is gained: on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2416,7 +2416,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 ### Sophos
 
-Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **2** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence · grants the epithet _Sophos_
 
@@ -2430,7 +2430,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2442,7 +2442,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 ### Soter
 
-Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 17 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **2** characters may hold it · never on 17 of the cultures.
 
 **Effects:** +1 Influence, +2 Law · grants the epithet _Soter_
 
@@ -2456,7 +2456,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, after a battle</summary>
+<summary>How it is gained: at the end of the character's turn, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2470,7 +2470,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 ### Spartan Agoge - Training
 
-Appears on family members — generals, governors, leaders · **3** levels · never on 17 of the cultures. Once it reaches **Spartan Agoge - Graduated** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · never on 17 of the cultures. Once it reaches **Spartan Agoge - Graduated** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2481,11 +2481,11 @@ Appears on family members — generals, governors, leaders · **3** levels · ne
 <details>
 <summary>What the game says at each level</summary>
 
-**Spartan Agoge - Training** — This man is undergoing Agoge training and won't enter military service until the age of 20.\n\nThe agoge was the rigorous education and training regimen mandated for all male Spartan citizens, except for the firstborn son in the ruling houses, Eurypontid and Agiad. The training involved learning stealth, cultivating loyalty to one's group, military training (e.g. pain tolerance), hunting, dancing, singing, and social preparation. The word "agoge" had in ancient Greek many meanings, among them seizure or abduction, but in this context generally meant leading, guidance or training.\nAccording to folklore, agoge was introduced by the semi-mythical Spartan law-giver Lycurgus but its origins are thought to be between the 7th and 6th centuries BC when the state trained male citizens from the ages of seven to twenty-one.\nThe aim of the system was to produce physically and morally strong males to serve in the Spartan army. It encouraged conformity and the importance of the Spartan state over one's personal interest and generated the future elites of Sparta. The men would become the "walls of Sparta" because Sparta was the only Greek city with no defensive walls after they had been demolished at the order of Lycurgus. Discipline was strict and the males were encouraged to fight amongst themselves to determine the strongest member of the group.\nThe agoge was prestigious throughout the Greek world, and many aristocratic families from other cities vied to send their sons to Sparta to participate in the agoge for varying periods of time. The Spartans were very selective in which young men they would permit to enroll. Such honours were usually awarded to the proxenoi of Sparta in other cities and to a few other families of supreme ancestry and importance.
+**Spartan Agoge - Training**: This man is undergoing Agoge training and won't enter military service until the age of 20.\n\nThe agoge was the rigorous education and training regimen mandated for all male Spartan citizens, except for the firstborn son in the ruling houses, Eurypontid and Agiad. The training involved learning stealth, cultivating loyalty to one's group, military training (e.g. pain tolerance), hunting, dancing, singing, and social preparation. The word "agoge" had in ancient Greek many meanings, among them seizure or abduction, but in this context generally meant leading, guidance or training.\nAccording to folklore, agoge was introduced by the semi-mythical Spartan law-giver Lycurgus but its origins are thought to be between the 7th and 6th centuries BC when the state trained male citizens from the ages of seven to twenty-one.\nThe aim of the system was to produce physically and morally strong males to serve in the Spartan army. It encouraged conformity and the importance of the Spartan state over one's personal interest and generated the future elites of Sparta. The men would become the "walls of Sparta" because Sparta was the only Greek city with no defensive walls after they had been demolished at the order of Lycurgus. Discipline was strict and the males were encouraged to fight amongst themselves to determine the strongest member of the group.\nThe agoge was prestigious throughout the Greek world, and many aristocratic families from other cities vied to send their sons to Sparta to participate in the agoge for varying periods of time. The Spartans were very selective in which young men they would permit to enroll. Such honours were usually awarded to the proxenoi of Sparta in other cities and to a few other families of supreme ancestry and importance.
 
-**Spartan Agoge - Training** — While still undergoing the Agoge training until the age of 30, this man is now eligible for military service and can vote.
+**Spartan Agoge - Training**: While still undergoing the Agoge training until the age of 30, this man is now eligible for military service and can vote.
 
-**Spartan Agoge - Graduated** — This character has graduated from the Agoge and is now considered a full citizen of Sparta.
+**Spartan Agoge - Graduated**: This character has graduated from the Agoge and is now considered a full citizen of Sparta.
 
 
 </details>
@@ -2498,7 +2498,7 @@ Appears on family members — generals, governors, leaders · **3** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — on coming of age, at the end of the character's turn</summary>
+<summary>How it is gained: on coming of age, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2525,7 +2525,7 @@ Appears on every character, agents included · pulls against [Perioikos](/Tarnho
 </details>
 
 <details>
-<summary>How it is gained — on coming of age, when the agent is trained</summary>
+<summary>How it is gained: on coming of age, when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2538,7 +2538,7 @@ Appears on every character, agents included · pulls against [Perioikos](/Tarnho
 
 ### Spartocid
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 9 of the cultures. Once it reaches **Spartocid** it cannot drop back.
+Appears on family members (generals, governors, leaders) · sons inherit it 1% of the time · never on 9 of the cultures. Once it reaches **Spartocid** it cannot drop back.
 
 **Effects:** +1 Influence, +1 Fertility
 
@@ -2552,7 +2552,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 </details>
 
 <details>
-<summary>How it is gained — on coming of age</summary>
+<summary>How it is gained: on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2564,7 +2564,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 ### Sphairopoios
 
-Appears on family members — generals, governors, leaders · **2** levels · pulls against [Hydraulikos](/Tarnholm/ris-wiki/wiki/traits-h#hydraulikos), [Thaumatopoios](/Tarnholm/ris-wiki/wiki/traits-t#thaumatopoios) · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · pulls against [Hydraulikos](/Tarnholm/ris-wiki/wiki/traits-h#hydraulikos), [Thaumatopoios](/Tarnholm/ris-wiki/wiki/traits-t#thaumatopoios) · never on 16 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2574,9 +2574,9 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Sphairopoios** — The name means, literally, 'sphere maker'. This man occupies his spare time creating astronomical devices called 'heavenly spheres', or hydraulically powered devices for measuring time.
+**Sphairopoios**: The name means, literally, 'sphere maker'. This man occupies his spare time creating astronomical devices called 'heavenly spheres', or hydraulically powered devices for measuring time.
 
-**Advanced Sphairopoios** — This man advanced in his tinkering to the point where he experiments with devices such as the Advanced Antikythera Mechanism (as reported by Scipio). Or, devices such as one mentioned in Cicero's 'De re publica', a 1st century BC philosophical dialogue mentioning two machines that some believe are some kind of planetarium, predicting the movements of the sun, moon, and the five known planets at the time. They were considered to have been made by Archimedes. It was said that when Gallus moved this globe, it showed the relationship of the moon with the sun, and there were exactly the same number of turns on the bronze device as the number of days in the real globe of the sky.....
+**Advanced Sphairopoios**: This man advanced in his tinkering to the point where he experiments with devices such as the Advanced Antikythera Mechanism (as reported by Scipio). Or, devices such as one mentioned in Cicero's 'De re publica', a 1st century BC philosophical dialogue mentioning two machines that some believe are some kind of planetarium, predicting the movements of the sun, moon, and the five known planets at the time. They were considered to have been made by Archimedes. It was said that when Gallus moved this globe, it showed the relationship of the moon with the sun, and there were exactly the same number of turns on the bronze device as the number of days in the real globe of the sky.....
 
 
 </details>
@@ -2589,7 +2589,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2602,7 +2602,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 
 ### Spolia Opima
 
-Appears on family members — generals, governors, leaders · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
+Appears on family members (generals, governors, leaders) · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
 
 **Effects:** +1 Influence
 
@@ -2616,7 +2616,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dou
 </details>
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2630,14 +2630,14 @@ Appears on family members — generals, governors, leaders · pulls against [Dou
 
 ### Spring
 
-Appears on family members — generals, governors, leaders · pulls against [Winter](/Tarnholm/ris-wiki/wiki/traits-w#winter), [Summer](/Tarnholm/ris-wiki/wiki/traits-s#summer), [Autumn](/Tarnholm/ris-wiki/wiki/traits-a#autumn).
+Appears on family members (generals, governors, leaders) · pulls against [Winter](/Tarnholm/ris-wiki/wiki/traits-w#winter), [Summer](/Tarnholm/ris-wiki/wiki/traits-s#summer), [Autumn](/Tarnholm/ris-wiki/wiki/traits-a#autumn).
 
 **Effects:** +5 Movement Points
 
 > Spring arrives with the promise of new life, and new conquests. The land is fertile, the skies are clear, and the roads are passable once more. This man sees the blossoming fields as a sign that the gods favour his cause.
 
 <details>
-<summary>How it is gained — at the end of the character's turn, on coming of age</summary>
+<summary>How it is gained: at the end of the character's turn, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2650,14 +2650,14 @@ Appears on family members — generals, governors, leaders · pulls against [Win
 
 ### Stalled by Weather
 
-Appears on family members — generals, governors, leaders · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · at most **1** character may hold it.
 
 **Effects:** -95 Movement Points, -2 Line of Sight
 
 > The elements, indifferent to the grand designs of men, have brought this army to a stop. Fierce storms have swept across the land, turning roads into rivers and fields into swamps. The general mutters curses to the heavens, for no amount of military genius can command the weather.
 
 <details>
-<summary>How it is gained and lost — at the end of the character's turn</summary>
+<summary>How it is gained and lost: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2671,7 +2671,7 @@ Appears on family members — generals, governors, leaders · at most **1** char
 
 ### Starving to Death
 
-Appears on family members — generals, governors, leaders · **8** levels. Once it reaches **Starving to Death** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **8** levels. Once it reaches **Starving to Death** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2687,27 +2687,27 @@ Appears on family members — generals, governors, leaders · **8** levels. Once
 <details>
 <summary>What the game says at each level</summary>
 
-**Starving to Death** — Entirely out of food, this general’s troops are hungry, sick, and utterly miserable. Grass, leather, and anything that doesn’t bite back might be on the menu. If they aren’t resupplied soon, they may find an early grave, or each other.
+**Starving to Death**: Entirely out of food, this general’s troops are hungry, sick, and utterly miserable. Grass, leather, and anything that doesn’t bite back might be on the menu. If they aren’t resupplied soon, they may find an early grave, or each other.
 
-**Starving** — This general and his army are almost out of supplies and have resorted to eating anything remotely edible, including the occasional stick or suspicious-looking mushroom. Many men are malnourished, some to the point of sickness. Talks about mutiny fill the camp.
+**Starving**: This general and his army are almost out of supplies and have resorted to eating anything remotely edible, including the occasional stick or suspicious-looking mushroom. Many men are malnourished, some to the point of sickness. Talks about mutiny fill the camp.
 
-**Belts Tightened** — This general and his army are running low on quite a few crucial supplies and there are no fat men under his command any more. There are grumblings in camp about the general's competence to lead and a few pack mules have gone missing.
+**Belts Tightened**: This general and his army are running low on quite a few crucial supplies and there are no fat men under his command any more. There are grumblings in camp about the general's competence to lead and a few pack mules have gone missing.
 
-**Rationing** — This general and his army are rationing their food a bit, due to shortages. The men have heard "Keep a stiff upper lip" quite a few times by now, and have begun to get sick of it.
+**Rationing**: This general and his army are rationing their food a bit, due to shortages. The men have heard "Keep a stiff upper lip" quite a few times by now, and have begun to get sick of it.
 
-**Low Supplies** — This general and his army are low on supplies, either due to being away from their home territory, through the lack of available forage, or because of the general's bad logistical ability.
+**Low Supplies**: This general and his army are low on supplies, either due to being away from their home territory, through the lack of available forage, or because of the general's bad logistical ability.
 
-**Moderately Supplied** — With enough provisions to hold on for a while, this man and his army are still able to enjoy the luxury of having their stomach full and feeling satisfied while they march, with only minor complaints over the lack of wine.
+**Moderately Supplied**: With enough provisions to hold on for a while, this man and his army are still able to enjoy the luxury of having their stomach full and feeling satisfied while they march, with only minor complaints over the lack of wine.
 
-**Well Supplied** — This general and his army are well-supplied, due to being in his home territory, through the availability of forage, or because of the general's own logistical ability.
+**Well Supplied**: This general and his army are well-supplied, due to being in his home territory, through the availability of forage, or because of the general's own logistical ability.
 
-**Fully Supplied** — This man’s army is living the good life. The supply lines are flowing without issues, and there’s no shortage of food or drink.
+**Fully Supplied**: This man’s army is living the good life. The supply lines are flowing without issues, and there’s no shortage of food or drink.
 
 
 </details>
 
 <details>
-<summary>How it is gained and lost — when selected, after a battle, on coming of age, when offered for marriage</summary>
+<summary>How it is gained and lost: when selected, after a battle, on coming of age, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2771,7 +2771,7 @@ Appears on family members — generals, governors, leaders · **8** levels. Once
 
 ### Stern
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Mildly Extravagant](/Tarnholm/ris-wiki/wiki/traits-m#mildly-extravagant), [Lover of Beauty](/Tarnholm/ris-wiki/wiki/traits-l#lover-of-beauty), [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible), [Covetous](/Tarnholm/ris-wiki/wiki/traits-c#covetous), [Financially Irregular](/Tarnholm/ris-wiki/wiki/traits-f#financially-irregular) · never on 3 of the cultures. Once it reaches **Spartan** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Mildly Extravagant](/Tarnholm/ris-wiki/wiki/traits-m#mildly-extravagant), [Lover of Beauty](/Tarnholm/ris-wiki/wiki/traits-l#lover-of-beauty), [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible), [Covetous](/Tarnholm/ris-wiki/wiki/traits-c#covetous), [Financially Irregular](/Tarnholm/ris-wiki/wiki/traits-f#financially-irregular) · never on 3 of the cultures. Once it reaches **Spartan** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2783,13 +2783,13 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Stern** — This man's manner and lifestyle tends to be severe and unforgiving.
+**Stern**: This man's manner and lifestyle tends to be severe and unforgiving.
 
-**Spartan** — This man has chosen to live without any luxuries, save the luxury of self-restraint.
+**Spartan**: This man has chosen to live without any luxuries, save the luxury of self-restraint.
 
-**Frugal** — This man has taken self-restraint and frugality to new heights, something that many find admirable and off-putting at the same time.
+**Frugal**: This man has taken self-restraint and frugality to new heights, something that many find admirable and off-putting at the same time.
 
-**Austere** — This man has decided to have a very simple life, with only the things that are absolutely necessary, without any conforts or luxuries, something that's not followed by most of his peers.
+**Austere**: This man has decided to have a very simple life, with only the things that are absolutely necessary, without any conforts or luxuries, something that's not followed by most of his peers.
 
 
 </details>
@@ -2804,7 +2804,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 Retinue whose arrival is tied to this trait: [Barber](/Tarnholm/ris-wiki/wiki/ancillaries-b#barber), [Critolaus of Phaselis](/Tarnholm/ris-wiki/wiki/ancillaries-c#critolaus-of-phaselis), [Priest of Aion](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Bashamin](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Cernunnos](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Horus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Mannus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Mot](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Papay](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Saturn](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Sraosha](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Zalmoxis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), and 1 more.
 
 <details>
-<summary>How it is gained — on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2851,7 +2851,7 @@ Appears on every character, agents included · at most **1** character may hold 
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2867,7 +2867,7 @@ Appears on every character, agents included · at most **1** character may hold 
 
 ### Strict
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Considerate Governor](/Tarnholm/ris-wiki/wiki/traits-c#considerate-governor), [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) · never on 6 of the cultures. Once it reaches **Strict** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Considerate Governor](/Tarnholm/ris-wiki/wiki/traits-c#considerate-governor), [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) · never on 6 of the cultures. Once it reaches **Strict** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2878,11 +2878,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Strict** — This man believes in the smack of firm government.
+**Strict**: This man believes in the smack of firm government.
 
-**Authoritarian** — This man believes that strengthening law and order is the prime duty of anyone in government.
+**Authoritarian**: This man believes that strengthening law and order is the prime duty of anyone in government.
 
-**Rods-And-Axes** — This man's belief in the rightness of Roman law is unshakeable, and his enforcement of it is inflexible, even harsh. He'd probably fine a grandmother for sneezing out of turn, all in the name of order. The people follow his rules... mostly because they fear the consequences of not doing so.
+**Rods-And-Axes**: This man's belief in the rightness of Roman law is unshakeable, and his enforcement of it is inflexible, even harsh. He'd probably fine a grandmother for sneezing out of turn, all in the name of order. The people follow his rules... mostly because they fear the consequences of not doing so.
 
 
 </details>
@@ -2897,7 +2897,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Overbearing Mother](/Tarnholm/ris-wiki/wiki/ancillaries-o#overbearing-mother).
 
 <details>
-<summary>How it is gained — on coming of age, when the governed city riots, when the governed city rebels, at the end of the character's turn</summary>
+<summary>How it is gained: on coming of age, when the governed city riots, when the governed city rebels, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2912,7 +2912,7 @@ Retinue whose arrival is tied to this trait: [Overbearing Mother](/Tarnholm/ris-
 
 ### Strict Governor
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Considerate Governor](/Tarnholm/ris-wiki/wiki/traits-c#considerate-governor), [Happy Supervisor](/Tarnholm/ris-wiki/wiki/traits-h#happy-supervisor), [Lenient Supervisor](/Tarnholm/ris-wiki/wiki/traits-l#lenient-supervisor), [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) · never on 1 of the cultures. Once it reaches **Strict Governor** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Considerate Governor](/Tarnholm/ris-wiki/wiki/traits-c#considerate-governor), [Happy Supervisor](/Tarnholm/ris-wiki/wiki/traits-h#happy-supervisor), [Lenient Supervisor](/Tarnholm/ris-wiki/wiki/traits-l#lenient-supervisor), [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) · never on 1 of the cultures. Once it reaches **Strict Governor** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2923,11 +2923,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Strict Governor** — This man believes that a firm-handed rule is the best solution for a lasting rule.
+**Strict Governor**: This man believes that a firm-handed rule is the best solution for a lasting rule.
 
-**Harsh Governor** — Law and order are words that this man lives and commands by. He will brook no dissent.
+**Harsh Governor**: Law and order are words that this man lives and commands by. He will brook no dissent.
 
-**Authoritarian Governor** — This man believes in absolute control of society by those given positions of power. Free will? Overrated. Everyone will thank him for his control… eventually.
+**Authoritarian Governor**: This man believes in absolute control of society by those given positions of power. Free will? Overrated. Everyone will thank him for his control… eventually.
 
 
 </details>
@@ -2942,7 +2942,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Carnifex](/Tarnholm/ris-wiki/wiki/ancillaries-c#carnifex), [Lictor](/Tarnholm/ris-wiki/wiki/ancillaries-l#lictor), [Nosy Mother](/Tarnholm/ris-wiki/wiki/ancillaries-n#nosy-mother), [Overseer](/Tarnholm/ris-wiki/wiki/ancillaries-o#overseer).
 
 <details>
-<summary>How it is gained — on coming of age, when the governed city riots, when the governed city rebels, ending a turn in a settlement</summary>
+<summary>How it is gained: on coming of age, when the governed city riots, when the governed city rebels, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2960,14 +2960,14 @@ Retinue whose arrival is tied to this trait: [Carnifex](/Tarnholm/ris-wiki/wiki/
 
 ### Strikes His Own Coins
 
-Appears on family members — generals, governors, leaders · pulls against [Disinherited](/Tarnholm/ris-wiki/wiki/traits-d#disinherited), [Faction Leader](/Tarnholm/ris-wiki/wiki/traits-f#faction-leader), [Honorary Inscriptions](/Tarnholm/ris-wiki/wiki/traits-h#honorary-inscriptions) · at most **10** characters may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Disinherited](/Tarnholm/ris-wiki/wiki/traits-d#disinherited), [Faction Leader](/Tarnholm/ris-wiki/wiki/traits-f#faction-leader), [Honorary Inscriptions](/Tarnholm/ris-wiki/wiki/traits-h#honorary-inscriptions) · at most **10** characters may hold it.
 
 **Effects:** +1 Influence, -25 Tax Collection, -25 Trading
 
 > This satrap has started to mint coins of his own likeness yet with the name of the legal King ("Basileus"). His disloyalty towards the Basileus is now openly unveiled; if the ruler wants to thwart those attempts to detach from the central authority, he might want to personally visit the satrapy and start an official inquiry.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -2981,7 +2981,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dis
 
 ### Strong Language
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Plausible](/Tarnholm/ris-wiki/wiki/traits-agents#plausible), [Fluent Speaker](/Tarnholm/ris-wiki/wiki/traits-f#fluent-speaker). Once it reaches **Foul Mouthed** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Plausible](/Tarnholm/ris-wiki/wiki/traits-agents#plausible), [Fluent Speaker](/Tarnholm/ris-wiki/wiki/traits-f#fluent-speaker). Once it reaches **Foul Mouthed** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2993,13 +2993,13 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Strong Language** — Colourful swearing and strong oaths pepper this man's conversation, making him something of a 'character'. His peers may raise an eyebrow, but his troops find his language quite inspiring.
+**Strong Language**: Colourful swearing and strong oaths pepper this man's conversation, making him something of a 'character'. His peers may raise an eyebrow, but his troops find his language quite inspiring.
 
-**Foul Mouthed** — This man’s tongue is as sharp as it is unrefined. His rough language resonates with the common soldier, but leaves the more delicate ears of society ringing.
+**Foul Mouthed**: This man’s tongue is as sharp as it is unrefined. His rough language resonates with the common soldier, but leaves the more delicate ears of society ringing.
 
-**Swears Like A Trooper** — Every word from this man’s mouth is filled with curses so foul that even the hardest soldiers flinch. Conversations with him are best kept brief, for the sake of one’s own sanity.
+**Swears Like A Trooper**: Every word from this man’s mouth is filled with curses so foul that even the hardest soldiers flinch. Conversations with him are best kept brief, for the sake of one’s own sanity.
 
-**Irredeemably Foul-mouthed** — Foulness constantly spills from this man's lips. This is a serious handicap in a political career, or in any situation where some decorum is needed.
+**Irredeemably Foul-mouthed**: Foulness constantly spills from this man's lips. This is a serious handicap in a political career, or in any situation where some decorum is needed.
 
 
 </details>
@@ -3007,7 +3007,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 Retinue whose arrival is tied to this trait: [Priest of Epona](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Gemini](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Kolaksay](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Rezos](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Sunna](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods).
 
 <details>
-<summary>How it is gained — at the end of the character's turn, on coming of age, ending a turn in a settlement</summary>
+<summary>How it is gained: at the end of the character's turn, on coming of age, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3026,7 +3026,7 @@ Retinue whose arrival is tied to this trait: [Priest of Epona](/Tarnholm/ris-wik
 
 ### Struggling City
 
-Appears on family members — generals, governors, leaders · **2** levels · pulls against [Neglects City Defences](/Tarnholm/ris-wiki/wiki/traits-n#neglects-city-defences), [Dissatisfied Garrison](/Tarnholm/ris-wiki/wiki/traits-d#dissatisfied-garrison), [Bad Army Connections](/Tarnholm/ris-wiki/wiki/traits-b#bad-army-connections) · at most **8** characters may hold it · never on 10 of the cultures.
+Appears on family members (generals, governors, leaders) · **2** levels · pulls against [Neglects City Defences](/Tarnholm/ris-wiki/wiki/traits-n#neglects-city-defences), [Dissatisfied Garrison](/Tarnholm/ris-wiki/wiki/traits-d#dissatisfied-garrison), [Bad Army Connections](/Tarnholm/ris-wiki/wiki/traits-b#bad-army-connections) · at most **8** characters may hold it · never on 10 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3036,9 +3036,9 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Struggling City** — The city and its finances are struggling under the burden of maintaining such a large garrison, leading to declining public satisfaction and economic difficulties. Cities often struggle under the heavy costs of maintaining large garrisons, especially in regions far from the heartlands.
+**Struggling City**: The city and its finances are struggling under the burden of maintaining such a large garrison, leading to declining public satisfaction and economic difficulties. Cities often struggle under the heavy costs of maintaining large garrisons, especially in regions far from the heartlands.
 
-**Collapsing City** — The local economy is collapsing under the strain of maintaining such a large military garrison, diverting resources away from civilian needs. The burden of military upkeep causes public dissatisfaction, with the citizens now asking if maybe, just maybe, their taxes could go to things like food and not just the army.
+**Collapsing City**: The local economy is collapsing under the strain of maintaining such a large military garrison, diverting resources away from civilian needs. The burden of military upkeep causes public dissatisfaction, with the citizens now asking if maybe, just maybe, their taxes could go to things like food and not just the army.
 
 
 </details>
@@ -3051,7 +3051,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 </details>
 
 <details>
-<summary>How it is gained and lost — ending a turn in a settlement, at the end of the character's turn</summary>
+<summary>How it is gained and lost: ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3068,7 +3068,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 
 ### Struggling for Legitimacy
 
-Appears on family members — generals, governors, leaders · **7** levels · pulls against [Uninspiring Leader](/Tarnholm/ris-wiki/wiki/traits-u#uninspiring-leader).
+Appears on family members (generals, governors, leaders) · **7** levels · pulls against [Uninspiring Leader](/Tarnholm/ris-wiki/wiki/traits-u#uninspiring-leader).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3083,25 +3083,25 @@ Appears on family members — generals, governors, leaders · **7** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Struggling for Legitimacy** — This man has taken the reins of leadership, but everyone is still wondering if he’s more likely to lead them to victory or into a swamp. Does he have the necessary skills and resilience to steer his people through turbulent times? That is yet to be seen.
+**Struggling for Legitimacy**: This man has taken the reins of leadership, but everyone is still wondering if he’s more likely to lead them to victory or into a swamp. Does he have the necessary skills and resilience to steer his people through turbulent times? That is yet to be seen.
 
-**Established Legitimacy** — Through effort and determination, this leader has managed to stay in charge longer than anyone expected. He won battles, signed treaties, and managed not to trip over his own feet in public.
+**Established Legitimacy**: Through effort and determination, this leader has managed to stay in charge longer than anyone expected. He won battles, signed treaties, and managed not to trip over his own feet in public.
 
-**Confident Leader** — This man now walks with the confidence of someone who knows where he’s going, even if he’s still making it up as he goes along.
+**Confident Leader**: This man now walks with the confidence of someone who knows where he’s going, even if he’s still making it up as he goes along.
 
-**Undisputed Leader** — This leader has firmly entrencheded himself at the top, like a boulder no one dares to move. Even his enemies hesitate before questioning his authority, and his friends just nod along wisely.
+**Undisputed Leader**: This leader has firmly entrencheded himself at the top, like a boulder no one dares to move. Even his enemies hesitate before questioning his authority, and his friends just nod along wisely.
 
-**Supreme Leader** — Having reached the peak of power, this man is now the undisputed ruler, judge, jury, and likely executioner if things don’t go his way. His people follow his every command, mostly because they don’t have much of a choice.
+**Supreme Leader**: Having reached the peak of power, this man is now the undisputed ruler, judge, jury, and likely executioner if things don’t go his way. His people follow his every command, mostly because they don’t have much of a choice.
 
-**Great Leader** — With a name that echoes through history, this leader’s achievements have outgrown even the tallest statues built in his honour. The kind of leader whose speeches make you feel inspired, right before sending you off to war.
+**Great Leader**: With a name that echoes through history, this leader’s achievements have outgrown even the tallest statues built in his honour. The kind of leader whose speeches make you feel inspired, right before sending you off to war.
 
-**Living Legend** — Like the heroes of old, this man towers above mortal men. He's practically a living deity. His every word is gospel, his every action heroic. Some say he’s been touched by the gods themselves and he doesn't deny it either.
+**Living Legend**: Like the heroes of old, this man towers above mortal men. He's practically a living deity. His every word is gospel, his every action heroic. Some say he’s been touched by the gods themselves and he doesn't deny it either.
 
 
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn, on becoming faction leader, when his faction destroys another, after a battle</summary>
+<summary>How it is gained: at the end of the character's turn, on becoming faction leader, when his faction destroys another, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3142,7 +3142,7 @@ Appears on family members — generals, governors, leaders · **7** levels · pu
 
 ### Struggling with the Locals
 
-Appears on family members — generals, governors, leaders · at most **5** characters may hold it · never on 13 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **5** characters may hold it · never on 13 of the cultures.
 
 **Effects:** +2 Unrest, -1 Influence
 
@@ -3156,7 +3156,7 @@ Appears on family members — generals, governors, leaders · at most **5** char
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3169,7 +3169,7 @@ Appears on family members — generals, governors, leaders · at most **5** char
 
 ### Stung by a Scorpion
 
-Appears on family members — generals, governors, leaders · at most **6** characters may hold it · never on 15 of the cultures.
+Appears on family members (generals, governors, leaders) · at most **6** characters may hold it · never on 15 of the cultures.
 
 **Effects:** +1 Hit Points
 
@@ -3183,7 +3183,7 @@ Appears on family members — generals, governors, leaders · at most **6** char
 </details>
 
 <details>
-<summary>How it is gained — ending a turn in a settlement, on coming of age</summary>
+<summary>How it is gained: ending a turn in a settlement, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3197,7 +3197,7 @@ Appears on family members — generals, governors, leaders · at most **6** char
 
 ### Subject of Rumours
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Wife Above Reproach](/Tarnholm/ris-wiki/wiki/traits-w#wife-above-reproach) · at most **10** characters may hold it. Once it reaches **Subject of Rumours** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **4** levels · pulls against [Wife Above Reproach](/Tarnholm/ris-wiki/wiki/traits-w#wife-above-reproach) · at most **10** characters may hold it. Once it reaches **Subject of Rumours** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3209,19 +3209,19 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Subject of Rumours** — Rumours are circulating about this man and his wife, particularly his wife and her supposed lovers…
+**Subject of Rumours**: Rumours are circulating about this man and his wife, particularly his wife and her supposed lovers…
 
-**Cuckold** — There are stories told about this man's wife, stories that reflect no credit on his abilities as a man…
+**Cuckold**: There are stories told about this man's wife, stories that reflect no credit on his abilities as a man…
 
-**Cuckold's Cuckold** — This man has become a laughing stock thanks to his wife's numerous and very public infidelities.
+**Cuckold's Cuckold**: This man has become a laughing stock thanks to his wife's numerous and very public infidelities.
 
-**Outraged Husband** — Is there anyone this man’s wife hasn’t shared a goblet of wine, and everything else, with? His marriage has become the city’s favorite comedy. But alas, the jokes aren’t so funny to him, especially when he’s the punchline.
+**Outraged Husband**: Is there anyone this man’s wife hasn’t shared a goblet of wine, and everything else, with? His marriage has become the city’s favorite comedy. But alas, the jokes aren’t so funny to him, especially when he’s the punchline.
 
 
 </details>
 
 <details>
-<summary>How it is gained — on marriage, when offered for adoption, when offered for marriage, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: on marriage, when offered for adoption, when offered for marriage, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3259,14 +3259,14 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 
 ### Summer
 
-Appears on family members — generals, governors, leaders · pulls against [Winter](/Tarnholm/ris-wiki/wiki/traits-w#winter), [Autumn](/Tarnholm/ris-wiki/wiki/traits-a#autumn), [Spring](/Tarnholm/ris-wiki/wiki/traits-s#spring).
+Appears on family members (generals, governors, leaders) · pulls against [Winter](/Tarnholm/ris-wiki/wiki/traits-w#winter), [Autumn](/Tarnholm/ris-wiki/wiki/traits-a#autumn), [Spring](/Tarnholm/ris-wiki/wiki/traits-s#spring).
 
 **Effects:** +10 Movement Points
 
 > Summer is a time for harvest and for war! As the fields bloom with grain, so too do opportunities for conquest. Festivals fill the air with cheer, the troops are energized by the abundance of food, and the summer sun seems to shine favorably upon his campaigns.
 
 <details>
-<summary>How it is gained — at the end of the character's turn, on coming of age</summary>
+<summary>How it is gained: at the end of the character's turn, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3279,14 +3279,14 @@ Appears on family members — generals, governors, leaders · pulls against [Win
 
 ### Summoned to Carthage
 
-Appears on family members — generals, governors, leaders · pulls against [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced), [Saved by Allies](/Tarnholm/ris-wiki/wiki/traits-s#saved-by-allies), [Heavily Fined](/Tarnholm/ris-wiki/wiki/traits-h#heavily-fined), [Cleared by the Council](/Tarnholm/ris-wiki/wiki/traits-c#cleared-by-the-council) · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced), [Saved by Allies](/Tarnholm/ris-wiki/wiki/traits-s#saved-by-allies), [Heavily Fined](/Tarnholm/ris-wiki/wiki/traits-h#heavily-fined), [Cleared by the Council](/Tarnholm/ris-wiki/wiki/traits-c#cleared-by-the-council) · at most **1** character may hold it.
 
 **Effects:** -3 Command, -3 Influence, -3 Management, -2 Law
 
 > After a series of military failures or simply incompetence in battle that lead to an unnecessary heavy loss of men, this general has been summoned to face the judgment of the Council of the One Hundred and Four. His enemies demand blood, while his allies appeal for mercy. It’s said that Carthaginian generals fear this council more than their enemies, and for good reason!
 
 <details>
-<summary>How it is gained — after a battle</summary>
+<summary>How it is gained: after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3302,7 +3302,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dis
 
 ### Superior Builder
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Indifferent Builder](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-builder). Once it reaches **Excellent Builder** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **3** levels · pulls against [Indifferent Builder](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-builder). Once it reaches **Excellent Builder** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3313,11 +3313,11 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Superior Builder** — This man enjoys the planning and building of settlements almost for their own sake.
+**Superior Builder**: This man enjoys the planning and building of settlements almost for their own sake.
 
-**Excellent Builder** — The chance to create a new building is something that this man relishes, enthusing the workforce in the process.
+**Excellent Builder**: The chance to create a new building is something that this man relishes, enthusing the workforce in the process.
 
-**Great Builder** — This man has such an abiding passion for creating magnificent buildings that he will immortalise his reputation.
+**Great Builder**: This man has such an abiding passion for creating magnificent buildings that he will immortalise his reputation.
 
 
 </details>
@@ -3325,7 +3325,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Carpenter](/Tarnholm/ris-wiki/wiki/ancillaries-c#carpenter), [Geometer](/Tarnholm/ris-wiki/wiki/ancillaries-g#geometer), [Hermogenes of Priene](/Tarnholm/ris-wiki/wiki/ancillaries-h#hermogenes-of-priene), [Sculptor](/Tarnholm/ris-wiki/wiki/ancillaries-s#sculptor), [Sostratus of Cnidus](/Tarnholm/ris-wiki/wiki/ancillaries-s#sostratus-of-cnidus), [Surveyor](/Tarnholm/ris-wiki/wiki/ancillaries-s#surveyor).
 
 <details>
-<summary>How it is gained — on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3343,14 +3343,14 @@ Retinue whose arrival is tied to this trait: [Carpenter](/Tarnholm/ris-wiki/wiki
 
 ### Supplies Raided
 
-Appears on family members — generals, governors, leaders · pulls against [Effect Removed](/Tarnholm/ris-wiki/wiki/traits-e#effect-removed) · at most **1** character may hold it.
+Appears on family members (generals, governors, leaders) · pulls against [Effect Removed](/Tarnholm/ris-wiki/wiki/traits-e#effect-removed) · at most **1** character may hold it.
 
 **Effects:** -1 Troop Morale
 
 > While laying siege to an enemy settlement, this army’s supply lines were ambushed, leaving them hungry and vulnerable. With supplies decreasing and no relief in sight, the general knows that it is difficult to argue with the belly, so he needs to finish things quickly, or face the wrath of his own men.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3366,14 +3366,14 @@ Appears on family members — generals, governors, leaders · pulls against [Eff
 
 ### Supreme Master of Asia
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Influence
 
 > Since the very beginning of times, he who held Babylonia could in turn become master of the known world. This is something the Persai understood and also Alexandros Megas. Antigonos I Monophthalmos and his son Demetrios, both tried to capture it, but ultimately failed against the resistance led by Seleukos and his officers. Nevertheless times change and now, we, the Antigonidai, have conquered Mesopotamia. Our Basileus, can now rightfully style himself Kurios tes Asia, supreme master of all of Asia!
 
 <details>
-<summary>How it is gained — on capturing a settlement</summary>
+<summary>How it is gained: on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3385,14 +3385,14 @@ Appears on family members — generals, governors, leaders.
 
 ### Surrounded by His Inner Circle
 
-Appears on family members — generals, governors, leaders · pulls against [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy), [Measures by Merit](/Tarnholm/ris-wiki/wiki/traits-m#measures-by-merit).
+Appears on family members (generals, governors, leaders) · pulls against [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy), [Measures by Merit](/Tarnholm/ris-wiki/wiki/traits-m#measures-by-merit).
 
 **Effects:** -1 Command, -2 Troop Morale, +2 Influence, -1 Law
 
 > This commander is always surrounded by his family, friends, and those who act as his arms and legs. He promotes friends to important positions, despite them being way less qualified. While his inner circle remains fiercely loyal, the army's effectiveness suffers from the lack of talent and competence in crucial roles.
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3408,7 +3408,7 @@ Appears on family members — generals, governors, leaders · pulls against [Fir
 
 ### Survivor
 
-Appears on family members — generals, governors, leaders · **3** levels.
+Appears on family members (generals, governors, leaders) · **3** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3419,17 +3419,17 @@ Appears on family members — generals, governors, leaders · **3** levels.
 <details>
 <summary>What the game says at each level</summary>
 
-**Survivor** — This man has seen his survival of assassination attempts as a 'learning experience'!
+**Survivor**: This man has seen his survival of assassination attempts as a 'learning experience'!
 
-**Expert Survivor** — Failed assassination attempts on this man have given him a sixth sense, warning him of impending dangers.
+**Expert Survivor**: Failed assassination attempts on this man have given him a sixth sense, warning him of impending dangers.
 
-**Immune to Death?** — This man has become more than adept at avoiding the knives, poisons, garrottes and other stratagems of assassins and then turning the tables on assailants.
+**Immune to Death?**: This man has become more than adept at avoiding the knives, poisons, garrottes and other stratagems of assassins and then turning the tables on assailants.
 
 
 </details>
 
 <details>
-<summary>How it is gained — executes an assassin on amission</summary>
+<summary>How it is gained: executes an assassin on amission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3441,7 +3441,7 @@ Appears on family members — generals, governors, leaders · **3** levels.
 
 ### Suspect Olympic Victor
 
-Appears on family members — generals, governors, leaders · **2** levels · pulls against [Agonistes Olympiados](/Tarnholm/ris-wiki/wiki/traits-a#agonistes-olympiados) · never on 1 of the cultures. Once it reaches **Suspect Olympic Victor** it cannot drop back.
+Appears on family members (generals, governors, leaders) · **2** levels · pulls against [Agonistes Olympiados](/Tarnholm/ris-wiki/wiki/traits-a#agonistes-olympiados) · never on 1 of the cultures. Once it reaches **Suspect Olympic Victor** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -3451,9 +3451,9 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 <details>
 <summary>What the game says at each level</summary>
 
-**Suspect Olympic Victor** — This man has returned home with the wreath of olives and proudly talks of his victory at Olympia. He was greeted with applause in public and given gifts by his the polis. However, there's talk that in Olympia, the judge made several suspicious decisions that greatly aided him to achieve victory. Eyebrows were raised and discussions held in private rooms by other judges, but nothing was concluded and he returned home with the victory. He and his friends may brag till their dying days of his accomplishments, but he will always hear whispers, suspicious glances, and the occasional derogatory remark at the symposium by a drunken acquaintance.
+**Suspect Olympic Victor**: This man has returned home with the wreath of olives and proudly talks of his victory at Olympia. He was greeted with applause in public and given gifts by his the polis. However, there's talk that in Olympia, the judge made several suspicious decisions that greatly aided him to achieve victory. Eyebrows were raised and discussions held in private rooms by other judges, but nothing was concluded and he returned home with the victory. He and his friends may brag till their dying days of his accomplishments, but he will always hear whispers, suspicious glances, and the occasional derogatory remark at the symposium by a drunken acquaintance.
 
-**Caught Bribing Judges** — This man was caught bribing judges at the Olympic games. An informant revealed to the chief judges that he had offered a lesser judge money to help him win a match. It was clear to those observing the contest that it was not a fair one and he was publicly labelled a cheater at the games. He was forced to pay a stiff fine and dedicate to Zeus a statue that will be placed inside the sanctuary itself.\n\nThis is the worst possible embarassment that can befall our city in times of peace.
+**Caught Bribing Judges**: This man was caught bribing judges at the Olympic games. An informant revealed to the chief judges that he had offered a lesser judge money to help him win a match. It was clear to those observing the contest that it was not a fair one and he was publicly labelled a cheater at the games. He was forced to pay a stiff fine and dedicate to Zeus a statue that will be placed inside the sanctuary itself.\n\nThis is the worst possible embarassment that can befall our city in times of peace.
 
 
 </details>
@@ -3466,7 +3466,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — at the end of the character's turn</summary>
+<summary>How it is gained: at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3482,14 +3482,14 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 
 ### Swims in the Nile
 
-Appears on family members — generals, governors, leaders · at most **3** characters may hold it. Once it reaches **Swims in the Nile** it cannot drop back.
+Appears on family members (generals, governors, leaders) · at most **3** characters may hold it. Once it reaches **Swims in the Nile** it cannot drop back.
 
 **Effects:** +1 Troop Morale
 
 > Though this man's frequent swims through the waters of the Nile, even in those most frequented by crocodiles, might impress onlookers and give him a greater reputation for bravery with his soldiers, it does reveal a certain recklessness of character.
 
 <details>
-<summary>How it is gained — ending a turn in a settlement</summary>
+<summary>How it is gained: ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3502,7 +3502,7 @@ Appears on family members — generals, governors, leaders · at most **3** char
 
 ### Synedrion
 
-Appears on family members — generals, governors, leaders · never on 16 of the cultures.
+Appears on family members (generals, governors, leaders) · never on 16 of the cultures.
 
 **Effects:** +1 Law
 
@@ -3535,7 +3535,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
+<summary>How it is gained: when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -3564,14 +3564,14 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Syracusan Nobles Liberated
 
-Appears on family members — generals, governors, leaders.
+Appears on family members (generals, governors, leaders).
 
 **Effects:** no stat effects
 
 > The conquest of a Syracusan city resulted in the capture of prominent Syracusan citizens and wealthy oligarchs. Fearing the loss of their distinguished citizens, Syracuse dispatched treasurers carrying silver tetradrachms to obtain the freedom of their people.
 
 <details>
-<summary>How it is gained and lost — on enslaving a captured city, when selected</summary>
+<summary>How it is gained and lost: on enslaving a captured city, when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|

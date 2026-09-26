@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Nertobriga Celticorum](/Tarnholm/ris-wiki/wiki/settlements-Nertobriga_Celticorum)**, held at the campaign start by [Celtici](/Tarnholm/ris-wiki/wiki/factions-celtici) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)). That page has the town —
+**Its settlement is [Nertobriga Celticorum](/Tarnholm/ris-wiki/wiki/settlements-Nertobriga_Celticorum)**, held at the campaign start by [Celtici](/Tarnholm/ris-wiki/wiki/factions-celtici) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 60%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 40% · **Trade goods:** Copper ×2, Iron, Livestock

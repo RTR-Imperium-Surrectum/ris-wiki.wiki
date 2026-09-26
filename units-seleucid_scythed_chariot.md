@@ -66,7 +66,7 @@ Chariots had a long history in the East. As warfare changed, so did their form a
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 17 against 8.
+> Its **secondary** attack is the stronger one: 17 against 8.
 
 | | Primary | Secondary |
 |---|---|---|

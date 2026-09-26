@@ -19,12 +19,12 @@
 - difficulty **Medium**
 - **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
-- **3** settlements
-- capital **Cabillonum**
+- **[3 settlements](#starting-settlements)**
+- capital **[Cabillonum](/Tarnholm/ris-wiki/wiki/settlements-Cabillonum)**
 - **8,400** people
-- **4** characters
-- **19** faction units
-- **431** regional units
+- **[4 characters](#starting-characters)**
+- **[19 faction units](#faction-units)**
+- **[431 regional units](#regional-units)**
 
 </div>
 
@@ -59,11 +59,11 @@ Aedui begins with **3 settlements** and **8,400** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Cabillonum](/Tarnholm/ris-wiki/wiki/settlements-Cabillonum), in [Aeduia](/Tarnholm/ris-wiki/wiki/regions-Aeduia)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+**[Cabillonum](/Tarnholm/ris-wiki/wiki/settlements-Cabillonum), in [Aeduia](/Tarnholm/ris-wiki/wiki/regions-Aeduia)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), [Small Granary (Food trade)](/Tarnholm/ris-wiki/wiki/buildings-food_storage), Homeland, [Cisterns (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Contour Furrows (Crops)](/Tarnholm/ris-wiki/wiki/buildings-rainfed_farming), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
-**[Alesia](/Tarnholm/ris-wiki/wiki/settlements-Alesia), in [Mandubia-Blannovia](/Tarnholm/ris-wiki/wiki/regions-Mandubia-Blannovia)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
+**[Alesia](/Tarnholm/ris-wiki/wiki/settlements-Alesia), in [Mandubia-Blannovia](/Tarnholm/ris-wiki/wiki/regions-Mandubia-Blannovia)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Indirect Rule, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Lumber Camp (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry)
 
-**[Decetia](/Tarnholm/ris-wiki/wiki/settlements-Decetia), in [Aeduia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Aeduia_Occidentalis)** — [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
+**[Decetia](/Tarnholm/ris-wiki/wiki/settlements-Decetia), in [Aeduia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Aeduia_Occidentalis)**: [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market)
 
 </details>
 
@@ -74,6 +74,14 @@ Aedui's homeland is **2** regions. Only there can it install the [Homeland](/Tar
 ![Homeland of Aedui](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-90e8286ba893.webp)
 
 [Aeduia](/Tarnholm/ris-wiki/wiki/regions-Aeduia) · [Aeduia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Aeduia_Occidentalis)
+
+## Starting diplomacy
+
+**Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bituriges.png" alt="" width="24" height="24" style="vertical-align:middle"> Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/senones.png" alt="" width="24" height="24" style="vertical-align:middle"> Senones](/Tarnholm/ris-wiki/wiki/factions-senones)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

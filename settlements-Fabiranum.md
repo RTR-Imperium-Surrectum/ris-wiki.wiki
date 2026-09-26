@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Chaucia Maior](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Maior)**, held at the campaign start by [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**.
+The settlement of the region of **[Chaucia Maior](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Maior)**, held at the campaign start by [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,900 · **Buildings:** 10
 
@@ -42,7 +42,7 @@ The settlement of the region of **[Chaucia Maior](/Tarnholm/ris-wiki/wiki/region
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_vanguard.png" alt="" width="41" height="56"> | [**Freemen Vanguard**](/Tarnholm/ris-wiki/wiki/units-freemen_vanguard) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,935 | 708 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/outsider_skirmisher_rabble.png" alt="" width="41" height="56"> | [**Outsider Skirmish Rabble**](/Tarnholm/ris-wiki/wiki/units-outsider_skirmisher_rabble) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 829 | 303 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

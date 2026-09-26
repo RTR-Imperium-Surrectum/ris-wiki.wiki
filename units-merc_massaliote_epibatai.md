@@ -40,7 +40,7 @@ Consequently, Massalia increasingly relied on Roman military aid to deal with th
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 10 against 6.
+> Its **secondary** attack is the stronger one: 10 against 6.
 
 | | Primary | Secondary |
 |---|---|---|

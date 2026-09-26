@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Durotrigia](/Tarnholm/ris-wiki/wiki/regions-Durotrigia)**, held at the campaign start by [Durotriges](/Tarnholm/ris-wiki/wiki/factions-durotriges) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)) — **their capital**.
+The settlement of the region of **[Durotrigia](/Tarnholm/ris-wiki/wiki/regions-Durotrigia)**, held at the campaign start by [Durotriges](/Tarnholm/ris-wiki/wiki/factions-durotriges) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,900 · **Buildings:** 13
 
@@ -49,7 +49,7 @@ The settlement of the region of **[Durotrigia](/Tarnholm/ris-wiki/wiki/regions-D
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_spearmen.png" alt="" width="41" height="56"> | [**Brittonic Spearmen**](/Tarnholm/ris-wiki/wiki/units-brittonic_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,493 | 546 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_swordsmen.png" alt="" width="41" height="56"> | [**Brittonic Swordsmen**](/Tarnholm/ris-wiki/wiki/units-brittonic_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,535 | 562 |
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

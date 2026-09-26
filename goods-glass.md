@@ -16,9 +16,9 @@
 ## What it does
 
 
-- **Lets you build** — 4 building levels: [Small Glass Reworking Shop (Urban)](/Tarnholm/ris-wiki/wiki/buildings-glass_production), [Large Glass Reworking Shop (Urban)](/Tarnholm/ris-wiki/wiki/buildings-glass_production), [Glassware Workshop (Urban)](/Tarnholm/ris-wiki/wiki/buildings-glass_production), [Fine Glassware Artisans (Urban)](/Tarnholm/ris-wiki/wiki/buildings-glass_production)
-- **Bonuses where it is present** — trade income +1 to +2 (Jewellery Crafter (Industry)); trade income +3 to +4 (Artisan Jeweller (Industry)); trade income +4 to +5 (Jewellers Quarter (Industry)); trade income +5 to +7 (Jewellery Exports (Industry))
-- **Bonuses only where it is absent** — trade income +1 (Jewellery Crafter (Industry)); trade income +3 (Artisan Jeweller (Industry)); trade income +4 (Jewellers Quarter (Industry)); trade income +5 (Jewellery Exports (Industry))
+- **Lets you build:** 4 building levels: [Small Glass Reworking Shop (Urban)](/Tarnholm/ris-wiki/wiki/buildings-glass_production), [Large Glass Reworking Shop (Urban)](/Tarnholm/ris-wiki/wiki/buildings-glass_production), [Glassware Workshop (Urban)](/Tarnholm/ris-wiki/wiki/buildings-glass_production), [Fine Glassware Artisans (Urban)](/Tarnholm/ris-wiki/wiki/buildings-glass_production)
+- **Bonuses where it is present:** trade income +1 to +2 (Jewellery Crafter (Industry)); trade income +3 to +4 (Artisan Jeweller (Industry)); trade income +4 to +5 (Jewellers Quarter (Industry)); trade income +5 to +7 (Jewellery Exports (Industry))
+- **Bonuses only where it is absent:** trade income +1 (Jewellery Crafter (Industry)); trade income +3 (Artisan Jeweller (Industry)); trade income +4 (Jewellers Quarter (Industry)); trade income +5 (Jewellery Exports (Industry))
 
 ## Where it is found
 

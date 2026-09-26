@@ -19,12 +19,12 @@
 - difficulty **Difficult**
 - **[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
-- **1** settlement
-- capital **Cimbrium**
+- **[1 settlement](#starting-settlements)**
+- capital **[Cimbrium](/Tarnholm/ris-wiki/wiki/settlements-Cimbrium)**
 - **2,800** people
-- **3** characters
-- **16** faction units
-- **434** regional units
+- **[3 characters](#starting-characters)**
+- **[16 faction units](#faction-units)**
+- **[434 regional units](#regional-units)**
 
 </div>
 
@@ -55,7 +55,7 @@ Cimbri begins with **1 settlement** and **2,800** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Cimbrium](/Tarnholm/ris-wiki/wiki/settlements-Cimbrium), in [Cimbria](/Tarnholm/ris-wiki/wiki/regions-Cimbria)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism)
+**[Cimbrium](/Tarnholm/ris-wiki/wiki/settlements-Cimbrium), in [Cimbria](/Tarnholm/ris-wiki/wiki/regions-Cimbria)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Reedland Pasturing (Adaptive husbandry)](/Tarnholm/ris-wiki/wiki/buildings-wetland_pastoralism)
 
 </details>
 
@@ -66,6 +66,14 @@ Cimbri's homeland is **1** region. Only there can it install the [Homeland](/Tar
 ![Homeland of Cimbri](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-d2f252ad22bb.webp)
 
 [Cimbria](/Tarnholm/ris-wiki/wiki/regions-Cimbria)
+
+## Starting diplomacy
+
+**Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/suebi.png" alt="" width="24" height="24" style="vertical-align:middle"> Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi)
+
+At peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

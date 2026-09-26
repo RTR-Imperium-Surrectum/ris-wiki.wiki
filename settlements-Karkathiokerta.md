@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-The settlement of the region of **[Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene)**, held at the campaign start by [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)) — **their capital**.
+The settlement of the region of **[Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene)**, held at the campaign start by [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)), **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,000 · **Buildings:** 12
 
@@ -57,7 +57,7 @@ The settlement of the region of **[Sophene](/Tarnholm/ris-wiki/wiki/regions-Soph
 
 </details>
 
-**3 more units once the building is up** — greyed out, with what each needs.
+**3 more units once the building is up**, greyed out, with what each needs.
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

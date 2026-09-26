@@ -30,7 +30,7 @@ The Parthians are nothing if not inventive, seeking an answer to the heavily arm
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 16 against 15.
+> Its **secondary** attack is the stronger one: 16 against 15.
 
 | | Primary | Secondary |
 |---|---|---|

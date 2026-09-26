@@ -19,12 +19,12 @@
 - difficulty **Very Difficult**
 - **[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian)
-- **1** settlement
-- capital **Arshi**
+- **[1 settlement](#starting-settlements)**
+- capital **[Arshi](/Tarnholm/ris-wiki/wiki/settlements-Arshi)**
 - **3,200** people
-- **2** characters
-- **10** faction units
-- **438** regional units
+- **[2 characters](#starting-characters)**
+- **[10 faction units](#faction-units)**
+- **[438 regional units](#regional-units)**
 
 </div>
 
@@ -43,7 +43,7 @@ Arshi begins with **1 settlement** and **3,200** people.
 <details>
 <summary>What is already built in each settlement</summary>
 
-**[Arshi](/Tarnholm/ris-wiki/wiki/settlements-Arshi), in [Agni](/Tarnholm/ris-wiki/wiki/regions-Agni)** — [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
+**[Arshi](/Tarnholm/ris-wiki/wiki/settlements-Arshi), in [Agni](/Tarnholm/ris-wiki/wiki/regions-Agni)**: [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building), [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses), Homeland, [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Shrine](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [Horse Trainer (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer)
 
 </details>
 
@@ -54,6 +54,12 @@ Arshi's homeland is **1** region. Only there can it install the [Homeland](/Tarn
 ![Homeland of Arshi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/homeland-maps/area-dd47d9e51a4e.webp)
 
 [Agni](/Tarnholm/ris-wiki/wiki/regions-Agni)
+
+## Starting diplomacy
+
+Arshi begins the campaign allied to no one and at peace with every other faction.
+
+Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters
 

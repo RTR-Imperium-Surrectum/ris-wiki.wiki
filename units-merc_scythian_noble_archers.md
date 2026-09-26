@@ -83,7 +83,7 @@ offered by **2 pools** covering **15 regions**, at **7,084–7,885 dn** to hire 
 
 ![Where Mercenary Sarmatian Noble Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-301d90982592.webp)
 
-At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
+At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
 
 Some pools additionally restrict it to [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan).
 

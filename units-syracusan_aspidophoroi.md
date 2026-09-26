@@ -46,7 +46,7 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 
 ### Weapons
 
-> Its **secondary** attack is the stronger one — 13 against 12.
+> Its **secondary** attack is the stronger one: 13 against 12.
 
 | | Primary | Secondary |
 |---|---|---|

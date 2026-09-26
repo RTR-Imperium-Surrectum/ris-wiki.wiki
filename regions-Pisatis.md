@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Olympia](/Tarnholm/ris-wiki/wiki/settlements-Olympia)**, held at the campaign start by [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
+**Its settlement is [Olympia](/Tarnholm/ris-wiki/wiki/settlements-Olympia)**, held at the campaign start by [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town:
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) 100% · **Trade goods:** Coal ×2, Olives ×2
