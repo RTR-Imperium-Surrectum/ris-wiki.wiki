@@ -2,7 +2,7 @@
 
 [← all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<div class="fhead">
+<div class="fhead fwc">
 
 ![Starting territory of Norici, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/norici.png)
 
@@ -10,7 +10,7 @@
 
 <div class="fcard-emb">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/norici.png" alt="Norici" width="150" height="150" style="vertical-align:middle">
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/norici.png" alt="Norici" width="170" height="170" style="vertical-align:middle">
 
 </div>
 

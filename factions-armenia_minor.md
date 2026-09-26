@@ -2,7 +2,7 @@
 
 [← all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<div class="fhead">
+<div class="fhead fwc">
 
 ![Starting territory of Armenia Minor, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/armenia_minor.png)
 
@@ -10,7 +10,7 @@
 
 <div class="fcard-emb">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/armenia_minor.png" alt="Armenia Minor" width="150" height="150" style="vertical-align:middle">
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/armenia_minor.png" alt="Armenia Minor" width="170" height="170" style="vertical-align:middle">
 
 </div>
 

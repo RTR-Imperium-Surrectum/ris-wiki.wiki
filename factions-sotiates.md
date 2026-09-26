@@ -2,7 +2,7 @@
 
 [← all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<div class="fhead">
+<div class="fhead fwc">
 
 ![Starting territory of Sotiates, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/sotiates.png)
 
@@ -10,7 +10,7 @@
 
 <div class="fcard-emb">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sotiates.png" alt="Sotiates" width="150" height="150" style="vertical-align:middle">
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sotiates.png" alt="Sotiates" width="170" height="170" style="vertical-align:middle">
 
 </div>
 
