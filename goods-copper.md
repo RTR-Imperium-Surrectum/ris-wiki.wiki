@@ -13,7 +13,7 @@
 | Subtype | **Mineable** — the mines chain can be built at the settlement that holds it. |
 | Tier | **4** |
 | Trade value | **2** |
-| Groups | [base minerals](/Tarnholm/ris-wiki/wiki/trade-goods#base-minerals), [all minerals](/Tarnholm/ris-wiki/wiki/trade-goods#all-minerals) |
+| Groups | [base minerals](/Tarnholm/ris-wiki/wiki/trade-goods#groups), [all minerals](/Tarnholm/ris-wiki/wiki/trade-goods#groups) |
 | When mined | Copper Mine: A valuable source of income |
 
 ## What it does

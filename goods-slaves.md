@@ -13,7 +13,7 @@
 | Subtype | **Slaves** — the engine's own slave resource, created when a settlement is enslaved. |
 | Tier | _not declared — the mod comments its tier line out_ |
 | Trade value | **1** |
-| Groups | [live goods](/Tarnholm/ris-wiki/wiki/trade-goods#live-goods), [slaves](/Tarnholm/ris-wiki/wiki/trade-goods#slaves) |
+| Groups | [live goods](/Tarnholm/ris-wiki/wiki/trade-goods#groups), [slaves](/Tarnholm/ris-wiki/wiki/trade-goods#groups) |
 | Depletable | yes, exhausted after 10 turns, 1,000 population per unit |
 
 ## What it does

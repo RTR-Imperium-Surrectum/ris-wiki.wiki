@@ -13,7 +13,7 @@
 | Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
 | Tier | _not declared — the mod comments its tier line out_ |
 | Trade value | **0** |
-| Groups | [ambience](/Tarnholm/ris-wiki/wiki/trade-goods#ambience) |
+| Groups | [ambience](/Tarnholm/ris-wiki/wiki/trade-goods#groups) |
 
 ## What it does
 

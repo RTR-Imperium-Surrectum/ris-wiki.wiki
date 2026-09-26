@@ -11,7 +11,7 @@
 | Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
 | Tier | **4** |
 | Trade value | **2** |
-| Groups | [live goods](/Tarnholm/ris-wiki/wiki/trade-goods#live-goods), [slaves](/Tarnholm/ris-wiki/wiki/trade-goods#slaves) |
+| Groups | [live goods](/Tarnholm/ris-wiki/wiki/trade-goods#groups), [slaves](/Tarnholm/ris-wiki/wiki/trade-goods#groups) |
 
 ## What it does
 

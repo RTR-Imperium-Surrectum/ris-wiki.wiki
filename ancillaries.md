@@ -24,14 +24,32 @@ around him, and members can be traded between characters who meet.
 
 ### The dictionary — every other member, by first letter
 
-| | | | | |
-|---|---|---|---|---|
-| [**A**](/Tarnholm/ris-wiki/wiki/ancillaries-a) · 74 | [**B**](/Tarnholm/ris-wiki/wiki/ancillaries-b) · 29 | [**C**](/Tarnholm/ris-wiki/wiki/ancillaries-c) · 70 | [**D**](/Tarnholm/ris-wiki/wiki/ancillaries-d) · 33 | [**E**](/Tarnholm/ris-wiki/wiki/ancillaries-e) · 42 |
-| [**F**](/Tarnholm/ris-wiki/wiki/ancillaries-f) · 21 | [**G**](/Tarnholm/ris-wiki/wiki/ancillaries-g) · 50 | [**H**](/Tarnholm/ris-wiki/wiki/ancillaries-h) · 59 | [**I**](/Tarnholm/ris-wiki/wiki/ancillaries-i) · 29 | [**J**](/Tarnholm/ris-wiki/wiki/ancillaries-j) · 3 |
-| [**K**](/Tarnholm/ris-wiki/wiki/ancillaries-k) · 4 | [**L**](/Tarnholm/ris-wiki/wiki/ancillaries-l) · 36 | [**M**](/Tarnholm/ris-wiki/wiki/ancillaries-m) · 57 | [**N**](/Tarnholm/ris-wiki/wiki/ancillaries-n) · 18 | [**O**](/Tarnholm/ris-wiki/wiki/ancillaries-o) · 13 |
-| [**P**](/Tarnholm/ris-wiki/wiki/ancillaries-p) · 78 | [**Q**](/Tarnholm/ris-wiki/wiki/ancillaries-q) · 8 | [**R**](/Tarnholm/ris-wiki/wiki/ancillaries-r) · 16 | [**S**](/Tarnholm/ris-wiki/wiki/ancillaries-s) · 87 | [**T**](/Tarnholm/ris-wiki/wiki/ancillaries-t) · 49 |
-| [**U**](/Tarnholm/ris-wiki/wiki/ancillaries-u) · 1 | [**V**](/Tarnholm/ris-wiki/wiki/ancillaries-v) · 18 | [**W**](/Tarnholm/ris-wiki/wiki/ancillaries-w) · 23 | [**X**](/Tarnholm/ris-wiki/wiki/ancillaries-x) · 4 | [**Y**](/Tarnholm/ris-wiki/wiki/ancillaries-y) · 1 |
-| [**Z**](/Tarnholm/ris-wiki/wiki/ancillaries-z) · 10 |
+- [**A**](/Tarnholm/ris-wiki/wiki/ancillaries-a) — 74 members
+- [**B**](/Tarnholm/ris-wiki/wiki/ancillaries-b) — 29 members
+- [**C**](/Tarnholm/ris-wiki/wiki/ancillaries-c) — 70 members
+- [**D**](/Tarnholm/ris-wiki/wiki/ancillaries-d) — 33 members
+- [**E**](/Tarnholm/ris-wiki/wiki/ancillaries-e) — 42 members
+- [**F**](/Tarnholm/ris-wiki/wiki/ancillaries-f) — 21 members
+- [**G**](/Tarnholm/ris-wiki/wiki/ancillaries-g) — 50 members
+- [**H**](/Tarnholm/ris-wiki/wiki/ancillaries-h) — 59 members
+- [**I**](/Tarnholm/ris-wiki/wiki/ancillaries-i) — 29 members
+- [**J**](/Tarnholm/ris-wiki/wiki/ancillaries-j) — 3 members
+- [**K**](/Tarnholm/ris-wiki/wiki/ancillaries-k) — 4 members
+- [**L**](/Tarnholm/ris-wiki/wiki/ancillaries-l) — 36 members
+- [**M**](/Tarnholm/ris-wiki/wiki/ancillaries-m) — 57 members
+- [**N**](/Tarnholm/ris-wiki/wiki/ancillaries-n) — 18 members
+- [**O**](/Tarnholm/ris-wiki/wiki/ancillaries-o) — 13 members
+- [**P**](/Tarnholm/ris-wiki/wiki/ancillaries-p) — 78 members
+- [**Q**](/Tarnholm/ris-wiki/wiki/ancillaries-q) — 8 members
+- [**R**](/Tarnholm/ris-wiki/wiki/ancillaries-r) — 16 members
+- [**S**](/Tarnholm/ris-wiki/wiki/ancillaries-s) — 87 members
+- [**T**](/Tarnholm/ris-wiki/wiki/ancillaries-t) — 49 members
+- [**U**](/Tarnholm/ris-wiki/wiki/ancillaries-u) — 1 member
+- [**V**](/Tarnholm/ris-wiki/wiki/ancillaries-v) — 18 members
+- [**W**](/Tarnholm/ris-wiki/wiki/ancillaries-w) — 23 members
+- [**X**](/Tarnholm/ris-wiki/wiki/ancillaries-x) — 4 members
+- [**Y**](/Tarnholm/ris-wiki/wiki/ancillaries-y) — 1 member
+- [**Z**](/Tarnholm/ris-wiki/wiki/ancillaries-z) — 10 members
 
 ## What retinue touches
 

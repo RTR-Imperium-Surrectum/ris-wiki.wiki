@@ -11,7 +11,7 @@
 | Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
 | Tier | **4** |
 | Trade value | **2** |
-| Groups | [building supplies](/Tarnholm/ris-wiki/wiki/trade-goods#building-supplies) |
+| Groups | [building supplies](/Tarnholm/ris-wiki/wiki/trade-goods#groups) |
 
 ## What it does
 

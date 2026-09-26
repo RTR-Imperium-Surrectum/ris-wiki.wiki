@@ -144,7 +144,7 @@ belief is a number a settlement carries, not a key that opens anything._
 | Hidden at zero presence | yes |
 | Unrest message | “Ethiopian culture is causing unrest in this settlement” |
 
-Every one of the 53 beliefs RIS declares sets both multipliers to **0**. No belief in this mod creates unrest against another, whether they share a group or not — the religious tension of the base game is switched off across the board, and what the belief system is used for instead is the numbers above.
+Every one of the 51 beliefs RIS declares sets both multipliers to **0**. No belief in this mod creates unrest against another, whether they share a group or not — the religious tension of the base game is switched off across the board, and what the belief system is used for instead is the numbers above.
 
 ## Its group
 

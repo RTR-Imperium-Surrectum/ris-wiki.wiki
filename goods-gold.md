@@ -13,7 +13,7 @@
 | Subtype | **Mineable** — the mines chain can be built at the settlement that holds it. |
 | Tier | **5** |
 | Trade value | **3** |
-| Groups | [precious minerals](/Tarnholm/ris-wiki/wiki/trade-goods#precious-minerals), [all minerals](/Tarnholm/ris-wiki/wiki/trade-goods#all-minerals) |
+| Groups | [precious minerals](/Tarnholm/ris-wiki/wiki/trade-goods#groups), [all minerals](/Tarnholm/ris-wiki/wiki/trade-goods#groups) |
 | When mined | Gold Mine: A valuable source of income |
 
 ## What it does

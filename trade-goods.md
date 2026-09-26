@@ -71,68 +71,24 @@ number that varies, since a good is placed at most once per region (the single e
 
 ## Groups
 
-The mod puts some goods into **15** named groups.
-None of those 15 names is used as a condition anywhere — every condition in the mod names a single good — so a group is a classification the mod declares rather than a mechanic.
-**22** of the 46 goods are in no group at all.
+The mod sorts some goods into groups:
 
-### all minerals
-
-[Gold](/Tarnholm/ris-wiki/wiki/goods-gold) · [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) · [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) · [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) · [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) · [Lead](/Tarnholm/ris-wiki/wiki/goods-lead)
-
-### base minerals
-
-[Iron](/Tarnholm/ris-wiki/wiki/goods-iron) · [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) · [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) · [Lead](/Tarnholm/ris-wiki/wiki/goods-lead)
-
-### fun
-
-[Grapes](/Tarnholm/ris-wiki/wiki/goods-wine) · [Textiles](/Tarnholm/ris-wiki/wiki/goods-textiles) · [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) · [Silk](/Tarnholm/ris-wiki/wiki/goods-silk)
-
-### rarities
-
-[Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) · [Incense](/Tarnholm/ris-wiki/wiki/goods-incense) · [Silk](/Tarnholm/ris-wiki/wiki/goods-silk) · [Amber](/Tarnholm/ris-wiki/wiki/goods-amber)
-
-### agricultural goods
-
-[Grain](/Tarnholm/ris-wiki/wiki/goods-grain) · [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) · [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine)
-
-### fabrics dyes
-
-[Textiles](/Tarnholm/ris-wiki/wiki/goods-textiles) · [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) · [Silk](/Tarnholm/ris-wiki/wiki/goods-silk)
-
-### live goods
-
-[Slaves](/Tarnholm/ris-wiki/wiki/goods-slaves) · [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) · [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals)
-
-### ambience
-
-[Old Shipwreck](/Tarnholm/ris-wiki/wiki/goods-shipwrecks) · [Aqueduct](/Tarnholm/ris-wiki/wiki/goods-aqueduct)
-
-### building supplies
-
-[Timber](/Tarnholm/ris-wiki/wiki/goods-timber) · [Marble](/Tarnholm/ris-wiki/wiki/goods-marble)
-
-### healing
-
-[Incense](/Tarnholm/ris-wiki/wiki/goods-incense) · [Amber](/Tarnholm/ris-wiki/wiki/goods-amber)
-
-### homewares
-
-[Pottery](/Tarnholm/ris-wiki/wiki/goods-pottery) · [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
-
-### hunting
-
-[Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) · [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
-
-### one god
-
-[Incense](/Tarnholm/ris-wiki/wiki/goods-incense) · [Silk](/Tarnholm/ris-wiki/wiki/goods-silk)
-
-### precious minerals
-
-[Gold](/Tarnholm/ris-wiki/wiki/goods-gold) · [Silver](/Tarnholm/ris-wiki/wiki/goods-silver)
-
-### slaves
-
-[Slaves](/Tarnholm/ris-wiki/wiki/goods-slaves) · [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade)
+| Group | Goods |
+|---|---|
+| **Agricultural goods** | [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) · [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) · [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine) |
+| **All minerals** | [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) · [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) · [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) · [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) · [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) · [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) |
+| **Ambience** | [Old Shipwreck](/Tarnholm/ris-wiki/wiki/goods-shipwrecks) · [Aqueduct](/Tarnholm/ris-wiki/wiki/goods-aqueduct) |
+| **Base minerals** | [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) · [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) · [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) · [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) |
+| **Building supplies** | [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) · [Marble](/Tarnholm/ris-wiki/wiki/goods-marble) |
+| **Fabrics dyes** | [Textiles](/Tarnholm/ris-wiki/wiki/goods-textiles) · [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) · [Silk](/Tarnholm/ris-wiki/wiki/goods-silk) |
+| **Fun** | [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine) · [Textiles](/Tarnholm/ris-wiki/wiki/goods-textiles) · [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) · [Silk](/Tarnholm/ris-wiki/wiki/goods-silk) |
+| **Healing** | [Incense](/Tarnholm/ris-wiki/wiki/goods-incense) · [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) |
+| **Homewares** | [Pottery](/Tarnholm/ris-wiki/wiki/goods-pottery) · [Glass](/Tarnholm/ris-wiki/wiki/goods-glass) |
+| **Hunting** | [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) · [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) |
+| **Live goods** | [Slaves](/Tarnholm/ris-wiki/wiki/goods-slaves) · [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) · [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) |
+| **One god** | [Incense](/Tarnholm/ris-wiki/wiki/goods-incense) · [Silk](/Tarnholm/ris-wiki/wiki/goods-silk) |
+| **Precious minerals** | [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) · [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) |
+| **Rarities** | [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) · [Incense](/Tarnholm/ris-wiki/wiki/goods-incense) · [Silk](/Tarnholm/ris-wiki/wiki/goods-silk) · [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) |
+| **Slaves** | [Slaves](/Tarnholm/ris-wiki/wiki/goods-slaves) · [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

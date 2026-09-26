@@ -11,7 +11,7 @@
 | Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
 | Tier | **3** |
 | Trade value | **2** |
-| Groups | [homewares](/Tarnholm/ris-wiki/wiki/trade-goods#homewares) |
+| Groups | [homewares](/Tarnholm/ris-wiki/wiki/trade-goods#groups) |
 
 ## What it does
 

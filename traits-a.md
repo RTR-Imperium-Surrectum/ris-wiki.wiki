@@ -1847,9 +1847,9 @@ Appears on every character, agents included · **3** levels · pulls against [It
 
 | Level | At points | Effects |
 |---|---:|---|
-| **Anatolian Culture** | 1 | +1 [Anatolian](/Tarnholm/ris-wiki/wiki/religions-anatolian) belief |
-| **True Anatolian** | 5 | +10 Trading, +1 [Anatolian](/Tarnholm/ris-wiki/wiki/religions-anatolian) belief |
-| **Respected Anatolian** | 12 | +1 Siege Defence, +10 Trading, +1 [Anatolian](/Tarnholm/ris-wiki/wiki/religions-anatolian) belief |
+| **Anatolian Culture** | 1 | +1 anatolian belief |
+| **True Anatolian** | 5 | +10 Trading, +1 anatolian belief |
+| **Respected Anatolian** | 12 | +1 Siege Defence, +10 Trading, +1 anatolian belief |
 
 <details>
 <summary>What the game says at each level</summary>

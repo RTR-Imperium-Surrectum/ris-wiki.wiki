@@ -11,7 +11,7 @@
 | Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
 | Tier | **2** |
 | Trade value | **1** |
-| Groups | [agricultural goods](/Tarnholm/ris-wiki/wiki/trade-goods#agricultural-goods) |
+| Groups | [agricultural goods](/Tarnholm/ris-wiki/wiki/trade-goods#groups) |
 
 ## What it does
 

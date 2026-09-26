@@ -32,13 +32,31 @@ never sees; they are counted here and excluded everywhere else.
 
 ### The dictionary — every other trait, by first letter
 
-| | | | | |
-|---|---|---|---|---|
-| [**A**](/Tarnholm/ris-wiki/wiki/traits-a) · 128 | [**B**](/Tarnholm/ris-wiki/wiki/traits-b) · 54 | [**C**](/Tarnholm/ris-wiki/wiki/traits-c) · 165 | [**D**](/Tarnholm/ris-wiki/wiki/traits-d) · 67 | [**E**](/Tarnholm/ris-wiki/wiki/traits-e) · 87 |
-| [**F**](/Tarnholm/ris-wiki/wiki/traits-f) · 75 | [**G**](/Tarnholm/ris-wiki/wiki/traits-g) · 38 | [**H**](/Tarnholm/ris-wiki/wiki/traits-h) · 58 | [**I**](/Tarnholm/ris-wiki/wiki/traits-i) · 55 | [**J**](/Tarnholm/ris-wiki/wiki/traits-j) · 5 |
-| [**K**](/Tarnholm/ris-wiki/wiki/traits-k) · 47 | [**L**](/Tarnholm/ris-wiki/wiki/traits-l) · 83 | [**M**](/Tarnholm/ris-wiki/wiki/traits-m) · 65 | [**N**](/Tarnholm/ris-wiki/wiki/traits-n) · 46 | [**O**](/Tarnholm/ris-wiki/wiki/traits-o) · 42 |
-| [**P**](/Tarnholm/ris-wiki/wiki/traits-p) · 181 | [**Q**](/Tarnholm/ris-wiki/wiki/traits-q) · 1 | [**R**](/Tarnholm/ris-wiki/wiki/traits-r) · 42 | [**S**](/Tarnholm/ris-wiki/wiki/traits-s) · 106 | [**T**](/Tarnholm/ris-wiki/wiki/traits-t) · 78 |
-| [**U**](/Tarnholm/ris-wiki/wiki/traits-u) · 27 | [**V**](/Tarnholm/ris-wiki/wiki/traits-v) · 26 | [**W**](/Tarnholm/ris-wiki/wiki/traits-w) · 20 | [**Y**](/Tarnholm/ris-wiki/wiki/traits-y) · 1 | [**Z**](/Tarnholm/ris-wiki/wiki/traits-z) · 1 |
+- [**A**](/Tarnholm/ris-wiki/wiki/traits-a) — 128 traits
+- [**B**](/Tarnholm/ris-wiki/wiki/traits-b) — 54 traits
+- [**C**](/Tarnholm/ris-wiki/wiki/traits-c) — 165 traits
+- [**D**](/Tarnholm/ris-wiki/wiki/traits-d) — 67 traits
+- [**E**](/Tarnholm/ris-wiki/wiki/traits-e) — 87 traits
+- [**F**](/Tarnholm/ris-wiki/wiki/traits-f) — 75 traits
+- [**G**](/Tarnholm/ris-wiki/wiki/traits-g) — 38 traits
+- [**H**](/Tarnholm/ris-wiki/wiki/traits-h) — 58 traits
+- [**I**](/Tarnholm/ris-wiki/wiki/traits-i) — 55 traits
+- [**J**](/Tarnholm/ris-wiki/wiki/traits-j) — 5 traits
+- [**K**](/Tarnholm/ris-wiki/wiki/traits-k) — 47 traits
+- [**L**](/Tarnholm/ris-wiki/wiki/traits-l) — 83 traits
+- [**M**](/Tarnholm/ris-wiki/wiki/traits-m) — 65 traits
+- [**N**](/Tarnholm/ris-wiki/wiki/traits-n) — 46 traits
+- [**O**](/Tarnholm/ris-wiki/wiki/traits-o) — 42 traits
+- [**P**](/Tarnholm/ris-wiki/wiki/traits-p) — 181 traits
+- [**Q**](/Tarnholm/ris-wiki/wiki/traits-q) — 1 trait
+- [**R**](/Tarnholm/ris-wiki/wiki/traits-r) — 42 traits
+- [**S**](/Tarnholm/ris-wiki/wiki/traits-s) — 106 traits
+- [**T**](/Tarnholm/ris-wiki/wiki/traits-t) — 78 traits
+- [**U**](/Tarnholm/ris-wiki/wiki/traits-u) — 27 traits
+- [**V**](/Tarnholm/ris-wiki/wiki/traits-v) — 26 traits
+- [**W**](/Tarnholm/ris-wiki/wiki/traits-w) — 20 traits
+- [**Y**](/Tarnholm/ris-wiki/wiki/traits-y) — 1 trait
+- [**Z**](/Tarnholm/ris-wiki/wiki/traits-z) — 1 trait
 
 ## What traits touch
 

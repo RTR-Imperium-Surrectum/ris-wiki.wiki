@@ -11,7 +11,7 @@
 | Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
 | Tier | **5** |
 | Trade value | **3** |
-| Groups | [rarities](/Tarnholm/ris-wiki/wiki/trade-goods#rarities), [one god](/Tarnholm/ris-wiki/wiki/trade-goods#one-god), [healing](/Tarnholm/ris-wiki/wiki/trade-goods#healing) |
+| Groups | [rarities](/Tarnholm/ris-wiki/wiki/trade-goods#groups), [one god](/Tarnholm/ris-wiki/wiki/trade-goods#groups), [healing](/Tarnholm/ris-wiki/wiki/trade-goods#groups) |
 
 ## What it does
 
