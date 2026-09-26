@@ -59,6 +59,8 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 
 **What it does**
 
+> **"True income is below \| IGNORE:" on the building card.** The number the game prints after that label is this level's mining value (listed below as *mining income*, or as a *mine resource* bonus added to the mine's), and it is a multiplier, not money. Each turn the settlement earns 5 × that value × the worth of the region's minerals (each mineral's trade value times how much of it the region holds). The mod labels the raw number IGNORE because the money you actually get is written out on the card lines underneath it: *Mining income from …: +N per turn*.
+
 - -2 public order (happiness)
 - -1 population growth
 
@@ -171,6 +173,8 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 </details>
 
 **What it does**
+
+> **"True income is below \| IGNORE:" on the building card.** The number the game prints after that label is this level's mining value (listed below as *mining income*, or as a *mine resource* bonus added to the mine's), and it is a multiplier, not money. Each turn the settlement earns 5 × that value × the worth of the region's minerals (each mineral's trade value times how much of it the region holds). The mod labels the raw number IGNORE because the money you actually get is written out on the card lines underneath it: *Mining income from …: +N per turn*.
 
 - -4 public order (happiness)
 - -2 population growth
