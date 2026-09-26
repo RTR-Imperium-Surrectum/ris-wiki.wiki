@@ -2,12 +2,11 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `w_hellenistic`, localised from `W_HELLENISTIC`. **5** factions · **53** of 1,306 provinces at the campaign start · **52** building levels · **4** units
+**5** factions · **53** settlements at the start · **52** buildings of its own · **4** units of its own
 
+## Factions
 
-## The factions in it
-
-**5** of the 239 factions are Western Hellenistic. Between them they hold **53** of the 1,306 settlements the campaign file places — **4.1%** of the map at turn 0. 1 of them cannot be played and are documented together on [factions you cannot play](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+**5** factions are Western Hellenistic, holding **53** settlements at the start of the campaign (4.1% of the map). One of them is not playable; see [factions you cannot play](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
@@ -15,11 +14,11 @@ Internal token `w_hellenistic`, localised from `W_HELLENISTIC`. **5** factions �
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/epirus.png" alt="" width="24" height="24" style="vertical-align:middle"> [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | 9 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/epirote.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Epirote**](/Tarnholm/ris-wiki/wiki/religions-epirote) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bosporan.png" alt="" width="24" height="24" style="vertical-align:middle"> [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | 8 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/bosporan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Bosporan**](/Tarnholm/ris-wiki/wiki/religions-bosporan) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/pergamon.png" alt="" width="24" height="24" style="vertical-align:middle"> [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | 2 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Macedonian**](/Tarnholm/ris-wiki/wiki/religions-macedonian) |
-| [Hellenistic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | — | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Macedonian**](/Tarnholm/ris-wiki/wiki/religions-macedonian) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/hellenistic_rebels.png" alt="" width="24" height="24" style="vertical-align:middle"> [Hellenistic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | — | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Macedonian**](/Tarnholm/ris-wiki/wiki/religions-macedonian) |
 
 ## What its factions believe
 
-Every faction has a default belief. The 5 Western Hellenistic factions spread across **3** of them. Culture and belief are separate axes in RIS: a culture does not fix a belief.
+Its factions follow **3** different beliefs: a culture does not decide a faction's religion.
 
 | Belief | Factions | Who |
 |---|---:|---|
@@ -27,33 +26,14 @@ Every faction has a default belief. The 5 Western Hellenistic factions spread ac
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/bosporan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Bosporan**](/Tarnholm/ris-wiki/wiki/religions-bosporan) | 1 | Bosporans |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/epirote.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Epirote**](/Tarnholm/ris-wiki/wiki/religions-epirote) | 1 | Epirus |
 
-## What its settlements look like
+## Buildings only Western Hellenistic factions can build
 
-**This culture has no strategy-map buildings, walls or settlement card of its own.** Only **8** of the 22 cultures do — `roman`, `barbarian`, `carthaginian`, `greek`, `egyptian`, `eastern`, `scythian`, `illyrian`. What its settlements are drawn with instead is **not determined**.
-
-This culture has a settlement card of its own for **6** sizes, from the `greek` UI art family, and none of those files is in the mod folder — they come from the base game's own art.
-
-Its fort and watchtower are drawn from the same `greek` art, with the `watchtower_roman.CAS` watchtower model.
-
-## How far its settlements can grow
-
-This culture's ladder is [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city), topping out at **Huge city**.
-Every one of the 22 cultures declares the same six rungs with the same population figures, so this is not something that tells one culture from another. The numbers are on the [settlement size pages](/Tarnholm/ris-wiki/wiki/sizes).
-
-Its unrest factors are squalor rate **2300**, overcrowding rate **500**, capital distance multiplier **0.2**, which is what all 22 cultures declare.
-
-## What it lets you build
-
-### Government levels — 0
-
-_No government level names this culture._
-
-### Other building levels — 52
+**52** building levels are open only to Western Hellenistic factions.
 
 <details>
-<summary>The 52 levels</summary>
+<summary>The 52 buildings</summary>
 
-| | Level | Chain |
+| | Building | Chain |
 |:-:|---|---|
 |  | [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 |  | [**Acropolis of Athens**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
@@ -110,13 +90,9 @@ _No government level names this culture._
 
 </details>
 
-### What it blocks — 0
+## Units only Western Hellenistic factions can raise
 
-_No building level in the mod excludes this culture._
-
-## What it lets you raise
-
-**4** unit types name this culture in a recruitment gate, out of the 749 distinct units the mod's 29,841 `recruit` lines name. These are the ones open to a Western Hellenistic faction *because* it is Western Hellenistic — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**4** units are open to a faction *because* it is Western Hellenistic. A faction's full roster, and the regional units it can raise where it holds the right province, are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|
@@ -125,14 +101,14 @@ _No building level in the mod excludes this culture._
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_quinquireme.png" alt="" width="41" height="56"> | [**Quinquiremes**](/Tarnholm/ris-wiki/wiki/units-naval_quinquireme) | [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_trireme.png" alt="" width="41" height="56"> | [**Triremes**](/Tarnholm/ris-wiki/wiki/units-naval_trireme) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 
-Carrying this culture also **withholds 1** unit type a broader gate would otherwise give: [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi).
+Being Western Hellenistic also rules out this unit: [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi).
 
-## Numbers keyed on it
+## Bonuses for being Western Hellenistic
 
-**78** numeric effects are granted specifically because a settlement's owner is Western Hellenistic.
+These bonuses apply in a settlement only when its owner is Western Hellenistic.
 
 <details>
-<summary>The 78 effects</summary>
+<summary>The 78 bonuses</summary>
 
 | Effect | Where |
 |---|---|
@@ -217,7 +193,7 @@ Carrying this culture also **withholds 1** unit type a broader gate would otherw
 
 </details>
 
-**12** further effects are granted only where the owner is *not* Western Hellenistic.
+And these apply only when the owner is *not* Western Hellenistic:
 
 | Effect | Where |
 |---|---|
@@ -234,17 +210,18 @@ Carrying this culture also **withholds 1** unit type a broader gate would otherw
 | public order (happiness) +2 | [**Paradise of Daphne**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 | public order (happiness) +5 | [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
 
-## Its own character in the files
+## Agents and forts
 
-| | |
-|---|---|
-| Portrait set | `greek` |
-| Counted as civilised | yes |
-| AI assist threshold | 0 |
-| Fort cost | 3,000 |
-| Watchtower cost | 1,000 |
-| Agents | spy 800, assassin 1,000, diplomat 750, merchant 750, admiral 200 |
+What it costs a Western Hellenistic faction to recruit an agent or put up a fort.
 
-16 of the 22 cultures share this `civilised` setting and 6 share this portrait set.
+| | Cost |
+|---|---:|
+| Spy | 800 dn |
+| Assassin | 1,000 dn |
+| Diplomat | 750 dn |
+| Merchant | 750 dn |
+| Admiral | 200 dn |
+| Fort | 3,000 dn |
+| Watchtower | 1,000 dn |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

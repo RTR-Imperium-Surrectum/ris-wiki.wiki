@@ -2,12 +2,11 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `anatolian`, localised from `ANATOLIAN`. **5** factions · **2** of 1,306 provinces at the campaign start · **50** building levels · **3** units
+**5** factions · **2** settlements at the start · **50** buildings of its own · **3** units of its own
 
+## Factions
 
-## The factions in it
-
-**5** of the 239 factions are Anatolian. Between them they hold **2** of the 1,306 settlements the campaign file places — **0.2%** of the map at turn 0.
+**5** factions are Anatolian, holding **2** settlements at the start of the campaign (0.2% of the map).
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
@@ -19,7 +18,7 @@ Internal token `anatolian`, localised from `ANATOLIAN`. **5** factions · **2** 
 
 ## What its factions believe
 
-Every faction has a default belief. The 5 Anatolian factions spread across **5** of them. Culture and belief are separate axes in RIS: a culture does not fix a belief.
+Its factions follow **5** different beliefs: a culture does not decide a faction's religion.
 
 | Belief | Factions | Who |
 |---|---:|---|
@@ -29,33 +28,14 @@ Every faction has a default belief. The 5 Anatolian factions spread across **5**
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/paphlagonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Paphlagonian**](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) | 1 | Paphlagonia |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/pisidian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Pisidian**](/Tarnholm/ris-wiki/wiki/religions-pisidian) | 1 | Selge |
 
-## What its settlements look like
+## Buildings only Anatolian factions can build
 
-**This culture has no strategy-map buildings, walls or settlement card of its own.** Only **8** of the 22 cultures do — `roman`, `barbarian`, `carthaginian`, `greek`, `egyptian`, `eastern`, `scythian`, `illyrian`. What its settlements are drawn with instead is **not determined**.
-
-This culture has a settlement card of its own for **6** sizes, from the `greek` UI art family, and none of those files is in the mod folder — they come from the base game's own art.
-
-Its fort and watchtower are drawn from the same `greek` art, with the `watchtower_roman.CAS` watchtower model.
-
-## How far its settlements can grow
-
-This culture's ladder is [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city), topping out at **Huge city**.
-Every one of the 22 cultures declares the same six rungs with the same population figures, so this is not something that tells one culture from another. The numbers are on the [settlement size pages](/Tarnholm/ris-wiki/wiki/sizes).
-
-Its unrest factors are squalor rate **2300**, overcrowding rate **500**, capital distance multiplier **0.2**, which is what all 22 cultures declare.
-
-## What it lets you build
-
-### Government levels — 0
-
-_No government level names this culture._
-
-### Other building levels — 50
+**50** building levels are open only to Anatolian factions.
 
 <details>
-<summary>The 50 levels</summary>
+<summary>The 50 buildings</summary>
 
-| | Level | Chain |
+| | Building | Chain |
 |:-:|---|---|
 |  | [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 |  | [**Acropolis of Athens**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
@@ -110,13 +90,9 @@ _No government level names this culture._
 
 </details>
 
-### What it blocks — 0
+## Units only Anatolian factions can raise
 
-_No building level in the mod excludes this culture._
-
-## What it lets you raise
-
-**3** unit types name this culture in a recruitment gate, out of the 749 distinct units the mod's 29,841 `recruit` lines name. These are the ones open to a Anatolian faction *because* it is Anatolian — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**3** units are open to a faction *because* it is Anatolian. A faction's full roster, and the regional units it can raise where it holds the right province, are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|
@@ -124,14 +100,12 @@ _No building level in the mod excludes this culture._
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_quinquireme.png" alt="" width="41" height="56"> | [**Quinquiremes**](/Tarnholm/ris-wiki/wiki/units-naval_quinquireme) | [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_trireme.png" alt="" width="41" height="56"> | [**Triremes**](/Tarnholm/ris-wiki/wiki/units-naval_trireme) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 
+## Bonuses for being Anatolian
 
-
-## Numbers keyed on it
-
-**73** numeric effects are granted specifically because a settlement's owner is Anatolian.
+These bonuses apply in a settlement only when its owner is Anatolian.
 
 <details>
-<summary>The 73 effects</summary>
+<summary>The 73 bonuses</summary>
 
 | Effect | Where |
 |---|---|
@@ -211,7 +185,7 @@ _No building level in the mod excludes this culture._
 
 </details>
 
-**3** further effects are granted only where the owner is *not* Anatolian.
+And these apply only when the owner is *not* Anatolian:
 
 | Effect | Where |
 |---|---|
@@ -219,17 +193,18 @@ _No building level in the mod excludes this culture._
 | public order (law) +1 to +2 | [**Magnificent Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
 | public order (happiness) +5 | [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
 
-## Its own character in the files
+## Agents and forts
 
-| | |
-|---|---|
-| Portrait set | `greek` |
-| Counted as civilised | yes |
-| AI assist threshold | 0 |
-| Fort cost | 3,000 |
-| Watchtower cost | 1,000 |
-| Agents | spy 800, assassin 1,000, diplomat 750, merchant 750, admiral 200 |
+What it costs a Anatolian faction to recruit an agent or put up a fort.
 
-16 of the 22 cultures share this `civilised` setting and 6 share this portrait set.
+| | Cost |
+|---|---:|
+| Spy | 800 dn |
+| Assassin | 1,000 dn |
+| Diplomat | 750 dn |
+| Merchant | 750 dn |
+| Admiral | 200 dn |
+| Fort | 3,000 dn |
+| Watchtower | 1,000 dn |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

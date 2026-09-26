@@ -34,7 +34,7 @@ Internal token `judaean`, in the Judaean group. **10** of 1,312 regions · named
 
 | Region | Share |
 |---|---:|
-| [Judaeans Region](/Tarnholm/ris-wiki/wiki/regions-Judaeans_Region) | 100% |
+| Judaeans Region | 100% |
 | [Ioudaia](/Tarnholm/ris-wiki/wiki/regions-Ioudaia) | 85% |
 | [Paralia](/Tarnholm/ris-wiki/wiki/regions-Paralia) | 80% |
 | [Shamerayin](/Tarnholm/ris-wiki/wiki/regions-Shamerayin) | 75% |
@@ -47,7 +47,7 @@ Internal token `judaean`, in the Judaean group. **10** of 1,312 regions · named
 | [Ombites Nomos](/Tarnholm/ris-wiki/wiki/regions-Ombites_Nomos) | 10% |
 | [Abilene](/Tarnholm/ris-wiki/wiki/regions-Abilene) | 5% |
 
-The two vocabularies do not line up exactly. **2** regions name this people but carry no belief tag for it — [Abilene](/Tarnholm/ris-wiki/wiki/regions-Abilene), [Judaeans Region](/Tarnholm/ris-wiki/wiki/regions-Judaeans_Region). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
+The two vocabularies do not line up exactly. **2** regions name this people but carry no belief tag for it — [Abilene](/Tarnholm/ris-wiki/wiki/regions-Abilene), Judaeans Region. **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 

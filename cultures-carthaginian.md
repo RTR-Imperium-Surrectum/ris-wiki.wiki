@@ -2,12 +2,11 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `carthaginian`, localised from `CARTHAGINIAN`. **5** factions · **45** of 1,306 provinces at the campaign start · **51** building levels · **3** units
+**5** factions · **45** settlements at the start · **51** buildings of its own · **3** units of its own
 
+## Factions
 
-## The factions in it
-
-**5** of the 239 factions are Phoenician. Between them they hold **45** of the 1,306 settlements the campaign file places — **3.4%** of the map at turn 0.
+**5** factions are Phoenician, holding **45** settlements at the start of the campaign (3.4% of the map).
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
@@ -19,55 +18,20 @@ Internal token `carthaginian`, localised from `CARTHAGINIAN`. **5** factions · 
 
 ## What its factions believe
 
-Every faction has a default belief. All 5 Phoenician factions carry the same one. Culture and belief are separate axes in RIS: a culture does not fix a belief.
+All 5 of its factions follow the same belief.
 
 | Belief | Factions | Who |
 |---|---:|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Phoenician**](/Tarnholm/ris-wiki/wiki/religions-phoenician) | 5 | Carthage, Arados, Gades, Sidon, Tyre |
 
-## What its settlements look like
+## Buildings only Phoenician factions can build
 
-This culture has its own strategy-map buildings: **6** of the 6 rungs have a block, with **19** wall models between them, drawn from the `eastern` model set.
-
-Every rung of the ladder has a block, so nothing is missing between the two files for this culture.
+**51** building levels are open only to Phoenician factions.
 
 <details>
-<summary>What is drawn at each size (6)</summary>
+<summary>The 51 buildings</summary>
 
-| Size | Buildings model | Wall models | UI card |
-|---|---|---:|---|
-| [Village](/Tarnholm/ris-wiki/wiki/sizes-village) | `eastern_village_buildings.CAS` | — | `eastern-egyptian_village.tga` |
-| [Town](/Tarnholm/ris-wiki/wiki/sizes-town) | `eastern_town_buildings.CAS` | 3 | `eastern-egyptian_town.tga` |
-| [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) | `eastern_large_town_buildings.CAS` | 3 | `eastern-egyptian_large_town.tga` |
-| [City](/Tarnholm/ris-wiki/wiki/sizes-city) | `eastern_city_buildings.CAS` | 4 | `eastern-egyptian_city.tga` |
-| [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) | `eastern_large_city_buildings.CAS` | 4 | `eastern-egyptian_large_city.tga` |
-| [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) | `eastern_huge_city_buildings.CAS` | 5 | `eastern-egyptian_huge_city.tga` |
-
-</details>
-
-This culture has a settlement card of its own for **6** sizes, from the `carthaginian` UI art family, and none of those files is in the mod folder — they come from the base game's own art.
-
-Its fort and watchtower are drawn from the same `carthaginian` art, with the `watchtower_eastern.CAS` watchtower model.
-
-## How far its settlements can grow
-
-This culture's ladder is [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city), topping out at **Huge city**.
-Every one of the 22 cultures declares the same six rungs with the same population figures, so this is not something that tells one culture from another. The numbers are on the [settlement size pages](/Tarnholm/ris-wiki/wiki/sizes).
-
-Its unrest factors are squalor rate **2300**, overcrowding rate **500**, capital distance multiplier **0.2**, which is what all 22 cultures declare.
-
-## What it lets you build
-
-### Government levels — 0
-
-_No government level names this culture._
-
-### Other building levels — 51
-
-<details>
-<summary>The 51 levels</summary>
-
-| | Level | Chain |
+| | Building | Chain |
 |:-:|---|---|
 |  | [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 |  | [**Acropolis of Athens**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
@@ -123,13 +87,9 @@ _No government level names this culture._
 
 </details>
 
-### What it blocks — 0
+## Units only Phoenician factions can raise
 
-_No building level in the mod excludes this culture._
-
-## What it lets you raise
-
-**3** unit types name this culture in a recruitment gate, out of the 749 distinct units the mod's 29,841 `recruit` lines name. These are the ones open to a Phoenician faction *because* it is Phoenician — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**3** units are open to a faction *because* it is Phoenician. A faction's full roster, and the regional units it can raise where it holds the right province, are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|
@@ -137,14 +97,12 @@ _No building level in the mod excludes this culture._
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_quinquireme.png" alt="" width="41" height="56"> | [**Quinquiremes**](/Tarnholm/ris-wiki/wiki/units-naval_quinquireme) | [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_trireme.png" alt="" width="41" height="56"> | [**Triremes**](/Tarnholm/ris-wiki/wiki/units-naval_trireme) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 
+## Bonuses for being Phoenician
 
-
-## Numbers keyed on it
-
-**82** numeric effects are granted specifically because a settlement's owner is Phoenician.
+These bonuses apply in a settlement only when its owner is Phoenician.
 
 <details>
-<summary>The 82 effects</summary>
+<summary>The 82 bonuses</summary>
 
 | Effect | Where |
 |---|---|
@@ -233,7 +191,7 @@ _No building level in the mod excludes this culture._
 
 </details>
 
-**3** further effects are granted only where the owner is *not* Phoenician.
+And these apply only when the owner is *not* Phoenician:
 
 | Effect | Where |
 |---|---|
@@ -241,17 +199,18 @@ _No building level in the mod excludes this culture._
 | public order (law) +1 to +2 | [**Magnificent Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
 | public order (happiness) +5 | [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
 
-## Its own character in the files
+## Agents and forts
 
-| | |
-|---|---|
-| Portrait set | `eastern` |
-| Counted as civilised | yes |
-| AI assist threshold | 0 |
-| Fort cost | 3,000 |
-| Watchtower cost | 1,000 |
-| Agents | spy 800, assassin 1,000, diplomat 750, merchant 750, admiral 200 |
+What it costs a Phoenician faction to recruit an agent or put up a fort.
 
-16 of the 22 cultures share this `civilised` setting and 7 share this portrait set.
+| | Cost |
+|---|---:|
+| Spy | 800 dn |
+| Assassin | 1,000 dn |
+| Diplomat | 750 dn |
+| Merchant | 750 dn |
+| Admiral | 200 dn |
+| Fort | 3,000 dn |
+| Watchtower | 1,000 dn |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -2,12 +2,11 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `iberian`, localised from `IBERIAN`. **10** factions · **13** of 1,306 provinces at the campaign start · **45** building levels · **2** units
+**10** factions · **13** settlements at the start · **45** buildings of its own · **2** units of its own
 
+## Factions
 
-## The factions in it
-
-**10** of the 239 factions are Iberian. Between them they hold **13** of the 1,306 settlements the campaign file places — **1.0%** of the map at turn 0.
+**10** factions are Iberian, holding **13** settlements at the start of the campaign (1.0% of the map).
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
@@ -24,39 +23,20 @@ Internal token `iberian`, localised from `IBERIAN`. **10** factions · **13** of
 
 ## What its factions believe
 
-Every faction has a default belief. All 10 Iberian factions carry the same one. Culture and belief are separate axes in RIS: a culture does not fix a belief.
+All 10 of its factions follow the same belief.
 
 | Belief | Factions | Who |
 |---|---:|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Iberian**](/Tarnholm/ris-wiki/wiki/religions-iberian) | 10 | Ilergetes, Oretani, Sardinians, Arse, Asta, Basti, Carmo, Edeta, Ilici, Lacetani |
 
-## What its settlements look like
+## Buildings only Iberian factions can build
 
-**This culture has no strategy-map buildings, walls or settlement card of its own.** Only **8** of the 22 cultures do — `roman`, `barbarian`, `carthaginian`, `greek`, `egyptian`, `eastern`, `scythian`, `illyrian`. What its settlements are drawn with instead is **not determined**.
-
-This culture has a settlement card of its own for **6** sizes, from the `carthaginian` UI art family, and none of those files is in the mod folder — they come from the base game's own art.
-
-Its fort and watchtower are drawn from the same `carthaginian` art, with the `watchtower_eastern.CAS` watchtower model.
-
-## How far its settlements can grow
-
-This culture's ladder is [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city), topping out at **Huge city**.
-Every one of the 22 cultures declares the same six rungs with the same population figures, so this is not something that tells one culture from another. The numbers are on the [settlement size pages](/Tarnholm/ris-wiki/wiki/sizes).
-
-Its unrest factors are squalor rate **2300**, overcrowding rate **500**, capital distance multiplier **0.2**, which is what all 22 cultures declare.
-
-## What it lets you build
-
-### Government levels — 0
-
-_No government level names this culture._
-
-### Other building levels — 45
+**45** building levels are open only to Iberian factions.
 
 <details>
-<summary>The 45 levels</summary>
+<summary>The 45 buildings</summary>
 
-| | Level | Chain |
+| | Building | Chain |
 |:-:|---|---|
 |  | [**Acropolis of Athens**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 |  | [**Capitoline Temple of Jupiter Optimus Maximus**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
@@ -106,27 +86,25 @@ _No government level names this culture._
 
 </details>
 
-### What it blocks — 3
+## Buildings Iberian factions cannot build
 
-**3** building levels are written so that being Iberian rules them out: [**Aqueduct (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Healing Sanctuary (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [**Public Baths (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health).
+[**Aqueduct (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Healing Sanctuary (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [**Public Baths (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health).
 
-## What it lets you raise
+## Units only Iberian factions can raise
 
-**2** unit types name this culture in a recruitment gate, out of the 749 distinct units the mod's 29,841 `recruit` lines name. These are the ones open to a Iberian faction *because* it is Iberian — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**2** units are open to a faction *because* it is Iberian. A faction's full roster, and the regional units it can raise where it holds the right province, are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_boats.png" alt="" width="41" height="56"> | [**Boats**](/Tarnholm/ris-wiki/wiki/units-naval_boats) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_large_boats.png" alt="" width="41" height="56"> | [**Large Boats**](/Tarnholm/ris-wiki/wiki/units-naval_large_boats) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 
+## Bonuses for being Iberian
 
-
-## Numbers keyed on it
-
-**77** numeric effects are granted specifically because a settlement's owner is Iberian.
+These bonuses apply in a settlement only when its owner is Iberian.
 
 <details>
-<summary>The 77 effects</summary>
+<summary>The 77 bonuses</summary>
 
 | Effect | Where |
 |---|---|
@@ -210,24 +188,25 @@ _No government level names this culture._
 
 </details>
 
-**2** further effects are granted only where the owner is *not* Iberian.
+And these apply only when the owner is *not* Iberian:
 
 | Effect | Where |
 |---|---|
 | public order (law) +2 to +3 | [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
 | public order (law) +1 to +2 | [**Magnificent Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
 
-## Its own character in the files
+## Agents and forts
 
-| | |
-|---|---|
-| Portrait set | `eastern` |
-| Counted as civilised | yes |
-| AI assist threshold | 0 |
-| Fort cost | 3,000 |
-| Watchtower cost | 1,000 |
-| Agents | spy 800, assassin 1,000, diplomat 750, merchant 750, admiral 200 |
+What it costs a Iberian faction to recruit an agent or put up a fort.
 
-16 of the 22 cultures share this `civilised` setting and 7 share this portrait set.
+| | Cost |
+|---|---:|
+| Spy | 800 dn |
+| Assassin | 1,000 dn |
+| Diplomat | 750 dn |
+| Merchant | 750 dn |
+| Admiral | 200 dn |
+| Fort | 3,000 dn |
+| Watchtower | 1,000 dn |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

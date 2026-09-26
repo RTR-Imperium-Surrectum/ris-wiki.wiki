@@ -142,7 +142,7 @@ The two vocabularies do not line up exactly. **7** regions name this people but 
 
 | Faction | Culture | Provinces |
 |---|---|---:|
-| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 500 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 500 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/pentapolis.png" alt="" width="24" height="24" style="vertical-align:middle"> [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 5 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/athens.png" alt="" width="24" height="24" style="vertical-align:middle"> [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 3 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/emporion.png" alt="" width="24" height="24" style="vertical-align:middle"> [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 3 |
@@ -150,7 +150,7 @@ The two vocabularies do not line up exactly. **7** regions name this people but 
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chios.png" alt="" width="24" height="24" style="vertical-align:middle"> [Chios](/Tarnholm/ris-wiki/wiki/factions-chios) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cius.png" alt="" width="24" height="24" style="vertical-align:middle"> [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cyzicus.png" alt="" width="24" height="24" style="vertical-align:middle"> [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
-| [Dummies](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/dummies.png" alt="" width="24" height="24" style="vertical-align:middle"> [Dummies](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/histria.png" alt="" width="24" height="24" style="vertical-align:middle"> [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/olbia.png" alt="" width="24" height="24" style="vertical-align:middle"> [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/priene.png" alt="" width="24" height="24" style="vertical-align:middle"> [Priene](/Tarnholm/ris-wiki/wiki/factions-priene) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |

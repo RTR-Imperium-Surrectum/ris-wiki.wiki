@@ -2,12 +2,11 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `greek`, localised from `GREEK`. **38** factions · **76** of 1,306 provinces at the campaign start · **52** building levels · **4** units
+**38** factions · **76** settlements at the start · **52** buildings of its own · **4** units of its own
 
+## Factions
 
-## The factions in it
-
-**38** of the 239 factions are Greek. Between them they hold **76** of the 1,306 settlements the campaign file places — **5.8%** of the map at turn 0. 1 of them cannot be played and are documented together on [factions you cannot play](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+**38** factions are Greek, holding **76** settlements at the start of the campaign (5.8% of the map). One of them is not playable; see [factions you cannot play](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 38 factions</summary>
@@ -39,7 +38,7 @@ Internal token `greek`, localised from `GREEK`. **38** factions · **76** of 1,3
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chios.png" alt="" width="24" height="24" style="vertical-align:middle"> [Chios](/Tarnholm/ris-wiki/wiki/factions-chios) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ionian**](/Tarnholm/ris-wiki/wiki/religions-ionian) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cius.png" alt="" width="24" height="24" style="vertical-align:middle"> [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ionian**](/Tarnholm/ris-wiki/wiki/religions-ionian) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cyzicus.png" alt="" width="24" height="24" style="vertical-align:middle"> [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ionian**](/Tarnholm/ris-wiki/wiki/religions-ionian) |
-| [Dummies](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ionian**](/Tarnholm/ris-wiki/wiki/religions-ionian) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/dummies.png" alt="" width="24" height="24" style="vertical-align:middle"> [Dummies](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ionian**](/Tarnholm/ris-wiki/wiki/religions-ionian) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/histria.png" alt="" width="24" height="24" style="vertical-align:middle"> [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ionian**](/Tarnholm/ris-wiki/wiki/religions-ionian) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lysiad.png" alt="" width="24" height="24" style="vertical-align:middle"> [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Macedonian**](/Tarnholm/ris-wiki/wiki/religions-macedonian) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/megalopolis.png" alt="" width="24" height="24" style="vertical-align:middle"> [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arcadian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Arcadian**](/Tarnholm/ris-wiki/wiki/religions-arcadian) |
@@ -57,7 +56,7 @@ Internal token `greek`, localised from `GREEK`. **38** factions · **76** of 1,3
 
 ## What its factions believe
 
-Every faction has a default belief. The 38 Greek factions spread across **6** of them. Culture and belief are separate axes in RIS: a culture does not fix a belief.
+Its factions follow **6** different beliefs: a culture does not decide a faction's religion.
 
 | Belief | Factions | Who |
 |---|---:|---|
@@ -68,49 +67,14 @@ Every faction has a default belief. The 38 Greek factions spread across **6** of
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arcadian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Arcadian**](/Tarnholm/ris-wiki/wiki/religions-arcadian) | 1 | Megalopolis |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Macedonian**](/Tarnholm/ris-wiki/wiki/religions-macedonian) | 1 | Lysiad Kingdom |
 
-## What its settlements look like
+## Buildings only Greek factions can build
 
-This culture has its own strategy-map buildings: **6** of the 6 rungs have a block, with **19** wall models between them, drawn from the `roman` model set.
-
-Every rung of the ladder has a block, so nothing is missing between the two files for this culture.
+**52** building levels are open only to Greek factions.
 
 <details>
-<summary>What is drawn at each size (6)</summary>
+<summary>The 52 buildings</summary>
 
-| Size | Buildings model | Wall models | UI card |
-|---|---|---:|---|
-| [Village](/Tarnholm/ris-wiki/wiki/sizes-village) | `roman_village_buildings.CAS` | — | `graeco-roman_village.tga` |
-| [Town](/Tarnholm/ris-wiki/wiki/sizes-town) | `roman_town_buildings.CAS` | 3 | `graeco-roman_town.tga` |
-| [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) | `roman_large_town_buildings.CAS` | 3 | `graeco-roman_large_town.tga` |
-| [City](/Tarnholm/ris-wiki/wiki/sizes-city) | `roman_city_buildings.CAS` | 4 | `graeco-roman_city.tga` |
-| [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) | `roman_large_city_buildings.CAS` | 4 | `graeco-roman_large_city.tga` |
-| [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) | `roman_huge_city_buildings.CAS` | 5 | `graeco-roman_huge_city.tga` |
-
-</details>
-
-This culture has a settlement card of its own for **6** sizes, from the `greek` UI art family, and none of those files is in the mod folder — they come from the base game's own art.
-
-Its fort and watchtower are drawn from the same `greek` art, with the `watchtower_roman.CAS` watchtower model.
-
-## How far its settlements can grow
-
-This culture's ladder is [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city), topping out at **Huge city**.
-Every one of the 22 cultures declares the same six rungs with the same population figures, so this is not something that tells one culture from another. The numbers are on the [settlement size pages](/Tarnholm/ris-wiki/wiki/sizes).
-
-Its unrest factors are squalor rate **2300**, overcrowding rate **500**, capital distance multiplier **0.2**, which is what all 22 cultures declare.
-
-## What it lets you build
-
-### Government levels — 0
-
-_No government level names this culture._
-
-### Other building levels — 52
-
-<details>
-<summary>The 52 levels</summary>
-
-| | Level | Chain |
+| | Building | Chain |
 |:-:|---|---|
 |  | [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/greek__temple_unique_sp1.png" alt="" width="64"> | [**Acropolis of Athens**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
@@ -167,13 +131,9 @@ _No government level names this culture._
 
 </details>
 
-### What it blocks — 0
+## Units only Greek factions can raise
 
-_No building level in the mod excludes this culture._
-
-## What it lets you raise
-
-**4** unit types name this culture in a recruitment gate, out of the 749 distinct units the mod's 29,841 `recruit` lines name. These are the ones open to a Greek faction *because* it is Greek — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**4** units are open to a faction *because* it is Greek. A faction's full roster, and the regional units it can raise where it holds the right province, are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|
@@ -182,14 +142,14 @@ _No building level in the mod excludes this culture._
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_quinquireme.png" alt="" width="41" height="56"> | [**Quinquiremes**](/Tarnholm/ris-wiki/wiki/units-naval_quinquireme) | [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_trireme.png" alt="" width="41" height="56"> | [**Triremes**](/Tarnholm/ris-wiki/wiki/units-naval_trireme) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 
-Carrying this culture also **withholds 1** unit type a broader gate would otherwise give: [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi).
+Being Greek also rules out this unit: [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi).
 
-## Numbers keyed on it
+## Bonuses for being Greek
 
-**77** numeric effects are granted specifically because a settlement's owner is Greek.
+These bonuses apply in a settlement only when its owner is Greek.
 
 <details>
-<summary>The 77 effects</summary>
+<summary>The 77 bonuses</summary>
 
 | Effect | Where |
 |---|---|
@@ -273,7 +233,7 @@ Carrying this culture also **withholds 1** unit type a broader gate would otherw
 
 </details>
 
-**11** further effects are granted only where the owner is *not* Greek.
+And these apply only when the owner is *not* Greek:
 
 | Effect | Where |
 |---|---|
@@ -289,17 +249,18 @@ Carrying this culture also **withholds 1** unit type a broader gate would otherw
 | public order (law) +1 to +2 | [**Magnificent Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
 | public order (happiness) +5 | [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
 
-## Its own character in the files
+## Agents and forts
 
-| | |
-|---|---|
-| Portrait set | `greek` |
-| Counted as civilised | yes |
-| AI assist threshold | 0 |
-| Fort cost | 3,000 |
-| Watchtower cost | 1,000 |
-| Agents | spy 800, assassin 1,000, diplomat 750, merchant 750, admiral 200 |
+What it costs a Greek faction to recruit an agent or put up a fort.
 
-16 of the 22 cultures share this `civilised` setting and 6 share this portrait set.
+| | Cost |
+|---|---:|
+| Spy | 800 dn |
+| Assassin | 1,000 dn |
+| Diplomat | 750 dn |
+| Merchant | 750 dn |
+| Admiral | 200 dn |
+| Fort | 3,000 dn |
+| Watchtower | 1,000 dn |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -40,11 +40,11 @@ Internal token `iranian`, in the Iranian group. **71** of 1,312 regions · named
 | [Amardokaia-Anariakaia](/Tarnholm/ris-wiki/wiki/regions-Amardokaia-Anariakaia) | 100% |
 | [Apasiakaia](/Tarnholm/ris-wiki/wiki/regions-Apasiakaia) | 100% |
 | [Apauarktikene](/Tarnholm/ris-wiki/wiki/regions-Apauarktikene) | 100% |
-| [Arsacid Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Arsacid_Rebels_Region) | 100% |
+| Arsacid Rebels Region | 100% |
 | [Boreia Hyrkania](/Tarnholm/ris-wiki/wiki/regions-Boreia_Hyrkania) | 100% |
 | [Derbikia](/Tarnholm/ris-wiki/wiki/regions-Derbikia) | 100% |
 | [Eoritia](/Tarnholm/ris-wiki/wiki/regions-Eoritia) | 100% |
-| [Han Region](/Tarnholm/ris-wiki/wiki/regions-Han_Region) | 100% |
+| Han Region | 100% |
 | [Hesperos Ariane](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Ariane) | 100% |
 | [Hyrkania](/Tarnholm/ris-wiki/wiki/regions-Hyrkania) | 100% |
 | [Kadousia](/Tarnholm/ris-wiki/wiki/regions-Kadousia) | 100% |
@@ -119,7 +119,7 @@ Internal token `iranian`, in the Iranian group. **71** of 1,312 regions · named
 
 </details>
 
-The two vocabularies do not line up exactly. **8** regions name this people but carry no belief tag for it — [Mysia](/Tarnholm/ris-wiki/wiki/regions-Mysia), [Ashqalon](/Tarnholm/ris-wiki/wiki/regions-Ashqalon), [Khamat](/Tarnholm/ris-wiki/wiki/regions-Khamat), [Arbelitis](/Tarnholm/ris-wiki/wiki/regions-Arbelitis), [Sousiane](/Tarnholm/ris-wiki/wiki/regions-Sousiane), [Arsacid Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Arsacid_Rebels_Region), [Xiongnu Region](/Tarnholm/ris-wiki/wiki/regions-Xiongnu_Region), [Han Region](/Tarnholm/ris-wiki/wiki/regions-Han_Region). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
+The two vocabularies do not line up exactly. **8** regions name this people but carry no belief tag for it — [Mysia](/Tarnholm/ris-wiki/wiki/regions-Mysia), [Ashqalon](/Tarnholm/ris-wiki/wiki/regions-Ashqalon), [Khamat](/Tarnholm/ris-wiki/wiki/regions-Khamat), [Arbelitis](/Tarnholm/ris-wiki/wiki/regions-Arbelitis), [Sousiane](/Tarnholm/ris-wiki/wiki/regions-Sousiane), Arsacid Rebels Region, [Xiongnu Region](/Tarnholm/ris-wiki/wiki/regions-Xiongnu_Region), Han Region. **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 

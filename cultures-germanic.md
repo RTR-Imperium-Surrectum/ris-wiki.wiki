@@ -2,12 +2,11 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `germanic`, localised from `GERMANIC`. **16** factions · **24** of 1,306 provinces at the campaign start · **19** building levels · **6** units
+**16** factions · **24** settlements at the start · **19** buildings of its own · **6** units of its own
 
+## Factions
 
-## The factions in it
-
-**16** of the 239 factions are Germanic. Between them they hold **24** of the 1,306 settlements the campaign file places — **1.8%** of the map at turn 0.
+**16** factions are Germanic, holding **24** settlements at the start of the campaign (1.8% of the map).
 
 <details>
 <summary>The 16 factions</summary>
@@ -35,39 +34,20 @@ Internal token `germanic`, localised from `GERMANIC`. **16** factions · **24** 
 
 ## What its factions believe
 
-Every faction has a default belief. All 16 Germanic factions carry the same one. Culture and belief are separate axes in RIS: a culture does not fix a belief.
+All 16 of its factions follow the same belief.
 
 | Belief | Factions | Who |
 |---|---:|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Germanic**](/Tarnholm/ris-wiki/wiki/religions-germanic) | 16 | Lugii, Chatti, Gauts, Chauci, Bastarnae, Cherusci, Cimbri, Frisii, Hermunduri, Langobardi, Marcomanni, Quadi, Semnones, Sugambri, Venedae, Germanics |
 
-## What its settlements look like
+## Buildings only Germanic factions can build
 
-**This culture has no strategy-map buildings, walls or settlement card of its own.** Only **8** of the 22 cultures do — `roman`, `barbarian`, `carthaginian`, `greek`, `egyptian`, `eastern`, `scythian`, `illyrian`. What its settlements are drawn with instead is **not determined**.
-
-This culture has a settlement card of its own for **6** sizes, from the `barbarian` UI art family, and none of those files is in the mod folder — they come from the base game's own art.
-
-Its fort and watchtower are drawn from the same `barbarian` art, with the `watchtower_barb.CAS` watchtower model.
-
-## How far its settlements can grow
-
-This culture's ladder is [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city), topping out at **Huge city**.
-Every one of the 22 cultures declares the same six rungs with the same population figures, so this is not something that tells one culture from another. The numbers are on the [settlement size pages](/Tarnholm/ris-wiki/wiki/sizes).
-
-Its unrest factors are squalor rate **2300**, overcrowding rate **500**, capital distance multiplier **0.2**, which is what all 22 cultures declare.
-
-## What it lets you build
-
-### Government levels — 0
-
-_No government level names this culture._
-
-### Other building levels — 19
+**19** building levels are open only to Germanic factions.
 
 <details>
-<summary>The 19 levels</summary>
+<summary>The 19 buildings</summary>
 
-| | Level | Chain |
+| | Building | Chain |
 |:-:|---|---|
 |  | [**Acropolis of Athens**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 |  | [**Capitoline Temple of Jupiter Optimus Maximus**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
@@ -91,13 +71,13 @@ _No government level names this culture._
 
 </details>
 
-### What it blocks — 8
+## Buildings Germanic factions cannot build
 
-**8** building levels are written so that being Germanic rules them out: [**Aqueduct (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Farms**](/Tarnholm/ris-wiki/wiki/buildings-farms), [**Healing Sanctuary (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [**Paved Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [**Physician's Clinics (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [**Public Baths (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Sewers (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium).
+[**Aqueduct (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Farms**](/Tarnholm/ris-wiki/wiki/buildings-farms), [**Healing Sanctuary (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [**Paved Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [**Physician's Clinics (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [**Public Baths (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Sewers (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium).
 
-## What it lets you raise
+## Units only Germanic factions can raise
 
-**6** unit types name this culture in a recruitment gate, out of the 749 distinct units the mod's 29,841 `recruit` lines name. These are the ones open to a Germanic faction *because* it is Germanic — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**6** units are open to a faction *because* it is Germanic. A faction's full roster, and the regional units it can raise where it holds the right province, are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|
@@ -108,11 +88,11 @@ _No government level names this culture._
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/outsider_skirmisher_rabble.png" alt="" width="41" height="56"> | [**Outsider Skirmish Rabble**](/Tarnholm/ris-wiki/wiki/units-outsider_skirmisher_rabble) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/outsider_slinger_rabble.png" alt="" width="41" height="56"> | [**Outsider Slinger Rabble**](/Tarnholm/ris-wiki/wiki/units-outsider_slinger_rabble) | [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) |
 
-Carrying this culture also **withholds 4** unit types a broader gate would otherwise give: [**Freemen**](/Tarnholm/ris-wiki/wiki/units-freemen), [**Outsider Slinger Rabble**](/Tarnholm/ris-wiki/wiki/units-outsider_slinger_rabble), [**Outsider Skirmish Rabble**](/Tarnholm/ris-wiki/wiki/units-outsider_skirmisher_rabble), [**Freemen Cavalry**](/Tarnholm/ris-wiki/wiki/units-freemen_cavalry).
+Being Germanic also rules out these units: [**Freemen**](/Tarnholm/ris-wiki/wiki/units-freemen), [**Outsider Slinger Rabble**](/Tarnholm/ris-wiki/wiki/units-outsider_slinger_rabble), [**Outsider Skirmish Rabble**](/Tarnholm/ris-wiki/wiki/units-outsider_skirmisher_rabble), [**Freemen Cavalry**](/Tarnholm/ris-wiki/wiki/units-freemen_cavalry).
 
-## Numbers keyed on it
+## Bonuses for being Germanic
 
-**8** numeric effects are granted specifically because a settlement's owner is Germanic.
+These bonuses apply in a settlement only when its owner is Germanic.
 
 | Effect | Where |
 |---|---|
@@ -125,19 +105,18 @@ Carrying this culture also **withholds 4** unit types a broader gate would other
 | Germanic belief +4 | [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
 | religious construction cost +10% | [**Timber Exports (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) |
 
+## Agents and forts
 
+What it costs a Germanic faction to recruit an agent or put up a fort.
 
-## Its own character in the files
-
-| | |
-|---|---|
-| Portrait set | `barbarian` |
-| Counted as civilised | **no** — the engine's `InBarbarianLands` and `InUncivilisedLands` script tests are true in its lands, and its soldiers jump less when charging |
-| AI assist threshold | 0 |
-| Fort cost | 3,000 |
-| Watchtower cost | 1,000 |
-| Agents | spy 800, assassin 1,000, diplomat 750, merchant 750, admiral 200 |
-
-6 of the 22 cultures share this `civilised` setting and 6 share this portrait set.
+| | Cost |
+|---|---:|
+| Spy | 800 dn |
+| Assassin | 1,000 dn |
+| Diplomat | 750 dn |
+| Merchant | 750 dn |
+| Admiral | 200 dn |
+| Fort | 3,000 dn |
+| Watchtower | 1,000 dn |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

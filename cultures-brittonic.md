@@ -2,12 +2,11 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `brittonic`, localised from `BRITTONIC`. **10** factions · **24** of 1,306 provinces at the campaign start · **19** building levels · **2** units
+**10** factions · **24** settlements at the start · **19** buildings of its own · **2** units of its own
 
+## Factions
 
-## The factions in it
-
-**10** of the 239 factions are Brittonic. Between them they hold **24** of the 1,306 settlements the campaign file places — **1.8%** of the map at turn 0.
+**10** factions are Brittonic, holding **24** settlements at the start of the campaign (1.8% of the map).
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
@@ -24,39 +23,20 @@ Internal token `brittonic`, localised from `BRITTONIC`. **10** factions · **24*
 
 ## What its factions believe
 
-Every faction has a default belief. All 10 Brittonic factions carry the same one. Culture and belief are separate axes in RIS: a culture does not fix a belief.
+All 10 of its factions follow the same belief.
 
 | Belief | Factions | Who |
 |---|---:|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Celtic**](/Tarnholm/ris-wiki/wiki/religions-celtic) | 10 | Brigantes, Durotriges, Catuvellauni, Dumnonii, Cantiaci, Ordovices, Silures, Trinovantes, Caledonii, Iverni |
 
-## What its settlements look like
+## Buildings only Brittonic factions can build
 
-**This culture has no strategy-map buildings, walls or settlement card of its own.** Only **8** of the 22 cultures do — `roman`, `barbarian`, `carthaginian`, `greek`, `egyptian`, `eastern`, `scythian`, `illyrian`. What its settlements are drawn with instead is **not determined**.
-
-This culture has a settlement card of its own for **6** sizes, from the `barbarian` UI art family, and none of those files is in the mod folder — they come from the base game's own art.
-
-Its fort and watchtower are drawn from the same `barbarian` art, with the `watchtower_barb.CAS` watchtower model.
-
-## How far its settlements can grow
-
-This culture's ladder is [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city), topping out at **Huge city**.
-Every one of the 22 cultures declares the same six rungs with the same population figures, so this is not something that tells one culture from another. The numbers are on the [settlement size pages](/Tarnholm/ris-wiki/wiki/sizes).
-
-Its unrest factors are squalor rate **2300**, overcrowding rate **500**, capital distance multiplier **0.2**, which is what all 22 cultures declare.
-
-## What it lets you build
-
-### Government levels — 0
-
-_No government level names this culture._
-
-### Other building levels — 19
+**19** building levels are open only to Brittonic factions.
 
 <details>
-<summary>The 19 levels</summary>
+<summary>The 19 buildings</summary>
 
-| | Level | Chain |
+| | Building | Chain |
 |:-:|---|---|
 |  | [**Acropolis of Athens**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 |  | [**Capitoline Temple of Jupiter Optimus Maximus**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
@@ -80,24 +60,22 @@ _No government level names this culture._
 
 </details>
 
-### What it blocks — 6
+## Buildings Brittonic factions cannot build
 
-**6** building levels are written so that being Brittonic rules them out: [**Aqueduct (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Healing Sanctuary (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [**Paved Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [**Physician's Clinics (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [**Public Baths (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Sewers (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health).
+[**Aqueduct (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Healing Sanctuary (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [**Paved Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [**Physician's Clinics (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [**Public Baths (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Sewers (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health).
 
-## What it lets you raise
+## Units only Brittonic factions can raise
 
-**2** unit types name this culture in a recruitment gate, out of the 749 distinct units the mod's 29,841 `recruit` lines name. These are the ones open to a Brittonic faction *because* it is Brittonic — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**2** units are open to a faction *because* it is Brittonic. A faction's full roster, and the regional units it can raise where it holds the right province, are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_boats.png" alt="" width="41" height="56"> | [**Boats**](/Tarnholm/ris-wiki/wiki/units-naval_boats) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_large_boats.png" alt="" width="41" height="56"> | [**Large Boats**](/Tarnholm/ris-wiki/wiki/units-naval_large_boats) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 
+## Bonuses for being Brittonic
 
-
-## Numbers keyed on it
-
-**8** numeric effects are granted specifically because a settlement's owner is Brittonic.
+These bonuses apply in a settlement only when its owner is Brittonic.
 
 | Effect | Where |
 |---|---|
@@ -110,19 +88,18 @@ _No government level names this culture._
 | Celtic belief +4 | [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) |
 | religious construction cost +10% | [**Timber Exports (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) |
 
+## Agents and forts
 
+What it costs a Brittonic faction to recruit an agent or put up a fort.
 
-## Its own character in the files
-
-| | |
-|---|---|
-| Portrait set | `barbarian` |
-| Counted as civilised | **no** — the engine's `InBarbarianLands` and `InUncivilisedLands` script tests are true in its lands, and its soldiers jump less when charging |
-| AI assist threshold | 0 |
-| Fort cost | 3,000 |
-| Watchtower cost | 1,000 |
-| Agents | spy 800, assassin 1,000, diplomat 750, merchant 750, admiral 200 |
-
-6 of the 22 cultures share this `civilised` setting and 6 share this portrait set.
+| | Cost |
+|---|---:|
+| Spy | 800 dn |
+| Assassin | 1,000 dn |
+| Diplomat | 750 dn |
+| Merchant | 750 dn |
+| Admiral | 200 dn |
+| Fort | 3,000 dn |
+| Watchtower | 1,000 dn |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

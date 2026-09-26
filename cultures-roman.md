@@ -2,12 +2,11 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `roman`, localised from `ROMAN`. **14** factions · **41** of 1,306 provinces at the campaign start · **70** building levels · **3** units
+**14** factions · **41** settlements at the start · **70** buildings of its own · **3** units of its own
 
+## Factions
 
-## The factions in it
-
-**14** of the 239 factions are Roman. Between them they hold **41** of the 1,306 settlements the campaign file places — **3.1%** of the map at turn 0. 3 of them cannot be played and are documented together on [factions you cannot play](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+**14** factions are Roman, holding **41** settlements at the start of the campaign (3.1% of the map). 3 of them are not playable; see [factions you cannot play](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 14 factions</summary>
@@ -22,66 +21,31 @@ Internal token `roman`, localised from `ROMAN`. **14** factions · **41** of 1,3
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/capua.png" alt="" width="24" height="24" style="vertical-align:middle"> [Capua](/Tarnholm/ris-wiki/wiki/factions-capua) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/mamertines.png" alt="" width="24" height="24" style="vertical-align:middle"> [Mamertines](/Tarnholm/ris-wiki/wiki/factions-mamertines) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/picentes.png" alt="" width="24" height="24" style="vertical-align:middle"> [Picentes](/Tarnholm/ris-wiki/wiki/factions-picentes) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
-| [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
-| [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_rebels_1.png" alt="" width="24" height="24" style="vertical-align:middle"> [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_rebels_2.png" alt="" width="24" height="24" style="vertical-align:middle"> [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sarsinates.png" alt="" width="24" height="24" style="vertical-align:middle"> [Sarsinates](/Tarnholm/ris-wiki/wiki/factions-sarsinates) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/volsinii.png" alt="" width="24" height="24" style="vertical-align:middle"> [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii) | 1 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/italics.png" alt="" width="24" height="24" style="vertical-align:middle"> [Italics](/Tarnholm/ris-wiki/wiki/factions-italics) | — | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
-| [S.P.Q.R.](/Tarnholm/ris-wiki/wiki/factions-non-playable) | — | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_senate.png" alt="" width="24" height="24" style="vertical-align:middle"> [S.P.Q.R.](/Tarnholm/ris-wiki/wiki/factions-non-playable) | — | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) |
 
 </details>
 
 ## What its factions believe
 
-Every faction has a default belief. All 14 Roman factions carry the same one. Culture and belief are separate axes in RIS: a culture does not fix a belief.
+All 14 of its factions follow the same belief.
 
 | Belief | Factions | Who |
 |---|---:|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Italic**](/Tarnholm/ris-wiki/wiki/religions-italic) | 14 | Rome, Bruttians, Lucanians, Messapians, Samnites, Capua, Mamertines, Picentes, Roman Rebels, Roman Rebels, Sarsinates, Volsinii, Italics, The Roman Senate |
 
-## What its settlements look like
+## Buildings only Roman factions can build
 
-This culture has its own strategy-map buildings: **6** of the 6 rungs have a block, with **19** wall models between them, drawn from the `roman` model set.
-
-Every rung of the ladder has a block, so nothing is missing between the two files for this culture.
+**70** building levels are open only to Roman factions.
 
 <details>
-<summary>What is drawn at each size (6)</summary>
+<summary>The 70 buildings</summary>
 
-| Size | Buildings model | Wall models | UI card |
-|---|---|---:|---|
-| [Village](/Tarnholm/ris-wiki/wiki/sizes-village) | `roman_village_buildings.CAS` | — | `graeco-roman_village.tga` |
-| [Town](/Tarnholm/ris-wiki/wiki/sizes-town) | `roman_town_buildings.CAS` | 3 | `graeco-roman_town.tga` |
-| [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) | `roman_large_town_buildings.CAS` | 3 | `graeco-roman_large_town.tga` |
-| [City](/Tarnholm/ris-wiki/wiki/sizes-city) | `roman_city_buildings.CAS` | 4 | `graeco-roman_city.tga` |
-| [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) | `roman_large_city_buildings.CAS` | 4 | `graeco-roman_large_city.tga` |
-| [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) | `roman_huge_city_buildings.CAS` | 5 | `graeco-roman_huge_city.tga` |
-
-</details>
-
-This culture has a settlement card of its own for **6** sizes, from the `roman` UI art family, and none of those files is in the mod folder — they come from the base game's own art.
-
-Its fort and watchtower are drawn from the same `roman` art, with the `watchtower_roman.CAS` watchtower model.
-
-## How far its settlements can grow
-
-This culture's ladder is [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city), topping out at **Huge city**.
-Every one of the 22 cultures declares the same six rungs with the same population figures, so this is not something that tells one culture from another. The numbers are on the [settlement size pages](/Tarnholm/ris-wiki/wiki/sizes).
-
-Its unrest factors are squalor rate **2300**, overcrowding rate **500**, capital distance multiplier **0.2**, which is what all 22 cultures declare.
-
-## What it lets you build
-
-### Government levels — 0
-
-_No government level names this culture._
-
-### Other building levels — 70
-
-<details>
-<summary>The 70 levels</summary>
-
-| | Level | Chain |
+| | Building | Chain |
 |:-:|---|---|
 |  | [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 |  | [**Acropolis of Athens**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
@@ -156,13 +120,13 @@ _No government level names this culture._
 
 </details>
 
-### What it blocks — 5
+## Buildings Roman factions cannot build
 
-**5** building levels are written so that being Roman rules them out: [**Farms**](/Tarnholm/ris-wiki/wiki/buildings-farms), [**Farms+1**](/Tarnholm/ris-wiki/wiki/buildings-farms), [**Farms+2**](/Tarnholm/ris-wiki/wiki/buildings-farms), [**Farms+3**](/Tarnholm/ris-wiki/wiki/buildings-farms), [**Farms+4**](/Tarnholm/ris-wiki/wiki/buildings-farms).
+[**Farms**](/Tarnholm/ris-wiki/wiki/buildings-farms), [**Farms+1**](/Tarnholm/ris-wiki/wiki/buildings-farms), [**Farms+2**](/Tarnholm/ris-wiki/wiki/buildings-farms), [**Farms+3**](/Tarnholm/ris-wiki/wiki/buildings-farms), [**Farms+4**](/Tarnholm/ris-wiki/wiki/buildings-farms).
 
-## What it lets you raise
+## Units only Roman factions can raise
 
-**3** unit types name this culture in a recruitment gate, out of the 749 distinct units the mod's 29,841 `recruit` lines name. These are the ones open to a Roman faction *because* it is Roman — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**3** units are open to a faction *because* it is Roman. A faction's full roster, and the regional units it can raise where it holds the right province, are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|
@@ -170,14 +134,12 @@ _No government level names this culture._
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_quinquireme.png" alt="" width="41" height="56"> | [**Quinquiremes**](/Tarnholm/ris-wiki/wiki/units-naval_quinquireme) | [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_trireme.png" alt="" width="41" height="56"> | [**Triremes**](/Tarnholm/ris-wiki/wiki/units-naval_trireme) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 
+## Bonuses for being Roman
 
-
-## Numbers keyed on it
-
-**114** numeric effects are granted specifically because a settlement's owner is Roman.
+These bonuses apply in a settlement only when its owner is Roman.
 
 <details>
-<summary>The 114 effects</summary>
+<summary>The 114 bonuses</summary>
 
 | Effect | Where |
 |---|---|
@@ -298,10 +260,10 @@ _No government level names this culture._
 
 </details>
 
-**13** further effects are granted only where the owner is *not* Roman.
+And these apply only when the owner is *not* Roman:
 
 <details>
-<summary>The 13 effects it withholds</summary>
+<summary>The 13 effects it misses out on</summary>
 
 | Effect | Where |
 |---|---|
@@ -321,17 +283,18 @@ _No government level names this culture._
 
 </details>
 
-## Its own character in the files
+## Agents and forts
 
-| | |
-|---|---|
-| Portrait set | `roman` |
-| Counted as civilised | yes |
-| AI assist threshold | 0.5 |
-| Fort cost | 3,000 |
-| Watchtower cost | 1,000 |
-| Agents | spy 800, assassin 1,000, diplomat 750, merchant 750, admiral 200 |
+What it costs a Roman faction to recruit an agent or put up a fort.
 
-16 of the 22 cultures share this `civilised` setting and 1 share this portrait set.
+| | Cost |
+|---|---:|
+| Spy | 800 dn |
+| Assassin | 1,000 dn |
+| Diplomat | 750 dn |
+| Merchant | 750 dn |
+| Admiral | 200 dn |
+| Fort | 3,000 dn |
+| Watchtower | 1,000 dn |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

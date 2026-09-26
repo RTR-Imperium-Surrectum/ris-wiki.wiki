@@ -400,7 +400,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Arpia](/Tarnholm/ris-wiki/wiki/regions-Arpia) | 1 | Rebels |
 | [Arrhapachitis](/Tarnholm/ris-wiki/wiki/regions-Arrhapachitis) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Arsa](/Tarnholm/ris-wiki/wiki/regions-Arsa) | 1 | Rebels |
-| [Arsacid Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Arsacid_Rebels_Region) | 1 | _independent_ |
+| Arsacid Rebels Region | 1 | _independent_ |
 | [Arsinoites-Aphroditopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Arsinoites-Aphroditopolites_Nomoi) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Artabria](/Tarnholm/ris-wiki/wiki/regions-Artabria) | 1 | Rebels |
 | [Artakene](/Tarnholm/ris-wiki/wiki/regions-Artakene) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
@@ -767,7 +767,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Haemodae](/Tarnholm/ris-wiki/wiki/regions-Haemodae) | 1 | Rebels |
 | [Halikarnassia](/Tarnholm/ris-wiki/wiki/regions-Halikarnassia) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Halmyris](/Tarnholm/ris-wiki/wiki/regions-Halmyris) | 1 | [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) |
-| [Han Region](/Tarnholm/ris-wiki/wiki/regions-Han_Region) | 1 | _independent_ |
+| Han Region | 1 | _independent_ |
 | [Haria](/Tarnholm/ris-wiki/wiki/regions-Haria) | 1 | [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) |
 | [Haribut](/Tarnholm/ris-wiki/wiki/regions-Haribut) | 1 | [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) |
 | [Harudia](/Tarnholm/ris-wiki/wiki/regions-Harudia) | 1 | Rebels |
@@ -847,7 +847,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Iliensia](/Tarnholm/ris-wiki/wiki/regions-Iliensia) | 1 | [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians) |
 | [Illyria](/Tarnholm/ris-wiki/wiki/regions-Illyria) | 1 | [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) |
 | [Ilvatia](/Tarnholm/ris-wiki/wiki/regions-Ilvatia) | 1 | Rebels |
-| [Indians Region](/Tarnholm/ris-wiki/wiki/regions-Indians_Region) | 1 | _independent_ |
+| Indians Region | 1 | _independent_ |
 | [Indicetia](/Tarnholm/ris-wiki/wiki/regions-Indicetia) | 1 | [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) |
 | [Indos](/Tarnholm/ris-wiki/wiki/regions-Indos) | 1 | Rebels |
 | [Ingaunia](/Tarnholm/ris-wiki/wiki/regions-Ingaunia) | 1 | [Ingauni](/Tarnholm/ris-wiki/wiki/factions-ingauni) |
@@ -872,7 +872,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Ivernia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Ivernia_Occidentalis) | 1 | Rebels |
 | [Ivernia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Ivernia_Orientalis) | 1 | Rebels |
 | [Ivernia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Ivernia_Septentrionalis) | 1 | Rebels |
-| [Judaeans Region](/Tarnholm/ris-wiki/wiki/regions-Judaeans_Region) | 1 | _independent_ |
+| Judaeans Region | 1 | _independent_ |
 | [Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia) | 1 | [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) |
 | [Kadousia](/Tarnholm/ris-wiki/wiki/regions-Kadousia) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) | 1 | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) |
@@ -1268,7 +1268,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Propontis](/Tarnholm/ris-wiki/wiki/regions-Propontis) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Prote Oasis](/Tarnholm/ris-wiki/wiki/regions-Prote_Oasis) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Psyllia](/Tarnholm/ris-wiki/wiki/regions-Psyllia) | 1 | [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones) |
-| [Ptolemaic Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Ptolemaic_Rebels_Region) | 1 | _independent_ |
+| Ptolemaic Rebels Region | 1 | _independent_ |
 | [Pyramos](/Tarnholm/ris-wiki/wiki/regions-Pyramos) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Pyrogeria](/Tarnholm/ris-wiki/wiki/regions-Pyrogeria) | 1 | [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) |
 | [Pytho](/Tarnholm/ris-wiki/wiki/regions-Pytho) | 1 | [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) |
@@ -1345,8 +1345,8 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Segobrigia](/Tarnholm/ris-wiki/wiki/regions-Segobrigia) | 1 | [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) |
 | [Segusiavia-Ambivaretia](/Tarnholm/ris-wiki/wiki/regions-Segusiavia-Ambivaretia) | 1 | Rebels |
 | [Segusinia](/Tarnholm/ris-wiki/wiki/regions-Segusinia) | 1 | Rebels |
-| [Seleucid Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Seleucid_Rebels_2_Region) | 1 | _independent_ |
-| [Seleucid Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Seleucid_Rebels_Region) | 1 | _independent_ |
+| Seleucid Rebels 2 Region | 1 | _independent_ |
+| Seleucid Rebels Region | 1 | _independent_ |
 | [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia) | 1 | [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi) |
 | [Seniensia](/Tarnholm/ris-wiki/wiki/regions-Seniensia) | 1 | [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) |
 | [Senonia](/Tarnholm/ris-wiki/wiki/regions-Senonia) | 1 | [Senones](/Tarnholm/ris-wiki/wiki/factions-senones) |

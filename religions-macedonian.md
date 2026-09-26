@@ -42,9 +42,9 @@ Internal token `macedonian`, in the hellenic group. **137** of 1,312 regions · 
 | [Lynkestis-Eordaia](/Tarnholm/ris-wiki/wiki/regions-Lynkestis-Eordaia) | 100% |
 | [Notia Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bottiaia) | 100% |
 | [Pieria](/Tarnholm/ris-wiki/wiki/regions-Pieria) | 100% |
-| [Ptolemaic Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Ptolemaic_Rebels_Region) | 100% |
-| [Seleucid Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Seleucid_Rebels_2_Region) | 100% |
-| [Seleucid Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Seleucid_Rebels_Region) | 100% |
+| Ptolemaic Rebels Region | 100% |
+| Seleucid Rebels 2 Region | 100% |
+| Seleucid Rebels Region | 100% |
 | [Amphaxitis](/Tarnholm/ris-wiki/wiki/regions-Amphaxitis) | 90% |
 | [Mlaundos](/Tarnholm/ris-wiki/wiki/regions-Mlaundos) | 85% |
 | [Anatolike Chalybonitis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chalybonitis) | 80% |
@@ -235,12 +235,12 @@ The two vocabularies do not line up exactly. **46** regions name this people but
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ptolemaic.png" alt="" width="24" height="24" style="vertical-align:middle"> [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 84 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/antigonid.png" alt="" width="24" height="24" style="vertical-align:middle"> [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) | 34 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cyrene.png" alt="" width="24" height="24" style="vertical-align:middle"> [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 7 |
-| [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 4 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/seleucid_rebels.png" alt="" width="24" height="24" style="vertical-align:middle"> [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 4 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/pergamon.png" alt="" width="24" height="24" style="vertical-align:middle"> [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) | 2 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lysiad.png" alt="" width="24" height="24" style="vertical-align:middle"> [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
-| [Hellenistic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) | — |
-| [Ptolemaic Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | — |
-| [Seleucid Satraps](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/hellenistic_rebels.png" alt="" width="24" height="24" style="vertical-align:middle"> [Hellenistic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ptolemaic_rebels.png" alt="" width="24" height="24" style="vertical-align:middle"> [Ptolemaic Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/seleucid_rebels2.png" alt="" width="24" height="24" style="vertical-align:middle"> [Seleucid Satraps](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | — |
 
 The temples and government levels test a separate list, `faction_religion_macedonian`. It names **9** entries.
 

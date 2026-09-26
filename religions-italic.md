@@ -120,12 +120,12 @@ The two vocabularies do not line up exactly. **2** regions name this people but 
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/capua.png" alt="" width="24" height="24" style="vertical-align:middle"> [Capua](/Tarnholm/ris-wiki/wiki/factions-capua) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/mamertines.png" alt="" width="24" height="24" style="vertical-align:middle"> [Mamertines](/Tarnholm/ris-wiki/wiki/factions-mamertines) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/picentes.png" alt="" width="24" height="24" style="vertical-align:middle"> [Picentes](/Tarnholm/ris-wiki/wiki/factions-picentes) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
-| [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
-| [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_rebels_1.png" alt="" width="24" height="24" style="vertical-align:middle"> [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_rebels_2.png" alt="" width="24" height="24" style="vertical-align:middle"> [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sarsinates.png" alt="" width="24" height="24" style="vertical-align:middle"> [Sarsinates](/Tarnholm/ris-wiki/wiki/factions-sarsinates) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/volsinii.png" alt="" width="24" height="24" style="vertical-align:middle"> [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/italics.png" alt="" width="24" height="24" style="vertical-align:middle"> [Italics](/Tarnholm/ris-wiki/wiki/factions-italics) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | — |
-| [S.P.Q.R.](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_senate.png" alt="" width="24" height="24" style="vertical-align:middle"> [S.P.Q.R.](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | — |
 
 </details>
 

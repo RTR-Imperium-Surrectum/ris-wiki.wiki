@@ -2,19 +2,11 @@
 
 [← all factions](/Tarnholm/ris-wiki/wiki/factions) · [all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [beliefs](/Tarnholm/ris-wiki/wiki/religions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Culture is the game's own grouping of its 239 factions, and it is not cosmetic. It settles what a
-settlement is drawn with, how far the mod lets it grow, which government levels can be
-installed there and a slice of what can be raised. **22** of them exist.
+Every faction belongs to a culture. On top of a faction's own roster, its culture decides some
+of the buildings it can put up and the units it can raise, and what its agents and forts cost.
+There are **22** cultures.
 
-## The 22 cultures
-
-**Provinces** is what the culture's factions hold at turn 0, out of the 1,306 settlements the
-campaign file places. **Builds** and **units** are what the mod gates on being of this culture —
-what only its factions may put up, and only its factions may raise. **Beliefs** is how many
-different state beliefs its factions hold between them: a culture is not a religion here, and
-this is the column that shows how far the two come apart.
-
-| Culture | Factions | Provinces | Builds | Units | Beliefs |
+| Culture | Factions | Settlements | Own buildings | Own units | Beliefs |
 |---|---:|---:|---:|---:|---:|
 | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 43 | 103 | 22 | 2 | 2 |
 | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 38 | 76 | 52 | 4 | 6 |
@@ -39,22 +31,10 @@ this is the column that shows how far the two come apart.
 | [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) | 2 | 21 | 48 | 3 | 1 |
 | [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) | 1 | 0 | 25 | 2 | 1 |
 
-Read the Provinces column with care: **Free Peoples** alone holds **500** settlements — 38% of the map — and that faction's culture is **Libyan**, so every one of them counts on that row. It is unclaimed ground, not a people.
+**Settlements** is what the culture's factions hold at the start of the campaign. **Own
+buildings** and **own units** are the ones only that culture's factions can have. **Beliefs**
+is how many different religions its factions follow.
 
-## What the files agree and disagree on
-
-- **All 22 declare the same six-rung ladder** with the same five population figures, and the
-  same unrest factors and agent costs. Those are not what tells one culture from another; the
-  numbers are on the [settlement size pages](/Tarnholm/ris-wiki/wiki/sizes).
-- **8 of the 22 have strategy-map buildings and walls of their own**. The other 14 have none, and what their
-  settlements are drawn with instead is **not determined**.
-- **2 of those 8 stop short of the top rung.** Gallic and Scythian declare nothing above City, while all 22 cultures have a `max settlement level` of Huge city. **The two contradict each other** — which one the engine obeys is not stated anywhere in the mod.
-- **Culture does not fix belief.** 12 of the 22 cultures have all their factions on one belief; the rest spread across up to 6. The beliefs are on their [own pages](/Tarnholm/ris-wiki/wiki/religions).
-
-## Sections on every culture page
-
-Who is in it · what its factions believe · what its settlements look like · how far they can
-grow · what it lets you build, including government · what it lets you raise · the numbers keyed
-on it · its own character in the files.
+The **Free Peoples** — land no faction holds at the start — count as **Libyan**, which is why that row has 500 settlements.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

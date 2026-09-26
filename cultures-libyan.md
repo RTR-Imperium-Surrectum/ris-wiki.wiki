@@ -2,16 +2,15 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `libyan`, localised from `LIBYAN`. **8** factions · **512** of 1,306 provinces at the campaign start · **35** building levels · **3** units
+**8** factions · **512** settlements at the start · **35** buildings of its own · **3** units of its own
 
+## Factions
 
-## The factions in it
-
-**8** of the 239 factions are Libyan. Between them they hold **512** of the 1,306 settlements the campaign file places — **39.2%** of the map at turn 0. 1 of them cannot be played and are documented together on [factions you cannot play](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+**8** factions are Libyan, holding **512** settlements at the start of the campaign (39.2% of the map). One of them is not playable; see [factions you cannot play](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
-| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 500 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ionian**](/Tarnholm/ris-wiki/wiki/religions-ionian) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 500 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ionian**](/Tarnholm/ris-wiki/wiki/religions-ionian) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/garamantes.png" alt="" width="24" height="24" style="vertical-align:middle"> [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes) | 3 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Libyan**](/Tarnholm/ris-wiki/wiki/religions-libyan) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/masaesyli.png" alt="" width="24" height="24" style="vertical-align:middle"> [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli) | 2 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Libyan**](/Tarnholm/ris-wiki/wiki/religions-libyan) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/massylii.png" alt="" width="24" height="24" style="vertical-align:middle"> [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii) | 2 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Libyan**](/Tarnholm/ris-wiki/wiki/religions-libyan) |
@@ -22,40 +21,21 @@ Internal token `libyan`, localised from `LIBYAN`. **8** factions · **512** of 1
 
 ## What its factions believe
 
-Every faction has a default belief. The 8 Libyan factions spread across **2** of them. Culture and belief are separate axes in RIS: a culture does not fix a belief.
+Its factions follow **2** different beliefs: a culture does not decide a faction's religion.
 
 | Belief | Factions | Who |
 |---|---:|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Libyan**](/Tarnholm/ris-wiki/wiki/religions-libyan) | 7 | Garamantes, Masaesyli, Massylii, Musulamii, Nasamones, Mauri, Libyans |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ionian**](/Tarnholm/ris-wiki/wiki/religions-ionian) | 1 | Free Peoples |
 
-## What its settlements look like
+## Buildings only Libyan factions can build
 
-**This culture has no strategy-map buildings, walls or settlement card of its own.** Only **8** of the 22 cultures do — `roman`, `barbarian`, `carthaginian`, `greek`, `egyptian`, `eastern`, `scythian`, `illyrian`. What its settlements are drawn with instead is **not determined**.
-
-This culture has a settlement card of its own for **6** sizes, from the `carthaginian` UI art family, and none of those files is in the mod folder — they come from the base game's own art.
-
-Its fort and watchtower are drawn from the same `carthaginian` art, with the `watchtower_eastern.CAS` watchtower model.
-
-## How far its settlements can grow
-
-This culture's ladder is [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city), topping out at **Huge city**.
-Every one of the 22 cultures declares the same six rungs with the same population figures, so this is not something that tells one culture from another. The numbers are on the [settlement size pages](/Tarnholm/ris-wiki/wiki/sizes).
-
-Its unrest factors are squalor rate **2300**, overcrowding rate **500**, capital distance multiplier **0.2**, which is what all 22 cultures declare.
-
-## What it lets you build
-
-### Government levels — 0
-
-_No government level names this culture._
-
-### Other building levels — 35
+**35** building levels are open only to Libyan factions.
 
 <details>
-<summary>The 35 levels</summary>
+<summary>The 35 buildings</summary>
 
-| | Level | Chain |
+| | Building | Chain |
 |:-:|---|---|
 |  | [**Acropolis of Athens**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 |  | [**Capitoline Temple of Jupiter Optimus Maximus**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
@@ -95,13 +75,13 @@ _No government level names this culture._
 
 </details>
 
-### What it blocks — 7
+## Buildings Libyan factions cannot build
 
-**7** building levels are written so that being Libyan rules them out: [**Aqueduct (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Farms**](/Tarnholm/ris-wiki/wiki/buildings-farms), [**Healing Sanctuary (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [**Paved Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [**Physician's Clinics (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [**Public Baths (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Sewers (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health).
+[**Aqueduct (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Farms**](/Tarnholm/ris-wiki/wiki/buildings-farms), [**Healing Sanctuary (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [**Paved Roads**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads), [**Physician's Clinics (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [**Public Baths (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Sewers (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health).
 
-## What it lets you raise
+## Units only Libyan factions can raise
 
-**3** unit types name this culture in a recruitment gate, out of the 749 distinct units the mod's 29,841 `recruit` lines name. These are the ones open to a Libyan faction *because* it is Libyan — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**3** units are open to a faction *because* it is Libyan. A faction's full roster, and the regional units it can raise where it holds the right province, are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|
@@ -109,14 +89,12 @@ _No government level names this culture._
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_quinquireme.png" alt="" width="41" height="56"> | [**Quinquiremes**](/Tarnholm/ris-wiki/wiki/units-naval_quinquireme) | [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_trireme.png" alt="" width="41" height="56"> | [**Triremes**](/Tarnholm/ris-wiki/wiki/units-naval_trireme) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 
+## Bonuses for being Libyan
 
-
-## Numbers keyed on it
-
-**16** numeric effects are granted specifically because a settlement's owner is Libyan.
+These bonuses apply in a settlement only when its owner is Libyan.
 
 <details>
-<summary>The 16 effects</summary>
+<summary>The 16 bonuses</summary>
 
 | Effect | Where |
 |---|---|
@@ -139,19 +117,18 @@ _No government level names this culture._
 
 </details>
 
+## Agents and forts
 
+What it costs a Libyan faction to recruit an agent or put up a fort.
 
-## Its own character in the files
-
-| | |
-|---|---|
-| Portrait set | `eastern` |
-| Counted as civilised | yes |
-| AI assist threshold | 0 |
-| Fort cost | 3,000 |
-| Watchtower cost | 1,000 |
-| Agents | spy 800, assassin 1,000, diplomat 750, merchant 750, admiral 200 |
-
-16 of the 22 cultures share this `civilised` setting and 7 share this portrait set.
+| | Cost |
+|---|---:|
+| Spy | 800 dn |
+| Assassin | 1,000 dn |
+| Diplomat | 750 dn |
+| Merchant | 750 dn |
+| Admiral | 200 dn |
+| Fort | 3,000 dn |
+| Watchtower | 1,000 dn |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

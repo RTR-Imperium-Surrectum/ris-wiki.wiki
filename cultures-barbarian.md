@@ -2,12 +2,11 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `barbarian`, localised from `BARBARIAN`. **43** factions · **103** of 1,306 provinces at the campaign start · **22** building levels · **2** units
+**43** factions · **103** settlements at the start · **22** buildings of its own · **2** units of its own
 
+## Factions
 
-## The factions in it
-
-**43** of the 239 factions are Gallic. Between them they hold **103** of the 1,306 settlements the campaign file places — **7.9%** of the map at turn 0.
+**43** factions are Gallic, holding **103** settlements at the start of the campaign (7.9% of the map).
 
 <details>
 <summary>The 43 factions</summary>
@@ -62,54 +61,21 @@ Internal token `barbarian`, localised from `BARBARIAN`. **43** factions · **103
 
 ## What its factions believe
 
-Every faction has a default belief. The 43 Gallic factions spread across **2** of them. Culture and belief are separate axes in RIS: a culture does not fix a belief.
+Its factions follow **2** different beliefs: a culture does not decide a faction's religion.
 
 | Belief | Factions | Who |
 |---|---:|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Celtic**](/Tarnholm/ris-wiki/wiki/religions-celtic) | 42 | Galatians, Belgae, Taurisci, Boii, Eravisci, Scordisci, Vindelici, Volcae, Aedui, Allobroges, Anartes, Arverni, Aulerci, Bituriges, Cenomani, Helvetii, Norici, Senones, Sequani, Cisalpine Boii, Eburones, Insubres, Salassi, Salluvii, Teurisci, Treveri, Tylis, Volcae (Gaul), Ambrones, Apuani, Breuni, Cadurci, Corsi, Ingauni, Nervii, Osismii, Sotiates, Tencteri, Ubii, Usipetes, Veneti (Gauls), Gauls |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/venetic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Venetic**](/Tarnholm/ris-wiki/wiki/religions-venetic) | 1 | Veneti |
 
-## What its settlements look like
+## Buildings only Gallic factions can build
 
-This culture has its own strategy-map buildings: **4** of the 6 rungs have a block, with **6** wall models between them, drawn from the `barb` model set.
-
-**How far this culture's ladder goes is stated two ways.** It is given `max settlement level: huge_city`, which reaches Huge city, but there is no strategy-map block at Large city or Huge city — so no model and no card for those rungs. Which of the two the engine obeys is **not determined**.
+**22** building levels are open only to Gallic factions.
 
 <details>
-<summary>What is drawn at each size (4)</summary>
+<summary>The 22 buildings</summary>
 
-| Size | Buildings model | Wall models | UI card |
-|---|---|---:|---|
-| [Village](/Tarnholm/ris-wiki/wiki/sizes-village) | `barb_village.CAS` | — | `barbarian_village.tga` |
-| [Town](/Tarnholm/ris-wiki/wiki/sizes-town) | `barb_town_buildings.CAS` | 2 | `barbarian_town.tga` |
-| [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) | `barb_large_town_buildings.CAS` | 2 | `barbarian_large_town.tga` |
-| [City](/Tarnholm/ris-wiki/wiki/sizes-city) | `barb_city_buildings.CAS` | 2 | `barbarian_city.tga` |
-
-</details>
-
-This culture has a settlement card of its own for **6** sizes, from the `barbarian` UI art family, and none of those files is in the mod folder — they come from the base game's own art.
-
-Its fort and watchtower are drawn from the same `barbarian` art, with the `watchtower_barb.CAS` watchtower model.
-
-## How far its settlements can grow
-
-This culture's ladder is [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city), topping out at **Huge city**.
-Every one of the 22 cultures declares the same six rungs with the same population figures, so this is not something that tells one culture from another. The numbers are on the [settlement size pages](/Tarnholm/ris-wiki/wiki/sizes).
-
-Its unrest factors are squalor rate **2300**, overcrowding rate **500**, capital distance multiplier **0.2**, which is what all 22 cultures declare.
-
-## What it lets you build
-
-### Government levels — 0
-
-_No government level names this culture._
-
-### Other building levels — 22
-
-<details>
-<summary>The 22 levels</summary>
-
-| | Level | Chain |
+| | Building | Chain |
 |:-:|---|---|
 |  | [**Acropolis of Athens**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
 |  | [**Capitoline Temple of Jupiter Optimus Maximus**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
@@ -136,27 +102,25 @@ _No government level names this culture._
 
 </details>
 
-### What it blocks — 3
+## Buildings Gallic factions cannot build
 
-**3** building levels are written so that being Gallic rules them out: [**Aqueduct (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Healing Sanctuary (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [**Public Baths (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health).
+[**Aqueduct (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Healing Sanctuary (Healing)**](/Tarnholm/ris-wiki/wiki/buildings-hospitals), [**Public Baths (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health).
 
-## What it lets you raise
+## Units only Gallic factions can raise
 
-**2** unit types name this culture in a recruitment gate, out of the 749 distinct units the mod's 29,841 `recruit` lines name. These are the ones open to a Gallic faction *because* it is Gallic — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**2** units are open to a faction *because* it is Gallic. A faction's full roster, and the regional units it can raise where it holds the right province, are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_boats.png" alt="" width="41" height="56"> | [**Boats**](/Tarnholm/ris-wiki/wiki/units-naval_boats) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_large_boats.png" alt="" width="41" height="56"> | [**Large Boats**](/Tarnholm/ris-wiki/wiki/units-naval_large_boats) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 
+## Bonuses for being Gallic
 
-
-## Numbers keyed on it
-
-**18** numeric effects are granted specifically because a settlement's owner is Gallic.
+These bonuses apply in a settlement only when its owner is Gallic.
 
 <details>
-<summary>The 18 effects</summary>
+<summary>The 18 bonuses</summary>
 
 | Effect | Where |
 |---|---|
@@ -181,19 +145,18 @@ _No government level names this culture._
 
 </details>
 
+## Agents and forts
 
+What it costs a Gallic faction to recruit an agent or put up a fort.
 
-## Its own character in the files
-
-| | |
-|---|---|
-| Portrait set | `barbarian` |
-| Counted as civilised | **no** — the engine's `InBarbarianLands` and `InUncivilisedLands` script tests are true in its lands, and its soldiers jump less when charging |
-| AI assist threshold | 0 |
-| Fort cost | 3,000 |
-| Watchtower cost | 1,000 |
-| Agents | spy 800, assassin 1,000, diplomat 750, merchant 750, admiral 200 |
-
-6 of the 22 cultures share this `civilised` setting and 6 share this portrait set.
+| | Cost |
+|---|---:|
+| Spy | 800 dn |
+| Assassin | 1,000 dn |
+| Diplomat | 750 dn |
+| Merchant | 750 dn |
+| Admiral | 200 dn |
+| Fort | 3,000 dn |
+| Watchtower | 1,000 dn |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

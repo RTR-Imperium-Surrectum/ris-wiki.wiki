@@ -37,7 +37,7 @@ Internal token `indian`, in the Indian group. **34** of 1,312 regions · named a
 
 | Region | Share |
 |---|---:|
-| [Indians Region](/Tarnholm/ris-wiki/wiki/regions-Indians_Region) | 100% |
+| Indians Region | 100% |
 | [The Road to Methora](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Methora) | 100% |
 | [The Road to Palibothra](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Palibothra) | 100% |
 | [Abastania](/Tarnholm/ris-wiki/wiki/regions-Abastania) | 80% |
@@ -77,7 +77,7 @@ Internal token `indian`, in the Indian group. **34** of 1,312 regions · named a
 
 </details>
 
-The two vocabularies do not line up exactly. **3** regions name this people but carry no belief tag for it — [Gedrosia](/Tarnholm/ris-wiki/wiki/regions-Gedrosia), [Oreitaia](/Tarnholm/ris-wiki/wiki/regions-Oreitaia), [Indians Region](/Tarnholm/ris-wiki/wiki/regions-Indians_Region). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
+The two vocabularies do not line up exactly. **3** regions name this people but carry no belief tag for it — [Gedrosia](/Tarnholm/ris-wiki/wiki/regions-Gedrosia), [Oreitaia](/Tarnholm/ris-wiki/wiki/regions-Oreitaia), Indians Region. **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
 
 ## Who follows it
 

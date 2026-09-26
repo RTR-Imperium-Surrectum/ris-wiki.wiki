@@ -2,12 +2,11 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `ethiopian`, localised from `ETHIOPIAN`. **3** factions · **10** of 1,306 provinces at the campaign start · **36** building levels · **3** units
+**3** factions · **10** settlements at the start · **36** buildings of its own · **3** units of its own
 
+## Factions
 
-## The factions in it
-
-**3** of the 239 factions are Ethiopian. Between them they hold **10** of the 1,306 settlements the campaign file places — **0.8%** of the map at turn 0.
+**3** factions are Ethiopian, holding **10** settlements at the start of the campaign (0.8% of the map).
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
@@ -17,39 +16,20 @@ Internal token `ethiopian`, localised from `ETHIOPIAN`. **3** factions · **10**
 
 ## What its factions believe
 
-Every faction has a default belief. All 3 Ethiopian factions carry the same one. Culture and belief are separate axes in RIS: a culture does not fix a belief.
+All 3 of its factions follow the same belief.
 
 | Belief | Factions | Who |
 |---|---:|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Ethiopian**](/Tarnholm/ris-wiki/wiki/religions-ethiopian) | 3 | Kush, Axum, Timbuktu |
 
-## What its settlements look like
+## Buildings only Ethiopian factions can build
 
-**This culture has no strategy-map buildings, walls or settlement card of its own.** Only **8** of the 22 cultures do — `roman`, `barbarian`, `carthaginian`, `greek`, `egyptian`, `eastern`, `scythian`, `illyrian`. What its settlements are drawn with instead is **not determined**.
-
-This culture has a settlement card of its own for **6** sizes, from the `egyptian` UI art family, and none of those files is in the mod folder — they come from the base game's own art.
-
-Its fort and watchtower are drawn from the same `egyptian` art, with the `watchtower_eastern.CAS` watchtower model.
-
-## How far its settlements can grow
-
-This culture's ladder is [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city), topping out at **Huge city**.
-Every one of the 22 cultures declares the same six rungs with the same population figures, so this is not something that tells one culture from another. The numbers are on the [settlement size pages](/Tarnholm/ris-wiki/wiki/sizes).
-
-Its unrest factors are squalor rate **2300**, overcrowding rate **500**, capital distance multiplier **0.2**, which is what all 22 cultures declare.
-
-## What it lets you build
-
-### Government levels — 0
-
-_No government level names this culture._
-
-### Other building levels — 36
+**36** building levels are open only to Ethiopian factions.
 
 <details>
-<summary>The 36 levels</summary>
+<summary>The 36 buildings</summary>
 
-| | Level | Chain |
+| | Building | Chain |
 |:-:|---|---|
 |  | [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 |  | [**Acropolis of Athens**](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) | [Unique Buildings](/Tarnholm/ris-wiki/wiki/buildings-temples_unique) |
@@ -90,13 +70,13 @@ _No government level names this culture._
 
 </details>
 
-### What it blocks — 1
+## Buildings Ethiopian factions cannot build
 
-**1** building level is written so that being Ethiopian rules it out: [**Aqueduct (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health).
+[**Aqueduct (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health).
 
-## What it lets you raise
+## Units only Ethiopian factions can raise
 
-**3** unit types name this culture in a recruitment gate, out of the 749 distinct units the mod's 29,841 `recruit` lines name. These are the ones open to a Ethiopian faction *because* it is Ethiopian — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**3** units are open to a faction *because* it is Ethiopian. A faction's full roster, and the regional units it can raise where it holds the right province, are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|
@@ -104,14 +84,12 @@ _No government level names this culture._
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_quinquireme.png" alt="" width="41" height="56"> | [**Quinquiremes**](/Tarnholm/ris-wiki/wiki/units-naval_quinquireme) | [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_trireme.png" alt="" width="41" height="56"> | [**Triremes**](/Tarnholm/ris-wiki/wiki/units-naval_trireme) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 
+## Bonuses for being Ethiopian
 
-
-## Numbers keyed on it
-
-**20** numeric effects are granted specifically because a settlement's owner is Ethiopian.
+These bonuses apply in a settlement only when its owner is Ethiopian.
 
 <details>
-<summary>The 20 effects</summary>
+<summary>The 20 bonuses</summary>
 
 | Effect | Where |
 |---|---|
@@ -138,19 +116,18 @@ _No government level names this culture._
 
 </details>
 
+## Agents and forts
 
+What it costs a Ethiopian faction to recruit an agent or put up a fort.
 
-## Its own character in the files
-
-| | |
-|---|---|
-| Portrait set | `egyptian` |
-| Counted as civilised | yes |
-| AI assist threshold | 0 |
-| Fort cost | 3,000 |
-| Watchtower cost | 1,000 |
-| Agents | spy 800, assassin 1,000, diplomat 750, merchant 750, admiral 200 |
-
-16 of the 22 cultures share this `civilised` setting and 2 share this portrait set.
+| | Cost |
+|---|---:|
+| Spy | 800 dn |
+| Assassin | 1,000 dn |
+| Diplomat | 750 dn |
+| Merchant | 750 dn |
+| Admiral | 200 dn |
+| Fort | 3,000 dn |
+| Watchtower | 1,000 dn |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

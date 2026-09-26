@@ -2,12 +2,11 @@
 
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `egyptian`, localised from `EGYPTIAN`. **1** faction · **0** of 1,306 provinces at the campaign start · **25** building levels · **2** units
+**1** faction · **0** settlements at the start · **25** buildings of its own · **2** units of its own
 
+## Factions
 
-## The factions in it
-
-**1** of the 239 factions is Egyptian. It holds **0** of the 1,306 settlements the campaign file places — **0.0%** of the map at turn 0.
+**1** faction is Egyptian, holding **0** settlements at the start of the campaign (0.0% of the map).
 
 | Faction | Provinces at the start | Default belief |
 |---|---:|---|
@@ -15,55 +14,20 @@ Internal token `egyptian`, localised from `EGYPTIAN`. **1** faction · **0** of 
 
 ## What its factions believe
 
-Every faction has a default belief. The one Egyptian faction carries the belief below. Culture and belief are separate axes in RIS: a culture does not fix a belief.
+Its faction follows this belief.
 
 | Belief | Factions | Who |
 |---|---:|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/egyptian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [**Egyptian**](/Tarnholm/ris-wiki/wiki/religions-egyptian) | 1 | Egyptians |
 
-## What its settlements look like
+## Buildings only Egyptian factions can build
 
-This culture has its own strategy-map buildings: **6** of the 6 rungs have a block, with **19** wall models between them, drawn from the `eastern` model set.
-
-Every rung of the ladder has a block, so nothing is missing between the two files for this culture.
+**25** building levels are open only to Egyptian factions.
 
 <details>
-<summary>What is drawn at each size (6)</summary>
+<summary>The 25 buildings</summary>
 
-| Size | Buildings model | Wall models | UI card |
-|---|---|---:|---|
-| [Village](/Tarnholm/ris-wiki/wiki/sizes-village) | `eastern_village_buildings.CAS` | — | `eastern-egyptian_village.tga` |
-| [Town](/Tarnholm/ris-wiki/wiki/sizes-town) | `eastern_town_buildings.CAS` | 3 | `eastern-egyptian_town.tga` |
-| [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) | `eastern_large_town_buildings.CAS` | 3 | `eastern-egyptian_large_town.tga` |
-| [City](/Tarnholm/ris-wiki/wiki/sizes-city) | `eastern_city_buildings.CAS` | 4 | `eastern-egyptian_city.tga` |
-| [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) | `eastern_large_city_buildings.CAS` | 4 | `eastern-egyptian_large_city.tga` |
-| [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) | `eastern_huge_city_buildings.CAS` | 5 | `eastern-egyptian_huge_city.tga` |
-
-</details>
-
-This culture has a settlement card of its own for **6** sizes, from the `egyptian` UI art family, and none of those files is in the mod folder — they come from the base game's own art.
-
-Its fort and watchtower are drawn from the same `egyptian` art, with the `watchtower_eastern.CAS` watchtower model.
-
-## How far its settlements can grow
-
-This culture's ladder is [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city), topping out at **Huge city**.
-Every one of the 22 cultures declares the same six rungs with the same population figures, so this is not something that tells one culture from another. The numbers are on the [settlement size pages](/Tarnholm/ris-wiki/wiki/sizes).
-
-Its unrest factors are squalor rate **2300**, overcrowding rate **500**, capital distance multiplier **0.2**, which is what all 22 cultures declare.
-
-## What it lets you build
-
-### Government levels — 0
-
-_No government level names this culture._
-
-### Other building levels — 25
-
-<details>
-<summary>The 25 levels</summary>
-
-| | Level | Chain |
+| | Building | Chain |
 |:-:|---|---|
 |  | [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
 |  | [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) | [Justice System](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
@@ -93,27 +57,21 @@ _No government level names this culture._
 
 </details>
 
-### What it blocks — 0
+## Units only Egyptian factions can raise
 
-_No building level in the mod excludes this culture._
-
-## What it lets you raise
-
-**2** unit types name this culture in a recruitment gate, out of the 749 distinct units the mod's 29,841 `recruit` lines name. These are the ones open to a Egyptian faction *because* it is Egyptian — a faction's own roster and the regional units it can raise where it holds the right province are on its own page.
+**2** units are open to a faction *because* it is Egyptian. A faction's full roster, and the regional units it can raise where it holds the right province, are on its own page.
 
 | | Unit | Raised at |
 |:-:|---|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_boats.png" alt="" width="41" height="56"> | [**Boats**](/Tarnholm/ris-wiki/wiki/units-naval_boats) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_large_boats.png" alt="" width="41" height="56"> | [**Large Boats**](/Tarnholm/ris-wiki/wiki/units-naval_large_boats) | [**Trade Port**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**Dockyard**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [**The Cothon of Carthage**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 
+## Bonuses for being Egyptian
 
-
-## Numbers keyed on it
-
-**75** numeric effects are granted specifically because a settlement's owner is Egyptian.
+These bonuses apply in a settlement only when its owner is Egyptian.
 
 <details>
-<summary>The 75 effects</summary>
+<summary>The 75 bonuses</summary>
 
 | Effect | Where |
 |---|---|
@@ -195,24 +153,25 @@ _No building level in the mod excludes this culture._
 
 </details>
 
-**2** further effects are granted only where the owner is *not* Egyptian.
+And these apply only when the owner is *not* Egyptian:
 
 | Effect | Where |
 |---|---|
 | public order (law) +2 to +3 | [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
 | public order (law) +1 to +2 | [**Magnificent Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
 
-## Its own character in the files
+## Agents and forts
 
-| | |
-|---|---|
-| Portrait set | `egyptian` |
-| Counted as civilised | yes |
-| AI assist threshold | 0 |
-| Fort cost | 3,000 |
-| Watchtower cost | 1,000 |
-| Agents | spy 800, assassin 1,000, diplomat 750, merchant 750, admiral 200 |
+What it costs a Egyptian faction to recruit an agent or put up a fort.
 
-16 of the 22 cultures share this `civilised` setting and 2 share this portrait set.
+| | Cost |
+|---|---:|
+| Spy | 800 dn |
+| Assassin | 1,000 dn |
+| Diplomat | 750 dn |
+| Merchant | 750 dn |
+| Admiral | 200 dn |
+| Fort | 3,000 dn |
+| Watchtower | 1,000 dn |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

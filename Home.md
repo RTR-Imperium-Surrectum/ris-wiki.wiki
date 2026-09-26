@@ -36,7 +36,7 @@ For anything you want to sort or search rather than read:
 
 | | Pages | What is on them |
 |---|---:|---|
-| [**All regions and settlements**](/Tarnholm/ris-wiki/wiki/regions) | 1,312 | Every region with its town in one sortable table. A region page is the land: terrain, climate, fertility, water, port, trade goods. A settlement page is the town: size, population, who holds it, what is built, what can be raised |
+| [**All regions and settlements**](/Tarnholm/ris-wiki/wiki/regions) | 1,305 | Every region with its town in one sortable table. A region page is the land: terrain, climate, fertility, water, port, trade goods. A settlement page is the town: size, population, who holds it, what is built, what can be raised |
 | [**Settlement sizes**](/Tarnholm/ris-wiki/wiki/sizes) | 6 | Each rung of the ladder: the population it takes, what it first lets you build, how many start there |
 | [**Trade goods**](/Tarnholm/ris-wiki/wiki/trade-goods) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/marble.png" alt="" width="24"> | 46 | What each good is worth, where on the map it is, who holds it, what it unlocks |
 | [**Region tag reference**](/Tarnholm/ris-wiki/wiki/tags) | 10 | What a region's terrain, climate, water, port, recruitment zone, homeland and fertility each decide |
@@ -46,9 +46,9 @@ For anything you want to sort or search rather than read:
 
 | | Pages | What is on them |
 |---|---:|---|
-| [**All factions**](/Tarnholm/ris-wiki/wiki/factions) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/illyrian_kingdom.png" alt="" width="26"> | 231 | Grouped by culture: what each starts with, its roster, its characters, its territory |
+| [**All factions**](/Tarnholm/ris-wiki/wiki/factions) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ingauni.png" alt="" width="26"> | 231 | Grouped by culture: what each starts with, its roster, its characters, its territory |
 | [**Cultures**](/Tarnholm/ris-wiki/wiki/cultures) | 22 | Who is in each, what its settlements are drawn with, and what the mod gates on being it |
-| [**Beliefs**](/Tarnholm/ris-wiki/wiki/religions) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/indian.png" alt="" width="22"> | 53 | Where each is on the map and at what strength, whose people it is, who follows it |
+| [**Beliefs**](/Tarnholm/ris-wiki/wiki/religions) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/indian.png" alt="" width="22"> | 51 | Where each is on the map and at what strength, whose people it is, who follows it |
 | [**Character traits**](/Tarnholm/ris-wiki/wiki/traits) | 30 | Every visible trait: its levels, effects, how it is gained, and the traits that pull against it |
 | [**Retinue**](/Tarnholm/ris-wiki/wiki/ancillaries) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/intrepid_explorer.png" alt="" width="24"> | 27 | The followers, keepsakes and offices a character gathers, and the traits that attract them |
 | [**Reforms**](/Tarnholm/ris-wiki/wiki/reforms) | 80 | What each army reform takes to happen, and the units it unlocks, retires and converts |
