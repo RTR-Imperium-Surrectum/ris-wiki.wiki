@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Italiote Epibatai can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-680ca36e613e.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Italiote](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#italiote) | 6 |

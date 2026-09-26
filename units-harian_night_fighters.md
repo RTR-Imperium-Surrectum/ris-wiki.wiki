@@ -93,6 +93,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Harian Night Fighters can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-8d4bc0bcc78f.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Harian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#harian) | 1 |

@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Salluvian Swordsmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-11ad5623c48d.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Salluvian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#salluvian) | 4 |

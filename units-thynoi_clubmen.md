@@ -89,6 +89,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Thynoi Clubmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-60b5f2a8d839.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Thynian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#thynian) | 1 |

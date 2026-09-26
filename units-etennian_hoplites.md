@@ -86,6 +86,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Etennian Hoplites can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d0b9a19bf436.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Etennian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#etennian) | 1 |

@@ -79,6 +79,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **5 regions**, at **6,701 dn** to hire and **3 experience**.
 
+![Where Mercenary Sogdian Heavy Horse Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-827f3192d1ad.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 <details>

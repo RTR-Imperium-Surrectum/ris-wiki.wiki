@@ -86,6 +86,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Penestae Axemen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-bd02675a0636.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Penestan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#penestan) | 1 |

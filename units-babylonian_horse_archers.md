@@ -89,6 +89,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Babylonian Horse Archers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d5e5e84157fd.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Babylonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) | 15 |

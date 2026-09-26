@@ -79,6 +79,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **20 regions**, at **5,190–5,788 dn** to hire and **2–3 experience**.
 
+![Where Mercenary Illyrian Epilektoi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-77c251555ff9.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) · [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos).

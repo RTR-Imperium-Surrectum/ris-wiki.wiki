@@ -89,6 +89,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Smyrnaian Ephebes can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-cac47065d2a6.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Smyrnaian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#smyrnaian) | 1 |

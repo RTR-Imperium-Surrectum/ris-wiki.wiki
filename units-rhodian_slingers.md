@@ -95,6 +95,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Rhodian Slingers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-14039ee41386.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Rhodian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#rhodian) | 2 |

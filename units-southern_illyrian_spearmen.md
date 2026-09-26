@@ -91,6 +91,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Southern Illyrian Spearmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-1a3f61c22b88.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Southern illyrian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) | 29 |

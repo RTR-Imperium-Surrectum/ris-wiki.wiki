@@ -97,6 +97,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Byzantine Epibatai can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-47654571465c.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Byzantine](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#byzantine) | 1 |

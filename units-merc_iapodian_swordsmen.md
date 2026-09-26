@@ -79,6 +79,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **5 regions**, at **4,312 dn** to hire and **2 experience**.
 
+![Where Mercenary Iapodian Swordsmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-9e2f9e6a54f0.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 <details>

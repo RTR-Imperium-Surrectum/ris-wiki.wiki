@@ -92,6 +92,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Asian Skirmishers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-dfe0e7408f86.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Asian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#asian) | 111 |

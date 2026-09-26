@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Oscan Javelinmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-bdbe2e0ea7e2.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Oscan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#oscan) | 12 |

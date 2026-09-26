@@ -79,6 +79,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **28 regions**, at **5,813–6,470 dn** to hire and **3–4 experience**.
 
+![Where Mercenary Trallian Infantry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-04974a5647b4.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 Some pools additionally restrict it to [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable).

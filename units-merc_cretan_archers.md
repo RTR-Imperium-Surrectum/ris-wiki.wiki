@@ -80,6 +80,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **19 pools** covering **193 regions**, at **5,097–5,683 dn** to hire and **2–3 experience**.
 
+![Where Mercenary Cretan Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-2f52bdcff4b8.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 Some pools additionally restrict it to [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) · [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) · [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria) · [Cilician Pirates](/Tarnholm/ris-wiki/wiki/factions-cilicians) · [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) · [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse).

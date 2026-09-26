@@ -95,6 +95,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Numidian Archers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-91752a952a99.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Numidian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#numidian) | 31 |

@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Issaian Heavy Infantry can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-2be662a230ae.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Issaian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#issaian) | 4 |

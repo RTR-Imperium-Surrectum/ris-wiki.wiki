@@ -77,6 +77,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **9 regions**, at **6,385–7,107 dn** to hire and **3–4 experience**.
 
+![Where Mercenary Thessalian Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-1d5f4dcb074c.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus).

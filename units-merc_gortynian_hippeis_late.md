@@ -77,6 +77,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **1 region**, at **7,408 dn** to hire and **4 experience**.
 
+![Where Mercenary Gortynian Hippeis (Late) can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-202aaacc0981.webp)
+
 Every pool offering it is restricted. Only these factions can hire it:
 
 [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon)

@@ -101,6 +101,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Celtic Swordsmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d1644676bc66.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Belgic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#belgic) | 27 |

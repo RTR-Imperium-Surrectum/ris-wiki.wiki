@@ -92,6 +92,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Boii Elite Skirmishers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-684c5b004186.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Boian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#boian) | 6 |

@@ -92,6 +92,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Chattian Freemen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-35e36eb788cf.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Chattian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#chattian) | 3 |

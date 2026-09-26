@@ -90,6 +90,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Ankonitan Archers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-2f6d6cccc1f1.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Ankonitan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ankonitan) | 1 |

@@ -79,6 +79,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **15 regions**, at **4,372–4,885 dn** to hire and **1–2 experience**.
 
+![Where Mercenary Sarmatian Horse Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-301d90982592.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 Some pools additionally restrict it to [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan).

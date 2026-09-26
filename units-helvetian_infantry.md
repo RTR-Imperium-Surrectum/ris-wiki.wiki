@@ -89,6 +89,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Allobrogian Infantry can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-8690e0d8dfb4.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Allobrogian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#allobrogian) | 2 |

@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Euzonoi can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-bd16850eb850.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Euzonoi](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#euzonoi) | 60 |

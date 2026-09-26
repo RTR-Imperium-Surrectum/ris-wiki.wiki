@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Persian Spearmen-Archers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-2fa212c01d97.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Persian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#persian) | 26 |

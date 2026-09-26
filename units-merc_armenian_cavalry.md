@@ -75,6 +75,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **13 regions**, at **4,618 dn** to hire and **2 experience**.
 
+![Where Mercenary Armenian Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d02c49031d96.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 <details>

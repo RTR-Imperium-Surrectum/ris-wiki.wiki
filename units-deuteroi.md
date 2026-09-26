@@ -93,6 +93,8 @@ A further 8 factions can raise it in the provinces below.
 
 ### Areas of recruitment
 
+![Where Deuteroi can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-b0ba42eb0c8f.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Deuteroi](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#deuteroi) | 7 |

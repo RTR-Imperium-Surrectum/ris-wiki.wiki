@@ -90,6 +90,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Sugambrian Wolf Warriors can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-97f3db35cfbe.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Sugambrian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#sugambrian) | 1 |

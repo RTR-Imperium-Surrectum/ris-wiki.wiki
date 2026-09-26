@@ -79,6 +79,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **12 regions**, at **4,459 dn** to hire and **1 experience**.
 
+![Where Mercenary Nubian Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5184cd2ec7fc.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 <details>

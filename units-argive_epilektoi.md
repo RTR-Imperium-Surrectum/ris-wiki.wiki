@@ -93,6 +93,8 @@ A further 1 faction can raise it in the provinces below.
 
 ### Areas of recruitment
 
+![Where Argive Epilektoi can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-664f5da4bf86.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Argive](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#argive) | 1 |

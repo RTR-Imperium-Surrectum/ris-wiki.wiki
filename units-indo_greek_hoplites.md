@@ -86,6 +86,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Indo-Greek Hoplites can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d136ce36974d.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Indo greek](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#indo-greek) | 7 |

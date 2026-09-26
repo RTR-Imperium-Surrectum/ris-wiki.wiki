@@ -94,6 +94,8 @@ A further 1 faction can raise it in the provinces below.
 
 ### Areas of recruitment
 
+![Where Lyttian Archers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-2f20c355badd.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Lyttian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#lyttian) | 1 |

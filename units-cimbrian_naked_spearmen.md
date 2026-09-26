@@ -89,6 +89,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Cimbrian Naked Spearmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d2f252ad22bb.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Cimbrian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cimbrian) | 1 |

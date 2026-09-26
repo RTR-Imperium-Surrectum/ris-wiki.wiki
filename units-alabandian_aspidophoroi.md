@@ -96,6 +96,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Alabandian Aspidophoroi can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-52a195f2aab0.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Alabandian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#alabandian) | 1 |

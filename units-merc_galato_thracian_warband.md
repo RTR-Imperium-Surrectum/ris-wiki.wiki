@@ -81,6 +81,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **1 region**, at **3,765 dn** to hire and **1 experience**.
 
+![Where Mercenary Galato-Thracian Warband can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d536758bd81a.webp)
+
 Every pool offering it is restricted. Only these factions can hire it:
 
 [Asti](/Tarnholm/ris-wiki/wiki/factions-asti) · [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) · [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians)

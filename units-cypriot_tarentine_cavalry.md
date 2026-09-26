@@ -90,6 +90,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Cypriote Tarentine Cavalry can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-2a747ff42981.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Cypriot](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cypriot) | 5 |

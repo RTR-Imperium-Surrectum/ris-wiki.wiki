@@ -91,6 +91,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Kyzikan Hoplites can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-4f0bad71a13e.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Kyzikan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#kyzikan) | 1 |

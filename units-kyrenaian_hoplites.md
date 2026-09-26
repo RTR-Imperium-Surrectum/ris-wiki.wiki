@@ -91,6 +91,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Kyrenaian Hoplites can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-c318dbd589c7.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Kyrenaean](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#kyrenaean) | 6 |

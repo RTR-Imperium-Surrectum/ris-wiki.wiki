@@ -91,6 +91,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Massaliote Hoplites can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-077ec8d092b1.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Massaliote](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#massaliote) | 3 |

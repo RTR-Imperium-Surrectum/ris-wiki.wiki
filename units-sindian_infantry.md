@@ -95,6 +95,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Sindian Infantry can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-e90e3dd71206.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Sindian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#sindian) | 1 |

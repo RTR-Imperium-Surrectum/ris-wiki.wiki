@@ -97,6 +97,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Sinopian Epibatai can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-57a557cb4e0f.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Sinopian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#sinopian) | 1 |

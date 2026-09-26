@@ -96,6 +96,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Sicel Thureophoroi can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-dd24c6bde1ae.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Sicel](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#sicel) | 8 |

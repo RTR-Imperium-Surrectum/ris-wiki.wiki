@@ -93,6 +93,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Oscan Heavy Skirmishers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-3ef0eaf16b9c.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Oscan southern](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#oscan-southern) | 5 |

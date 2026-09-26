@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Caledonian Swordsmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-7cb4a458c669.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Caledonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#caledonian) | 12 |

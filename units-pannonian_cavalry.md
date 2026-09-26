@@ -90,6 +90,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Pannonian Cavalry can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-2cdd02b31691.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Pannonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#pannonian) | 5 |

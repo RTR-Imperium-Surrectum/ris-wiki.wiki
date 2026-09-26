@@ -79,6 +79,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **10 regions**, at **4,474–4,999 dn** to hire and **1–2 experience**.
 
+![Where Mercenary Median Horse Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-644bbe2b420f.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 Some pools additionally restrict it to [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus).

@@ -93,6 +93,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Kushite Light Cavalry can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-14e1d4d104cf.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Ethiopian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ethiopian) | 34 |

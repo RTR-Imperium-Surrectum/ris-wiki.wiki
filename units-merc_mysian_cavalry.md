@@ -79,6 +79,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **10 regions**, at **6,320–7,035 dn** to hire and **3–4 experience**.
 
+![Where Mercenary Mysian Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-675a23197cbe.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 Some pools additionally restrict it to [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia).

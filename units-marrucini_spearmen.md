@@ -89,6 +89,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Marrucini Spearmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-a3d1eb2ea2b5.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Marrucinian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#marrucinian) | 1 |

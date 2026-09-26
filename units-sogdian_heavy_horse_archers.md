@@ -89,6 +89,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Sogdian Heavy Horse Archers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-171980d61f04.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Sogdian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#sogdian) | 6 |

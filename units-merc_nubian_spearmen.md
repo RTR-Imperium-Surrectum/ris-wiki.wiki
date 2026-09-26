@@ -74,6 +74,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **37 regions**, at **2,920 dn** to hire and **0 experience**.
 
+![Where Mercenary Nubian Spearmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-8bca73dd779a.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 <details>

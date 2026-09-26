@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Taurian Skirmishers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-2701ffa7e6e9.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Taurian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#taurian) | 1 |

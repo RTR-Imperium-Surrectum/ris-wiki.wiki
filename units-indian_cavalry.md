@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Indian Cavalry can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5ec4ba41d12b.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Indian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#indian) | 28 |

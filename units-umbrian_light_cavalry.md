@@ -95,6 +95,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Umbrian Light Cavalry can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-6c1b652a0dac.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Umbrian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#umbrian) | 3 |

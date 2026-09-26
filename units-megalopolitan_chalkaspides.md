@@ -95,6 +95,8 @@ A further 1 faction can raise it in the provinces below.
 
 ### Areas of recruitment
 
+![Where Megalopolitan Chalkaspides can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d61f54fb23f9.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Megalopolitan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#megalopolitan) | 1 |

@@ -79,6 +79,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **10 pools** covering **65 regions**, at **3,503–3,924 dn** to hire and **0–1 experience**.
 
+![Where Mercenary Thracian Rhomphaiophoroi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-78a4365abe9e.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 Some pools additionally restrict it to [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) · [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope).

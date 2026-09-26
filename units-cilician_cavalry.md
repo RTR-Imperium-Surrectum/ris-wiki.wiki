@@ -96,6 +96,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Cilician Cavalry can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5384c395b85f.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Cilician](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cilician) | 10 |

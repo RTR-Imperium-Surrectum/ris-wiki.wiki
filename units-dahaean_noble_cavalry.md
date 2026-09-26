@@ -85,6 +85,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Dahaean Noble Cavalry can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-0d19b8da85d3.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Dahae](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#dahae) | 8 |

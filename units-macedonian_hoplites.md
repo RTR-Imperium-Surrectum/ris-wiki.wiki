@@ -91,6 +91,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Macedonian Hoplites can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-fcd7ed330646.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Macedonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#macedonian) | 12 |

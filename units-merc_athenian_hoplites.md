@@ -76,6 +76,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **5 pools** covering **20 regions**, at **3,090–3,461 dn** to hire and **0–1 experience**.
 
+![Where Mercenary Athenian Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-bc57ec23bbb5.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 Some pools additionally restrict it to [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia).

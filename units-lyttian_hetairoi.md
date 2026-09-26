@@ -95,6 +95,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Lyttian Hetairoi can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-2f20c355badd.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Lyttian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#lyttian) | 1 |

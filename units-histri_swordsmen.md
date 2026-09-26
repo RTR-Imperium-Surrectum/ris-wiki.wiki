@@ -97,6 +97,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Histri Swordsmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-2c6ff3ac32ab.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Histrian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#histrian) | 2 |

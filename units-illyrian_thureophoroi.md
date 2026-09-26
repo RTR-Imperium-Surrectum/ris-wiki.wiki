@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Northern Illyrian Axemen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-2737b4b472ce.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Northern illyrian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#northern-illyrian) | 9 |

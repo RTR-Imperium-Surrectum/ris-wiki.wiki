@@ -81,6 +81,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **7 regions**, at **5,268–5,863 dn** to hire and **3–4 experience**.
 
+![Where Mercenary Galatian Thorakitai can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-13a9b0cdeb9d.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 Some pools additionally restrict it to [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable).

@@ -79,6 +79,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **20 pools** covering **110 regions**, at **3,268–3,661 dn** to hire and **0–1 experience**.
 
+![Where Mercenary Karian Light Infantry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-21865d5b8752.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) · [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) · [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable).

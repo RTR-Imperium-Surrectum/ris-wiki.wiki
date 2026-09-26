@@ -93,6 +93,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Kabylian Lancers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d536758bd81a.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Kabylean](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#kabylean) | 1 |

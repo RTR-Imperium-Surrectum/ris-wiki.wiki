@@ -91,6 +91,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Bastarnian Swordsmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-8f2e87313e3f.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Bastarnian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#bastarnian) | 2 |

@@ -95,6 +95,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Perrhaibian Cavalry can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-57a0852a5076.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Perrhaibian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#perrhaibian) | 1 |

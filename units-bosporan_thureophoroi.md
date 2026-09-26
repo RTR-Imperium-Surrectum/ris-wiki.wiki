@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Bosporan Thureophoroi can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-ffae3165edda.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Bosporan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#bosporan) | 5 |

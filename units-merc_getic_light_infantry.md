@@ -74,6 +74,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **33 regions**, at **3,336 dn** to hire and **0 experience**.
 
+![Where Mercenary Getic Light Infantry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-989db2af2e78.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 <details>

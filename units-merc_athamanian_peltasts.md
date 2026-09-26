@@ -79,6 +79,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **14 regions**, at **3,484–3,885 dn** to hire and **2–3 experience**.
 
+![Where Mercenary Athamanian Peltasts can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-0eea988c918c.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 Some pools additionally restrict it to [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus).

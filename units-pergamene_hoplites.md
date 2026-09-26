@@ -92,6 +92,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Pergamene Hoplites can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-202aaacc0981.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Pergamene](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#pergamene) | 1 |

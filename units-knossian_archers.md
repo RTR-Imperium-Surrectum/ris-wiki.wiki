@@ -94,6 +94,8 @@ A further 1 faction can raise it in the provinces below.
 
 ### Areas of recruitment
 
+![Where Knossian Archers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-00040327e3c4.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Knossian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#knossian) | 1 |

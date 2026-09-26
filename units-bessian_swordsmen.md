@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Bessian Swordsmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-b0478cdb20c0.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Bessian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#bessian) | 2 |

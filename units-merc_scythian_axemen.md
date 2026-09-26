@@ -74,6 +74,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **6 pools** covering **60 regions**, at **2,511–2,812 dn** to hire and **0–1 experience**.
 
+![Where Mercenary Steppe Axemen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-e3598341ee8a.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 Some pools additionally restrict it to [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan).

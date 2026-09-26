@@ -96,6 +96,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Mysian Cavalry can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-3a7775291040.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Mysian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#mysian) | 6 |

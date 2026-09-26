@@ -93,6 +93,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Samnite Hoplites can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-23d7bcb1e552.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Samnite](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#samnite) | 4 |

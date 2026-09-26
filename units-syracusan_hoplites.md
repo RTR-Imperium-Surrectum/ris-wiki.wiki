@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Syracusan Hoplites can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-309a3be10599.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Syracusan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#syracusan) | 1 |

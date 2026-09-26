@@ -87,6 +87,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Frentani Cavalry can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-de4c5030007f.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Frentanian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#frentanian) | 1 |

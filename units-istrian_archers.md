@@ -96,6 +96,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Istrian Archers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-20aca784cae6.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Istrian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#istrian) | 1 |

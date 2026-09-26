@@ -89,6 +89,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Autariatai Swordsmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-214465a5ed5c.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Autariataian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#autariataian) | 2 |

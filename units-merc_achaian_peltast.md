@@ -79,6 +79,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **8 regions**, at **2,819–3,157 dn** to hire and **0–1 experience**.
 
+![Where Mercenary Achaian Peltasts can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-f06a0113d625.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 Some pools additionally restrict it to [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) · [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon).

@@ -89,6 +89,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Sabellian Spearmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-a432f108d985.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Sabellian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#sabellian) | 3 |

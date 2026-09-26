@@ -80,6 +80,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **11 regions**, at **3,787 dn** to hire and **0 experience**.
 
+![Where Mercenary Lyttian Agelai can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-7139938b1a9a.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 <details>

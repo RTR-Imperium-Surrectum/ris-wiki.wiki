@@ -89,6 +89,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Volcaean Axemen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d9df21dd6668.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Volcaean](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#volcaean) | 6 |

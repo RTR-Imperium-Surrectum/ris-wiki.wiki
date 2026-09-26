@@ -97,6 +97,8 @@ A further 9 factions can raise it in the provinces below.
 
 ### Areas of recruitment
 
+![Where Libyan Phalangites can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-78f43d117588.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Libyan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) | 48 |

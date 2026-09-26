@@ -95,6 +95,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Milesian Horophylakes can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-00f80bc176cd.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Milesian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#milesian) | 1 |

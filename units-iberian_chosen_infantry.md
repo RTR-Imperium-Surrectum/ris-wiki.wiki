@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Iberian Heavy Infantry can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-9bc39f47ec50.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Iberian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) | 106 |

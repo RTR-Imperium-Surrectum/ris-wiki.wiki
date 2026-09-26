@@ -96,6 +96,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Liburnian Thureophoroi can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-93409f59ae9d.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Liburnian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#liburnian) | 5 |

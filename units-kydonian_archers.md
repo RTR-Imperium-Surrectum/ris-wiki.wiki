@@ -94,6 +94,8 @@ A further 1 faction can raise it in the provinces below.
 
 ### Areas of recruitment
 
+![Where Kydonian Archers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-4f16d3ae8748.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Kydonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#kydonian) | 1 |

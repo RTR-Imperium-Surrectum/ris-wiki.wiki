@@ -96,6 +96,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Bactrian Thureophoroi can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-38bb000841d9.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Greco bactrian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greco-bactrian) | 8 |

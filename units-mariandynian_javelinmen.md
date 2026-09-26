@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Mariandynian Javelinmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-441280d55763.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Mariandynian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#mariandynian) | 2 |

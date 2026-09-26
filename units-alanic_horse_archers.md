@@ -89,6 +89,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Alanic Horse Archers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-61ec6f91da00.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Alanic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#alanic) | 5 |

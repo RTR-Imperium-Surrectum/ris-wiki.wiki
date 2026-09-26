@@ -79,6 +79,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **6 regions**, at **4,771–5,321 dn** to hire and **2–3 experience**.
 
+![Where Mercenary Cilician Renowned Pirates can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-57409296796a.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 Some pools additionally restrict it to [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus).

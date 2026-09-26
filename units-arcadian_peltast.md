@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Arcadian Peltasts can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5a152b84354c.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Arcadian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#arcadian) | 5 |

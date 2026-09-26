@@ -92,6 +92,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Thessalian Cavalry can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-4f7253989e54.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Thessalian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#thessalian) | 4 |

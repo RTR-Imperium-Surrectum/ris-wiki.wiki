@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Libyan Skirmishers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-78f43d117588.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Libyan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) | 48 |

@@ -92,6 +92,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Achaian Hoplites can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-507ba3910681.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Achaian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#achaian) | 3 |

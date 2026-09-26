@@ -95,6 +95,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Sardinian Archers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-0a35ab51fa42.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Sardinian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#sardinian) | 6 |

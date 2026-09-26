@@ -76,6 +76,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **1 region**, at **3,742 dn** to hire and **1 experience**.
 
+![Where Mercenary Penestae Axemen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-fb1a29cc1f85.webp)
+
 Every pool offering it is restricted. Only these factions can hire it:
 
 [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid)

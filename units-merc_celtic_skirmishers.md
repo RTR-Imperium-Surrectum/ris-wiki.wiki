@@ -77,6 +77,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **67 regions**, at **2,303 dn** to hire and **0 experience**.
 
+![Where Mercenary Celtic Skirmishers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-51030a8282a3.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 <details>

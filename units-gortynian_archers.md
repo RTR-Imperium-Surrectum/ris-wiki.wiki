@@ -94,6 +94,8 @@ A further 1 faction can raise it in the provinces below.
 
 ### Areas of recruitment
 
+![Where Gortynian Archers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-fb3e14cabeb0.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Gortynian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gortynian) | 1 |

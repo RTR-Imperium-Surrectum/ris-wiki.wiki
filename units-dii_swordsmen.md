@@ -92,6 +92,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Dii Swordsmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-70171d8cce30.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Dii](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#dii) | 1 |

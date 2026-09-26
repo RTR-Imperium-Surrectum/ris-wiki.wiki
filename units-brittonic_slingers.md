@@ -92,6 +92,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Brittonic Slingers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-bd4200d641f7.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Brittonic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#brittonic) | 55 |

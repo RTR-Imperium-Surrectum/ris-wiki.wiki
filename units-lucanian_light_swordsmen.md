@@ -93,6 +93,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Lucanian Light Swordsmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d3a04db0f9ea.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Lucanian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#lucanian) | 3 |

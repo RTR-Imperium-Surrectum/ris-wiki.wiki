@@ -89,6 +89,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Tylisian Heavy Spearmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-ca771c4bebc6.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Tylisian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#tylisian) | 1 |

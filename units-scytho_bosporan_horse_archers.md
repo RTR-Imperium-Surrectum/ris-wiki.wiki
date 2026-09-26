@@ -96,6 +96,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Scytho-Bosporan Horse Archers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-ffae3165edda.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Scytho-bosporan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#scytho-bosporan) | 5 |

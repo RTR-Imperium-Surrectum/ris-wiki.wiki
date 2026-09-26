@@ -92,6 +92,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Arvernian Elite Skirmisher can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-ce41f25ede31.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Arvernian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#arvernian) | 2 |

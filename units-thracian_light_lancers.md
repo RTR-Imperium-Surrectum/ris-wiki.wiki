@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Thracian Light Lancers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-6f61b7609b68.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Thracian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#thracian) | 28 |

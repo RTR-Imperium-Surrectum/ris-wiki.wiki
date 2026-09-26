@@ -78,6 +78,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **7 pools** covering **77 regions**, at **4,589 dn** to hire and **2 experience**.
 
+![Where Mercenary Arabian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-0244d5662934.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 <details>

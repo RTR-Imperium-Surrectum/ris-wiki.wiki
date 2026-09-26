@@ -92,6 +92,8 @@ A further 7 factions can raise it in the provinces below.
 
 ### Areas of recruitment
 
+![Where Ambrakiote Phalangites can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-4b1113006bdb.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Ambrakiote](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ambrakiote) | 1 |

@@ -95,6 +95,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Daesitiates Footmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-775e65096878.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Daesitiate](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#daesitiate) | 1 |

@@ -92,6 +92,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Boiotian Hoplites can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-c38229bb4d99.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Boiotian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#boiotian) | 3 |

@@ -93,6 +93,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Messapian Thureophoroi can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-ceb7afd47a0b.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Messapian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#messapian) | 5 |

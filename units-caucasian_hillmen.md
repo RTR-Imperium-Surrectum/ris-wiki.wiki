@@ -89,6 +89,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Caucasian Hillmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-a5b749890875.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Caucasian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#caucasian) | 29 |

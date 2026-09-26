@@ -90,6 +90,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Lydian Hippakontistai can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d95a68cd4985.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Lydian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#lydian) | 5 |

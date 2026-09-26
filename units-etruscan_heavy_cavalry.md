@@ -91,6 +91,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Etruscan Heavy Cavalry can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-02fe55c9c3ce.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Etruscan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#etruscan) | 8 |

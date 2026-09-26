@@ -91,6 +91,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Dardanian Spearmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-8ff621f1ace3.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Dardanian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#dardanian) | 3 |

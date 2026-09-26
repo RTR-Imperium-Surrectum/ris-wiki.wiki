@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Egyptian Skirmishers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-4b234a3ac119.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Egyptian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#egyptian) | 19 |

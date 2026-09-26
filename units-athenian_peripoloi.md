@@ -95,6 +95,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Athenian Peripoloi can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-68b0a8bbb0d9.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Athenian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#athenian) | 4 |

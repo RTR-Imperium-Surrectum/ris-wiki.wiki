@@ -85,6 +85,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Asascenian Cavalry can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-ffcc517b0c35.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Asascenian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#asascenian) | 3 |

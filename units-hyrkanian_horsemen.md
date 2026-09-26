@@ -93,6 +93,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Hyrkanian Horsemen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-4a5f42668c39.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Hyrkanian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#hyrkanian) | 3 |

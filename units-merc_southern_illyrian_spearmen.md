@@ -76,6 +76,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **5 pools** covering **64 regions**, at **3,293–3,688 dn** to hire and **0–1 experience**.
 
+![Where Mercenary Southern Illyrian Spearmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-e73979170f0e.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 Some pools additionally restrict it to [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) · [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid).

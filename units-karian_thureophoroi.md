@@ -93,6 +93,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Karian Thureophoroi can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-0babf1b11b57.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Karian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#karian) | 6 |

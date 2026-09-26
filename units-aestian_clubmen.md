@@ -84,6 +84,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Aestian Clubmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-11fab1e69f62.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Aestian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#aestian) | 5 |

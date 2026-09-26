@@ -96,6 +96,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Galato-Thracian Warband can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-24111f440da3.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Galato-thracian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#galato-thracian) | 6 |

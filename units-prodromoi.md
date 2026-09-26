@@ -103,6 +103,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Prodromoi can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-b0102000a3e1.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Greek](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) | 263 |

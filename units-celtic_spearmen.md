@@ -89,6 +89,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Spear Warband can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-f53577034b5e.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Gallic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic) | 170 |

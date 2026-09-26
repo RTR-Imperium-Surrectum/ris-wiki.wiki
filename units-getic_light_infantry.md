@@ -89,6 +89,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Getic Light Infantry can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-c1add9938cf4.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Getic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#getic) | 31 |

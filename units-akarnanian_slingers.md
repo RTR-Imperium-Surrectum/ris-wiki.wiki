@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Akarnanian Slingers can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-f2acbfd5b49f.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Akarnanian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#akarnanian) | 2 |

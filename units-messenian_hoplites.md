@@ -91,6 +91,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Messenian Hoplites can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-7af8751bf9b1.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Messenian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#messenian) | 1 |

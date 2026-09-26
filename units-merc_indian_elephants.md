@@ -83,6 +83,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **3 regions**, at **7,890 dn** to hire and **4 experience**.
 
+![Where Mercenary Indian War Elephants can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-32aa27ece61e.webp)
+
 Every pool offering it is restricted. Only these factions can hire it:
 
 [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable)

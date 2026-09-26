@@ -78,6 +78,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **6 pools** covering **231 regions**, at **4,032–4,496 dn** to hire and **2–3 experience**.
 
+![Where Mercenary Celtic Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-785365c22ef7.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) · [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus).

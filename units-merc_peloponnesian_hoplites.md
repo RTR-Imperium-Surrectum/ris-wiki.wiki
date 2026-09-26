@@ -76,6 +76,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **15 pools** covering **56 regions**, at **4,379–4,884 dn** to hire and **2–3 experience**.
 
+![Where Mercenary Peloponnesian Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-a636570dc766.webp)
+
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
 Some pools additionally restrict it to [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) · [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) · [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse).

@@ -91,6 +91,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Herakleiote Hoplites can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-64ba34dcc0d1.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Herakleiote](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#herakleiote) | 1 |

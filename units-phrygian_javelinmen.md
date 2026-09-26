@@ -94,6 +94,8 @@ Any faction holding one of the provinces below can field it.
 
 ### Areas of recruitment
 
+![Where Phrygian Javelinmen can be recruited](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-82f78f7f651c.webp)
+
 | Zone | Provinces |
 |---|---:|
 | [Phrygian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#phrygian) | 15 |
