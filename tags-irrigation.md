@@ -16,6 +16,8 @@ rainfed farming chain out.
 
 ## Aquifer
 
+![Regions: Aquifer](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-1165a010664c.webp)
+
 On **35** regions.
 
 - **Lets you build** — 8 building levels: [Farms](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+1](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+2](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+3](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+4](/Tarnholm/ris-wiki/wiki/buildings-farms), [Qanat Well (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Qanat Network (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Subterranean Aquaducts (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming)
@@ -30,6 +32,8 @@ On **35** regions.
 
 ## Lake
 
+![Regions: Lake](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-8c3787094462.webp)
+
 On **76** regions.
 
 - **Lets you build** — 14 building levels: [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Farms](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+1](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+2](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+3](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+4](/Tarnholm/ris-wiki/wiki/buildings-farms), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Canal Network (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Irrigation Aqueducts (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Irrigated Great Estates (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Public Baths (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Aqueduct (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Great Bathhouse (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health)
@@ -43,6 +47,8 @@ On **76** regions.
 </details>
 
 ## Oasis
+
+![Regions: Oasis](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-d14d12fd6621.webp)
 
 On **32** regions.
 
@@ -60,6 +66,8 @@ On **32** regions.
 
 ## River
 
+![Regions: River](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-2b6062ab8c8f.webp)
+
 On **816** regions.
 
 - **Lets you build** — 14 building levels: [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Farms](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+1](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+2](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+3](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+4](/Tarnholm/ris-wiki/wiki/buildings-farms), [Irrigation Ditches (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Basin Irrigation (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Canal Network (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Irrigation Aqueducts (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Irrigated Great Estates (Crops)](/Tarnholm/ris-wiki/wiki/buildings-irrigated_farming), [Public Baths (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Aqueduct (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health), [Great Bathhouse (Sanitation)](/Tarnholm/ris-wiki/wiki/buildings-health)
@@ -75,6 +83,8 @@ On **816** regions.
 </details>
 
 ## Springs
+
+![Regions: Springs](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-7542ddfff761.webp)
 
 On **115** regions.
 

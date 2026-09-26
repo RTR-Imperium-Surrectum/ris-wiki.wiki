@@ -24,6 +24,8 @@ pastoralism chains, qanats, marsh reclamation — and several of them carry a st
 
 ## Desert
 
+![Regions: Desert](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-d82b6dc134d2.webp)
+
 On **87** regions.
 
 - **Lets you build** — 9 building levels: [Farms](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+1](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+2](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+3](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+4](/Tarnholm/ris-wiki/wiki/buildings-farms), [Subterranean Aquaducts (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Breeding Stock Exchanges (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism)
@@ -39,6 +41,8 @@ On **87** regions.
 
 ## Floodplains delta
 
+![Regions: Floodplains delta](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-fa483176db6b.webp)
+
 On **62** regions.
 
 - **Lets you build** — 5 building levels: [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Breeding Farms (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Great Droveways (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Livestock Estates (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry)
@@ -52,6 +56,8 @@ On **62** regions.
 </details>
 
 ## Forest
+
+![Regions: Forest](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-ed6d9f360e6d.webp)
 
 On **96** regions.
 
@@ -68,6 +74,8 @@ On **96** regions.
 
 ## Grassland
 
+![Regions: Grassland](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-061cb4ca053d.webp)
+
 On **116** regions.
 
 - **Lets you build** — 8 building levels: [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Breeding Farms (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Great Droveways (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Livestock Estates (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Nomad Communal Herding (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Water Covenants (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism), [Breeding Stock Exchanges (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-nomadic_pastoralism)
@@ -81,6 +89,8 @@ On **116** regions.
 </details>
 
 ## Hills
+
+![Regions: Hills](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-f364172aa32b.webp)
 
 On **176** regions.
 
@@ -98,6 +108,8 @@ On **176** regions.
 
 ## Karst terrain
 
+![Regions: Karst terrain](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-faf59c751d2c.webp)
+
 On **47** regions.
 
 - **Lets you build** — 4 building levels: [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Transhumance (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Great Transhumance Roads (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism)
@@ -112,6 +124,8 @@ On **47** regions.
 </details>
 
 ## Mountain valley
+
+![Regions: Mountain valley](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-2fd8d5d44758.webp)
 
 On **187** regions.
 
@@ -129,6 +143,8 @@ On **187** regions.
 
 ## Mountains
 
+![Regions: Mountains](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-e4993f0f403a.webp)
+
 On **122** regions.
 
 - **Lets you build** — 4 building levels: [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Transhumance (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Great Transhumance Roads (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism)
@@ -145,6 +161,8 @@ On **122** regions.
 
 ## Plateau
 
+![Regions: Plateau](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-13511d1dbd34.webp)
+
 On **91** regions.
 
 - **Lets you build** — 5 building levels: [Subterranean Aquaducts (Crops)](/Tarnholm/ris-wiki/wiki/buildings-qanat_farming), [Slope Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Highland Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Transhumance (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism), [Great Transhumance Roads (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-highland_pastoralism)
@@ -158,6 +176,8 @@ On **91** regions.
 </details>
 
 ## River valley
+
+![Regions: River valley](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-48a5d7bcd05d.webp)
 
 On **109** regions.
 
@@ -173,6 +193,8 @@ On **109** regions.
 
 ## Small islands and rocky coast
 
+![Regions: Small islands and rocky coast](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-712aa142ccc9.webp)
+
 On **66** regions.
 
 - **Lets you build** — 5 building levels: [Open Field Pasturing (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Enclosures (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Breeding Farms (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Great Droveways (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry), [Livestock Estates (Husbandry)](/Tarnholm/ris-wiki/wiki/buildings-sedentary_animal_husbandry)
@@ -186,6 +208,8 @@ On **66** regions.
 </details>
 
 ## Steppe
+
+![Regions: Steppe](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-5ec2bf54bd80.webp)
 
 On **62** regions.
 
@@ -201,6 +225,8 @@ On **62** regions.
 </details>
 
 ## Wetlands
+
+![Regions: Wetlands](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-1848d202448f.webp)
 
 On **78** regions.
 

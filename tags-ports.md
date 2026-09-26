@@ -17,6 +17,8 @@ cannot take one, as they are already at the top.
 
 ## No natural harbour
 
+![Regions: No natural harbour](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-67aec22e2982.webp)
+
 On **43** regions.
 
 - **Lets you build** — 1 building level: [Harbour Improvement](/Tarnholm/ris-wiki/wiki/buildings-harbour)
@@ -29,6 +31,8 @@ On **43** regions.
 </details>
 
 ## Natural harbour up to Trade Port
+
+![Regions: Natural harbour up to Trade Port](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-d7992f93d318.webp)
 
 On **173** regions.
 
@@ -43,6 +47,8 @@ On **173** regions.
 
 ## Natural harbour up to Shipwright
 
+![Regions: Natural harbour up to Shipwright](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-f86d0196a7f1.webp)
+
 On **229** regions.
 
 - **Lets you build** — 5 building levels: [Harbour Improvement](/Tarnholm/ris-wiki/wiki/buildings-harbour), [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [Dockyard](/Tarnholm/ris-wiki/wiki/buildings-port_buildings), [The Cothon of Carthage](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)
@@ -55,6 +61,8 @@ On **229** regions.
 </details>
 
 ## Natural harbour up to Dockyard
+
+![Regions: Natural harbour up to Dockyard](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-a9b7472188ac.webp)
 
 On **88** regions.
 

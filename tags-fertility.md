@@ -25,6 +25,8 @@ gives for each point of fertility is taken back by the Region Information Scroll
 
 ## Farm level 1
 
+![Regions: Farm level 1](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-b5c3729355bf.webp)
+
 On **27** regions.
 
 - **Numeric effects where it is present** — population growth -1 (Region Information Scroll)
@@ -37,6 +39,8 @@ On **27** regions.
 </details>
 
 ## Farm level 2
+
+![Regions: Farm level 2](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-af7b16b30e42.webp)
 
 On **73** regions.
 
@@ -51,6 +55,8 @@ On **73** regions.
 
 ## Farm level 3
 
+![Regions: Farm level 3](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-0923c7ddc1a2.webp)
+
 On **169** regions.
 
 - **Numeric effects where it is present** — population growth -3 (Region Information Scroll)
@@ -63,6 +69,8 @@ On **169** regions.
 </details>
 
 ## Farm level 4
+
+![Regions: Farm level 4](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-cd16a2509012.webp)
 
 On **226** regions.
 
@@ -77,6 +85,8 @@ On **226** regions.
 
 ## Farm level 5
 
+![Regions: Farm level 5](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-bd1b6da7c021.webp)
+
 On **314** regions.
 
 - **Numeric effects where it is present** — population growth -5 (Region Information Scroll)
@@ -89,6 +99,8 @@ On **314** regions.
 </details>
 
 ## Farm level 6
+
+![Regions: Farm level 6](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-84c9189ecf0c.webp)
 
 On **256** regions.
 
@@ -103,6 +115,8 @@ On **256** regions.
 
 ## Farm level 7
 
+![Regions: Farm level 7](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-912a36987715.webp)
+
 On **107** regions.
 
 - **Numeric effects where it is present** — population growth -7 (Region Information Scroll)
@@ -115,6 +129,8 @@ On **107** regions.
 </details>
 
 ## Farm level 8
+
+![Regions: Farm level 8](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-b3f3394c14ef.webp)
 
 On **65** regions.
 
@@ -129,6 +145,8 @@ On **65** regions.
 
 ## Farm level 9
 
+![Regions: Farm level 9](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-4d36091b1c39.webp)
+
 On **37** regions.
 
 - **Numeric effects where it is present** — population growth -9 (Region Information Scroll)
@@ -141,6 +159,8 @@ On **37** regions.
 </details>
 
 ## Farm level 10
+
+![Regions: Farm level 10](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-f1b3913dbd5d.webp)
 
 On **14** regions.
 
@@ -155,6 +175,8 @@ On **14** regions.
 
 ## Farm level 11
 
+![Regions: Farm level 11](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-cfa1d5ea8280.webp)
+
 On **7** regions.
 
 - **Numeric effects where it is present** — population growth -11 (Region Information Scroll)
@@ -167,6 +189,8 @@ On **7** regions.
 </details>
 
 ## Farm level 12
+
+![Regions: Farm level 12](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-e1562b60b79c.webp)
 
 On **4** regions.
 

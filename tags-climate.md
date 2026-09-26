@@ -23,6 +23,8 @@ dry climates than wet ones.
 
 ## Alpine
 
+![Regions: Alpine](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-621af6a6e3b1.webp)
+
 On **19** regions.
 
 - **Lets you build** — 5 building levels: [Farms](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+1](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+2](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+3](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+4](/Tarnholm/ris-wiki/wiki/buildings-farms)
@@ -40,6 +42,8 @@ On **19** regions.
 
 ## Arid
 
+![Regions: Arid](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-5891e8a6c642.webp)
+
 On **133** regions.
 
 - **Lets you build** — 5 building levels: [Farms](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+1](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+2](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+3](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+4](/Tarnholm/ris-wiki/wiki/buildings-farms)
@@ -56,6 +60,8 @@ On **133** regions.
 
 ## Cold semi arid
 
+![Regions: Cold semi arid](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-c0b98e12fee8.webp)
+
 On **98** regions.
 
 Has no effect in the current version.
@@ -68,6 +74,8 @@ Has no effect in the current version.
 </details>
 
 ## Continental
+
+![Regions: Continental](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-330d0da1212b.webp)
 
 On **258** regions.
 
@@ -85,6 +93,8 @@ On **258** regions.
 
 ## Dry sub tropical
 
+![Regions: Dry sub tropical](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-99fac754f747.webp)
+
 On **64** regions.
 
 Has no effect in the current version.
@@ -98,6 +108,8 @@ Has no effect in the current version.
 
 ## Hot semi arid
 
+![Regions: Hot semi arid](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-82e15bf0e6ce.webp)
+
 On **87** regions.
 
 Has no effect in the current version.
@@ -110,6 +122,8 @@ Has no effect in the current version.
 </details>
 
 ## Humid sub tropical
+
+![Regions: Humid sub tropical](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-c6aca92de08f.webp)
 
 On **58** regions.
 
@@ -125,6 +139,8 @@ On **58** regions.
 
 ## Mediterranean
 
+![Regions: Mediterranean](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-4a756cd1ebd8.webp)
+
 On **342** regions.
 
 - **Numeric effects where it is present** — farming level +2 (Land Clearance (Crops)); farming level +3 to +4 (Contour Furrows (Crops)); farming level +4 to +5 (Runoff Water Collection (Crops)); farming level +6 to +7 (Crop Rotation (Crops)); farming level +7 to +8 (Great Estates (Crops))
@@ -139,6 +155,8 @@ On **342** regions.
 
 ## Monsoon
 
+![Regions: Monsoon](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-a0d9ebf12e30.webp)
+
 On **12** regions.
 
 Has no effect in the current version.
@@ -151,6 +169,8 @@ Has no effect in the current version.
 </details>
 
 ## Oceanic
+
+![Regions: Oceanic](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-9de06a811c91.webp)
 
 On **162** regions.
 
@@ -168,6 +188,8 @@ On **162** regions.
 
 ## Sub artic
 
+![Regions: Sub artic](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-d6e4eac21dff.webp)
+
 On **7** regions.
 
 - **Lets you build** — 5 building levels: [Farms](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+1](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+2](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+3](/Tarnholm/ris-wiki/wiki/buildings-farms), [Farms+4](/Tarnholm/ris-wiki/wiki/buildings-farms)
@@ -184,6 +206,8 @@ On **7** regions.
 </details>
 
 ## Temperate
+
+![Regions: Temperate](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-512cd8ce7d10.webp)
 
 On **59** regions.
 
