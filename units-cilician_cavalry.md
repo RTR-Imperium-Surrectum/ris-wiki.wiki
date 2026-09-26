@@ -28,9 +28,9 @@ That Arasmes tried to burn Tarsos to the ground, is an example of the bad govern
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 27 | `████······` 35% |
-| &nbsp;&nbsp;· armour | 6 | `████······` 39% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 6 | `████······` 39% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | highly_trained | |

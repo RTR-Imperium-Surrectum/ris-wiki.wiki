@@ -26,9 +26,9 @@ It could have been the latter who introduced the rhomphaia, a long iron weapon v
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 11 | `████······` 39% |
 | Defence | 26 | `███·······` 33% |
-| &nbsp;&nbsp;· armour | 4 | `███·······` 33% |
-| &nbsp;&nbsp;· defence skill | 17 | `████······` 36% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 4 | `███·······` 33% |
+|   · defence skill | 17 | `████······` 36% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |

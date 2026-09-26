@@ -17,9 +17,9 @@ Legio III Gallica was levied by Julius Caesar around 49 BC, for his civil war ag
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 47 | `█████████·` 92% |
-| &nbsp;&nbsp;· armour | 16 | `█████████·` 91% |
-| &nbsp;&nbsp;· defence skill | 24 | `███████···` 68% |
-| &nbsp;&nbsp;· shield | 7 | `█████████·` 92% |
+|   · armour | 16 | `█████████·` 91% |
+|   · defence skill | 24 | `███████···` 68% |
+|   · shield | 7 | `█████████·` 92% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | highly_trained | |

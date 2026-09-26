@@ -30,9 +30,9 @@ The great weight of the armoured rider, as well as the horses’ armour, meant t
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 40 | `██████████` 99% |
 | Defence | 36 | `██████····` 62% |
-| &nbsp;&nbsp;· armour | 20 | `██████████` 99% |
-| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 20 | `██████████` 99% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | normal | |
 | Training | highly_trained | |

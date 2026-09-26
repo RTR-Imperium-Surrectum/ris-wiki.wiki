@@ -30,9 +30,9 @@ Whilst evidence for the Dardanians being major cavalry users is unlikely to be f
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 14 | `█·········` 6% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 13 | `█·········` 14% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 13 | `█·········` 14% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | normal | |
 | Training | untrained | |

@@ -28,9 +28,9 @@ Strabo makes note of a ‘Celto-Illyrian mixture’ of the Iapodes (Strabo, 6.4.
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 18 | `███████···` 72% |
 | Defence | 53 | `██████████` 99% |
-| &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
-| &nbsp;&nbsp;· defence skill | 37 | `██████████` 99% |
-| &nbsp;&nbsp;· shield | 7 | `█████████·` 92% |
+|   · armour | 9 | `█████·····` 51% |
+|   · defence skill | 37 | `██████████` 99% |
+|   · shield | 7 | `█████████·` 92% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | untrained | |

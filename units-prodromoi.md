@@ -18,9 +18,9 @@ The Prodromoi or ‘scouts’ were a generic type of cavalry, commonly found thr
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 14 | `█·········` 6% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 12 | `█·········` 10% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 12 | `█·········` 10% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | untrained | |

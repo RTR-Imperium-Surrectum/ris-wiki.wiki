@@ -17,9 +17,9 @@ Archers are rightly feared for the casualties they can inflict, but they are vul
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 14 | `█·········` 6% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 11 | `█·········` 6% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 11 | `█·········` 6% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | low | |
 | Training | untrained | |

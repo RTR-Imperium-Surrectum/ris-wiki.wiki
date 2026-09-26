@@ -34,9 +34,9 @@ The classical Akarnanians were excellent fighters and long held on to the old cu
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 38 | `███████···` 69% |
-| &nbsp;&nbsp;· armour | 11 | `███████···` 66% |
-| &nbsp;&nbsp;· defence skill | 22 | `██████····` 60% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 11 | `███████···` 66% |
+|   · defence skill | 22 | `██████····` 60% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | low | |
 | Training | highly_trained | |

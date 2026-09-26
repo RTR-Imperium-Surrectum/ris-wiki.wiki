@@ -26,9 +26,9 @@ The skill of Aitolian cavalry is demonstrated multiple times in the sources. In 
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 21 | `████████··` 75% |
 | Defence | 17 | `█·········` 13% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 15 | `██········` 24% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 15 | `██········` 24% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | highly_trained | |

@@ -46,9 +46,9 @@ Therefore, the Taurian skirmishers in RIS are armed with javelins and swords. Th
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 14 | `█·········` 6% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 9 | `█·········` 3% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 9 | `█·········` 3% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | low | |
 | Training | untrained | |

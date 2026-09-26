@@ -38,9 +38,9 @@ Swords, body armour, helmets, and clothes are rounded off with some Celtic torqu
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 14 | `██████····` 59% |
 | Defence | 52 | `██████████` 98% |
-| &nbsp;&nbsp;· armour | 16 | `█████████·` 91% |
-| &nbsp;&nbsp;· defence skill | 29 | `█████████·` 91% |
-| &nbsp;&nbsp;· shield | 7 | `█████████·` 92% |
+|   · armour | 16 | `█████████·` 91% |
+|   · defence skill | 29 | `█████████·` 91% |
+|   · shield | 7 | `█████████·` 92% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |

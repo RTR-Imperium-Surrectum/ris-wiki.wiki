@@ -34,9 +34,9 @@ AThe guard unit of such a busy king would have been very important, probably sav
 | Attack | 17 | `█████████·` 90% |
 | Charge bonus | 38 | `██████████` 98% |
 | Defence | 30 | `████······` 44% |
-| &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
-| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 12 | `███████···` 71% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | normal | |
 | Training | untrained | |

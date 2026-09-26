@@ -26,9 +26,9 @@ Some scholars even argue that Macedonian military tactics were used in central A
 | Attack | 20 | `██████████` 98% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 26 | `███·······` 33% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 13 | `█·········` 14% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 13 | `█·········` 14% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | highly_trained | |

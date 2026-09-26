@@ -32,9 +32,9 @@ Herodotos describes the fancy headgear that was apparently typical for people fr
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 16 | `█·········` 10% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 11 | `█·········` 6% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 11 | `█·········` 6% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | low | |
 | Training | untrained | |

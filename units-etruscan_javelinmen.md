@@ -30,9 +30,9 @@ Archaeological finds reveal further information about Etruscan skirmishers: a th
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 12 | `█·········` 4% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 10 | `█·········` 5% |
-| &nbsp;&nbsp;· shield | 1 | `███·······` 25% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 10 | `█·········` 5% |
+|   · shield | 1 | `███·······` 25% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | low | |
 | Training | untrained | |

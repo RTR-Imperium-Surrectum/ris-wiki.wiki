@@ -32,9 +32,9 @@ Mysian mercenaries were also hired by the Antigonid kings, as is implied by Plut
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 13 | `█·········` 5% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 9 | `█·········` 3% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 9 | `█·········` 3% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | low | |
 | Training | untrained | |

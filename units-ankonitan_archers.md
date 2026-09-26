@@ -26,9 +26,9 @@ In its early phase, the Greek citizens of Ankon could perhaps have armed themsel
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 17 | `█·········` 13% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 14 | `██········` 18% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 14 | `██········` 18% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | trained | |

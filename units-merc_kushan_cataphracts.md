@@ -19,9 +19,9 @@ The Kushan Cataphract is a heavy ranged cavalry unit. The cataphracts (κατά�
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 31 | `█████████·` 92% |
 | Defence | 32 | `█████·····` 51% |
-| &nbsp;&nbsp;· armour | 18 | `██████████` 98% |
-| &nbsp;&nbsp;· defence skill | 14 | `██········` 18% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 18 | `██████████` 98% |
+|   · defence skill | 14 | `██········` 18% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |

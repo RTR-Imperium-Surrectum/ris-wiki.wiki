@@ -20,9 +20,9 @@ In their armament, the Spartan bodyguards (hippeis) were no different than the r
 | Attack | 17 | `█████████·` 90% |
 | Charge bonus | 16 | `███████···` 68% |
 | Defence | 58 | `██████████` 100% |
-| &nbsp;&nbsp;· armour | 11 | `███████···` 66% |
-| &nbsp;&nbsp;· defence skill | 40 | `██████████` 100% |
-| &nbsp;&nbsp;· shield | 7 | `█████████·` 92% |
+|   · armour | 11 | `███████···` 66% |
+|   · defence skill | 40 | `██████████` 100% |
+|   · shield | 7 | `█████████·` 92% |
 | Morale | 17 | `██████████` 100% |
 | Discipline | normal | |
 | Training | highly_trained | |

@@ -22,9 +22,9 @@ The light spearmen were especially useful, since their light equipment and great
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 7 | `███·······` 29% |
 | Defence | 33 | `█████·····` 54% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 26 | `████████··` 78% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 26 | `████████··` 78% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | impetuous | |
 | Training | untrained | |

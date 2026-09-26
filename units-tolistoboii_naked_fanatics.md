@@ -17,9 +17,9 @@ These men disdain the use of armour, preferring instead to place their lives in 
 | Attack | 17 | `█████████·` 90% |
 | Charge bonus | 31 | `█████████·` 92% |
 | Defence | 28 | `████······` 39% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 22 | `██████····` 60% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 22 | `██████····` 60% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | normal | |
 | Training | untrained | |

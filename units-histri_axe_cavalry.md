@@ -28,9 +28,9 @@ The equipment of the Histri Axe Cavalry is based on findings from tumulus, which
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 18 | `███████···` 72% |
 | Defence | 18 | `██········` 16% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | normal | |
 | Training | untrained | |

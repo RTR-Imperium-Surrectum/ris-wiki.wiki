@@ -17,9 +17,9 @@ Celtic chariots were a form of warfare that the Romans had serious problems with
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 8 | `███·······` 31% |
 | Defence | 22 | `██········` 24% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
-| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 4 | `█████·····` 49% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | normal | |
 | Training | untrained | |

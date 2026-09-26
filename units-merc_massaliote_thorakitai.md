@@ -20,9 +20,9 @@ Having drawn inspiration from the foreign lands their city was built in, the Mas
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 45 | `█████████·` 87% |
-| &nbsp;&nbsp;· armour | 14 | `████████··` 80% |
-| &nbsp;&nbsp;· defence skill | 26 | `████████··` 78% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 14 | `████████··` 80% |
+|   · defence skill | 26 | `████████··` 78% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |

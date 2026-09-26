@@ -17,9 +17,9 @@ These troops are mercenaries from the nomadic Arabian tribes who have sought loo
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 39 | `███████···` 72% |
-| &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
-| &nbsp;&nbsp;· defence skill | 25 | `███████···` 74% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 9 | `█████·····` 51% |
+|   · defence skill | 25 | `███████···` 74% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | trained | |

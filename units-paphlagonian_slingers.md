@@ -40,9 +40,9 @@ During the period of the Pontic kingdom, we read in Memnon’s history (11. 2) t
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 9 | `█·········` 1% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 8 | `█·········` 2% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 8 | `█·········` 2% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 5 | `█·········` 4% |
 | Discipline | low | |
 | Training | untrained | |

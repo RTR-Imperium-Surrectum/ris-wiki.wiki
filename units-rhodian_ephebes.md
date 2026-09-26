@@ -24,9 +24,9 @@ According to some authors Rhodes, too, possessed an ephebeia at least from the t
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 29 | `████······` 41% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 27 | `████████··` 84% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 27 | `████████··` 84% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | low | |
 | Training | untrained | |

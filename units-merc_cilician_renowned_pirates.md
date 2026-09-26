@@ -38,9 +38,9 @@ Two additional renowned pirates featured during the Roman civil wars. Menas and 
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 36 | `██████····` 62% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 21 | `█████·····` 54% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 21 | `█████·····` 54% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | impetuous | |
 | Training | highly_trained | |

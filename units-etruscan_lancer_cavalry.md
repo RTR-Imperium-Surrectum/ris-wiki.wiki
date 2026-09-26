@@ -30,9 +30,9 @@ This was not the end of Etrurian unrest in the region and in 241 BC, following t
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 29 | `█████████·` 88% |
 | Defence | 30 | `████······` 44% |
-| &nbsp;&nbsp;· armour | 11 | `███████···` 66% |
-| &nbsp;&nbsp;· defence skill | 19 | `█████·····` 45% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 11 | `███████···` 66% |
+|   · defence skill | 19 | `█████·····` 45% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |

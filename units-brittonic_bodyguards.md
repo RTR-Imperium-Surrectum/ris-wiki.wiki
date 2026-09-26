@@ -17,9 +17,9 @@ These warriors, known as Ambacti, were excellent swordsmen and feared throughout
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 40 | `████████··` 75% |
-| &nbsp;&nbsp;· armour | 6 | `████······` 39% |
-| &nbsp;&nbsp;· defence skill | 29 | `█████████·` 91% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 6 | `████······` 39% |
+|   · defence skill | 29 | `█████████·` 91% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | untrained | |

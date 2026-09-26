@@ -19,9 +19,9 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 24 | `████████··` 81% |
 | Defence | 31 | `█████·····` 47% |
-| &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
-| &nbsp;&nbsp;· defence skill | 17 | `████······` 36% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 9 | `█████·····` 51% |
+|   · defence skill | 17 | `████······` 36% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | highly_trained | |

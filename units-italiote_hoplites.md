@@ -32,9 +32,9 @@ These Italiote Hoplites are armed with militaria common for Southern Italy. Thei
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 11 | `████······` 39% |
 | Defence | 41 | `████████··` 77% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 26 | `████████··` 78% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 26 | `████████··` 78% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | low | |
 | Training | highly_trained | |

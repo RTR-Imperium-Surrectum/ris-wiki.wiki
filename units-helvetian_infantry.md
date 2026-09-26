@@ -17,9 +17,9 @@ In 107 BC, influenced by reports of gold and plunder available in southern Gaul 
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 24 | `████████··` 81% |
 | Defence | 48 | `█████████·` 93% |
-| &nbsp;&nbsp;· armour | 13 | `████████··` 77% |
-| &nbsp;&nbsp;· defence skill | 30 | `█████████·` 93% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 13 | `████████··` 77% |
+|   · defence skill | 30 | `█████████·` 93% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | untrained | |

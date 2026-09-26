@@ -28,9 +28,9 @@ Taking all of this together, the RIS historians had more than enough sources to 
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 15 | `█·········` 8% |
-| &nbsp;&nbsp;· armour | 6 | `████······` 39% |
-| &nbsp;&nbsp;· defence skill | 9 | `█·········` 3% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 6 | `████······` 39% |
+|   · defence skill | 9 | `█·········` 3% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | low | |
 | Training | untrained | |

@@ -18,9 +18,9 @@ The Celts were excellent swordsmen and feared throughout Europe and the Mediterr
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 21 | `██········` 22% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 15 | `██········` 24% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 15 | `██········` 24% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | impetuous | |
 | Training | untrained | |

@@ -17,9 +17,9 @@ Immediately following the dissolution of Alexander's empire one of his generals,
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 16 | `█·········` 10% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 15 | `██········` 24% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 15 | `██········` 24% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | trained | |

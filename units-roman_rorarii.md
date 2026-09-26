@@ -32,9 +32,9 @@ There have also been attempts to connect the infantry types of the manipular bat
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 21 | `██········` 22% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | low | |
 | Training | untrained | |

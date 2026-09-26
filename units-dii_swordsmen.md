@@ -24,9 +24,9 @@ In RIS, their armament includes machairas (‘machairophoroi’, i.e. sword bear
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 39 | `███████···` 72% |
-| &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
-| &nbsp;&nbsp;· defence skill | 24 | `███████···` 68% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 12 | `███████···` 71% |
+|   · defence skill | 24 | `███████···` 68% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | impetuous | |
 | Training | untrained | |

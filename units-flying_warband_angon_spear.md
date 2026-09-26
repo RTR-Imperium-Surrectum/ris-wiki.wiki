@@ -19,9 +19,9 @@ These men acted as a dedicated flanking force called a flying company by Vegetiu
 | Attack | 16 | `█████████·` 89% |
 | Charge bonus | 14 | `██████····` 59% |
 | Defence | 44 | `█████████·` 85% |
-| &nbsp;&nbsp;· armour | 8 | `█████·····` 47% |
-| &nbsp;&nbsp;· defence skill | 31 | `██████████` 95% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 8 | `█████·····` 47% |
+|   · defence skill | 31 | `██████████` 95% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | trained | |

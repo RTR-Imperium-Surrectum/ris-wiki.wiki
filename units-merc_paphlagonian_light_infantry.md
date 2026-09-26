@@ -30,9 +30,9 @@ As outlined by Manolis Manoledakis, the Paphlagonians remained politically semi-
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 24 | `███·······` 27% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 20 | `█████·····` 49% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 20 | `█████·····` 49% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | impetuous | |
 | Training | trained | |

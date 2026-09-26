@@ -30,9 +30,9 @@ Italiote Epibatai are armed with a typically Southern Italic panoply. Greek musc
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 37 | `███████···` 66% |
-| &nbsp;&nbsp;· armour | 11 | `███████···` 66% |
-| &nbsp;&nbsp;· defence skill | 22 | `██████····` 60% |
-| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
+|   · armour | 11 | `███████···` 66% |
+|   · defence skill | 22 | `██████····` 60% |
+|   · shield | 4 | `█████·····` 49% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |

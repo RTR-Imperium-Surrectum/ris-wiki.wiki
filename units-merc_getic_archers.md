@@ -19,9 +19,9 @@ The Getai were famed for their archery skills in the ancient world, as the bow w
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 15 | `█·········` 8% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 12 | `█·········` 10% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 12 | `█·········` 10% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | low | |
 | Training | untrained | |

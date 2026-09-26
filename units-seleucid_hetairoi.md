@@ -28,9 +28,9 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 32 | `█████████·` 94% |
 | Defence | 37 | `███████···` 66% |
-| &nbsp;&nbsp;· armour | 16 | `█████████·` 91% |
-| &nbsp;&nbsp;· defence skill | 21 | `█████·····` 54% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 16 | `█████████·` 91% |
+|   · defence skill | 21 | `█████·····` 54% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | normal | |
 | Training | highly_trained | |

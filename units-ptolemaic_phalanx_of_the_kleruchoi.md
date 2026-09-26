@@ -24,9 +24,9 @@ The size of the kleroi that were allotted to the klerouchoi varied in size, depe
 | Attack | 20 | `██████████` 98% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 25 | `███·······` 29% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 12 | `█·········` 10% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 12 | `█·········` 10% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | highly_trained | |

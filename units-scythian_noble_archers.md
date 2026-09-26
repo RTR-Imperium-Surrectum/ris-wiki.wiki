@@ -17,9 +17,9 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 23 | `████████··` 79% |
 | Defence | 25 | `███·······` 29% |
-| &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
-| &nbsp;&nbsp;· defence skill | 13 | `█·········` 14% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 12 | `███████···` 71% |
+|   · defence skill | 13 | `█·········` 14% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | trained | |

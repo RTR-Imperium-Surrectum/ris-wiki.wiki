@@ -34,9 +34,9 @@ The only thing Tacitus tells us about the fighting style of the Kietai is that t
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 14 | `█·········` 6% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 10 | `█·········` 5% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 10 | `█·········` 5% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | low | |
 | Training | untrained | |

@@ -36,9 +36,9 @@ Massaliote and Roman history became closely intertwined. Justin, in the second c
 | Attack | 16 | `█████████·` 89% |
 | Charge bonus | 17 | `███████···` 71% |
 | Defence | 56 | `██████████` 100% |
-| &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
-| &nbsp;&nbsp;· defence skill | 37 | `██████████` 99% |
-| &nbsp;&nbsp;· shield | 7 | `█████████·` 92% |
+|   · armour | 12 | `███████···` 71% |
+|   · defence skill | 37 | `██████████` 99% |
+|   · shield | 7 | `█████████·` 92% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | normal | |
 | Training | highly_trained | |

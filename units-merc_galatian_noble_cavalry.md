@@ -19,9 +19,9 @@ These wealthy noblemen form a heavily armoured and expensive cavalry unit that i
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 29 | `█████████·` 88% |
 | Defence | 44 | `█████████·` 85% |
-| &nbsp;&nbsp;· armour | 15 | `████████··` 84% |
-| &nbsp;&nbsp;· defence skill | 26 | `████████··` 78% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 15 | `████████··` 84% |
+|   · defence skill | 26 | `████████··` 78% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | trained | |

@@ -20,9 +20,9 @@ While the Roman infantry is rightly famed till the present day, the same cannot 
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 31 | `█████████·` 92% |
 | Defence | 37 | `███████···` 66% |
-| &nbsp;&nbsp;· armour | 15 | `████████··` 84% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
-| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
+|   · armour | 15 | `████████··` 84% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 4 | `█████·····` 49% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | trained | |

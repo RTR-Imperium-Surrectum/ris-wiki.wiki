@@ -30,9 +30,9 @@ Trallians are also mentioned in an inscription from an Attalid garrison at Ilion
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 38 | `██████████` 98% |
 | Defence | 31 | `█████·····` 47% |
-| &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
-| &nbsp;&nbsp;· defence skill | 17 | `████······` 36% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 12 | `███████···` 71% |
+|   · defence skill | 17 | `████······` 36% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | normal | |
 | Training | untrained | |

@@ -32,9 +32,9 @@ Coins are not the only evidence of Thessalian peltasts, there is also a stele (a
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 17 | `█·········` 13% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 14 | `██········` 18% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 14 | `██········` 18% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | low | |
 | Training | untrained | |

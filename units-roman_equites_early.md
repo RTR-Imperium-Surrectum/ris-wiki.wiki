@@ -32,9 +32,9 @@ If you think, only the fanciful episodes of early Roman history contain dismount
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 18 | `███████···` 72% |
 | Defence | 23 | `███·······` 26% |
-| &nbsp;&nbsp;· armour | 4 | `███·······` 33% |
-| &nbsp;&nbsp;· defence skill | 17 | `████······` 36% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 4 | `███·······` 33% |
+|   · defence skill | 17 | `████······` 36% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | trained | |

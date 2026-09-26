@@ -20,9 +20,9 @@ From its roots crossing the waters from Tyre, Carthage has had a rich naval trad
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 40 | `████████··` 75% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 24 | `███████···` 68% |
-| &nbsp;&nbsp;· shield | 6 | `█████████·` 91% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 24 | `███████···` 68% |
+|   · shield | 6 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |

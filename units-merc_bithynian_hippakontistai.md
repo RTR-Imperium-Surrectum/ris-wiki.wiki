@@ -30,9 +30,9 @@ The Galatians would go on and take a part of Phrygia for themselves, but that is
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 18 | `██········` 16% |
-| &nbsp;&nbsp;· armour | 4 | `███·······` 33% |
-| &nbsp;&nbsp;· defence skill | 11 | `█·········` 6% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 4 | `███·······` 33% |
+|   · defence skill | 11 | `█·········` 6% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | untrained | |

@@ -34,9 +34,9 @@ Finally, peace was settled between the two proud nations, and Xenophon relates h
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 22 | `██········` 24% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | highly_trained | |

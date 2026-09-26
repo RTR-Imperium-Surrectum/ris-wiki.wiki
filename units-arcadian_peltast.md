@@ -30,9 +30,9 @@ In the course of the 3rd century BC, most of the Arcadian cities joined the Acha
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 21 | `██········` 22% |
-| &nbsp;&nbsp;· armour | 5 | `████······` 36% |
-| &nbsp;&nbsp;· defence skill | 14 | `██········` 18% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 5 | `████······` 36% |
+|   · defence skill | 14 | `██········` 18% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | low | |
 | Training | untrained | |

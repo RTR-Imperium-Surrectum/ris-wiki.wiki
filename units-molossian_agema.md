@@ -18,9 +18,9 @@ The Molossian Agema were recruited from the King's companions and courtiers. The
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 36 | `██████████` 97% |
 | Defence | 36 | `██████····` 62% |
-| &nbsp;&nbsp;· armour | 15 | `████████··` 84% |
-| &nbsp;&nbsp;· defence skill | 21 | `█████·····` 54% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 15 | `████████··` 84% |
+|   · defence skill | 21 | `█████·····` 54% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | trained | |

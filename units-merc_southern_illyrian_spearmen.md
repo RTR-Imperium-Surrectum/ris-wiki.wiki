@@ -30,9 +30,9 @@ This heavier Greek influence is reflected in the equipment of the Southern Illyr
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 39 | `███████···` 72% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 31 | `██████████` 95% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 31 | `██████████` 95% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |

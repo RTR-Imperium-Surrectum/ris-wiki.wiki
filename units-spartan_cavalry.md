@@ -18,9 +18,9 @@ Spartan cavalry did exist, but these were not the Spartan elite themselves: whil
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 24 | `████████··` 81% |
 | Defence | 20 | `██········` 20% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 12 | `█·········` 10% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 12 | `█·········` 10% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | normal | |
 | Training | highly_trained | |

@@ -19,9 +19,9 @@ These mercenaries are spearmen, though their lack of armour and training means t
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 36 | `██████····` 62% |
-| &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
-| &nbsp;&nbsp;· defence skill | 21 | `█████·····` 54% |
-| &nbsp;&nbsp;· shield | 6 | `█████████·` 91% |
+|   · armour | 9 | `█████·····` 51% |
+|   · defence skill | 21 | `█████·····` 54% |
+|   · shield | 6 | `█████████·` 91% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | low | |
 | Training | untrained | |

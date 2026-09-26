@@ -30,9 +30,9 @@ The equipment used by the Penestae Axemen represents archaeological findings fro
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 24 | `████████··` 81% |
 | Defence | 33 | `█████·····` 54% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 25 | `███████···` 74% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 25 | `███████···` 74% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |

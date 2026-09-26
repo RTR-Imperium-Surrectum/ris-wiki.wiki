@@ -17,9 +17,9 @@ The Scordisci were, in ancient geography, a war-like tribe inhabiting the southe
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 31 | `█████·····` 47% |
-| &nbsp;&nbsp;· armour | 6 | `████······` 39% |
-| &nbsp;&nbsp;· defence skill | 20 | `█████·····` 49% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 6 | `████······` 39% |
+|   · defence skill | 20 | `█████·····` 49% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |

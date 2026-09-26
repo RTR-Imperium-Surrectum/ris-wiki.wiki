@@ -20,9 +20,9 @@ Nobody expects the Alabandian Aspidophoroi.
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 31 | `█████·····` 47% |
-| &nbsp;&nbsp;· armour | 11 | `███████···` 66% |
-| &nbsp;&nbsp;· defence skill | 15 | `██········` 24% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 11 | `███████···` 66% |
+|   · defence skill | 15 | `██········` 24% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | highly_trained | |

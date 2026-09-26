@@ -17,9 +17,9 @@ The Celts were famous for their cavalry and their Light Cavalry was well mounted
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 19 | `███████···` 73% |
 | Defence | 22 | `██········` 24% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 17 | `████······` 36% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 17 | `████······` 36% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | impetuous | |
 | Training | untrained | |

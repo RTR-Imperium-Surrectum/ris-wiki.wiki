@@ -17,9 +17,9 @@ The heavy chariot crew does not hesitate to engage in melee if so commanded, as 
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 25 | `███·······` 29% |
-| &nbsp;&nbsp;· armour | 5 | `████······` 36% |
-| &nbsp;&nbsp;· defence skill | 15 | `██········` 24% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 5 | `████······` 36% |
+|   · defence skill | 15 | `██········` 24% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | normal | |
 | Training | trained | |

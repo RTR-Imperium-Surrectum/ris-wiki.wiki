@@ -17,9 +17,9 @@ The heavy cavalry of the Getae was equipped in a manner akin to the Sarmatians, 
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 33 | `██████████` 95% |
 | Defence | 36 | `██████····` 62% |
-| &nbsp;&nbsp;· armour | 17 | `██████████` 97% |
-| &nbsp;&nbsp;· defence skill | 19 | `█████·····` 45% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 17 | `██████████` 97% |
+|   · defence skill | 19 | `█████·····` 45% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | trained | |

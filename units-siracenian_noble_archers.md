@@ -17,9 +17,9 @@ Siracenian Noble Archers would be one of the sub-tribes who lived in the area be
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 24 | `████████··` 81% |
 | Defence | 28 | `████······` 39% |
-| &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
-| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 12 | `███████···` 71% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | trained | |

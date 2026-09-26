@@ -18,9 +18,9 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 11 | `█·········` 2% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 1 | `█·········` 0% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | untrained | |

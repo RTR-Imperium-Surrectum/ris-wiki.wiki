@@ -19,9 +19,9 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 28 | `█████████·` 86% |
 | Defence | 44 | `█████████·` 85% |
-| &nbsp;&nbsp;· armour | 15 | `████████··` 84% |
-| &nbsp;&nbsp;· defence skill | 24 | `███████···` 68% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 15 | `████████··` 84% |
+|   · defence skill | 24 | `███████···` 68% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | normal | |
 | Training | highly_trained | |

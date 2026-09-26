@@ -16,9 +16,9 @@ If you see this: Run!
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 37 | `███████···` 66% |
-| &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
-| &nbsp;&nbsp;· defence skill | 21 | `█████·····` 54% |
-| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
+|   · armour | 12 | `███████···` 71% |
+|   · defence skill | 21 | `█████·····` 54% |
+|   · shield | 4 | `█████·····` 49% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |

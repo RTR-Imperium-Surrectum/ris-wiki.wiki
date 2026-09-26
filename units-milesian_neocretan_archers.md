@@ -32,9 +32,9 @@ Hence, both cities were in need of additional soldiers, and this is why Miletos 
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 24 | `███·······` 27% |
-| &nbsp;&nbsp;· armour | 7 | `████······` 42% |
-| &nbsp;&nbsp;· defence skill | 15 | `██········` 24% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 15 | `██········` 24% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | trained | |

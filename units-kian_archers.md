@@ -36,9 +36,9 @@ Seeing that Kios was weakened, in 202 BC Philip V of Macedon launched a campaign
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 20 | `██········` 20% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 14 | `██········` 18% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 14 | `██········` 18% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | trained | |

@@ -20,9 +20,9 @@ The Iberian heavy spearmen were so named for their large oval scutarii shields a
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 18 | `███████···` 72% |
 | Defence | 33 | `█████·····` 54% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 25 | `███████···` 74% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 25 | `███████···` 74% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |

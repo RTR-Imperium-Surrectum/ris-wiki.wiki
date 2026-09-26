@@ -17,9 +17,9 @@ Armenian heavy spearmen are effective in most situations, and if deployed correc
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 51 | `██████████` 95% |
-| &nbsp;&nbsp;· armour | 15 | `████████··` 84% |
-| &nbsp;&nbsp;· defence skill | 29 | `█████████·` 91% |
-| &nbsp;&nbsp;· shield | 7 | `█████████·` 92% |
+|   · armour | 15 | `████████··` 84% |
+|   · defence skill | 29 | `█████████·` 91% |
+|   · shield | 7 | `█████████·` 92% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | trained | |

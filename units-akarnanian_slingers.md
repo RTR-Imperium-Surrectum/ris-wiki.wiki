@@ -30,9 +30,9 @@ While Akarnania continuously suffered from Epirote and Aitolian attacks (both po
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 15 | `█·········` 8% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 12 | `█·········` 10% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 12 | `█·········` 10% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | normal | |
 | Training | trained | |

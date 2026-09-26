@@ -28,9 +28,9 @@ In part thanks to this military innovation, the Dardanians became a substantial 
 | Attack | 19 | `██████████` 97% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 19 | `██········` 18% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 13 | `█·········` 14% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 13 | `█·········` 14% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | highly_trained | |

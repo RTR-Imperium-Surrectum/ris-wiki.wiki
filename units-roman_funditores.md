@@ -32,9 +32,9 @@ Rome only properly started to appreciate slingers once it expanded beyond the co
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 10 | `█·········` 1% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 9 | `█·········` 3% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 9 | `█·········` 3% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 5 | `█·········` 4% |
 | Discipline | low | |
 | Training | untrained | |

@@ -17,9 +17,9 @@ Even if the sources do not quite specify from which social group these cavalryme
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 24 | `████████··` 81% |
 | Defence | 35 | `██████····` 59% |
-| &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
-| &nbsp;&nbsp;· defence skill | 21 | `█████·····` 54% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 9 | `█████·····` 51% |
+|   · defence skill | 21 | `█████·····` 54% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | impetuous | |
 | Training | highly_trained | |

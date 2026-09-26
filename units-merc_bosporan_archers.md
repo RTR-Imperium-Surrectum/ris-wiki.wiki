@@ -28,9 +28,9 @@ From the 2nd century BC onwards, deceased Bosporan Greeks even began to be portr
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 23 | `███·······` 26% |
-| &nbsp;&nbsp;· armour | 6 | `████······` 39% |
-| &nbsp;&nbsp;· defence skill | 15 | `██········` 24% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 6 | `████······` 39% |
+|   · defence skill | 15 | `██········` 24% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | trained | |

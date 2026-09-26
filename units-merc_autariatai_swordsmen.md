@@ -30,9 +30,9 @@ Strabo (Geography, 7.5.11) and Theopompus (Philippics Book II) suggest that by t
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 14 | `██████····` 59% |
 | Defence | 29 | `████······` 41% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 25 | `███████···` 74% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 25 | `███████···` 74% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |

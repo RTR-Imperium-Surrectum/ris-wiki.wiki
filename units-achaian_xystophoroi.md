@@ -30,9 +30,9 @@ This makes the inferiority of the early Achaian horsemen very clear. Though equi
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 26 | `████████··` 84% |
 | Defence | 30 | `████······` 44% |
-| &nbsp;&nbsp;· armour | 14 | `████████··` 80% |
-| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 14 | `████████··` 80% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | highly_trained | |

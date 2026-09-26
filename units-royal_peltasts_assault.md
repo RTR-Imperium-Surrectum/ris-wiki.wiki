@@ -18,9 +18,9 @@ In the armies of Philip II and Alexander the Great, the elite infantry regiments
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 46 | `█████████·` 89% |
-| &nbsp;&nbsp;· armour | 11 | `███████···` 66% |
-| &nbsp;&nbsp;· defence skill | 30 | `█████████·` 93% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 11 | `███████···` 66% |
+|   · defence skill | 30 | `█████████·` 93% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | normal | |
 | Training | highly_trained | |

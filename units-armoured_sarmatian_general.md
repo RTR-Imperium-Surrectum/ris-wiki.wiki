@@ -17,9 +17,9 @@ A Sarmatian General (or a minor King of a tribe), would be the leader who would 
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 37 | `██████████` 98% |
 | Defence | 40 | `████████··` 75% |
-| &nbsp;&nbsp;· armour | 19 | `██████████` 99% |
-| &nbsp;&nbsp;· defence skill | 21 | `█████·····` 54% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 19 | `██████████` 99% |
+|   · defence skill | 21 | `█████·····` 54% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 97% |
 | Discipline | normal | |
 | Training | highly_trained | |

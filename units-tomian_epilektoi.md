@@ -30,9 +30,9 @@ Although Tomis would be conquered around the year 55 BC, as Mugnai (History & Un
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 51 | `██████████` 95% |
-| &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
-| &nbsp;&nbsp;· defence skill | 35 | `██████████` 98% |
-| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
+|   · armour | 12 | `███████···` 71% |
+|   · defence skill | 35 | `██████████` 98% |
+|   · shield | 4 | `█████·····` 49% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |

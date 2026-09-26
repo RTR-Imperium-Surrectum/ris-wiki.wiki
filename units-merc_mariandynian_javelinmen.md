@@ -38,9 +38,9 @@ After the annexion of Mariandynia, Herakleia Pontike became a major player in th
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 17 | `█·········` 13% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 14 | `██········` 18% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 14 | `██········` 18% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | low | |
 | Training | untrained | |

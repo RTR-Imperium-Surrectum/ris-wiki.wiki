@@ -15,9 +15,9 @@
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 29 | `████······` 41% |
-| &nbsp;&nbsp;· armour | 8 | `█████·····` 47% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 8 | `█████·····` 47% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |

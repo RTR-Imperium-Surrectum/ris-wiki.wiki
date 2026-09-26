@@ -30,9 +30,9 @@ Even though they are not explicitly mentioned in other armies, it is very likely
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 11 | `████······` 39% |
 | Defence | 41 | `████████··` 77% |
-| &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
-| &nbsp;&nbsp;· defence skill | 24 | `███████···` 68% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 12 | `███████···` 71% |
+|   · defence skill | 24 | `███████···` 68% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |

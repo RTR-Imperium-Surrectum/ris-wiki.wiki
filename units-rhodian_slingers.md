@@ -18,9 +18,9 @@ These slingers are notorious for their deadly aim and thus both revered and drea
 | Attack | 7 | `█·········` 9% |
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 17 | `█·········` 13% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 14 | `██········` 18% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 14 | `██········` 18% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | normal | |
 | Training | trained | |

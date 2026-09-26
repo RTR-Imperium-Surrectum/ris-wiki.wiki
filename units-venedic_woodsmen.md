@@ -17,9 +17,9 @@ When and where the first Slavs emerged, remains a controversial and uncertain to
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 31 | `█████·····` 47% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 23 | `███████···` 65% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 23 | `███████···` 65% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | low | |
 | Training | untrained | |

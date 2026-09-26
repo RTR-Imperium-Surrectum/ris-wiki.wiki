@@ -28,9 +28,9 @@ This Sicel element is especially present on the selected shield designs, which h
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 16 | `█·········` 10% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 12 | `█·········` 10% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 12 | `█·········` 10% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | low | |
 | Training | untrained | |

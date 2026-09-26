@@ -32,9 +32,9 @@ When it comes to the equipment of the Northern Illyrian Skirmishers, they are pr
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 18 | `██········` 16% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 13 | `█·········` 14% |
-| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 13 | `█·········` 14% |
+|   · shield | 4 | `█████·····` 49% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | low | |
 | Training | untrained | |

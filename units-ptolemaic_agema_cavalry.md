@@ -28,9 +28,9 @@ For equipment, Du Plessis (Seleucid Army (2022), p. 84) suggests for the Seleuci
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 31 | `█████████·` 92% |
 | Defence | 35 | `██████····` 59% |
-| &nbsp;&nbsp;· armour | 14 | `████████··` 80% |
-| &nbsp;&nbsp;· defence skill | 21 | `█████·····` 54% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 14 | `████████··` 80% |
+|   · defence skill | 21 | `█████·····` 54% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | normal | |
 | Training | highly_trained | |

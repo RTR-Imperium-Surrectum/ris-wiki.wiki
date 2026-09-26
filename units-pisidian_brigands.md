@@ -18,9 +18,9 @@ The protagonists of history.
 | Attack | 7 | `█·········` 9% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 20 | `██········` 20% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | low | |
 | Training | untrained | |

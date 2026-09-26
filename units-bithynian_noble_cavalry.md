@@ -40,9 +40,9 @@ annihilate!" –  Epitaph of Mokazis, ll. 11-13 (in: Held/Rumscheid (1994), p. 9
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 29 | `█████████·` 88% |
 | Defence | 32 | `█████·····` 51% |
-| &nbsp;&nbsp;· armour | 11 | `███████···` 66% |
-| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 11 | `███████···` 66% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | trained | |

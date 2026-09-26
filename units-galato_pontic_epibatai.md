@@ -30,9 +30,9 @@ These Galato-Pontic Epibatai (marines) have been equipped with little body armou
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 16 | `███████···` 68% |
 | Defence | 25 | `███·······` 29% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
-| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 4 | `█████·····` 49% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |

@@ -19,9 +19,9 @@ Having a band of these spearmen within Belgae army forces is a must. For an enem
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 14 | `██████····` 59% |
 | Defence | 38 | `███████···` 69% |
-| &nbsp;&nbsp;· armour | 8 | `█████·····` 47% |
-| &nbsp;&nbsp;· defence skill | 26 | `████████··` 78% |
-| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
+|   · armour | 8 | `█████·····` 47% |
+|   · defence skill | 26 | `████████··` 78% |
+|   · shield | 4 | `█████·····` 49% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |

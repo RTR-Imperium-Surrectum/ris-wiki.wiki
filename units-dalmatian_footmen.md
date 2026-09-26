@@ -30,9 +30,9 @@ The hybridised culture of the Delmatae is exemplified by their weapons being fai
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 16 | `███████···` 68% |
 | Defence | 36 | `██████····` 62% |
-| &nbsp;&nbsp;· armour | 4 | `███·······` 33% |
-| &nbsp;&nbsp;· defence skill | 27 | `████████··` 84% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 4 | `███·······` 33% |
+|   · defence skill | 27 | `████████··` 84% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | untrained | |

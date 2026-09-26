@@ -17,9 +17,9 @@ Tacitus described the Chatti as being remarkable for their exceptionally well-or
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 41 | `████████··` 77% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 32 | `██████████` 97% |
-| &nbsp;&nbsp;· shield | 6 | `█████████·` 91% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 32 | `██████████` 97% |
+|   · shield | 6 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |

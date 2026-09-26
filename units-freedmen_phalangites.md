@@ -20,9 +20,9 @@ Very much like other kings and generals who faced Rome, Mithridates VI of Pontos
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 19 | `██········` 18% |
-| &nbsp;&nbsp;· armour | 6 | `████······` 39% |
-| &nbsp;&nbsp;· defence skill | 10 | `█·········` 5% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 6 | `████······` 39% |
+|   · defence skill | 10 | `█·········` 5% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 8 | `██········` 19% |
 | Discipline | low | |
 | Training | highly_trained | |

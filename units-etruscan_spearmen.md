@@ -26,9 +26,9 @@ Regarding this unit’s equipment, the ancient sources do not describe how Etrus
 | Attack | 7 | `█·········` 9% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 26 | `███·······` 33% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 19 | `█████·····` 45% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 19 | `█████·····` 45% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | impetuous | |
 | Training | highly_trained | |

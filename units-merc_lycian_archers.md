@@ -36,9 +36,9 @@ It can then be stated with some confidence that Apollo, who was one of the most 
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 20 | `██········` 20% |
-| &nbsp;&nbsp;· armour | 11 | `███████···` 66% |
-| &nbsp;&nbsp;· defence skill | 9 | `█·········` 3% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 11 | `███████···` 66% |
+|   · defence skill | 9 | `█·········` 3% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | low | |
 | Training | untrained | |

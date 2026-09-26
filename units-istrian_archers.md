@@ -32,9 +32,9 @@ Under Scythian, Sarmatian, and Getic influence, there is no doubt that the Istri
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 27 | `████······` 35% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 15 | `██········` 24% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 15 | `██········` 24% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | trained | |

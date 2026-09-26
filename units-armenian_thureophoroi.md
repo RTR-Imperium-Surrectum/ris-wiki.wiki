@@ -17,9 +17,9 @@ These thureophoroi are disciplined infantry that will not easily break. They for
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 39 | `███████···` 72% |
-| &nbsp;&nbsp;· armour | 15 | `████████··` 84% |
-| &nbsp;&nbsp;· defence skill | 19 | `█████·····` 45% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 15 | `████████··` 84% |
+|   · defence skill | 19 | `█████·····` 45% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |

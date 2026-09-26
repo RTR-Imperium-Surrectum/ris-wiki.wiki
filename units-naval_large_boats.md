@@ -17,9 +17,9 @@ Large boats are battle-worthy craft, with crews large enough to fight boarding a
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 8 | `█·········` 0% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 5 | `█·········` 1% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 5 | `█·········` 1% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | highly_trained | |

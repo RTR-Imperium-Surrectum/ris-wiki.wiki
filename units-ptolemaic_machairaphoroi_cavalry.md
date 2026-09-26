@@ -28,9 +28,9 @@ The equipment and horses of the Ptolemaic troops were supplied or paid for by th
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 19 | `███████···` 73% |
 | Defence | 31 | `█████·····` 47% |
-| &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
-| &nbsp;&nbsp;· defence skill | 14 | `██········` 18% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 12 | `███████···` 71% |
+|   · defence skill | 14 | `██········` 18% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | normal | |
 | Training | highly_trained | |

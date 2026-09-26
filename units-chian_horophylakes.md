@@ -34,9 +34,9 @@ In nearby Ionian Priene, the ephebes had to learn the usage of all weapons, but 
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 31 | `█████·····` 47% |
-| &nbsp;&nbsp;· armour | 5 | `████······` 36% |
-| &nbsp;&nbsp;· defence skill | 24 | `███████···` 68% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 5 | `████······` 36% |
+|   · defence skill | 24 | `███████···` 68% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | trained | |

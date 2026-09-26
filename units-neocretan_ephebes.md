@@ -30,9 +30,9 @@ There are only two things we can rather safely deduce from it all. Firstly, at R
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 20 | `██········` 20% |
-| &nbsp;&nbsp;· armour | 6 | `████······` 39% |
-| &nbsp;&nbsp;· defence skill | 12 | `█·········` 10% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 6 | `████······` 39% |
+|   · defence skill | 12 | `█·········` 10% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | low | |
 | Training | untrained | |

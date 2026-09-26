@@ -20,9 +20,9 @@ The ancient city of Pergamon lay in the South West of a landscape called Mysia, 
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 31 | `█████████·` 92% |
 | Defence | 35 | `██████····` 59% |
-| &nbsp;&nbsp;· armour | 14 | `████████··` 80% |
-| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 14 | `████████··` 80% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | trained | |

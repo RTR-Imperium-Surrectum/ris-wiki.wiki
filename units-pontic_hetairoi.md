@@ -30,9 +30,9 @@ Little is known about Pontic cavalry and its equipment in this period. Contempor
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 35 | `██████████` 96% |
 | Defence | 35 | `██████····` 59% |
-| &nbsp;&nbsp;· armour | 15 | `████████··` 84% |
-| &nbsp;&nbsp;· defence skill | 20 | `█████·····` 49% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 15 | `████████··` 84% |
+|   · defence skill | 20 | `█████·····` 49% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | highly_trained | |

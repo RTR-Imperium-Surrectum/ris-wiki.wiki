@@ -30,9 +30,9 @@ Cilician units use oxhide for their shields. The Cilicians lived in two differen
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 7 | `███·······` 29% |
 | Defence | 31 | `█████·····` 47% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 25 | `███████···` 74% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 25 | `███████···` 74% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 11 | `████······` 40% |
 | Discipline | impetuous | |
 | Training | trained | |

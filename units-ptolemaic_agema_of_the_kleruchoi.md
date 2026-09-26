@@ -28,9 +28,9 @@ The size of the kleroi would have made the agema into one of the biggest propert
 | Attack | 22 | `██████████` 99% |
 | Charge bonus | 6 | `███·······` 29% |
 | Defence | 30 | `████······` 44% |
-| &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
-| &nbsp;&nbsp;· defence skill | 15 | `██········` 24% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 12 | `███████···` 71% |
+|   · defence skill | 15 | `██········` 24% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | highly_trained | |

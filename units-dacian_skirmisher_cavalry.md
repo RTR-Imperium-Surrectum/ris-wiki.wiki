@@ -17,9 +17,9 @@ The Getai Light Cavalry relied upon ambush and hit-and-run tactics, and served a
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 20 | `███████···` 74% |
 | Defence | 21 | `██········` 22% |
-| &nbsp;&nbsp;· armour | 4 | `███·······` 33% |
-| &nbsp;&nbsp;· defence skill | 13 | `█·········` 14% |
-| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
+|   · armour | 4 | `███·······` 33% |
+|   · defence skill | 13 | `█·········` 14% |
+|   · shield | 4 | `█████·····` 49% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |

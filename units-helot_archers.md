@@ -18,9 +18,9 @@ The Spartan helots were conscripted for service in the armies of Sparta, serving
 | Attack | 7 | `█·········` 9% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 12 | `█·········` 4% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 11 | `█·········` 6% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 11 | `█·········` 6% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | low | |
 | Training | untrained | |

@@ -18,9 +18,9 @@ These men are Celtic natives of Iberia who can also be recruited to support Cart
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 26 | `███·······` 33% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 21 | `█████·····` 54% |
-| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 21 | `█████·····` 54% |
+|   · shield | 4 | `█████·····` 49% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | low | |
 | Training | untrained | |

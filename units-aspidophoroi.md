@@ -34,9 +34,9 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 24 | `████████··` 81% |
 | Defence | 30 | `████······` 44% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 15 | `██········` 24% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 15 | `██········` 24% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |

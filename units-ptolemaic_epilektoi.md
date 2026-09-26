@@ -30,9 +30,9 @@ A picked force of machimoi guarded the royal Ptolemaic court and acted as garris
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 25 | `███·······` 29% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 12 | `█·········` 10% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 12 | `█·········` 10% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | highly_trained | |

@@ -20,9 +20,9 @@ Far and wide across the Greek and Roman worlds, the Illyrians are a byword for p
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 18 | `███████···` 72% |
 | Defence | 47 | `█████████·` 92% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 32 | `██████████` 97% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 32 | `██████████` 97% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | untrained | |

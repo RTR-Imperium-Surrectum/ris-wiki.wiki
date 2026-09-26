@@ -28,9 +28,9 @@ As mentioned previously, the Daesitiates have not left behind any particularly n
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 16 | `███████···` 68% |
 | Defence | 35 | `██████····` 59% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 29 | `█████████·` 91% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 29 | `█████████·` 91% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | untrained | |

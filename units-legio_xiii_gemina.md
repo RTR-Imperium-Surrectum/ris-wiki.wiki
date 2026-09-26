@@ -17,9 +17,9 @@ Legio XIII, the 13th Legion (after 31 BC known as Legio XIII Gemina, the twin le
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 46 | `█████████·` 89% |
-| &nbsp;&nbsp;· armour | 15 | `████████··` 84% |
-| &nbsp;&nbsp;· defence skill | 24 | `███████···` 68% |
-| &nbsp;&nbsp;· shield | 7 | `█████████·` 92% |
+|   · armour | 15 | `████████··` 84% |
+|   · defence skill | 24 | `███████···` 68% |
+|   · shield | 7 | `█████████·` 92% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | highly_trained | |

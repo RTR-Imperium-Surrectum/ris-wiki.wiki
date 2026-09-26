@@ -28,9 +28,9 @@ Kestrosphendones appear on the copper coins of the Thessalian League around this
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 14 | `█·········` 6% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 13 | `█·········` 14% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 13 | `█·········` 14% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | normal | |
 | Training | trained | |

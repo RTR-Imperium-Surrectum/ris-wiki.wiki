@@ -17,9 +17,9 @@ This unit needs a description.
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 38 | `███████···` 69% |
-| &nbsp;&nbsp;· armour | 6 | `████······` 39% |
-| &nbsp;&nbsp;· defence skill | 27 | `████████··` 84% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 6 | `████······` 39% |
+|   · defence skill | 27 | `████████··` 84% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | untrained | |

@@ -17,9 +17,9 @@ The Veneti, whose name means 'noble' or 'shining', can be traced back to legenda
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 29 | `█████████·` 88% |
 | Defence | 44 | `█████████·` 85% |
-| &nbsp;&nbsp;· armour | 15 | `████████··` 84% |
-| &nbsp;&nbsp;· defence skill | 26 | `████████··` 78% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 15 | `████████··` 84% |
+|   · defence skill | 26 | `████████··` 78% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | trained | |

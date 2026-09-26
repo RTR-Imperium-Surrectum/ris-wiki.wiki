@@ -28,9 +28,9 @@ Since Aitolian horsemen were so renowned, they were also recruited as mercenarie
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 25 | `████████··` 83% |
 | Defence | 36 | `██████····` 62% |
-| &nbsp;&nbsp;· armour | 13 | `████████··` 77% |
-| &nbsp;&nbsp;· defence skill | 23 | `███████···` 65% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 13 | `████████··` 77% |
+|   · defence skill | 23 | `███████···` 65% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 97% |
 | Discipline | normal | |
 | Training | highly_trained | |

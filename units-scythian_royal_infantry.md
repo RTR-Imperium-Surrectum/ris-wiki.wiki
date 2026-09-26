@@ -17,9 +17,9 @@ If the Scythians are the greatest of all men - and who can deny that? - Then the
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 27 | `████······` 35% |
-| &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 9 | `█████·····` 51% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |

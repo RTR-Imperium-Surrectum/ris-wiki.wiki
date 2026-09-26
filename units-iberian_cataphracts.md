@@ -15,9 +15,9 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 31 | `█████████·` 92% |
 | Defence | 34 | `██████····` 56% |
-| &nbsp;&nbsp;· armour | 16 | `█████████·` 91% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 16 | `█████████·` 91% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |

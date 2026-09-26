@@ -26,9 +26,9 @@ The preferred usage of the thureos shield for skirmishers can be explained by it
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 35 | `██████····` 59% |
-| &nbsp;&nbsp;· armour | 7 | `████······` 42% |
-| &nbsp;&nbsp;· defence skill | 23 | `███████···` 65% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 23 | `███████···` 65% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | trained | |

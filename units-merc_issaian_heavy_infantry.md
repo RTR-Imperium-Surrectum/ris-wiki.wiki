@@ -30,9 +30,9 @@ In this context, it may come as no surprise that Italic weaponry, too, has been 
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 45 | `█████████·` 87% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 28 | `█████████·` 86% |
-| &nbsp;&nbsp;· shield | 7 | `█████████·` 92% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 28 | `█████████·` 86% |
+|   · shield | 7 | `█████████·` 92% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |

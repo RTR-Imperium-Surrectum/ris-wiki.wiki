@@ -28,9 +28,9 @@ On the other side of the Eastern Mediterranean, in Sidon in Phoenicia, a city mu
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 20 | `███████···` 74% |
 | Defence | 18 | `██········` 16% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 13 | `█·········` 14% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 13 | `█·········` 14% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |

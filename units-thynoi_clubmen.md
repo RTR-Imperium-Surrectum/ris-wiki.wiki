@@ -26,9 +26,9 @@ Though it is only a relatively short passage in the source, it shows how dangero
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 22 | `██········` 24% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 17 | `████······` 36% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 17 | `████······` 36% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | low | |
 | Training | untrained | |

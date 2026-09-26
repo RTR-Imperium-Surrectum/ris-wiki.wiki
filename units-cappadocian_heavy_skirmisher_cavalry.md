@@ -32,9 +32,9 @@ As Plutarch notes, the Macedonian satrap Eumenes of Kardia successfully raised 6
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 25 | `███·······` 29% |
-| &nbsp;&nbsp;· armour | 7 | `████······` 42% |
-| &nbsp;&nbsp;· defence skill | 14 | `██········` 18% |
-| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 14 | `██········` 18% |
+|   · shield | 4 | `█████·····` 49% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | highly_trained | |

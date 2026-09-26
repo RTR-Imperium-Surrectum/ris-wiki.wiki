@@ -18,9 +18,9 @@ The Sacred Band was the military elite of Carthage. Lavishly equipped, this form
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 55 | `██████████` 99% |
-| &nbsp;&nbsp;· armour | 15 | `████████··` 84% |
-| &nbsp;&nbsp;· defence skill | 35 | `██████████` 98% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 15 | `████████··` 84% |
+|   · defence skill | 35 | `██████████` 98% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | normal | |
 | Training | highly_trained | |

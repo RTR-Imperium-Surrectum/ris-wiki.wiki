@@ -19,9 +19,9 @@ Following the proud Assyrian, Urartian, and Achaemenid tradition of bowmanship, 
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 23 | `███·······` 26% |
-| &nbsp;&nbsp;· armour | 11 | `███████···` 66% |
-| &nbsp;&nbsp;· defence skill | 12 | `█·········` 10% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 11 | `███████···` 66% |
+|   · defence skill | 12 | `█·········` 10% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |

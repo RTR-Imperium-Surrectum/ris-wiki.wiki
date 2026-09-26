@@ -30,9 +30,9 @@ Hieron would defeat the Mamertines with these horsemen (Syll.3 427seq.), later u
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 36 | `██████████` 97% |
 | Defence | 36 | `██████····` 62% |
-| &nbsp;&nbsp;· armour | 16 | `█████████·` 91% |
-| &nbsp;&nbsp;· defence skill | 20 | `█████·····` 49% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 16 | `█████████·` 91% |
+|   · defence skill | 20 | `█████·····` 49% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | trained | |

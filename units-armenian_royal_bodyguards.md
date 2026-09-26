@@ -17,9 +17,9 @@ This general has a bodyguard of loyal and heavily armoured cavalry to accompany 
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 33 | `██████████` 95% |
 | Defence | 39 | `███████···` 72% |
-| &nbsp;&nbsp;· armour | 16 | `█████████·` 91% |
-| &nbsp;&nbsp;· defence skill | 23 | `███████···` 65% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 16 | `█████████·` 91% |
+|   · defence skill | 23 | `███████···` 65% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | normal | |
 | Training | highly_trained | |

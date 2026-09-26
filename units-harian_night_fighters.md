@@ -17,9 +17,9 @@ The infamous Harian terrors of the night. Weapons, shields and bodies painted pi
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 29 | `████······` 41% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 23 | `███████···` 65% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 23 | `███████···` 65% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |

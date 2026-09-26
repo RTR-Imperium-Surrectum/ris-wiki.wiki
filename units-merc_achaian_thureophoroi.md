@@ -32,9 +32,9 @@ Therefore, these men are equipped with normal-sized Thureos shields, javelins an
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 8 | `███·······` 31% |
 | Defence | 42 | `████████··` 81% |
-| &nbsp;&nbsp;· armour | 7 | `████······` 42% |
-| &nbsp;&nbsp;· defence skill | 30 | `█████████·` 93% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 30 | `█████████·` 93% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |

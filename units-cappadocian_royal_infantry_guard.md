@@ -32,9 +32,9 @@ Such a guard unit was even more important under bad kings, because the soldiers 
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 43 | `████████··` 83% |
-| &nbsp;&nbsp;· armour | 8 | `█████·····` 47% |
-| &nbsp;&nbsp;· defence skill | 30 | `█████████·` 93% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 8 | `█████·····` 47% |
+|   · defence skill | 30 | `█████████·` 93% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |

@@ -17,9 +17,9 @@ These formidable warriors are recruited from the Salluvii, a powerful tribe lead
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 20 | `███████···` 74% |
 | Defence | 41 | `████████··` 77% |
-| &nbsp;&nbsp;· armour | 14 | `████████··` 80% |
-| &nbsp;&nbsp;· defence skill | 22 | `██████····` 60% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 14 | `████████··` 80% |
+|   · defence skill | 22 | `██████····` 60% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |

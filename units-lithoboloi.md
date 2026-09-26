@@ -18,9 +18,9 @@ In the ancient world, artillery was a weapon of the Greek and later on, the Roma
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 16 | `█·········` 10% |
-| &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
-| &nbsp;&nbsp;· defence skill | 7 | `█·········` 1% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 9 | `█████·····` 51% |
+|   · defence skill | 7 | `█·········` 1% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | trained | |

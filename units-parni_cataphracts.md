@@ -17,9 +17,9 @@ The Parthians are nothing if not inventive, seeking an answer to the heavily arm
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 35 | `██████████` 96% |
 | Defence | 35 | `██████····` 59% |
-| &nbsp;&nbsp;· armour | 17 | `██████████` 97% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 17 | `██████████` 97% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |

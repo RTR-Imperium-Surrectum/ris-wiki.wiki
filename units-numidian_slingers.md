@@ -17,9 +17,9 @@ Numidian Slingers were highly skilled missile troops but were at a huge disadvan
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 13 | `█·········` 5% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 11 | `█·········` 6% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 11 | `█·········` 6% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | low | |
 | Training | untrained | |

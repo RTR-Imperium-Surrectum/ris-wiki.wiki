@@ -34,9 +34,9 @@ While most of the horses on the illustrations have very little or no body armour
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 39 | `██████████` 99% |
 | Defence | 35 | `██████····` 59% |
-| &nbsp;&nbsp;· armour | 19 | `██████████` 99% |
-| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 19 | `██████████` 99% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | normal | |
 | Training | highly_trained | |

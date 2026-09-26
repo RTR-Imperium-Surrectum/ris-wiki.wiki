@@ -26,9 +26,9 @@ As for the thureos shield, we know that the Southern Illyrians would have been f
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 32 | `█████·····` 51% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 25 | `███████···` 74% |
-| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 25 | `███████···` 74% |
+|   · shield | 4 | `█████·····` 49% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |

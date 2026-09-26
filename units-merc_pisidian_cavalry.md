@@ -18,9 +18,9 @@ Pisidian Cavalry.
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 27 | `█████████·` 85% |
 | Defence | 33 | `█████·····` 54% |
-| &nbsp;&nbsp;· armour | 15 | `████████··` 84% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 15 | `████████··` 84% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | highly_trained | |

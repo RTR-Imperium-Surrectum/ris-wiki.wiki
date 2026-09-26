@@ -19,9 +19,9 @@ This Numidian Infantry is equipped with an oval thureos shield with spine and wi
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 38 | `███████···` 69% |
-| &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
-| &nbsp;&nbsp;· defence skill | 24 | `███████···` 68% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 9 | `█████·····` 51% |
+|   · defence skill | 24 | `███████···` 68% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | trained | |

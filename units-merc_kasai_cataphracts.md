@@ -30,9 +30,9 @@ The felt cataphracts are well armoured against both heat and enemy fire, and an 
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 26 | `████████··` 84% |
 | Defence | 31 | `█████·····` 47% |
-| &nbsp;&nbsp;· armour | 15 | `████████··` 84% |
-| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 15 | `████████··` 84% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | highly_trained | |

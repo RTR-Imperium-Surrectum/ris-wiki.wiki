@@ -36,9 +36,9 @@ The more unique features for this unit are their shield and the sword, as they b
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 14 | `██████····` 59% |
 | Defence | 32 | `█████·····` 51% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 25 | `███████···` 74% |
-| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 25 | `███████···` 74% |
+|   · shield | 4 | `█████·····` 49% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | untrained | |

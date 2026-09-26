@@ -17,9 +17,9 @@ These troops are spearmen-javelineers that hail from the shores of the Adriatic.
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 18 | `██········` 16% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 14 | `██········` 18% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 14 | `██········` 18% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | low | |
 | Training | untrained | |

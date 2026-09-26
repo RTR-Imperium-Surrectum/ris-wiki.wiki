@@ -40,9 +40,9 @@ Many of these deities appeared strange to the Greeks and the Romans, and they th
 | Attack | 7 | `█·········` 9% |
 | Charge bonus | 7 | `███·······` 29% |
 | Defence | 20 | `██········` 20% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 19 | `█████·····` 45% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 19 | `█████·····` 45% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | impetuous | |
 | Training | untrained | |

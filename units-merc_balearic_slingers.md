@@ -19,9 +19,9 @@ Balearic slingers were the finest slingers found in the western Mediterranean, r
 | Attack | 7 | `█·········` 9% |
 | Charge bonus | 8 | `███·······` 31% |
 | Defence | 16 | `█·········` 10% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 14 | `██········` 18% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 14 | `██········` 18% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | normal | |
 | Training | untrained | |

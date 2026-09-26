@@ -34,9 +34,9 @@ In the early 2nd century BC, a rich man from Nikaia, Diliporis, had a gigantic g
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 21 | `████████··` 75% |
 | Defence | 17 | `█·········` 13% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 11 | `█·········` 6% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 11 | `█·········` 6% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |

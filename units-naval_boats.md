@@ -17,9 +17,9 @@ These vessels are seaworthy, but small, craft capable of carrying a small cargo 
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 6 | `█·········` 0% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 5 | `█·········` 1% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 5 | `█·········` 1% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | highly_trained | |

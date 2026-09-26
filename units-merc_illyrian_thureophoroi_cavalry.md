@@ -28,9 +28,9 @@ Illyrian Thureophoroi Cavalry meld the elite martial culture of the Illyrians wi
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 19 | `███████···` 73% |
 | Defence | 20 | `██········` 20% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 12 | `█·········` 10% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 12 | `█·········` 10% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | normal | |
 | Training | untrained | |

@@ -28,9 +28,9 @@ This unit is further armed with xiphos swords like those found at the Zimnica ne
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 16 | `███████···` 68% |
 | Defence | 30 | `████······` 44% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 22 | `██████····` 60% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 22 | `██████····` 60% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | untrained | |

@@ -54,9 +54,9 @@ Kydonia fought many wars in its long history, and the most important element of 
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 25 | `███·······` 29% |
-| &nbsp;&nbsp;· armour | 7 | `████······` 42% |
-| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | trained | |

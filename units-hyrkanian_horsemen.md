@@ -17,9 +17,9 @@ From the hills and valleys of Hyrkania ride these tough light cavalry, ideally s
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 16 | `███████···` 68% |
 | Defence | 17 | `█·········` 13% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 12 | `█·········` 10% |
-| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 12 | `█·········` 10% |
+|   · shield | 4 | `█████·····` 49% |
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | trained | |

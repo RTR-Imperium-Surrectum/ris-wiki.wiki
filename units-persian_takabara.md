@@ -17,9 +17,9 @@ The Persians recruited a particularly ferocious Iranian tribe (known to them as 
 | Attack | 7 | `█·········` 9% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 22 | `██········` 24% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | low | |
 | Training | untrained | |

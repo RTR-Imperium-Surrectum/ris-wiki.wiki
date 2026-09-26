@@ -18,9 +18,9 @@ The Skiritai were Arcadian Perioikoi from a small strip of land called Skiritis 
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 32 | `█████·····` 51% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 25 | `███████···` 74% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 25 | `███████···` 74% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |

@@ -26,9 +26,9 @@ The Isaurians also demonstrated resilience in sieges, notably in 323 BCE when th
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 9 | `███·······` 33% |
 | Defence | 25 | `███·······` 29% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 20 | `█████·····` 49% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 20 | `█████·····` 49% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 11 | `████······` 40% |
 | Discipline | impetuous | |
 | Training | trained | |

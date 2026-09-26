@@ -20,9 +20,9 @@ The heavy cavalry were formed from among the kin, aristocrats and personal retai
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 24 | `████████··` 81% |
 | Defence | 29 | `████······` 41% |
-| &nbsp;&nbsp;· armour | 7 | `████······` 42% |
-| &nbsp;&nbsp;· defence skill | 17 | `████······` 36% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 17 | `████······` 36% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |

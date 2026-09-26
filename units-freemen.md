@@ -17,9 +17,9 @@ Armed with shields and frameae-spears, Germanic freemen fight tenaciously for th
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 33 | `█████·····` 54% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 25 | `███████···` 74% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 25 | `███████···` 74% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |

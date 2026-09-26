@@ -17,9 +17,9 @@ These are low-tier light cavalry, but their speed makes them perfect for harassi
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 16 | `███████···` 68% |
 | Defence | 20 | `██········` 20% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 14 | `██········` 18% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 14 | `██········` 18% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 8 | `██········` 19% |
 | Discipline | normal | |
 | Training | trained | |

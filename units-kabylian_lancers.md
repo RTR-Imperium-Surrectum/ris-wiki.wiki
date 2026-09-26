@@ -30,9 +30,9 @@ The equipment of the Kabylian horsemen is inspired by the coins of King Skostoko
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 27 | `█████████·` 85% |
 | Defence | 29 | `████······` 41% |
-| &nbsp;&nbsp;· armour | 11 | `███████···` 66% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 11 | `███████···` 66% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |

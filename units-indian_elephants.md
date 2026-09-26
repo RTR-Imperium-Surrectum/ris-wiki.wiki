@@ -32,9 +32,9 @@ The serpent for a hand."
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 10 | `█·········` 1% |
-| &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
-| &nbsp;&nbsp;· defence skill | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 9 | `█████·····` 51% |
+|   · defence skill | 1 | `█·········` 0% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | untrained | |

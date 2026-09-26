@@ -26,9 +26,9 @@ Light armour would also be a benefit for skirmishing and irregular warfare, whic
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 18 | `███████···` 72% |
 | Defence | 19 | `██········` 18% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | normal | |
 | Training | untrained | |

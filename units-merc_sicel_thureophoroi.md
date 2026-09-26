@@ -26,9 +26,9 @@ At the centre of the scholarly debate on Thureophoroi has always been the questi
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 7 | `███·······` 29% |
 | Defence | 40 | `████████··` 75% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 25 | `███████···` 74% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 25 | `███████···` 74% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |

@@ -19,9 +19,9 @@ South of Parthia lies Persia, a land with a long history of warfare. These Persi
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 12 | `█·········` 4% |
-| &nbsp;&nbsp;· armour | 4 | `███·······` 33% |
-| &nbsp;&nbsp;· defence skill | 8 | `█·········` 2% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 4 | `███·······` 33% |
+|   · defence skill | 8 | `█·········` 2% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | low | |
 | Training | untrained | |

@@ -30,9 +30,9 @@ The Illyrian Noble Cavalry have a strong basis in history and archaeology, as th
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 27 | `█████████·` 85% |
 | Defence | 34 | `██████····` 56% |
-| &nbsp;&nbsp;· armour | 13 | `████████··` 77% |
-| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 13 | `████████··` 77% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |

@@ -17,9 +17,9 @@ The falxmen were the shock troops of the Getic army. Often half naked and carryi
 | Attack | 17 | `█████████·` 90% |
 | Charge bonus | 41 | `██████████` 100% |
 | Defence | 24 | `███·······` 27% |
-| &nbsp;&nbsp;· armour | 4 | `███·······` 33% |
-| &nbsp;&nbsp;· defence skill | 20 | `█████·····` 49% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 4 | `███·······` 33% |
+|   · defence skill | 20 | `█████·····` 49% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | normal | |
 | Training | untrained | |

@@ -34,9 +34,9 @@ As the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period, Ly
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 29 | `████······` 41% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 19 | `█████·····` 45% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 19 | `█████·····` 45% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |

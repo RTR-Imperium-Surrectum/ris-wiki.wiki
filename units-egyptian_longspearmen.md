@@ -28,9 +28,9 @@ This style of fighting might have been used by Egyptian infantrymen during the s
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 37 | `███████···` 66% |
-| &nbsp;&nbsp;· armour | 7 | `████······` 42% |
-| &nbsp;&nbsp;· defence skill | 24 | `███████···` 68% |
-| &nbsp;&nbsp;· shield | 6 | `█████████·` 91% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 24 | `███████···` 68% |
+|   · shield | 6 | `█████████·` 91% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | impetuous | |
 | Training | untrained | |

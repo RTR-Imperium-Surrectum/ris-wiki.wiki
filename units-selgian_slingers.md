@@ -36,9 +36,9 @@ Remarkably, the motif on the coins of Selge (and Aspendos) is a slinger (Stater 
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 13 | `█·········` 5% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 12 | `█·········` 10% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 12 | `█·········` 10% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | normal | |
 | Training | trained | |

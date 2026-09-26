@@ -30,9 +30,9 @@ Little is known about the army of Argos in this period, but in 217 BC the decree
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 17 | `███████···` 71% |
 | Defence | 51 | `██████████` 95% |
-| &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
-| &nbsp;&nbsp;· defence skill | 32 | `██████████` 97% |
-| &nbsp;&nbsp;· shield | 7 | `█████████·` 92% |
+|   · armour | 12 | `███████···` 71% |
+|   · defence skill | 32 | `██████████` 97% |
+|   · shield | 7 | `█████████·` 92% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |

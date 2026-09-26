@@ -20,9 +20,9 @@ The main body of the Carthaginian infantry was made up of mercenaries and Libyan
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 7 | `███·······` 29% |
 | Defence | 42 | `████████··` 81% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 27 | `████████··` 84% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 27 | `████████··` 84% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |

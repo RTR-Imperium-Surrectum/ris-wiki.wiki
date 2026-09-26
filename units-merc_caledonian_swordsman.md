@@ -19,9 +19,9 @@ In the temperate hills and cold mountains of the north of Britannia, the woods h
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 27 | `████······` 35% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 20 | `█████·····` 49% |
-| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 20 | `█████·····` 49% |
+|   · shield | 4 | `█████·····` 49% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | untrained | |

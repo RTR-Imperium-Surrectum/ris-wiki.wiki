@@ -17,9 +17,9 @@ The sling was a common missile weapon used throughout the Celtic world, and so i
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 13 | `█·········` 5% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 10 | `█·········` 5% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 10 | `█·········` 5% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | low | |
 | Training | untrained | |

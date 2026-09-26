@@ -38,9 +38,9 @@ Though Knossos had been defeated, it remained a major player, and that it had ma
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 30 | `████······` 44% |
-| &nbsp;&nbsp;· armour | 11 | `███████···` 66% |
-| &nbsp;&nbsp;· defence skill | 14 | `██········` 18% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 11 | `███████···` 66% |
+|   · defence skill | 14 | `██········` 18% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | highly_trained | |

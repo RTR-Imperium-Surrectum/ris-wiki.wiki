@@ -17,9 +17,9 @@ The land of the Britons are, like any other Celtic enClaue, ready to send spearm
 | Attack | 17 | `█████████·` 90% |
 | Charge bonus | 32 | `█████████·` 94% |
 | Defence | 31 | `█████·····` 47% |
-| &nbsp;&nbsp;· armour | 5 | `████······` 36% |
-| &nbsp;&nbsp;· defence skill | 21 | `█████·····` 54% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 5 | `████······` 36% |
+|   · defence skill | 21 | `█████·····` 54% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | impetuous | |
 | Training | untrained | |

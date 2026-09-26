@@ -17,9 +17,9 @@ The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 26 | `████████··` 84% |
 | Defence | 29 | `████······` 41% |
-| &nbsp;&nbsp;· armour | 15 | `████████··` 84% |
-| &nbsp;&nbsp;· defence skill | 14 | `██········` 18% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 15 | `████████··` 84% |
+|   · defence skill | 14 | `██········` 18% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | normal | |
 | Training | highly_trained | |

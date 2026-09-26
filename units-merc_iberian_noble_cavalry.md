@@ -19,9 +19,9 @@ The East was renowned for its horse-archers, and these one may have strongly par
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 23 | `████████··` 79% |
 | Defence | 27 | `████······` 35% |
-| &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
-| &nbsp;&nbsp;· defence skill | 15 | `██········` 24% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 12 | `███████···` 71% |
+|   · defence skill | 15 | `██········` 24% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | trained | |

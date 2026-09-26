@@ -34,9 +34,9 @@ Despite having already been subjugated for some time, there is further evidence 
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 18 | `███████···` 72% |
 | Defence | 48 | `█████████·` 93% |
-| &nbsp;&nbsp;· armour | 7 | `████······` 42% |
-| &nbsp;&nbsp;· defence skill | 38 | `██████████` 99% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 38 | `██████████` 99% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | untrained | |

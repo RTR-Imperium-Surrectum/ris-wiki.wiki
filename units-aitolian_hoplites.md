@@ -30,9 +30,9 @@ Despite these events, the main association attached to "Aitolian infantry" remai
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 11 | `████······` 39% |
 | Defence | 37 | `███████···` 66% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 22 | `██████····` 60% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 22 | `██████····` 60% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | low | |
 | Training | highly_trained | |

@@ -30,9 +30,9 @@ The machimoi laarchiai were formed under Ptolemy V in the second century BC and 
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 14 | `██████····` 59% |
 | Defence | 21 | `██········` 22% |
-| &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
-| &nbsp;&nbsp;· defence skill | 12 | `█·········` 10% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 9 | `█████·····` 51% |
+|   · defence skill | 12 | `█·········` 10% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | normal | |
 | Training | highly_trained | |

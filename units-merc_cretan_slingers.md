@@ -32,9 +32,9 @@ The best use of slingers was against lightly armoured enemies. One section in Li
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 15 | `█·········` 8% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 11 | `█·········` 6% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 11 | `█·········` 6% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | low | |
 | Training | untrained | |

@@ -32,9 +32,9 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 24 | `████████··` 81% |
 | Defence | 26 | `███·······` 33% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | trained | |

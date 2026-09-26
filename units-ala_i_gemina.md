@@ -17,9 +17,9 @@ The cataphract was widely adopted by the Seleucid Empire, the Hellenistic succes
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 34 | `██████████` 96% |
 | Defence | 37 | `███████···` 66% |
-| &nbsp;&nbsp;· armour | 21 | `██████████` 100% |
-| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 21 | `██████████` 100% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |

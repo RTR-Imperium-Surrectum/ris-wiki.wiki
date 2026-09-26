@@ -17,9 +17,9 @@ The Emperor Augustus' reforms of the Roman army resulted in the creation of the 
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 52 | `██████████` 98% |
-| &nbsp;&nbsp;· armour | 16 | `█████████·` 91% |
-| &nbsp;&nbsp;· defence skill | 31 | `██████████` 95% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 16 | `█████████·` 91% |
+|   · defence skill | 31 | `██████████` 95% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | highly_trained | |

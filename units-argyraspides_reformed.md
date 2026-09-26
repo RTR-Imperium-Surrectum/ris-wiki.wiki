@@ -24,9 +24,9 @@ Heavily armoured, experienced and yet young and vigorous, these Argyraspides are
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 50 | `█████████·` 94% |
-| &nbsp;&nbsp;· armour | 14 | `████████··` 80% |
-| &nbsp;&nbsp;· defence skill | 29 | `█████████·` 91% |
-| &nbsp;&nbsp;· shield | 7 | `█████████·` 92% |
+|   · armour | 14 | `████████··` 80% |
+|   · defence skill | 29 | `█████████·` 91% |
+|   · shield | 7 | `█████████·` 92% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | normal | |
 | Training | highly_trained | |

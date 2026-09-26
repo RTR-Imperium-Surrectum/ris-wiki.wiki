@@ -17,9 +17,9 @@ Ala Gallorum et Thracum Antiana Sagittariorum was a mounted horse archer unit. I
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 20 | `███████···` 74% |
 | Defence | 29 | `████······` 41% |
-| &nbsp;&nbsp;· armour | 15 | `████████··` 84% |
-| &nbsp;&nbsp;· defence skill | 14 | `██········` 18% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 15 | `████████··` 84% |
+|   · defence skill | 14 | `██········` 18% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | highly_trained | |

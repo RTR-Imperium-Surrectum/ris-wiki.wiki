@@ -28,9 +28,9 @@ Iapodian Elite Spearmen’s equipment and combat style are based upon archaeolog
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 16 | `███████···` 68% |
 | Defence | 48 | `█████████·` 93% |
-| &nbsp;&nbsp;· armour | 6 | `████······` 39% |
-| &nbsp;&nbsp;· defence skill | 39 | `██████████` 100% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 6 | `████······` 39% |
+|   · defence skill | 39 | `██████████` 100% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | untrained | |

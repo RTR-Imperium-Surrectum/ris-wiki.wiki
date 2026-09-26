@@ -19,9 +19,9 @@ This unit represents the Praetorians from the mid-1st century AD onwards. These 
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 51 | `██████████` 95% |
-| &nbsp;&nbsp;· armour | 16 | `█████████·` 91% |
-| &nbsp;&nbsp;· defence skill | 28 | `█████████·` 86% |
-| &nbsp;&nbsp;· shield | 7 | `█████████·` 92% |
+|   · armour | 16 | `█████████·` 91% |
+|   · defence skill | 28 | `█████████·` 86% |
+|   · shield | 7 | `█████████·` 92% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | highly_trained | |

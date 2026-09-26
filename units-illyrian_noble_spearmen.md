@@ -28,9 +28,9 @@ The equipment of Illyrian Noble Spearmen in particular was inspired by finds suc
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 18 | `███████···` 72% |
 | Defence | 53 | `██████████` 99% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 38 | `██████████` 99% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 38 | `██████████` 99% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | untrained | |

@@ -40,9 +40,9 @@ The last king, Archelaus, was at first a local noble, who had his palace at Cade
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 25 | `████████··` 83% |
 | Defence | 18 | `██········` 16% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | impetuous | |
 | Training | highly_trained | |

@@ -17,9 +17,9 @@ The freemen vanguard stands in the first line of the Germanic battle array. Cove
 | Attack | 25 | `██████████` 100% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 14 | `█·········` 6% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 3 | `█·········` 0% |
-| &nbsp;&nbsp;· shield | 8 | `██████████` 100% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 3 | `█·········` 0% |
+|   · shield | 8 | `██████████` 100% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |

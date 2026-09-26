@@ -17,9 +17,9 @@ These men are the descendants of the Great Kings, the rulers of the immense Acha
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 26 | `████████··` 84% |
 | Defence | 29 | `████······` 41% |
-| &nbsp;&nbsp;· armour | 13 | `████████··` 77% |
-| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 13 | `████████··` 77% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | trained | |

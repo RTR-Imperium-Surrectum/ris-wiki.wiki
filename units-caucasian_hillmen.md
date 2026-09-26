@@ -17,9 +17,9 @@ These men come from the heart of the mountains around Armenia. They are armed wi
 | Attack | 4 | `█·········` 0% |
 | Charge bonus | 11 | `████······` 39% |
 | Defence | 20 | `██········` 20% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 15 | `██········` 24% |
-| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 15 | `██········` 24% |
+|   · shield | 4 | `█████·····` 49% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | impetuous | |
 | Training | untrained | |

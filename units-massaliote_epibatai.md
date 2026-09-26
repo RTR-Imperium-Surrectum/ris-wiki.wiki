@@ -26,9 +26,9 @@ Consequently, Massalia increasingly relied on Roman military aid to deal with th
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 36 | `██████····` 62% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 21 | `█████·····` 54% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 21 | `█████·····` 54% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |

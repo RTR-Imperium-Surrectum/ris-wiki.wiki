@@ -34,9 +34,9 @@ Mysian mercenaries were also hired by the Antigonid and Seleucid kings (see desc
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 9 | `███·······` 33% |
 | Defence | 38 | `███████···` 69% |
-| &nbsp;&nbsp;· armour | 11 | `███████···` 66% |
-| &nbsp;&nbsp;· defence skill | 22 | `██████····` 60% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 11 | `███████···` 66% |
+|   · defence skill | 22 | `██████····` 60% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |

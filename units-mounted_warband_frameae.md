@@ -19,9 +19,9 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 27 | `█████████·` 85% |
 | Defence | 37 | `███████···` 66% |
-| &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
-| &nbsp;&nbsp;· defence skill | 23 | `███████···` 65% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 9 | `█████·····` 51% |
+|   · defence skill | 23 | `███████···` 65% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | trained | |

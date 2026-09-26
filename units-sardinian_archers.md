@@ -17,9 +17,9 @@ The Sardi tribes were the fiercely independent, indigenous inhabitants of Sardin
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 6 | `███·······` 29% |
 | Defence | 34 | `██████····` 56% |
-| &nbsp;&nbsp;· armour | 5 | `████······` 36% |
-| &nbsp;&nbsp;· defence skill | 26 | `████████··` 78% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 5 | `████······` 36% |
+|   · defence skill | 26 | `████████··` 78% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | normal | |
 | Training | highly_trained | |

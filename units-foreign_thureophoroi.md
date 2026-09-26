@@ -30,9 +30,9 @@ This would explain why the Achaians used smaller Thureoi than other Greek states
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 7 | `███·······` 29% |
 | Defence | 37 | `███████···` 66% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 29 | `█████████·` 91% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 29 | `█████████·` 91% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |

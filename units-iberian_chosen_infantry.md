@@ -18,9 +18,9 @@ A lifetime of fierce training on the vast plateau and narrow plains have led the
 | Attack | 19 | `██████████` 97% |
 | Charge bonus | 23 | `████████··` 79% |
 | Defence | 40 | `████████··` 75% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 25 | `███████···` 74% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 25 | `███████···` 74% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | untrained | |

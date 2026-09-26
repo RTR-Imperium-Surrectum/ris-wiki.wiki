@@ -28,9 +28,9 @@ We hear even less about Phrygian cavalry, but there is no doubt that they existe
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 26 | `████████··` 84% |
 | Defence | 21 | `██········` 22% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 17 | `████······` 36% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 17 | `████······` 36% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | impetuous | |
 | Training | highly_trained | |

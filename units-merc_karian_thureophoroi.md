@@ -32,9 +32,9 @@ Apollodides also wore a javelin or other kind of spear, which fits the equipment
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 30 | `████······` 44% |
-| &nbsp;&nbsp;· armour | 7 | `████······` 42% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 7 | `████······` 42% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |

@@ -34,9 +34,9 @@ The reader may still have one question, though: why slings? According to the int
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 35 | `██████····` 59% |
-| &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
-| &nbsp;&nbsp;· defence skill | 22 | `██████····` 60% |
-| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
+|   · armour | 9 | `█████·····` 51% |
+|   · defence skill | 22 | `██████····` 60% |
+|   · shield | 4 | `█████·····` 49% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |

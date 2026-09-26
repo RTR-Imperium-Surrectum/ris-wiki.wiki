@@ -28,9 +28,9 @@ In this late phase of Cappadocian history, the royal army was heavily influenced
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 39 | `██████████` 99% |
 | Defence | 36 | `██████····` 62% |
-| &nbsp;&nbsp;· armour | 20 | `██████████` 99% |
-| &nbsp;&nbsp;· defence skill | 16 | `███·······` 28% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 20 | `██████████` 99% |
+|   · defence skill | 16 | `███·······` 28% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |

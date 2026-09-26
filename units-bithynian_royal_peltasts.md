@@ -34,9 +34,9 @@ In the Museum of Bursa, the stela NS features a similar round shield as that of 
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 47 | `█████████·` 92% |
-| &nbsp;&nbsp;· armour | 11 | `███████···` 66% |
-| &nbsp;&nbsp;· defence skill | 29 | `█████████·` 91% |
-| &nbsp;&nbsp;· shield | 7 | `█████████·` 92% |
+|   · armour | 11 | `███████···` 66% |
+|   · defence skill | 29 | `█████████·` 91% |
+|   · shield | 7 | `█████████·` 92% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |

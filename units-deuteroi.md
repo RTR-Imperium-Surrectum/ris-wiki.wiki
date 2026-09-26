@@ -20,9 +20,9 @@ The word Deuteroi means "the second ones" in ancient Greek. There is no safe evi
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 23 | `███·······` 26% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 10 | `█·········` 5% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 10 | `█·········` 5% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | low | |
 | Training | highly_trained | |

@@ -20,9 +20,9 @@ Needs description
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 30 | `█████████·` 91% |
 | Defence | 35 | `██████····` 59% |
-| &nbsp;&nbsp;· armour | 13 | `████████··` 77% |
-| &nbsp;&nbsp;· defence skill | 18 | `████······` 38% |
-| &nbsp;&nbsp;· shield | 4 | `█████·····` 49% |
+|   · armour | 13 | `████████··` 77% |
+|   · defence skill | 18 | `████······` 38% |
+|   · shield | 4 | `█████·····` 49% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | trained | |

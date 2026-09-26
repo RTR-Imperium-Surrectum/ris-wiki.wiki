@@ -17,9 +17,9 @@ The freemen hundred are chosen from among the youngest and fittest men of their 
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 7 | `███·······` 29% |
 | Defence | 34 | `██████····` 56% |
-| &nbsp;&nbsp;· armour | 3 | `██········` 22% |
-| &nbsp;&nbsp;· defence skill | 26 | `████████··` 78% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 3 | `██········` 22% |
+|   · defence skill | 26 | `████████··` 78% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | trained | |

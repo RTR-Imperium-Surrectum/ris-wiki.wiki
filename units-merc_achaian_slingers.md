@@ -34,9 +34,9 @@ As they were among the best slingers of the ancient world, it is no surprise tha
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 16 | `█·········` 10% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 15 | `██········` 24% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 15 | `██········` 24% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | normal | |
 | Training | trained | |

@@ -34,9 +34,9 @@ This is not all: swords are worn for decoration, and these encompass the Scythia
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 37 | `███████···` 66% |
-| &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
-| &nbsp;&nbsp;· defence skill | 26 | `████████··` 78% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 9 | `█████·····` 51% |
+|   · defence skill | 26 | `████████··` 78% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | trained | |

@@ -22,9 +22,9 @@ By the Hellenistic period, the recruiting fields of these *mistophoroi *(literal
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 16 | `███████···` 68% |
 | Defence | 49 | `█████████·` 93% |
-| &nbsp;&nbsp;· armour | 11 | `███████···` 66% |
-| &nbsp;&nbsp;· defence skill | 33 | `██████████` 97% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 11 | `███████···` 66% |
+|   · defence skill | 33 | `██████████` 97% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |

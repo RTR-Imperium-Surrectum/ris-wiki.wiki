@@ -18,9 +18,9 @@ The Epilektoi were small in number (possibly only 1000 men), but permanently kep
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 17 | `███████···` 71% |
 | Defence | 51 | `██████████` 95% |
-| &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
-| &nbsp;&nbsp;· defence skill | 32 | `██████████` 97% |
-| &nbsp;&nbsp;· shield | 7 | `█████████·` 92% |
+|   · armour | 12 | `███████···` 71% |
+|   · defence skill | 32 | `██████████` 97% |
+|   · shield | 7 | `█████████·` 92% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |

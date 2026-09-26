@@ -17,9 +17,9 @@ Caucasia is a mountainous land encompassing the modern nations of Armenia, Georg
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 17 | `█·········` 13% |
-| &nbsp;&nbsp;· armour | 8 | `█████·····` 47% |
-| &nbsp;&nbsp;· defence skill | 9 | `█·········` 3% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 8 | `█████·····` 47% |
+|   · defence skill | 9 | `█·········` 3% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | low | |
 | Training | untrained | |

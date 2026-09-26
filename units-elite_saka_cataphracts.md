@@ -17,9 +17,9 @@ The Saka (Scythian) elite are the men of the highest class of Scythian society, 
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 37 | `██████████` 98% |
 | Defence | 39 | `███████···` 72% |
-| &nbsp;&nbsp;· armour | 18 | `██████████` 98% |
-| &nbsp;&nbsp;· defence skill | 21 | `█████·····` 54% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 18 | `██████████` 98% |
+|   · defence skill | 21 | `█████·····` 54% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 97% |
 | Discipline | normal | |
 | Training | highly_trained | |

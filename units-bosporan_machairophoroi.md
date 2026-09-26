@@ -26,9 +26,9 @@ In addition to the machaira and the thureos, the Machairophoroi bear Chalcidian 
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 14 | `██████····` 59% |
 | Defence | 42 | `████████··` 81% |
-| &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
-| &nbsp;&nbsp;· defence skill | 25 | `███████···` 74% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 12 | `███████···` 71% |
+|   · defence skill | 25 | `███████···` 74% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | normal | |
 | Training | highly_trained | |

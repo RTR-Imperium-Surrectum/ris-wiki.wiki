@@ -18,9 +18,9 @@ The Chaonian Agema were the elite infantry royal guard of Epeiros, recruited fro
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 47 | `█████████·` 92% |
-| &nbsp;&nbsp;· armour | 11 | `███████···` 66% |
-| &nbsp;&nbsp;· defence skill | 31 | `██████████` 95% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 11 | `███████···` 66% |
+|   · defence skill | 31 | `██████████` 95% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | normal | |
 | Training | highly_trained | |

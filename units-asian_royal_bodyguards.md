@@ -17,9 +17,9 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 37 | `██████████` 98% |
 | Defence | 41 | `████████··` 77% |
-| &nbsp;&nbsp;· armour | 18 | `██████████` 98% |
-| &nbsp;&nbsp;· defence skill | 23 | `███████···` 65% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 18 | `██████████` 98% |
+|   · defence skill | 23 | `███████···` 65% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | normal | |
 | Training | highly_trained | |

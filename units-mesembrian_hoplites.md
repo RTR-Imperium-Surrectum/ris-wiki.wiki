@@ -34,9 +34,9 @@ The panoply of the Mesembrian Hoplites is a very interesting mix of Greek, Thrac
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 17 | `███████···` 71% |
 | Defence | 53 | `██████████` 99% |
-| &nbsp;&nbsp;· armour | 10 | `██████····` 55% |
-| &nbsp;&nbsp;· defence skill | 38 | `██████████` 99% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 10 | `██████····` 55% |
+|   · defence skill | 38 | `██████████` 99% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | highly_trained | |

@@ -30,9 +30,9 @@ Supporting evidence for Dardanian Spearmen and their equipment in RIS can be fou
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 39 | `███████···` 72% |
-| &nbsp;&nbsp;· armour | 2 | `█·········` 13% |
-| &nbsp;&nbsp;· defence skill | 30 | `█████████·` 93% |
-| &nbsp;&nbsp;· shield | 7 | `█████████·` 92% |
+|   · armour | 2 | `█·········` 13% |
+|   · defence skill | 30 | `█████████·` 93% |
+|   · shield | 7 | `█████████·` 92% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |

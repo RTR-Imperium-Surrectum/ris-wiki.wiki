@@ -30,9 +30,9 @@ Though the machimoi are still obscure in sources and documents at the start of t
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 23 | `███·······` 26% |
-| &nbsp;&nbsp;· armour | 9 | `█████·····` 51% |
-| &nbsp;&nbsp;· defence skill | 11 | `█·········` 6% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 9 | `█████·····` 51% |
+|   · defence skill | 11 | `█·········` 6% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | low | |
 | Training | highly_trained | |

@@ -28,9 +28,9 @@ The equipment of the Labeataean Light Infantry is pretty similar to other Illyri
 | Attack | 7 | `█·········` 9% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 21 | `██········` 22% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 20 | `█████·····` 49% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 20 | `█████·····` 49% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | low | |
 | Training | untrained | |

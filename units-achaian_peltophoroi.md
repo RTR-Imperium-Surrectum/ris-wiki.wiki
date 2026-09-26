@@ -20,9 +20,9 @@ Equipped after the Macedonian role model, the Achaian phalangites are well-armou
 | Attack | 19 | `██████████` 97% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 27 | `████······` 35% |
-| &nbsp;&nbsp;· armour | 12 | `███████···` 71% |
-| &nbsp;&nbsp;· defence skill | 12 | `█·········` 10% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 12 | `███████···` 71% |
+|   · defence skill | 12 | `█·········` 10% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | normal | |
 | Training | highly_trained | |

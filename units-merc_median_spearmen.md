@@ -19,9 +19,9 @@ The lands of the East have seen many Empires come and go, and now the air is mor
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 9 | `███·······` 33% |
 | Defence | 36 | `██████····` 62% |
-| &nbsp;&nbsp;· armour | 8 | `█████·····` 47% |
-| &nbsp;&nbsp;· defence skill | 25 | `███████···` 74% |
-| &nbsp;&nbsp;· shield | 3 | `████······` 38% |
+|   · armour | 8 | `█████·····` 47% |
+|   · defence skill | 25 | `███████···` 74% |
+|   · shield | 3 | `████······` 38% |
 | Morale | 11 | `████······` 40% |
 | Discipline | normal | |
 | Training | untrained | |

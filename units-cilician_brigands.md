@@ -34,9 +34,9 @@ Cilician Pirates were, thus, not only a problem for the Romans and Greeks, but a
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 23 | `███·······` 26% |
-| &nbsp;&nbsp;· armour | 4 | `███·······` 33% |
-| &nbsp;&nbsp;· defence skill | 14 | `██········` 18% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 4 | `███·······` 33% |
+|   · defence skill | 14 | `██········` 18% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | impetuous | |
 | Training | untrained | |

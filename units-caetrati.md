@@ -18,9 +18,9 @@ The Caetrati Tribesmen were good skirmishers, fighting with javelins, and well a
 | Attack | 7 | `█·········` 9% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 24 | `███·······` 27% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 21 | `█████·····` 54% |
-| &nbsp;&nbsp;· shield | 2 | `███·······` 26% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 21 | `█████·····` 54% |
+|   · shield | 2 | `███·······` 26% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | impetuous | |
 | Training | untrained | |

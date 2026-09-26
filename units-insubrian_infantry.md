@@ -17,9 +17,9 @@ A Celtic people of upper Italy, the most powerful in Gallia Transpadana, inhabit
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 20 | `███████···` 74% |
 | Defence | 50 | `█████████·` 94% |
-| &nbsp;&nbsp;· armour | 14 | `████████··` 80% |
-| &nbsp;&nbsp;· defence skill | 31 | `██████████` 95% |
-| &nbsp;&nbsp;· shield | 5 | `██████····` 58% |
+|   · armour | 14 | `████████··` 80% |
+|   · defence skill | 31 | `██████████` 95% |
+|   · shield | 5 | `██████····` 58% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | normal | |
 | Training | untrained | |

@@ -17,9 +17,9 @@ Recruited from among the poorest in Galatian society, these archers are armed wi
 | Attack | 7 | `█·········` 9% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 14 | `█·········` 6% |
-| &nbsp;&nbsp;· armour | 1 | `█·········` 0% |
-| &nbsp;&nbsp;· defence skill | 13 | `█·········` 14% |
-| &nbsp;&nbsp;· shield | 0 | `█·········` 0% |
+|   · armour | 1 | `█·········` 0% |
+|   · defence skill | 13 | `█·········` 14% |
+|   · shield | 0 | `█·········` 0% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | low | |
 | Training | untrained | |
