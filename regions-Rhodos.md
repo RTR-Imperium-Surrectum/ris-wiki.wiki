@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Rhodos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Rhodos.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Rhodes](/Tarnholm/ris-wiki/wiki/settlements-Rhodes)**, held at the campaign start by [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 100% · **Trade goods:** Glass ×4, Pottery ×4, Slave Trade ×2, Spices ×2, Pitch, Bitumen & Tars
+
+</div>
+
+</div>
 
 ## Trade goods
 

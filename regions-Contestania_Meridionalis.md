@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Contestania Meridionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Contestania_Meridionalis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Ilici](/Tarnholm/ris-wiki/wiki/settlements-Ilici)**, held at the campaign start by [Ilici](/Tarnholm/ris-wiki/wiki/factions-ilici) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 100% · **Trade goods:** Olives ×2, Salt ×2, Stone ×2, Grapes ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

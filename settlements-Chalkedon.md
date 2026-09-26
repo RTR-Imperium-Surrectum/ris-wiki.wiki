@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Chalkedonia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Chalkedonia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia)**, held at the campaign start by [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,800 · **Buildings:** 11
+
+</div>
+
+</div>
 
 ## What is already built
 

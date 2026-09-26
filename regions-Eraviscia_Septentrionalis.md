@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Eraviscia Septentrionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Eraviscia_Septentrionalis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Eraviscium](/Tarnholm/ris-wiki/wiki/settlements-Eraviscium)**, held at the campaign start by [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Copper ×2, Iron, Perfumes & Medicinal Herbs
+
+</div>
+
+</div>
 
 ## Trade goods
 

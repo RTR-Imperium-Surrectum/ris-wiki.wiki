@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Eraviscia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Eraviscia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Aquincum](/Tarnholm/ris-wiki/wiki/settlements-Aquincum)**, held at the campaign start by [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Grain ×2, Livestock ×2, Dyes, Flax
+
+</div>
+
+</div>
 
 ## Trade goods
 

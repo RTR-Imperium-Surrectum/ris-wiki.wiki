@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Buridavensia Meridionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Buridavensia_Meridionalis.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Buridavensia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Buridavensia_Meridionalis)**, held at the campaign start by [Buri](/Tarnholm/ris-wiki/wiki/factions-buri) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 3
+
+</div>
+
+</div>
 
 ## What is already built
 

@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Paphia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Paphia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Paphia](/Tarnholm/ris-wiki/wiki/regions-Paphia)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 3,900 · **Buildings:** 13
+
+</div>
+
+</div>
 
 ## What is already built
 

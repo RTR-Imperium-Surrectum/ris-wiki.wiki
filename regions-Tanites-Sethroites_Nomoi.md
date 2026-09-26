@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Tanites-Sethroites Nomoi and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Tanites-Sethroites_Nomoi.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Tanis](/Tarnholm/ris-wiki/wiki/settlements-Tanis)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) 95%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 5% · **Trade goods:** Flax ×3, Grain ×3, Papyrus ×3, Fish ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

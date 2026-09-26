@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Daraea and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Daraea.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Castrum Dararum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Dararum)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 100% · **Trade goods:** Copper ×2, Dates
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Paropamisadai and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Paropamisadai.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Ortospana](/Tarnholm/ris-wiki/wiki/settlements-Ortospana)**, held at the campaign start by [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 90%, [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) 10% · **Trade goods:** Fruits ×2, Perfumes & Medicinal Herbs ×2, Silver ×2, Tin
+
+</div>
+
+</div>
 
 ## Trade goods
 

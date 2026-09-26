@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Oretania Meridionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Oretania_Meridionalis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Castulo](/Tarnholm/ris-wiki/wiki/settlements-Castulo)**, held at the campaign start by [Oretani](/Tarnholm/ris-wiki/wiki/factions-oretani) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 100% · **Trade goods:** Lead ×3, Silver ×3, Olives ×2, Timber ×2, Dyes, Flax
+
+</div>
+
+</div>
 
 ## Trade goods
 

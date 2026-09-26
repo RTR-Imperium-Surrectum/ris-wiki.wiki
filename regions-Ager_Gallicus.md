@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Ager Gallicus and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ager_Gallicus.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Sena Gallica](/Tarnholm/ris-wiki/wiki/settlements-Sena_Gallica)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 75%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 25% · **Trade goods:** Livestock ×2, Grain, Pottery, Sulphur
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Biessia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Biessia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Biessia](/Tarnholm/ris-wiki/wiki/regions-Biessia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,600 · **Buildings:** 3
+
+</div>
+
+</div>
 
 ## What is already built
 

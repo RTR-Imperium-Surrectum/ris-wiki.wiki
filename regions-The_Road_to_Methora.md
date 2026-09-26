@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of The Road to Methora and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/The_Road_to_Methora.webp)
+
+<div class="fmeta">
 
 **Its settlement is [The Road to Methora](/Tarnholm/ris-wiki/wiki/settlements-The_Road_to_Methora)**, held at the campaign start by [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) 100% · **Trade goods:** Elephants ×5, Spices ×2, Tin
+
+</div>
+
+</div>
 
 ## Trade goods
 

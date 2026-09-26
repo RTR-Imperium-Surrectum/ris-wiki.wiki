@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Arwad-Marat and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Arwad-Marat.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat)**, held at the campaign start by [Arados](/Tarnholm/ris-wiki/wiki/factions-arados) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)) — **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 3,600 · **Buildings:** 12
+
+</div>
+
+</div>
 
 ## What is already built
 

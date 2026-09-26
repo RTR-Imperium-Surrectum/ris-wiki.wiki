@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Vettonia Montana and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Vettonia_Montana.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Vettonia Montana](/Tarnholm/ris-wiki/wiki/regions-Vettonia_Montana)**, held at the campaign start by [Vettones](/Tarnholm/ris-wiki/wiki/factions-vettones) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,800 · **Buildings:** 11
+
+</div>
+
+</div>
 
 ## What is already built
 

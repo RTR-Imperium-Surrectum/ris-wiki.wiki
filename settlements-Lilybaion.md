@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Epikrateia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Epikrateia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Epikrateia](/Tarnholm/ris-wiki/wiki/regions-Epikrateia)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,000 · **Buildings:** 14
+
+</div>
+
+</div>
 
 ## What is already built
 

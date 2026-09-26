@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Sirtibis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Sirtibis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Sekande](/Tarnholm/ris-wiki/wiki/settlements-Sekande)**, held at the campaign start by [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Gold ×2, Stone ×2, Dates, Iron
+
+</div>
+
+</div>
 
 ## Trade goods
 

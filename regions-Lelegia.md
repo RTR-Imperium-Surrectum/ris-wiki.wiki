@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Lelegia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Lelegia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Aphrodisias](/Tarnholm/ris-wiki/wiki/settlements-Aphrodisias)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) 60%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 40% · **Trade goods:** Marble ×3, Timber ×2, Salt, Grapes
+
+</div>
+
+</div>
 
 ## Trade goods
 

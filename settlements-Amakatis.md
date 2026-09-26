@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Sydrakaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Sydrakaia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Sydrakaia](/Tarnholm/ris-wiki/wiki/regions-Sydrakaia)**, held at the campaign start by [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,200 · **Buildings:** 5
+
+</div>
+
+</div>
 
 ## What is already built
 

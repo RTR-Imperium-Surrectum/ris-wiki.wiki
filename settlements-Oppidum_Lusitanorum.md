@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Lusitania Orientalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Lusitania_Orientalis.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Lusitania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Lusitania_Orientalis)**, held at the campaign start by [Lusitanians](/Tarnholm/ris-wiki/wiki/factions-lusitani) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,800 · **Buildings:** 6
+
+</div>
+
+</div>
 
 ## What is already built
 

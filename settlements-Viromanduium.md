@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Viromandua and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Viromandua.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Viromandua](/Tarnholm/ris-wiki/wiki/regions-Viromandua)**, held at the campaign start by [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,900 · **Buildings:** 11
+
+</div>
+
+</div>
 
 ## What is already built
 

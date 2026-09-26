@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Olbiana-Sardinia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Olbiana-Sardinia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Olbia-Sardinia](/Tarnholm/ris-wiki/wiki/settlements-Olbia-Sardinia)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 60%, [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 40% · **Trade goods:** Timber ×2, Grapes ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

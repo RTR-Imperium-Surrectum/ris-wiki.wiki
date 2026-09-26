@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Catenatia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Catenatia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Catenatium](/Tarnholm/ris-wiki/wiki/settlements-Catenatium)**, held at the campaign start by [Vindelici](/Tarnholm/ris-wiki/wiki/factions-vindelici) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Honey
+
+</div>
+
+</div>
 
 ## Trade goods
 

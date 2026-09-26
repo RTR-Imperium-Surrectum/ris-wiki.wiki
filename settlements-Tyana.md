@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Tyanitis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Tyanitis.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Tyanitis](/Tarnholm/ris-wiki/wiki/regions-Tyanitis)**, held at the campaign start by [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,200 · **Buildings:** 11
+
+</div>
+
+</div>
 
 ## What is already built
 

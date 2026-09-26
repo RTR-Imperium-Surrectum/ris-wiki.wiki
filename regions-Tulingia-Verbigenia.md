@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Tulingia-Verbigenia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Tulingia-Verbigenia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Alcimoennis](/Tarnholm/ris-wiki/wiki/settlements-Alcimoennis)**, held at the campaign start by [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Wild Animals ×2, Flax, Fruits
+
+</div>
+
+</div>
 
 ## Trade goods
 

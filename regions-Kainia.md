@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Kainia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kainia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Apros](/Tarnholm/ris-wiki/wiki/settlements-Apros)**, held at the campaign start by [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 80%, [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 20% · **Trade goods:** Sheep, Timber
+
+</div>
+
+</div>
 
 ## Trade goods
 

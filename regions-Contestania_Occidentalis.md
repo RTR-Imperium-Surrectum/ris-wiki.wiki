@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Contestania Occidentalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Contestania_Occidentalis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Oppidum Contestanorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Contestanorum)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 100% · **Trade goods:** Sulphur ×2, Honey, Wild Animals, Grapes
+
+</div>
+
+</div>
 
 ## Trade goods
 

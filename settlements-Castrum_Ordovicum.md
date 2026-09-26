@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Ordovicia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ordovicia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Ordovicia](/Tarnholm/ris-wiki/wiki/regions-Ordovicia)**, held at the campaign start by [Ordovices](/Tarnholm/ris-wiki/wiki/factions-ordovices) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,700 · **Buildings:** 10
+
+</div>
+
+</div>
 
 ## What is already built
 

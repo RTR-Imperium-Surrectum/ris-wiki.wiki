@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Tunesia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Tunesia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Tunes](/Tarnholm/ris-wiki/wiki/settlements-Tunes)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 80%, [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 20% · **Trade goods:** Fruits ×3, Grain ×2, Lead ×2, Horses
+
+</div>
+
+</div>
 
 ## Trade goods
 

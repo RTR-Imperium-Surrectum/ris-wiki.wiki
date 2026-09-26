@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Hesperos Arabia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Hesperos_Arabia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Eboda](/Tarnholm/ris-wiki/wiki/settlements-Eboda)**, held at the campaign start by [Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 90%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 10% · **Trade goods:** Copper ×4, Camels ×2, Incense ×2, Wild Animals
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Trokmia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Trokmia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia)**, held at the campaign start by [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,500 · **Buildings:** 5
+
+</div>
+
+</div>
 
 ## What is already built
 

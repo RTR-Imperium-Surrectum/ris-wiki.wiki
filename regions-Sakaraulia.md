@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Sakaraulia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Sakaraulia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Sakaraulon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakaraulon_Taphai)**, held at the campaign start by [Saka](/Tarnholm/ris-wiki/wiki/factions-saka) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 100% · **Trade goods:** Gemstones ×2, Gold ×2, Horses ×2, Sheep ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

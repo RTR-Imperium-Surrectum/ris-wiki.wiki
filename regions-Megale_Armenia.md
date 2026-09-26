@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Megale Armenia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Megale_Armenia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Armavir](/Tarnholm/ris-wiki/wiki/settlements-Armavir)**, held at the campaign start by [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) 100% · **Trade goods:** Dyes ×4, Horses ×4, Gemstones ×2, Grain ×2, Grapes ×2, Silk, Sulphur
+
+</div>
+
+</div>
 
 ## Trade goods
 

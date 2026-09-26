@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Troizen and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Troizen.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Trozan](/Tarnholm/ris-wiki/wiki/settlements-Trozan)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 100% · **Trade goods:** Fish ×2, Sheep ×2, Purple Dye
+
+</div>
+
+</div>
 
 ## Trade goods
 

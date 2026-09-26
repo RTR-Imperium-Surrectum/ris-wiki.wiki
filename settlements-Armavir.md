@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Megale Armenia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Megale_Armenia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Megale Armenia](/Tarnholm/ris-wiki/wiki/regions-Megale_Armenia)**, held at the campaign start by [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,500 · **Buildings:** 13
+
+</div>
+
+</div>
 
 ## What is already built
 

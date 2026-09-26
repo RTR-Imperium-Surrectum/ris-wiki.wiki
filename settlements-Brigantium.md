@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Brigantia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Brigantia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Brigantia](/Tarnholm/ris-wiki/wiki/regions-Brigantia)**, held at the campaign start by [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,300 · **Buildings:** 12
+
+</div>
+
+</div>
 
 ## What is already built
 

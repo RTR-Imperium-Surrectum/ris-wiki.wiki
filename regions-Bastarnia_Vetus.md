@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Bastarnia Vetus and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Bastarnia_Vetus.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Scurgum](/Tarnholm/ris-wiki/wiki/settlements-Scurgum)**, held at the campaign start by [Bastarnae](/Tarnholm/ris-wiki/wiki/factions-bastarnae) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 100% · **Trade goods:** Wild Animals ×2, Timber
+
+</div>
+
+</div>
 
 ## Trade goods
 

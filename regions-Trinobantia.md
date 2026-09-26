@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Trinobantia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Trinobantia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Castrum Trinobantium](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Trinobantium)**, held at the campaign start by [Trinovantes](/Tarnholm/ris-wiki/wiki/factions-trinovantes) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Fish ×2, Grain ×2, Livestock ×2, Glass, Pottery
+
+</div>
+
+</div>
 
 ## Trade goods
 

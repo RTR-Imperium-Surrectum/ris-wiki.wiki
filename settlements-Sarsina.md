@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Sassinia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Sassinia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Sassinia](/Tarnholm/ris-wiki/wiki/regions-Sassinia)**, held at the campaign start by [Sarsinates](/Tarnholm/ris-wiki/wiki/factions-sarsinates) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,200 · **Buildings:** 12
+
+</div>
+
+</div>
 
 ## What is already built
 

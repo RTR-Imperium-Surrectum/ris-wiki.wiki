@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Lychnitis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Lychnitis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Gorniai](/Tarnholm/ris-wiki/wiki/settlements-Gorniai)**, held at the campaign start by [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) 100% · **Trade goods:** Copper ×3, Fruits
+
+</div>
+
+</div>
 
 ## Trade goods
 

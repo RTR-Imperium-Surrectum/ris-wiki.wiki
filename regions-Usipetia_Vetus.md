@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Usipetia Vetus and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Usipetia_Vetus.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Melocabus](/Tarnholm/ris-wiki/wiki/settlements-Melocabus)**, held at the campaign start by [Usipetes](/Tarnholm/ris-wiki/wiki/factions-usipetes) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 70%, [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 30% · **Trade goods:** Timber ×2, Honey
+
+</div>
+
+</div>
 
 ## Trade goods
 

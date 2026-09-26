@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Kalbia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kalbia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Kaunos](/Tarnholm/ris-wiki/wiki/settlements-Kaunos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) 60%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 40% · **Trade goods:** Fruits ×2, Honey ×2, Salt ×2, Fish, Pitch, Bitumen & Tars
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Ano Aithiopia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ano_Aithiopia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Koloe](/Tarnholm/ris-wiki/wiki/settlements-Koloe)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Honey ×3, Timber ×3, Sheep ×2, Sulphur
+
+</div>
+
+</div>
 
 ## Trade goods
 

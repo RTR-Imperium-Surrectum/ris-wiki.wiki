@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Parthia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Parthia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Parthia](/Tarnholm/ris-wiki/wiki/regions-Parthia)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 3,800 · **Buildings:** 12
+
+</div>
+
+</div>
 
 ## What is already built
 

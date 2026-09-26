@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Salassia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Salassia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Salassia](/Tarnholm/ris-wiki/wiki/regions-Salassia)**, held at the campaign start by [Salassi](/Tarnholm/ris-wiki/wiki/factions-salassi) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 9
+
+</div>
+
+</div>
 
 ## What is already built
 

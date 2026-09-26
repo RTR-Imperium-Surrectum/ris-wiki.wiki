@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Chalkidike and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Chalkidike.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Kassandreia](/Tarnholm/ris-wiki/wiki/settlements-Kassandreia)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 90%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 10% · **Trade goods:** Timber ×2, Grapes ×2, Lead, Olives, Silver
+
+</div>
+
+</div>
 
 ## Trade goods
 

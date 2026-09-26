@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Brenaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Brenaia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Brenaia](/Tarnholm/ris-wiki/wiki/regions-Brenaia)**, held at the campaign start by [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,400 · **Buildings:** 12
+
+</div>
+
+</div>
 
 ## What is already built
 

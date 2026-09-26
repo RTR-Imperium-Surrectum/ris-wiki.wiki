@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Antheia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Antheia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Antheia](/Tarnholm/ris-wiki/wiki/regions-Antheia)**, held at the campaign start by [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,500 · **Buildings:** 10
+
+</div>
+
+</div>
 
 ## What is already built
 

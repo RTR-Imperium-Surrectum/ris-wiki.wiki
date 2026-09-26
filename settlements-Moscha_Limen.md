@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Omana Kolpos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Omana_Kolpos.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Omana Kolpos](/Tarnholm/ris-wiki/wiki/regions-Omana_Kolpos)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,600 · **Buildings:** 4
+
+</div>
+
+</div>
 
 ## What is already built
 

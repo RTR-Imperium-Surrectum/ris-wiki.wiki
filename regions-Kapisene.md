@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Kapisene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kapisene.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Alexandreia-Kaukasia](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Kaukasia)**, held at the campaign start by [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) 35%, [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) 15%, [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 15%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 15%, [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) 5%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 5%, [Indo-Greek](/Tarnholm/ris-wiki/wiki/religions-indo_greek) 5%, [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 5% · **Trade goods:** Copper ×2, Gemstones ×2, Silk ×2, Grapes ×2, Slave Trade
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Ay-Bushim and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ay-Bushim.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Ebusus](/Tarnholm/ris-wiki/wiki/settlements-Ebusus)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 60%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 40% · **Trade goods:** Grapes ×3, Olives ×2, Pottery ×2, Purple Dye ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Datos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Datos.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Philippoi](/Tarnholm/ris-wiki/wiki/settlements-Philippoi)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 60%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 40% · **Trade goods:** Wild Animals ×3, Lead ×2, Gold, Grapes
+
+</div>
+
+</div>
 
 ## Trade goods
 

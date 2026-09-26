@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Aeduia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Aeduia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Aeduia](/Tarnholm/ris-wiki/wiki/regions-Aeduia)**, held at the campaign start by [Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,200 · **Buildings:** 11
+
+</div>
+
+</div>
 
 ## What is already built
 

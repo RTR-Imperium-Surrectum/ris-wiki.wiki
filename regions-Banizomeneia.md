@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Banizomeneia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Banizomeneia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Leuke Kome](/Tarnholm/ris-wiki/wiki/settlements-Leuke_Kome)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Wild Animals ×3, Incense ×2, Livestock ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

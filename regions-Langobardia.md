@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Langobardia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Langobardia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Marionis](/Tarnholm/ris-wiki/wiki/settlements-Marionis)**, held at the campaign start by [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 100% · **Trade goods:** Salt ×2, Amber, Flax
+
+</div>
+
+</div>
 
 ## Trade goods
 

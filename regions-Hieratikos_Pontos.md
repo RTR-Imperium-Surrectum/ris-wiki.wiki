@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Hieratikos Pontos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Hieratikos_Pontos.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Komana-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Komana-Pontos)**, held at the campaign start by [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) 100% · **Trade goods:** Fruits ×2, Grain ×2, Grapes ×2, Silver
+
+</div>
+
+</div>
 
 ## Trade goods
 

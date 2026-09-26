@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Coisstobocia Transmontana and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Coisstobocia_Transmontana.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Coisstobocum](/Tarnholm/ris-wiki/wiki/settlements-Coisstobocum)**, held at the campaign start by [Costoboci](/Tarnholm/ris-wiki/wiki/factions-costoboci) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 60%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 40% · **Trade goods:** Amber, Fruits
+
+</div>
+
+</div>
 
 ## Trade goods
 

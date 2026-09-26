@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Notia Euonymitaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Notia_Euonymitaia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Notia Euonymitaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Euonymitaia)**, held at the campaign start by [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 9
+
+</div>
+
+</div>
 
 ## What is already built
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Salassia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Salassia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Salassium](/Tarnholm/ris-wiki/wiki/settlements-Salassium)**, held at the campaign start by [Salassi](/Tarnholm/ris-wiki/wiki/factions-salassi) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Gold ×2, Iron, Timber
+
+</div>
+
+</div>
 
 ## Trade goods
 

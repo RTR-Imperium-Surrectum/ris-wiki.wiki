@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Menelaites-Prosopites Nomoi and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Menelaites-Prosopites_Nomoi.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Menelaites-Prosopites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Menelaites-Prosopites_Nomoi)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,800 · **Buildings:** 15
+
+</div>
+
+</div>
 
 ## What is already built
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Olbiana and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Olbiana.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Olbia](/Tarnholm/ris-wiki/wiki/settlements-Olbia)**, held at the campaign start by [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 80%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 20% · **Trade goods:** Fish ×3, Grain ×2, Pottery ×2, Salt ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

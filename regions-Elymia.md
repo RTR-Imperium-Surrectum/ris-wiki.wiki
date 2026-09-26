@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Elymia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Elymia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Segesta](/Tarnholm/ris-wiki/wiki/settlements-Segesta)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Olives ×2, Honey, Perfumes & Medicinal Herbs
+
+</div>
+
+</div>
 
 ## Trade goods
 

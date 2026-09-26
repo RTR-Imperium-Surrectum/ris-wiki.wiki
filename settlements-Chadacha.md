@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Anatolike Albania and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Anatolike_Albania.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Anatolike Albania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Albania)**, held at the campaign start by [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 5
+
+</div>
+
+</div>
 
 ## What is already built
 

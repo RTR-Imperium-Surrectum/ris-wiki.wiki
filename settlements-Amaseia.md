@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Pontos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Pontos.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos)**, held at the campaign start by [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,400 · **Buildings:** 13
+
+</div>
+
+</div>
 
 ## What is already built
 

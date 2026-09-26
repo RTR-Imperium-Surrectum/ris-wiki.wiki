@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Phanaroia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Phanaroia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Kabeira](/Tarnholm/ris-wiki/wiki/settlements-Kabeira)**, held at the campaign start by [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) 95%, [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 5% · **Trade goods:** Copper ×2, Gemstones ×2, Wild Animals ×2, Grapes ×2, Perfumes & Medicinal Herbs
+
+</div>
+
+</div>
 
 ## Trade goods
 

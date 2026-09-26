@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Skaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Skaia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Skaidaoua](/Tarnholm/ris-wiki/wiki/settlements-Skaidaoua)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 85%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 10%, [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) 5% · **Trade goods:** Flax, Grain
+
+</div>
+
+</div>
 
 ## Trade goods
 

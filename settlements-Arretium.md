@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Etruria and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Etruria.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Etruria](/Tarnholm/ris-wiki/wiki/regions-Etruria)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 5,100 · **Buildings:** 13
+
+</div>
+
+</div>
 
 ## What is already built
 

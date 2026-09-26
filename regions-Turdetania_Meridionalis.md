@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Turdetania Meridionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Turdetania_Meridionalis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Urso](/Tarnholm/ris-wiki/wiki/settlements-Urso)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 100% · **Trade goods:** Honey ×3, Livestock ×2, Olives ×2, Pitch, Bitumen & Tars ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

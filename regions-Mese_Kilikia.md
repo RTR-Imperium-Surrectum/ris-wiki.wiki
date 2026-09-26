@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Mese Kilikia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Mese_Kilikia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Soloi-Kilikia](/Tarnholm/ris-wiki/wiki/settlements-Soloi-Kilikia)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 90%, [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) 10% · **Trade goods:** Spices ×3, Fruits ×2, Pitch, Bitumen & Tars, Slave Trade
+
+</div>
+
+</div>
 
 ## Trade goods
 

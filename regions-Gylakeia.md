@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Gylakeia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Gylakeia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Apollonia-Epeiros](/Tarnholm/ris-wiki/wiki/settlements-Apollonia-Epeiros)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 90%, [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) 10% · **Trade goods:** Pitch, Bitumen & Tars ×3, Pottery ×2, Grain
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Emathia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Emathia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)) — **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 4,100 · **Buildings:** 16
+
+</div>
+
+</div>
 
 ## What is already built
 

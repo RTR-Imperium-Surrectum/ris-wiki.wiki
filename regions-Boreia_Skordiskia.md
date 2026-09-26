@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Boreia Skordiskia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Boreia_Skordiskia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Akouminkon](/Tarnholm/ris-wiki/wiki/settlements-Akouminkon)**, held at the campaign start by [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Livestock ×3, Pottery
+
+</div>
+
+</div>
 
 ## Trade goods
 

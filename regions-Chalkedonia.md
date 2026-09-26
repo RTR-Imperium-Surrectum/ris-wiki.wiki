@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Chalkedonia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Chalkedonia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Chalkedon](/Tarnholm/ris-wiki/wiki/settlements-Chalkedon)**, held at the campaign start by [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 90%, [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) 10% · **Trade goods:** Copper ×2, Gemstones ×2, Wild Animals ×2, Fish
+
+</div>
+
+</div>
 
 ## Trade goods
 

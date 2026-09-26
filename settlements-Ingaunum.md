@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Ingaunia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ingaunia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Ingaunia](/Tarnholm/ris-wiki/wiki/regions-Ingaunia)**, held at the campaign start by [Ingauni](/Tarnholm/ris-wiki/wiki/factions-ingauni) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,600 · **Buildings:** 12
+
+</div>
+
+</div>
 
 ## What is already built
 

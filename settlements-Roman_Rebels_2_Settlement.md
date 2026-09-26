@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Roman Rebels 2 Region and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Roman_Rebels_2_Region.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Roman Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_2_Region)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)) — **their capital**.
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 400 · **Buildings:** 2
+
+</div>
+
+</div>
 
 ## What is already built
 

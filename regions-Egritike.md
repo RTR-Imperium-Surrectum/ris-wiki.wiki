@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Egritike and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Egritike.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Sarapana](/Tarnholm/ris-wiki/wiki/settlements-Sarapana)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) 60%, [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 30%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 10% · **Trade goods:** Copper ×2, Iron ×2, Silver ×2, Dyes
+
+</div>
+
+</div>
 
 ## Trade goods
 

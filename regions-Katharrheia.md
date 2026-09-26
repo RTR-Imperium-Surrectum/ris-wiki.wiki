@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Katharrheia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Katharrheia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Kathara](/Tarnholm/ris-wiki/wiki/settlements-Kathara)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Gemstones ×2, Fish, Purple Dye, Salt
+
+</div>
+
+</div>
 
 ## Trade goods
 

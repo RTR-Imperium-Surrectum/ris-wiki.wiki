@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Bellovacia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Bellovacia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Bellovacia](/Tarnholm/ris-wiki/wiki/regions-Bellovacia)**, held at the campaign start by [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 4
+
+</div>
+
+</div>
 
 ## What is already built
 

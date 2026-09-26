@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Iaxartes and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Iaxartes.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Antiocheia-Skythia](/Tarnholm/ris-wiki/wiki/settlements-Antiocheia-Skythia)**, held at the campaign start by [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 60%, [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 30%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 10% · **Trade goods:** Grain ×2, Silk ×2, Silver ×2, Grapes ×2, Livestock
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Tulingia-Verbigenia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Tulingia-Verbigenia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Tulingia-Verbigenia](/Tarnholm/ris-wiki/wiki/regions-Tulingia-Verbigenia)**, held at the campaign start by [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 5
+
+</div>
+
+</div>
 
 ## What is already built
 

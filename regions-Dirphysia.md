@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Dirphysia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Dirphysia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Eretria](/Tarnholm/ris-wiki/wiki/settlements-Eretria)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 100% · **Trade goods:** Livestock ×2, Silver ×2, Salt
+
+</div>
+
+</div>
 
 ## Trade goods
 

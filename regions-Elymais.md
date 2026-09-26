@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Elymais and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Elymais.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Seleukeia-Soloke](/Tarnholm/ris-wiki/wiki/settlements-Seleukeia-Soloke)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) 50%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 40%, [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 10% · **Trade goods:** Dates ×3, Cotton ×2, Wild Animals ×2, Iron, Timber
+
+</div>
+
+</div>
 
 ## Trade goods
 

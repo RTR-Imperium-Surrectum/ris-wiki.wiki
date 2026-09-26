@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Agadir and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Agadir.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Agadir](/Tarnholm/ris-wiki/wiki/regions-Agadir)**, held at the campaign start by [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)) — **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 7,800 · **Buildings:** 13
+
+</div>
+
+</div>
 
 ## What is already built
 

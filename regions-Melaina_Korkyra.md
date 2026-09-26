@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Melaina Korkyra and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Melaina_Korkyra.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Melaina Korkyra](/Tarnholm/ris-wiki/wiki/settlements-Melaina_Korkyra)**, held at the campaign start by [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 60%, [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) 40% · **Trade goods:** Fruits ×2, Olives, Timber
+
+</div>
+
+</div>
 
 ## Trade goods
 

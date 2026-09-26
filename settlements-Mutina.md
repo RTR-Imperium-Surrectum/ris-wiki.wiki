@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Boia Occidentalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Boia_Occidentalis.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Boia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Boia_Occidentalis)**, held at the campaign start by [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 5,000 · **Buildings:** 12
+
+</div>
+
+</div>
 
 ## What is already built
 

@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Emporitia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Emporitia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Emporitia](/Tarnholm/ris-wiki/wiki/regions-Emporitia)**, held at the campaign start by [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 5,200 · **Buildings:** 12
+
+</div>
+
+</div>
 
 ## What is already built
 

@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Aspis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Aspis.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Aspis](/Tarnholm/ris-wiki/wiki/regions-Aspis)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,700 · **Buildings:** 12
+
+</div>
+
+</div>
 
 ## What is already built
 

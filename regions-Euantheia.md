@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Euantheia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Euantheia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Seleukeia-Tralleis](/Tarnholm/ris-wiki/wiki/settlements-Seleukeia-Tralleis)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Lydian](/Tarnholm/ris-wiki/wiki/religions-lydian) 70%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 30% · **Trade goods:** Fruits ×3, Grain ×2, Honey
+
+</div>
+
+</div>
 
 ## Trade goods
 

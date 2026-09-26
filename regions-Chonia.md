@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Chonia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Chonia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Petelia](/Tarnholm/ris-wiki/wiki/settlements-Petelia)**, held at the campaign start by [Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Timber ×2, Livestock, Olives
+
+</div>
+
+</div>
 
 ## Trade goods
 

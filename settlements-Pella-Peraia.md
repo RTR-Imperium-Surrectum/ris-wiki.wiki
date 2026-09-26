@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Peraia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Peraia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Peraia](/Tarnholm/ris-wiki/wiki/regions-Peraia)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,600 · **Buildings:** 8
+
+</div>
+
+</div>
 
 ## What is already built
 

@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Gortynia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Gortynia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gortynia)**, held at the campaign start by [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 5,000 · **Buildings:** 12
+
+</div>
+
+</div>
 
 ## What is already built
 

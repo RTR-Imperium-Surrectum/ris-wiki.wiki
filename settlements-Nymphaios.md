@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Kommagene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kommagene.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kommagene)**, held at the campaign start by [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 6
+
+</div>
+
+</div>
 
 ## What is already built
 

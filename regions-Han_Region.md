@@ -2,7 +2,11 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Han Region and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Han_Region.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Han Settlement](/Tarnholm/ris-wiki/wiki/settlements-Han_Settlement)**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
@@ -10,6 +14,10 @@ its size, its population, what is built there and what it can raise. This one is
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 100%
 
 This region begins **independent**. If it revolts, the rebels are Saka.
+
+</div>
+
+</div>
 
 ## Trade goods
 

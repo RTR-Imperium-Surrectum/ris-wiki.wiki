@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Roma and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Roma.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Rome](/Tarnholm/ris-wiki/wiki/settlements-Rome)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Dyes ×2, Fruits ×2, Pottery ×2, Salt ×2, Glass, Grain
+
+</div>
+
+</div>
 
 ## Trade goods
 

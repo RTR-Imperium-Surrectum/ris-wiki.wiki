@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Sintike-Odomantike and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Sintike-Odomantike.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Herakleia-Sintike](/Tarnholm/ris-wiki/wiki/settlements-Herakleia-Sintike)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 60%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 40% · **Trade goods:** Sheep ×2, Silver ×2, Gold, Marble
+
+</div>
+
+</div>
 
 ## Trade goods
 

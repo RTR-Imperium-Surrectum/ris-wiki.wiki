@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Han Region and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Han_Region.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Han Region](/Tarnholm/ris-wiki/wiki/regions-Han_Region)**.
 
 No faction holds it at the campaign start. If the region revolts, the rebels are Saka.
+
+</div>
+
+</div>
 
 ## What is already built
 

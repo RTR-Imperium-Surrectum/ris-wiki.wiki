@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Medwi and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Medwi.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Meroe](/Tarnholm/ris-wiki/wiki/settlements-Meroe)**, held at the campaign start by [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Iron ×4, Cotton ×2, Dates ×2, Copper, Gold, Grain, Pottery
+
+</div>
+
+</div>
 
 ## Trade goods
 

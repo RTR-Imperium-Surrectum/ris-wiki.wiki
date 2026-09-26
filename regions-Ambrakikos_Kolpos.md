@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Ambrakikos Kolpos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ambrakikos_Kolpos.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Ambrakia](/Tarnholm/ris-wiki/wiki/settlements-Ambrakia)**, held at the campaign start by [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 80%, [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) 15%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 5% · **Trade goods:** Fish ×3, Livestock ×3, Timber ×3
+
+</div>
+
+</div>
 
 ## Trade goods
 

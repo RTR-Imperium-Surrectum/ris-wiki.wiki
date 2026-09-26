@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Gaulanitis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Gaulanitis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Gamala](/Tarnholm/ris-wiki/wiki/settlements-Gamala)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 80%, [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 20% · **Trade goods:** Fish ×2, Flax ×2, Perfumes & Medicinal Herbs ×2, Glass, Papyrus, Grapes
+
+</div>
+
+</div>
 
 ## Trade goods
 

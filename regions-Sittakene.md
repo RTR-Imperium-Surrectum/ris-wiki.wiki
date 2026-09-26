@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Sittakene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Sittakene.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Apameia-Sittakene](/Tarnholm/ris-wiki/wiki/settlements-Apameia-Sittakene)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 50%, [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) 50% · **Trade goods:** Fruits ×2, Perfumes & Medicinal Herbs ×2, Salt ×2, Honey, Grapes
+
+</div>
+
+</div>
 
 ## Trade goods
 

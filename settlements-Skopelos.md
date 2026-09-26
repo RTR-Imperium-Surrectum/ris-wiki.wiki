@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Aspourgiania and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Aspourgiania.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Aspourgiania](/Tarnholm/ris-wiki/wiki/regions-Aspourgiania)**, held at the campaign start by [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,600 · **Buildings:** 5
+
+</div>
+
+</div>
 
 ## What is already built
 

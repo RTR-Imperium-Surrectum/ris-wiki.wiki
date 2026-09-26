@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Bastarnia Vetus and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Bastarnia_Vetus.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Bastarnia Vetus](/Tarnholm/ris-wiki/wiki/regions-Bastarnia_Vetus)**, held at the campaign start by [Bastarnae](/Tarnholm/ris-wiki/wiki/factions-bastarnae) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,600 · **Buildings:** 11
+
+</div>
+
+</div>
 
 ## What is already built
 

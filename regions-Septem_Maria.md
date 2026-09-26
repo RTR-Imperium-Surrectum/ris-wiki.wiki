@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Septem Maria and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Septem_Maria.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Atria](/Tarnholm/ris-wiki/wiki/settlements-Atria)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 50%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 30%, [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) 20% · **Trade goods:** Amber ×2, Purple Dye
+
+</div>
+
+</div>
 
 ## Trade goods
 

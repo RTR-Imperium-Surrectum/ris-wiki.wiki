@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Euonymitaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Euonymitaia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Attena](/Tarnholm/ris-wiki/wiki/settlements-Attena)**, held at the campaign start by [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Livestock ×2, Dates, Flax, Spices
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Buridavensia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Buridavensia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Buridavensia](/Tarnholm/ris-wiki/wiki/regions-Buridavensia)**, held at the campaign start by [Buri](/Tarnholm/ris-wiki/wiki/factions-buri) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)) — **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 5,600 · **Buildings:** 12
+
+</div>
+
+</div>
 
 ## What is already built
 

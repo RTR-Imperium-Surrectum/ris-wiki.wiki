@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Chonia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Chonia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Chonia](/Tarnholm/ris-wiki/wiki/regions-Chonia)**, held at the campaign start by [Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,200 · **Buildings:** 11
+
+</div>
+
+</div>
 
 ## What is already built
 

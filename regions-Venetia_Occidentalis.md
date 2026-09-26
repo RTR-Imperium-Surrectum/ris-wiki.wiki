@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Venetia Occidentalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Venetia_Occidentalis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Ateste](/Tarnholm/ris-wiki/wiki/settlements-Ateste)**, held at the campaign start by [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) 100% · **Trade goods:** Horses ×2, Grain
+
+</div>
+
+</div>
 
 ## Trade goods
 

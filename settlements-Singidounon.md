@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Skordiskia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Skordiskia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Skordiskia)**, held at the campaign start by [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,500 · **Buildings:** 12
+
+</div>
+
+</div>
 
 ## What is already built
 

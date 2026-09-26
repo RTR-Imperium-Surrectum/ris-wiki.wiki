@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Mlaundos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Mlaundos.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Blaundos](/Tarnholm/ris-wiki/wiki/settlements-Blaundos)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 85%, [Lydian](/Tarnholm/ris-wiki/wiki/religions-lydian) 10%, [Phrygian](/Tarnholm/ris-wiki/wiki/religions-phrygian) 5% · **Trade goods:** Stone ×2, Coal, Honey
+
+</div>
+
+</div>
 
 ## Trade goods
 

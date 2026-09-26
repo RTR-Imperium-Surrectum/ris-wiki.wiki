@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Latium Novum and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Latium_Novum.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Latium Novum](/Tarnholm/ris-wiki/wiki/regions-Latium_Novum)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,100 · **Buildings:** 9
+
+</div>
+
+</div>
 
 ## What is already built
 

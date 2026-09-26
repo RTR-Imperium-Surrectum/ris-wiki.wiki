@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Taronitis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Taronitis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Seltia](/Tarnholm/ris-wiki/wiki/settlements-Seltia)**, held at the campaign start by [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) 100% · **Trade goods:** Dyes ×2, Livestock ×2, Gold, Horses, Lead
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Sophene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Sophene.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene)**, held at the campaign start by [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,000 · **Buildings:** 12
+
+</div>
+
+</div>
 
 ## What is already built
 

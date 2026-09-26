@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Thraikie Propontis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Thraikie_Propontis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Perinthos](/Tarnholm/ris-wiki/wiki/settlements-Perinthos)**, held at the campaign start by [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 95%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 5% · **Trade goods:** Fish ×3, Grain ×2, Slave Trade, Stone
+
+</div>
+
+</div>
 
 ## Trade goods
 

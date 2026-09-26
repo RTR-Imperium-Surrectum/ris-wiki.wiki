@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Tracheia Atropatene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Tracheia_Atropatene.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Tracheia Atropatene](/Tarnholm/ris-wiki/wiki/regions-Tracheia_Atropatene)**, held at the campaign start by [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,800 · **Buildings:** 6
+
+</div>
+
+</div>
 
 ## What is already built
 

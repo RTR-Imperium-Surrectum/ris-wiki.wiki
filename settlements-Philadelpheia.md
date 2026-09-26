@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Rabat Xaman and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Rabat_Xaman.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Rabat Xaman](/Tarnholm/ris-wiki/wiki/regions-Rabat_Xaman)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 11
+
+</div>
+
+</div>
 
 ## What is already built
 

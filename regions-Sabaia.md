@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Sabaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Sabaia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Marib](/Tarnholm/ris-wiki/wiki/settlements-Marib)**, held at the campaign start by [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Dates ×2, Gold ×2, Grain ×2, Honey ×2, Incense ×2, Livestock ×2, Spices
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Aithiopia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Aithiopia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Aithiopikon Kome](/Tarnholm/ris-wiki/wiki/settlements-Aithiopikon_Kome)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Wild Animals ×4, Elephants ×2, Papyrus ×2, Salt ×2, Sheep
+
+</div>
+
+</div>
 
 ## Trade goods
 

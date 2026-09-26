@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Gaetulia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Gaetulia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Castrum Gaetulorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Gaetulorum)**, held at the campaign start by [Musulamii](/Tarnholm/ris-wiki/wiki/factions-musulamii) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 100% · **Trade goods:** Horses ×3, Livestock ×2, Wild Animals
+
+</div>
+
+</div>
 
 ## Trade goods
 

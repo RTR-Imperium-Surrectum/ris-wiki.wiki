@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Mikra Armenia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Mikra_Armenia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Mikra Armenia](/Tarnholm/ris-wiki/wiki/regions-Mikra_Armenia)**, held at the campaign start by [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,600 · **Buildings:** 9
+
+</div>
+
+</div>
 
 ## What is already built
 

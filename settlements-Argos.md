@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Argolis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Argolis.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Argolis](/Tarnholm/ris-wiki/wiki/regions-Argolis)**, held at the campaign start by [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 4,400 · **Buildings:** 14
+
+</div>
+
+</div>
 
 ## What is already built
 

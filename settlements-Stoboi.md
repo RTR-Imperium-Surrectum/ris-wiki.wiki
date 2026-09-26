@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Erigonia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Erigonia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia)**, held at the campaign start by [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,300 · **Buildings:** 3
+
+</div>
+
+</div>
 
 ## What is already built
 

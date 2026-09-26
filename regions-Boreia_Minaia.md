@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Boreia Minaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Boreia_Minaia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Thoumata](/Tarnholm/ris-wiki/wiki/settlements-Thoumata)**, held at the campaign start by [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Camels ×2, Dates ×2, Sheep, Spices
+
+</div>
+
+</div>
 
 ## Trade goods
 

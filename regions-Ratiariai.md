@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Ratiariai and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ratiariai.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Ratiaria](/Tarnholm/ris-wiki/wiki/settlements-Ratiaria)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 70%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 20%, [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) 10% · **Trade goods:** Copper ×3, Sheep ×3, Gold ×2, Silver
+
+</div>
+
+</div>
 
 ## Trade goods
 

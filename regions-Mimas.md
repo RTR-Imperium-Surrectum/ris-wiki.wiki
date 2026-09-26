@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Mimas and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Mimas.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Erythrai](/Tarnholm/ris-wiki/wiki/settlements-Erythrai)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 100% · **Trade goods:** Stone ×3, Sheep ×2, Dyes, Fruits
+
+</div>
+
+</div>
 
 ## Trade goods
 

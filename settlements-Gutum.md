@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Gutia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Gutia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Gutia](/Tarnholm/ris-wiki/wiki/regions-Gutia)**, held at the campaign start by [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,900 · **Buildings:** 10
+
+</div>
+
+</div>
 
 ## What is already built
 

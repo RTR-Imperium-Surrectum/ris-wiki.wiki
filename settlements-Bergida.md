@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Cantabria Meridionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Cantabria_Meridionalis.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Cantabria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Cantabria_Meridionalis)**, held at the campaign start by [Cantabri](/Tarnholm/ris-wiki/wiki/factions-cantabri) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,500 · **Buildings:** 4
+
+</div>
+
+</div>
 
 ## What is already built
 

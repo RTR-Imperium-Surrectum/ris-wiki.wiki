@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Barke and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Barke.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Barke](/Tarnholm/ris-wiki/wiki/regions-Barke)**, held at the campaign start by [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 4,000 · **Buildings:** 14
+
+</div>
+
+</div>
 
 ## What is already built
 

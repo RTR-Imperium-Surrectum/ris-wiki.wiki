@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Heniochia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Heniochia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Heniochon Kome](/Tarnholm/ris-wiki/wiki/settlements-Heniochon_Kome)**, held at the campaign start by [Heniochi](/Tarnholm/ris-wiki/wiki/factions-heniochi) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) 100% · **Trade goods:** Copper ×2, Honey ×2, Timber ×2, Slave Trade
+
+</div>
+
+</div>
 
 ## Trade goods
 

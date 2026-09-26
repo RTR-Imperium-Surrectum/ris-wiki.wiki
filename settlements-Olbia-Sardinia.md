@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Olbiana-Sardinia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Olbiana-Sardinia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Olbiana-Sardinia](/Tarnholm/ris-wiki/wiki/regions-Olbiana-Sardinia)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 8
+
+</div>
+
+</div>
 
 ## What is already built
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Tyle and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Tyle.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Tylis](/Tarnholm/ris-wiki/wiki/settlements-Tylis)**, held at the campaign start by [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 80%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 20% · **Trade goods:** Livestock ×2, Timber ×2, Silver, Stone
+
+</div>
+
+</div>
 
 ## Trade goods
 

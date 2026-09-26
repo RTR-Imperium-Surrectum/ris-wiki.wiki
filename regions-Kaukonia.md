@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Kaukonia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kaukonia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Tieion](/Tarnholm/ris-wiki/wiki/settlements-Tieion)**, held at the campaign start by [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 75%, [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) 25% · **Trade goods:** Coal, Olives
+
+</div>
+
+</div>
 
 ## Trade goods
 

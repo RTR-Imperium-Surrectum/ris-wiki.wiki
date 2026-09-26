@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Sudenia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Sudenia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Sudenium](/Tarnholm/ris-wiki/wiki/settlements-Sudenium)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) 100% · **Trade goods:** Pitch, Bitumen & Tars, Timber
+
+</div>
+
+</div>
 
 ## Trade goods
 

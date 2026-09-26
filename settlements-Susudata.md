@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Semnonia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Semnonia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia)**, held at the campaign start by [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,600 · **Buildings:** 11
+
+</div>
+
+</div>
 
 ## What is already built
 

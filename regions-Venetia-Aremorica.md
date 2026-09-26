@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Venetia-Aremorica and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Venetia-Aremorica.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Venetium](/Tarnholm/ris-wiki/wiki/settlements-Venetium)**, held at the campaign start by [Veneti (Gauls)](/Tarnholm/ris-wiki/wiki/factions-veneti_gallia) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Salt ×3, Timber ×3, Lead ×2, Tin ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

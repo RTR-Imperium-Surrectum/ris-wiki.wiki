@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Lacetania and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Lacetania.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Iesso](/Tarnholm/ris-wiki/wiki/settlements-Iesso)**, held at the campaign start by [Lacetani](/Tarnholm/ris-wiki/wiki/factions-lacetani) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 80%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 20% · **Trade goods:** Salt ×3, Olives
+
+</div>
+
+</div>
 
 ## Trade goods
 

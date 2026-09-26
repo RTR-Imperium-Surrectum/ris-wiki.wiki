@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Ano Troias and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ano_Troias.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Skepsis](/Tarnholm/ris-wiki/wiki/settlements-Skepsis)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 70%, [Mysian](/Tarnholm/ris-wiki/wiki/religions-mysian) 30% · **Trade goods:** Copper ×3, Iron, Lead
+
+</div>
+
+</div>
 
 ## Trade goods
 

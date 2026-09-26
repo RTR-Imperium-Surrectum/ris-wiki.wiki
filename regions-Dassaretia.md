@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Dassaretia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Dassaretia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Lychnidos](/Tarnholm/ris-wiki/wiki/settlements-Lychnidos)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) 80%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 20% · **Trade goods:** Fish ×2, Silver ×2, Livestock
+
+</div>
+
+</div>
 
 ## Trade goods
 

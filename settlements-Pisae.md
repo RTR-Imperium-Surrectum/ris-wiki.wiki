@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Etruria Septentrionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Etruria_Septentrionalis.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Etruria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Etruria_Septentrionalis)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 8
+
+</div>
+
+</div>
 
 ## What is already built
 

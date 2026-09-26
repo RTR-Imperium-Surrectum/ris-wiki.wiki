@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Paelignia-Marsica and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Paelignia-Marsica.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Paelignia-Marsica](/Tarnholm/ris-wiki/wiki/regions-Paelignia-Marsica)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,100 · **Buildings:** 5
+
+</div>
+
+</div>
 
 ## What is already built
 

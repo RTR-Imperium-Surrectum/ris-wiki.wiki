@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Kalliste and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kalliste.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Thera](/Tarnholm/ris-wiki/wiki/settlements-Thera)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 100% · **Trade goods:** Spices ×2, Stone ×2, Horses
+
+</div>
+
+</div>
 
 ## Trade goods
 

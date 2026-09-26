@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Ambarria and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ambarria.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Ambarria](/Tarnholm/ris-wiki/wiki/regions-Ambarria)**, held at the campaign start by [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 5
+
+</div>
+
+</div>
 
 ## What is already built
 

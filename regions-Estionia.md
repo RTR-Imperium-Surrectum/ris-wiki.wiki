@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Estionia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Estionia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Cambodunum](/Tarnholm/ris-wiki/wiki/settlements-Cambodunum)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Livestock ×2, Flax
+
+</div>
+
+</div>
 
 ## Trade goods
 

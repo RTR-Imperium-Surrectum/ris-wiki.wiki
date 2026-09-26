@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Zama Meizon and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Zama_Meizon.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Zama Meizon](/Tarnholm/ris-wiki/wiki/regions-Zama_Meizon)**, held at the campaign start by [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 4
+
+</div>
+
+</div>
 
 ## What is already built
 

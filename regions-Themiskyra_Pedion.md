@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Themiskyra Pedion and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Themiskyra_Pedion.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Themiskyra](/Tarnholm/ris-wiki/wiki/settlements-Themiskyra)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 80%, [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) 10%, [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) 10% · **Trade goods:** Fruits ×2, Timber ×2, Grain
+
+</div>
+
+</div>
 
 ## Trade goods
 

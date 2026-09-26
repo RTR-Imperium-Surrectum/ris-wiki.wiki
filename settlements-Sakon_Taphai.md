@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Sakaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Sakaia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Sakaia](/Tarnholm/ris-wiki/wiki/regions-Sakaia)**, held at the campaign start by [Saka](/Tarnholm/ris-wiki/wiki/factions-saka) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,100 · **Buildings:** 10
+
+</div>
+
+</div>
 
 ## What is already built
 

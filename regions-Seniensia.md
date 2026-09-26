@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Seniensia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Seniensia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Athyinites](/Tarnholm/ris-wiki/wiki/settlements-Athyinites)**, held at the campaign start by [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) 100% · **Trade goods:** Livestock, Stone, Grapes
+
+</div>
+
+</div>
 
 ## Trade goods
 

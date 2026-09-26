@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Narensia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Narensia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Narenson Teichos](/Tarnholm/ris-wiki/wiki/settlements-Narenson_Teichos)**, held at the campaign start by [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) 100% · **Trade goods:** Salt ×2, Wild Animals
+
+</div>
+
+</div>
 
 ## Trade goods
 

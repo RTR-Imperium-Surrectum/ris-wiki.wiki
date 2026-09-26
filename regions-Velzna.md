@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Velzna and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Velzna.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Volsinii](/Tarnholm/ris-wiki/wiki/settlements-Volsinii)**, held at the campaign start by [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Dyes ×2, Flax ×2, Grapes ×2, Slave Trade
+
+</div>
+
+</div>
 
 ## Trade goods
 

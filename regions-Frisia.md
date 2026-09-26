@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Frisia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Frisia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Frisium](/Tarnholm/ris-wiki/wiki/settlements-Frisium)**, held at the campaign start by [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 65%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 35% · **Trade goods:** Horses ×2, Livestock ×2, Fish
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Fosia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Fosia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Tulisurgium](/Tarnholm/ris-wiki/wiki/settlements-Tulisurgium)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 100% · **Trade goods:** Lead ×2, Silver, Timber
+
+</div>
+
+</div>
 
 ## Trade goods
 

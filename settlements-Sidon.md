@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Zidun and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Zidun.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun)**, held at the campaign start by [Sidon](/Tarnholm/ris-wiki/wiki/factions-sidon) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)) — **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,400 · **Buildings:** 12
+
+</div>
+
+</div>
 
 ## What is already built
 

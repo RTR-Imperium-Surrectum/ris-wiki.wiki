@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Cadurcia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Cadurcia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Uxellodunum](/Tarnholm/ris-wiki/wiki/settlements-Uxellodunum)**, held at the campaign start by [Cadurci](/Tarnholm/ris-wiki/wiki/factions-cadurci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Flax ×3, Silver ×2, Grapes ×2, Lead
+
+</div>
+
+</div>
 
 ## Trade goods
 

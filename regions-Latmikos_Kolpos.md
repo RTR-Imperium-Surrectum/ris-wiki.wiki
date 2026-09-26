@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Latmikos Kolpos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Latmikos_Kolpos.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Miletos](/Tarnholm/ris-wiki/wiki/settlements-Miletos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 95%, [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) 5% · **Trade goods:** Sheep ×4, Fish ×2, Grain ×2, Silk ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

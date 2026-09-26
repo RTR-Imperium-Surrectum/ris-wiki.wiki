@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Baktriane and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Baktriane.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Baktra-Zariaspa](/Tarnholm/ris-wiki/wiki/settlements-Baktra-Zariaspa)**, held at the campaign start by [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 60%, [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) 40% · **Trade goods:** Horses ×3, Perfumes & Medicinal Herbs ×3, Camels ×2, Grain ×2, Silk ×2, Grapes ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

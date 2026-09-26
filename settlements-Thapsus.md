@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Thapsos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Thapsos.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Thapsos](/Tarnholm/ris-wiki/wiki/regions-Thapsos)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,800 · **Buildings:** 7
+
+</div>
+
+</div>
 
 ## What is already built
 

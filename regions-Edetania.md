@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Edetania and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Edetania.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Edeta](/Tarnholm/ris-wiki/wiki/settlements-Edeta)**, held at the campaign start by [Edeta](/Tarnholm/ris-wiki/wiki/factions-edeta) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 100% · **Trade goods:** Honey ×3, Horses, Grapes
+
+</div>
+
+</div>
 
 ## Trade goods
 

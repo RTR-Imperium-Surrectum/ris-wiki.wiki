@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Lexovia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Lexovia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Lexovia](/Tarnholm/ris-wiki/wiki/regions-Lexovia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,500 · **Buildings:** 9
+
+</div>
+
+</div>
 
 ## What is already built
 

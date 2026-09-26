@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Astia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Astia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Bizye](/Tarnholm/ris-wiki/wiki/settlements-Bizye)**, held at the campaign start by [Asti](/Tarnholm/ris-wiki/wiki/factions-asti) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 95%, [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) 5% · **Trade goods:** Stone ×2, Coal, Iron, Livestock
+
+</div>
+
+</div>
 
 ## Trade goods
 

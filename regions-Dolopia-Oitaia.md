@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Dolopia-Oitaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Dolopia-Oitaia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Ktimene](/Tarnholm/ris-wiki/wiki/settlements-Ktimene)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) 100% · **Trade goods:** Honey, Livestock
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Lakonikos Kolpos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Lakonikos_Kolpos.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Lakonikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Lakonikos_Kolpos)**, held at the campaign start by [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,900 · **Buildings:** 5
+
+</div>
+
+</div>
 
 ## What is already built
 

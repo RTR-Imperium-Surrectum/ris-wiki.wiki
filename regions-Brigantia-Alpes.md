@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Brigantia-Alpes and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Brigantia-Alpes.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Brigantium-Alpes](/Tarnholm/ris-wiki/wiki/settlements-Brigantium-Alpes)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Fish, Honey
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Eraviscia Septentrionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Eraviscia_Septentrionalis.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Eraviscia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Septentrionalis)**, held at the campaign start by [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,600 · **Buildings:** 3
+
+</div>
+
+</div>
 
 ## What is already built
 

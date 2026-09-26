@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Triballia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Triballia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Oiskos](/Tarnholm/ris-wiki/wiki/settlements-Oiskos)**, held at the campaign start by [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) 75%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 15%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 10% · **Trade goods:** Sheep ×3, Grain, Iron, Livestock
+
+</div>
+
+</div>
 
 ## Trade goods
 

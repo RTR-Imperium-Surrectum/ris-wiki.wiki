@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Ceutronia-Levacia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ceutronia-Levacia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Ceutronia-Levacia](/Tarnholm/ris-wiki/wiki/regions-Ceutronia-Levacia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,900 · **Buildings:** 8
+
+</div>
+
+</div>
 
 ## What is already built
 

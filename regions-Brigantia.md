@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Brigantia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Brigantia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Brigantium](/Tarnholm/ris-wiki/wiki/settlements-Brigantium)**, held at the campaign start by [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Lead ×2, Livestock ×2, Slave Trade ×2, Honey, Iron
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Sauromataia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Sauromataia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Sauromataia)**, held at the campaign start by [Royal Sarmatians](/Tarnholm/ris-wiki/wiki/factions-royal_sarmatians) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,900 · **Buildings:** 10
+
+</div>
+
+</div>
 
 ## What is already built
 

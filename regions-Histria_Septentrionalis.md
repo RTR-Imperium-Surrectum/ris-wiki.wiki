@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Histria Septentrionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Histria_Septentrionalis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Tergeste](/Tarnholm/ris-wiki/wiki/settlements-Tergeste)**, held at the campaign start by [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) 60%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 40% · **Trade goods:** Amber ×2, Sheep ×2, Grapes
+
+</div>
+
+</div>
 
 ## Trade goods
 

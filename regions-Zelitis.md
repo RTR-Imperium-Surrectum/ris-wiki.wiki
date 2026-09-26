@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Zelitis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Zelitis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Zela](/Tarnholm/ris-wiki/wiki/settlements-Zela)**, held at the campaign start by [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) 70%, [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 30% · **Trade goods:** Dyes, Pitch, Bitumen & Tars, Sheep
+
+</div>
+
+</div>
 
 ## Trade goods
 

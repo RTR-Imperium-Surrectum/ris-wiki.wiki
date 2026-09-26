@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Kappadokia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kappadokia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Mazaka](/Tarnholm/ris-wiki/wiki/settlements-Mazaka)**, held at the campaign start by [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) 100% · **Trade goods:** Dyes ×3, Horses ×3, Livestock ×3, Stone ×3, Pitch, Bitumen & Tars ×2, Silk, Timber
+
+</div>
+
+</div>
 
 ## Trade goods
 

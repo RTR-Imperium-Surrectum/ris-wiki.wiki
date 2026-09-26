@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Leukas and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Leukas.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Leukas](/Tarnholm/ris-wiki/wiki/settlements-Leukas)**, held at the campaign start by [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 100% · **Trade goods:** Perfumes & Medicinal Herbs ×2, Grapes ×2, Purple Dye
+
+</div>
+
+</div>
 
 ## Trade goods
 

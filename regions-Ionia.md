@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Ionia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ionia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Ephesos](/Tarnholm/ris-wiki/wiki/settlements-Ephesos)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 90%, [Lydian](/Tarnholm/ris-wiki/wiki/religions-lydian) 10% · **Trade goods:** Olives ×3, Slave Trade ×3, Grain ×2, Pottery ×2, Marble
+
+</div>
+
+</div>
 
 ## Trade goods
 

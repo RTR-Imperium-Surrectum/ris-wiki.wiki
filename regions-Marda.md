@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Marda and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Marda.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Mariama](/Tarnholm/ris-wiki/wiki/settlements-Mariama)**, held at the campaign start by [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Honey ×4, Copper, Livestock
+
+</div>
+
+</div>
 
 ## Trade goods
 

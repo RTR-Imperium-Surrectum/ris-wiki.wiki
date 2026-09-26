@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Delmatia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Delmatia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Delmatia](/Tarnholm/ris-wiki/wiki/regions-Delmatia)**, held at the campaign start by [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,100 · **Buildings:** 10
+
+</div>
+
+</div>
 
 ## What is already built
 

@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Indians Region and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Indians_Region.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Indians Region](/Tarnholm/ris-wiki/wiki/regions-Indians_Region)**.
 
 No faction holds it at the campaign start. If the region revolts, the rebels are Indians.
+
+</div>
+
+</div>
 
 ## What is already built
 

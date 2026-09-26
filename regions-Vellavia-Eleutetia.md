@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Vellavia-Eleutetia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Vellavia-Eleutetia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Indiciacum](/Tarnholm/ris-wiki/wiki/settlements-Indiciacum)**, held at the campaign start by [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Iron ×2, Coal, Sheep, Sulphur
+
+</div>
+
+</div>
 
 ## Trade goods
 

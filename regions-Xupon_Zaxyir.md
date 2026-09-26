@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Xupon Zaxyir and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Xupon_Zaxyir.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Hippo Diarrhytus](/Tarnholm/ris-wiki/wiki/settlements-Hippo_Diarrhytus)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 90%, [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 10% · **Trade goods:** Fish ×2, Pitch, Bitumen & Tars, Spices
+
+</div>
+
+</div>
 
 ## Trade goods
 

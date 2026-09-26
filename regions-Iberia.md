@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Iberia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Iberia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Harmozike-Seusamora](/Tarnholm/ris-wiki/wiki/settlements-Harmozike-Seusamora)**, held at the campaign start by [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) 90%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 10% · **Trade goods:** Livestock ×2, Sheep ×2, Gold, Horses, Timber
+
+</div>
+
+</div>
 
 ## Trade goods
 

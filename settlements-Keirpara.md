@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Bessike and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Bessike.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike)**, held at the campaign start by [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,400 · **Buildings:** 10
+
+</div>
+
+</div>
 
 ## What is already built
 

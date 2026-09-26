@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Koraxia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Koraxia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Dioskourias](/Tarnholm/ris-wiki/wiki/settlements-Dioskourias)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 80%, [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) 20% · **Trade goods:** Sheep ×4, Fish ×2, Salt ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

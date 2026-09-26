@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Lokroi Epizephyrioi and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Lokroi_Epizephyrioi.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Epizephyrian Locri](/Tarnholm/ris-wiki/wiki/settlements-Epizephyrian_Locri)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 70%, [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 30% · **Trade goods:** Perfumes & Medicinal Herbs ×2, Pottery ×2, Timber ×2, Wild Animals
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Phanaroia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Phanaroia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Phanaroia](/Tarnholm/ris-wiki/wiki/regions-Phanaroia)**, held at the campaign start by [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,300 · **Buildings:** 5
+
+</div>
+
+</div>
 
 ## What is already built
 

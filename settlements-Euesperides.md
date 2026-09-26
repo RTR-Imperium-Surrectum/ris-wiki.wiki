@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Euesperidai and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Euesperidai.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Euesperidai](/Tarnholm/ris-wiki/wiki/regions-Euesperidai)**, held at the campaign start by [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 3,000 · **Buildings:** 7
+
+</div>
+
+</div>
 
 ## What is already built
 

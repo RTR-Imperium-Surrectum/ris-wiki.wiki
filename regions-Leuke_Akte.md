@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Leuke Akte and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Leuke_Akte.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Laodikeia-Paralos](/Tarnholm/ris-wiki/wiki/settlements-Laodikeia-Paralos)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 50%, [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 40%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 10% · **Trade goods:** Grapes ×3, Olives ×2, Timber
+
+</div>
+
+</div>
 
 ## Trade goods
 

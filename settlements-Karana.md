@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Karanitis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Karanitis.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Karanitis](/Tarnholm/ris-wiki/wiki/regions-Karanitis)**, held at the campaign start by [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,700 · **Buildings:** 3
+
+</div>
+
+</div>
 
 ## What is already built
 

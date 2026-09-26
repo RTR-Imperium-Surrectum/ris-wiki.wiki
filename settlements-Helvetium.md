@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Helvetia Vetus and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Helvetia_Vetus.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Helvetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Helvetia_Vetus)**, held at the campaign start by [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,300 · **Buildings:** 11
+
+</div>
+
+</div>
 
 ## What is already built
 

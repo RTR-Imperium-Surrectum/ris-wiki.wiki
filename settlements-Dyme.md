@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Hesperos Achaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Hesperos_Achaia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Hesperos Achaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Achaia)**, held at the campaign start by [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,100 · **Buildings:** 5
+
+</div>
+
+</div>
 
 ## What is already built
 

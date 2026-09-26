@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Aipeia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Aipeia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Soloi](/Tarnholm/ris-wiki/wiki/settlements-Soloi)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Cypriot Greek](/Tarnholm/ris-wiki/wiki/religions-cypriot_greek) 90%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 10% · **Trade goods:** Copper ×5, Dyes ×2, Honey ×2, Timber ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

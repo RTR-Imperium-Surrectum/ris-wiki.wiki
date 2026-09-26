@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Nomadike Skythia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Nomadike_Skythia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Skython Taphai](/Tarnholm/ris-wiki/wiki/settlements-Skython_Taphai)**, held at the campaign start by [Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 100% · **Trade goods:** Horses ×2, Livestock ×2, Copper
+
+</div>
+
+</div>
 
 ## Trade goods
 

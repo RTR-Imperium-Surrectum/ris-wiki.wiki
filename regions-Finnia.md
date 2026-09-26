@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Finnia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Finnia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Finnium](/Tarnholm/ris-wiki/wiki/settlements-Finnium)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) 100% · **Trade goods:** Wild Animals ×3, Pitch, Bitumen & Tars ×2, Fish
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Lechienia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Lechienia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia)**, held at the campaign start by [Lihyan](/Tarnholm/ris-wiki/wiki/factions-lihyan) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,200 · **Buildings:** 9
+
+</div>
+
+</div>
 
 ## What is already built
 

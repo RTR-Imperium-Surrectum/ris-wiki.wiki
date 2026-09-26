@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Notia Margiane and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Notia_Margiane.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Iasonion](/Tarnholm/ris-wiki/wiki/settlements-Iasonion)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 80%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 20% · **Trade goods:** Perfumes & Medicinal Herbs ×2, Sheep
+
+</div>
+
+</div>
 
 ## Trade goods
 

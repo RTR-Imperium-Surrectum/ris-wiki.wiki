@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Axoumitis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Axoumitis.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Axoumitis](/Tarnholm/ris-wiki/wiki/regions-Axoumitis)**, held at the campaign start by [Axum](/Tarnholm/ris-wiki/wiki/factions-axum) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,000 · **Buildings:** 10
+
+</div>
+
+</div>
 
 ## What is already built
 

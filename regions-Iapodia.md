@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Iapodia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Iapodia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Metulum](/Tarnholm/ris-wiki/wiki/settlements-Metulum)**, held at the campaign start by [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) 60%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 40% · **Trade goods:** Iron ×2, Amber, Slave Trade, Wild Animals
+
+</div>
+
+</div>
 
 ## Trade goods
 

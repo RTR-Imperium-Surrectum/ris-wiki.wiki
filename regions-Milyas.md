@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Milyas and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Milyas.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Termessos](/Tarnholm/ris-wiki/wiki/settlements-Termessos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) 80%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 20% · **Trade goods:** Pitch, Bitumen & Tars, Wild Animals
+
+</div>
+
+</div>
 
 ## Trade goods
 

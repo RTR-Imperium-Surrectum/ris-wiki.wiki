@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Chrysorrhoas and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Chrysorrhoas.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Gerasa](/Tarnholm/ris-wiki/wiki/settlements-Gerasa)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 40%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 40%, [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 20% · **Trade goods:** Sheep ×2, Olives, Wild Animals
+
+</div>
+
+</div>
 
 ## Trade goods
 

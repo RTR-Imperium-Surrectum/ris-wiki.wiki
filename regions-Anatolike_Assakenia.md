@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Anatolike Assakenia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Anatolike_Assakenia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Aornos-Embolima](/Tarnholm/ris-wiki/wiki/settlements-Aornos-Embolima)**, held at the campaign start by [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) 70%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 15%, [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) 10%, [Indo-Greek](/Tarnholm/ris-wiki/wiki/religions-indo_greek) 5% · **Trade goods:** Timber ×3, Stone ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

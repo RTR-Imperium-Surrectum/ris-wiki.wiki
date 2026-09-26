@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Pandaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Pandaia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Pandaia](/Tarnholm/ris-wiki/wiki/regions-Pandaia)**, held at the campaign start by [Siraces](/Tarnholm/ris-wiki/wiki/factions-siraces) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,100 · **Buildings:** 3
+
+</div>
+
+</div>
 
 ## What is already built
 

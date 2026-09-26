@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Illyria and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Illyria.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Lissos](/Tarnholm/ris-wiki/wiki/settlements-Lissos)**, held at the campaign start by [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) 80%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 20% · **Trade goods:** Timber ×3, Copper
+
+</div>
+
+</div>
 
 ## Trade goods
 

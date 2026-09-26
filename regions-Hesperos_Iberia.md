@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Hesperos Iberia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Hesperos_Iberia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Iberopolis](/Tarnholm/ris-wiki/wiki/settlements-Iberopolis)**, held at the campaign start by [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) 100% · **Trade goods:** Grain ×2, Grapes ×2, Flax
+
+</div>
+
+</div>
 
 ## Trade goods
 

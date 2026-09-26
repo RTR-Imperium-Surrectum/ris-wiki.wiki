@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Hesperos Aigyptos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Hesperos_Aigyptos.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Paraitonion](/Tarnholm/ris-wiki/wiki/settlements-Paraitonion)**, held at the campaign start by [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) 50%, [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 30%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 20% · **Trade goods:** Dyes ×2, Olives
+
+</div>
+
+</div>
 
 ## Trade goods
 

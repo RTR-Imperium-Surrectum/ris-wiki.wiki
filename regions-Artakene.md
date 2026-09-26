@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Artakene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Artakene.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Sadrakai](/Tarnholm/ris-wiki/wiki/settlements-Sadrakai)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 80%, [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 20% · **Trade goods:** Flax ×2, Dates
+
+</div>
+
+</div>
 
 ## Trade goods
 

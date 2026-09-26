@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Caledonia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Caledonia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Castrum Caledoniorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Caledoniorum)**, held at the campaign start by [Caledonii](/Tarnholm/ris-wiki/wiki/factions-caledonii) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Wild Animals ×2, Perfumes & Medicinal Herbs
+
+</div>
+
+</div>
 
 ## Trade goods
 

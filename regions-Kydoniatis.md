@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Kydoniatis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kydoniatis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Kydonia](/Tarnholm/ris-wiki/wiki/settlements-Kydonia)**, held at the campaign start by [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 100% · **Trade goods:** Fruits ×4, Grapes ×2, Iron
+
+</div>
+
+</div>
 
 ## Trade goods
 

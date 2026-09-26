@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Ashdud and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ashdud.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Azotos](/Tarnholm/ris-wiki/wiki/settlements-Azotos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 70%, [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) 20%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 10% · **Trade goods:** Grain, Sheep
+
+</div>
+
+</div>
 
 ## Trade goods
 

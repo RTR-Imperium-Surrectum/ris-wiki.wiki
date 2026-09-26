@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Pedias Atropatene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Pedias_Atropatene.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Pedias Atropatene](/Tarnholm/ris-wiki/wiki/regions-Pedias_Atropatene)**, held at the campaign start by [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,000 · **Buildings:** 12
+
+</div>
+
+</div>
 
 ## What is already built
 

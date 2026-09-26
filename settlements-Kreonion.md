@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Basilike Dassaretia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Basilike_Dassaretia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Basilike Dassaretia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Dassaretia)**, held at the campaign start by [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 5
+
+</div>
+
+</div>
 
 ## What is already built
 

@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Briantike-Korpilike and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Briantike-Korpilike.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Briantike-Korpilike](/Tarnholm/ris-wiki/wiki/regions-Briantike-Korpilike)**, held at the campaign start by [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,000 · **Buildings:** 12
+
+</div>
+
+</div>
 
 ## What is already built
 

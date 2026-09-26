@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Hellas and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Hellas.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Hellas](/Tarnholm/ris-wiki/wiki/regions-Hellas)**, held at the campaign start by [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 5
+
+</div>
+
+</div>
 
 ## What is already built
 

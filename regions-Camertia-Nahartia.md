@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Camertia-Nahartia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Camertia-Nahartia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Camerinum](/Tarnholm/ris-wiki/wiki/settlements-Camerinum)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Sheep, Stone
+
+</div>
+
+</div>
 
 ## Trade goods
 

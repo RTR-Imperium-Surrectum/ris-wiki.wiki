@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Campania and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Campania.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Capua](/Tarnholm/ris-wiki/wiki/settlements-Capua)**, held at the campaign start by [Capua](/Tarnholm/ris-wiki/wiki/factions-capua) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Grapes ×4, Fruits ×3, Horses ×3, Perfumes & Medicinal Herbs ×3, Pottery ×3, Dyes ×2, Grain ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

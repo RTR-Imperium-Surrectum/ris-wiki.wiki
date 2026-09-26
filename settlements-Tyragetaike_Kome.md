@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Tyragetia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Tyragetia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Tyragetia](/Tarnholm/ris-wiki/wiki/regions-Tyragetia)**, held at the campaign start by [Tyragetae](/Tarnholm/ris-wiki/wiki/factions-tyragetae) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,300 · **Buildings:** 11
+
+</div>
+
+</div>
 
 ## What is already built
 

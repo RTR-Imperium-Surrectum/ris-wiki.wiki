@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Kaikia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kaikia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Pergamon](/Tarnholm/ris-wiki/wiki/settlements-Pergamon)**, held at the campaign start by [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Mysian](/Tarnholm/ris-wiki/wiki/religions-mysian) 55%, [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) 45% · **Trade goods:** Livestock ×4, Pottery ×3, Olives ×2, Glass, Gold, Grain
+
+</div>
+
+</div>
 
 ## Trade goods
 

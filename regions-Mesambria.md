@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Mesambria and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Mesambria.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Mesembria](/Tarnholm/ris-wiki/wiki/settlements-Mesembria)**, held at the campaign start by [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 85%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 15% · **Trade goods:** Grain ×2, Olives ×2, Salt ×2, Pottery
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Kattabaneia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kattabaneia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Tamna](/Tarnholm/ris-wiki/wiki/settlements-Tamna)**, held at the campaign start by [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Incense ×4, Perfumes & Medicinal Herbs ×3, Pitch, Bitumen & Tars ×2, Dates
+
+</div>
+
+</div>
 
 ## Trade goods
 

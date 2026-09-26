@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Onuba and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Onuba.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Onoba](/Tarnholm/ris-wiki/wiki/settlements-Onoba)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 70%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 30% · **Trade goods:** Sulphur ×3, Copper ×2, Salt ×2, Purple Dye, Grapes
+
+</div>
+
+</div>
 
 ## Trade goods
 

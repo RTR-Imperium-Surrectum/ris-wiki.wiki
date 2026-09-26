@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Insula Gutarum and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Insula_Gutarum.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Insula Gutarum](/Tarnholm/ris-wiki/wiki/regions-Insula_Gutarum)**, held at the campaign start by [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,600 · **Buildings:** 5
+
+</div>
+
+</div>
 
 ## What is already built
 

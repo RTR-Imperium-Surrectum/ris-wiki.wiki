@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Akilisene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Akilisene.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Erez](/Tarnholm/ris-wiki/wiki/settlements-Erez)**, held at the campaign start by [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) 100% · **Trade goods:** Iron ×2, Gemstones, Livestock
+
+</div>
+
+</div>
 
 ## Trade goods
 

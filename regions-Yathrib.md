@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Yathrib and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Yathrib.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Iathrippa](/Tarnholm/ris-wiki/wiki/settlements-Iathrippa)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Dates ×3, Honey ×2, Incense ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

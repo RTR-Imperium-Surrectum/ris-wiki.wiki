@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Canninefatia Vetus and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Canninefatia_Vetus.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Canninefatia Vetus](/Tarnholm/ris-wiki/wiki/regions-Canninefatia_Vetus)**, held at the campaign start by [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 4
+
+</div>
+
+</div>
 
 ## What is already built
 

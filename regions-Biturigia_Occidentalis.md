@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Biturigia Occidentalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Biturigia_Occidentalis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Leprosum](/Tarnholm/ris-wiki/wiki/settlements-Leprosum)**, held at the campaign start by [Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Livestock ×2, Dyes
+
+</div>
+
+</div>
 
 ## Trade goods
 

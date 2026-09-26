@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Dardania and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Dardania.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Dardanopolis](/Tarnholm/ris-wiki/wiki/settlements-Dardanopolis)**, held at the campaign start by [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) 100% · **Trade goods:** Lead ×3, Slave Trade ×2, Gold
+
+</div>
+
+</div>
 
 ## Trade goods
 

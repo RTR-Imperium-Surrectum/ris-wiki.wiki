@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Hermopolites-Kynopolites Nomoi and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Hermopolites-Kynopolites_Nomoi.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Hermou Polis](/Tarnholm/ris-wiki/wiki/settlements-Hermou_Polis)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) 85%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 15% · **Trade goods:** Grain ×2, Papyrus ×2, Sheep
+
+</div>
+
+</div>
 
 ## Trade goods
 

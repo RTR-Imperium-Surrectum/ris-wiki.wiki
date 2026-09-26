@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Rush Adir and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Rush_Adir.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Rusadir](/Tarnholm/ris-wiki/wiki/settlements-Rusadir)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 60%, [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 40% · **Trade goods:** Honey ×2, Grapes ×2, Elephants, Hemp
+
+</div>
+
+</div>
 
 ## Trade goods
 

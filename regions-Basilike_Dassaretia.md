@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Basilike Dassaretia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Basilike_Dassaretia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Kreonion](/Tarnholm/ris-wiki/wiki/settlements-Kreonion)**, held at the campaign start by [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) 100% · **Trade goods:** Wild Animals ×2, Iron
+
+</div>
+
+</div>
 
 ## Trade goods
 

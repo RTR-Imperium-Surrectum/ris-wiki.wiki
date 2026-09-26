@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Venetia Orientalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Venetia_Orientalis.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Venetia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Venetia_Orientalis)**, held at the campaign start by [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,100 · **Buildings:** 5
+
+</div>
+
+</div>
 
 ## What is already built
 

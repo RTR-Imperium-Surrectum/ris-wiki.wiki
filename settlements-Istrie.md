@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Halmyris and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Halmyris.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Halmyris](/Tarnholm/ris-wiki/wiki/regions-Halmyris)**, held at the campaign start by [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,900 · **Buildings:** 11
+
+</div>
+
+</div>
 
 ## What is already built
 

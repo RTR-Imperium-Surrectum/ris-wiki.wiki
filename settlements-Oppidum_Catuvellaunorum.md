@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Catuvellaunia Orientalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Catuvellaunia_Orientalis.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Catuvellaunia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia_Orientalis)**, held at the campaign start by [Catuvellauni](/Tarnholm/ris-wiki/wiki/factions-catuvellauni) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 3
+
+</div>
+
+</div>
 
 ## What is already built
 

@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Volcaea Orientalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Volcaea_Orientalis.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Volcaea Orientalis](/Tarnholm/ris-wiki/wiki/regions-Volcaea_Orientalis)**, held at the campaign start by [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,800 · **Buildings:** 9
+
+</div>
+
+</div>
 
 ## What is already built
 

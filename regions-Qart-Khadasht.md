@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Qart-Khadasht and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Qart-Khadasht.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Carthage](/Tarnholm/ris-wiki/wiki/settlements-Carthage)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 80%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 10%, [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 10% · **Trade goods:** Fruits ×3, Grain ×3, Olives ×3, Flax ×2, Glass ×2, Pottery ×2, Elephants
+
+</div>
+
+</div>
 
 ## Trade goods
 

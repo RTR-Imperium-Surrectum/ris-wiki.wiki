@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Apauarktikene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Apauarktikene.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Apauarktike](/Tarnholm/ris-wiki/wiki/settlements-Apauarktike)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 100% · **Trade goods:** Camels, Copper, Sheep
+
+</div>
+
+</div>
 
 ## Trade goods
 

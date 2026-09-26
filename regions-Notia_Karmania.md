@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Notia Karmania and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Notia_Karmania.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Zetis](/Tarnholm/ris-wiki/wiki/settlements-Zetis)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 100% · **Trade goods:** Dates ×4, Perfumes & Medicinal Herbs ×3, Fish ×2, Salt ×2, Silk ×2, Spices ×2, Sulphur
+
+</div>
+
+</div>
 
 ## Trade goods
 

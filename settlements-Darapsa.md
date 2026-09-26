@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Darapsia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Darapsia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Darapsia](/Tarnholm/ris-wiki/wiki/regions-Darapsia)**, held at the campaign start by [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 2,400 · **Buildings:** 13
+
+</div>
+
+</div>
 
 ## What is already built
 

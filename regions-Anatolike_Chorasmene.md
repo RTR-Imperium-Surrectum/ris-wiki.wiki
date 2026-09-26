@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Anatolike Chorasmene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Anatolike_Chorasmene.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Trybaktra](/Tarnholm/ris-wiki/wiki/settlements-Trybaktra)**, held at the campaign start by [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 90%, [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) 10% · **Trade goods:** Camels ×2, Pitch, Bitumen & Tars ×2, Silk ×2, Glass, Salt
+
+</div>
+
+</div>
 
 ## Trade goods
 

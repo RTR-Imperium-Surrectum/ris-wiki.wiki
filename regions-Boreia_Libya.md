@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Boreia Libya and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Boreia_Libya.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Alexandrou Parembole](/Tarnholm/ris-wiki/wiki/settlements-Alexandrou_Parembole)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 100% · **Trade goods:** Salt ×4
+
+</div>
+
+</div>
 
 ## Trade goods
 

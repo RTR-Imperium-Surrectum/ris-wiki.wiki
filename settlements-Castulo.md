@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Oretania Meridionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Oretania_Meridionalis.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Oretania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Oretania_Meridionalis)**, held at the campaign start by [Oretani](/Tarnholm/ris-wiki/wiki/factions-oretani) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)) — **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 5,600 · **Buildings:** 12
+
+</div>
+
+</div>
 
 ## What is already built
 

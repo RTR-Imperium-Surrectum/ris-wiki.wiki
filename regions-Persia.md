@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Persia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Persia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Persepolis](/Tarnholm/ris-wiki/wiki/settlements-Persepolis)**, held at the campaign start by [Persis](/Tarnholm/ris-wiki/wiki/factions-persis) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 95%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 5% · **Trade goods:** Gemstones ×3, Livestock ×2, Grapes ×2, Fruits, Silk
+
+</div>
+
+</div>
 
 ## Trade goods
 

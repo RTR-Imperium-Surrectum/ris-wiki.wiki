@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Thessalia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Thessalia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Larissa](/Tarnholm/ris-wiki/wiki/settlements-Larissa)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) 100% · **Trade goods:** Horses ×4, Grain ×2, Marble ×2, Grapes ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

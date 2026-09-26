@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Noricum Occidentale and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Noricum_Occidentale.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Gamavodurum](/Tarnholm/ris-wiki/wiki/settlements-Gamavodurum)**, held at the campaign start by [Norici](/Tarnholm/ris-wiki/wiki/factions-norici) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Iron ×4, Salt ×4, Timber ×2, Livestock
+
+</div>
+
+</div>
 
 ## Trade goods
 

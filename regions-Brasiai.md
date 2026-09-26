@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Brasiai and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Brasiai.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Prasiai](/Tarnholm/ris-wiki/wiki/settlements-Prasiai)**, held at the campaign start by [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 100% · **Trade goods:** Wild Animals
+
+</div>
+
+</div>
 
 ## Trade goods
 

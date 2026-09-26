@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Sapaia-Bistonia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Sapaia-Bistonia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Nastos](/Tarnholm/ris-wiki/wiki/settlements-Nastos)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 80%, [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 10%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 10% · **Trade goods:** Sheep ×2, Hemp, Silver
+
+</div>
+
+</div>
 
 ## Trade goods
 

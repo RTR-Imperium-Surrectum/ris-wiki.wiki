@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Rhodos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Rhodos.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos)**, held at the campaign start by [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
 
 **Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 8,600 · **Buildings:** 13
+
+</div>
+
+</div>
 
 ## What is already built
 

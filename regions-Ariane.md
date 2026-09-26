@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Ariane and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ariane.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Alexandreia-Ariane](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Ariane)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 80%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 20% · **Trade goods:** Grapes ×3, Copper ×2, Gold, Grain, Iron
+
+</div>
+
+</div>
 
 ## Trade goods
 

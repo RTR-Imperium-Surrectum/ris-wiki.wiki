@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Yathil and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Yathil.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Athloula](/Tarnholm/ris-wiki/wiki/settlements-Athloula)**, held at the campaign start by [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Camels ×3, Dates ×2, Grain
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Arbelitis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Arbelitis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Arbela](/Tarnholm/ris-wiki/wiki/settlements-Arbela)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 90%, [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 10% · **Trade goods:** Horses ×3, Pitch, Bitumen & Tars ×2, Spices ×2, Sulphur ×2, Camels
+
+</div>
+
+</div>
 
 ## Trade goods
 

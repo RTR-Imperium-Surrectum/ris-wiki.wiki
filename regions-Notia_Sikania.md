@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Notia Sikania and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Notia_Sikania.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Herakleia Minoa](/Tarnholm/ris-wiki/wiki/settlements-Herakleia_Minoa)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 60%, [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 40% · **Trade goods:** Salt, Grapes
+
+</div>
+
+</div>
 
 ## Trade goods
 

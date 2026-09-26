@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Kibyratis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kibyratis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Kibyra](/Tarnholm/ris-wiki/wiki/settlements-Kibyra)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) 70%, [Lydian](/Tarnholm/ris-wiki/wiki/religions-lydian) 20%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 10% · **Trade goods:** Livestock ×3, Horses ×2, Iron ×2, Grapes ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

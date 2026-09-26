@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Charakene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Charakene.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Alexandreia-Charax](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Charax)**, held at the campaign start by [Characene](/Tarnholm/ris-wiki/wiki/factions-characene) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 55%, [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) 35%, [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 10% · **Trade goods:** Cotton ×2, Fish ×2, Livestock ×2, Silk ×2, Spices ×2, Papyrus
+
+</div>
+
+</div>
 
 ## Trade goods
 

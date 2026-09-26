@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Chios and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Chios.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Chios](/Tarnholm/ris-wiki/wiki/settlements-Chios)**, held at the campaign start by [Chios](/Tarnholm/ris-wiki/wiki/factions-chios) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 100% · **Trade goods:** Perfumes & Medicinal Herbs ×5, Pottery ×4, Grapes ×4, Fruits ×2, Marble ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Drangiane and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Drangiane.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Alexandreia-Drangiane](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Drangiane)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 85%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 15% · **Trade goods:** Tin ×3, Camels, Cotton, Pitch, Bitumen & Tars, Sulphur
+
+</div>
+
+</div>
 
 ## Trade goods
 

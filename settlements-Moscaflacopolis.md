@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Desertum and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Desertum.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Desertum](/Tarnholm/ris-wiki/wiki/regions-Desertum)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)) — **their capital**.
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 400 · **Buildings:** 1
+
+</div>
+
+</div>
 
 ## What is already built
 

@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Homeritis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Homeritis.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Homeritis](/Tarnholm/ris-wiki/wiki/regions-Homeritis)**, held at the campaign start by [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 9
+
+</div>
+
+</div>
 
 ## What is already built
 

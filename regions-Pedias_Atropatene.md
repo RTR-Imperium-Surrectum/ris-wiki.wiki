@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Pedias Atropatene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Pedias_Atropatene.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Gazaka](/Tarnholm/ris-wiki/wiki/settlements-Gazaka)**, held at the campaign start by [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 100% · **Trade goods:** Salt ×3, Dyes ×2, Gold ×2, Hemp ×2, Perfumes & Medicinal Herbs ×2, Grapes ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

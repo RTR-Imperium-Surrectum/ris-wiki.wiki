@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Boreia Chorasmene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Boreia_Chorasmene.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Alikodra](/Tarnholm/ris-wiki/wiki/settlements-Alikodra)**, held at the campaign start by [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 80%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 20% · **Trade goods:** Fish ×2, Hemp ×2, Fruits, Salt
+
+</div>
+
+</div>
 
 ## Trade goods
 

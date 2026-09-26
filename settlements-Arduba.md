@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Daesitiatia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Daesitiatia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Daesitiatia](/Tarnholm/ris-wiki/wiki/regions-Daesitiatia)**, held at the campaign start by [Daesitiates](/Tarnholm/ris-wiki/wiki/factions-daesitiates) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,900 · **Buildings:** 11
+
+</div>
+
+</div>
 
 ## What is already built
 

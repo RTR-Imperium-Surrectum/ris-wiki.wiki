@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Naissitania and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Naissitania.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Naissos](/Tarnholm/ris-wiki/wiki/settlements-Naissos)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) 70%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 30% · **Trade goods:** Copper ×2, Dyes ×2, Sheep ×2, Hemp, Lead
+
+</div>
+
+</div>
 
 ## Trade goods
 

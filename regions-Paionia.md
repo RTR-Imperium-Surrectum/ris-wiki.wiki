@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Paionia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Paionia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Bylazora](/Tarnholm/ris-wiki/wiki/settlements-Bylazora)**, held at the campaign start by [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) 90%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 5%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 5% · **Trade goods:** Horses ×2, Lead ×2, Gold, Grain
+
+</div>
+
+</div>
 
 ## Trade goods
 

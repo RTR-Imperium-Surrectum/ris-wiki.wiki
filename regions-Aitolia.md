@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Aitolia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Aitolia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Thermon](/Tarnholm/ris-wiki/wiki/settlements-Thermon)**, held at the campaign start by [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) 100% · **Trade goods:** Horses ×2, Sheep ×2, Wild Animals
+
+</div>
+
+</div>
 
 ## Trade goods
 

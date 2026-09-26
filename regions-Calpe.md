@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Calpe and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Calpe.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Carteia](/Tarnholm/ris-wiki/wiki/settlements-Carteia)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 70%, [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 30% · **Trade goods:** Fish ×3, Salt ×2, Slave Trade, Timber
+
+</div>
+
+</div>
 
 ## Trade goods
 

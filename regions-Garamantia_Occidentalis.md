@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Garamantia Occidentalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Garamantia_Occidentalis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Bedirum](/Tarnholm/ris-wiki/wiki/settlements-Bedirum)**, held at the campaign start by [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 100% · **Trade goods:** Sheep ×2, Slave Trade ×2, Wild Animals ×2, Glass
+
+</div>
+
+</div>
 
 ## Trade goods
 

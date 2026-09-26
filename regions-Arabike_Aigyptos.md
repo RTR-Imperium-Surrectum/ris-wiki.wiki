@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Arabike Aigyptos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Arabike_Aigyptos.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Myos Hormos](/Tarnholm/ris-wiki/wiki/settlements-Myos_Hormos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 70%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 30% · **Trade goods:** Marble ×4, Gold ×3, Copper ×2, Iron ×2, Silk ×2, Spices ×2, Fish
+
+</div>
+
+</div>
 
 ## Trade goods
 

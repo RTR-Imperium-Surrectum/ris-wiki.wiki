@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Charonia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Charonia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Hierapolis-Charonia](/Tarnholm/ris-wiki/wiki/settlements-Hierapolis-Charonia)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Phrygian](/Tarnholm/ris-wiki/wiki/religions-phrygian) 90%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 10% · **Trade goods:** Sheep ×4, Stone ×3, Dyes ×2, Perfumes & Medicinal Herbs
+
+</div>
+
+</div>
 
 ## Trade goods
 

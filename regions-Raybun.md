@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Raybun and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Raybun.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Thabba](/Tarnholm/ris-wiki/wiki/settlements-Thabba)**, held at the campaign start by [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Gemstones ×2, Incense ×2, Salt ×2, Silver
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Hesperos Chersonesos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Hesperos_Chersonesos.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Kerkinitis](/Tarnholm/ris-wiki/wiki/settlements-Kerkinitis)**, held at the campaign start by [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 80%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 20% · **Trade goods:** Grain ×2, Grapes ×2, Honey
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Hesperos Triballia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Hesperos_Triballia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Triballon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Triballon_Teichos)**, held at the campaign start by [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) 85%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 10%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 5% · **Trade goods:** Horses, Marble, Wild Animals
+
+</div>
+
+</div>
 
 ## Trade goods
 

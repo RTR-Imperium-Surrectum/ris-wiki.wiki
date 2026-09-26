@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Venedia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Venedia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Venedia](/Tarnholm/ris-wiki/wiki/regions-Venedia)**, held at the campaign start by [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,300 · **Buildings:** 11
+
+</div>
+
+</div>
 
 ## What is already built
 

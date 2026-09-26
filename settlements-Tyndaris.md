@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Tyndaritis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Tyndaritis.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Tyndaritis](/Tarnholm/ris-wiki/wiki/regions-Tyndaritis)**, held at the campaign start by [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,100 · **Buildings:** 10
+
+</div>
+
+</div>
 
 ## What is already built
 

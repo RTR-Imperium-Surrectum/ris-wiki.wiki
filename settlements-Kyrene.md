@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Kyrenaike and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kyrenaike.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Kyrenaike](/Tarnholm/ris-wiki/wiki/regions-Kyrenaike)**, held at the campaign start by [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)) — **their capital**.
 
 **Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 7,400 · **Buildings:** 16
+
+</div>
+
+</div>
 
 ## What is already built
 

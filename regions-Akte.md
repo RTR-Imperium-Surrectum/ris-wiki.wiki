@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Akte and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Akte.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Akanthos](/Tarnholm/ris-wiki/wiki/settlements-Akanthos)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 100% · **Trade goods:** Timber ×2, Iron, Perfumes & Medicinal Herbs
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Taucheira and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Taucheira.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Arsinoe-Kyrenaike](/Tarnholm/ris-wiki/wiki/settlements-Arsinoe-Kyrenaike)**, held at the campaign start by [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 95%, [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 5% · **Trade goods:** Honey ×2, Grapes ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Amantinia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Amantinia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Sirmion](/Tarnholm/ris-wiki/wiki/settlements-Sirmion)**, held at the campaign start by [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) 60%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 40% · **Trade goods:** Grain ×2, Flax, Tin
+
+</div>
+
+</div>
 
 ## Trade goods
 

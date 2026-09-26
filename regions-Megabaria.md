@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Megabaria and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Megabaria.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Megabaron Kome](/Tarnholm/ris-wiki/wiki/settlements-Megabaron_Kome)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Timber ×4, Wild Animals ×3, Elephants ×2, Incense ×2, Papyrus ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

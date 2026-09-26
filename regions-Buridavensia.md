@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Buridavensia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Buridavensia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Buridava](/Tarnholm/ris-wiki/wiki/settlements-Buridava)**, held at the campaign start by [Buri](/Tarnholm/ris-wiki/wiki/factions-buri) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 100% · **Trade goods:** Salt ×3, Fruits ×2, Gold, Pottery
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Kounindia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kounindia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Kounindapolis](/Tarnholm/ris-wiki/wiki/settlements-Kounindapolis)**, held at the campaign start by [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) 80%, [Indo-Greek](/Tarnholm/ris-wiki/wiki/religions-indo_greek) 20% · **Trade goods:** Elephants ×3, Spices ×2, Flax
+
+</div>
+
+</div>
 
 ## Trade goods
 

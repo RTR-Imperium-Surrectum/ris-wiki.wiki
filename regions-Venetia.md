@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Venetia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Venetia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Patavium](/Tarnholm/ris-wiki/wiki/settlements-Patavium)**, held at the campaign start by [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) 100% · **Trade goods:** Sheep ×3, Grain ×2, Horses ×2, Pitch, Bitumen & Tars ×2, Dyes
+
+</div>
+
+</div>
 
 ## Trade goods
 

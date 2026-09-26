@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Buria and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Buria.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Calisia](/Tarnholm/ris-wiki/wiki/settlements-Calisia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 90%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 10% · **Trade goods:** Lead ×2, Livestock, Silver
+
+</div>
+
+</div>
 
 ## Trade goods
 

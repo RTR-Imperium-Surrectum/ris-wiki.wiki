@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Qarnawu and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Qarnawu.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Karna](/Tarnholm/ris-wiki/wiki/settlements-Karna)**, held at the campaign start by [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Camels ×2, Dates, Gold
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Sirakene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Sirakene.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Seraka](/Tarnholm/ris-wiki/wiki/settlements-Seraka)**, held at the campaign start by [Siraces](/Tarnholm/ris-wiki/wiki/factions-siraces) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 100% · **Trade goods:** Horses ×3, Copper ×2, Gold ×2, Sheep ×2, Wild Animals ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

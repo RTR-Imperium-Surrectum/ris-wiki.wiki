@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Kriou Metopon and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kriou_Metopon.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Kriou Metopon](/Tarnholm/ris-wiki/wiki/regions-Kriou_Metopon)**, held at the campaign start by [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,300 · **Buildings:** 13
+
+</div>
+
+</div>
 
 ## What is already built
 

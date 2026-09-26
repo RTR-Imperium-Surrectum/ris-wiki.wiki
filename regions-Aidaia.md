@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Aidaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Aidaia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Berenike-Panchrysos](/Tarnholm/ris-wiki/wiki/settlements-Berenike-Panchrysos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 45%, [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) 35%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 20% · **Trade goods:** Gemstones ×2, Gold ×2, Wild Animals ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

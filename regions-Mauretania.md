@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Mauretania and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Mauretania.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Volubilis](/Tarnholm/ris-wiki/wiki/settlements-Volubilis)**, held at the campaign start by [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 70%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 30% · **Trade goods:** Wild Animals ×3, Horses ×2, Coal, Grain, Pottery
+
+</div>
+
+</div>
 
 ## Trade goods
 

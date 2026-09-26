@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Tranipsia-Melanditaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Tranipsia-Melanditaia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Selymbria](/Tarnholm/ris-wiki/wiki/settlements-Selymbria)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 45%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 35%, [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 20% · **Trade goods:** Hemp ×2, Fruits, Grain
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Ardiaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ardiaia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Rhizon](/Tarnholm/ris-wiki/wiki/settlements-Rhizon)**, held at the campaign start by [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) 70%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 30% · **Trade goods:** Timber ×3, Salt ×2, Livestock, Slave Trade
+
+</div>
+
+</div>
 
 ## Trade goods
 

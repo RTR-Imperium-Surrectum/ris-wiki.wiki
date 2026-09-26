@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Saguntia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Saguntia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Arse](/Tarnholm/ris-wiki/wiki/settlements-Arse)**, held at the campaign start by [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 90%, [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 10% · **Trade goods:** Fruits ×2, Olives ×2, Pottery
+
+</div>
+
+</div>
 
 ## Trade goods
 

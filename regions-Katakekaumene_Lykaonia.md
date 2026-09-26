@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Katakekaumene Lykaonia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Katakekaumene_Lykaonia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Laodikeia-Katakekaumene](/Tarnholm/ris-wiki/wiki/settlements-Laodikeia-Katakekaumene)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Lycaonian](/Tarnholm/ris-wiki/wiki/religions-lycaonian) 80%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 20% · **Trade goods:** Flax ×2, Copper, Dyes
+
+</div>
+
+</div>
 
 ## Trade goods
 

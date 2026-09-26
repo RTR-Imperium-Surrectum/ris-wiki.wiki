@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Sikelia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Sikelia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Enna](/Tarnholm/ris-wiki/wiki/settlements-Enna)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 70%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 15%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 15% · **Trade goods:** Grain ×3, Spices ×2, Sulphur ×2, Horses
+
+</div>
+
+</div>
 
 ## Trade goods
 

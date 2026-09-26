@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Orgasia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Orgasia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Eukarpia](/Tarnholm/ris-wiki/wiki/settlements-Eukarpia)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 70%, [Phrygian](/Tarnholm/ris-wiki/wiki/religions-phrygian) 30% · **Trade goods:** Fruits, Grapes
+
+</div>
+
+</div>
 
 ## Trade goods
 

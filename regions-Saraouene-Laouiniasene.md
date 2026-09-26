@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Saraouene-Laouiniasene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Saraouene-Laouiniasene.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Anisa](/Tarnholm/ris-wiki/wiki/settlements-Anisa)**, held at the campaign start by [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) 70%, [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 30% · **Trade goods:** Horses ×3, Grain ×2, Sheep ×2, Camels, Copper
+
+</div>
+
+</div>
 
 ## Trade goods
 

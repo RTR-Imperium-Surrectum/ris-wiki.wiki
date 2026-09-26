@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Notia Kolchis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Notia_Kolchis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Sourion](/Tarnholm/ris-wiki/wiki/settlements-Sourion)**, held at the campaign start by [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) 100% · **Trade goods:** Honey ×3, Pitch, Bitumen & Tars ×3, Timber ×2, Grapes
+
+</div>
+
+</div>
 
 ## Trade goods
 

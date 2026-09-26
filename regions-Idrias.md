@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Idrias and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Idrias.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Stratonikeia](/Tarnholm/ris-wiki/wiki/settlements-Stratonikeia)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) 65%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 20%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 15% · **Trade goods:** Stone ×2, Coal, Livestock
+
+</div>
+
+</div>
 
 ## Trade goods
 

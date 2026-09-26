@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Paralia Chaldaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Paralia_Chaldaia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Seleukeia-Erythtreia](/Tarnholm/ris-wiki/wiki/settlements-Seleukeia-Erythtreia)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 70%, [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) 30% · **Trade goods:** Dates ×2, Pitch, Bitumen & Tars ×2, Slave Trade
+
+</div>
+
+</div>
 
 ## Trade goods
 

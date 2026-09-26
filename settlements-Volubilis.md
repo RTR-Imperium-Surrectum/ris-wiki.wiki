@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Mauretania and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Mauretania.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Mauretania](/Tarnholm/ris-wiki/wiki/regions-Mauretania)**, held at the campaign start by [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 5,800 · **Buildings:** 12
+
+</div>
+
+</div>
 
 ## What is already built
 

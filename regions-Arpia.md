@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Arpia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Arpia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Arpis](/Tarnholm/ris-wiki/wiki/settlements-Arpis)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 60%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 30%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 10% · **Trade goods:** Fish ×2, Hemp ×2, Wild Animals ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Erigonia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Erigonia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Stoboi](/Tarnholm/ris-wiki/wiki/settlements-Stoboi)**, held at the campaign start by [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) 80%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 20% · **Trade goods:** Marble ×2, Hemp, Salt
+
+</div>
+
+</div>
 
 ## Trade goods
 

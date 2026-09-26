@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Saguntia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Saguntia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Saguntia](/Tarnholm/ris-wiki/wiki/regions-Saguntia)**, held at the campaign start by [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 6,200 · **Buildings:** 12
+
+</div>
+
+</div>
 
 ## What is already built
 

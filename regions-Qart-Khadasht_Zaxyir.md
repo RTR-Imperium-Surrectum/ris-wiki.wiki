@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Qart-Khadasht Zaxyir and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Qart-Khadasht_Zaxyir.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Karchedonike Neapolis](/Tarnholm/ris-wiki/wiki/settlements-Karchedonike_Neapolis)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 100% · **Trade goods:** Fish ×3, Grain, Honey
+
+</div>
+
+</div>
 
 ## Trade goods
 

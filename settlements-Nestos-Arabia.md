@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Nalhan and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Nalhan.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Nalhan](/Tarnholm/ris-wiki/wiki/regions-Nalhan)**, held at the campaign start by [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 5
+
+</div>
+
+</div>
 
 ## What is already built
 

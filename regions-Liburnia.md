@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Liburnia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Liburnia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Idassa](/Tarnholm/ris-wiki/wiki/settlements-Idassa)**, held at the campaign start by [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) 100% · **Trade goods:** Fish ×2, Olives, Salt
+
+</div>
+
+</div>
 
 ## Trade goods
 

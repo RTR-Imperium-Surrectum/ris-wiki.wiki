@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Qart-Khadasht and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Qart-Khadasht.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Qart-Khadasht](/Tarnholm/ris-wiki/wiki/regions-Qart-Khadasht)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)) — **their capital**.
 
 **Size:** [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) · **Population:** 17,000 · **Buildings:** 16
+
+</div>
+
+</div>
 
 ## What is already built
 

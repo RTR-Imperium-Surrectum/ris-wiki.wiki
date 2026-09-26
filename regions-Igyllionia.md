@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Igyllionia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Igyllionia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Igyllionium](/Tarnholm/ris-wiki/wiki/settlements-Igyllionium)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) 100% · **Trade goods:** Honey ×3, Wild Animals ×3, Perfumes & Medicinal Herbs
+
+</div>
+
+</div>
 
 ## Trade goods
 

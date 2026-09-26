@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Masaesylia Septentrionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Masaesylia_Septentrionalis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Auzea](/Tarnholm/ris-wiki/wiki/settlements-Auzea)**, held at the campaign start by [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 100% · **Trade goods:** Pitch, Bitumen & Tars ×2, Wild Animals ×2, Elephants, Stone
+
+</div>
+
+</div>
 
 ## Trade goods
 

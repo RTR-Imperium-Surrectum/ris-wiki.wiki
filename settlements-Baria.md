@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Bastetania Maritima and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Bastetania_Maritima.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Bastetania Maritima](/Tarnholm/ris-wiki/wiki/regions-Bastetania_Maritima)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,300 · **Buildings:** 7
+
+</div>
+
+</div>
 
 ## What is already built
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Pamphylia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Pamphylia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Side](/Tarnholm/ris-wiki/wiki/settlements-Side)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Pamphylian](/Tarnholm/ris-wiki/wiki/religions-pamphylian) 60%, [Pamphylian Greek](/Tarnholm/ris-wiki/wiki/religions-pamphylian_greek) 40% · **Trade goods:** Olives ×2, Slave Trade ×2, Stone ×2, Fish, Purple Dye
+
+</div>
+
+</div>
 
 ## Trade goods
 

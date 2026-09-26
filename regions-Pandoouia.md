@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Pandoouia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Pandoouia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Alexandreia-Boukephala](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Boukephala)**, held at the campaign start by [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) 80%, [Indo-Greek](/Tarnholm/ris-wiki/wiki/religions-indo_greek) 20% · **Trade goods:** Salt ×5, Elephants ×2, Sulphur ×2, Wild Animals ×2, Gold, Honey
+
+</div>
+
+</div>
 
 ## Trade goods
 

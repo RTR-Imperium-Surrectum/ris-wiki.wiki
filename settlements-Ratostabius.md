@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Siluria and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Siluria.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Siluria](/Tarnholm/ris-wiki/wiki/regions-Siluria)**, held at the campaign start by [Silures](/Tarnholm/ris-wiki/wiki/factions-silures) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 13
+
+</div>
+
+</div>
 
 ## What is already built
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Sordonia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Sordonia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Illiberis-Ruscino](/Tarnholm/ris-wiki/wiki/settlements-Illiberis-Ruscino)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 70%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 30% · **Trade goods:** Flax ×2, Perfumes & Medicinal Herbs
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Shaxalat and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Shaxalat.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Sala](/Tarnholm/ris-wiki/wiki/settlements-Sala)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 60%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 40% · **Trade goods:** Livestock ×2, Grain
+
+</div>
+
+</div>
 
 ## Trade goods
 

@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Arsa and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Arsa.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Arsa](/Tarnholm/ris-wiki/wiki/regions-Arsa)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 8,300 · **Buildings:** 12
+
+</div>
+
+</div>
 
 ## What is already built
 

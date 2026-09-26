@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Qart-Khadasht biShardana and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Qart-Khadasht_biShardana.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Neapolis-Sardinia](/Tarnholm/ris-wiki/wiki/settlements-Neapolis-Sardinia)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 60%, [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 40% · **Trade goods:** Grain ×2, Iron ×2, Lead ×2, Olives
+
+</div>
+
+</div>
 
 ## Trade goods
 

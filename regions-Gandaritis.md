@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Gandaritis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Gandaritis.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Peukelaotis](/Tarnholm/ris-wiki/wiki/settlements-Peukelaotis)**, held at the campaign start by [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) 80%, [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) 15%, [Indo-Greek](/Tarnholm/ris-wiki/wiki/religions-indo_greek) 5% · **Trade goods:** Fruits ×3, Sheep ×3, Grain ×2, Pottery ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

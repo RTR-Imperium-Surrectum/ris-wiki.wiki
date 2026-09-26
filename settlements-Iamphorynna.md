@@ -2,11 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Maidia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Maidia.webp)
+
+<div class="fmeta">
 
 The settlement of the region of **[Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia)**, held at the campaign start by [Maedi](/Tarnholm/ris-wiki/wiki/factions-maedi) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,700 · **Buildings:** 11
+
+</div>
+
+</div>
 
 ## What is already built
 

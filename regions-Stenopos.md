@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Stenopos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Stenopos.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Nymphaion](/Tarnholm/ris-wiki/wiki/settlements-Nymphaion)**, held at the campaign start by [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) 80%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 20% · **Trade goods:** Grapes ×3, Fruits
+
+</div>
+
+</div>
 
 ## Trade goods
 

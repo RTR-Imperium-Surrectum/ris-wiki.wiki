@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Metapontion and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Metapontion.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Metapontum](/Tarnholm/ris-wiki/wiki/settlements-Metapontum)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 80%, [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 20% · **Trade goods:** Grain ×2, Olives ×2
+
+</div>
+
+</div>
 
 ## Trade goods
 

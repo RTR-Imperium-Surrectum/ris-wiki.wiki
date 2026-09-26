@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Lakonikos Kolpos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Lakonikos_Kolpos.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Gytheion](/Tarnholm/ris-wiki/wiki/settlements-Gytheion)**, held at the campaign start by [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 100% · **Trade goods:** Marble ×2, Purple Dye ×2, Olives
+
+</div>
+
+</div>
 
 ## Trade goods
 

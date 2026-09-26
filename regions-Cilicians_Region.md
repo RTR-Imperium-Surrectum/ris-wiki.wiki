@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Cilicians Region and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Cilicians_Region.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Cilicians Settlement](/Tarnholm/ris-wiki/wiki/settlements-Cilicians_Settlement)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) 100%
+
+</div>
+
+</div>
 
 ## Trade goods
 

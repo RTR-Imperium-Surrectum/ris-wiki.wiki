@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Bracarensia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Bracarensia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Bracarium](/Tarnholm/ris-wiki/wiki/settlements-Bracarium)**, held at the campaign start by [Gallaeci](/Tarnholm/ris-wiki/wiki/factions-gallaeci) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 70%, [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 30% · **Trade goods:** Gold ×2, Flax, Timber
+
+</div>
+
+</div>
 
 ## Trade goods
 

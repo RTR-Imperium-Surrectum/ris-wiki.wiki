@@ -2,12 +2,20 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+<div class="fhead">
+
 ![Map of Odessia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Odessia.webp)
+
+<div class="fmeta">
 
 **Its settlement is [Odessos](/Tarnholm/ris-wiki/wiki/settlements-Odessos)**, held at the campaign start by [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 70%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 30% · **Trade goods:** Glass ×2, Sheep ×2, Slave Trade, Grapes
+
+</div>
+
+</div>
 
 ## Trade goods
 
