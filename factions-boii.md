@@ -80,6 +80,8 @@ Boii's homeland is **6** regions. Only there can it install the [Homeland](/Tarn
 
 **Allied with** (4): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cisalpine_boii.png" alt="" width="24" height="24" style="vertical-align:middle"> Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lugii.png" alt="" width="24" height="24" style="vertical-align:middle"> Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/scordisci.png" alt="" width="24" height="24" style="vertical-align:middle"> Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/volcae.png" alt="" width="24" height="24" style="vertical-align:middle"> Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae)
 
+Starting alliances come with a trade agreement where one is possible.
+
 At peace with every other faction.
 
 Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.

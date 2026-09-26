@@ -59,6 +59,8 @@ Iazyges's homeland is **1** region. Only there can it install the [Homeland](/Ta
 
 **Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/rhoxolani.png" alt="" width="24" height="24" style="vertical-align:middle"> Rhoxolani](/Tarnholm/ris-wiki/wiki/factions-rhoxolani) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/royal_sarmatians.png" alt="" width="24" height="24" style="vertical-align:middle"> Royal Sarmatians](/Tarnholm/ris-wiki/wiki/factions-royal_sarmatians)
 
+Starting alliances come with a trade agreement where one is possible.
+
 **At war with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/royal_scythians.png" alt="" width="24" height="24" style="vertical-align:middle"> Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians)
 
 Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.

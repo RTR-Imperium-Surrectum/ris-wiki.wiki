@@ -72,6 +72,8 @@ Getae's homeland is **2** regions. Only there can it install the [Homeland](/Tar
 
 **Allied with** (4): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/crobyzi.png" alt="" width="24" height="24" style="vertical-align:middle"> Crobyzi](/Tarnholm/ris-wiki/wiki/factions-crobyzi) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/histria.png" alt="" width="24" height="24" style="vertical-align:middle"> Histria](/Tarnholm/ris-wiki/wiki/factions-histria) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/triballi.png" alt="" width="24" height="24" style="vertical-align:middle"> Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/tylis.png" alt="" width="24" height="24" style="vertical-align:middle"> Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis)
 
+Starting alliances come with a trade agreement where one is possible.
+
 At peace with every other faction.
 
 Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.

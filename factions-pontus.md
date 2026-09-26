@@ -86,6 +86,8 @@ Pontus's homeland is **3** regions. Only there can it install the [Homeland](/Ta
 
 **Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/galatians.png" alt="" width="24" height="24" style="vertical-align:middle"> Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/heraclea_pontica.png" alt="" width="24" height="24" style="vertical-align:middle"> Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica)
 
+Starting alliances come with a trade agreement where one is possible.
+
 At peace with every other faction.
 
 Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
@@ -96,7 +98,7 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 |---|---|---:|
 | Mithridates | General | 65 |
 | Ariobarzanes | General | 30 |
-| Dolazelmis | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/odrysians.png" alt="" width="24" height="24" style="vertical-align:middle"> Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) | 44 |
+| Dolazelmis | General | 44 |
 | Sapos | General | 24 |
 | Lotoxes | General | 46 |
 | Rostam | General | 23 |

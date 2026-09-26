@@ -146,9 +146,11 @@ Rome's homeland is **1** region. Only there can it install the [Homeland](/Tarnh
 
 ## Starting diplomacy
 
-**Allied with** (5): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bruttians.png" alt="" width="24" height="24" style="vertical-align:middle"> Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/capua.png" alt="" width="24" height="24" style="vertical-align:middle"> Capua](/Tarnholm/ris-wiki/wiki/factions-capua) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/samnites.png" alt="" width="24" height="24" style="vertical-align:middle"> Samnites](/Tarnholm/ris-wiki/wiki/factions-samnites) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/taras.png" alt="" width="24" height="24" style="vertical-align:middle"> Taras](/Tarnholm/ris-wiki/wiki/factions-taras) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/volsinii.png" alt="" width="24" height="24" style="vertical-align:middle"> Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii)
+**Protectorates** (6): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bruttians.png" alt="" width="24" height="24" style="vertical-align:middle"> Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/capua.png" alt="" width="24" height="24" style="vertical-align:middle"> Capua](/Tarnholm/ris-wiki/wiki/factions-capua) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lucanians.png" alt="" width="24" height="24" style="vertical-align:middle"> Lucanians](/Tarnholm/ris-wiki/wiki/factions-lucanians) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/samnites.png" alt="" width="24" height="24" style="vertical-align:middle"> Samnites](/Tarnholm/ris-wiki/wiki/factions-samnites) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/taras.png" alt="" width="24" height="24" style="vertical-align:middle"> Taras](/Tarnholm/ris-wiki/wiki/factions-taras) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/volsinii.png" alt="" width="24" height="24" style="vertical-align:middle"> Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii)
 
 **At war with** (4): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/italics.png" alt="" width="24" height="24" style="vertical-align:middle"> Italics](/Tarnholm/ris-wiki/wiki/factions-italics) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_rebels_1.png" alt="" width="24" height="24" style="vertical-align:middle"> Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_rebels_2.png" alt="" width="24" height="24" style="vertical-align:middle"> Roman Rebels (second civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/roman_senate.png" alt="" width="24" height="24" style="vertical-align:middle"> The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+
+No other allies.
 
 Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
@@ -171,7 +173,7 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Gaius Genucius Clepsina | General | 49 |
 | Lucius Genucius Clepsina | General | 44 |
 | Bouzos | General | 31 |
-| Eumedes | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/athens.png" alt="" width="24" height="24" style="vertical-align:middle"> Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | 23 |
+| Eumedes | General | 23 |
 | Sextus Quinctilius Varus | General | 23 |
 | Decius Iunius Pennus | General | 38 |
 | Spurius Cassius Longinus | General | 46 |
@@ -180,8 +182,8 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Lucius Cornelius Scipio | General | 32 |
 | Niumpsis | General | 42 |
 | Statiis | General | 39 |
-| Timochares | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/athens.png" alt="" width="24" height="24" style="vertical-align:middle"> Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | 35 |
-| Nossis | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/athens.png" alt="" width="24" height="24" style="vertical-align:middle"> Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | 40 |
+| Timochares | General | 35 |
+| Nossis | General | 40 |
 | Vibius Sallustius Crispus | General | 22 |
 | Tiberius Sempronius Gracchus | General | 29 |
 | Leophron | General | 23 |

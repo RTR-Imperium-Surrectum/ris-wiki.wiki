@@ -65,6 +65,8 @@ Heraclea Pontica's homeland is **1** region. Only there can it install the [Home
 
 **Allied with** (6): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bithynia.png" alt="" width="24" height="24" style="vertical-align:middle"> Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/byzantium.png" alt="" width="24" height="24" style="vertical-align:middle"> Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chersonesus.png" alt="" width="24" height="24" style="vertical-align:middle"> Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cius.png" alt="" width="24" height="24" style="vertical-align:middle"> Cius](/Tarnholm/ris-wiki/wiki/factions-cius) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/pontus.png" alt="" width="24" height="24" style="vertical-align:middle"> Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sinope.png" alt="" width="24" height="24" style="vertical-align:middle"> Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope)
 
+Starting alliances come with a trade agreement where one is possible.
+
 At peace with every other faction.
 
 Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.

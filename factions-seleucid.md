@@ -417,6 +417,8 @@ Seleucid Empire's homeland is **17** regions. Only there can it install the [Hom
 
 **Allied with** (15): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/antigonid.png" alt="" width="24" height="24" style="vertical-align:middle"> Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/arados.png" alt="" width="24" height="24" style="vertical-align:middle"> Arados](/Tarnholm/ris-wiki/wiki/factions-arados) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/armenia.png" alt="" width="24" height="24" style="vertical-align:middle"> Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bactria.png" alt="" width="24" height="24" style="vertical-align:middle"> Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cappadocia.png" alt="" width="24" height="24" style="vertical-align:middle"> Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cyrene.png" alt="" width="24" height="24" style="vertical-align:middle"> Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cyzicus.png" alt="" width="24" height="24" style="vertical-align:middle"> Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/odrysians.png" alt="" width="24" height="24" style="vertical-align:middle"> Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/palmyra.png" alt="" width="24" height="24" style="vertical-align:middle"> Palmyra](/Tarnholm/ris-wiki/wiki/factions-palmyra) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/paphlagonia.png" alt="" width="24" height="24" style="vertical-align:middle"> Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/pergamon.png" alt="" width="24" height="24" style="vertical-align:middle"> Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/persis.png" alt="" width="24" height="24" style="vertical-align:middle"> Persis](/Tarnholm/ris-wiki/wiki/factions-persis) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/priene.png" alt="" width="24" height="24" style="vertical-align:middle"> Priene](/Tarnholm/ris-wiki/wiki/factions-priene) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/seleucid_rebels.png" alt="" width="24" height="24" style="vertical-align:middle"> Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sophene.png" alt="" width="24" height="24" style="vertical-align:middle"> Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene)
 
+Starting alliances come with a trade agreement where one is possible.
+
 **At war with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bithynia.png" alt="" width="24" height="24" style="vertical-align:middle"> Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/seleucid_rebels2.png" alt="" width="24" height="24" style="vertical-align:middle"> Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
@@ -432,10 +434,10 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Banabelos | General | 51 |
 | Andromachos | General | 20 |
 | Antiochos | General | 16 |
-| Andragoras | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/parni.png" alt="" width="24" height="24" style="vertical-align:middle"> Parni](/Tarnholm/ris-wiki/wiki/factions-parni) | 30 |
+| Andragoras | General | 30 |
 | Antipatros | General | 42 |
 | Nenis | General | 55 |
-| Smerdis | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cappadocia.png" alt="" width="24" height="24" style="vertical-align:middle"> Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | 45 |
+| Smerdis | General | 45 |
 | Karos | General | 31 |
 | Baias | General | 26 |
 | Timarchos | General | 22 |
@@ -445,7 +447,7 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Gyras | General | 32 |
 | Kleades | General | 47 |
 | Leonatos | General | 36 |
-| Anu-uballit-Nikarchos | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/parni.png" alt="" width="24" height="24" style="vertical-align:middle"> Parni](/Tarnholm/ris-wiki/wiki/factions-parni) | 24 |
+| Anu-uballit-Nikarchos | General | 24 |
 | Kassandros | General | 42 |
 | Theodotas | General | 45 |
 | Paramonos | General | 27 |
@@ -457,21 +459,21 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Metrophanes | General | 38 |
 | Kotys | General | 45 |
 | Nikandros | General | 32 |
-| Omanes | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/parni.png" alt="" width="24" height="24" style="vertical-align:middle"> Parni](/Tarnholm/ris-wiki/wiki/factions-parni) | 22 |
+| Omanes | General | 22 |
 | Alexandros | General | 29 |
 | Anchises | General | 53 |
-| Deiotaros | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/galatians.png" alt="" width="24" height="24" style="vertical-align:middle"> Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | 60 |
-| Aioiorix | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/galatians.png" alt="" width="24" height="24" style="vertical-align:middle"> Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | 39 |
+| Deiotaros | General | 60 |
+| Aioiorix | General | 39 |
 | Ptolemaios | General | 44 |
 | Antipatros | General | 40 |
 | Aristoxenos | General | 31 |
 | Asphalion | General | 32 |
-| Baalyathon | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/carthage.png" alt="" width="24" height="24" style="vertical-align:middle"> Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 33 |
+| Baalyathon | General | 33 |
 | Abantidas | General | 27 |
 | Paterinos | General | 28 |
 | Kallisthenes | General | 37 |
 | Kleitos | General | 28 |
-| Anu-ikshur | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/parni.png" alt="" width="24" height="24" style="vertical-align:middle"> Parni](/Tarnholm/ris-wiki/wiki/factions-parni) | 50 |
+| Anu-ikshur | General | 50 |
 | Admatos | General | 27 |
 | Kamnaskires | General | 33 |
 | Philotas | General | 27 |
@@ -485,8 +487,8 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Dionysios | General | 30 |
 | Lachares | General | 43 |
 | Tychasios | General | 25 |
-| Mithres | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/parni.png" alt="" width="24" height="24" style="vertical-align:middle"> Parni](/Tarnholm/ris-wiki/wiki/factions-parni) | 33 |
-| Midas | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/selge.png" alt="" width="24" height="24" style="vertical-align:middle"> Selge](/Tarnholm/ris-wiki/wiki/factions-selge) | 33 |
+| Mithres | General | 33 |
+| Midas | General | 33 |
 | Papas | General | 21 |
 | Patophates | General | 46 |
 | Dosiades | General | 35 |
@@ -494,8 +496,8 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Melanthios | General | 47 |
 | Menippos | General | 30 |
 | Asitawada | General | 30 |
-| Dryenes | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cappadocia.png" alt="" width="24" height="24" style="vertical-align:middle"> Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | 44 |
-| Kousios | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cappadocia.png" alt="" width="24" height="24" style="vertical-align:middle"> Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | 41 |
+| Dryenes | General | 44 |
+| Kousios | General | 41 |
 | Mylleas | General | 32 |
 | Diagoras | General | 40 |
 | Damasos | General | 31 |

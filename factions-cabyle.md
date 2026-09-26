@@ -59,6 +59,8 @@ Cabyle's homeland is **1** region. Only there can it install the [Homeland](/Tar
 
 **Allied with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/antigonid.png" alt="" width="24" height="24" style="vertical-align:middle"> Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/asti.png" alt="" width="24" height="24" style="vertical-align:middle"> Asti](/Tarnholm/ris-wiki/wiki/factions-asti) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/odrysians.png" alt="" width="24" height="24" style="vertical-align:middle"> Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians)
 
+Starting alliances come with a trade agreement where one is possible.
+
 **At war with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/galatians.png" alt="" width="24" height="24" style="vertical-align:middle"> Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/tylis.png" alt="" width="24" height="24" style="vertical-align:middle"> Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis)
 
 Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.

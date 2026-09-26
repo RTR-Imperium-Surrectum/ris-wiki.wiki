@@ -74,6 +74,8 @@ Tylis's homeland is **1** region. Only there can it install the [Homeland](/Tarn
 
 **Allied with** (4): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/byzantium.png" alt="" width="24" height="24" style="vertical-align:middle"> Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/galatians.png" alt="" width="24" height="24" style="vertical-align:middle"> Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/getae.png" alt="" width="24" height="24" style="vertical-align:middle"> Getae](/Tarnholm/ris-wiki/wiki/factions-getae) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/scordisci.png" alt="" width="24" height="24" style="vertical-align:middle"> Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci)
 
+Starting alliances come with a trade agreement where one is possible.
+
 **At war with** (4): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/asti.png" alt="" width="24" height="24" style="vertical-align:middle"> Asti](/Tarnholm/ris-wiki/wiki/factions-asti) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cabyle.png" alt="" width="24" height="24" style="vertical-align:middle"> Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/odrysians.png" alt="" width="24" height="24" style="vertical-align:middle"> Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/seleucid_rebels.png" alt="" width="24" height="24" style="vertical-align:middle"> Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
@@ -86,7 +88,7 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Kerethrios | General | 43 |
 | Komontorios | General | 47 |
 | Kersibaulos | General | 23 |
-| Eptenis | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/odrysians.png" alt="" width="24" height="24" style="vertical-align:middle"> Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) | 20 |
+| Eptenis | General | 20 |
 
 ## Reforms
 

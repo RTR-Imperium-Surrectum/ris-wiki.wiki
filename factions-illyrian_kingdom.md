@@ -71,6 +71,8 @@ Illyrian Kingdom's homeland is **1** region. Only there can it install the [Home
 
 **Allied with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/antigonid.png" alt="" width="24" height="24" style="vertical-align:middle"> Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ardiaei.png" alt="" width="24" height="24" style="vertical-align:middle"> Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/labeatae.png" alt="" width="24" height="24" style="vertical-align:middle"> Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae)
 
+Starting alliances come with a trade agreement where one is possible.
+
 **At war with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/epirus.png" alt="" width="24" height="24" style="vertical-align:middle"> Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus)
 
 Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.

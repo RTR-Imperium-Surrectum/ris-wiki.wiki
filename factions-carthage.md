@@ -195,6 +195,8 @@ Carthage's homeland is **1** region. Only there can it install the [Homeland](/T
 
 **Allied with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/gades.png" alt="" width="24" height="24" style="vertical-align:middle"> Gades](/Tarnholm/ris-wiki/wiki/factions-gades) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/masaesyli.png" alt="" width="24" height="24" style="vertical-align:middle"> Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/massylii.png" alt="" width="24" height="24" style="vertical-align:middle"> Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii)
 
+Starting alliances come with a trade agreement where one is possible.
+
 At peace with every other faction.
 
 Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
@@ -204,7 +206,7 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Name | Role | Age |
 |---|---|---:|
 | Hanno | General | 40 |
-| Exainetos | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/athens.png" alt="" width="24" height="24" style="vertical-align:middle"> Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | 20 |
+| Exainetos | General | 20 |
 | Hanno | General | 35 |
 | Yahua | Admiral | 25 |
 | Hannibal | General | 25 |

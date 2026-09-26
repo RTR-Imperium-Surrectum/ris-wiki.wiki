@@ -328,6 +328,8 @@ Ptolemaic Empire's homeland is **17** regions. Only there can it install the [Ho
 
 **Allied with** (12): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/achaea.png" alt="" width="24" height="24" style="vertical-align:middle"> Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/arados.png" alt="" width="24" height="24" style="vertical-align:middle"> Arados](/Tarnholm/ris-wiki/wiki/factions-arados) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/athens.png" alt="" width="24" height="24" style="vertical-align:middle"> Athens](/Tarnholm/ris-wiki/wiki/factions-athens) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bithynia.png" alt="" width="24" height="24" style="vertical-align:middle"> Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/chios.png" alt="" width="24" height="24" style="vertical-align:middle"> Chios](/Tarnholm/ris-wiki/wiki/factions-chios) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/elis.png" alt="" width="24" height="24" style="vertical-align:middle"> Elis](/Tarnholm/ris-wiki/wiki/factions-elis) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lyttos.png" alt="" width="24" height="24" style="vertical-align:middle"> Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/miletus.png" alt="" width="24" height="24" style="vertical-align:middle"> Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/nabataea.png" alt="" width="24" height="24" style="vertical-align:middle"> Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sidon.png" alt="" width="24" height="24" style="vertical-align:middle"> Sidon](/Tarnholm/ris-wiki/wiki/factions-sidon) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sparta.png" alt="" width="24" height="24" style="vertical-align:middle"> Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/tyre.png" alt="" width="24" height="24" style="vertical-align:middle"> Tyre](/Tarnholm/ris-wiki/wiki/factions-tyre)
 
+Starting alliances come with a trade agreement where one is possible.
+
 **At war with** (4): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cyrene.png" alt="" width="24" height="24" style="vertical-align:middle"> Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/egypt.png" alt="" width="24" height="24" style="vertical-align:middle"> Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/kush.png" alt="" width="24" height="24" style="vertical-align:middle"> Kush](/Tarnholm/ris-wiki/wiki/factions-kush) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ptolemaic_rebels.png" alt="" width="24" height="24" style="vertical-align:middle"> Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
@@ -341,7 +343,7 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Ptolemy | General | 20 |
 | Timarchos | General | 40 |
 | Ptolemaios | General | 20 |
-| Nactanebo | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/egypt.png" alt="" width="24" height="24" style="vertical-align:middle"> Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt) | 70 |
+| Nactanebo | General | 70 |
 | Aristolaos | General | 40 |
 | Ptolemaios | General | 33 |
 | Aristeas | General | 30 |
@@ -387,7 +389,7 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Euphrainetos | General | 42 |
 | Aphrodisios | General | 34 |
 | Leonides | General | 60 |
-| Dotari | General from [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/selge.png" alt="" width="24" height="24" style="vertical-align:middle"> Selge](/Tarnholm/ris-wiki/wiki/factions-selge) | 38 |
+| Dotari | General | 38 |
 | Ijeri | General | 47 |
 | Lysitheides | General | 26 |
 | Damasos | General | 24 |

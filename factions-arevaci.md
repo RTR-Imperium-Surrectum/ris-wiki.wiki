@@ -75,6 +75,8 @@ Arevaci's homeland is **5** regions. Only there can it install the [Homeland](/T
 
 **Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/belli.png" alt="" width="24" height="24" style="vertical-align:middle"> Belli](/Tarnholm/ris-wiki/wiki/factions-belli)
 
+Starting alliances come with a trade agreement where one is possible.
+
 At peace with every other faction.
 
 Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
