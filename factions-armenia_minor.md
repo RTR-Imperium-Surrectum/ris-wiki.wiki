@@ -65,7 +65,7 @@ Armenia Minor's homeland is **3** regions. Only there can it install the [Homela
 
 **Allied with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/armenia.png" alt="" width="24" height="24" style="vertical-align:middle"> Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cappadocia.png" alt="" width="24" height="24" style="vertical-align:middle"> Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sophene.png" alt="" width="24" height="24" style="vertical-align:middle"> Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene)
 
-Starting alliances come with a trade agreement where one is possible.
+**Trade agreements with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/armenia.png" alt="" width="24" height="24" style="vertical-align:middle"> Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cappadocia.png" alt="" width="24" height="24" style="vertical-align:middle"> Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sophene.png" alt="" width="24" height="24" style="vertical-align:middle"> Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene)
 
 At peace with every other faction.
 

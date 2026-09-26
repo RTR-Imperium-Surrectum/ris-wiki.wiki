@@ -62,7 +62,7 @@ Belli's homeland is **3** regions. Only there can it install the [Homeland](/Tar
 
 **Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/arevaci.png" alt="" width="24" height="24" style="vertical-align:middle"> Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci)
 
-Starting alliances come with a trade agreement where one is possible.
+**Trade agreements with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/arevaci.png" alt="" width="24" height="24" style="vertical-align:middle"> Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci)
 
 At peace with every other faction.
 

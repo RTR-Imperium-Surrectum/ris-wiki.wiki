@@ -65,7 +65,7 @@ Bituriges's homeland is **3** regions. Only there can it install the [Homeland](
 
 **Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/aedui.png" alt="" width="24" height="24" style="vertical-align:middle"> Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/arverni.png" alt="" width="24" height="24" style="vertical-align:middle"> Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni)
 
-Starting alliances come with a trade agreement where one is possible.
+**Trade agreements with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/aedui.png" alt="" width="24" height="24" style="vertical-align:middle"> Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/arverni.png" alt="" width="24" height="24" style="vertical-align:middle"> Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni)
 
 At peace with every other faction.
 

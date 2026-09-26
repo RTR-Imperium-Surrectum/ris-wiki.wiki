@@ -62,7 +62,7 @@ Paeonia's homeland is **5** regions. Only there can it install the [Homeland](/T
 
 **Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/antigonid.png" alt="" width="24" height="24" style="vertical-align:middle"> Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid)
 
-Starting alliances come with a trade agreement where one is possible.
+**Trade agreements with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/antigonid.png" alt="" width="24" height="24" style="vertical-align:middle"> Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid)
 
 **At war with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/scordisci.png" alt="" width="24" height="24" style="vertical-align:middle"> Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci)
 

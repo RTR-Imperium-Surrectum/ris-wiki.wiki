@@ -40,7 +40,7 @@ Cilician Pirates's homeland is **2** regions. Only there can it install the [Hom
 
 ## Starting diplomacy
 
-Cilician Pirates begins the campaign allied to no one and at peace with every other faction.
+Cilician Pirates begins the campaign with no allies, no trade agreements and no wars.
 
 Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 

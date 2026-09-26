@@ -65,7 +65,7 @@ Acarnanian League's homeland is **2** regions. Only there can it install the [Ho
 
 **Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/aetolia.png" alt="" width="24" height="24" style="vertical-align:middle"> Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/epirus.png" alt="" width="24" height="24" style="vertical-align:middle"> Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus)
 
-Starting alliances come with a trade agreement where one is possible.
+**Trade agreements with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/aetolia.png" alt="" width="24" height="24" style="vertical-align:middle"> Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/epirus.png" alt="" width="24" height="24" style="vertical-align:middle"> Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus)
 
 At peace with every other faction.
 

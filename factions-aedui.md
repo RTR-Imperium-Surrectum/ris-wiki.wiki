@@ -79,7 +79,7 @@ Aedui's homeland is **2** regions. Only there can it install the [Homeland](/Tar
 
 **Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bituriges.png" alt="" width="24" height="24" style="vertical-align:middle"> Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/senones.png" alt="" width="24" height="24" style="vertical-align:middle"> Senones](/Tarnholm/ris-wiki/wiki/factions-senones)
 
-Starting alliances come with a trade agreement where one is possible.
+**Trade agreements with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bituriges.png" alt="" width="24" height="24" style="vertical-align:middle"> Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/senones.png" alt="" width="24" height="24" style="vertical-align:middle"> Senones](/Tarnholm/ris-wiki/wiki/factions-senones)
 
 At peace with every other faction.
 

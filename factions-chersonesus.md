@@ -62,7 +62,7 @@ Chersonesus's homeland is **1** region. Only there can it install the [Homeland]
 
 **Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/heraclea_pontica.png" alt="" width="24" height="24" style="vertical-align:middle"> Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/olbia.png" alt="" width="24" height="24" style="vertical-align:middle"> Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia)
 
-Starting alliances come with a trade agreement where one is possible.
+**Trade agreements with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/heraclea_pontica.png" alt="" width="24" height="24" style="vertical-align:middle"> Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/olbia.png" alt="" width="24" height="24" style="vertical-align:middle"> Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia)
 
 At peace with every other faction.
 

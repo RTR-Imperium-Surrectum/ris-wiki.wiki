@@ -86,7 +86,7 @@ Pontus's homeland is **3** regions. Only there can it install the [Homeland](/Ta
 
 **Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/galatians.png" alt="" width="24" height="24" style="vertical-align:middle"> Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/heraclea_pontica.png" alt="" width="24" height="24" style="vertical-align:middle"> Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica)
 
-Starting alliances come with a trade agreement where one is possible.
+**Trade agreements with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/galatians.png" alt="" width="24" height="24" style="vertical-align:middle"> Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/heraclea_pontica.png" alt="" width="24" height="24" style="vertical-align:middle"> Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica)
 
 At peace with every other faction.
 

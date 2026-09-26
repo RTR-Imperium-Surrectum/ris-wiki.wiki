@@ -77,7 +77,7 @@ Massalia's homeland is **3** regions. Only there can it install the [Homeland](/
 
 **Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/emporion.png" alt="" width="24" height="24" style="vertical-align:middle"> Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion)
 
-Starting alliances come with a trade agreement where one is possible.
+**Trade agreements with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/emporion.png" alt="" width="24" height="24" style="vertical-align:middle"> Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion)
 
 At peace with every other faction.
 

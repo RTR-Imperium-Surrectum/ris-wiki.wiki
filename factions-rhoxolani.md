@@ -59,7 +59,7 @@ Rhoxolani's homeland is **1** region. Only there can it install the [Homeland](/
 
 **Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/iazyges.png" alt="" width="24" height="24" style="vertical-align:middle"> Iazyges](/Tarnholm/ris-wiki/wiki/factions-iazyges) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/royal_sarmatians.png" alt="" width="24" height="24" style="vertical-align:middle"> Royal Sarmatians](/Tarnholm/ris-wiki/wiki/factions-royal_sarmatians)
 
-Starting alliances come with a trade agreement where one is possible.
+**Trade agreements with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/iazyges.png" alt="" width="24" height="24" style="vertical-align:middle"> Iazyges](/Tarnholm/ris-wiki/wiki/factions-iazyges) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/royal_sarmatians.png" alt="" width="24" height="24" style="vertical-align:middle"> Royal Sarmatians](/Tarnholm/ris-wiki/wiki/factions-royal_sarmatians)
 
 **At war with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/royal_scythians.png" alt="" width="24" height="24" style="vertical-align:middle"> Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians)
 

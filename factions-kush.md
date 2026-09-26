@@ -90,8 +90,6 @@ Kush's homeland is **8** regions. Only there can it install the [Homeland](/Tarn
 
 **At war with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ptolemaic.png" alt="" width="24" height="24" style="vertical-align:middle"> Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic)
 
-Allied to no one.
-
 Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
 ## Starting characters

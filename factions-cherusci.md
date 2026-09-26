@@ -57,7 +57,7 @@ Cherusci's homeland is **1** region. Only there can it install the [Homeland](/T
 
 ## Starting diplomacy
 
-Cherusci begins the campaign allied to no one and at peace with every other faction.
+Cherusci begins the campaign with no allies, no trade agreements and no wars.
 
 Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 

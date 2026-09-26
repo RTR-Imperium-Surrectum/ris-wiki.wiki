@@ -71,7 +71,7 @@ Minaeans's homeland is **6** regions. Only there can it install the [Homeland](/
 
 **Allied with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/hadhramaut.png" alt="" width="24" height="24" style="vertical-align:middle"> Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/himyar.png" alt="" width="24" height="24" style="vertical-align:middle"> Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/qataban.png" alt="" width="24" height="24" style="vertical-align:middle"> Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban)
 
-Starting alliances come with a trade agreement where one is possible.
+**Trade agreements with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/hadhramaut.png" alt="" width="24" height="24" style="vertical-align:middle"> Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/himyar.png" alt="" width="24" height="24" style="vertical-align:middle"> Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/qataban.png" alt="" width="24" height="24" style="vertical-align:middle"> Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban)
 
 At peace with every other faction.
 

@@ -85,7 +85,7 @@ Belgae's homeland is **5** regions. Only there can it install the [Homeland](/Ta
 
 **Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cantiaci.png" alt="" width="24" height="24" style="vertical-align:middle"> Cantiaci](/Tarnholm/ris-wiki/wiki/factions-cantiaci)
 
-Starting alliances come with a trade agreement where one is possible.
+**Trade agreements with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cantiaci.png" alt="" width="24" height="24" style="vertical-align:middle"> Cantiaci](/Tarnholm/ris-wiki/wiki/factions-cantiaci)
 
 **At war with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/aulerci.png" alt="" width="24" height="24" style="vertical-align:middle"> Aulerci](/Tarnholm/ris-wiki/wiki/factions-aulerci)
 

@@ -65,7 +65,7 @@ Himyar's homeland is **3** regions. Only there can it install the [Homeland](/Ta
 
 **Allied with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/hadhramaut.png" alt="" width="24" height="24" style="vertical-align:middle"> Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/minaeans.png" alt="" width="24" height="24" style="vertical-align:middle"> Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/qataban.png" alt="" width="24" height="24" style="vertical-align:middle"> Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban)
 
-Starting alliances come with a trade agreement where one is possible.
+**Trade agreements with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/hadhramaut.png" alt="" width="24" height="24" style="vertical-align:middle"> Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/minaeans.png" alt="" width="24" height="24" style="vertical-align:middle"> Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/qataban.png" alt="" width="24" height="24" style="vertical-align:middle"> Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban)
 
 **At war with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/saba.png" alt="" width="24" height="24" style="vertical-align:middle"> Saba](/Tarnholm/ris-wiki/wiki/factions-saba)
 

@@ -59,7 +59,7 @@ Histria's homeland is **1** region. Only there can it install the [Homeland](/Ta
 
 **Allied with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/getae.png" alt="" width="24" height="24" style="vertical-align:middle"> Getae](/Tarnholm/ris-wiki/wiki/factions-getae) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/olbia.png" alt="" width="24" height="24" style="vertical-align:middle"> Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/pentapolis.png" alt="" width="24" height="24" style="vertical-align:middle"> Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis)
 
-Starting alliances come with a trade agreement where one is possible.
+**Trade agreements with** (3): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/getae.png" alt="" width="24" height="24" style="vertical-align:middle"> Getae](/Tarnholm/ris-wiki/wiki/factions-getae) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/olbia.png" alt="" width="24" height="24" style="vertical-align:middle"> Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/pentapolis.png" alt="" width="24" height="24" style="vertical-align:middle"> Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis)
 
 At peace with every other faction.
 

@@ -65,7 +65,7 @@ Aulerci's homeland is **2** regions. Only there can it install the [Homeland](/T
 
 **Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/osismii.png" alt="" width="24" height="24" style="vertical-align:middle"> Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii)
 
-Starting alliances come with a trade agreement where one is possible.
+**Trade agreements with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/osismii.png" alt="" width="24" height="24" style="vertical-align:middle"> Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii)
 
 **At war with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/belgae.png" alt="" width="24" height="24" style="vertical-align:middle"> Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae)
 

@@ -82,7 +82,7 @@ Volcae's homeland is **6** regions. Only there can it install the [Homeland](/Ta
 
 **Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/boii.png" alt="" width="24" height="24" style="vertical-align:middle"> Boii](/Tarnholm/ris-wiki/wiki/factions-boii)
 
-Starting alliances come with a trade agreement where one is possible.
+**Trade agreements with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/boii.png" alt="" width="24" height="24" style="vertical-align:middle"> Boii](/Tarnholm/ris-wiki/wiki/factions-boii)
 
 At peace with every other faction.
 

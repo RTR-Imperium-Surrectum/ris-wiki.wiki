@@ -59,7 +59,7 @@ Lacetani's homeland is **1** region. Only there can it install the [Homeland](/T
 
 **Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ilergetes.png" alt="" width="24" height="24" style="vertical-align:middle"> Ilergetes](/Tarnholm/ris-wiki/wiki/factions-ilergetes)
 
-Starting alliances come with a trade agreement where one is possible.
+**Trade agreements with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ilergetes.png" alt="" width="24" height="24" style="vertical-align:middle"> Ilergetes](/Tarnholm/ris-wiki/wiki/factions-ilergetes)
 
 At peace with every other faction.
 

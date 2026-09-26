@@ -65,7 +65,7 @@ Norici's homeland is **3** regions. Only there can it install the [Homeland](/Ta
 
 **Allied with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/taurisci.png" alt="" width="24" height="24" style="vertical-align:middle"> Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci)
 
-Starting alliances come with a trade agreement where one is possible.
+**Trade agreements with** (1): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/taurisci.png" alt="" width="24" height="24" style="vertical-align:middle"> Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci)
 
 At peace with every other faction.
 

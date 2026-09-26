@@ -68,7 +68,7 @@ Gortyn's homeland is **1** region. Only there can it install the [Homeland](/Tar
 
 **Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cyrene.png" alt="" width="24" height="24" style="vertical-align:middle"> Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sparta.png" alt="" width="24" height="24" style="vertical-align:middle"> Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta)
 
-Starting alliances come with a trade agreement where one is possible.
+**Trade agreements with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cyrene.png" alt="" width="24" height="24" style="vertical-align:middle"> Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sparta.png" alt="" width="24" height="24" style="vertical-align:middle"> Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta)
 
 At peace with every other faction.
 

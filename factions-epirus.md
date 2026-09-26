@@ -99,7 +99,7 @@ Epirus's homeland is **7** regions. Only there can it install the [Homeland](/Ta
 
 **Allied with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/acarnania.png" alt="" width="24" height="24" style="vertical-align:middle"> Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/aetolia.png" alt="" width="24" height="24" style="vertical-align:middle"> Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia)
 
-Starting alliances come with a trade agreement where one is possible.
+**Trade agreements with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/acarnania.png" alt="" width="24" height="24" style="vertical-align:middle"> Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/aetolia.png" alt="" width="24" height="24" style="vertical-align:middle"> Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia)
 
 **At war with** (2): [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/antigonid.png" alt="" width="24" height="24" style="vertical-align:middle"> Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/illyrian_kingdom.png" alt="" width="24" height="24" style="vertical-align:middle"> Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom)
 
