@@ -22,7 +22,7 @@ In 404 BC, the Achaemenid usurper Kyros the Younger (423-401 BC) recruited the f
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 41 | `████████··` 77% |
@@ -30,11 +30,9 @@ In 404 BC, the Achaemenid usurper Kyros the Younger (423-401 BC) recruited the f
 |   · defence skill | 26 | `████████··` 78% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | low | |
-| Training | highly_trained | |
-| Recruitment cost | 2,470 dn | `███████···` 68% |
+| Discipline | Low | |
+| Training | Highly trained | |
 | Upkeep per turn | 603 dn | `████······` 41% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -44,8 +42,7 @@ In 404 BC, the Achaemenid usurper Kyros the Younger (423-401 BC) recruited the f
 | Charge bonus | 13 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | light_spear · spear_bonus_8 | — |
-| Min delay between blows | 25 | — |
+| Properties | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry | — |
 
 ### Defence
 
@@ -55,31 +52,32 @@ In 404 BC, the Achaemenid usurper Kyros the Younger (423-401 BC) recruited the f
 | Armour | 10 | — |
 | Defence skill | 26 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -1 / -1 / -4 / -1 |
-| Heat penalty | 1 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.12 |
-| Formation: close / loose | 1 x 1.05 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 1 |
+| Collision mass per man (1.0 is normal) | 1.12 |
+| Spacing between men: close / loose | 1 × 1.05 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -90,7 +88,7 @@ offered by **11 pools** covering **215 regions**, at **3,090–3,461 dn** to hir
 
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
-Some pools additionally restrict it to [Asti](/Tarnholm/ris-wiki/wiki/factions-asti) · [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) · [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta).
+Some pools additionally restrict it to [Asti](/Tarnholm/ris-wiki/wiki/factions-asti) · [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) · [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta).
 
 <details>
 <summary>The 215 regions where this unit appears in a mercenary pool</summary>
@@ -100,8 +98,5 @@ Some pools additionally restrict it to [Asti](/Tarnholm/ris-wiki/wiki/factions-a
 _…and 175 more._
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -41,19 +41,10 @@ The trader knows the worth of each dazzling piece, even if the gods might shed m
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Barter or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the amber resource
-- no building tagged `urban_exploits` is built or queued here (`no_other_urban_exploits`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market trader and nobuilding and resource amber and no_other_urban_exploits and requires_gov`
-
-</details>
+- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Amber](/Tarnholm/ris-wiki/wiki/goods-amber)
+- Only one urban industry building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -83,18 +74,9 @@ The gods may weep, but the traders certainly won't.
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Market or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the amber resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market market and nobuilding and resource amber and requires_gov`
-
-</details>
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Amber](/Tarnholm/ris-wiki/wiki/goods-amber)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -122,38 +104,15 @@ The amber trade has grown so lucrative that other regions now look on with envy,
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the amber resource
-- anywhere in your empire does not have the hidden resource `amber_supply_built` (`not_amber_supply_built`)
-- Direct Rule or Homeland
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market forum and nobuilding and resource amber and not_amber_supply_built and direct_govs`
-
-</details>
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Amber](/Tarnholm/ris-wiki/wiki/goods-amber)
+- No [Amber Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) is built anywhere in your empire
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
 - +4 trade income
 - +1 population growth
 - +3 public order (happiness)
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (5)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `direct_govs` | `building_present governmentC or building_present governmentD` |
-| `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_amber_supply_built` | `not hidden_resource amber_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

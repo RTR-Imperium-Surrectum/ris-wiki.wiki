@@ -23,11 +23,11 @@ Acquisition is tied to the trait: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/tra
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `AgentType = family and RemainingMPPercentage > 90 and not FactionType antigonid and not FactionType greeks and not FactionType sparta and not FactionType pergamon and not FactionType seleucid and Trait KindRuler > 0` |
+| ending a turn in a settlement | 2% | is a family member · over 90% of his movement left · does not belong to Antigonid Kingdom · does not belong to Greek City States · does not belong to Sparta · does not belong to Pergamon · does not belong to Seleucid Empire · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) |
 
 </details>
 
@@ -42,14 +42,14 @@ Acquisition is tied to the trait: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/tra
 > Rome is the biggest threat to world's balance of power even without a new Alexander. Those who witness how they fight and what they think know this best.
 
 <details>
-<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 1% | `IsGeneral and not FactionwideAncillaryExists Observer_on_Romans and WorldwideAncillaryExists marius and I_NumberOfSettlements romans_julii > 80 and not FactionType romans_julii and not FactionType roman_rebels_1 and not …` |
-| at the end of the character's turn | 1% | `IsGeneral and not FactionwideAncillaryExists Observer_on_Romans and I_NumberOfSettlements romans_julii > 45 and not FactionType romans_julii and not FactionType roman_rebels_1 and not FactionType roman_rebels_2` |
-| at the end of the character's turn | 1% | `IsGeneral and not FactionwideAncillaryExists Observer_on_Romans and I_NumberOfSettlements roman_rebels_1 > 45 and not FactionType romans_julii and not FactionType roman_rebels_1 and not FactionType roman_rebels_2` |
-| at the end of the character's turn | 1% | `IsGeneral and not FactionwideAncillaryExists Observer_on_Romans and I_NumberOfSettlements roman_rebels_2 > 45 and not FactionType romans_julii and not FactionType roman_rebels_1 and not FactionType roman_rebels_2` |
+| at the end of the character's turn | 1% | is a general · no one in his faction has [Observer of the Romans](/Tarnholm/ris-wiki/wiki/ancillaries-o#observer-of-the-romans) · someone in the world already has [Gaius Marius](/Tarnholm/ris-wiki/wiki/ancillaries-g#gaius-marius) · Rome holds above 80 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
+| at the end of the character's turn | 1% | is a general · no one in his faction has [Observer of the Romans](/Tarnholm/ris-wiki/wiki/ancillaries-o#observer-of-the-romans) · Rome holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
+| at the end of the character's turn | 1% | is a general · no one in his faction has [Observer of the Romans](/Tarnholm/ris-wiki/wiki/ancillaries-o#observer-of-the-romans) · Roman Rebels holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
+| at the end of the character's turn | 1% | is a general · no one in his faction has [Observer of the Romans](/Tarnholm/ris-wiki/wiki/ancillaries-o#observer-of-the-romans) · Roman Rebels holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
 
 </details>
 
@@ -64,13 +64,13 @@ Acquisition is tied to the trait: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/tra
 > Rome is the biggest threat to world's balance of power even without a new Alexander. Those who witness how they fight and what they think know this best.
 
 <details>
-<summary>How it is gained — 3 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 1% | `IsGeneral and not FactionwideAncillaryExists Observer_Romans and I_NumberOfSettlements romans_julii > 45 and not FactionType romans_julii and not FactionType roman_rebels_1 and not FactionType roman_rebels_2` |
-| at the end of the character's turn | 1% | `IsGeneral and not FactionwideAncillaryExists Observer_Romans and I_NumberOfSettlements roman_rebels_1 > 45 and not FactionType romans_julii and not FactionType roman_rebels_1 and not FactionType roman_rebels_2` |
-| at the end of the character's turn | 1% | `IsGeneral and not FactionwideAncillaryExists Observer_Romans and I_NumberOfSettlements roman_rebels_2 > 45 and not FactionType romans_julii and not FactionType roman_rebels_1 and not FactionType roman_rebels_2` |
+| at the end of the character's turn | 1% | is a general · no one in his faction has [Observer of the Romans](/Tarnholm/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romans) · Rome holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
+| at the end of the character's turn | 1% | is a general · no one in his faction has [Observer of the Romans](/Tarnholm/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romans) · Roman Rebels holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
+| at the end of the character's turn | 1% | is a general · no one in his faction has [Observer of the Romans](/Tarnholm/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romans) · Roman Rebels holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
 
 </details>
 
@@ -85,11 +85,11 @@ Acquisition is tied to the trait: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/tra
 > Rome is the biggest threat to world's balance of power even without a new Alexander. Those who witness how they fight and what they think know this best.
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 1% | `IsGeneral and not FactionwideAncillaryExists Observer_RomansB and I_NumberOfSettlements romans_julii > 45 and not FactionType romans_julii and not FactionType roman_rebels_1 and not FactionType roman_rebels_2` |
+| at the end of the character's turn | 1% | is a general · no one in his faction has [Observer of the Romans](/Tarnholm/ris-wiki/wiki/ancillaries-o#observer-of-the-romans-observer-romansb) · Rome holds above 45 settlements · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
 
 </details>
 
@@ -110,7 +110,7 @@ Acquisition is tied to the trait: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/tra
 
 </details>
 
-_No trigger grants this — it comes from the campaign script or an event._
+_Granted by events._
 
 ---
 
@@ -132,11 +132,11 @@ Acquisition is tied to traits: [Proudly Scarred](/Tarnholm/ris-wiki/wiki/traits-
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `Trait GeneralExperience >= 4 and SettlementBuildingExists >= tavern and IsGeneral and Attribute Command >= 4 and Trait BattleScarred >= 1` |
+| ending a turn in a settlement | 2% | has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 4 or higher · the settlement has Tavern (Leisure) or better · is a general · Command 4 or more · has [Proudly Scarred](/Tarnholm/ris-wiki/wiki/traits-p#proudly-scarred) |
 
 </details>
 
@@ -153,13 +153,13 @@ Acquisition is tied to traits: [Proudly Scarred](/Tarnholm/ris-wiki/wiki/traits-
 Acquisition is tied to the trait: [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral).
 
 <details>
-<summary>How it is gained — 3 triggers, new admiral created, after a battle</summary>
+<summary>How it is gained — when the admiral is appointed, after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| new admiral created | 3% | `SettlementBuildingExists >= shipwright` |
-| after a battle | 3% | `AgentType = admiral and WonBattle and Trait AdmiralExperience > 2` |
-| new admiral created | 1% | `SettlementBuildingExists >= awesome_temple` |
+| when the admiral is appointed | 3% | the settlement has Shipwright or better |
+| after a battle | 3% | is an admiral · won the battle · has [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) at level 3 or higher |
+| when the admiral is appointed | 1% | the settlement has Awesome Temple or better |
 
 </details>
 
@@ -176,12 +176,12 @@ Acquisition is tied to the trait: [Junior Admiral](/Tarnholm/ris-wiki/wiki/trait
 Acquisition is tied to traits: [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower), [Likes Olives](/Tarnholm/ris-wiki/wiki/traits-l#likes-olives).
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait OliveLover >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= olive_1 and CultureType carthaginian` |
-| ending a turn in a settlement | 1% | `Trait GoodFarmer >= 2 and RemainingMPPercentage > 90 and SettlementBuildingExists >= olive_1` |
+| ending a turn in a settlement | 1% | has [Likes Olives](/Tarnholm/ris-wiki/wiki/traits-l#likes-olives) · over 90% of his movement left · the settlement has Olive Grove (Rural) or better · of Phoenician culture |
+| ending a turn in a settlement | 1% | has [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) at level 2 or higher · over 90% of his movement left · the settlement has Olive Grove (Rural) or better |
 
 </details>
 
@@ -205,17 +205,17 @@ Acquisition is tied to traits: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#rever
 </details>
 
 <details>
-<summary>How it is gained — 7 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Pious > 2 and HasResource greece` |
-| ending a turn in a settlement | 1% | `Trait ReligiousMania > 1 and HasResource greece` |
-| ending a turn in a settlement | 1% | `Trait Pious > 1 and SettlementName Delphoi` |
-| ending a turn in a settlement | 1% | `Trait Pious > 1 and SettlementName Dodona` |
-| ending a turn in a settlement | 2% | `Trait Superstitious >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= brewery` |
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and Trait Superstitious >= 2` |
-| ending a turn in a settlement | 2% | `Trait Superstitious >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= temple_unique_sp1` |
+| ending a turn in a settlement | 1% | has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) at level 3 or higher (plus hidden conditions) |
+| ending a turn in a settlement | 1% | has [Favour of the Gods](/Tarnholm/ris-wiki/wiki/traits-f#favour-of-the-gods) at level 2 or higher (plus hidden conditions) |
+| ending a turn in a settlement | 1% | has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) at level 2 or higher · in Delphoi |
+| ending a turn in a settlement | 1% | has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) at level 2 or higher · in Dodona |
+| ending a turn in a settlement | 2% | has [Rational Concerns](/Tarnholm/ris-wiki/wiki/traits-r#rational-concerns) · over 90% of his movement left · the settlement has Brewing Quarter (Urban) or better |
+| ending a turn in a settlement | 2% | is a general · over 90% of his movement left · has [Rational Concerns](/Tarnholm/ris-wiki/wiki/traits-r#rational-concerns) at level 2 or higher |
+| ending a turn in a settlement | 2% | has [Rational Concerns](/Tarnholm/ris-wiki/wiki/traits-r#rational-concerns) · over 90% of his movement left · the settlement has Acropolis of Athens or better |
 
 </details>
 
@@ -229,7 +229,7 @@ Acquisition is tied to traits: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#rever
 
 > Oratory can be defined as the skill of getting people to listen in spite of themselves. The message can be whatever the paymaster requires...
 
-Acquisition is tied to traits: NaturalCharisma, [Political General](/Tarnholm/ris-wiki/wiki/traits-p#political-general), [Aspiring Politician](/Tarnholm/ris-wiki/wiki/traits-a#aspiring-politician).
+Acquisition is tied to traits: [Political General](/Tarnholm/ris-wiki/wiki/traits-p#political-general), [Aspiring Politician](/Tarnholm/ris-wiki/wiki/traits-a#aspiring-politician).
 
 <details>
 <summary>Cultures that never receive it (7)</summary>
@@ -239,15 +239,15 @@ Acquisition is tied to traits: NaturalCharisma, [Political General](/Tarnholm/ri
 </details>
 
 <details>
-<summary>How it is gained — 5 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 3% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= odeon and SettlementBuildingExists >= imperial_palace` |
-| ending a turn in a settlement | 3% | `Trait NaturalCharisma > 4 and RemainingMPPercentage > 90 and SettlementBuildingExists >= imperial_palace` |
-| ending a turn in a settlement | 3% | `Trait Political_General > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= imperial_palace` |
-| ending a turn in a settlement | 3% | `Trait PoliticsSkill > 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= imperial_palace` |
-| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium_sp3 and RandomPercent < 10 and IsGeneral` |
+| ending a turn in a settlement | 3% | is a general · over 90% of his movement left · the settlement has Odeon (Leisure) or better · the settlement has Imperial Palace or better |
+| ending a turn in a settlement | 3% | over 90% of his movement left · the settlement has Imperial Palace or better (plus hidden conditions) |
+| ending a turn in a settlement | 3% | has [Political General](/Tarnholm/ris-wiki/wiki/traits-p#political-general) · over 90% of his movement left · the settlement has Imperial Palace or better |
+| ending a turn in a settlement | 3% | has [Aspiring Politician](/Tarnholm/ris-wiki/wiki/traits-a#aspiring-politician) at level 2 or higher · over 90% of his movement left · the settlement has Imperial Palace or better |
+| ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Plato's Academy · 10% chance · is a general |
 
 </details>
 
@@ -271,12 +271,12 @@ Acquisition is tied to the trait: [Scant Trust](/Tarnholm/ris-wiki/wiki/traits-s
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, on coming of age, at the end of the character's turn</summary>
+<summary>How it is gained — on coming of age, at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| on coming of age | 7% | `FatherTrait Paranoia >= 2` |
-| at the end of the character's turn | 1% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= mic_3 and RandomPercent < 10 and IsGeneral` |
+| on coming of age | 7% | his father has [Scant Trust](/Tarnholm/ris-wiki/wiki/traits-s#scant-trust) at level 2 or higher |
+| at the end of the character's turn | 1% | ended the turn in a settlement · over 90% of his movement left · the settlement has Barracks and Armoury or better · 10% chance · is a general |
 
 </details>
 
@@ -300,11 +300,11 @@ Acquisition is tied to the trait: [Strict](/Tarnholm/ris-wiki/wiki/traits-s#stri
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, on coming of age</summary>
+<summary>How it is gained — on coming of age</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| on coming of age | 3% | `FatherTrait AuthoritarianRomanVirtue >= 1` |
+| on coming of age | 3% | his father has [Strict](/Tarnholm/ris-wiki/wiki/traits-s#strict) |
 
 </details>
 
@@ -321,17 +321,17 @@ Acquisition is tied to the trait: [Strict](/Tarnholm/ris-wiki/wiki/traits-s#stri
 Acquisition is tied to traits: [Strict Governor](/Tarnholm/ris-wiki/wiki/traits-s#strict-governor), [Insensitive Ruler](/Tarnholm/ris-wiki/wiki/traits-i#insensitive-ruler).
 
 <details>
-<summary>How it is gained — 7 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= shifting_cultivation_fields and Trait HarshRuler >= 1` |
-| ending a turn in a settlement | 2% | `Trait HarshRuler >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= irrigation_ditches` |
-| ending a turn in a settlement | 2% | `Trait Authoritarian >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= irrigation_ditches` |
-| ending a turn in a settlement | 2% | `Trait Authoritarian >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= contour_furrows` |
-| ending a turn in a settlement | 2% | `Trait Authoritarian >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= drainage_canals` |
-| ending a turn in a settlement | 2% | `Trait Authoritarian >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= land_clearance` |
-| ending a turn in a settlement | 2% | `Trait HarshRuler >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= land_clearance` |
+| ending a turn in a settlement | 2% | is a general · over 90% of his movement left · the settlement has Slash and Burn (Crops) or better · has [Insensitive Ruler](/Tarnholm/ris-wiki/wiki/traits-i#insensitive-ruler) |
+| ending a turn in a settlement | 2% | has [Insensitive Ruler](/Tarnholm/ris-wiki/wiki/traits-i#insensitive-ruler) · over 90% of his movement left · the settlement has Irrigation Ditches (Crops) or better |
+| ending a turn in a settlement | 2% | has [Strict Governor](/Tarnholm/ris-wiki/wiki/traits-s#strict-governor) · over 90% of his movement left · the settlement has Irrigation Ditches (Crops) or better |
+| ending a turn in a settlement | 2% | has [Strict Governor](/Tarnholm/ris-wiki/wiki/traits-s#strict-governor) · over 90% of his movement left · the settlement has Contour Furrows (Crops) or better |
+| ending a turn in a settlement | 2% | has [Strict Governor](/Tarnholm/ris-wiki/wiki/traits-s#strict-governor) · over 90% of his movement left · the settlement has Marsh Drainage Channels (Crops) or better |
+| ending a turn in a settlement | 2% | has [Strict Governor](/Tarnholm/ris-wiki/wiki/traits-s#strict-governor) · over 90% of his movement left · the settlement has Land Clearance (Crops) or better |
+| ending a turn in a settlement | 2% | has [Insensitive Ruler](/Tarnholm/ris-wiki/wiki/traits-i#insensitive-ruler) · over 90% of his movement left · the settlement has Land Clearance (Crops) or better |
 
 </details>
 

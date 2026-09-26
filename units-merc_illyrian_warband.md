@@ -24,7 +24,7 @@ Southern Illyrian Skirmishers are herders, shepherds, and hunters, so wear simpl
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 19 | `██········` 18% |
@@ -32,11 +32,9 @@ Southern Illyrian Skirmishers are herders, shepherds, and hunters, so wear simpl
 |   · defence skill | 13 | `█·········` 14% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 6 | `█·········` 6% |
-| Discipline | low | |
-| Training | untrained | |
-| Recruitment cost | 1,530 dn | `██········` 19% |
+| Discipline | Low | |
+| Training | Untrained | |
 | Upkeep per turn | 373 dn | `█·········` 12% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -49,8 +47,7 @@ Southern Illyrian Skirmishers are herders, shepherds, and hunters, so wear simpl
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 6 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -60,31 +57,32 @@ Southern Illyrian Skirmishers are herders, shepherds, and hunters, so wear simpl
 | Armour | 3 | — |
 | Defence skill | 13 | — |
 | Shield | 3 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.87 |
-| Formation: close / loose | 1.2 x 2.8 / 2.16 x 5.04 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.87 |
+| Spacing between men: close / loose | 1.2 × 2.8 m / 2.16 × 5.04 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -103,8 +101,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 _…and 6 more._
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_noble_cavalry_info.png" alt="Iberian Noble Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iberian_noble_cavalry.png" alt="Iberian Noble Cavalry unit card" width="164" height="224" align="right">
 
-**Class:** missile · **Category:** cavalry
+**Class:** missile · **Category:** cavalry · **Men per unit:** 32
 
 ## Description
 
@@ -14,6 +14,7 @@ The East was renowned for its horse-archers, and these one may have strongly par
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 23 | `████████··` 79% |
 | Defence | 27 | `████······` 35% |
@@ -21,8 +22,8 @@ The East was renowned for its horse-archers, and these one may have strongly par
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 2,646 dn | `████████··` 75% |
 | Upkeep per turn | 1,065 dn | `█████████·` 92% |
 | Turns to recruit | 4 |  |
@@ -38,8 +39,6 @@ The East was renowned for its horse-archers, and these one may have strongly par
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 25 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -49,32 +48,33 @@ The East was renowned for its horse-archers, and these one may have strongly par
 | Armour | 12 | — |
 | Defence skill | 15 | — |
 | Shield | 0 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 11 |
+| Hit points | 1 |
 | Mount | generals horse |
-| Bonus against mounts | elephant -1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
-| Heat penalty | 1 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2 x 4.8 / 3.6 x 6.72 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
@@ -87,10 +87,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Caucasian Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#caucasian-iberian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Caucasian Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#caucasian-iberian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
 | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Albanian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#albanian) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
 | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Albanian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#albanian) |
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Caucasian Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#caucasian-iberian) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Caucasian Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#caucasian-iberian) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

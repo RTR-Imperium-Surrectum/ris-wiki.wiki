@@ -16,7 +16,7 @@ In the pre-Marian Republican legion, the Velites were the youngest and poorest o
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 25 | `███·······` 29% |
@@ -24,8 +24,8 @@ In the pre-Marian Republican legion, the Velites were the youngest and poorest o
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 8 | `██········` 19% |
-| Discipline | impetuous | |
-| Training | trained | |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Trained | |
 | Recruitment cost | 938 dn | `█·········` 4% |
 | Upkeep per turn | 343 dn | `█·········` 12% |
 | Turns to recruit | 2 |  |
@@ -41,8 +41,7 @@ In the pre-Marian Republican legion, the Velites were the youngest and poorest o
 | Projectile | velite_javelin | — |
 | Range | 50 | — |
 | Ammunition | 7 | — |
-| Attributes | ap · thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Armour-piercing (counts only half the target's armour) · thrown | — |
 
 ### Defence
 
@@ -52,37 +51,38 @@ In the pre-Marian Republican legion, the Velites were the youngest and poorest o
 | Armour | 3 | — |
 | Defence skill | 18 | — |
 | Shield | 4 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 7 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.91 |
-| Formation: close / loose | 1.1 x 2.6 / 1.98 x 4.68 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.91 |
+| Spacing between men: close / loose | 1.1 × 2.6 m / 1.98 × 4.68 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (3)</summary>
-
-`sea_faring`, `hide_forest`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
 A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
 
-[Roman Rebels `roman_rebels_1`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Roman Rebels `roman_rebels_2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+[Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Roman Rebels (second civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>

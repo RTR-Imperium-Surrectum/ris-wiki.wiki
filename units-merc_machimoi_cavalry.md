@@ -34,11 +34,9 @@ The machimoi laarchiai were formed under Ptolemy V in the second century BC and 
 |   · defence skill | 12 | `█·········` 10% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 11% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 2,190 dn | `██████····` 56% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 588 dn | `████······` 37% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -51,8 +49,7 @@ The machimoi laarchiai were formed under Ptolemy V in the second century BC and 
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -62,32 +59,32 @@ The machimoi laarchiai were formed under Ptolemy V in the second century BC and 
 | Armour | 9 | — |
 | Defence skill | 12 | — |
 | Shield | 0 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 7 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | 0 / -1 / -4 / -1 |
-| Heat penalty | -1 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.98 |
-| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | -1 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -104,8 +101,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Apollonopolites-Latopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Apollonopolites-Latopolites_Nomoi) · [Arabike Aigyptos](/Tarnholm/ris-wiki/wiki/regions-Arabike_Aigyptos) · [Arsinoites-Aphroditopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Arsinoites-Aphroditopolites_Nomoi) · [Athribites-Leontopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Athribites-Leontopolites_Nomoi) · [Boreia Trogodytike](/Tarnholm/ris-wiki/wiki/regions-Boreia_Trogodytike) · [Boubastites-Arabia Nomoi](/Tarnholm/ris-wiki/wiki/regions-Boubastites-Arabia_Nomoi) · [Erythra Thalassa](/Tarnholm/ris-wiki/wiki/regions-Erythra_Thalassa) · [Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Hermopolites-Kynopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Hermopolites-Kynopolites_Nomoi) · [Heroon Kolpos](/Tarnholm/ris-wiki/wiki/regions-Heroon_Kolpos) · [Heroopolites-Heliopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Heroopolites-Heliopolites_Nomoi) · [Koptites-Tentyrites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Koptites-Tentyrites_Nomoi) · [Lykopolites-Hypselites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Lykopolites-Hypselites_Nomoi) · [Memphites-Letopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Memphites-Letopolites_Nomoi) · [Mendesios-Diospolites Kato Nomoi](/Tarnholm/ris-wiki/wiki/regions-Mendesios-Diospolites_Kato_Nomoi) · [Menelaites-Prosopites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Menelaites-Prosopites_Nomoi) · [Ombites Nomos](/Tarnholm/ris-wiki/wiki/regions-Ombites_Nomos) · [Oxyrhynchites-Herakleopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Oxyrhynchites-Herakleopolites_Nomoi) · [Panopolites-Antaiopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Panopolites-Antaiopolites_Nomoi) · [Pelousiake](/Tarnholm/ris-wiki/wiki/regions-Pelousiake) · [Peri Thebas-Pathyrites Nomos](/Tarnholm/ris-wiki/wiki/regions-Peri_Thebas-Pathyrites_Nomos) · [Prote Oasis](/Tarnholm/ris-wiki/wiki/regions-Prote_Oasis) · [Saites-Xoites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Saites-Xoites_Nomoi) · [Sebennytes-Bousirites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Sebennytes-Bousirites_Nomoi) · [Tanites-Sethroites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Tanites-Sethroites_Nomoi) · [Thinites-Diospolites Mikros Nomoi](/Tarnholm/ris-wiki/wiki/regions-Thinites-Diospolites_Mikros_Nomoi)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

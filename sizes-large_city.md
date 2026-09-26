@@ -4,37 +4,27 @@
 
 [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < **Large city** < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city)
 
-A settlement reaches this size at a population of **17,000**, and all 22 cultures that declare the figure declare the same one. It is rung **5** of 6, above City and below Huge city.
+A settlement reaches this size at a population of **17,000**. It is rung **5** of 6, above City and below Huge city.
 
 
 ## What it takes to reach it, and what holds it there
 
-| | Population | What the mod file calls it |
-|---|---:|---|
-| Population needed to reach it | **17,000** | population needed to upgrade to this level |
-| Floor | **400** | minimum population possible in this settlement |
-| Overcrowding starts | **30,000** | maximum population before overcrowding |
-| Squalour doubles | **28,000** | above this population, each extra pop counts double for squalour |
-| Base population | **14,000** | the base population of this settlement before squalor kicks in |
+| | Population |
+|---|---:|
+| Population needed to reach it | **17,000** |
+| Floor | **400** |
+| Overcrowding starts | **30,000** |
+| Squalour doubles | **28,000** |
+| Base population | **14,000** |
 
-Every one of the **22** cultures gives the same five numbers for every size, so these are the numbers for all of them.
+These numbers are the same for every culture.
 
-**What makes a settlement fall out of this size is not determined.** The mod states the population
-needed to reach a size and the floor below which a settlement's population cannot go, but no
-demotion rule. The upgrade threshold of the rung below
-is the obvious candidate and it is not what the file says, so it is not published here.
-
-## Which cultures can reach it
-
-All **22** of the 22 cultures declare a `max settlement level` that reaches this size.
-
-But there is no strategy-map model or card at this size for **barbarian, scythian** — those cultures have a shorter ladder. Which of the two the engine obeys is **not determined**; both are stated here because they differ.
 
 ## What it unlocks
 
 ### Building levels first buildable here — 47
 
-**47** levels declare `settlement_min large_city`, so they are the buildings a settlement can first put up on reaching this size. Counting everything from the bottom of the ladder up to here, **251** of the 274 building levels in the mod are available at this size.
+**47** building levels need at least this size, so they are the buildings a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **251** building levels are available at this size.
 
 <details>
 <summary>The 47 levels</summary>
@@ -93,38 +83,30 @@ But there is no strategy-map model or card at this size for **barbarian, scythia
 
 ### Units first raisable here — 1
 
-**1** unit cannot be raised in a smaller settlement — the smallest building level that lists it needs this size. Cumulatively **749** of the 749 distinct units the recruitment file names are raisable at this size.
+**1** unit cannot be raised in a smaller settlement — the smallest building level that lists it needs this size. Counting everything from the bottom of the ladder up to here, **749** units are raisable at this size.
 
 | | Unit | Raised at |
 |:-:|---|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [**Foundry (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-smith) |
 
-### What it blocks — none
-
-_Nothing in the mod is withheld for a settlement being **this large or larger**. The size clause
-is `settlement_min`, a field on a building level rather than a
-condition, and it appears **274** times with **0** of them negated —
-a field cannot be. There is no `settlement_max_level` (**0** occurrences) and no
-`settlement_min_level` either (**0**), and **0** `requires` expressions mention a settlement size at all._
-
 ## At the campaign start
 
-**15** of the 1,306 settlements the campaign file places begin at this size — 1.1% of them. 5 of those are a faction's capital.
+At the start of the campaign **15** of the 1,305 settlements are this size — 1.1% of them. 5 of those are a faction's capital.
 
 <details>
 <summary>Who holds them (9 factions)</summary>
 
 | Faction | Culture | Settlements |
 |---|---|---:|
-| [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | e_hellenistic | 7 |
-| [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | greek | 1 |
-| [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | e_hellenistic | 1 |
-| [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | e_hellenistic | 1 |
-| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | libyan | 1 |
-| [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | e_hellenistic | 1 |
-| [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) | greek | 1 |
-| [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | roman | 1 |
-| [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) | greek | 1 |
+| [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 7 |
+| [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 1 |
+| [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 1 |
+| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 1 |
+| [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 1 |
+| [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
+| [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
 
 </details>
 
@@ -150,37 +132,5 @@ a field cannot be. There is no `settlement_max_level` (**0** occurrences) and no
 | [Uruk](/Tarnholm/ris-wiki/wiki/settlements-Uruk) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5,500 | 14 |
 
 </details>
-
-## The mod's picture of it
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_large_city.png" alt="Large city" width="78" height="62">
-
-Declared for **roman**, as `data/ui/roman/cities/roman_large_city.tga`.
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/barbarian_large_city.png" alt="Large city" width="78" height="62">
-
-Declared for **barbarian, brittonic, celtiberian, dacian, germanic**, as `data/ui/barbarian/cities/barbarian_large_city.tga`.
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/greek_large_city.png" alt="Large city" width="78" height="62">
-
-Declared for **anatolian, e_hellenistic, greek, illyrian, thracian, w_hellenistic**, as `data/ui/greek/cities/greek_large_city.tga`.
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/nomad_city.png" alt="Large city" width="152" height="152">
-
-Declared for **scythian**, as `data/ui/scythian/cities/nomad_city.tga`. The same picture is used for City and Huge city as well, so it is not art of its own.
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/carthaginian_large_city.png" alt="Large city" width="78" height="62">
-
-Declared for **carthaginian, iberian, libyan**, as `data/ui/carthaginian/cities/carthaginian_large_city.tga`.
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/egyptian_large_city.png" alt="Large city" width="78" height="62">
-
-Declared for **egyptian, ethiopian**, as `data/ui/egyptian/cities/egyptian_large_city.tga`.
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/eastern_large_city.png" alt="Large city" width="78" height="62">
-
-Declared for **arab, eastern, indian, iranian**, as `data/ui/eastern/cities/eastern_large_city.tga`.
-
-The other **6** pictures declared for this size — 6 cultures — point at files the mod folder does not contain.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

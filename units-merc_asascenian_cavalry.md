@@ -6,14 +6,13 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** heavy · **Category:** cavalry
-
-> This unit has no written description in the mod yet.
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 32
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `██········` 23% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 30 | `█████████·` 91% |
 | Defence | 30 | `████······` 44% |
@@ -21,11 +20,9 @@
 |   · defence skill | 19 | `█████·····` 45% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 3,372 dn | `█████████·` 89% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 905 dn | `█████████·` 85% |
-| Turns to recruit | 4 |  |
 
 ### Weapons
 
@@ -35,8 +32,6 @@
 | Charge bonus | 30 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | — |
 
 ### Defence
 
@@ -46,31 +41,32 @@
 | Armour | 8 | — |
 | Defence skill | 19 | — |
 | Shield | 3 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 9 |
+| Hit points | 1 |
 | Mount | medium horse |
 | Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
-| Heat penalty | 0 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -87,8 +83,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Anatolike Assakenia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Assakenia) · [Aspasia](/Tarnholm/ris-wiki/wiki/regions-Aspasia) · [Assakenia](/Tarnholm/ris-wiki/wiki/regions-Assakenia) · [Gandaritis](/Tarnholm/ris-wiki/wiki/regions-Gandaritis) · [Gouraia](/Tarnholm/ris-wiki/wiki/regions-Gouraia) · [Hesperos Assakenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Assakenia) · [Kapisene](/Tarnholm/ris-wiki/wiki/regions-Kapisene) · [Paropamisadai](/Tarnholm/ris-wiki/wiki/regions-Paropamisadai)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

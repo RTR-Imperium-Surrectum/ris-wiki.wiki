@@ -30,7 +30,7 @@ While most of the horses on the illustrations have very little or no body armour
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 32 | `███·······` 26% |
+| Men per unit | 32 | `██········` 23% |
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 39 | `██████████` 99% |
 | Defence | 35 | `██████····` 59% |
@@ -38,8 +38,8 @@ While most of the horses on the illustrations have very little or no body armour
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 3,328 dn | `█████████·` 89% |
 | Upkeep per turn | 1,340 dn | `██████████` 98% |
 | Turns to recruit | 4 |  |
@@ -52,8 +52,6 @@ While most of the horses on the illustrations have very little or no body armour
 | Charge bonus | 39 | 30 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -63,32 +61,32 @@ While most of the horses on the illustrations have very little or no body armour
 | Armour | 19 | — |
 | Defence skill | 16 | — |
 | Shield | 0 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 9 |
+| Hit points | 1 |
 | Mount | horse cataphract |
 | Ground: scrub / sand / forest / snow | -7 / -1 / -8 / -1 |
-| Heat penalty | 5 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 4.4 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 32 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 5 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Good stamina · Powerful charge
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `hardy`, `power_charge`
-
-</details>
 
 ## Who can recruit it
 

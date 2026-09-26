@@ -4,37 +4,27 @@
 
 [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < **City** < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city)
 
-A settlement reaches this size at a population of **9,000**, and all 22 cultures that declare the figure declare the same one. It is rung **4** of 6, above Large town and below Large city.
+A settlement reaches this size at a population of **9,000**. It is rung **4** of 6, above Large town and below Large city.
 
 
 ## What it takes to reach it, and what holds it there
 
-| | Population | What the mod file calls it |
-|---|---:|---|
-| Population needed to reach it | **9,000** | population needed to upgrade to this level |
-| Floor | **400** | minimum population possible in this settlement |
-| Overcrowding starts | **22,000** | maximum population before overcrowding |
-| Squalour doubles | **17,000** | above this population, each extra pop counts double for squalour |
-| Base population | **9,000** | the base population of this settlement before squalor kicks in |
+| | Population |
+|---|---:|
+| Population needed to reach it | **9,000** |
+| Floor | **400** |
+| Overcrowding starts | **22,000** |
+| Squalour doubles | **17,000** |
+| Base population | **9,000** |
 
-Every one of the **22** cultures gives the same five numbers for every size, so these are the numbers for all of them.
+These numbers are the same for every culture.
 
-**What makes a settlement fall out of this size is not determined.** The mod states the population
-needed to reach a size and the floor below which a settlement's population cannot go, but no
-demotion rule. The upgrade threshold of the rung below
-is the obvious candidate and it is not what the file says, so it is not published here.
-
-## Which cultures can reach it
-
-All **22** of the 22 cultures declare a `max settlement level` that reaches this size.
-
-All 8 of the strategy-map ladders include it.
 
 ## What it unlocks
 
 ### Building levels first buildable here — 76
 
-**76** levels declare `settlement_min city`, so they are the buildings a settlement can first put up on reaching this size. Counting everything from the bottom of the ladder up to here, **204** of the 274 building levels in the mod are available at this size.
+**76** building levels need at least this size, so they are the buildings a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **204** building levels are available at this size.
 
 <details>
 <summary>The 76 levels</summary>
@@ -122,7 +112,7 @@ All 8 of the strategy-map ladders include it.
 
 ### Units first raisable here — 3
 
-**3** units cannot be raised in a smaller settlement — the smallest building level that lists them needs this size. Cumulatively **748** of the 749 distinct units the recruitment file names are raisable at this size.
+**3** units cannot be raised in a smaller settlement — the smallest building level that lists them needs this size. Counting everything from the bottom of the ladder up to here, **748** units are raisable at this size.
 
 | | Unit | Raised at |
 |:-:|---|---|
@@ -130,66 +120,57 @@ All 8 of the strategy-map ladders include it.
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [**Armourer (Industry)**](/Tarnholm/ris-wiki/wiki/buildings-smith) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_quinquireme.png" alt="" width="41" height="56"> | [**Quinquiremes**](/Tarnholm/ris-wiki/wiki/units-naval_quinquireme) | [**Shipwright**](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) |
 
-### What it blocks — none
-
-_Nothing in the mod is withheld for a settlement being **this large or larger**. The size clause
-is `settlement_min`, a field on a building level rather than a
-condition, and it appears **274** times with **0** of them negated —
-a field cannot be. There is no `settlement_max_level` (**0** occurrences) and no
-`settlement_min_level` either (**0**), and **0** `requires` expressions mention a settlement size at all._
-
 ## At the campaign start
 
-**89** of the 1,306 settlements the campaign file places begin at this size — 6.8% of them. 31 of those are a faction's capital.
+At the start of the campaign **88** of the 1,305 settlements are this size — 6.7% of them. 31 of those are a faction's capital.
 
 <details>
-<summary>Who holds them (38 factions)</summary>
+<summary>Who holds them (37 factions)</summary>
 
 | Faction | Culture | Settlements |
 |---|---|---:|
-| [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | e_hellenistic | 16 |
-| [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | e_hellenistic | 16 |
-| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | libyan | 9 |
-| [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | w_hellenistic | 6 |
-| [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | carthaginian | 4 |
-| [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | e_hellenistic | 3 |
-| [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | indian | 3 |
-| [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | indian | 2 |
-| [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) | greek | 1 |
-| [Arados](/Tarnholm/ris-wiki/wiki/factions-arados) | carthaginian | 1 |
-| [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) | greek | 1 |
-| [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni) | barbarian | 1 |
-| [Asta](/Tarnholm/ris-wiki/wiki/factions-asta) | iberian | 1 |
-| [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | w_hellenistic | 1 |
-| [Buri](/Tarnholm/ris-wiki/wiki/factions-buri) | dacian | 1 |
-| [Capua](/Tarnholm/ris-wiki/wiki/factions-capua) | roman | 1 |
-| [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo) | iberian | 1 |
-| [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) | barbarian | 1 |
-| [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | e_hellenistic | 1 |
-| [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus) | greek | 1 |
-| [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) | carthaginian | 1 |
-| [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) | greek | 1 |
-| [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) | barbarian | 1 |
-| [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | ethiopian | 1 |
-| [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) | greek | 1 |
-| [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) | greek | 1 |
-| [Oretani](/Tarnholm/ris-wiki/wiki/factions-oretani) | iberian | 1 |
-| [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii) | barbarian | 1 |
-| [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | w_hellenistic | 1 |
-| [Persis](/Tarnholm/ris-wiki/wiki/factions-persis) | iranian | 1 |
-| [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) | greek | 1 |
-| [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) | arab | 1 |
-| [Senones](/Tarnholm/ris-wiki/wiki/factions-senones) | barbarian | 1 |
-| [Sidon](/Tarnholm/ris-wiki/wiki/factions-sidon) | carthaginian | 1 |
-| [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) | greek | 1 |
-| [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) | greek | 1 |
-| [Tyre](/Tarnholm/ris-wiki/wiki/factions-tyre) | carthaginian | 1 |
-| [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia) | barbarian | 1 |
+| [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 16 |
+| [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 16 |
+| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 9 |
+| [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) | 6 |
+| [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) | 4 |
+| [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 3 |
+| [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) | 3 |
+| [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) | 2 |
+| [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Arados](/Tarnholm/ris-wiki/wiki/factions-arados) | [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) | 1 |
+| [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Asta](/Tarnholm/ris-wiki/wiki/factions-asta) | [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) | 1 |
+| [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) | 1 |
+| [Buri](/Tarnholm/ris-wiki/wiki/factions-buri) | [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) | 1 |
+| [Capua](/Tarnholm/ris-wiki/wiki/factions-capua) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
+| [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo) | [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) | 1 |
+| [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 1 |
+| [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) | [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) | 1 |
+| [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Oretani](/Tarnholm/ris-wiki/wiki/factions-oretani) | [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) | 1 |
+| [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) | 1 |
+| [Persis](/Tarnholm/ris-wiki/wiki/factions-persis) | [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) | 1 |
+| [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) | [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) | 1 |
+| [Senones](/Tarnholm/ris-wiki/wiki/factions-senones) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Sidon](/Tarnholm/ris-wiki/wiki/factions-sidon) | [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) | 1 |
+| [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Tyre](/Tarnholm/ris-wiki/wiki/factions-tyre) | [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) | 1 |
+| [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
 
 </details>
 
 <details>
-<summary>Every settlement that begins at this size (89)</summary>
+<summary>Every settlement that begins at this size (88)</summary>
 
 | Settlement | Held by | Population | Buildings |
 |---|---|---:|---:|
@@ -249,7 +230,6 @@ a field cannot be. There is no `settlement_max_level` (**0** occurrences) and no
 | [Mendes-Thmouis](/Tarnholm/ris-wiki/wiki/settlements-Mendes-Thmouis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,400 | 11 |
 | [Mytilene](/Tarnholm/ris-wiki/wiki/settlements-Mytilene) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 3,000 | 13 |
 | [Nagara-Nysa](/Tarnholm/ris-wiki/wiki/settlements-Nagara-Nysa) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 2,100 | 13 |
-| [Napata](/Tarnholm/ris-wiki/wiki/settlements-Napata) | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 3,000 | 12 |
 | [Narbo](/Tarnholm/ris-wiki/wiki/settlements-Narbo) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 6,100 | 10 |
 | [Nemausus](/Tarnholm/ris-wiki/wiki/settlements-Nemausus) ★ | [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia) | 6,000 | 13 |
 | [Osismium](/Tarnholm/ris-wiki/wiki/settlements-Osismium) ★ | [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii) | 6,900 | 12 |
@@ -284,37 +264,5 @@ a field cannot be. There is no `settlement_max_level` (**0** occurrences) and no
 | [Venellium](/Tarnholm/ris-wiki/wiki/settlements-Venellium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 6,100 | 7 |
 
 </details>
-
-## The mod's picture of it
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/barbarian_city.png" alt="City" width="78" height="62">
-
-Declared for **barbarian, brittonic, celtiberian, dacian, germanic**, as `data/ui/barbarian/cities/barbarian_city.tga`.
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/nomad_city.png" alt="City" width="152" height="152">
-
-Declared for **scythian**, as `data/ui/scythian/cities/nomad_city.tga`. The same picture is used for Large city and Huge city as well, so it is not art of its own.
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_city.png" alt="City" width="78" height="62">
-
-Declared for **roman**, as `data/ui/roman/cities/roman_city.tga`.
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/greek_city.png" alt="City" width="78" height="62">
-
-Declared for **anatolian, e_hellenistic, greek, illyrian, thracian, w_hellenistic**, as `data/ui/greek/cities/greek_city.tga`.
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/carthaginian_city.png" alt="City" width="78" height="62">
-
-Declared for **carthaginian, iberian, libyan**, as `data/ui/carthaginian/cities/carthaginian_city.tga`.
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/egyptian_city.png" alt="City" width="38" height="38">
-
-Declared for **egyptian, ethiopian**, as `data/ui/egyptian/cities/egyptian_city.tga`.
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/eastern_city.png" alt="City" width="38" height="38">
-
-Declared for **arab, eastern, indian, iranian**, as `data/ui/eastern/cities/eastern_city.tga`.
-
-The other **6** pictures declared for this size — 6 cultures — point at files the mod folder does not contain.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

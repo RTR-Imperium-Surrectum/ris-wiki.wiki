@@ -24,8 +24,8 @@ Like all general's guards, this unit is best committed to the fight at the point
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 4,166 dn | `█████████·` 93% |
 | Upkeep per turn | 63 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
@@ -41,8 +41,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | prec · thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat · thrown | — |
 
 ### Defence
 
@@ -52,32 +51,32 @@ Like all general's guards, this unit is best committed to the fight at the point
 | Armour | 8 | — |
 | Defence skill | 21 | — |
 | Shield | 3 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 11 |
+| Hit points | 1 |
 | Mount | heavy horse |
 | Ground: scrub / sand / forest / snow | -2 / 0 / -6 / 0 |
-| Heat penalty | 1 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.91 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 6 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** A unit suitable for a general · Very good stamina · Powerful charge
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `general_unit`, `very_hardy`, `power_charge`
-
-</details>
 
 ## Who can recruit it
 

@@ -32,11 +32,9 @@ During the 4th century BC, the Bosporan Kingdom was ruled by the Spartokid dynas
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | impetuous | |
-| Training | highly_trained | |
-| Recruitment cost | 2,406 dn | `███████···` 66% |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Highly trained | |
 | Upkeep per turn | 646 dn | `█████·····` 51% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -46,8 +44,6 @@ During the 4th century BC, the Bosporan Kingdom was ruled by the Spartokid dynas
 | Charge bonus | 25 | 20 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | piercing |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -57,32 +53,32 @@ During the 4th century BC, the Bosporan Kingdom was ruled by the Spartokid dynas
 | Armour | 2 | — |
 | Defence skill | 16 | — |
 | Shield | 0 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 7 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | -1 / 0 / -6 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.83 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -101,8 +97,5 @@ Some pools additionally restrict it to [Bosporans](/Tarnholm/ris-wiki/wiki/facti
 [Amastris](/Tarnholm/ris-wiki/wiki/regions-Amastris) · [Boreia Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Paphlagonia) · [Kaukonia](/Tarnholm/ris-wiki/wiki/regions-Kaukonia) · [Kimiatene](/Tarnholm/ris-wiki/wiki/regions-Kimiatene) · [Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paphlagonia) · [Paralia Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paralia_Paphlagonia) · [Salone](/Tarnholm/ris-wiki/wiki/regions-Salone) · [Sinopeia](/Tarnholm/ris-wiki/wiki/regions-Sinopeia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

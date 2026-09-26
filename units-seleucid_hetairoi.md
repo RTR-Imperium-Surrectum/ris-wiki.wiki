@@ -32,8 +32,8 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 2,989 dn | `████████··` 83% |
 | Upkeep per turn | 1,203 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
@@ -48,8 +48,6 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 | Charge bonus | 32 | 27 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -59,36 +57,35 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 | Armour | 16 | — |
 | Defence skill | 21 | — |
 | Shield | 0 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 9 |
+| Hit points | 1 |
 | Mount | hetairoi horse |
 | Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
-| Heat penalty | 2 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.2 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
-
+| Formations | Square · Wedge |
 
 <details>
-<summary>The full attribute list (3)</summary>
+<summary>Technical stats</summary>
 
-`sea_faring`, `hide_forest`, `extremely_hardy`
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
 
 </details>
+
 
 ## Who can recruit it
 
 A core roster unit for 3 factions, each able to raise it anywhere they hold the right building:
 
-[Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+[Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

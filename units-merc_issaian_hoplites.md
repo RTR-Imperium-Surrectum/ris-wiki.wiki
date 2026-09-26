@@ -32,7 +32,7 @@ Like in other Greek poleis, the citizens of Issa seem to have fought as hoplites
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 34 | `██████····` 56% |
@@ -40,11 +40,9 @@ Like in other Greek poleis, the citizens of Issa seem to have fought as hoplites
 |   · defence skill | 26 | `████████··` 78% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | low | |
-| Training | highly_trained | |
-| Recruitment cost | 2,288 dn | `██████····` 60% |
+| Discipline | Low | |
+| Training | Highly trained | |
 | Upkeep per turn | 558 dn | `███·······` 29% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -57,8 +55,7 @@ Like in other Greek poleis, the citizens of Issa seem to have fought as hoplites
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | light_spear · spear_bonus_8 |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
 
 ### Defence
 
@@ -68,31 +65,32 @@ Like in other Greek poleis, the citizens of Issa seem to have fought as hoplites
 | Armour | 3 | — |
 | Defence skill | 26 | — |
 | Shield | 5 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.97 |
-| Formation: close / loose | 1 x 1.05 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.97 |
+| Spacing between men: close / loose | 1 × 1.05 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -109,8 +107,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Daorsia](/Tarnholm/ris-wiki/wiki/regions-Daorsia) · [Delmatia](/Tarnholm/ris-wiki/wiki/regions-Delmatia) · [Ditionia](/Tarnholm/ris-wiki/wiki/regions-Ditionia) · [Epetia-Salonitis](/Tarnholm/ris-wiki/wiki/regions-Epetia-Salonitis) · [Issa](/Tarnholm/ris-wiki/wiki/regions-Issa) · [Liburnonesoi](/Tarnholm/ris-wiki/wiki/regions-Liburnonesoi) · [Mania](/Tarnholm/ris-wiki/wiki/regions-Mania) · [Melaina Korkyra](/Tarnholm/ris-wiki/wiki/regions-Melaina_Korkyra) · [Narensia](/Tarnholm/ris-wiki/wiki/regions-Narensia) · [Seniensia](/Tarnholm/ris-wiki/wiki/regions-Seniensia) · [Tragouria](/Tarnholm/ris-wiki/wiki/regions-Tragouria)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

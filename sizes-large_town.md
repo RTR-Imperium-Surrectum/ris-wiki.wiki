@@ -4,37 +4,27 @@
 
 [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < **Large town** < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city)
 
-A settlement reaches this size at a population of **4,000**, and all 22 cultures that declare the figure declare the same one. It is rung **3** of 6, above Town and below City.
+A settlement reaches this size at a population of **4,000**. It is rung **3** of 6, above Town and below City.
 
 
 ## What it takes to reach it, and what holds it there
 
-| | Population | What the mod file calls it |
-|---|---:|---|
-| Population needed to reach it | **4,000** | population needed to upgrade to this level |
-| Floor | **400** | minimum population possible in this settlement |
-| Overcrowding starts | **16,000** | maximum population before overcrowding |
-| Squalour doubles | **9,000** | above this population, each extra pop counts double for squalour |
-| Base population | **4,000** | the base population of this settlement before squalor kicks in |
+| | Population |
+|---|---:|
+| Population needed to reach it | **4,000** |
+| Floor | **400** |
+| Overcrowding starts | **16,000** |
+| Squalour doubles | **9,000** |
+| Base population | **4,000** |
 
-Every one of the **22** cultures gives the same five numbers for every size, so these are the numbers for all of them.
+These numbers are the same for every culture.
 
-**What makes a settlement fall out of this size is not determined.** The mod states the population
-needed to reach a size and the floor below which a settlement's population cannot go, but no
-demotion rule. The upgrade threshold of the rung below
-is the obvious candidate and it is not what the file says, so it is not published here.
-
-## Which cultures can reach it
-
-All **22** of the 22 cultures declare a `max settlement level` that reaches this size.
-
-All 8 of the strategy-map ladders include it.
 
 ## What it unlocks
 
 ### Building levels first buildable here — 80
 
-**80** levels declare `settlement_min large_town`, so they are the buildings a settlement can first put up on reaching this size. Counting everything from the bottom of the ladder up to here, **128** of the 274 building levels in the mod are available at this size.
+**80** building levels need at least this size, so they are the buildings a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **128** building levels are available at this size.
 
 <details>
 <summary>The 80 levels</summary>
@@ -126,220 +116,212 @@ All 8 of the strategy-map ladders include it.
 
 ### Units first raisable here — 0
 
-_No unit first becomes raisable at this size. 745 of them are raisable at this size, every one of them from lower down the ladder._
-
-### What it blocks — none
-
-_Nothing in the mod is withheld for a settlement being **this large or larger**. The size clause
-is `settlement_min`, a field on a building level rather than a
-condition, and it appears **274** times with **0** of them negated —
-a field cannot be. There is no `settlement_max_level` (**0** occurrences) and no
-`settlement_min_level` either (**0**), and **0** `requires` expressions mention a settlement size at all._
+_No unit first becomes raisable at this size. 745 units are raisable at this size, every one of them from lower down the ladder._
 
 ## At the campaign start
 
-**481** of the 1,306 settlements the campaign file places begin at this size — 36.8% of them. 177 of those are a faction's capital.
+At the start of the campaign **481** of the 1,305 settlements are this size — 36.9% of them. 177 of those are a faction's capital.
 
 <details>
 <summary>Who holds them (195 factions)</summary>
 
 | Faction | Culture | Settlements |
 |---|---|---:|
-| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | libyan | 93 |
-| [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | e_hellenistic | 49 |
-| [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | e_hellenistic | 41 |
-| [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | w_hellenistic | 16 |
-| [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | roman | 16 |
-| [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | carthaginian | 14 |
-| [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | e_hellenistic | 6 |
-| [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) | greek | 5 |
-| [Characene](/Tarnholm/ris-wiki/wiki/factions-characene) | iranian | 4 |
-| [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | w_hellenistic | 4 |
-| [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | ethiopian | 4 |
-| [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) | greek | 3 |
-| [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) | greek | 3 |
-| [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) | barbarian | 3 |
-| [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | w_hellenistic | 3 |
-| [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) | greek | 3 |
-| [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) | illyrian | 3 |
-| [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | indian | 3 |
-| [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) | arab | 3 |
-| [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) | greek | 3 |
-| [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | e_hellenistic | 3 |
-| [Vindelici](/Tarnholm/ris-wiki/wiki/factions-vindelici) | barbarian | 3 |
-| [Anartes](/Tarnholm/ris-wiki/wiki/factions-anartes) | barbarian | 2 |
-| [Aorsi](/Tarnholm/ris-wiki/wiki/factions-aorsi) | scythian | 2 |
-| [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) | eastern | 2 |
-| [Belli](/Tarnholm/ris-wiki/wiki/factions-belli) | celtiberian | 2 |
-| [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) | greek | 2 |
-| [Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians) | roman | 2 |
-| [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | iranian | 2 |
-| [Cenomani](/Tarnholm/ris-wiki/wiki/factions-cenomani) | barbarian | 2 |
-| [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) | scythian | 2 |
-| [Dumnonii](/Tarnholm/ris-wiki/wiki/factions-dumnonii) | brittonic | 2 |
-| [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | barbarian | 2 |
-| [Getae](/Tarnholm/ris-wiki/wiki/factions-getae) | dacian | 2 |
-| [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) | greek | 2 |
-| [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia) | greek | 2 |
-| [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) | illyrian | 2 |
-| [Norici](/Tarnholm/ris-wiki/wiki/factions-norici) | barbarian | 2 |
-| [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | iranian | 2 |
-| [Royal Sarmatians](/Tarnholm/ris-wiki/wiki/factions-royal_sarmatians) | scythian | 2 |
-| [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani) | barbarian | 2 |
-| [Treveri](/Tarnholm/ris-wiki/wiki/factions-treveri) | barbarian | 2 |
-| [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis) | barbarian | 2 |
-| [Vaccaei](/Tarnholm/ris-wiki/wiki/factions-vaccaei) | celtiberian | 2 |
-| [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) | barbarian | 2 |
-| [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | greek | 1 |
-| [Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) | barbarian | 1 |
-| [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) | eastern | 1 |
-| [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) | barbarian | 1 |
-| [Ambrones](/Tarnholm/ris-wiki/wiki/factions-ambrones) | barbarian | 1 |
-| [Apuani](/Tarnholm/ris-wiki/wiki/factions-apuani) | barbarian | 1 |
-| [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) | illyrian | 1 |
-| [Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci) | celtiberian | 1 |
-| [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) | eastern | 1 |
-| [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) | iberian | 1 |
-| [Arshi](/Tarnholm/ris-wiki/wiki/factions-arshi) | scythian | 1 |
-| [Asti](/Tarnholm/ris-wiki/wiki/factions-asti) | thracian | 1 |
-| [Astures](/Tarnholm/ris-wiki/wiki/factions-astures) | celtiberian | 1 |
-| [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | greek | 1 |
-| [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) | iranian | 1 |
-| [Aulerci](/Tarnholm/ris-wiki/wiki/factions-aulerci) | barbarian | 1 |
-| [Axum](/Tarnholm/ris-wiki/wiki/factions-axum) | ethiopian | 1 |
-| [Bastarnae](/Tarnholm/ris-wiki/wiki/factions-bastarnae) | germanic | 1 |
-| [Basti](/Tarnholm/ris-wiki/wiki/factions-basti) | iberian | 1 |
-| [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) | barbarian | 1 |
-| [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi) | thracian | 1 |
-| [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) | thracian | 1 |
-| [Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges) | barbarian | 1 |
-| [Breuni](/Tarnholm/ris-wiki/wiki/factions-breuni) | barbarian | 1 |
-| [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) | brittonic | 1 |
-| [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) | thracian | 1 |
-| [Cadurci](/Tarnholm/ris-wiki/wiki/factions-cadurci) | barbarian | 1 |
-| [Caledonii](/Tarnholm/ris-wiki/wiki/factions-caledonii) | brittonic | 1 |
-| [Cantabri](/Tarnholm/ris-wiki/wiki/factions-cantabri) | celtiberian | 1 |
-| [Cantiaci](/Tarnholm/ris-wiki/wiki/factions-cantiaci) | brittonic | 1 |
-| [Carpetani](/Tarnholm/ris-wiki/wiki/factions-carpetani) | celtiberian | 1 |
-| [Catuvellauni](/Tarnholm/ris-wiki/wiki/factions-catuvellauni) | brittonic | 1 |
-| [Celtici](/Tarnholm/ris-wiki/wiki/factions-celtici) | celtiberian | 1 |
-| [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) | germanic | 1 |
-| [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) | germanic | 1 |
-| [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) | greek | 1 |
-| [Cherusci](/Tarnholm/ris-wiki/wiki/factions-cherusci) | germanic | 1 |
-| [Chios](/Tarnholm/ris-wiki/wiki/factions-chios) | greek | 1 |
-| [Cimbri](/Tarnholm/ris-wiki/wiki/factions-cimbri) | germanic | 1 |
-| [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) | barbarian | 1 |
-| [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) | greek | 1 |
-| [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) | eastern | 1 |
-| [Corsi](/Tarnholm/ris-wiki/wiki/factions-corsi) | barbarian | 1 |
-| [Costoboci](/Tarnholm/ris-wiki/wiki/factions-costoboci) | dacian | 1 |
-| [Crobyzi](/Tarnholm/ris-wiki/wiki/factions-crobyzi) | dacian | 1 |
-| [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | e_hellenistic | 1 |
-| [Daesitiates](/Tarnholm/ris-wiki/wiki/factions-daesitiates) | illyrian | 1 |
-| [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) | illyrian | 1 |
-| [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) | illyrian | 1 |
-| [Dentheletae](/Tarnholm/ris-wiki/wiki/factions-dentheletae) | thracian | 1 |
-| [Durotriges](/Tarnholm/ris-wiki/wiki/factions-durotriges) | brittonic | 1 |
-| [Eburones](/Tarnholm/ris-wiki/wiki/factions-eburones) | barbarian | 1 |
-| [Edeta](/Tarnholm/ris-wiki/wiki/factions-edeta) | iberian | 1 |
-| [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) | greek | 1 |
-| [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) | greek | 1 |
-| [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) | barbarian | 1 |
-| [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) | germanic | 1 |
-| [Gallaeci](/Tarnholm/ris-wiki/wiki/factions-gallaeci) | celtiberian | 1 |
-| [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes) | libyan | 1 |
-| [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) | germanic | 1 |
-| [Gerrha](/Tarnholm/ris-wiki/wiki/factions-gerrha) | arab | 1 |
-| [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) | greek | 1 |
-| [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) | arab | 1 |
-| [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) | barbarian | 1 |
-| [Heniochi](/Tarnholm/ris-wiki/wiki/factions-heniochi) | eastern | 1 |
-| [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) | greek | 1 |
-| [Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri) | germanic | 1 |
-| [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) | arab | 1 |
-| [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) | illyrian | 1 |
-| [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) | greek | 1 |
-| [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes) | illyrian | 1 |
-| [Iazyges](/Tarnholm/ris-wiki/wiki/factions-iazyges) | scythian | 1 |
-| [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) | eastern | 1 |
-| [Ilergetes](/Tarnholm/ris-wiki/wiki/factions-ilergetes) | iberian | 1 |
-| [Ilici](/Tarnholm/ris-wiki/wiki/factions-ilici) | iberian | 1 |
-| [Ingauni](/Tarnholm/ris-wiki/wiki/factions-ingauni) | barbarian | 1 |
-| [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) | barbarian | 1 |
-| [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) | greek | 1 |
-| [Iverni](/Tarnholm/ris-wiki/wiki/factions-iverni) | brittonic | 1 |
-| [Kucha](/Tarnholm/ris-wiki/wiki/factions-kucha) | scythian | 1 |
-| [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) | illyrian | 1 |
-| [Lacetani](/Tarnholm/ris-wiki/wiki/factions-lacetani) | iberian | 1 |
-| [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi) | germanic | 1 |
-| [Lihyan](/Tarnholm/ris-wiki/wiki/factions-lihyan) | arab | 1 |
-| [Lucanians](/Tarnholm/ris-wiki/wiki/factions-lucanians) | roman | 1 |
-| [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) | germanic | 1 |
-| [Lusitanians](/Tarnholm/ris-wiki/wiki/factions-lusitani) | celtiberian | 1 |
-| [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad) | greek | 1 |
-| [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos) | greek | 1 |
-| [Maedi](/Tarnholm/ris-wiki/wiki/factions-maedi) | thracian | 1 |
-| [Mamertines](/Tarnholm/ris-wiki/wiki/factions-mamertines) | roman | 1 |
-| [Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni) | germanic | 1 |
-| [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli) | libyan | 1 |
-| [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii) | libyan | 1 |
-| [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri) | libyan | 1 |
-| [Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) | roman | 1 |
-| [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) | greek | 1 |
-| [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci) | eastern | 1 |
-| [Musulamii](/Tarnholm/ris-wiki/wiki/factions-musulamii) | libyan | 1 |
-| [Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea) | arab | 1 |
-| [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones) | libyan | 1 |
-| [Nervii](/Tarnholm/ris-wiki/wiki/factions-nervii) | barbarian | 1 |
-| [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) | thracian | 1 |
-| [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia) | greek | 1 |
-| [Ordovices](/Tarnholm/ris-wiki/wiki/factions-ordovices) | brittonic | 1 |
-| [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia) | thracian | 1 |
-| [Palmyra](/Tarnholm/ris-wiki/wiki/factions-palmyra) | arab | 1 |
-| [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia) | anatolian | 1 |
-| [Parni](/Tarnholm/ris-wiki/wiki/factions-parni) | iranian | 1 |
-| [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | w_hellenistic | 1 |
-| [Persis](/Tarnholm/ris-wiki/wiki/factions-persis) | iranian | 1 |
-| [Picentes](/Tarnholm/ris-wiki/wiki/factions-picentes) | roman | 1 |
-| [Priene](/Tarnholm/ris-wiki/wiki/factions-priene) | greek | 1 |
-| [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) | arab | 1 |
-| [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) | germanic | 1 |
-| [Rhoxolani](/Tarnholm/ris-wiki/wiki/factions-rhoxolani) | scythian | 1 |
-| [Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians) | scythian | 1 |
-| [Saka](/Tarnholm/ris-wiki/wiki/factions-saka) | scythian | 1 |
-| [Salassi](/Tarnholm/ris-wiki/wiki/factions-salassi) | barbarian | 1 |
-| [Salluvii](/Tarnholm/ris-wiki/wiki/factions-salluvii) | barbarian | 1 |
-| [Samnites](/Tarnholm/ris-wiki/wiki/factions-samnites) | roman | 1 |
-| [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians) | iberian | 1 |
-| [Sarsinates](/Tarnholm/ris-wiki/wiki/factions-sarsinates) | roman | 1 |
-| [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) | barbarian | 1 |
-| [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) | anatolian | 1 |
-| [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi) | germanic | 1 |
-| [Silures](/Tarnholm/ris-wiki/wiki/factions-silures) | brittonic | 1 |
-| [Siraces](/Tarnholm/ris-wiki/wiki/factions-siraces) | scythian | 1 |
-| [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) | eastern | 1 |
-| [Sotiates](/Tarnholm/ris-wiki/wiki/factions-sotiates) | barbarian | 1 |
-| [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) | greek | 1 |
-| [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri) | germanic | 1 |
-| [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) | barbarian | 1 |
-| [Tencteri](/Tarnholm/ris-wiki/wiki/factions-tencteri) | barbarian | 1 |
-| [Teurisci](/Tarnholm/ris-wiki/wiki/factions-teurisci) | barbarian | 1 |
-| [Thamud](/Tarnholm/ris-wiki/wiki/factions-thamud) | arab | 1 |
-| [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu) | ethiopian | 1 |
-| [Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus) | greek | 1 |
-| [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi) | thracian | 1 |
-| [Trinovantes](/Tarnholm/ris-wiki/wiki/factions-trinovantes) | brittonic | 1 |
-| [Tyragetae](/Tarnholm/ris-wiki/wiki/factions-tyragetae) | dacian | 1 |
-| [Ubii](/Tarnholm/ris-wiki/wiki/factions-ubii) | barbarian | 1 |
-| [Usipetes](/Tarnholm/ris-wiki/wiki/factions-usipetes) | barbarian | 1 |
-| [Vascones](/Tarnholm/ris-wiki/wiki/factions-vascones) | celtiberian | 1 |
-| [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae) | germanic | 1 |
-| [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti) | barbarian | 1 |
-| [Veneti (Gauls)](/Tarnholm/ris-wiki/wiki/factions-veneti_gallia) | barbarian | 1 |
-| [Vettones](/Tarnholm/ris-wiki/wiki/factions-vettones) | celtiberian | 1 |
-| [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia) | barbarian | 1 |
-| [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii) | roman | 1 |
+| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 93 |
+| [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 49 |
+| [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 41 |
+| [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) | 16 |
+| [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 16 |
+| [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) | 14 |
+| [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 6 |
+| [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 5 |
+| [Characene](/Tarnholm/ris-wiki/wiki/factions-characene) | [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) | 4 |
+| [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) | 4 |
+| [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) | 4 |
+| [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 3 |
+| [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 3 |
+| [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 3 |
+| [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) | 3 |
+| [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 3 |
+| [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) | [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) | 3 |
+| [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) | 3 |
+| [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) | [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) | 3 |
+| [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 3 |
+| [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 3 |
+| [Vindelici](/Tarnholm/ris-wiki/wiki/factions-vindelici) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 3 |
+| [Anartes](/Tarnholm/ris-wiki/wiki/factions-anartes) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 2 |
+| [Aorsi](/Tarnholm/ris-wiki/wiki/factions-aorsi) | [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) | 2 |
+| [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) | [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 2 |
+| [Belli](/Tarnholm/ris-wiki/wiki/factions-belli) | [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) | 2 |
+| [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 2 |
+| [Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 2 |
+| [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) | 2 |
+| [Cenomani](/Tarnholm/ris-wiki/wiki/factions-cenomani) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 2 |
+| [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) | [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) | 2 |
+| [Dumnonii](/Tarnholm/ris-wiki/wiki/factions-dumnonii) | [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) | 2 |
+| [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 2 |
+| [Getae](/Tarnholm/ris-wiki/wiki/factions-getae) | [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) | 2 |
+| [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 2 |
+| [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 2 |
+| [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) | [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) | 2 |
+| [Norici](/Tarnholm/ris-wiki/wiki/factions-norici) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 2 |
+| [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) | 2 |
+| [Royal Sarmatians](/Tarnholm/ris-wiki/wiki/factions-royal_sarmatians) | [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) | 2 |
+| [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 2 |
+| [Treveri](/Tarnholm/ris-wiki/wiki/factions-treveri) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 2 |
+| [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 2 |
+| [Vaccaei](/Tarnholm/ris-wiki/wiki/factions-vaccaei) | [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) | 2 |
+| [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 2 |
+| [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) | [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 1 |
+| [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Ambrones](/Tarnholm/ris-wiki/wiki/factions-ambrones) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Apuani](/Tarnholm/ris-wiki/wiki/factions-apuani) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) | [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) | 1 |
+| [Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci) | [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) | 1 |
+| [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) | [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 1 |
+| [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) | [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) | 1 |
+| [Arshi](/Tarnholm/ris-wiki/wiki/factions-arshi) | [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) | 1 |
+| [Asti](/Tarnholm/ris-wiki/wiki/factions-asti) | [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) | 1 |
+| [Astures](/Tarnholm/ris-wiki/wiki/factions-astures) | [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) | 1 |
+| [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) | [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) | 1 |
+| [Aulerci](/Tarnholm/ris-wiki/wiki/factions-aulerci) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Axum](/Tarnholm/ris-wiki/wiki/factions-axum) | [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) | 1 |
+| [Bastarnae](/Tarnholm/ris-wiki/wiki/factions-bastarnae) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
+| [Basti](/Tarnholm/ris-wiki/wiki/factions-basti) | [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) | 1 |
+| [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi) | [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) | 1 |
+| [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) | [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) | 1 |
+| [Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Breuni](/Tarnholm/ris-wiki/wiki/factions-breuni) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) | [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) | 1 |
+| [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) | [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) | 1 |
+| [Cadurci](/Tarnholm/ris-wiki/wiki/factions-cadurci) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Caledonii](/Tarnholm/ris-wiki/wiki/factions-caledonii) | [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) | 1 |
+| [Cantabri](/Tarnholm/ris-wiki/wiki/factions-cantabri) | [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) | 1 |
+| [Cantiaci](/Tarnholm/ris-wiki/wiki/factions-cantiaci) | [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) | 1 |
+| [Carpetani](/Tarnholm/ris-wiki/wiki/factions-carpetani) | [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) | 1 |
+| [Catuvellauni](/Tarnholm/ris-wiki/wiki/factions-catuvellauni) | [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) | 1 |
+| [Celtici](/Tarnholm/ris-wiki/wiki/factions-celtici) | [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) | 1 |
+| [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
+| [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
+| [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Cherusci](/Tarnholm/ris-wiki/wiki/factions-cherusci) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
+| [Chios](/Tarnholm/ris-wiki/wiki/factions-chios) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Cimbri](/Tarnholm/ris-wiki/wiki/factions-cimbri) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
+| [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) | [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 1 |
+| [Corsi](/Tarnholm/ris-wiki/wiki/factions-corsi) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Costoboci](/Tarnholm/ris-wiki/wiki/factions-costoboci) | [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) | 1 |
+| [Crobyzi](/Tarnholm/ris-wiki/wiki/factions-crobyzi) | [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) | 1 |
+| [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 1 |
+| [Daesitiates](/Tarnholm/ris-wiki/wiki/factions-daesitiates) | [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) | 1 |
+| [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) | [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) | 1 |
+| [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) | [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) | 1 |
+| [Dentheletae](/Tarnholm/ris-wiki/wiki/factions-dentheletae) | [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) | 1 |
+| [Durotriges](/Tarnholm/ris-wiki/wiki/factions-durotriges) | [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) | 1 |
+| [Eburones](/Tarnholm/ris-wiki/wiki/factions-eburones) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Edeta](/Tarnholm/ris-wiki/wiki/factions-edeta) | [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) | 1 |
+| [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
+| [Gallaeci](/Tarnholm/ris-wiki/wiki/factions-gallaeci) | [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) | 1 |
+| [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes) | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 1 |
+| [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
+| [Gerrha](/Tarnholm/ris-wiki/wiki/factions-gerrha) | [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) | 1 |
+| [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) | [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) | 1 |
+| [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Heniochi](/Tarnholm/ris-wiki/wiki/factions-heniochi) | [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 1 |
+| [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
+| [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) | [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) | 1 |
+| [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) | [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) | 1 |
+| [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes) | [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) | 1 |
+| [Iazyges](/Tarnholm/ris-wiki/wiki/factions-iazyges) | [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) | 1 |
+| [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) | [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 1 |
+| [Ilergetes](/Tarnholm/ris-wiki/wiki/factions-ilergetes) | [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) | 1 |
+| [Ilici](/Tarnholm/ris-wiki/wiki/factions-ilici) | [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) | 1 |
+| [Ingauni](/Tarnholm/ris-wiki/wiki/factions-ingauni) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Iverni](/Tarnholm/ris-wiki/wiki/factions-iverni) | [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) | 1 |
+| [Kucha](/Tarnholm/ris-wiki/wiki/factions-kucha) | [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) | 1 |
+| [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) | [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) | 1 |
+| [Lacetani](/Tarnholm/ris-wiki/wiki/factions-lacetani) | [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) | 1 |
+| [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
+| [Lihyan](/Tarnholm/ris-wiki/wiki/factions-lihyan) | [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) | 1 |
+| [Lucanians](/Tarnholm/ris-wiki/wiki/factions-lucanians) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
+| [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
+| [Lusitanians](/Tarnholm/ris-wiki/wiki/factions-lusitani) | [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) | 1 |
+| [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Maedi](/Tarnholm/ris-wiki/wiki/factions-maedi) | [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) | 1 |
+| [Mamertines](/Tarnholm/ris-wiki/wiki/factions-mamertines) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
+| [Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
+| [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli) | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 1 |
+| [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii) | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 1 |
+| [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri) | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 1 |
+| [Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
+| [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci) | [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 1 |
+| [Musulamii](/Tarnholm/ris-wiki/wiki/factions-musulamii) | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 1 |
+| [Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea) | [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) | 1 |
+| [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones) | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 1 |
+| [Nervii](/Tarnholm/ris-wiki/wiki/factions-nervii) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) | [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) | 1 |
+| [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Ordovices](/Tarnholm/ris-wiki/wiki/factions-ordovices) | [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) | 1 |
+| [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia) | [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) | 1 |
+| [Palmyra](/Tarnholm/ris-wiki/wiki/factions-palmyra) | [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) | 1 |
+| [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia) | [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) | 1 |
+| [Parni](/Tarnholm/ris-wiki/wiki/factions-parni) | [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) | 1 |
+| [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) | 1 |
+| [Persis](/Tarnholm/ris-wiki/wiki/factions-persis) | [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) | 1 |
+| [Picentes](/Tarnholm/ris-wiki/wiki/factions-picentes) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
+| [Priene](/Tarnholm/ris-wiki/wiki/factions-priene) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) | [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) | 1 |
+| [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
+| [Rhoxolani](/Tarnholm/ris-wiki/wiki/factions-rhoxolani) | [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) | 1 |
+| [Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians) | [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) | 1 |
+| [Saka](/Tarnholm/ris-wiki/wiki/factions-saka) | [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) | 1 |
+| [Salassi](/Tarnholm/ris-wiki/wiki/factions-salassi) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Salluvii](/Tarnholm/ris-wiki/wiki/factions-salluvii) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Samnites](/Tarnholm/ris-wiki/wiki/factions-samnites) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
+| [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians) | [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) | 1 |
+| [Sarsinates](/Tarnholm/ris-wiki/wiki/factions-sarsinates) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
+| [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) | [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) | 1 |
+| [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
+| [Silures](/Tarnholm/ris-wiki/wiki/factions-silures) | [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) | 1 |
+| [Siraces](/Tarnholm/ris-wiki/wiki/factions-siraces) | [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) | 1 |
+| [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) | [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 1 |
+| [Sotiates](/Tarnholm/ris-wiki/wiki/factions-sotiates) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
+| [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Tencteri](/Tarnholm/ris-wiki/wiki/factions-tencteri) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Teurisci](/Tarnholm/ris-wiki/wiki/factions-teurisci) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Thamud](/Tarnholm/ris-wiki/wiki/factions-thamud) | [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) | 1 |
+| [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu) | [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) | 1 |
+| [Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
+| [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi) | [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) | 1 |
+| [Trinovantes](/Tarnholm/ris-wiki/wiki/factions-trinovantes) | [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) | 1 |
+| [Tyragetae](/Tarnholm/ris-wiki/wiki/factions-tyragetae) | [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) | 1 |
+| [Ubii](/Tarnholm/ris-wiki/wiki/factions-ubii) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Usipetes](/Tarnholm/ris-wiki/wiki/factions-usipetes) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Vascones](/Tarnholm/ris-wiki/wiki/factions-vascones) | [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) | 1 |
+| [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae) | [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 1 |
+| [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Veneti (Gauls)](/Tarnholm/ris-wiki/wiki/factions-veneti_gallia) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Vettones](/Tarnholm/ris-wiki/wiki/factions-vettones) | [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) | 1 |
+| [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii) | [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 1 |
 
 </details>
 
@@ -831,37 +813,5 @@ a field cannot be. There is no `settlement_max_level` (**0** occurrences) and no
 | [Zetis](/Tarnholm/ris-wiki/wiki/settlements-Zetis) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 1,400 | 14 |
 
 </details>
-
-## The mod's picture of it
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/barbarian_large_town.png" alt="Large town" width="78" height="62">
-
-Declared for **barbarian, brittonic, celtiberian, dacian, germanic**, as `data/ui/barbarian/cities/barbarian_large_town.tga`.
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/nomad_large_town.png" alt="Large town" width="152" height="152">
-
-Declared for **scythian**, as `data/ui/scythian/cities/nomad_large_town.tga`.
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_large_town.png" alt="Large town" width="78" height="62">
-
-Declared for **roman**, as `data/ui/roman/cities/roman_large_town.tga`.
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/greek_large_town.png" alt="Large town" width="78" height="62">
-
-Declared for **anatolian, e_hellenistic, greek, illyrian, thracian, w_hellenistic**, as `data/ui/greek/cities/greek_large_town.tga`.
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/carthaginian_large_town.png" alt="Large town" width="78" height="62">
-
-Declared for **carthaginian, iberian, libyan**, as `data/ui/carthaginian/cities/carthaginian_large_town.tga`.
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/egyptian_large_town.png" alt="Large town" width="78" height="62">
-
-Declared for **egyptian, ethiopian**, as `data/ui/egyptian/cities/egyptian_large_town.tga`.
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/eastern_large_town.png" alt="Large town" width="78" height="62">
-
-Declared for **arab, eastern, indian, iranian**, as `data/ui/eastern/cities/eastern_large_town.tga`.
-
-The other **6** pictures declared for this size — 6 cultures — point at files the mod folder does not contain.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

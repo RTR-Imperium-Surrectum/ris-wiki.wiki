@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** missile · **Category:** cavalry
+**Class:** missile · **Category:** cavalry · **Men per unit:** 30
 
 ## Description
 
@@ -16,6 +16,7 @@ The Celts were famous for their cavalry and their Light Cavalry was well mounted
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 21 | `████████··` 75% |
 | Defence | 21 | `██········` 22% |
@@ -23,11 +24,9 @@ The Celts were famous for their cavalry and their Light Cavalry was well mounted
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | impetuous | |
-| Training | untrained | |
-| Recruitment cost | 2,356 dn | `██████····` 63% |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Untrained | |
 | Upkeep per turn | 632 dn | `█████·····` 50% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -40,8 +39,7 @@ The Celts were famous for their cavalry and their Light Cavalry was well mounted
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -51,31 +49,32 @@ The Celts were famous for their cavalry and their Light Cavalry was well mounted
 | Armour | 1 | — |
 | Defence skill | 16 | — |
 | Shield | 4 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -94,8 +93,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 _…and 214 more._
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

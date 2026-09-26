@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** missile · **Category:** infantry
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -16,6 +16,7 @@ South of Parthia lies Persia, a land with a long history of warfare. These Persi
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 12 | `█·········` 4% |
@@ -23,11 +24,9 @@ South of Parthia lies Persia, a land with a long history of warfare. These Persi
 |   · defence skill | 8 | `█·········` 2% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 4 | `█·········` 0% |
-| Discipline | low | |
-| Training | untrained | |
-| Recruitment cost | 1,731 dn | `███·······` 33% |
+| Discipline | Low | |
+| Training | Untrained | |
 | Upkeep per turn | 422 dn | `██········` 16% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -40,8 +39,6 @@ South of Parthia lies Persia, a land with a long history of warfare. These Persi
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 25 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -51,31 +48,33 @@ South of Parthia lies Persia, a land with a long history of warfare. These Persi
 | Armour | 4 | — |
 | Defence skill | 8 | — |
 | Shield | 0 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
-| Bonus against mounts | elephant -1 |
+| Hit points | 1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | -2 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1.2 x 2.8 / 2.16 x 5.04 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | -2 |
+| Collision mass per man (1.0 is normal) | 0.84 |
+| Spacing between men: close / loose | 1.2 × 2.8 m / 2.16 × 5.04 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -94,8 +93,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 _…and 136 more._
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

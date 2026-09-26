@@ -2,11 +2,9 @@
 
 [← reference tables](/Tarnholm/ris-wiki/wiki/tags) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Climate sits alongside terrain: a region carries one of each. Where a climate does anything, it
-is usually through the farming level the rainfed farming chain grants, which is set higher in
-dry climates than wet ones — the tag chooses which of the two numbers a level gives.
-
-**13** values. 8 have an effect established in the files; 5 do not.
+Climate sits alongside terrain: a region has one of each. Where a climate does anything, it
+is usually through the farming level the rainfed farming chain grants, which is higher in
+dry climates than wet ones.
 
 | Climate | Regions | Builds | Blocks | Effects | Units |
 |---|---:|---:|---:|---:|---:|
@@ -22,7 +20,6 @@ dry climates than wet ones — the tag chooses which of the two numbers a level 
 | [Oceanic](#oceanic) | 162 | 10 | 5 | 10 | — |
 | [Sub artic](#sub-artic) | 7 | 5 | 21 | 25 | — |
 | [Temperate](#temperate) | 59 | 10 | 5 | 10 | — |
-| [Tropical](#tropical) | 0 | — | — | — | — |
 
 ## Alpine
 
@@ -61,7 +58,7 @@ On **133** regions.
 
 On **98** regions.
 
-**No effect established in the mod files.** Nothing in the mod requires it, excludes it, or keys a number off it.
+Has no effect in the current version.
 
 <details>
 <summary>Regions with this climate (98)</summary>
@@ -90,7 +87,7 @@ On **258** regions.
 
 On **64** regions.
 
-**No effect established in the mod files.** Nothing in the mod requires it, excludes it, or keys a number off it.
+Has no effect in the current version.
 
 <details>
 <summary>Regions with this climate (64)</summary>
@@ -103,7 +100,7 @@ On **64** regions.
 
 On **87** regions.
 
-**No effect established in the mod files.** Nothing in the mod requires it, excludes it, or keys a number off it.
+Has no effect in the current version.
 
 <details>
 <summary>Regions with this climate (87)</summary>
@@ -144,7 +141,7 @@ On **342** regions.
 
 On **12** regions.
 
-**No effect established in the mod files.** Nothing in the mod requires it, excludes it, or keys a number off it.
+Has no effect in the current version.
 
 <details>
 <summary>Regions with this climate (12)</summary>
@@ -201,11 +198,5 @@ On **59** regions.
 [Allobrogia](/Tarnholm/ris-wiki/wiki/regions-Allobrogia) · [Amantinia](/Tarnholm/ris-wiki/wiki/regions-Amantinia) · [Andosinia-Aerenosia](/Tarnholm/ris-wiki/wiki/regions-Andosinia-Aerenosia) · [Apuania](/Tarnholm/ris-wiki/wiki/regions-Apuania) · [Arevacia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Meridionalis) · [Arevacia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Occidentalis) · [Arvernia](/Tarnholm/ris-wiki/wiki/regions-Arvernia) · [Boreia Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Paphlagonia) · [Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Bottiaia) · [Breucia](/Tarnholm/ris-wiki/wiki/regions-Breucia) · [Caeracatia-Triboccia](/Tarnholm/ris-wiki/wiki/regions-Caeracatia-Triboccia) · [Camertia-Nahartia](/Tarnholm/ris-wiki/wiki/regions-Camertia-Nahartia) · [Catalia](/Tarnholm/ris-wiki/wiki/regions-Catalia) · [Cavaria](/Tarnholm/ris-wiki/wiki/regions-Cavaria) · [Cheruscia](/Tarnholm/ris-wiki/wiki/regions-Cheruscia) · [Condrusia-Segnia](/Tarnholm/ris-wiki/wiki/regions-Condrusia-Segnia) · [Corsica](/Tarnholm/ris-wiki/wiki/regions-Corsica) · [Deciatia](/Tarnholm/ris-wiki/wiki/regions-Deciatia) · [Ditionia](/Tarnholm/ris-wiki/wiki/regions-Ditionia) · [Eudosia](/Tarnholm/ris-wiki/wiki/regions-Eudosia) · [Hellenike Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mossynoikia) · [Hellenike Tibarenia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Tibarenia) · [Histiaiotis](/Tarnholm/ris-wiki/wiki/regions-Histiaiotis) · [Histria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Histria_Septentrionalis) · [Homeritis](/Tarnholm/ris-wiki/wiki/regions-Homeritis) · [Hypios](/Tarnholm/ris-wiki/wiki/regions-Hypios) · [Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberia) · [Ilvatia](/Tarnholm/ris-wiki/wiki/regions-Ilvatia) · [Kaukonia](/Tarnholm/ris-wiki/wiki/regions-Kaukonia) · [Kossaia-Mardia](/Tarnholm/ris-wiki/wiki/regions-Kossaia-Mardia) · [Lemannus Inferior](/Tarnholm/ris-wiki/wiki/regions-Lemannus_Inferior) · [Lucania](/Tarnholm/ris-wiki/wiki/regions-Lucania) · [Lynkestis-Eordaia](/Tarnholm/ris-wiki/wiki/regions-Lynkestis-Eordaia) · [Massyas](/Tarnholm/ris-wiki/wiki/regions-Massyas) · [Massyas Pedion](/Tarnholm/ris-wiki/wiki/regions-Massyas_Pedion) · [Olygirtos](/Tarnholm/ris-wiki/wiki/regions-Olygirtos) · [Orestis-Elimeia](/Tarnholm/ris-wiki/wiki/regions-Orestis-Elimeia) · [Paralia Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paralia_Paphlagonia) · [Pentria-Carricinia](/Tarnholm/ris-wiki/wiki/regions-Pentria-Carricinia) · [Reudignia](/Tarnholm/ris-wiki/wiki/regions-Reudignia) · [Sabinia-Aequia](/Tarnholm/ris-wiki/wiki/regions-Sabinia-Aequia) · [Salassia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Salassia_Meridionalis) · [Sassinia](/Tarnholm/ris-wiki/wiki/regions-Sassinia) · [Sequania](/Tarnholm/ris-wiki/wiki/regions-Sequania) · [Statiellia-Vagiennia](/Tarnholm/ris-wiki/wiki/regions-Statiellia-Vagiennia) · [Sugambria](/Tarnholm/ris-wiki/wiki/regions-Sugambria) · [Tencteria Vetus](/Tarnholm/ris-wiki/wiki/regions-Tencteria_Vetus) · [Themiskyra Pedion](/Tarnholm/ris-wiki/wiki/regions-Themiskyra_Pedion) · [Tigurinia-Tougenia](/Tarnholm/ris-wiki/wiki/regions-Tigurinia-Tougenia) · [Treveria](/Tarnholm/ris-wiki/wiki/regions-Treveria) · [Treveria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Treveria_Orientalis) · [Turboletia](/Tarnholm/ris-wiki/wiki/regions-Turboletia) · [Umbria](/Tarnholm/ris-wiki/wiki/regions-Umbria) · [Vaccaea Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Vaccaea_Meridionalis) · [Vasconia](/Tarnholm/ris-wiki/wiki/regions-Vasconia) · [Veragria](/Tarnholm/ris-wiki/wiki/regions-Veragria) · [Vettonia Montana](/Tarnholm/ris-wiki/wiki/regions-Vettonia_Montana) · [Vocontia](/Tarnholm/ris-wiki/wiki/regions-Vocontia) · [Zabadaia](/Tarnholm/ris-wiki/wiki/regions-Zabadaia)
 
 </details>
-
-## Tropical
-
-**No region carries this tag.**
-
-**No effect established in the mod files.** Nothing in the mod requires it, excludes it, or keys a number off it.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

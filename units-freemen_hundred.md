@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_hundred_info.png" alt="Freemen Hundred info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_hundred.png" alt="Freemen Hundred unit card" width="164" height="224" align="right">
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -14,6 +14,7 @@ The freemen hundred are chosen from among the youngest and fittest men of their 
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 7 | `███·······` 29% |
 | Defence | 34 | `██████····` 56% |
@@ -21,8 +22,8 @@ The freemen hundred are chosen from among the youngest and fittest men of their 
 |   · defence skill | 26 | `████████··` 78% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 1,650 dn | `███·······` 28% |
 | Upkeep per turn | 604 dn | `████······` 43% |
 | Turns to recruit | 2 |  |
@@ -38,8 +39,7 @@ The freemen hundred are chosen from among the youngest and fittest men of their 
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 3 | — |
-| Attributes | thrown | spear · spear_bonus_8 |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | Long spear (bonus against cavalry, penalty against infantry) · +8 attack against cavalry |
 
 ### Defence
 
@@ -49,31 +49,33 @@ The freemen hundred are chosen from among the youngest and fittest men of their 
 | Armour | 3 | — |
 | Defence skill | 26 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
-| Bonus against mounts | horse +5, chariot +5, camel +5 |
+| Hit points | 1 |
+| Modifier against mounts | horse +5 · chariot +5 · camel +5 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1.2 x 1.4 / 2.4 x 2.8 · 7 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Schiltrom |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 1.12 |
+| Spacing between men: close / loose | 1.2 × 1.4 m / 2.4 × 2.8 m |
+| Default ranks | 7 |
+
+</details>
 
 
 **In battle:** Can sap
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `frighten_mounted`, `extremely_hardy`
-
-</details>
 
 ## Who can recruit it
 

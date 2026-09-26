@@ -44,7 +44,7 @@ Greek slingers used a long sling, and in war the ammunition was ideally lead sho
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 36 | `██████····` 62% |
@@ -52,8 +52,8 @@ Greek slingers used a long sling, and in war the ammunition was ideally lead sho
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 1,986 dn | `█████·····` 49% |
 | Upkeep per turn | 727 dn | `███████···` 69% |
 | Turns to recruit | 3 |  |
@@ -71,8 +71,6 @@ Greek slingers used a long sling, and in war the ammunition was ideally lead sho
 | Projectile | stone | — |
 | Range | 130 | — |
 | Ammunition | 27 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -82,31 +80,32 @@ Greek slingers used a long sling, and in war the ammunition was ideally lead sho
 | Armour | 10 | — |
 | Defence skill | 21 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | 1 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.11 |
-| Formation: close / loose | 1.2 x 1.4 / 2.4 x 2.8 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Collision mass per man (1.0 is normal) | 1.11 |
+| Spacing between men: close / loose | 1.2 × 1.4 m / 2.4 × 2.8 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
@@ -121,11 +120,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Byzantine area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#byzantine) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Byzantine area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#byzantine) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Byzantine area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#byzantine) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Byzantine area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#byzantine) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

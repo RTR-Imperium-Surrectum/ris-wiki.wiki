@@ -14,7 +14,7 @@ The Gallaeci have long been recognised by neighbouring tribes as dominant. Their
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 19 | `██████████` 97% |
 | Charge bonus | 25 | `████████··` 83% |
 | Defence | 45 | `█████████·` 87% |
@@ -22,8 +22,8 @@ The Gallaeci have long been recognised by neighbouring tribes as dominant. Their
 |   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 2,467 dn | `███████···` 68% |
 | Upkeep per turn | 903 dn | `█████████·` 85% |
 | Turns to recruit | 4 |  |
@@ -39,8 +39,7 @@ The Gallaeci have long been recognised by neighbouring tribes as dominant. Their
 | Projectile | soliferum | — |
 | Range | 40 | — |
 | Ammunition | 1 | — |
-| Attributes | ap · prec · thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Armour-piercing (counts only half the target's armour) · used just before charging into combat · thrown | — |
 
 ### Defence
 
@@ -50,31 +49,32 @@ The Gallaeci have long been recognised by neighbouring tribes as dominant. Their
 | Armour | 14 | — |
 | Defence skill | 28 | — |
 | Shield | 3 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 7 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | 3 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.26 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 3 |
+| Collision mass per man (1.0 is normal) | 1.26 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

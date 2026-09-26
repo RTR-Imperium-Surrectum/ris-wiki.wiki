@@ -35,8 +35,6 @@ Strategy
 
 Unit recruitment requires more than just these barracks. To recruit units from your factional roster you either need a homeland government and these barracks OR a direct rule/indirect rule AND a colony OR the factional unit. While local units (AOR-Area of Recruitment, units with the diadem icon) often require less direct forms of government. See the Region Information Scroll for the AOR units that this region offers and hover over the units to see the requirements for recruitment.
 
-_Wording varies by culture: 6 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 3,000 denarii |
@@ -46,23 +44,13 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- not `building_present garrison queued` (`not_garrison`) — or — the region does not have the hidden resource `ai_cant_recruit` and the region does not have the hidden resource `island_settlement` — or — the region has the hidden resource `island_settlement` and the region has the hidden resource `capital` (`noisland`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and requires_gov and not_garrison or noisland`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and no level of [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) is built or being built here — or — the settlement is not on an island — or — the settlement is on an island and this settlement is your capital
 
 **What it does**
 
-- taxable income -7 to -3, scaling with settlement size
+- taxable income -7 to -3, depending on how many settlements your empire holds
 
-**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 - Celtic Light Cavalry
 - Celtic Spearmen
@@ -86,8 +74,6 @@ Strategy
 
 Unit recruitment requires more than just these barracks. To recruit units from your factional roster you either need a homeland government and these barracks OR a direct rule/indirect rule AND a colony OR the factional unit. While local units (AOR-Area of Recruitment, units with the diadem icon) often require less direct forms of government. See the Region Information Scroll for the AOR units that this region offers and hover over the units to see the requirements for recruitment.
 
-_Wording varies by culture: 6 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 6,000 denarii |
@@ -97,23 +83,13 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- not `building_present garrison queued` (`not_garrison`) — or — the region does not have the hidden resource `ai_cant_recruit` and the region does not have the hidden resource `island_settlement` — or — the region has the hidden resource `island_settlement` and the region has the hidden resource `capital` (`noisland`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and requires_gov and not_garrison or noisland`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and no level of [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) is built or being built here — or — the settlement is not on an island — or — the settlement is on an island and this settlement is your capital
 
 **What it does**
 
-- taxable income -10 to -6, scaling with settlement size
+- taxable income -10 to -6, depending on how many settlements your empire holds
 
-**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 - Celtic Light Cavalry
 - Celtic Spearmen
@@ -137,8 +113,6 @@ Strategy
 
 Unit recruitment requires more than just these barracks. To recruit units from your factional roster you either need a homeland government and these barracks OR a direct rule/indirect rule AND a colony OR the factional unit. While local units (AOR-Area of Recruitment, units with the diadem icon) often require less direct forms of government. See the Region Information Scroll for the AOR units that this region offers and hover over the units to see the requirements for recruitment.
 
-_Wording varies by culture: 6 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 10,000 denarii |
@@ -148,24 +122,14 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- not `building_present garrison queued` (`not_garrison`) — or — the region does not have the hidden resource `ai_cant_recruit` and the region does not have the hidden resource `island_settlement` — or — the region has the hidden resource `island_settlement` and the region has the hidden resource `capital` (`noisland`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and requires_gov and not_garrison or noisland`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and no level of [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) is built or being built here — or — the settlement is not on an island — or — the settlement is on an island and this settlement is your capital
 
 **What it does**
 
-- taxable income -12 to -8, scaling with settlement size
+- taxable income -12 to -8, depending on how many settlements your empire holds
 - recruits gain 1 experience
 
-**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 - Celtic Light Cavalry
 - Celtic Spearmen
@@ -189,8 +153,6 @@ Strategy
 
 Unit recruitment requires more than just these barracks. To recruit units from your factional roster you either need a homeland government and these barracks OR a direct rule/indirect rule AND a colony OR the factional unit. While local units (AOR-Area of Recruitment, units with the diadem icon) often require less direct forms of government. See the Region Information Scroll for the AOR units that this region offers and hover over the units to see the requirements for recruitment.
 
-_Wording varies by culture: 6 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 13,000 denarii |
@@ -199,53 +161,28 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- not `building_present garrison queued` (`not_garrison`) — or — the region does not have the hidden resource `ai_cant_recruit` and the region does not have the hidden resource `island_settlement` — or — the region has the hidden resource `island_settlement` and the region has the hidden resource `capital` (`noisland`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and requires_gov and not_garrison or noisland`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and no level of [Garrison](/Tarnholm/ris-wiki/wiki/buildings-garrison) is built or being built here — or — the settlement is not on an island — or — the settlement is on an island and this settlement is your capital
 
 **What it does**
 
-- taxable income -14 to -10, scaling with settlement size
+- taxable income -14 to -10, depending on how many settlements your empire holds
 - recruits gain 1 experience
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in some circumstances</summary>
 
-- extra recruitment points +1 — only when `not building_present_min_level smith foundry`
-- extra recruitment points +2 — only when `building_present_min_level smith foundry`
-- 1 additional recruitment point due to having a foundry in this city — only when `building_present_min_level smith foundry`
+- extra recruitment points +1 — only when [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) or a higher level is not built here
+- extra recruitment points +2 — only when [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) or a higher level is built here
+- 1 additional recruitment point due to having a foundry in this city — only when [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) or a higher level is built here
 
 </details>
 
-**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 - Celtic Light Cavalry (1 experience)
 - Celtic Spearmen (1 experience)
 - Celtic Swordsmen (1 experience)
 
 > **Excludes:** building this rules out Local Garrisons. Choose deliberately — this is not reversible by demolition in every case.
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (6)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `island_capital` | `hidden_resource island_settlement and hidden_resource capital` |
-| `land_recruitment` | `not hidden_resource ai_cant_recruit and not hidden_resource island_settlement` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `noisland` | `land_recruitment or island_capital` |
-| `not_garrison` | `not building_present garrison queued` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

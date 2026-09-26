@@ -24,7 +24,7 @@ Such cultural and military exchange was typical for the Maiotians and Sindians, 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 32 | `███·······` 26% |
+| Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 19 | `███████···` 73% |
 | Defence | 22 | `██········` 24% |
@@ -32,8 +32,8 @@ Such cultural and military exchange was typical for the Maiotians and Sindians, 
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 2,234 dn | `██████····` 58% |
 | Upkeep per turn | 899 dn | `█████████·` 85% |
 | Turns to recruit | 2 |  |
@@ -49,8 +49,7 @@ Such cultural and military exchange was typical for the Maiotians and Sindians, 
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 30 | — |
-| Attributes | — | ap |
-| Min delay between blows | 25 | 25 |
+| Properties | — | Armour-piercing (counts only half the target's armour) |
 
 ### Defence
 
@@ -60,33 +59,33 @@ Such cultural and military exchange was typical for the Maiotians and Sindians, 
 | Armour | 8 | — |
 | Defence skill | 14 | — |
 | Shield | 0 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 10 |
+| Hit points | 1 |
 | Mount | medium horse |
-| Bonus against mounts | elephant -1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -1 / 0 / -4 / 0 |
-| Heat penalty | 1 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.94 |
-| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
-| Men per unit | 32 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
@@ -101,11 +100,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Maeotian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#maeotian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Maeotian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#maeotian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
 | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
 | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
 | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Maeotian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#maeotian) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Maeotian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#maeotian) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

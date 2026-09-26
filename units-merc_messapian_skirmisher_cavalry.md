@@ -8,10 +8,6 @@
 
 **Class:** missile · **Category:** cavalry · **Men per unit:** 30
 
-## Description
-
-Needs description
-
 ## Stats
 
 | | | Rank in roster |
@@ -24,11 +20,9 @@ Needs description
 |   · defence skill | 11 | `█·········` 6% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 8 | `██········` 19% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 2,217 dn | `██████····` 58% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 595 dn | `████······` 39% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -41,8 +35,7 @@ Needs description
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -52,32 +45,32 @@ Needs description
 | Armour | 2 | — |
 | Defence skill | 11 | — |
 | Shield | 4 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.91 |
-| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -94,8 +87,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Calabria](/Tarnholm/ris-wiki/wiki/regions-Calabria) · [Daunia](/Tarnholm/ris-wiki/wiki/regions-Daunia) · [Kanysion](/Tarnholm/ris-wiki/wiki/regions-Kanysion) · [Metapontion](/Tarnholm/ris-wiki/wiki/regions-Metapontion) · [Peucetia](/Tarnholm/ris-wiki/wiki/regions-Peucetia) · [Salentinia](/Tarnholm/ris-wiki/wiki/regions-Salentinia) · [Taras](/Tarnholm/ris-wiki/wiki/regions-Taras)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

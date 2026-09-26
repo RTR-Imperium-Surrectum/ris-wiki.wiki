@@ -22,8 +22,8 @@ The Molossian Agema were recruited from the King's companions and courtiers. The
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 2,964 dn | `████████··` 83% |
 | Upkeep per turn | 1,193 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
@@ -36,8 +36,6 @@ The Molossian Agema were recruited from the King's companions and courtiers. The
 | Charge bonus | 36 | 29 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -47,32 +45,32 @@ The Molossian Agema were recruited from the King's companions and courtiers. The
 | Armour | 15 | — |
 | Defence skill | 21 | — |
 | Shield | 0 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 10 |
+| Hit points | 1 |
 | Mount | heavy horse |
 | Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
-| Heat penalty | 4 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.16 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 4 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Powerful charge
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `extremely_hardy`, `power_charge`
-
-</details>
 
 ## Who can recruit it
 

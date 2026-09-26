@@ -14,7 +14,7 @@ In 2001, archaeologists unearthed a burial mound at Nenchova Mogila, near the vi
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 17 | `███████···` 71% |
 | Defence | 42 | `████████··` 81% |
@@ -22,8 +22,8 @@ In 2001, archaeologists unearthed a burial mound at Nenchova Mogila, near the vi
 |   · defence skill | 24 | `███████···` 68% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 2,483 dn | `███████···` 69% |
 | Upkeep per turn | 909 dn | `█████████·` 85% |
 | Turns to recruit | 4 |  |
@@ -41,8 +41,7 @@ In 2001, archaeologists unearthed a burial mound at Nenchova Mogila, near the vi
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | — |
 
 ### Defence
 
@@ -52,31 +51,32 @@ In 2001, archaeologists unearthed a burial mound at Nenchova Mogila, near the vi
 | Armour | 13 | — |
 | Defence skill | 24 | — |
 | Shield | 5 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -2 / 0 / -2 |
-| Heat penalty | 4 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.31 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 4 |
+| Collision mass per man (1.0 is normal) | 1.31 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `extremely_hardy`
-
-</details>
 
 ## Who can recruit it
 

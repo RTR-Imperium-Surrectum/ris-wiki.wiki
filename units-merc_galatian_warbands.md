@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
 ## Description
 
@@ -16,6 +16,7 @@ This light spear infantry made up a big part of Celtic armies. Having joined a w
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 28 | `████······` 39% |
@@ -23,11 +24,9 @@ This light spear infantry made up a big part of Celtic armies. Having joined a w
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 7 | `█·········` 11% |
-| Discipline | impetuous | |
-| Training | untrained | |
-| Recruitment cost | 2,240 dn | `██████····` 59% |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Untrained | |
 | Upkeep per turn | 546 dn | `███·······` 26% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -37,8 +36,7 @@ This light spear infantry made up a big part of Celtic armies. Having joined a w
 | Charge bonus | 4 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | light_spear · spear_bonus_8 | — |
-| Min delay between blows | 25 | — |
+| Properties | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry | — |
 
 ### Defence
 
@@ -48,30 +46,32 @@ This light spear infantry made up a big part of Celtic armies. Having joined a w
 | Armour | 1 | — |
 | Defence skill | 22 | — |
 | Shield | 5 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -1 / 0 / -2 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1.1 x 1.3 / 2.2 x 2.6 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.91 |
+| Spacing between men: close / loose | 1.1 × 1.3 m / 2.2 × 2.6 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -90,8 +90,5 @@ Some pools additionally restrict it to [Cappadocia](/Tarnholm/ris-wiki/wiki/fact
 [Anatolike Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tolistobogia) · [Ano Troias](/Tarnholm/ris-wiki/wiki/regions-Ano_Troias) · [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos) · [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia) · [Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia) · [Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos) · [Mysia](/Tarnholm/ris-wiki/wiki/regions-Mysia) · [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) · [Pityoussa](/Tarnholm/ris-wiki/wiki/regions-Pityoussa) · [Propontis](/Tarnholm/ris-wiki/wiki/regions-Propontis) · [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia) · [Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Tolistobogia) · [Troias](/Tarnholm/ris-wiki/wiki/regions-Troias) · [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

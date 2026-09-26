@@ -26,7 +26,7 @@ As for the Labeataean Thureophoroi themselves, there is some interesting histori
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 11 | `████······` 39% |
 | Defence | 41 | `████████··` 77% |
@@ -34,8 +34,8 @@ As for the Labeataean Thureophoroi themselves, there is some interesting histori
 |   · defence skill | 33 | `██████████` 97% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 1,849 dn | `████······` 41% |
 | Upkeep per turn | 677 dn | `██████····` 61% |
 | Turns to recruit | 3 |  |
@@ -51,8 +51,7 @@ As for the Labeataean Thureophoroi themselves, there is some interesting histori
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | light_spear · spear_bonus_8 |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
 
 ### Defence
 
@@ -62,31 +61,32 @@ As for the Labeataean Thureophoroi themselves, there is some interesting histori
 | Armour | 3 | — |
 | Defence skill | 33 | — |
 | Shield | 5 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.95 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.95 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
@@ -101,11 +101,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · [Labeataean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#labeataean) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · [Labeataean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#labeataean) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Labeataean Thureophoroi Reform](/Tarnholm/ris-wiki/wiki/reforms-labeataean_reforms) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Labeataean Thureophoroi Reform](/Tarnholm/ris-wiki/wiki/reforms-labeataean_reforms) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Labeataean Thureophoroi Reform](/Tarnholm/ris-wiki/wiki/reforms-labeataean_reforms) |
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · [Labeataean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#labeataean) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · [Labeataean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#labeataean) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

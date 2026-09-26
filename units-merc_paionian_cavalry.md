@@ -32,11 +32,9 @@ A Paionian king called Patraos (340-315 BC), possibly the brother of Alexander�
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | untrained | |
-| Recruitment cost | 2,778 dn | `████████··` 78% |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Upkeep per turn | 746 dn | `███████···` 73% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -46,8 +44,7 @@ A Paionian king called Patraos (340-315 BC), possibly the brother of Alexander�
 | Charge bonus | 26 | 22 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
-| Attributes | — | ap |
-| Min delay between blows | 25 | 25 |
+| Properties | — | Armour-piercing (counts only half the target's armour) |
 
 ### Defence
 
@@ -57,32 +54,32 @@ A Paionian king called Patraos (340-315 BC), possibly the brother of Alexander�
 | Armour | 7 | — |
 | Defence skill | 18 | — |
 | Shield | 0 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | medium horse |
 | Ground: scrub / sand / forest / snow | -2 / 0 / -7 / 0 |
-| Heat penalty | 1 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.89 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -101,8 +98,5 @@ Some pools additionally restrict it to [Galatians](/Tarnholm/ris-wiki/wiki/facti
 [Agriania](/Tarnholm/ris-wiki/wiki/regions-Agriania) · [Akte](/Tarnholm/ris-wiki/wiki/regions-Akte) · [Amphaxitis](/Tarnholm/ris-wiki/wiki/regions-Amphaxitis) · [Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania) · [Axios](/Tarnholm/ris-wiki/wiki/regions-Axios) · [Bisaltia-Krestonia](/Tarnholm/ris-wiki/wiki/regions-Bisaltia-Krestonia) · [Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Bottiaia) · [Chalkidike](/Tarnholm/ris-wiki/wiki/regions-Chalkidike) · [Dardania](/Tarnholm/ris-wiki/wiki/regions-Dardania) · [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike) · [Deuriopos-Pelagonia](/Tarnholm/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia) · [Galabria](/Tarnholm/ris-wiki/wiki/regions-Galabria) · [Lynkestis-Eordaia](/Tarnholm/ris-wiki/wiki/regions-Lynkestis-Eordaia) · [Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia) · [Mygdonia](/Tarnholm/ris-wiki/wiki/regions-Mygdonia) · [Naissitania](/Tarnholm/ris-wiki/wiki/regions-Naissitania) · [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) · [Notia Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bottiaia) · [Orestis-Elimeia](/Tarnholm/ris-wiki/wiki/regions-Orestis-Elimeia) · [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia) · [Sintike-Odomantike](/Tarnholm/ris-wiki/wiki/regions-Sintike-Odomantike) · [Sithonia](/Tarnholm/ris-wiki/wiki/regions-Sithonia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

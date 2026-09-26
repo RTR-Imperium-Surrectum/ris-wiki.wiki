@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_ambacti_info.png" alt="Galatian Ambacti info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_ambacti.png" alt="Galatian Ambacti unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** infantry
+**Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -14,6 +14,7 @@ Protected by iron helmets and metal chainmail as well as a reinforced thureos sh
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 24 | `████████··` 81% |
 | Defence | 46 | `█████████·` 89% |
@@ -21,8 +22,8 @@ Protected by iron helmets and metal chainmail as well as a reinforced thureos sh
 |   · defence skill | 27 | `████████··` 84% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 2,522 dn | `███████···` 72% |
 | Upkeep per turn | 923 dn | `█████████·` 86% |
 | Turns to recruit | 4 |  |
@@ -40,8 +41,7 @@ Protected by iron helmets and metal chainmail as well as a reinforced thureos sh
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | — |
 
 ### Defence
 
@@ -51,30 +51,32 @@ Protected by iron helmets and metal chainmail as well as a reinforced thureos sh
 | Armour | 14 | — |
 | Defence skill | 27 | — |
 | Shield | 5 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -2 / 0 / -2 |
-| Heat penalty | 4 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 4 |
+| Collision mass per man (1.0 is normal) | 1.3 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

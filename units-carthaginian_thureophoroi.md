@@ -16,7 +16,7 @@ The main body of the Carthaginian infantry was made up of mercenaries and Libyan
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 7 | `███·······` 29% |
 | Defence | 42 | `████████··` 81% |
@@ -24,8 +24,8 @@ The main body of the Carthaginian infantry was made up of mercenaries and Libyan
 |   · defence skill | 27 | `████████··` 84% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 1,823 dn | `████······` 39% |
 | Upkeep per turn | 667 dn | `██████····` 58% |
 | Turns to recruit | 2 |  |
@@ -41,8 +41,7 @@ The main body of the Carthaginian infantry was made up of mercenaries and Libyan
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | light_spear · spear_bonus_8 |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
 
 ### Defence
 
@@ -52,31 +51,32 @@ The main body of the Carthaginian infantry was made up of mercenaries and Libyan
 | Armour | 10 | — |
 | Defence skill | 27 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
-| Heat penalty | 1 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.11 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Collision mass per man (1.0 is normal) | 1.11 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

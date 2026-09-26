@@ -21,8 +21,6 @@ You will also have acces to all relevant buildings such as grain imports, resour
 
 The advantages are the unlocking the full economic potential of the region and reducing corruption with garrisons and law courts. But at a higher cost and with unhappiness from reduced autonomy that increases with settlement size.
 
-_Wording varies by culture: 6 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 2,500 denarii |
@@ -31,30 +29,21 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Building this item requires the destruction of an existing government building
-- Not Homeland region
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and no_other_government and not_homeland`
-
-</details>
+- Only one government building per settlement: no other may already be built or being built here
+- [Not Homeland region](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
 - +1 public order (law)
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in some circumstances</summary>
 
-- -2 public order (happiness) — only when `building_present_min_level core_building governors_house and not building_present_min_level core_building governors_villa`
-- -3 public order (happiness) — only when `building_present_min_level core_building governors_villa and not building_present_min_level core_building governors_palace`
-- -4 public order (happiness) — only when `building_present_min_level core_building governors_palace and not building_present_min_level core_building proconsuls_palace`
-- -5 public order (happiness) — only when `building_present_min_level core_building proconsuls_palace and not building_present_min_level core_building imperial_palace`
-- -6 public order (happiness) — only when `building_present_min_level core_building imperial_palace`
+- -2 public order (happiness) — only when [Governor's House](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -3 public order (happiness) — only when [Governor's Villa](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -4 public order (happiness) — only when [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -5 public order (happiness) — only when [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here and [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is not built here
+- -6 public order (happiness) — only when [Imperial Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
 
 </details>
 
@@ -63,61 +52,61 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 <details>
 <summary>Show the 51 beliefs</summary>
 
-- Aeolian +2 to +8
-- Arab +2 to +8
-- Arcadian +2 to +8
-- Armenian +2 to +8
-- Assyrian +2 to +8
-- Baltic +2 to +8
-- Bithynian +2 to +8
-- Bosporan +2 to +8
-- Cappadocian +2 to +8
-- Carian +2 to +8
-- Caucasian +2 to +8
-- Celtic +2 to +8
-- Cilician +2 to +8
-- Cypriot Greek +2 to +8
-- Dardanian +2 to +8
-- delmato_pannonian (no name in the text files) +2 to +8
-- Dorian +2 to +8
-- Egyptian +2 to +8
-- Epirote +2 to +8
-- Ethiopian +2 to +8
-- Germanic +2 to +8
-- Greco-Bactrian +2 to +8
-- Iberian +2 to +8
-- Illyrian +2 to +8
-- Indian +2 to +8
-- Indo-Greek +2 to +8
-- Ionian +2 to +8
-- Iranian +2 to +8
-- Isaurian +2 to +8
-- Italic +2 to +8
-- Judaean +2 to +8
-- Liburnian +2 to +8
-- Libyan +2 to +8
-- Lycaonian +2 to +8
-- Lycian +2 to +8
-- Lydian +2 to +8
-- Macedonian +2 to +8
-- Mesopotamian +2 to +8
-- Mysian +2 to +8
-- Northwest Greek +2 to +8
-- Paeonian +2 to +8
-- Pamphylian +2 to +8
-- Pamphylian Greek +2 to +8
-- Paphlagonian +2 to +8
-- Phoenician +2 to +8
-- Phrygian +2 to +8
-- Pisidian +2 to +8
-- Scythian +2 to +8
-- Thracian +2 to +8
-- Triballian +2 to +8
-- Venetic +2 to +8
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +2 to +8
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +2 to +8
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +2 to +8
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +2 to +8
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +2 to +8
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +2 to +8
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +2 to +8
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +2 to +8
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +2 to +8
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +2 to +8
+- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +2 to +8
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +2 to +8
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +2 to +8
+- [Cypriot Greek](/Tarnholm/ris-wiki/wiki/religions-cypriot_greek) +2 to +8
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +2 to +8
+- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +2 to +8
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +2 to +8
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +2 to +8
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +2 to +8
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +2 to +8
+- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +2 to +8
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +2 to +8
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +2 to +8
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +2 to +8
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +2 to +8
+- [Indo-Greek](/Tarnholm/ris-wiki/wiki/religions-indo_greek) +2 to +8
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +2 to +8
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +2 to +8
+- [Isaurian](/Tarnholm/ris-wiki/wiki/religions-isaurian) +2 to +8
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +2 to +8
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +2 to +8
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +2 to +8
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +2 to +8
+- [Lycaonian](/Tarnholm/ris-wiki/wiki/religions-lycaonian) +2 to +8
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +2 to +8
+- [Lydian](/Tarnholm/ris-wiki/wiki/religions-lydian) +2 to +8
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +2 to +8
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +2 to +8
+- [Mysian](/Tarnholm/ris-wiki/wiki/religions-mysian) +2 to +8
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +2 to +8
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +2 to +8
+- [Pamphylian](/Tarnholm/ris-wiki/wiki/religions-pamphylian) +2 to +8
+- [Pamphylian Greek](/Tarnholm/ris-wiki/wiki/religions-pamphylian_greek) +2 to +8
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +2 to +8
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +2 to +8
+- [Phrygian](/Tarnholm/ris-wiki/wiki/religions-phrygian) +2 to +8
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +2 to +8
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +2 to +8
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +2 to +8
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +2 to +8
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +2 to +8
 
 </details>
 
-**Recruitment** — unlocks 689 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 689 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 <details>
 <summary>Show the 689 units</summary>
@@ -815,18 +804,5 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 </details>
 
 > **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately — this is not reversible by demolition in every case.
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (4)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `homeland` | any one of 221 alternatives — too long to quote here |
-| `no_other_government` | `no_building_tagged government queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_homeland` | `not homeland and not building_present_min_level governmentD gov4` |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

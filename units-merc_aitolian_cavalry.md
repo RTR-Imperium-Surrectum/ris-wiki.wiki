@@ -34,11 +34,9 @@ Since Aitolian horsemen were so renowned, they were also recruited as mercenarie
 |   · defence skill | 20 | `█████·····` 49% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 71% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 3,666 dn | `█████████·` 90% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 984 dn | `█████████·` 88% |
-| Turns to recruit | 4 |  |
 
 ### Weapons
 
@@ -51,8 +49,7 @@ Since Aitolian horsemen were so renowned, they were also recruited as mercenarie
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | — |
 
 ### Defence
 
@@ -62,32 +59,32 @@ Since Aitolian horsemen were so renowned, they were also recruited as mercenarie
 | Armour | 10 | — |
 | Defence skill | 20 | — |
 | Shield | 0 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 7 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | 0 / -1 / -4 / -1 |
-| Heat penalty | 2 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.08 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -106,8 +103,5 @@ Some pools additionally restrict it to [Epirus](/Tarnholm/ris-wiki/wiki/factions
 [Acheloos](/Tarnholm/ris-wiki/wiki/regions-Acheloos) · [Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aitolia) · [Akarnania](/Tarnholm/ris-wiki/wiki/regions-Akarnania) · [Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ambrakikos_Kolpos) · [Amphilochia](/Tarnholm/ris-wiki/wiki/regions-Amphilochia) · [Ozolia Lokris](/Tarnholm/ris-wiki/wiki/regions-Ozolia_Lokris)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

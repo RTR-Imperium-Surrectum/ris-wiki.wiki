@@ -28,7 +28,7 @@ Greek slingers used a long sling, and in war the ammunition was ideally lead sho
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 36 | `██████····` 62% |
@@ -36,11 +36,9 @@ Greek slingers used a long sling, and in war the ammunition was ideally lead sho
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 2,979 dn | `████████··` 83% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 727 dn | `███████···` 69% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -55,8 +53,6 @@ Greek slingers used a long sling, and in war the ammunition was ideally lead sho
 | Projectile | stone | — |
 | Range | 130 | — |
 | Ammunition | 27 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -66,31 +62,32 @@ Greek slingers used a long sling, and in war the ammunition was ideally lead sho
 | Armour | 10 | — |
 | Defence skill | 21 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | 1 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.11 |
-| Formation: close / loose | 1.2 x 1.4 / 2.4 x 2.8 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Collision mass per man (1.0 is normal) | 1.11 |
+| Spacing between men: close / loose | 1.2 × 1.4 m / 2.4 × 2.8 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -107,8 +104,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Agriania](/Tarnholm/ris-wiki/wiki/regions-Agriania) · [Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania) · [Anatolike Kyklades](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Kyklades) · [Axios](/Tarnholm/ris-wiki/wiki/regions-Axios) · [Chios](/Tarnholm/ris-wiki/wiki/regions-Chios) · [Dardania](/Tarnholm/ris-wiki/wiki/regions-Dardania) · [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike) · [Deuriopos-Pelagonia](/Tarnholm/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Dirphysia](/Tarnholm/ris-wiki/wiki/regions-Dirphysia) · [Dytike Kyklades](/Tarnholm/ris-wiki/wiki/regions-Dytike_Kyklades) · [Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia) · [Euboia](/Tarnholm/ris-wiki/wiki/regions-Euboia) · [Galabria](/Tarnholm/ris-wiki/wiki/regions-Galabria) · [Histiaia](/Tarnholm/ris-wiki/wiki/regions-Histiaia) · [Ionia](/Tarnholm/ris-wiki/wiki/regions-Ionia) · [Kalliste](/Tarnholm/ris-wiki/wiki/regions-Kalliste) · [Klazomenia](/Tarnholm/ris-wiki/wiki/regions-Klazomenia) · [Latmikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Latmikos_Kolpos) · [Lemnos](/Tarnholm/ris-wiki/wiki/regions-Lemnos) · [Lesbos](/Tarnholm/ris-wiki/wiki/regions-Lesbos) · [Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia) · [Methymnia](/Tarnholm/ris-wiki/wiki/regions-Methymnia) · [Mimas](/Tarnholm/ris-wiki/wiki/regions-Mimas) · [Mykale](/Tarnholm/ris-wiki/wiki/regions-Mykale) · [Naissitania](/Tarnholm/ris-wiki/wiki/regions-Naissitania) · [Nea Ionia](/Tarnholm/ris-wiki/wiki/regions-Nea_Ionia) · [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia) · [Samos](/Tarnholm/ris-wiki/wiki/regions-Samos) · [Sintike-Odomantike](/Tarnholm/ris-wiki/wiki/regions-Sintike-Odomantike) · [Skyros](/Tarnholm/ris-wiki/wiki/regions-Skyros)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

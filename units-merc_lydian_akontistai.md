@@ -8,13 +8,11 @@
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
 
-> This unit has no written description in the mod yet.
-
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 16 | `█·········` 10% |
@@ -22,11 +20,9 @@
 |   · defence skill | 11 | `█·········` 6% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 4 | `█·········` 0% |
-| Discipline | impetuous | |
-| Training | untrained | |
-| Recruitment cost | 1,232 dn | `█·········` 9% |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Untrained | |
 | Upkeep per turn | 300 dn | `█·········` 9% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -39,8 +35,7 @@
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -50,31 +45,32 @@
 | Armour | 3 | — |
 | Defence skill | 11 | — |
 | Shield | 2 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.86 |
-| Formation: close / loose | 1.1 x 2.6 / 1.98 x 4.68 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.86 |
+| Spacing between men: close / loose | 1.1 × 2.6 m / 1.98 × 4.68 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -91,8 +87,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Agriania](/Tarnholm/ris-wiki/wiki/regions-Agriania) · [Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania) · [Axios](/Tarnholm/ris-wiki/wiki/regions-Axios) · [Chios](/Tarnholm/ris-wiki/wiki/regions-Chios) · [Dardania](/Tarnholm/ris-wiki/wiki/regions-Dardania) · [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike) · [Deuriopos-Pelagonia](/Tarnholm/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia) · [Euantheia](/Tarnholm/ris-wiki/wiki/regions-Euantheia) · [Galabria](/Tarnholm/ris-wiki/wiki/regions-Galabria) · [Ionia](/Tarnholm/ris-wiki/wiki/regions-Ionia) · [Kaystros](/Tarnholm/ris-wiki/wiki/regions-Kaystros) · [Klazomenia](/Tarnholm/ris-wiki/wiki/regions-Klazomenia) · [Latmikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Latmikos_Kolpos) · [Lesbos](/Tarnholm/ris-wiki/wiki/regions-Lesbos) · [Lydia](/Tarnholm/ris-wiki/wiki/regions-Lydia) · [Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia) · [Methymnia](/Tarnholm/ris-wiki/wiki/regions-Methymnia) · [Mimas](/Tarnholm/ris-wiki/wiki/regions-Mimas) · [Mykale](/Tarnholm/ris-wiki/wiki/regions-Mykale) · [Naissitania](/Tarnholm/ris-wiki/wiki/regions-Naissitania) · [Nea Ionia](/Tarnholm/ris-wiki/wiki/regions-Nea_Ionia) · [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia) · [Pelopeia](/Tarnholm/ris-wiki/wiki/regions-Pelopeia) · [Samos](/Tarnholm/ris-wiki/wiki/regions-Samos) · [Sintike-Odomantike](/Tarnholm/ris-wiki/wiki/regions-Sintike-Odomantike) · [Sipylos](/Tarnholm/ris-wiki/wiki/regions-Sipylos)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

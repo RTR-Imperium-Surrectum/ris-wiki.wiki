@@ -22,7 +22,7 @@ A rich vase from a Scythian royal barrow at Kul-Oba near Pantikapaion, dated to 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 29 | `████······` 41% |
@@ -30,11 +30,9 @@ A rich vase from a Scythian royal barrow at Kul-Oba near Pantikapaion, dated to 
 |   · defence skill | 26 | `████████··` 78% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 27% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 2,340 dn | `██████····` 63% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 571 dn | `███·······` 34% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -47,8 +45,6 @@ A rich vase from a Scythian royal barrow at Kul-Oba near Pantikapaion, dated to 
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 30 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -58,32 +54,33 @@ A rich vase from a Scythian royal barrow at Kul-Oba near Pantikapaion, dated to 
 | Armour | 3 | — |
 | Defence skill | 26 | — |
 | Shield | 0 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
-| Bonus against mounts | elephant -1 |
+| Hit points | 1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.84 |
-| Formation: close / loose | 1.1 x 1.3 / 2.2 x 2.6 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.84 |
+| Spacing between men: close / loose | 1.1 × 1.3 m / 2.2 × 2.6 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (6)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -100,8 +97,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Kriou Metopon](/Tarnholm/ris-wiki/wiki/regions-Kriou_Metopon) · [Stenopos](/Tarnholm/ris-wiki/wiki/regions-Stenopos)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

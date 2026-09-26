@@ -7,7 +7,7 @@
 
 ### Youthful
 
-Appears on family members — generals, governors, leaders · **9** levels · cannot fall back below level 1.
+Appears on family members — generals, governors, leaders · **9** levels. Once it reaches **Youthful** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -48,28 +48,28 @@ Appears on family members — generals, governors, leaders · **9** levels · ca
 Retinue whose arrival is tied to this trait: [Celtiberian Horse](/Tarnholm/ris-wiki/wiki/ancillaries-c#celtiberian-horse).
 
 <details>
-<summary>How it is gained — 18 triggers, on coming of age, when offered for adoption, lesser general offered for adoption, when offered for marriage</summary>
+<summary>How it is gained — on coming of age, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | on coming of age | +1 | 100% | always |
-| when offered for adoption | +1 | 100% | `Trait TurnsAlive < 1 and ( character_age = 16 or character_age = 17 or character_age = 18 or character_age = 19 )` |
-| when offered for adoption | +2 | 100% | `Trait TurnsAlive < 1 and ( character_age = 20 or character_age = 21 or character_age = 22 or character_age = 23 or character_age = 24 or character_age = 25 or character_age = 26 or character_age = 27 )` |
-| when offered for adoption | +3 | 100% | `Trait TurnsAlive < 1 and ( character_age = 28 or character_age = 29 or character_age = 30 or character_age = 31 or character_age = 32 or character_age = 33 or character_age = 34 or character_age = 35 or character_age = 3…` |
-| when offered for adoption | +4 | 100% | `Trait TurnsAlive < 1 and ( character_age = 40 or character_age = 41 or character_age = 42 or character_age = 43 or character_age = 44 or character_age = 45 or character_age = 46 or character_age = 47 or character_age = 4…` |
-| lesser general offered for adoption | +2 | 100% | always |
-| when offered for marriage | +1 | 100% | `Trait TurnsAlive < 1 and ( character_age = 16 or character_age = 17 or character_age = 18 or character_age = 19 )` |
-| when offered for marriage | +2 | 100% | `Trait TurnsAlive < 1 and ( character_age = 20 or character_age = 21 or character_age = 22 or character_age = 23 or character_age = 24 or character_age = 25 or character_age = 26 or character_age = 27 )` |
-| when offered for marriage | +3 | 100% | `Trait TurnsAlive < 1 and ( character_age = 28 or character_age = 29 or character_age = 30 or character_age = 31 or character_age = 32 or character_age = 33 or character_age = 34 or character_age = 35 or character_age = 3…` |
-| when offered for marriage | +4 | 100% | `Trait TurnsAlive < 1 and ( character_age = 40 or character_age = 41 or character_age = 42 or character_age = 43 or character_age = 44 or character_age = 45 or character_age = 46 or character_age = 47 or character_age = 4…` |
-| at the start of the character's turn | +1 | 100% | `AgentType = family and Trait TurnsAlive < 2 and ( character_age = 20 or character_age = 21 or character_age = 22 or character_age = 23 or character_age = 24 or character_age = 25 or character_age = 26 or character_age = …` |
-| at the start of the character's turn | +1 | 100% | `AgentType = family and Trait TurnsAlive < 3 and ( character_age = 28 or character_age = 29 or character_age = 30 or character_age = 31 or character_age = 32 or character_age = 33 or character_age = 34 or character_age = …` |
-| at the start of the character's turn | +1 | 100% | `AgentType = family and Trait TurnsAlive < 4 and ( character_age = 40 or character_age = 41 or character_age = 42 or character_age = 43 or character_age = 44 or character_age = 45 or character_age = 46 or character_age = …` |
-| at the start of the character's turn | +1 | 100% | `AgentType = family and Trait TurnsAlive < 5 and character_age = 50` |
-| at the start of the character's turn | +1 | 100% | `AgentType = family and Trait TurnsAlive < 6 and character_age = 60` |
-| at the start of the character's turn | +1 | 100% | `AgentType = family and Trait TurnsAlive < 7 and character_age = 70` |
-| at the start of the character's turn | +1 | 100% | `AgentType = family and Trait TurnsAlive < 8 and character_age = 80` |
-| at the start of the character's turn | +1 | 100% | `AgentType = family and Trait TurnsAlive < 9 and character_age = 90` |
+| when offered for adoption | +1 | 100% | does not have [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 16 to 19 |
+| when offered for adoption | +2 | 100% | does not have [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 20 to 27 |
+| when offered for adoption | +3 | 100% | does not have [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 28 to 39 |
+| when offered for adoption | +4 | 100% | does not have [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 40 to 49 |
+| when offered for adoption as a man of the hour | +2 | 100% | always |
+| when offered for marriage | +1 | 100% | does not have [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 16 to 19 |
+| when offered for marriage | +2 | 100% | does not have [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 20 to 27 |
+| when offered for marriage | +3 | 100% | does not have [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 28 to 39 |
+| when offered for marriage | +4 | 100% | does not have [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 40 to 49 |
+| at the start of the character's turn | +1 | 100% | is a family member · has less than level 2 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 20 to 27 |
+| at the start of the character's turn | +1 | 100% | is a family member · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 28 to 39 |
+| at the start of the character's turn | +1 | 100% | is a family member · has less than level 4 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 40 to 49 |
+| at the start of the character's turn | +1 | 100% | is a family member · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 50 |
+| at the start of the character's turn | +1 | 100% | is a family member · has less than level 6 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 60 |
+| at the start of the character's turn | +1 | 100% | is a family member · has less than level 7 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 70 |
+| at the start of the character's turn | +1 | 100% | is a family member · has less than level 8 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 80 |
+| at the start of the character's turn | +1 | 100% | is a family member · has less than level 9 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · aged 90 |
 
 </details>
 

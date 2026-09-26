@@ -26,7 +26,7 @@ Pamphylians are often mentioned as mercenaries or regional contingents in Hellen
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 28 | `████······` 39% |
@@ -34,11 +34,9 @@ Pamphylians are often mentioned as mercenaries or regional contingents in Hellen
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
-| Discipline | low | |
-| Training | untrained | |
-| Recruitment cost | 1,646 dn | `███·······` 27% |
+| Discipline | Low | |
+| Training | Untrained | |
 | Upkeep per turn | 402 dn | `██········` 15% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -51,8 +49,7 @@ Pamphylians are often mentioned as mercenaries or regional contingents in Hellen
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | light_spear · spear_bonus_8 |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
 
 ### Defence
 
@@ -62,31 +59,32 @@ Pamphylians are often mentioned as mercenaries or regional contingents in Hellen
 | Armour | 10 | — |
 | Defence skill | 16 | — |
 | Shield | 2 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 8 / -1 / 7 / -1 |
-| Heat penalty | 1 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.03 |
-| Formation: close / loose | 1 x 2.4 / 1.8 x 4.32 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Collision mass per man (1.0 is normal) | 1.03 |
+| Spacing between men: close / loose | 1 × 2.4 m / 1.8 × 4.32 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -97,7 +95,7 @@ offered by **4 pools** covering **8 regions**, at **2,871–3,216 dn** to hire a
 
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
-Some pools additionally restrict it to [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 8 regions where this unit appears in a mercenary pool</summary>
@@ -105,8 +103,5 @@ Some pools additionally restrict it to [Boeotians](/Tarnholm/ris-wiki/wiki/facti
 [Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boiotia) · [Estwediys](/Tarnholm/ris-wiki/wiki/regions-Estwediys) · [Hesperos Pamphylia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Pamphylia) · [Lydia](/Tarnholm/ris-wiki/wiki/regions-Lydia) · [Pamphylia](/Tarnholm/ris-wiki/wiki/regions-Pamphylia) · [Poimandris](/Tarnholm/ris-wiki/wiki/regions-Poimandris) · [Thebai](/Tarnholm/ris-wiki/wiki/regions-Thebai) · [Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

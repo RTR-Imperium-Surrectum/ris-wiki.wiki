@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_elite_skirmishers_info.png" alt="Arvernian Elite Skirmisher info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_elite_skirmishers.png" alt="Arvernian Elite Skirmisher unit card" width="164" height="224" align="right">
 
-**Class:** missile · **Category:** infantry
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -14,6 +14,7 @@ In the land of the Arverni, their best skirmishers appear together in ever incre
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 7 | `███·······` 29% |
 | Defence | 33 | `█████·····` 54% |
@@ -21,8 +22,8 @@ In the land of the Arverni, their best skirmishers appear together in ever incre
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 8 | `██········` 19% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 1,300 dn | `█·········` 10% |
 | Upkeep per turn | 476 dn | `██········` 19% |
 | Turns to recruit | 4 |  |
@@ -38,8 +39,7 @@ In the land of the Arverni, their best skirmishers appear together in ever incre
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -49,30 +49,32 @@ In the land of the Arverni, their best skirmishers appear together in ever incre
 | Armour | 11 | — |
 | Defence skill | 18 | — |
 | Shield | 4 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 8 / -1 / 8 / -1 |
-| Heat penalty | 3 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1.2 x 2.8 / 2.16 x 5.04 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 3 |
+| Collision mass per man (1.0 is normal) | 1.22 |
+| Spacing between men: close / loose | 1.2 × 2.8 m / 2.16 × 5.04 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
@@ -87,10 +89,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Arvernian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#arvernian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Arvernian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#arvernian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Arvernian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#arvernian) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Arvernian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#arvernian) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

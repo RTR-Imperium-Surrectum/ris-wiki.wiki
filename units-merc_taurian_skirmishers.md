@@ -42,7 +42,7 @@ Therefore, the Taurian skirmishers in RIS are armed with javelins and swords. Th
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 14 | `█·········` 6% |
@@ -50,11 +50,9 @@ Therefore, the Taurian skirmishers in RIS are armed with javelins and swords. Th
 |   · defence skill | 9 | `█·········` 3% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 4 | `█·········` 0% |
-| Discipline | low | |
-| Training | untrained | |
-| Recruitment cost | 1,234 dn | `█·········` 9% |
+| Discipline | Low | |
+| Training | Untrained | |
 | Upkeep per turn | 301 dn | `█·········` 10% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -67,8 +65,7 @@ Therefore, the Taurian skirmishers in RIS are armed with javelins and swords. Th
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | ap |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | Armour-piercing (counts only half the target's armour) |
 
 ### Defence
 
@@ -78,31 +75,32 @@ Therefore, the Taurian skirmishers in RIS are armed with javelins and swords. Th
 | Armour | 3 | — |
 | Defence skill | 9 | — |
 | Shield | 2 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.85 |
-| Formation: close / loose | 1.1 x 2.6 / 1.98 x 4.68 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.85 |
+| Spacing between men: close / loose | 1.1 × 2.6 m / 1.98 × 4.68 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -119,8 +117,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Taurike](/Tarnholm/ris-wiki/wiki/regions-Taurike)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

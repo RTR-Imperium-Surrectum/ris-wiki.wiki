@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 32
 
 ## Description
 
@@ -16,6 +16,7 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `██········` 23% |
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 31 | `█████████·` 92% |
 | Defence | 34 | `██████····` 56% |
@@ -23,11 +24,9 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 4,353 dn | `█████████·` 93% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 1,168 dn | `██████████` 95% |
-| Turns to recruit | 4 |  |
 
 ### Weapons
 
@@ -39,8 +38,6 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 | Charge bonus | 31 | 28 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -50,31 +47,32 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 | Armour | 16 | — |
 | Defence skill | 18 | — |
 | Shield | 0 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 9 |
+| Hit points | 1 |
 | Mount | generals horse |
 | Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
-| Heat penalty | 3 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 3 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina · Powerful charge
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`, `power_charge`
-
-</details>
 
 ## Where to hire it
 
@@ -91,8 +89,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Albania](/Tarnholm/ris-wiki/wiki/regions-Albania) · [Anatolike Albania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Albania)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

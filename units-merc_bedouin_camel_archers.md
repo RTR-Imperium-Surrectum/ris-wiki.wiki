@@ -6,14 +6,13 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** missile · **Category:** cavalry
-
-> This unit has no written description in the mod yet.
+**Class:** missile · **Category:** cavalry · **Men per unit:** 32
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `██········` 23% |
 | Attack | 7 | `█·········` 9% |
 | Charge bonus | 8 | `███·······` 31% |
 | Defence | 22 | `██········` 24% |
@@ -21,11 +20,9 @@
 |   · defence skill | 17 | `████······` 36% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
-| Discipline | normal | |
-| Training | untrained | |
-| Recruitment cost | 2,312 dn | `██████····` 61% |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Upkeep per turn | 620 dn | `█████·····` 48% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -40,8 +37,6 @@
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 25 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -51,32 +46,33 @@
 | Armour | 5 | — |
 | Defence skill | 17 | — |
 | Shield | 0 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 9 |
+| Hit points | 1 |
 | Mount | camel |
-| Bonus against mounts | elephant -1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -1 / 5 / -4 / 4 |
-| Heat penalty | -2 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | -2 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -93,8 +89,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Agraia-Agoubenia](/Tarnholm/ris-wiki/wiki/regions-Agraia-Agoubenia) · [Ailanitos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ailanitos_Kolpos) · [Aisitaia](/Tarnholm/ris-wiki/wiki/regions-Aisitaia) · [Banizomeneia](/Tarnholm/ris-wiki/wiki/regions-Banizomeneia) · [Boreia Minaia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Minaia) · [Entos Smyrnophoros](/Tarnholm/ris-wiki/wiki/regions-Entos_Smyrnophoros) · [Hesperos Arabia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Arabia) · [Kassanitis](/Tarnholm/ris-wiki/wiki/regions-Kassanitis) · [Kauchabenia](/Tarnholm/ris-wiki/wiki/regions-Kauchabenia) · [Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia) · [Madabitis](/Tarnholm/ris-wiki/wiki/regions-Madabitis) · [Martenia-Orchenia](/Tarnholm/ris-wiki/wiki/regions-Martenia-Orchenia) · [Nagran](/Tarnholm/ris-wiki/wiki/regions-Nagran) · [Notia Lechienia](/Tarnholm/ris-wiki/wiki/regions-Notia_Lechienia) · [Notia Sarakenia](/Tarnholm/ris-wiki/wiki/regions-Notia_Sarakenia) · [Pharanitaia](/Tarnholm/ris-wiki/wiki/regions-Pharanitaia) · [Qarnawu](/Tarnholm/ris-wiki/wiki/regions-Qarnawu) · [Raqemo](/Tarnholm/ris-wiki/wiki/regions-Raqemo) · [Rhaabenia-Masania](/Tarnholm/ris-wiki/wiki/regions-Rhaabenia-Masania) · [Rhambaia](/Tarnholm/ris-wiki/wiki/regions-Rhambaia) · [Sarakenia](/Tarnholm/ris-wiki/wiki/regions-Sarakenia) · [Skenitaia](/Tarnholm/ris-wiki/wiki/regions-Skenitaia) · [Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia) · [Yathrib](/Tarnholm/ris-wiki/wiki/regions-Yathrib)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

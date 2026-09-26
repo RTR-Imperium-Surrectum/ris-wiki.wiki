@@ -26,7 +26,7 @@ Trallians are also mentioned in an inscription from an Attalid garrison at Ilion
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 38 | `██████████` 98% |
 | Defence | 31 | `█████·····` 47% |
@@ -34,8 +34,8 @@ Trallians are also mentioned in an inscription from an Attalid garrison at Ilion
 |   · defence skill | 17 | `████······` 36% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 3,220 dn | `█████████·` 88% |
 | Upkeep per turn | 786 dn | `████████··` 76% |
 | Turns to recruit | 3 |  |
@@ -48,8 +48,7 @@ Trallians are also mentioned in an inscription from an Attalid garrison at Ilion
 | Charge bonus | 38 | — |
 | Type | melee · blade | — |
 | Damage | slashing | — |
-| Attributes | ap | — |
-| Min delay between blows | 25 | — |
+| Properties | Armour-piercing (counts only half the target's armour) | — |
 
 ### Defence
 
@@ -59,32 +58,33 @@ Trallians are also mentioned in an inscription from an Attalid garrison at Ilion
 | Armour | 12 | — |
 | Defence skill | 17 | — |
 | Shield | 2 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
-| Bonus against mounts | horse +2, camel +2 |
+| Hit points | 1 |
+| Modifier against mounts | horse +2 · camel +2 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / -2 / -1 |
-| Heat penalty | 1 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.13 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 1 |
+| Collision mass per man (1.0 is normal) | 1.13 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Frighten nearby enemy infantry · Warcry improves attack · Very good stamina
 
-<details>
-<summary>The full attribute list (8)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `frighten_foot`, `warcry`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -103,9 +103,6 @@ Some pools additionally restrict it to [Pergamon](/Tarnholm/ris-wiki/wiki/factio
 [Akte](/Tarnholm/ris-wiki/wiki/regions-Akte) · [Amphaxitis](/Tarnholm/ris-wiki/wiki/regions-Amphaxitis) · [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike) · [Bisaltia-Krestonia](/Tarnholm/ris-wiki/wiki/regions-Bisaltia-Krestonia) · [Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Bottiaia) · [Brenaia](/Tarnholm/ris-wiki/wiki/regions-Brenaia) · [Briantike-Korpilike](/Tarnholm/ris-wiki/wiki/regions-Briantike-Korpilike) · [Chalkidike](/Tarnholm/ris-wiki/wiki/regions-Chalkidike) · [Datos](/Tarnholm/ris-wiki/wiki/regions-Datos) · [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike) · [Diotike](/Tarnholm/ris-wiki/wiki/regions-Diotike) · [Edonis](/Tarnholm/ris-wiki/wiki/regions-Edonis) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Eumolpia](/Tarnholm/ris-wiki/wiki/regions-Eumolpia) · [Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Hebros](/Tarnholm/ris-wiki/wiki/regions-Hebros) · [Hellenike Bistonia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Bistonia) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Koilaletia](/Tarnholm/ris-wiki/wiki/regions-Koilaletia) · [Lynkestis-Eordaia](/Tarnholm/ris-wiki/wiki/regions-Lynkestis-Eordaia) · [Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia) · [Mygdonia](/Tarnholm/ris-wiki/wiki/regions-Mygdonia) · [Notia Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bottiaia) · [Orestis-Elimeia](/Tarnholm/ris-wiki/wiki/regions-Orestis-Elimeia) · [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia) · [Sapaia-Bistonia](/Tarnholm/ris-wiki/wiki/regions-Sapaia-Bistonia) · [Sintike-Odomantike](/Tarnholm/ris-wiki/wiki/regions-Sintike-Odomantike) · [Sithonia](/Tarnholm/ris-wiki/wiki/regions-Sithonia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 ## Who can recruit it
 

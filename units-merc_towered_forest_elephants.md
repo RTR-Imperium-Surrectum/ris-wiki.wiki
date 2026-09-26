@@ -16,7 +16,7 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 24 | `█·········` 7% |
+| Men per unit | 24 | `█·········` 8% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 11 | `█·········` 2% |
@@ -24,8 +24,8 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 |   · defence skill | 1 | `█·········` 0% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 6,984 dn | `██████████` 99% |
 | Upkeep per turn | 1,704 dn | `██████████` 99% |
 | Turns to recruit | 3 |  |
@@ -43,8 +43,7 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 | Projectile | arrow | — |
 | Range | 120 | — |
 | Ammunition | 25 | — |
-| Attributes | — | ap · launching · area |
-| Min delay between blows | 25 | 25 |
+| Properties | — | Armour-piercing (counts only half the target's armour) · may throw men into the air · hits an area, not just one man |
 
 ### Defence
 
@@ -54,38 +53,37 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 | Armour | 10 | 13 |
 | Defence skill | 1 | 38 |
 | Shield | 0 | — |
-| Material | leather | leather |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 15 |
+| Hit points | 1 · elephant african 15 |
 | Mount | elephant african |
-| Bonus against mounts | elephant -1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -8 |
-| Heat penalty | 1 |
 | Charge distance | 60 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 32.45 |
-| Formation: close / loose | 7.7 x 9.1 / 11 x 13 · 2 ranks · square |
-| Men per unit | 24 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Spacing between men: close / loose | 7.7 × 9.1 m / 11 × 13 m |
+| Default ranks | 2 |
+
+</details>
 
 
 **In battle:** Frighten nearby enemy infantry · Animals may run amok
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `frighten_foot`, `frighten_mounted`, `can_run_amok`, `mercenary_unit`
-
-</details>
 
 ## Where to hire it
 
-This unit is defined as a mercenary but **no mercenary pool anywhere on the map offers
-it**, so there is nowhere on the campaign map to hire it as the mod ships today. It is reachable only through the building route below.
+**No mercenary pool on the campaign map offers this unit**, so it cannot be hired. It can only be recruited from a building, as below.
 
 ## Who can recruit it
 

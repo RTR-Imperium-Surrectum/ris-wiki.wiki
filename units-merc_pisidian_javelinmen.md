@@ -30,7 +30,7 @@ Herodotos describes the fancy headgear that was apparently typical for people fr
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 16 | `█·········` 10% |
@@ -38,11 +38,9 @@ Herodotos describes the fancy headgear that was apparently typical for people fr
 |   · defence skill | 11 | `█·········` 6% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
-| Discipline | low | |
-| Training | untrained | |
-| Recruitment cost | 1,569 dn | `██········` 22% |
+| Discipline | Low | |
+| Training | Untrained | |
 | Upkeep per turn | 383 dn | `█·········` 14% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -55,8 +53,7 @@ Herodotos describes the fancy headgear that was apparently typical for people fr
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -66,31 +63,32 @@ Herodotos describes the fancy headgear that was apparently typical for people fr
 | Armour | 3 | — |
 | Defence skill | 11 | — |
 | Shield | 2 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.86 |
-| Formation: close / loose | 1.1 x 2.6 / 1.98 x 4.68 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.86 |
+| Spacing between men: close / loose | 1.1 × 2.6 m / 1.98 × 4.68 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -101,7 +99,7 @@ offered by **9 pools** covering **25 regions**, at **2,778–3,112 dn** to hire 
 
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
-Some pools additionally restrict it to [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) · [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) · [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) · [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) · [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 25 regions where this unit appears in a mercenary pool</summary>
@@ -109,8 +107,5 @@ Some pools additionally restrict it to [Athens](/Tarnholm/ris-wiki/wiki/factions
 [Arka](/Tarnholm/ris-wiki/wiki/regions-Arka) · [Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat) · [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike) · [Beruta](/Tarnholm/ris-wiki/wiki/regions-Beruta) · [Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boiotia) · [Estwediys](/Tarnholm/ris-wiki/wiki/regions-Estwediys) · [Etennia-Kotennia](/Tarnholm/ris-wiki/wiki/regions-Etennia-Kotennia) · [Eurymedoneia](/Tarnholm/ris-wiki/wiki/regions-Eurymedoneia) · [Gebal](/Tarnholm/ris-wiki/wiki/regions-Gebal) · [Hesperos Pamphylia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Pamphylia) · [Hesperos Pisidia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Pisidia) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Kibyratis](/Tarnholm/ris-wiki/wiki/regions-Kibyratis) · [Kitiy](/Tarnholm/ris-wiki/wiki/regions-Kitiy) · [Lydia](/Tarnholm/ris-wiki/wiki/regions-Lydia) · [Milyas](/Tarnholm/ris-wiki/wiki/regions-Milyas) · [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) · [Pamphylia](/Tarnholm/ris-wiki/wiki/regions-Pamphylia) · [Paroreia Pisidia](/Tarnholm/ris-wiki/wiki/regions-Paroreia_Pisidia) · [Petnelissos](/Tarnholm/ris-wiki/wiki/regions-Petnelissos) · [Pisidia](/Tarnholm/ris-wiki/wiki/regions-Pisidia) · [Poimandris](/Tarnholm/ris-wiki/wiki/regions-Poimandris) · [Thebai](/Tarnholm/ris-wiki/wiki/regions-Thebai) · [Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun) · [Zur](/Tarnholm/ris-wiki/wiki/regions-Zur)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

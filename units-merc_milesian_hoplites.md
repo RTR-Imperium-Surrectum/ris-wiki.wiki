@@ -36,7 +36,7 @@ As we have seen, the largest part of Miletos’ military was long made up of hop
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 46 | `█████████·` 89% |
@@ -44,11 +44,9 @@ As we have seen, the largest part of Miletos’ military was long made up of hop
 |   · defence skill | 29 | `█████████·` 91% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 2,844 dn | `████████··` 80% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 694 dn | `██████····` 64% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -58,8 +56,7 @@ As we have seen, the largest part of Miletos’ military was long made up of hop
 | Charge bonus | 15 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | light_spear · spear_bonus_8 | — |
-| Min delay between blows | 25 | — |
+| Properties | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry | — |
 
 ### Defence
 
@@ -69,31 +66,32 @@ As we have seen, the largest part of Miletos’ military was long made up of hop
 | Armour | 12 | — |
 | Defence skill | 29 | — |
 | Shield | 5 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -1 / -2 / -4 / -2 |
-| Heat penalty | 4 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.32 |
-| Formation: close / loose | 1 x 1.05 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 4 |
+| Collision mass per man (1.0 is normal) | 1.32 |
+| Spacing between men: close / loose | 1 × 1.05 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -110,8 +108,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Agriania](/Tarnholm/ris-wiki/wiki/regions-Agriania) · [Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania) · [Axios](/Tarnholm/ris-wiki/wiki/regions-Axios) · [Chios](/Tarnholm/ris-wiki/wiki/regions-Chios) · [Dardania](/Tarnholm/ris-wiki/wiki/regions-Dardania) · [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike) · [Deuriopos-Pelagonia](/Tarnholm/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia) · [Galabria](/Tarnholm/ris-wiki/wiki/regions-Galabria) · [Ionia](/Tarnholm/ris-wiki/wiki/regions-Ionia) · [Klazomenia](/Tarnholm/ris-wiki/wiki/regions-Klazomenia) · [Latmikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Latmikos_Kolpos) · [Lesbos](/Tarnholm/ris-wiki/wiki/regions-Lesbos) · [Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia) · [Methymnia](/Tarnholm/ris-wiki/wiki/regions-Methymnia) · [Mimas](/Tarnholm/ris-wiki/wiki/regions-Mimas) · [Mykale](/Tarnholm/ris-wiki/wiki/regions-Mykale) · [Naissitania](/Tarnholm/ris-wiki/wiki/regions-Naissitania) · [Nea Ionia](/Tarnholm/ris-wiki/wiki/regions-Nea_Ionia) · [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia) · [Samos](/Tarnholm/ris-wiki/wiki/regions-Samos) · [Sintike-Odomantike](/Tarnholm/ris-wiki/wiki/regions-Sintike-Odomantike)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

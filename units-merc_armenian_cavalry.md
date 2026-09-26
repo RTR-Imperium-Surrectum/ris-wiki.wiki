@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** light · **Category:** cavalry
+**Class:** light · **Category:** cavalry · **Men per unit:** 32
 
 ## Description
 
@@ -16,6 +16,7 @@ Armenian cavalry are excellent horsemen, best suited to charging into and breaki
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 28 | `█████████·` 86% |
 | Defence | 25 | `███·······` 29% |
@@ -23,11 +24,9 @@ Armenian cavalry are excellent horsemen, best suited to charging into and breaki
 |   · defence skill | 20 | `█████·····` 49% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 2,937 dn | `████████··` 82% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 788 dn | `████████··` 77% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -37,8 +36,7 @@ Armenian cavalry are excellent horsemen, best suited to charging into and breaki
 | Charge bonus | 28 | 28 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
-| Attributes | — | ap |
-| Min delay between blows | 25 | 25 |
+| Properties | — | Armour-piercing (counts only half the target's armour) |
 
 ### Defence
 
@@ -48,31 +46,32 @@ Armenian cavalry are excellent horsemen, best suited to charging into and breaki
 | Armour | 2 | — |
 | Defence skill | 20 | — |
 | Shield | 3 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 9 |
+| Hit points | 1 |
 | Mount | medium horse |
 | Ground: scrub / sand / forest / snow | -2 / 0 / -7 / 0 |
-| Heat penalty | -2 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | -2 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -89,8 +88,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Akilisene](/Tarnholm/ris-wiki/wiki/regions-Akilisene) · [Ano Araxes](/Tarnholm/ris-wiki/wiki/regions-Ano_Araxes) · [Ano Euphrates](/Tarnholm/ris-wiki/wiki/regions-Ano_Euphrates) · [Basoropeda](/Tarnholm/ris-wiki/wiki/regions-Basoropeda) · [Boreia Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Lychnitis) · [Hesperos Sophene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Sophene) · [Karanitis](/Tarnholm/ris-wiki/wiki/regions-Karanitis) · [Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Lychnitis) · [Megale Armenia](/Tarnholm/ris-wiki/wiki/regions-Megale_Armenia) · [Mikra Armenia](/Tarnholm/ris-wiki/wiki/regions-Mikra_Armenia) · [Sakasene](/Tarnholm/ris-wiki/wiki/regions-Sakasene) · [Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene) · [Taronitis](/Tarnholm/ris-wiki/wiki/regions-Taronitis)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

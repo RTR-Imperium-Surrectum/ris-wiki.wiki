@@ -16,7 +16,7 @@ These Macedonian-style phalangites have replaced the Hoplites in the Boiotian ar
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 89% |
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 20 | `██████████` 98% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 27 | `████······` 35% |
@@ -24,8 +24,8 @@ These Macedonian-style phalangites have replaced the Hoplites in the Boiotian ar
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 2,014 dn | `█████·····` 50% |
 | Upkeep per turn | 737 dn | `███████···` 71% |
 | Turns to recruit | 3 |  |
@@ -38,8 +38,7 @@ These Macedonian-style phalangites have replaced the Hoplites in the Boiotian ar
 | Charge bonus | 2 | 2 |
 | Type | melee · blade | melee · simple |
 | Damage | piercing | piercing |
-| Attributes | spear · spear_bonus_8 · long_pike | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Long spear (bonus against cavalry, penalty against infantry) · +8 attack against cavalry · very long pike (phalanx) | — |
 
 ### Defence
 
@@ -49,31 +48,32 @@ These Macedonian-style phalangites have replaced the Hoplites in the Boiotian ar
 | Armour | 10 | — |
 | Defence skill | 14 | — |
 | Shield | 3 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -4 / -1 / -6 / -1 |
-| Heat penalty | 1 |
 | Charge distance | 0 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.08 |
-| Formation: close / loose | 1 x 1 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 60 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Phalanx |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Collision mass per man (1.0 is normal) | 1.08 |
+| Spacing between men: close / loose | 1 × 1 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `frighten_mounted`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

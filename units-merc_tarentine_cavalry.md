@@ -24,11 +24,9 @@ The "Tarantines" are typical of traditional Greek cavalry, in that they used jav
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | untrained | |
-| Recruitment cost | 2,970 dn | `████████··` 83% |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Upkeep per turn | 797 dn | `████████··` 77% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -43,8 +41,7 @@ The "Tarantines" are typical of traditional Greek cavalry, in that they used jav
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -54,32 +51,32 @@ The "Tarantines" are typical of traditional Greek cavalry, in that they used jav
 | Armour | 9 | — |
 | Defence skill | 16 | — |
 | Shield | 3 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | 0 / -1 / -3 / -1 |
-| Heat penalty | 2 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.06 |
-| Formation: close / loose | 2.2 x 5.2 / 3.3 x 7.8 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.3 × 7.8 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -100,8 +97,5 @@ Some pools additionally restrict it to [Aetolian League](/Tarnholm/ris-wiki/wiki
 _…and 36 more._
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_champions_info.png" alt="Celtic Dismounted General info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_champions.png" alt="Celtic Dismounted General unit card" width="164" height="224" align="right">
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 20
 
 ## Description
 
@@ -16,6 +16,7 @@ Often accused of being glory seekers and nothing else, the Champions of the Arve
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 20 | `█·········` 7% |
 | Attack | 16 | `█████████·` 89% |
 | Charge bonus | 27 | `█████████·` 85% |
 | Defence | 53 | `██████████` 99% |
@@ -23,8 +24,8 @@ Often accused of being glory seekers and nothing else, the Champions of the Arve
 |   · defence skill | 34 | `██████████` 98% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 13,750 dn | `██████████` 100% |
 | Upkeep per turn | 189 dn | `█·········` 6% |
 | Turns to recruit | 4 |  |
@@ -37,8 +38,7 @@ Often accused of being glory seekers and nothing else, the Champions of the Arve
 | Charge bonus | 27 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | light_spear · spear_bonus_8 | — |
-| Min delay between blows | 25 | — |
+| Properties | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry | — |
 
 ### Defence
 
@@ -48,30 +48,32 @@ Often accused of being glory seekers and nothing else, the Champions of the Arve
 | Armour | 14 | — |
 | Defence skill | 34 | — |
 | Shield | 5 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -2 / -2 / -4 / -2 |
-| Heat penalty | 4 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 4 |
+| Collision mass per man (1.0 is normal) | 1.33 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** A unit suitable for a general · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `general_unit`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

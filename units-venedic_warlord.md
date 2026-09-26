@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/venedic_warlord_info.png" alt="Venedic Warlord info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/venedic_warlord.png" alt="Venedic Warlord unit card" width="164" height="224" align="right">
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 20
 
 ## Description
 
@@ -14,6 +14,7 @@ When and where the first Slavs emerged, remains a controversial and uncertain to
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 20 | `█·········` 7% |
 | Attack | 16 | `█████████·` 89% |
 | Charge bonus | 23 | `████████··` 79% |
 | Defence | 44 | `█████████·` 85% |
@@ -21,8 +22,8 @@ When and where the first Slavs emerged, remains a controversial and uncertain to
 |   · defence skill | 36 | `██████████` 99% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 11,907 dn | `██████████` 99% |
 | Upkeep per turn | 163 dn | `█·········` 6% |
 | Turns to recruit | 4 |  |
@@ -35,8 +36,7 @@ When and where the first Slavs emerged, remains a controversial and uncertain to
 | Charge bonus | 23 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | light_spear · spear_bonus_8 | — |
-| Min delay between blows | 25 | — |
+| Properties | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry | — |
 
 ### Defence
 
@@ -46,33 +46,35 @@ When and where the first Slavs emerged, remains a controversial and uncertain to
 | Armour | 3 | — |
 | Defence skill | 36 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 7 / 0 / 6 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1.1 x 1.3 / 2.2 x 2.6 · 5 ranks · horde |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Horde |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.94 |
+| Spacing between men: close / loose | 1.1 × 1.3 m / 2.2 × 2.6 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · A unit suitable for a general · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `general_unit`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
-_No recruitment route for this unit was found in the building files._
+This unit cannot be recruited from any building.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

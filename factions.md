@@ -4,9 +4,7 @@
 
 230 playable factions, each with its own page, in 22 cultures.
 
-Nine further factions in the mod files are **not** playable and are not part of that 230
-— the rebel pool, the Roman senate, a test faction and the scripted breakaways. They hold
-territory and appear in recruitment gates, so they are documented together on
+Eight more factions appear in a campaign but are not playable. They are listed on
 [factions you cannot play](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 
 Culture is the game's own grouping, and it is not cosmetic: it settles which architecture a
@@ -162,7 +160,7 @@ those, so the number tells you nothing about the faction. Each faction's page li
 
 | Faction | Provinces | Characters | Units |
 |---|---:|---:|---:|
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/romans_julii.png" alt="" width="24" height="24" style="vertical-align:middle"> Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 26 | 30 | 26 |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/romans_julii.png" alt="" width="24" height="24" style="vertical-align:middle"> Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) | 26 | 30 | 21 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bruttians.png" alt="" width="24" height="24" style="vertical-align:middle"> Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians) | 2 | 2 | 12 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lucanians.png" alt="" width="24" height="24" style="vertical-align:middle"> Lucanians](/Tarnholm/ris-wiki/wiki/factions-lucanians) | 2 | 2 | 13 |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/messapians.png" alt="" width="24" height="24" style="vertical-align:middle"> Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) | 2 | 2 | 12 |

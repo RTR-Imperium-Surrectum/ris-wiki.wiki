@@ -34,7 +34,7 @@ Two additional renowned pirates featured during the Roman civil wars. Menas and 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 36 | `██████····` 62% |
@@ -42,11 +42,9 @@ Two additional renowned pirates featured during the Roman civil wars. Menas and 
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | impetuous | |
-| Training | highly_trained | |
-| Recruitment cost | 3,225 dn | `█████████·` 88% |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Highly trained | |
 | Upkeep per turn | 787 dn | `████████··` 76% |
-| Turns to recruit | 4 |  |
 
 ### Weapons
 
@@ -59,8 +57,7 @@ Two additional renowned pirates featured during the Roman civil wars. Menas and 
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 5 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -70,31 +67,32 @@ Two additional renowned pirates featured during the Roman civil wars. Menas and 
 | Armour | 10 | — |
 | Defence skill | 21 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | 1 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.12 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Collision mass per man (1.0 is normal) | 1.12 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -113,8 +111,5 @@ Some pools additionally restrict it to [Pontus](/Tarnholm/ris-wiki/wiki/factions
 [Issikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Issikos_Kolpos) · [Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kilikia) · [Mallotis](/Tarnholm/ris-wiki/wiki/regions-Mallotis) · [Mese Kilikia](/Tarnholm/ris-wiki/wiki/regions-Mese_Kilikia) · [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos) · [Pyramos](/Tarnholm/ris-wiki/wiki/regions-Pyramos)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

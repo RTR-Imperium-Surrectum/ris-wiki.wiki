@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_royal_bodyguards_info.png" alt="Armenian Royal Bodyguards info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/armenian_royal_bodyguards.png" alt="Armenian Royal Bodyguards unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
 ## Description
 
@@ -14,6 +14,7 @@ This general has a bodyguard of loyal and heavily armoured cavalry to accompany 
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 6 | `█·········` 0% |
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 33 | `██████████` 95% |
 | Defence | 39 | `███████···` 72% |
@@ -21,8 +22,8 @@ This general has a bodyguard of loyal and heavily armoured cavalry to accompany 
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 4,717 dn | `██████████` 95% |
 | Upkeep per turn | 71 dn | `█·········` 2% |
 | Turns to recruit | 4 |  |
@@ -35,8 +36,6 @@ This general has a bodyguard of loyal and heavily armoured cavalry to accompany 
 | Charge bonus | 33 | 31 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -46,31 +45,32 @@ This general has a bodyguard of loyal and heavily armoured cavalry to accompany 
 | Armour | 16 | — |
 | Defence skill | 23 | — |
 | Shield | 0 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 15 |
+| Hit points | 1 |
 | Mount | generals horse |
 | Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
-| Heat penalty | 3 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 3 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** A unit suitable for a general · Good stamina · Powerful charge
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `general_unit`, `hardy`, `power_charge`
-
-</details>
 
 ## Who can recruit it
 

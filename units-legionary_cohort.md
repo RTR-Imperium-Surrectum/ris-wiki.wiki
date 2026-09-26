@@ -16,7 +16,7 @@ Each of these newly reformed legionnaires are well-trained heavy infantry, able 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 42 | `████████··` 81% |
@@ -24,8 +24,8 @@ Each of these newly reformed legionnaires are well-trained heavy infantry, able 
 |   · defence skill | 20 | `█████·····` 49% |
 |   · shield | 7 | `█████████·` 92% |
 | Morale | 13 | `███████···` 71% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 1,725 dn | `███·······` 32% |
 | Upkeep per turn | 631 dn | `█████·····` 49% |
 | Turns to recruit | 3 |  |
@@ -41,8 +41,7 @@ Each of these newly reformed legionnaires are well-trained heavy infantry, able 
 | Projectile | pilum_early | — |
 | Range | 40 | — |
 | Ammunition | 2 | — |
-| Attributes | ap · prec | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Armour-piercing (counts only half the target's armour) · used just before charging into combat | — |
 
 ### Defence
 
@@ -52,48 +51,46 @@ Each of these newly reformed legionnaires are well-trained heavy infantry, able 
 | Armour | 15 | — |
 | Defence skill | 20 | — |
 | Shield | 7 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 7 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -2 / 0 / -2 |
-| Heat penalty | 5 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.41 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Testudo |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 5 |
+| Collision mass per man (1.0 is normal) | 1.41 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
 A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
 
-[Roman Rebels `roman_rebels_1`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Roman Rebels `roman_rebels_2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+[Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Roman Rebels (second civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 <details>
-<summary>Exactly what a settlement must have, route by route (5)</summary>
+<summary>Exactly what a settlement must have, route by route (2)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) · not [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) · not [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) |
 
 </details>
 

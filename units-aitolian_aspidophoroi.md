@@ -38,8 +38,8 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 13 | `███████···` 71% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 2,507 dn | `███████···` 71% |
 | Upkeep per turn | 1,009 dn | `█████████·` 89% |
 | Turns to recruit | 3 |  |
@@ -54,8 +54,6 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 | Charge bonus | 31 | 26 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -65,32 +63,32 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 | Armour | 10 | — |
 | Defence skill | 18 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | medium horse |
 | Ground: scrub / sand / forest / snow | -2 / -1 / -6 / -1 |
-| Heat penalty | 2 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.11 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (3)</summary>
-
-`sea_faring`, `hide_forest`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

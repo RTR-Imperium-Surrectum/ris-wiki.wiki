@@ -8,10 +8,6 @@
 
 **Reforms:** No longer recruitable after [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_, [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · Becomes a newer unit with [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms)
 
-## Description
-
-Needs description
-
 ## Stats
 
 | | | Rank in roster |
@@ -24,8 +20,8 @@ Needs description
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 2,849 dn | `████████··` 81% |
 | Upkeep per turn | 1,147 dn | `██████████` 95% |
 | Turns to recruit | 3 |  |
@@ -38,8 +34,6 @@ Needs description
 | Charge bonus | 28 | 25 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | piercing |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -49,32 +43,32 @@ Needs description
 | Armour | 12 | — |
 | Defence skill | 18 | — |
 | Shield | 3 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 9 |
+| Hit points | 1 |
 | Mount | heavy horse |
 | Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
-| Heat penalty | 3 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.15 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 3 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Good stamina
 
-<details>
-<summary>The full attribute list (3)</summary>
-
-`sea_faring`, `hide_forest`, `hardy`
-
-</details>
 
 ## Who can recruit it
 
@@ -87,7 +81,7 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Latin area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#latin) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) · not [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) · not [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Latin area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#latin) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) · not [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) |
 
 </details>
 

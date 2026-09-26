@@ -34,22 +34,19 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**4** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-4) |
 | Terrain | [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest) |
 | Climate | [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate) |
-| Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |
-| Port | [Port level 1](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-1) |
+| Water source | [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) |
+| Port | [Natural harbour up to Trade Port](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (4)</summary>
+<summary>Which recruitment zones and homelands this region counts as (3)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Umbrian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#umbrian), [Gallica early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallica-early) |
 | Specialty recruitment | [Camillan](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#camillan) |
 | Cultural homeland | [Sarsinate](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#sarsinate) |
-| Geography and gating | `italy`, N italy |
 
 </details>
 

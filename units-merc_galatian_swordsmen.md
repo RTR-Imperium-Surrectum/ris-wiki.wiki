@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** light · **Category:** infantry
+**Class:** light · **Category:** infantry · **Men per unit:** 60
 
 ## Description
 
@@ -16,6 +16,7 @@ Equipped with a long, slashing La Tene iron sword and an oval, Celtic shield (th
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 21 | `██········` 22% |
@@ -23,11 +24,9 @@ Equipped with a long, slashing La Tene iron sword and an oval, Celtic shield (th
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 7 | `█·········` 11% |
-| Discipline | impetuous | |
-| Training | untrained | |
-| Recruitment cost | 2,302 dn | `██████····` 61% |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Untrained | |
 | Upkeep per turn | 562 dn | `███·······` 31% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -40,8 +39,7 @@ Equipped with a long, slashing La Tene iron sword and an oval, Celtic shield (th
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | — |
 
 ### Defence
 
@@ -51,30 +49,32 @@ Equipped with a long, slashing La Tene iron sword and an oval, Celtic shield (th
 | Armour | 1 | — |
 | Defence skill | 15 | — |
 | Shield | 5 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1.1 x 1.3 / 2.2 x 2.6 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.91 |
+| Spacing between men: close / loose | 1.1 × 1.3 m / 2.2 × 2.6 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (6)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -85,7 +85,7 @@ offered by **14 pools** covering **32 regions**, at **2,588–2,899 dn** to hire
 
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
-Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Asti](/Tarnholm/ris-wiki/wiki/factions-asti) · [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) · [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) · [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) · [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) · [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) · [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Asti](/Tarnholm/ris-wiki/wiki/factions-asti) · [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) · [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) · [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) · [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) · [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) · [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 32 regions where this unit appears in a mercenary pool</summary>
@@ -93,8 +93,5 @@ Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wi
 [Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ambrakikos_Kolpos) · [Anatolike Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tolistobogia) · [Apamene](/Tarnholm/ris-wiki/wiki/regions-Apamene) · [Belos](/Tarnholm/ris-wiki/wiki/regions-Belos) · [Dolicheia](/Tarnholm/ris-wiki/wiki/regions-Dolicheia) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Etennia-Kotennia](/Tarnholm/ris-wiki/wiki/regions-Etennia-Kotennia) · [Eurymedoneia](/Tarnholm/ris-wiki/wiki/regions-Eurymedoneia) · [Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Hellenike Mariandynia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mariandynia) · [Hesperos Pisidia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Pisidia) · [Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Khalab](/Tarnholm/ris-wiki/wiki/regions-Khalab) · [Kibyratis](/Tarnholm/ris-wiki/wiki/regions-Kibyratis) · [Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Kyrrhestike](/Tarnholm/ris-wiki/wiki/regions-Kyrrhestike) · [Leuke Akte](/Tarnholm/ris-wiki/wiki/regions-Leuke_Akte) · [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) · [Milyas](/Tarnholm/ris-wiki/wiki/regions-Milyas) · [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) · [Notia Bithynia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bithynia) · [Paroreia Pisidia](/Tarnholm/ris-wiki/wiki/regions-Paroreia_Pisidia) · [Petnelissos](/Tarnholm/ris-wiki/wiki/regions-Petnelissos) · [Pieria-Syria](/Tarnholm/ris-wiki/wiki/regions-Pieria-Syria) · [Pisidia](/Tarnholm/ris-wiki/wiki/regions-Pisidia) · [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos) · [Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos) · [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria) · [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia) · [Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Tolistobogia) · [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

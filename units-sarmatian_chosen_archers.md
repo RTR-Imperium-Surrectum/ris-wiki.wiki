@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sarmatian_chosen_archers_info.png" alt="Sarmatian Chosen Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sarmatian_chosen_archers.png" alt="Sarmatian Chosen Archers unit card" width="164" height="224" align="right">
 
-**Class:** missile · **Category:** infantry
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -14,6 +14,7 @@ Chosen archers are highly prized for their superior skills in war. They are the 
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 17 | `█·········` 13% |
@@ -21,8 +22,8 @@ Chosen archers are highly prized for their superior skills in war. They are the 
 |   · defence skill | 12 | `█·········` 10% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 1,854 dn | `████······` 42% |
 | Upkeep per turn | 679 dn | `██████····` 62% |
 | Turns to recruit | 4 |  |
@@ -38,8 +39,6 @@ Chosen archers are highly prized for their superior skills in war. They are the 
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 30 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -49,31 +48,33 @@ Chosen archers are highly prized for their superior skills in war. They are the 
 | Armour | 5 | — |
 | Defence skill | 12 | — |
 | Shield | 0 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
-| Bonus against mounts | elephant -1 |
+| Hit points | 1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1.1 x 2.6 / 1.98 x 4.68 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.88 |
+| Spacing between men: close / loose | 1.1 × 2.6 m / 1.98 × 4.68 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

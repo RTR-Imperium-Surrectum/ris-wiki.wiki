@@ -26,7 +26,7 @@ Strabo (Geography, 7.5.11) and Theopompus (Philippics Book II) suggest that by t
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 14 | `██████····` 59% |
 | Defence | 29 | `████······` 41% |
@@ -34,11 +34,9 @@ Strabo (Geography, 7.5.11) and Theopompus (Philippics Book II) suggest that by t
 |   · defence skill | 25 | `███████···` 74% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | untrained | |
-| Recruitment cost | 2,403 dn | `███████···` 66% |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Upkeep per turn | 586 dn | `████······` 37% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -51,8 +49,7 @@ Strabo (Geography, 7.5.11) and Theopompus (Philippics Book II) suggest that by t
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | — |
 
 ### Defence
 
@@ -62,31 +59,32 @@ Strabo (Geography, 7.5.11) and Theopompus (Philippics Book II) suggest that by t
 | Armour | 1 | — |
 | Defence skill | 25 | — |
 | Shield | 3 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.87 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.87 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (6)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -105,8 +103,5 @@ Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wi
 [Agriania](/Tarnholm/ris-wiki/wiki/regions-Agriania) · [Amantinia](/Tarnholm/ris-wiki/wiki/regions-Amantinia) · [Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania) · [Andizetia-Azalia](/Tarnholm/ris-wiki/wiki/regions-Andizetia-Azalia) · [Autariataia](/Tarnholm/ris-wiki/wiki/regions-Autariataia) · [Axios](/Tarnholm/ris-wiki/wiki/regions-Axios) · [Breucia](/Tarnholm/ris-wiki/wiki/regions-Breucia) · [Daesitiatia](/Tarnholm/ris-wiki/wiki/regions-Daesitiatia) · [Dardania](/Tarnholm/ris-wiki/wiki/regions-Dardania) · [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike) · [Deuriopos-Pelagonia](/Tarnholm/ris-wiki/wiki/regions-Deuriopos-Pelagonia) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia) · [Galabria](/Tarnholm/ris-wiki/wiki/regions-Galabria) · [Hesperos Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Skordiskia) · [Maezaeia](/Tarnholm/ris-wiki/wiki/regions-Maezaeia) · [Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia) · [Naissitania](/Tarnholm/ris-wiki/wiki/regions-Naissitania) · [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia) · [Savia](/Tarnholm/ris-wiki/wiki/regions-Savia) · [Sintike-Odomantike](/Tarnholm/ris-wiki/wiki/regions-Sintike-Odomantike)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

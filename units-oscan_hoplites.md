@@ -6,15 +6,11 @@
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
-## Description
-
-Needs description
-
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 44 | `█████████·` 85% |
@@ -22,8 +18,8 @@ Needs description
 |   · defence skill | 30 | `█████████·` 93% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 1,802 dn | `████······` 37% |
 | Upkeep per turn | 660 dn | `██████····` 56% |
 | Turns to recruit | 3 |  |
@@ -39,8 +35,7 @@ Needs description
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | light_spear · spear_bonus_8 |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
 
 ### Defence
 
@@ -50,31 +45,32 @@ Needs description
 | Armour | 9 | — |
 | Defence skill | 30 | — |
 | Shield | 5 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
-| Heat penalty | 2 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.18 |
-| Formation: close / loose | 1 x 1.05 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Collision mass per man (1.0 is normal) | 1.18 |
+| Spacing between men: close / loose | 1 × 1.05 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
@@ -91,7 +87,7 @@ Any faction holding one of the provinces below can field it.
 |---|---|
 | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Oscan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#oscan) · not [Samnite area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#samnite) · not [Campanian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#campanian) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Oscan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#oscan) · not [Samnite area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#samnite) · not [Campanian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#campanian) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

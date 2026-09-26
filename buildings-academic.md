@@ -39,8 +39,6 @@ More generally, an elite child would be given over a paedagogus at the age of se
 
 Later, at the age of ten or eleven, a male child was despatched to a Grammaticus, who would teach a youth to speak and write in a more refined manner, as well as how to analyse and compose poetry.
 
-_Wording varies by culture: 7 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 4,000 denarii |
@@ -50,30 +48,22 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of 14 factions, listed in the condition below
-- Local Market at Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `civic` is built or queued here (`no_other_civic`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and building_present_min_level market forum and nobuilding and requires_gov and no_other_civic`
-
-</details>
+- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one civic building per settlement: no other may already be built or being built here
 
 **What it does**
 
-- taxable income -7 to -3, scaling with settlement size
+- taxable income -7 to -3, depending on how many settlements your empire holds
 - Gives access to various traits and followers
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in some circumstances</summary>
 
-- allows recruiting Diplomats — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and requires_gov`
-- up to 1 Diplomat can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and not hidden_resource capital`
-- up to 4 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource capital`
+- allows recruiting Diplomats — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction and [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- up to 1 Diplomat can be recruited in this settlement — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction and this settlement is not your capital
+- up to 4 Diplomats can be recruited in this settlement — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction and this settlement is your capital
 
 </details>
 
@@ -82,34 +72,34 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 <details>
 <summary>Show the 28 beliefs</summary>
 
-- Aeolian +1
-- Arab +1
-- Arcadian +1
-- Armenian +1
-- Assyrian +1
-- Bosporan +1
-- Cappadocian +1
-- Carian +1
-- Cilician +1
-- Dorian +1
-- Egyptian +1
-- Epirote +1
-- Ethiopian +1
-- Greco-Bactrian +1
-- Iberian +1
-- Indian +1
-- Ionian +1
-- Iranian +1
-- Italic +1
-- Judaean +1
-- Libyan +1
-- Lycian +1
-- Macedonian +1
-- Mesopotamian +1
-- Northwest Greek +1
-- Paphlagonian +1
-- Phoenician +1
-- Pisidian +1
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +1
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +1
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +1
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +1
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +1
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +1
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +1
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +1
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +1
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +1
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +1
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +1
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +1
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +1
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +1
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +1
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +1
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +1
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +1
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +1
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +1
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +1
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +1
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +1
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +1
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +1
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +1
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +1
 
 </details>
 
@@ -127,8 +117,6 @@ More commonly, especially in the late Republic, a young man would be educated mo
 
 Oratory was immensely important for a member of the elite. Not only would he be expected to engage in public debate in the Senate, but he would also be called upon to assist his friends and clients in legal disputes. In order to match the achievements of his ancestors, he would need to persuade the assembled populace to elect him as a magistrate. In addition to the content, the audience would observe the adherence of a man to the principles of rhetorical delivery: his expression, his movements and the variety of his voice. To be successful politically, a man would need not only an extensive knowledge of law, historical and mythological exempla, and precedents, but also a persuasive demeanour and a strong voice.
 
-_Wording varies by culture: 9 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 8,000 denarii |
@@ -138,32 +126,24 @@ _Wording varies by culture: 9 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of `carthaginian, indian, egyptian, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman`
-- Local Market at Large Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `civic` is built or queued here (`no_other_civic`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { carthaginian, indian, egyptian, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and building_present_min_level market great_forum and nobuilding and requires_gov and no_other_civic`
-
-</details>
+- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
+- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one civic building per settlement: no other may already be built or being built here
 
 **What it does**
 
-- taxable income -10 to -6, scaling with settlement size
+- taxable income -10 to -6, depending on how many settlements your empire holds
 - Gives access to various traits and followers
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in some circumstances</summary>
 
-- +1 public order (law) — only when `paper_resource`
-- allows recruiting Diplomats — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and requires_gov`
-- up to 1 Diplomat can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and not hidden_resource capital`
-- up to 4 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource capital`
-- Law bonus due to paper resource: papyrus or parchment (livestock) — only when `paper_resource`
+- +1 public order (law) — only when the region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), or [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) or [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built somewhere in your empire
+- allows recruiting Diplomats — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction and [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- up to 1 Diplomat can be recruited in this settlement — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction and this settlement is not your capital
+- up to 4 Diplomats can be recruited in this settlement — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction and this settlement is your capital
+- Law bonus due to paper resource: papyrus or parchment (livestock) — only when the region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), or [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) or [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built somewhere in your empire
 
 </details>
 
@@ -172,34 +152,34 @@ _Wording varies by culture: 9 versions of this description exist in the game fil
 <details>
 <summary>Show the 28 beliefs</summary>
 
-- Aeolian +2
-- Arab +2
-- Arcadian +2
-- Armenian +2
-- Assyrian +2
-- Bosporan +2
-- Cappadocian +2
-- Carian +2
-- Cilician +2
-- Dorian +2
-- Egyptian +2
-- Epirote +2
-- Ethiopian +2
-- Greco-Bactrian +2
-- Iberian +2
-- Indian +2
-- Ionian +2
-- Iranian +2
-- Italic +2
-- Judaean +2
-- Libyan +2
-- Lycian +2
-- Macedonian +2
-- Mesopotamian +2
-- Northwest Greek +2
-- Paphlagonian +2
-- Phoenician +2
-- Pisidian +2
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +2
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +2
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +2
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +2
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +2
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +2
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +2
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +2
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +2
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +2
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +2
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +2
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +2
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +2
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +2
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +2
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +2
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +2
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +2
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +2
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +2
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +2
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +2
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +2
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +2
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +2
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +2
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +2
 
 </details>
 
@@ -219,8 +199,6 @@ The strong influence of Hellenistic philosophy on Roman literature emphasises a 
 
 By the Late Republic, the sons of prominent men would often explore the Greek East, studying in academic locations such as Athens or Rhodes. Cicero studied under numerous scholars, including Apollonius of Rhodes. His son went to Athens, studying under Cratippus, the head of the Peripatetic school.
 
-_Wording varies by culture: 5 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 12,000 denarii |
@@ -229,32 +207,24 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of `carthaginian, indian, egyptian, eastern, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman`
-- Local Market at Great Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `civic` is built or queued here (`no_other_civic`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { carthaginian, indian, egyptian, eastern, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and building_present_min_level market curia and nobuilding and requires_gov and no_other_civic`
-
-</details>
+- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
+- [Great Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one civic building per settlement: no other may already be built or being built here
 
 **What it does**
 
-- taxable income -14 to -10, scaling with settlement size
+- taxable income -14 to -10, depending on how many settlements your empire holds
 - Gives access to various traits and followers
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in some circumstances</summary>
 
-- +2 public order (law) — only when `paper_resource`
-- allows recruiting Diplomats — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and requires_gov`
-- up to 2 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and not hidden_resource capital`
-- up to 5 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource capital`
-- Law bonus due to paper resource: papyrus or parchment (livestock) — only when `paper_resource`
+- +2 public order (law) — only when the region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), or [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) or [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built somewhere in your empire
+- allows recruiting Diplomats — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction and [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- up to 2 Diplomats can be recruited in this settlement — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction and this settlement is not your capital
+- up to 5 Diplomats can be recruited in this settlement — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction and this settlement is your capital
+- Law bonus due to paper resource: papyrus or parchment (livestock) — only when the region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), or [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) or [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built somewhere in your empire
 
 </details>
 
@@ -263,34 +233,34 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 <details>
 <summary>Show the 28 beliefs</summary>
 
-- Aeolian +3
-- Arab +3
-- Arcadian +3
-- Armenian +3
-- Assyrian +3
-- Bosporan +3
-- Cappadocian +3
-- Carian +3
-- Cilician +3
-- Dorian +3
-- Egyptian +3
-- Epirote +3
-- Ethiopian +3
-- Greco-Bactrian +3
-- Iberian +3
-- Indian +3
-- Ionian +3
-- Iranian +3
-- Italic +3
-- Judaean +3
-- Libyan +3
-- Lycian +3
-- Macedonian +3
-- Mesopotamian +3
-- Northwest Greek +3
-- Paphlagonian +3
-- Phoenician +3
-- Pisidian +3
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +3
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +3
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +3
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +3
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +3
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +3
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +3
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +3
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +3
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +3
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +3
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +3
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +3
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +3
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +3
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +3
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +3
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +3
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +3
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +3
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +3
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +3
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +3
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +3
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +3
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +3
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +3
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +3
 
 </details>
 
@@ -308,20 +278,7 @@ This building complex can be improved as the settlement grows in size and import
 | Build time | 5 turns |
 | Minimum settlement | city |
 
-**Requirements** — all of these must hold before this level can be built.
-
-- your faction is one of `dummies`
-- the region has the hidden resource `unbuildable`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `civic` is built or queued here (`no_other_civic`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { dummies, } and hidden_resource unbuildable and nobuilding and requires_gov and no_other_civic`
-
-</details>
+**Requirements** — _no faction you can play is able to build this level._
 
 **What it does**
 
@@ -332,17 +289,17 @@ This building complex can be improved as the settlement grows in size and import
 - Gives access to various traits and followers
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in some circumstances</summary>
 
-- allows recruiting Diplomats — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and requires_gov`
-- up to 1 Diplomat can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and not hidden_resource capital`
-- up to 4 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource capital`
+- allows recruiting Diplomats — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction and [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- up to 1 Diplomat can be recruited in this settlement — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction and this settlement is not your capital
+- up to 4 Diplomats can be recruited in this settlement — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction and this settlement is your capital
 
 </details>
 
 **Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
 
-- Macedonian +3
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +3
 
 ## Library of Pergamum
 
@@ -356,41 +313,28 @@ Pergamum was home to a library said to house approximately 200,000 volumes, acco
 | Build time | 5 turns |
 | Minimum settlement | city |
 
-**Requirements** — all of these must hold before this level can be built.
-
-- your faction is one of `dummies`
-- the region has the hidden resource `unbuildable`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `civic` is built or queued here (`no_other_civic`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { dummies, } and hidden_resource unbuildable and nobuilding and requires_gov and no_other_civic`
-
-</details>
+**Requirements** — _no faction you can play is able to build this level._
 
 **What it does**
 
-- taxable income -14 to -10, scaling with settlement size
+- taxable income -14 to -10, depending on how many settlements your empire holds
 - Gives access to various traits and followers
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +3 public order (law) — only when `paper_resource`
-- +1 public order (law) — only when `not paper_resource`
-- allows recruiting Diplomats — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and requires_gov`
-- up to 1 Diplomat can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and not hidden_resource capital`
-- up to 4 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource capital`
-- Law bonus due to paper resource: papyrus or parchment (livestock) — only when `paper_resource`
+- +3 public order (law) — only when the region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), or [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) or [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built somewhere in your empire
+- +1 public order (law) — only when the region has no [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus) and neither [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) nor [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built anywhere in your empire
+- allows recruiting Diplomats — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction and [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- up to 1 Diplomat can be recruited in this settlement — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction and this settlement is not your capital
+- up to 4 Diplomats can be recruited in this settlement — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction and this settlement is your capital
+- Law bonus due to paper resource: papyrus or parchment (livestock) — only when the region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), or [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) or [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built somewhere in your empire
 
 </details>
 
 **Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
 
-- Macedonian +2
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +2
 
 ## Plato's Academy
 
@@ -410,20 +354,7 @@ This building complex can be improved as the settlement grows in size and import
 | Build time | 5 turns |
 | Minimum settlement | city |
 
-**Requirements** — all of these must hold before this level can be built.
-
-- your faction is one of `dummies`
-- the region has the hidden resource `unbuildable`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `civic` is built or queued here (`no_other_civic`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { dummies, } and hidden_resource unbuildable and nobuilding and requires_gov and no_other_civic`
-
-</details>
+**Requirements** — _no faction you can play is able to build this level._
 
 **What it does**
 
@@ -431,32 +362,19 @@ This building complex can be improved as the settlement grows in size and import
 - Gives access to various traits and followers
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +3 public order (law) — only when `paper_resource`
-- +1 public order (law) — only when `not paper_resource`
-- allows recruiting Diplomats — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and requires_gov`
-- up to 1 Diplomat can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and not hidden_resource capital`
-- up to 4 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource capital`
-- Law bonus due to paper resource: papyrus or parchment (livestock) — only when `paper_resource`
+- +3 public order (law) — only when the region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), or [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) or [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built somewhere in your empire
+- +1 public order (law) — only when the region has no [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus) and neither [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) nor [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built anywhere in your empire
+- allows recruiting Diplomats — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction and [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- up to 1 Diplomat can be recruited in this settlement — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction and this settlement is not your capital
+- up to 4 Diplomats can be recruited in this settlement — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction and this settlement is your capital
+- Law bonus due to paper resource: papyrus or parchment (livestock) — only when the region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), or [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) or [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built somewhere in your empire
 
 </details>
 
 **Religious belief** — spreads 1 belief, by how much depending on what the region already believes.
 
-- Ionian +3
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (4)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `no_other_civic` | `no_building_tagged civic queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `paper_resource` | `resource papyrus or hidden_resource papyrus_supply_built factionwide or hidden_resource hides_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-
-</details>
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +3
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

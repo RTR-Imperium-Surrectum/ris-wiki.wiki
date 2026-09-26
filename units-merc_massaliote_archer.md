@@ -16,7 +16,7 @@ Toxotai (archers) were recruited from the lower classes and poorer citizens of G
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 25 | `███·······` 29% |
@@ -24,8 +24,8 @@ Toxotai (archers) were recruited from the lower classes and poorer citizens of G
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 2,262 dn | `██████····` 59% |
 | Upkeep per turn | 552 dn | `███·······` 28% |
 | Turns to recruit | 3 |  |
@@ -41,8 +41,6 @@ Toxotai (archers) were recruited from the lower classes and poorer citizens of G
 | Projectile | arrow | — |
 | Range | 120 | — |
 | Ammunition | 25 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -52,36 +50,36 @@ Toxotai (archers) were recruited from the lower classes and poorer citizens of G
 | Armour | 8 | — |
 | Defence skill | 15 | — |
 | Shield | 2 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
-| Bonus against mounts | elephant -1 |
+| Hit points | 1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.97 |
-| Formation: close / loose | 1.2 x 2.8 / 2.16 x 5.04 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.97 |
+| Spacing between men: close / loose | 1.2 × 2.8 m / 2.16 × 5.04 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
-This unit is defined as a mercenary but **no mercenary pool anywhere on the map offers
-it**, so there is nowhere on the campaign map to hire it as the mod ships today.
+**No mercenary pool on the campaign map offers this unit**, so it cannot be hired.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

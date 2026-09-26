@@ -37,18 +37,16 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**3** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-3) |
 | Terrain | [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain) |
 | Climate | [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic) |
+| Mine deposits | Lead (quantity 2), Silver (quantity 2) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (2)</summary>
+<summary>Which recruitment zones and homelands this region counts as (1)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Gallic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic), [Gallica early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallica-early) |
-| Geography and gating | Has mine deposits, Qty lead 2, Qty silver 2 |
 
 </details>
 

@@ -51,17 +51,9 @@ Tier 2: mountains
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- the region has the hidden resource `irrigation_aquifer`
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `nobuilding and requires_gov and no_other_farm and hidden_resource irrigation_aquifer`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- The region's water source is [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer)
 
 **What it does**
 
@@ -69,12 +61,12 @@ Tier 2: mountains
 - -3 taxable income
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +1 trade income — only when `resource fruits or resource cotton or resource flax or resource hemp or resource dates`
-- From tier 2 onwards this line will gain +1 farming due to resource: grain — only when `resource grain`
-- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when `sulphur_building_supply and not resource grain`
-- Trade bonus due to resources: dates, fruits, cotton, flax, or hemp — only when `resource fruits or resource cotton or resource flax or resource hemp or resource dates`
+- +1 trade income — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
+- From tier 2 onwards this line will gain +1 farming due to resource: grain — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire and the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- Trade bonus due to resources: dates, fruits, cotton, flax, or hemp — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
 
 </details>
 
@@ -111,31 +103,23 @@ Tier 2: mountains
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- the region has the hidden resource `irrigation_aquifer`
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `nobuilding and requires_gov and no_other_farm and hidden_resource irrigation_aquifer`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- The region's water source is [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer)
 
 **What it does**
 
 - -4 taxable income
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +3 farming level — only when `not resource grain`
-- +4 farming level — only when `resource grain`
-- +1 trade income — only when `resource fruits or resource cotton or resource flax or resource hemp or resource dates`
-- Additional +1 farming due to resource: grain — only when `resource grain`
-- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when `sulphur_building_supply and not resource grain`
-- Trade bonus due to resources: dates, fruits, cotton, flax, or hemp — only when `resource fruits or resource cotton or resource flax or resource hemp or resource dates`
+- +3 farming level — only when the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- +4 farming level — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- +1 trade income — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
+- Additional +1 farming due to resource: grain — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire and the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- Trade bonus due to resources: dates, fruits, cotton, flax, or hemp — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
 
 </details>
 
@@ -171,19 +155,7 @@ Tier 2: mountains
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- the region has the hidden resource `irrigation_aquifer`
-- your faction is one of 24 factions, listed in the condition below (`faction_qanat_farming`)
-- the region has the hidden resource `mountain_valley` — or — the region has the hidden resource `plateau` — or — the region has the hidden resource `desert` — or — the region has the hidden resource `steppe` — or — the region has the hidden resource `hills`
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `nobuilding and requires_gov and no_other_farm and hidden_resource irrigation_aquifer and faction_qanat_farming and hidden_resource mountain_valley or hidden_resource plateau or hidden_resource desert or hidden_resource steppe or hidden_resource hills`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), and only one farming building per settlement: no other may already be built or being built here, and the region's water source is [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer), and you play an [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) or [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) (other than [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) and [Characene](/Tarnholm/ris-wiki/wiki/factions-characene)) faction, or [Ilici](/Tarnholm/ris-wiki/wiki/factions-ilici), [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo), [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean), [Musulamii](/Tarnholm/ris-wiki/wiki/factions-musulamii), [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes), [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones), [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia), [Arshi](/Tarnholm/ris-wiki/wiki/factions-arshi) or [Kucha](/Tarnholm/ris-wiki/wiki/factions-kucha), and the region's terrain is [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) — or — the region's terrain is [Plateau](/Tarnholm/ris-wiki/wiki/tags-terrain#plateau), [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert), [Steppe](/Tarnholm/ris-wiki/wiki/tags-terrain#steppe) or [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills)
 
 **What it does**
 
@@ -191,30 +163,15 @@ Tier 2: mountains
 - -5 taxable income
 
 <details>
-<summary>Show 7 effects that apply only in the circumstances shown</summary>
+<summary>Show 7 effects that apply only in some circumstances</summary>
 
-- +5 farming level — only when `not resource grain and not sulphur_building_supply`
-- +6 farming level — only when `resource grain or sulphur_building_supply`
-- +2 trade income — only when `resource fruits or resource cotton or resource flax or resource hemp or resource dates`
-- +5 taxable income — only when `slave_trade_building_supply`
-- Additional +1 farming due to resources: grain, sulphur — only when `resource grain or sulphur_building_supply`
-- Trade bonus due to resources: dates, fruits, cotton, flax, or hemp — only when `resource fruits or resource cotton or resource flax or resource hemp or resource dates`
-- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (6)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `faction_qanat_farming` | `factions { cappadocia, nabataea, thamud, lihyan, gerrha, palmyra, ilici, carmo, hasmonean, osrhoene, musulamii, garamantes, nasamones, parni, atropatene, chorasmia, persis, saba, minaeans, qataban, himyar, hadhramaut, arshi, kucha, }` |
-| `no_other_farm` | `no_building_tagged food queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-| `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
-| `sulphur_building_supply` | `hidden_resource sulphur_supply_built factionwide` |
+- +5 farming level — only when the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +6 farming level — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +2 trade income — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
+- +5 taxable income — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Additional +1 farming due to resources: grain, sulphur — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- Trade bonus due to resources: dates, fruits, cotton, flax, or hemp — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
+- Tax bonus is due to local slave trade or factionwide supply — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 

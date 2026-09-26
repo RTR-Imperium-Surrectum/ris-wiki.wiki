@@ -34,8 +34,8 @@ During these campaigns, Bithynian cavalry would have been most useful for both Z
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 3,044 dn | `█████████·` 85% |
 | Upkeep per turn | 817 dn | `████████··` 79% |
 | Turns to recruit | 3 |  |
@@ -51,8 +51,7 @@ During these campaigns, Bithynian cavalry would have been most useful for both Z
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -62,36 +61,35 @@ During these campaigns, Bithynian cavalry would have been most useful for both Z
 | Armour | 9 | — |
 | Defence skill | 15 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | 0 / -1 / -4 / -1 |
-| Heat penalty | 2 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.09 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
-This unit is defined as a mercenary but **no mercenary pool anywhere on the map offers
-it**, so there is nowhere on the campaign map to hire it as the mod ships today.
+**No mercenary pool on the campaign map offers this unit**, so it cannot be hired.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

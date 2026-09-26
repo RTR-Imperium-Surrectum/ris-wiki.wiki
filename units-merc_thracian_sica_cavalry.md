@@ -32,8 +32,8 @@ The adoption of the thureos (oblong shield) must have happened before the Celtic
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 2,678 dn | `████████··` 76% |
 | Upkeep per turn | 719 dn | `███████···` 68% |
 | Turns to recruit | 3 |  |
@@ -49,8 +49,7 @@ The adoption of the thureos (oblong shield) must have happened before the Celtic
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | ap |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | Armour-piercing (counts only half the target's armour) |
 
 ### Defence
 
@@ -60,43 +59,42 @@ The adoption of the thureos (oblong shield) must have happened before the Celtic
 | Armour | 7 | — |
 | Defence skill | 16 | — |
 | Shield | 4 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Mount | medium horse |
 | Ground: scrub / sand / forest / snow | -1 / 0 / -4 / 0 |
-| Heat penalty | 1 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.96 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `hardy`
-
-</details>
 
 ## Where to hire it
 
-This unit is defined as a mercenary but **no mercenary pool anywhere on the map offers
-it**, so there is nowhere on the campaign map to hire it as the mod ships today. It is reachable only through the building route below.
+**No mercenary pool on the campaign map offers this unit**, so it cannot be hired. It can only be recruited from a building, as below.
 
 ## Who can recruit it
 
 A core roster unit for 7 factions, each able to raise it anywhere they hold the right building:
 
-[Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+[Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

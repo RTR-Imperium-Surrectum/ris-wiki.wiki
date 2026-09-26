@@ -14,7 +14,7 @@ The Caetrati Cavalry were a distinctive Iberian unit, valued as swift moving sco
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 32 | `███·······` 26% |
+| Men per unit | 32 | `██········` 23% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 22 | `████████··` 77% |
 | Defence | 25 | `███·······` 29% |
@@ -22,8 +22,8 @@ The Caetrati Cavalry were a distinctive Iberian unit, valued as swift moving sco
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 1 | `███·······` 25% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 1,707 dn | `███·······` 32% |
 | Upkeep per turn | 687 dn | `██████····` 63% |
 | Turns to recruit | 2 |  |
@@ -39,8 +39,7 @@ The Caetrati Cavalry were a distinctive Iberian unit, valued as swift moving sco
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -50,32 +49,32 @@ The Caetrati Cavalry were a distinctive Iberian unit, valued as swift moving sco
 | Armour | 6 | — |
 | Defence skill | 18 | — |
 | Shield | 1 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
-| Heat penalty | 1 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.95 |
-| Formation: close / loose | 2.2 x 5.2 / 3.3 x 7.8 · 5 ranks · square |
-| Men per unit | 32 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.3 × 7.8 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (3)</summary>
-
-`sea_faring`, `hide_forest`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
@@ -90,7 +89,7 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) · not [Cantabrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cantabrian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) · not [Cantabrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cantabrian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |

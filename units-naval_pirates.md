@@ -2,7 +2,7 @@
 
 [← all units](/Tarnholm/ris-wiki/wiki/units) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**Class:** light · **Category:** ship
+**Class:** light · **Category:** ship · **Men per unit:** 6
 
 ## Description
 
@@ -12,6 +12,7 @@ The pirate vessel of choice is the bireme, a swift, deadly predator when hunting
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 6 | `█·········` 0% |
 | Attack | 7 | `█·········` 9% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 7 | `█·········` 0% |
@@ -19,8 +20,8 @@ The pirate vessel of choice is the bireme, a swift, deadly predator when hunting
 |   · defence skill | 5 | `█·········` 1% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 864 dn | `█·········` 3% |
 | Upkeep per turn | 215 dn | `█·········` 6% |
 | Turns to recruit | 2 |  |
@@ -33,8 +34,6 @@ The pirate vessel of choice is the bireme, a swift, deadly predator when hunting
 | Charge bonus | 0 | — |
 | Type | melee · other | — |
 | Damage | piercing | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | — |
 
 ### Defence
 
@@ -44,31 +43,31 @@ The pirate vessel of choice is the bireme, a swift, deadly predator when hunting
 | Armour | 2 | — |
 | Defence skill | 5 | — |
 | Shield | 0 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
 | Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1.2 x 2.16 / 2.4 x 2.88 · 3 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
-
+| Formations | Square |
 
 <details>
-<summary>The full attribute list (1)</summary>
+<summary>Technical stats</summary>
 
-`sea_faring`
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 1.2 × 2.16 m / 2.4 × 2.88 m |
+| Default ranks | 3 |
 
 </details>
 
+
 ## Who can recruit it
 
-_No recruitment route for this unit was found in the building files._
+This unit cannot be recruited from any building.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

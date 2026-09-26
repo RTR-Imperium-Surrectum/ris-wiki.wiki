@@ -33,19 +33,16 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**3** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-3) |
 | Terrain | [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) |
 | Climate | [Hot semi arid](/Tarnholm/ris-wiki/wiki/tags-climate#hot-semi-arid) |
-| Port | [Port level 0](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-0) |
+| Port | [No natural harbour](/Tarnholm/ris-wiki/wiki/tags-ports#no-natural-harbour) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (2)</summary>
+<summary>Which recruitment zones and homelands this region counts as (1)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Libyan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan), [Kyrenaean](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#kyrenaean), [Greek](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek), [Cyrenaica early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cyrenaica-early) |
-| Geography and gating | `cyrenaica` |
 
 </details>
 

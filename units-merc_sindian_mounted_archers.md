@@ -26,7 +26,7 @@ Accordingly, the Sindian horse archers have a few helmets, linothorakes, and sca
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 32 | `███·······` 26% |
+| Men per unit | 32 | `██········` 23% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 20 | `██········` 20% |
@@ -34,8 +34,8 @@ Accordingly, the Sindian horse archers have a few helmets, linothorakes, and sca
 |   · defence skill | 13 | `█·········` 14% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 27% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 2,907 dn | `████████··` 82% |
 | Upkeep per turn | 780 dn | `████████··` 75% |
 | Turns to recruit | 2 |  |
@@ -51,8 +51,7 @@ Accordingly, the Sindian horse archers have a few helmets, linothorakes, and sca
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 30 | — |
-| Attributes | — | ap |
-| Min delay between blows | 25 | 25 |
+| Properties | — | Armour-piercing (counts only half the target's armour) |
 
 ### Defence
 
@@ -62,37 +61,36 @@ Accordingly, the Sindian horse archers have a few helmets, linothorakes, and sca
 | Armour | 7 | — |
 | Defence skill | 13 | — |
 | Shield | 0 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 10 |
+| Hit points | 1 |
 | Mount | medium horse |
-| Bonus against mounts | elephant -1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -1 / 0 / -4 / 0 |
-| Heat penalty | 1 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.91 |
-| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
-| Men per unit | 32 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
-This unit is defined as a mercenary but **no mercenary pool anywhere on the map offers
-it**, so there is nowhere on the campaign map to hire it as the mod ships today.
+**No mercenary pool on the campaign map offers this unit**, so it cannot be hired.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

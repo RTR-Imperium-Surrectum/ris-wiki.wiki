@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** light · **Category:** infantry
+**Class:** light · **Category:** infantry · **Men per unit:** 60
 
 ## Description
 
@@ -16,6 +16,7 @@ These men come from the heart of the mountains around Armenia. They are armed wi
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 4 | `█·········` 0% |
 | Charge bonus | 11 | `████······` 39% |
 | Defence | 20 | `██········` 20% |
@@ -23,11 +24,9 @@ These men come from the heart of the mountains around Armenia. They are armed wi
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 7 | `█·········` 11% |
-| Discipline | impetuous | |
-| Training | untrained | |
-| Recruitment cost | 2,228 dn | `██████····` 58% |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Untrained | |
 | Upkeep per turn | 544 dn | `███·······` 25% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -37,8 +36,7 @@ These men come from the heart of the mountains around Armenia. They are armed wi
 | Charge bonus | 11 | — |
 | Type | melee · blade | — |
 | Damage | slashing | — |
-| Attributes | ap | — |
-| Min delay between blows | 25 | — |
+| Properties | Armour-piercing (counts only half the target's armour) | — |
 
 ### Defence
 
@@ -48,30 +46,32 @@ These men come from the heart of the mountains around Armenia. They are armed wi
 | Armour | 1 | — |
 | Defence skill | 15 | — |
 | Shield | 4 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | -2 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | -2 |
+| Collision mass per man (1.0 is normal) | 0.89 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (6)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -90,8 +90,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 _…and 7 more._
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

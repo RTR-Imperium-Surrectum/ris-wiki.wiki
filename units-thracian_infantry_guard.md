@@ -30,7 +30,7 @@ AThe guard unit of such a busy king would have been very important, probably sav
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 17 | `█████████·` 90% |
 | Charge bonus | 38 | `██████████` 98% |
 | Defence | 30 | `████······` 44% |
@@ -38,8 +38,8 @@ AThe guard unit of such a busy king would have been very important, probably sav
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 2,119 dn | `█████·····` 54% |
 | Upkeep per turn | 776 dn | `████████··` 75% |
 | Turns to recruit | 3 |  |
@@ -52,8 +52,7 @@ AThe guard unit of such a busy king would have been very important, probably sav
 | Charge bonus | 38 | — |
 | Type | melee · blade | — |
 | Damage | slashing | — |
-| Attributes | ap | — |
-| Min delay between blows | 25 | — |
+| Properties | Armour-piercing (counts only half the target's armour) | — |
 
 ### Defence
 
@@ -63,32 +62,33 @@ AThe guard unit of such a busy king would have been very important, probably sav
 | Armour | 12 | — |
 | Defence skill | 16 | — |
 | Shield | 2 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
-| Bonus against mounts | horse +2, camel +2 |
+| Hit points | 1 |
+| Modifier against mounts | horse +2 · camel +2 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / -2 / -1 |
-| Heat penalty | 1 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.14 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 1 |
+| Collision mass per man (1.0 is normal) | 1.14 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Frighten nearby enemy infantry · Warcry improves attack · Very good stamina
 
-<details>
-<summary>The full attribute list (7)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `frighten_foot`, `warcry`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

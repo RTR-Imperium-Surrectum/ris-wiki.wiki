@@ -41,19 +41,7 @@ Who knows? Someday, these humble weavers may cloth kings!
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Barter or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- no building tagged `urban_exploits` is built or queued here (`no_other_urban_exploits`)
-- Government Building
-- the region has the sheep resource — or — the region has the flax resource — or — the region has the cotton resource
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market trader and nobuilding and no_other_urban_exploits and requires_gov and resource sheep or resource flax or resource cotton`
-
-</details>
+- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, only one urban industry building per settlement: no other may already be built or being built here, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep) — or — the region has [Flax](/Tarnholm/ris-wiki/wiki/goods-flax) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
 
 **What it does**
 
@@ -85,29 +73,18 @@ With each bolt of cloth, we gain not only warmth but reputation, and every threa
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Market or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- the region has the sheep resource — or — the region has the flax resource — or — the region has the cotton resource
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market market and nobuilding and requires_gov and resource sheep or resource flax or resource cotton`
-
-</details>
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep) — or — the region has [Flax](/Tarnholm/ris-wiki/wiki/goods-flax) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
 
 **What it does**
 
 - +8 taxable income
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +2 trade income — only when `not purple_dye_building_supply and not dyes_building_supply`
-- +3 trade income — only when `purple_dye_building_supply or dyes_building_supply`
-- Additional +10% trade bonus due to resources: dyes or purple dye — only when `purple_dye_building_supply or dyes_building_supply`
+- +2 trade income — only when the region has neither [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) nor [Dyes](/Tarnholm/ris-wiki/wiki/goods-dyes) and neither [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) nor [Dye Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production) is built anywhere in your empire
+- +3 trade income — only when the region has [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) or [Dyes](/Tarnholm/ris-wiki/wiki/goods-dyes), or [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) or [Dye Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production) is built somewhere in your empire
+- Additional +10% trade bonus due to resources: dyes or purple dye — only when the region has [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) or [Dyes](/Tarnholm/ris-wiki/wiki/goods-dyes), or [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) or [Dye Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production) is built somewhere in your empire
 
 </details>
 
@@ -135,47 +112,22 @@ As the many looms keep pace with demand, every fine thread spun adds to the allu
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- the region has the sheep resource — or — the region has the flax resource — or — the region has the cotton resource
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market forum and nobuilding and requires_gov and resource sheep or resource flax or resource cotton`
-
-</details>
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep) — or — the region has [Flax](/Tarnholm/ris-wiki/wiki/goods-flax) or [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton)
 
 **What it does**
 
 - +12 taxable income
 
 <details>
-<summary>Show 7 effects that apply only in the circumstances shown</summary>
+<summary>Show 7 effects that apply only in some circumstances</summary>
 
-- +4 trade income — only when `purple_dye_building_supply and dyes_building_supply`
-- +3 trade income — only when `purple_dye_building_supply and not dyes_building_supply`
-- +3 trade income — only when `not purple_dye_building_supply and dyes_building_supply`
-- +2 trade income — only when `not purple_dye_building_supply and not dyes_building_supply`
-- Additional +10% trade bonus due to resources: dyes or purple dye — only when `purple_dye_building_supply and not dyes_building_supply`
-- Additional +10% trade bonus due to resources: dyes or purple dye — only when `not purple_dye_building_supply and dyes_building_supply`
-- Additional +20% trade bonus due to resources: dyes and purple dye — only when `purple_dye_building_supply and dyes_building_supply`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (5)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `dyes_building_supply` | `resource dyes or hidden_resource dyes_supply_built factionwide` |
-| `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `purple_dye_building_supply` | `resource purple_dye or hidden_resource purple_dye_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
+- +4 trade income — only when either the region has [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) or [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built somewhere in your empire, and either the region has [Dyes](/Tarnholm/ris-wiki/wiki/goods-dyes) or [Dye Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production) is built somewhere in your empire
+- +3 trade income — only when either the region has [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) or [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built somewhere in your empire, and the region has no [Dyes](/Tarnholm/ris-wiki/wiki/goods-dyes), and no [Dye Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production) is built anywhere in your empire
+- +3 trade income — only when the region has no [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye), and no [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built anywhere in your empire, and either the region has [Dyes](/Tarnholm/ris-wiki/wiki/goods-dyes) or [Dye Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production) is built somewhere in your empire
+- +2 trade income — only when the region has neither [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) nor [Dyes](/Tarnholm/ris-wiki/wiki/goods-dyes) and neither [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) nor [Dye Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production) is built anywhere in your empire
+- Additional +10% trade bonus due to resources: dyes or purple dye — only when either the region has [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) or [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built somewhere in your empire, and the region has no [Dyes](/Tarnholm/ris-wiki/wiki/goods-dyes), and no [Dye Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production) is built anywhere in your empire
+- Additional +10% trade bonus due to resources: dyes or purple dye — only when the region has no [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye), and no [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built anywhere in your empire, and either the region has [Dyes](/Tarnholm/ris-wiki/wiki/goods-dyes) or [Dye Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production) is built somewhere in your empire
+- Additional +20% trade bonus due to resources: dyes and purple dye — only when either the region has [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) or [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built somewhere in your empire, and either the region has [Dyes](/Tarnholm/ris-wiki/wiki/goods-dyes) or [Dye Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production) is built somewhere in your empire
 
 </details>
 

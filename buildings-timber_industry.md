@@ -45,18 +45,9 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the timber resource
-- no building tagged `rural_exploits` is built or queued here (`no_other_rural_exploits`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and resource timber and no_other_rural_exploits and requires_gov`
-
-</details>
+- The region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber)
+- Only one rural industry building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -65,10 +56,10 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 - +3 taxable income
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in some circumstances</summary>
 
-- construction cost bonus religious +5 — only when `factions { barbarian, germanic, brittonic, celtiberian, dacian, thracian, illyrian, }`
-- construction cost bonus defensive +10 — only when `not building_present_min_level defenses wooden_pallisade`
+- construction cost bonus religious +5 — only when you play a [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) faction
+- construction cost bonus defensive +10 — only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is not built here
 
 </details>
 
@@ -99,17 +90,8 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the timber resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and resource timber and requires_gov`
-
-</details>
+- The region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -119,10 +101,10 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 - +1 trade income
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in some circumstances</summary>
 
-- construction cost bonus religious +10 — only when `factions { barbarian, germanic, brittonic, celtiberian, dacian, thracian, illyrian, }`
-- construction cost bonus defensive +20 — only when `not building_present_min_level defenses wooden_pallisade`
+- construction cost bonus religious +10 — only when you play a [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) faction
+- construction cost bonus defensive +20 — only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is not built here
 
 </details>
 
@@ -150,20 +132,11 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the timber resource
-- Local Market at Local Market or above is built here
-- Trading Port or River Port or above
-- anywhere in your empire does not have the hidden resource `timber_supply_built` (`not_timber_supply_built`)
-- Direct Rule or Homeland
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and resource timber and building_present_min_level market market and water_transport and not_timber_supply_built and direct_govs`
-
-</details>
+- The region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber)
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Trading Port ([River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port) or [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/Tarnholm/ris-wiki/wiki/buildings-river_port) or above
+- No [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built anywhere in your empire
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
@@ -174,25 +147,10 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 - (Faction) Ports gain +1 special attack for ships and slingers (does not stack with local timber, but can stack with pitch and hemp on higher level ports)
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in some circumstances</summary>
 
-- construction cost bonus religious +10 — only when `factions { barbarian, germanic, brittonic, celtiberian, dacian, thracian, illyrian, }`
-- construction cost bonus defensive +20 — only when `not building_present_min_level defenses wooden_pallisade`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (6)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `direct_govs` | `building_present governmentC or building_present governmentD` |
-| `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_timber_supply_built` | `not hidden_resource timber_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-| `water_transport` | `building_present_min_level river_port river_port1 or building_present_min_level port_buildings port` |
+- construction cost bonus religious +10 — only when you play a [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) or [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) faction
+- construction cost bonus defensive +20 — only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is not built here
 
 </details>
 

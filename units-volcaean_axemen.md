@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/volcaean_axemen_info.png" alt="Volcaean Axemen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/volcaean_axemen.png" alt="Volcaean Axemen unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** infantry
+**Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -14,6 +14,7 @@ The axe is a weapon with tremendous striking power. A sharp and heavy bladed edg
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 33 | `██████████` 95% |
 | Defence | 43 | `████████··` 83% |
@@ -21,8 +22,8 @@ The axe is a weapon with tremendous striking power. A sharp and heavy bladed edg
 |   · defence skill | 25 | `███████···` 74% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 13 | `███████···` 71% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 2,218 dn | `██████····` 58% |
 | Upkeep per turn | 812 dn | `████████··` 78% |
 | Turns to recruit | 4 |  |
@@ -35,8 +36,7 @@ The axe is a weapon with tremendous striking power. A sharp and heavy bladed edg
 | Charge bonus | 33 | — |
 | Type | melee · blade | — |
 | Damage | slashing | — |
-| Attributes | ap | — |
-| Min delay between blows | 25 | — |
+| Properties | Armour-piercing (counts only half the target's armour) | — |
 
 ### Defence
 
@@ -46,30 +46,32 @@ The axe is a weapon with tremendous striking power. A sharp and heavy bladed edg
 | Armour | 13 | — |
 | Defence skill | 25 | — |
 | Shield | 5 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | 3 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 3 |
+| Collision mass per man (1.0 is normal) | 1.25 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
@@ -84,10 +86,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Volcaean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#volcaean) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Volcaean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#volcaean) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Volcaean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#volcaean) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Volcaean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#volcaean) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

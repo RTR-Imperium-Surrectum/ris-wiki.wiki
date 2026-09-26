@@ -36,21 +36,19 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**4** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-4) |
 | Terrain | [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills) |
 | Climate | [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic) |
-| Irrigation | [Irrigation lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-lake) |
-| Port | [Port level 1](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-1) |
+| Water source | [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) |
+| Port | [Natural harbour up to Trade Port](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port) |
+| Mine deposits | Coal (quantity 1), Lead (quantity 1) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (3)</summary>
+<summary>Which recruitment zones and homelands this region counts as (2)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Brittonic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#brittonic), [Equestris early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#equestris-early) |
 | Cultural homeland | [Brigantian](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#brigantian) |
-| Geography and gating | Has mine deposits, Qty coal 1, Qty lead 1 |
 
 </details>
 

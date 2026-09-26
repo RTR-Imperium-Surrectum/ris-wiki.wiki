@@ -46,33 +46,21 @@ The cameo, a method of carving a layered gem with a raised relief of contrasting
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Barter or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
-- Government Building
-- the region has the gemstones resource — or — the region has the gold resource — or — the region has the silver resource
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market trader and nobuilding and no_other_heavy_ind and requires_gov and resource gemstones or resource gold or resource silver`
-
-</details>
+- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, only one heavy industry building per settlement: no other may already be built or being built here, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones) — or — the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) or [Silver](/Tarnholm/ris-wiki/wiki/goods-silver)
 
 **What it does**
 
 - +1 public order (happiness)
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +1 trade income — only when `not jeweller_primary_resource and jeweller_secondary_resource`
-- +1 trade income — only when `jeweller_primary_resource and not jeweller_secondary_resource`
-- +2 trade income — only when `jeweller_primary_resource and jeweller_secondary_resource`
-- No additional trade bonus due to only base jewellery resources: gold, silver, elephants (ivory). But no decoration jewellery resources: gemstones, amber, glass — only when `jeweller_primary_resource and not jeweller_secondary_resource`
-- No additional trade bonus due to only decoration jewellery resources: gemstones, amber, glass. But no base jewellery resources: gold, silver, elephants (ivory) — only when `not jeweller_primary_resource and jeweller_secondary_resource`
-- Additional trade bonus due to both base jewellery resources: gold, silver, elephants (ivory), and decoration jewellery resources: gemstones, amber, glass — only when `jeweller_primary_resource and jeweller_secondary_resource`
+- +1 trade income — only when the region has none of [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- +1 trade income — only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- +2 trade income — only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- No additional trade bonus due to only base jewellery resources: gold, silver, elephants (ivory). But no decoration jewellery resources: gemstones, amber, glass — only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- No additional trade bonus due to only decoration jewellery resources: gemstones, amber, glass. But no base jewellery resources: gold, silver, elephants (ivory) — only when the region has none of [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- Additional trade bonus due to both base jewellery resources: gold, silver, elephants (ivory), and decoration jewellery resources: gemstones, amber, glass — only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
 
 </details>
 
@@ -99,19 +87,7 @@ Whether it's a crown for the Basileus or a ring for his favorite champion, each 
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Market or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
-- Government Building
-- the region has the gemstones resource — or — the region has the gold resource — or — the region has the silver resource
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market market and nobuilding and no_other_heavy_ind and requires_gov and resource gemstones or resource gold or resource silver`
-
-</details>
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, only one heavy industry building per settlement: no other may already be built or being built here, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones) — or — the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) or [Silver](/Tarnholm/ris-wiki/wiki/goods-silver)
 
 **What it does**
 
@@ -119,14 +95,14 @@ Whether it's a crown for the Basileus or a ring for his favorite champion, each 
 - -1 population growth
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +3 trade income — only when `not jeweller_primary_resource and jeweller_secondary_resource`
-- +3 trade income — only when `jeweller_primary_resource and not jeweller_secondary_resource`
-- +4 trade income — only when `jeweller_primary_resource and jeweller_secondary_resource`
-- No additional trade bonus due to only base jewellery resources: gold, silver, elephants (ivory). But no decoration jewellery resources: gemstones, amber, glass — only when `jeweller_primary_resource and not jeweller_secondary_resource`
-- No additional trade bonus due to only decoration jewellery resources: gemstones, amber, glass. But no base jewellery resources: gold, silver, elephants (ivory) — only when `not jeweller_primary_resource and jeweller_secondary_resource`
-- Additional trade bonus due to both base jewellery resources: gold, silver, elephants (ivory), and decoration jewellery resources: gemstones, amber, glass — only when `jeweller_primary_resource and jeweller_secondary_resource`
+- +3 trade income — only when the region has none of [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- +3 trade income — only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- +4 trade income — only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- No additional trade bonus due to only base jewellery resources: gold, silver, elephants (ivory). But no decoration jewellery resources: gemstones, amber, glass — only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- No additional trade bonus due to only decoration jewellery resources: gemstones, amber, glass. But no base jewellery resources: gold, silver, elephants (ivory) — only when the region has none of [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- Additional trade bonus due to both base jewellery resources: gold, silver, elephants (ivory), and decoration jewellery resources: gemstones, amber, glass — only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
 
 </details>
 
@@ -155,19 +131,7 @@ The jeweller isn’t just making baubles; they’re making statements.
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
-- Government Building
-- the region has the gemstones resource — or — the region has the gold resource — or — the region has the silver resource
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market forum and nobuilding and no_other_heavy_ind and requires_gov and resource gemstones or resource gold or resource silver`
-
-</details>
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, only one heavy industry building per settlement: no other may already be built or being built here, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones) — or — the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) or [Silver](/Tarnholm/ris-wiki/wiki/goods-silver)
 
 **What it does**
 
@@ -175,14 +139,14 @@ The jeweller isn’t just making baubles; they’re making statements.
 - -2 population growth
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +4 trade income — only when `not jeweller_primary_resource and jeweller_secondary_resource`
-- +4 trade income — only when `jeweller_primary_resource and not jeweller_secondary_resource`
-- +5 trade income — only when `jeweller_primary_resource and jeweller_secondary_resource`
-- No additional trade bonus due to only base jewellery resources: gold, silver, elephants (ivory). But no decoration jewellery resources: gemstones, amber, glass — only when `jeweller_primary_resource and not jeweller_secondary_resource`
-- No additional trade bonus due to only decoration jewellery resources: gemstones, amber, glass. But no base jewellery resources: gold, silver, elephants (ivory) — only when `not jeweller_primary_resource and jeweller_secondary_resource`
-- Additional trade bonus due to both base jewellery resources: gold, silver, elephants (ivory), and decoration jewellery resources: gemstones, amber, glass — only when `jeweller_primary_resource and jeweller_secondary_resource`
+- +4 trade income — only when the region has none of [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- +4 trade income — only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- +5 trade income — only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- No additional trade bonus due to only base jewellery resources: gold, silver, elephants (ivory). But no decoration jewellery resources: gemstones, amber, glass — only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- No additional trade bonus due to only decoration jewellery resources: gemstones, amber, glass. But no base jewellery resources: gold, silver, elephants (ivory) — only when the region has none of [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- Additional trade bonus due to both base jewellery resources: gold, silver, elephants (ivory), and decoration jewellery resources: gemstones, amber, glass — only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
 
 </details>
 
@@ -210,19 +174,7 @@ This region now supplies your capital with the most elaborated pieces of jewellr
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Large Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- anywhere in your empire does not have the hidden resource `jewelry_supply_built` (`not_jewelry_supply_built`)
-- Direct Rule or Homeland
-- the region has the gemstones resource — or — the region has the gold resource — or — the region has the silver resource
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market great_forum and nobuilding and not_jewelry_supply_built and direct_govs and resource gemstones or resource gold or resource silver`
-
-</details>
+- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, no [Jewellery Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-jewelry) is built anywhere in your empire, [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones) — or — the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) or [Silver](/Tarnholm/ris-wiki/wiki/goods-silver)
 
 **What it does**
 
@@ -231,30 +183,14 @@ This region now supplies your capital with the most elaborated pieces of jewellr
 - (Capital) Trade bonus: +20%
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +5 trade income — only when `not jeweller_primary_resource and jeweller_secondary_resource`
-- +5 trade income — only when `jeweller_primary_resource and not jeweller_secondary_resource`
-- +7 trade income — only when `jeweller_primary_resource and jeweller_secondary_resource`
-- No additional trade bonus due to only base jewellery resources: gold, silver, elephants (ivory). But no decoration jewellery resources: gemstones, amber, glass — only when `jeweller_primary_resource and not jeweller_secondary_resource`
-- No additional trade bonus due to only decoration jewellery resources: gemstones, amber, glass. But no base jewellery resources: gold, silver, elephants (ivory) — only when `not jeweller_primary_resource and jeweller_secondary_resource`
-- Additional trade bonus due to both base jewellery resources: gold, silver, elephants (ivory), and decoration jewellery resources: gemstones, amber, glass — only when `jeweller_primary_resource and jeweller_secondary_resource`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (7)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `direct_govs` | `building_present governmentC or building_present governmentD` |
-| `jeweller_primary_resource` | `resource gold or resource silver or resource elephants` |
-| `jeweller_secondary_resource` | `resource gemstones or resource amber or resource glass` |
-| `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_jewelry_supply_built` | `not hidden_resource jewelry_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
+- +5 trade income — only when the region has none of [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- +5 trade income — only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- +7 trade income — only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- No additional trade bonus due to only base jewellery resources: gold, silver, elephants (ivory). But no decoration jewellery resources: gemstones, amber, glass — only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has none of [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- No additional trade bonus due to only decoration jewellery resources: gemstones, amber, glass. But no base jewellery resources: gold, silver, elephants (ivory) — only when the region has none of [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- Additional trade bonus due to both base jewellery resources: gold, silver, elephants (ivory), and decoration jewellery resources: gemstones, amber, glass — only when the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold), [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones), [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) or [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
 
 </details>
 

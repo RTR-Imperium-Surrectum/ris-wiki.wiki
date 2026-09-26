@@ -24,8 +24,8 @@ Like all general's guards, this unit is best committed to the fight at the point
 |   · defence skill | 17 | `████······` 36% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 3,333 dn | `█████████·` 89% |
 | Upkeep per turn | 50 dn | `█·········` 0% |
 | Turns to recruit | 4 |  |
@@ -41,8 +41,6 @@ Like all general's guards, this unit is best committed to the fight at the point
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -52,32 +50,32 @@ Like all general's guards, this unit is best committed to the fight at the point
 | Armour | 4 | — |
 | Defence skill | 17 | — |
 | Shield | 2 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 15 |
+| Hit points | 1 |
 | Mount | heavy horse |
 | Ground: scrub / sand / forest / snow | -2 / 0 / -6 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.84 |
-| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
-| Men per unit | 6 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** A unit suitable for a general · Can form Cantabrian circle · Very good stamina · Powerful charge
 
-<details>
-<summary>The full attribute list (6)</summary>
-
-`sea_faring`, `hide_forest`, `general_unit`, `cantabrian_circle`, `very_hardy`, `power_charge`
-
-</details>
 
 ## Who can recruit it
 

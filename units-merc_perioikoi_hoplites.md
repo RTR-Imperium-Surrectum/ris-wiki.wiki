@@ -26,7 +26,7 @@ Since the perioikoi served as hoplites next to, or in front of the Spartans, the
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 14 | `██████····` 59% |
 | Defence | 44 | `█████████·` 85% |
@@ -34,11 +34,9 @@ Since the perioikoi served as hoplites next to, or in front of the Spartans, the
 |   · defence skill | 29 | `█████████·` 91% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 2,734 dn | `████████··` 77% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 667 dn | `██████····` 58% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -48,8 +46,7 @@ Since the perioikoi served as hoplites next to, or in front of the Spartans, the
 | Charge bonus | 14 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | light_spear · spear_bonus_8 | — |
-| Min delay between blows | 25 | — |
+| Properties | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry | — |
 
 ### Defence
 
@@ -59,31 +56,32 @@ Since the perioikoi served as hoplites next to, or in front of the Spartans, the
 | Armour | 10 | — |
 | Defence skill | 29 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -1 / -1 / -4 / -1 |
-| Heat penalty | 1 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.17 |
-| Formation: close / loose | 1 x 1.05 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 1 |
+| Collision mass per man (1.0 is normal) | 1.17 |
+| Spacing between men: close / loose | 1 × 1.05 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -100,8 +98,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Anatolike Kyklades](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Kyklades) · [Brasiai](/Tarnholm/ris-wiki/wiki/regions-Brasiai) · [Dytike Kyklades](/Tarnholm/ris-wiki/wiki/regions-Dytike_Kyklades) · [Kalliste](/Tarnholm/ris-wiki/wiki/regions-Kalliste) · [Kythera](/Tarnholm/ris-wiki/wiki/regions-Kythera) · [Lakonia](/Tarnholm/ris-wiki/wiki/regions-Lakonia) · [Lakonikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Lakonikos_Kolpos) · [Lemnos](/Tarnholm/ris-wiki/wiki/regions-Lemnos) · [Messenia](/Tarnholm/ris-wiki/wiki/regions-Messenia) · [Skyros](/Tarnholm/ris-wiki/wiki/regions-Skyros)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -7,7 +7,7 @@
 
 ### Vanquisher
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Ignored by the People](/Tarnholm/ris-wiki/wiki/traits-i#ignored-by-the-people), [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renowned) · cannot fall back below level 4 · never on 16 of the cultures.
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Ignored by the People](/Tarnholm/ris-wiki/wiki/traits-i#ignored-by-the-people), [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renowned) · never on 16 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -37,56 +37,56 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Epigonus of Pergamum](/Tarnholm/ris-wiki/wiki/ancillaries-e#epigonus-of-pergamum), [Military Tribune](/Tarnholm/ris-wiki/wiki/ancillaries-m#military-tribune).
 
 <details>
-<summary>How it is gained — 46 triggers, after a battle, on capturing a settlement, general capture wonder, leader destroyed faction</summary>
+<summary>How it is gained — after a battle, on capturing a settlement, on capturing a wonder, when his faction destroys another</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and CultureType roman` |
-| on capturing a settlement | +1 | 80% | `CultureType roman` |
-| on capturing a settlement | +1 | 10% | `CultureType roman` |
-| general capture wonder | +5 | 100% | `CultureType roman` |
-| leader destroyed faction | +4 | 100% | `CultureType roman` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Numantia and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Bracarium and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Caralis and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Cornus and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +1 | 100% | `IsGeneral and SettlementName Brundisium and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +1 | 100% | `IsGeneral and SettlementName Uria and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +1 | 100% | `IsGeneral and SettlementName Asculum and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +1 | 100% | `IsGeneral and SettlementName Volsinii and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +1 | 100% | `IsGeneral and SettlementName Sarsina and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +1 | 100% | `IsGeneral and SettlementName Apua and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +1 | 100% | `IsGeneral and SettlementName Stalia and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +1 | 100% | `IsGeneral and SettlementName Syracuse and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Knosos and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Gortyna and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Arvernium and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Bononia and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Mediolanum and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Cabillonum and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Alesia and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Brigantium and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Castrum_Caledoniorum and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Castrum_Trinobantium and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Ratostabius and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Durotrigium and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Castrum_Dumnoniorum and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Catuvellaunium and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Castrum_Cantiacorum and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Canduum and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Ascalingium and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Fabiranum and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Gutum and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Galaegia and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Redintuinum and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Susudata and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Sugambrium and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Carthage and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Alexandria and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Pella and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Corinth and Trait CelebratedTriumphator < 5 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Sarmizegetusa and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait CelebratedTriumphator < 5` |
-| on capturing a settlement | +2 | 100% | `IsGeneral and SettlementName Antioch and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait CelebratedTriumphator < 5` |
+| after a battle | +1 | 100% | is a general · won the battle · of Roman culture |
+| on capturing a settlement | +1 | 80% | of Roman culture |
+| on capturing a settlement | +1 | 10% | of Roman culture |
+| on capturing a wonder | +5 | 100% | of Roman culture |
+| when his faction destroys another | +4 | 100% | of Roman culture |
+| on capturing a settlement | +2 | 100% | is a general · in Numantia · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Bracarium · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Caralis · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Cornus · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +1 | 100% | is a general · in Brundisium · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +1 | 100% | is a general · in Uria · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +1 | 100% | is a general · in Asculum · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +1 | 100% | is a general · in Volsinii · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +1 | 100% | is a general · in Sarsina · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +1 | 100% | is a general · in Apua · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +1 | 100% | is a general · in Stalia · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +1 | 100% | is a general · in Syracuse · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Knosos · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Gortyna · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Arvernium · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Bononia · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Mediolanum · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Cabillonum · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Alesia · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Brigantium · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Castrum Caledoniorum · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Castrum Trinobantium · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Ratostabius · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Durotrigium · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Castrum Dumnoniorum · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Catuvellaunium · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Castrum Cantiacorum · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Canduum · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Ascalingium · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Fabiranum · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Gutum · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Galaegia · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Redintuinum · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Susudata · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Sugambrium · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Carthage · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Alexandria · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Pella · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Corinth · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +2 | 100% | is a general · in Sarmizegetusa · belongs to Rome or Roman Rebels · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) |
+| on capturing a settlement | +2 | 100% | is a general · in Antioch · belongs to Rome or Roman Rebels · has less than level 5 of [Celebrated Triumphator](/Tarnholm/ris-wiki/wiki/traits-c#celebrated-triumphator) |
 
 </details>
 
@@ -101,11 +101,11 @@ Appears on family members — generals, governors, leaders.
 > The heart of Graecia now beats under Roman rule! Athenae, with its countless temples dedicated to Athena (or Minerva, as we call her), is ours. While the Persici once dared to desecrate this sacred place, we Romans will show respect, earning the gods' favor and extinguishing any remaining fires of resistance in the hearts of the Graeci. The sons of Aeneas have proven themselves worthy, and the gods will see to our continued success!
 
 <details>
-<summary>How it is gained — 1 trigger, on capturing a settlement</summary>
+<summary>How it is gained — on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on capturing a settlement | +1 | 100% | `SettlementName Athens and Trait Athens_Captured_Romans < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| on capturing a settlement | +1 | 100% | in Athens · does not have [Vanquisher of Athenae](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-athenae) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -138,36 +138,36 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 26 triggers, after a battle, on capturing a settlement, enslave population</summary>
+<summary>How it is gained — after a battle, on capturing a settlement, on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction brigantes and PercentageEnemyKilled > 40 and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction caledonii and PercentageEnemyKilled > 40 and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction trinovantes and PercentageEnemyKilled > 40 and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction silures and PercentageEnemyKilled > 40 and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction ordovices and PercentageEnemyKilled > 40 and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction durotriges and PercentageEnemyKilled > 40 and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction dumnonii and PercentageEnemyKilled > 40 and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction catuvellauni and PercentageEnemyKilled > 40 and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 …` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction cantiaci and PercentageEnemyKilled > 40 and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Brigantium and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Castrum_Caledoniorum and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Castrum_Trinobantium and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Ratostabius and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Durotrigium and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Castrum_Dumnoniorum and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Catuvellaunium and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Castrum_Cantiacorum and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType brigantes and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType caledonii and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType trinovantes and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType silures and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType ordovices and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType durotriges and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType dumnonii and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType catuvellauni and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType cantiaci and Trait RomanConquerorBritain < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| after a battle | +1 | 100% | is a general · won the battle · fought Brigantes · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Caledonii · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Trinovantes · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Silures · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Ordovices · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Durotriges · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Dumnonii · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Catuvellauni · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Cantiaci · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Brigantium · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Castrum Caledoniorum · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Castrum Trinobantium · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Ratostabius · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Durotrigium · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Castrum Dumnoniorum · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Catuvellaunium · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Castrum Cantiacorum · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Brigantes · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Caledonii · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Trinovantes · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Silures · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Ordovices · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Durotriges · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Dumnonii · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Catuvellauni · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Cantiaci · has less than level 2 of [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -200,13 +200,13 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, after a battle, enslave population, on capturing a settlement</summary>
+<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction carthage and PercentageEnemyKilled > 40 and Trait RomanConquerorCarthage < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType carthage and Trait RomanConquerorCarthage < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Carthage and Trait RomanConquerorCarthage < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| after a battle | +1 | 100% | is a general · won the battle · fought Carthage · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Carthaginians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-carthaginians) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Carthage · has less than level 2 of [Vanquisher of Carthaginians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-carthaginians) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Carthage · has less than level 2 of [Vanquisher of Carthaginians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-carthaginians) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -239,38 +239,38 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 28 triggers, after a battle, on capturing a settlement, enslave population</summary>
+<summary>How it is gained — after a battle, on capturing a settlement, on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction ambrones and PercentageEnemyKilled > 40 and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction chatti and PercentageEnemyKilled > 40 and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction chauci and PercentageEnemyKilled > 40 and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction cherusci and PercentageEnemyKilled > 40 and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction cimbri and PercentageEnemyKilled > 40 and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction gauts and PercentageEnemyKilled > 40 and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction marcomanni and PercentageEnemyKilled > 40 and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction quadi and PercentageEnemyKilled > 40 and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction suebi and PercentageEnemyKilled > 40 and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction sugambri and PercentageEnemyKilled > 40 and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Canduum and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Ascalingium and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Fabiranum and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Gutum and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Galaegia and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Redintuinum and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Susudata and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Sugambrium and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType ambrones and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType chatti and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType chauci and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType cherusci and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType cimbri and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType gauts and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType marcomanni and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType quadi and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType suebi and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType sugambri and Trait RomanConquerorGermania < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| after a battle | +1 | 100% | is a general · won the battle · fought Ambrones · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Chatti · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Chauci · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Cherusci · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Cimbri · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Gauts · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Marcomanni · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Quadi · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Semnones · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Sugambri · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Canduum · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Ascalingium · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Fabiranum · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Gutum · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Galaegia · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Redintuinum · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Susudata · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Sugambrium · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Ambrones · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Chatti · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Chauci · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Cherusci · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Cimbri · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Gauts · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Marcomanni · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Quadi · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Semnones · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Sugambri · has less than level 2 of [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -303,13 +303,13 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, after a battle, enslave population, on capturing a settlement</summary>
+<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction antigonid and PercentageEnemyKilled > 40 and Trait RomanConquerorMacedonia < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType antigonid and Trait RomanConquerorMacedonia < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Pella and Trait RomanConquerorMacedonia < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| after a battle | +1 | 100% | is a general · won the battle · fought Antigonid Kingdom · killed over 40% of the enemy · has less than level 2 of [Vanquisher of Macedonians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-macedonians) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Antigonid Kingdom · has less than level 2 of [Vanquisher of Macedonians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-macedonians) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Pella · has less than level 2 of [Vanquisher of Macedonians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-macedonians) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -342,13 +342,13 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, after a battle, enslave population, on capturing a settlement</summary>
+<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction achaea and PercentageEnemyKilled > 40 and Trait RomanConquerorAchaea < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType achaea and Trait RomanConquerorAchaea < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +10 | 100% | `IsGeneral and SettlementName Corinth and Trait RomanConquerorAchaea < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| after a battle | +1 | 100% | is a general · won the battle · fought Achaean League · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Achaeans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-achaeans) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Achaean League · has less than level 2 of [Vanquisher of the Achaeans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-achaeans) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +10 | 100% | is a general · in Corinth · has less than level 2 of [Vanquisher of the Achaeans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-achaeans) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -381,20 +381,20 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 10 triggers, on capturing a settlement, after a battle, enslave population</summary>
+<summary>How it is gained — on capturing a settlement, after a battle, on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Knosos and Trait RomanConquerorCrete < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Gortyna and Trait RomanConquerorCrete < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction knossos and PercentageEnemyKilled > 40 and Trait RomanConquerorCrete < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction kydonia and PercentageEnemyKilled > 40 and Trait RomanConquerorCrete < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction lyttos and PercentageEnemyKilled > 40 and Trait RomanConquerorCrete < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction gortyn and PercentageEnemyKilled > 40 and Trait RomanConquerorCrete < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType knossos and Trait RomanConquerorCrete < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType lyttos and Trait RomanConquerorCrete < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType kydonia and Trait RomanConquerorCrete < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType gortyn and Trait RomanConquerorCrete < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| on capturing a settlement | +20 | 100% | is a general · in Knosos · has less than level 2 of [Vanquisher of the Cretans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-cretans) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Gortyna · has less than level 2 of [Vanquisher of the Cretans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-cretans) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Knossos · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Cretans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-cretans) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Kydonia · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Cretans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-cretans) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Lyttos · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Cretans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-cretans) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Gortyn · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Cretans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-cretans) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Knossos · has less than level 2 of [Vanquisher of the Cretans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-cretans) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Lyttos · has less than level 2 of [Vanquisher of the Cretans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-cretans) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Kydonia · has less than level 2 of [Vanquisher of the Cretans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-cretans) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Gortyn · has less than level 2 of [Vanquisher of the Cretans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-cretans) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -427,13 +427,13 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, after a battle, enslave population, on capturing a settlement</summary>
+<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction getae and PercentageEnemyKilled > 40 and Trait RomanConquerorDacia < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType getae and Trait RomanConquerorDacia < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Sarmizegetusa and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait RomanConquerorDacia < 2` |
+| after a battle | +1 | 100% | is a general · won the battle · fought Getae · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Dacians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-dacians) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Getae · has less than level 2 of [Vanquisher of the Dacians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-dacians) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Sarmizegetusa · belongs to Rome or Roman Rebels · has less than level 2 of [Vanquisher of the Dacians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-dacians) |
 
 </details>
 
@@ -466,12 +466,12 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, on capturing a settlement, after a battle</summary>
+<summary>How it is gained — on capturing a settlement, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on capturing a settlement | +10 | 100% | `IsGeneral and SettlementName Bracarium and Trait RomanConquerorGallaeci < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction gallaeci and PercentageEnemyKilled > 40 and Trait RomanConquerorGallaeci < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| on capturing a settlement | +10 | 100% | is a general · in Bracarium · has less than level 2 of [Vanquisher of the Gallaeci](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-gallaeci) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Gallaeci · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Gallaeci](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-gallaeci) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -504,29 +504,29 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 19 triggers, after a battle, on capturing a settlement, enslave population</summary>
+<summary>How it is gained — after a battle, on capturing a settlement, on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction arverni and PercentageEnemyKilled > 40 and Trait RomanConquerorGaul < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction helvetii and PercentageEnemyKilled > 40 and Trait RomanConquerorGaul < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction taurisci and PercentageEnemyKilled > 40 and Trait RomanConquerorGaul < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction cisalpine_boii and PercentageEnemyKilled > 40 and Trait RomanConquerorGaul < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction aedui and PercentageEnemyKilled > 40 and Trait RomanConquerorGaul < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction allobroges and PercentageEnemyKilled > 40 and Trait RomanConquerorGaul < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction belgae and PercentageEnemyKilled > 40 and Trait RomanConquerorGaul < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Arvernium and Trait RomanConquerorGaul < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Bononia and Trait RomanConquerorGaul < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Mediolanum and Trait RomanConquerorGaul < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Cabillonum and Trait RomanConquerorGaul < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Alesia and Trait RomanConquerorGaul < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType arverni and Trait RomanConquerorGaul < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType helvetii and Trait RomanConquerorGaul < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType taurisci and Trait RomanConquerorGaul < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType cisalpine_boii and Trait RomanConquerorGaul < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType aedui and Trait RomanConquerorGaul < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType allobroges and Trait RomanConquerorGaul < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType belgae and Trait RomanConquerorGaul < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| after a battle | +1 | 100% | is a general · won the battle · fought Arverni · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Helvetii · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Taurisci · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Cisalpine Boii · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Aedui · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Allobroges · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Belgae · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Arvernium · has less than level 2 of [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Bononia · has less than level 2 of [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Mediolanum · has less than level 2 of [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Cabillonum · has less than level 2 of [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Alesia · has less than level 2 of [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Arverni · has less than level 2 of [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Helvetii · has less than level 2 of [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Taurisci · has less than level 2 of [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Cisalpine Boii · has less than level 2 of [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Aedui · has less than level 2 of [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Allobroges · has less than level 2 of [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Belgae · has less than level 2 of [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -559,14 +559,14 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 4 triggers, after a battle, enslave population, on capturing a settlement</summary>
+<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +2 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction apuani and Trait RomanConquerorLigurians < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType apuani and Trait RomanConquerorLigurians < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +10 | 100% | `IsGeneral and SettlementName Apua and Trait RomanConquerorLigurians < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +10 | 100% | `IsGeneral and SettlementName Stalia and Trait RomanConquerorLigurians < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| after a battle | +2 | 100% | is a general · won the battle · fought Apuani · has less than level 2 of [Vanquisher of the Ligurians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-ligurians) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Apuani · has less than level 2 of [Vanquisher of the Ligurians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-ligurians) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +10 | 100% | is a general · in Apua · has less than level 2 of [Vanquisher of the Ligurians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-ligurians) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +10 | 100% | is a general · in Stalia · has less than level 2 of [Vanquisher of the Ligurians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-ligurians) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -599,14 +599,14 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 4 triggers, after a battle, enslave population, on capturing a settlement</summary>
+<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +2 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction messapians and Trait RomanConquerorMessapians < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType messapians and Trait RomanConquerorMessapians < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +8 | 100% | `IsGeneral and SettlementName Brundisium and Trait RomanConquerorMessapians < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +8 | 100% | `IsGeneral and SettlementName Uria and Trait RomanConquerorMessapians < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| after a battle | +2 | 100% | is a general · won the battle · fought Messapians · has less than level 2 of [Vanquisher of the Messapians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-messapians) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Messapians · has less than level 2 of [Vanquisher of the Messapians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-messapians) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +8 | 100% | is a general · in Brundisium · has less than level 2 of [Vanquisher of the Messapians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-messapians) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +8 | 100% | is a general · in Uria · has less than level 2 of [Vanquisher of the Messapians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-messapians) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -639,14 +639,14 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 4 triggers, after a battle, enslave population</summary>
+<summary>How it is gained — after a battle, on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction masaesyli and PercentageEnemyKilled > 40 and Trait RomanConquerorNumidia < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction massylii and PercentageEnemyKilled > 40 and Trait RomanConquerorNumidia < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType masaesyli and Trait RomanConquerorNumidia < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType massylii and Trait RomanConquerorNumidia < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| after a battle | +1 | 100% | is a general · won the battle · fought Masaesyli · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Numidians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-numidians) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 100% | is a general · won the battle · fought Massylii · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Numidians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-numidians) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Masaesyli · has less than level 2 of [Vanquisher of the Numidians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-numidians) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Massylii · has less than level 2 of [Vanquisher of the Numidians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-numidians) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -679,12 +679,12 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, after a battle, enslave population</summary>
+<summary>How it is gained — after a battle, on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction parni and PercentageEnemyKilled > 40 and Trait RomanConquerorParthia < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType parni and Trait RomanConquerorParthia < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| after a battle | +1 | 100% | is a general · won the battle · fought Parni · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Parthians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-parthians) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Parni · has less than level 2 of [Vanquisher of the Parthians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-parthians) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -717,13 +717,13 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, after a battle, enslave population, on capturing a settlement</summary>
+<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +2 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction picentes and Trait RomanConquerorPicentes < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType picentes and Trait RomanConquerorPicentes < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +8 | 100% | `IsGeneral and SettlementName Asculum and Trait RomanConquerorPicentes < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| after a battle | +2 | 100% | is a general · won the battle · fought Picentes · has less than level 2 of [Vanquisher of the Picentes](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-picentes) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Picentes · has less than level 2 of [Vanquisher of the Picentes](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-picentes) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +8 | 100% | is a general · in Asculum · has less than level 2 of [Vanquisher of the Picentes](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-picentes) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -756,13 +756,13 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, after a battle, enslave population, on capturing a settlement</summary>
+<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction ptolemaic and PercentageEnemyKilled > 40 and Trait RomanConquerorPtolemaic < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType ptolemaic and Trait RomanConquerorPtolemaic < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Alexandria and Trait RomanConquerorPtolemaic < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| after a battle | +1 | 100% | is a general · won the battle · fought Ptolemaic Empire · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Ptolemaics](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-ptolemaics) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Ptolemaic Empire · has less than level 2 of [Vanquisher of the Ptolemaics](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-ptolemaics) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Alexandria · has less than level 2 of [Vanquisher of the Ptolemaics](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-ptolemaics) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -795,14 +795,14 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 4 triggers, after a battle, enslave population, on capturing a settlement</summary>
+<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction sardinians and PercentageEnemyKilled > 40 and Trait RomanConquerorSardinia < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType sardinians and Trait RomanConquerorSardinia < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +10 | 100% | `IsGeneral and SettlementName Caralis and Trait RomanConquerorSardinia < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +10 | 100% | `IsGeneral and SettlementName Cornus and Trait RomanConquerorSardinia < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| after a battle | +1 | 100% | is a general · won the battle · fought Sardinians · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Sardinians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-sardinians) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Sardinians · has less than level 2 of [Vanquisher of the Sardinians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-sardinians) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +10 | 100% | is a general · in Caralis · has less than level 2 of [Vanquisher of the Sardinians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-sardinians) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +10 | 100% | is a general · in Cornus · has less than level 2 of [Vanquisher of the Sardinians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-sardinians) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -835,11 +835,11 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, on capturing a settlement</summary>
+<summary>How it is gained — on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on capturing a settlement | +8 | 100% | `IsGeneral and SettlementName Sarsina and Trait RomanConquerorSarsina < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| on capturing a settlement | +8 | 100% | is a general · in Sarsina · has less than level 2 of [Vanquisher of the Sarsinates](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-sarsinates) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -872,13 +872,13 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, after a battle, enslave population, on capturing a settlement</summary>
+<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction seleucid and PercentageEnemyKilled > 40 and Trait RomanConquerorSyria < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType seleucid and Trait RomanConquerorSyria < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +20 | 100% | `IsGeneral and SettlementName Antioch and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait RomanConquerorSyria < 2` |
+| after a battle | +1 | 100% | is a general · won the battle · fought Seleucid Empire · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Seleucids](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-seleucids) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Seleucid Empire · has less than level 2 of [Vanquisher of the Seleucids](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-seleucids) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +20 | 100% | is a general · in Antioch · belongs to Rome or Roman Rebels · has less than level 2 of [Vanquisher of the Seleucids](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-seleucids) |
 
 </details>
 
@@ -911,13 +911,13 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, after a battle, enslave population, on capturing a settlement</summary>
+<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction syracuse and Trait RomanConquerorSyracuse < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType syracuse and Trait RomanConquerorSyracuse < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +15 | 100% | `IsGeneral and SettlementName Syracuse and Trait RomanConquerorSyracuse < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| after a battle | +1 | 100% | is a general · won the battle · fought Syracuse · has less than level 2 of [Vanquisher of the Syracusans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-syracusans) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Syracuse · has less than level 2 of [Vanquisher of the Syracusans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-syracusans) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +15 | 100% | is a general · in Syracuse · has less than level 2 of [Vanquisher of the Syracusans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-syracusans) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -950,13 +950,13 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, after a battle, enslave population, on capturing a settlement</summary>
+<summary>How it is gained — after a battle, on enslaving a captured city, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +2 | 100% | `IsGeneral and WonBattle and GeneralFoughtFaction volsinii and Trait RomanConquerorVolsinii < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| enslave population | +2 | 100% | `TargetFactionType volsinii and Trait RomanConquerorVolsinii < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on capturing a settlement | +8 | 100% | `IsGeneral and SettlementName Volsinii and Trait RomanConquerorVolsinii < 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| after a battle | +2 | 100% | is a general · won the battle · fought Volsinii · has less than level 2 of [Vanquisher of the Volsinii](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-volsinii) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +2 | 100% | the target faction is Volsinii · has less than level 2 of [Vanquisher of the Volsinii](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-volsinii) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +8 | 100% | is a general · in Volsinii · has less than level 2 of [Vanquisher of the Volsinii](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-volsinii) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -964,25 +964,25 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 ### Venetic Roots
 
-Appears on every character, agents included · pulls against [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture), Greek Culture, [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture), [Anatolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#anatolian-culture), [Mesopotamian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mesopotamian-culture), [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture), [Celtic Culture](/Tarnholm/ris-wiki/wiki/traits-c#celtic-culture), [Iberian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iberian-culture), [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture), [Thracian Culture](/Tarnholm/ris-wiki/wiki/traits-t#thracian-culture), [Phoenician Culture](/Tarnholm/ris-wiki/wiki/traits-p#phoenician-culture), [Libyan Culture](/Tarnholm/ris-wiki/wiki/traits-l#libyan-culture), [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian), [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture), [Armenian Roots](/Tarnholm/ris-wiki/wiki/traits-a#armenian-roots), [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots), [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots), [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots), [Baltic Roots](/Tarnholm/ris-wiki/wiki/traits-b#baltic-roots), [Assyrian Roots](/Tarnholm/ris-wiki/wiki/traits-a#assyrian-roots), [Caucasian Roots](/Tarnholm/ris-wiki/wiki/traits-c#caucasian-roots), [Mysian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mysian-culture), [Lydian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lydian-culture), [Carian Culture](/Tarnholm/ris-wiki/wiki/traits-c#carian-culture), [Lycian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycian-culture), [Pamphylian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pamphylian-culture), [Pisidian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pisidian-culture), [Phrygian Culture](/Tarnholm/ris-wiki/wiki/traits-p#phrygian-culture), [Paphlagonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paphlagonian-culture), [Lycaonian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycaonian-culture), [Isaurian Culture](/Tarnholm/ris-wiki/wiki/traits-i#isaurian-culture), [Cilician](/Tarnholm/ris-wiki/wiki/traits-c#cilician), [Cappadocian Culture](/Tarnholm/ris-wiki/wiki/traits-c#cappadocian-culture), [Bithynian Culture](/Tarnholm/ris-wiki/wiki/traits-b#bithynian-culture), [Paeonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paeonian-culture), [Triballian Culture](/Tarnholm/ris-wiki/wiki/traits-t#triballian-culture), [Delmato-Pannonian Roots](/Tarnholm/ris-wiki/wiki/traits-d#delmato-pannonian-roots), [Dardanian Roots](/Tarnholm/ris-wiki/wiki/traits-d#dardanian-roots), [Liburnian Roots](/Tarnholm/ris-wiki/wiki/traits-l#liburnian-roots), [Epirote Culture](/Tarnholm/ris-wiki/wiki/traits-e#epirote-culture), [Dorian Culture](/Tarnholm/ris-wiki/wiki/traits-d#dorian-culture), [Ionian Culture](/Tarnholm/ris-wiki/wiki/traits-i#ionian-culture), [Arcadian Culture](/Tarnholm/ris-wiki/wiki/traits-a#arcadian-culture), [Aeolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#aeolian-culture), [Northwest Greek Culture](/Tarnholm/ris-wiki/wiki/traits-n#northwest-greek-culture), [Greco-Bactrian Culture](/Tarnholm/ris-wiki/wiki/traits-g#greco-bactrian-culture), [Indo-Greek Culture](/Tarnholm/ris-wiki/wiki/traits-i#indo-greek-culture), [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture), [Illyrian Culture](/Tarnholm/ris-wiki/wiki/traits-i#illyrian-culture) · sons inherit it 1% of the time.
+Appears on every character, agents included · pulls against [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture), [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture), [Anatolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#anatolian-culture), [Mesopotamian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mesopotamian-culture), [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture), [Celtic Culture](/Tarnholm/ris-wiki/wiki/traits-c#celtic-culture), [Iberian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iberian-culture), [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture), [Thracian Culture](/Tarnholm/ris-wiki/wiki/traits-t#thracian-culture), [Phoenician Culture](/Tarnholm/ris-wiki/wiki/traits-p#phoenician-culture), [Libyan Culture](/Tarnholm/ris-wiki/wiki/traits-l#libyan-culture), [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian), [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture), [Armenian Roots](/Tarnholm/ris-wiki/wiki/traits-a#armenian-roots), [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots), [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots), [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots), [Baltic Roots](/Tarnholm/ris-wiki/wiki/traits-b#baltic-roots), [Assyrian Roots](/Tarnholm/ris-wiki/wiki/traits-a#assyrian-roots), [Caucasian Roots](/Tarnholm/ris-wiki/wiki/traits-c#caucasian-roots), [Mysian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mysian-culture), [Lydian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lydian-culture), [Carian Culture](/Tarnholm/ris-wiki/wiki/traits-c#carian-culture), [Lycian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycian-culture), [Pamphylian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pamphylian-culture), [Pisidian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pisidian-culture), [Phrygian Culture](/Tarnholm/ris-wiki/wiki/traits-p#phrygian-culture), [Paphlagonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paphlagonian-culture), [Lycaonian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycaonian-culture), [Isaurian Culture](/Tarnholm/ris-wiki/wiki/traits-i#isaurian-culture), [Cilician](/Tarnholm/ris-wiki/wiki/traits-c#cilician), [Cappadocian Culture](/Tarnholm/ris-wiki/wiki/traits-c#cappadocian-culture), [Bithynian Culture](/Tarnholm/ris-wiki/wiki/traits-b#bithynian-culture), [Paeonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paeonian-culture), [Triballian Culture](/Tarnholm/ris-wiki/wiki/traits-t#triballian-culture), [Delmato-Pannonian Roots](/Tarnholm/ris-wiki/wiki/traits-d#delmato-pannonian-roots), [Dardanian Roots](/Tarnholm/ris-wiki/wiki/traits-d#dardanian-roots), [Liburnian Roots](/Tarnholm/ris-wiki/wiki/traits-l#liburnian-roots), [Epirote Culture](/Tarnholm/ris-wiki/wiki/traits-e#epirote-culture), [Dorian Culture](/Tarnholm/ris-wiki/wiki/traits-d#dorian-culture), [Ionian Culture](/Tarnholm/ris-wiki/wiki/traits-i#ionian-culture), [Arcadian Culture](/Tarnholm/ris-wiki/wiki/traits-a#arcadian-culture), [Aeolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#aeolian-culture), [Northwest Greek Culture](/Tarnholm/ris-wiki/wiki/traits-n#northwest-greek-culture), [Greco-Bactrian Culture](/Tarnholm/ris-wiki/wiki/traits-g#greco-bactrian-culture), [Indo-Greek Culture](/Tarnholm/ris-wiki/wiki/traits-i#indo-greek-culture), [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture), [Illyrian Culture](/Tarnholm/ris-wiki/wiki/traits-i#illyrian-culture) · sons inherit it 1% of the time.
 
 **Effects:** +1 [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) belief
 
 > This man is a Venetic, hailing from the coastal lands, a son of the shores. He knows how to navigate both the seas and the tricky politics of his people, one wrong move and you’re swimming with the fish.
 
 <details>
-<summary>How it is gained — 8 triggers, agent created, when offered for adoption, when offered for marriage, lesser general offered for adoption</summary>
+<summary>How it is gained — when the agent is trained, when offered for adoption, when offered for marriage, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| agent created | +1 | 100% | `AgentType = diplomat and Trait ReligionAssigned < 1 and FactionType histri` |
-| agent created | +1 | 100% | `AgentType = assassin and Trait ReligionAssigned < 1 and FactionType histri` |
-| agent created | +1 | 100% | `AgentType = spy and Trait ReligionAssigned < 1 and FactionType histri` |
-| when offered for adoption | +1 | 100% | `FactionType histri` |
-| when offered for marriage | +1 | 100% | `FactionType histri` |
-| lesser general offered for adoption | +1 | 100% | `FactionType histri` |
-| accept bribe | +1 | 100% | `FactionType histri and Trait ReligionAssigned < 1` |
-| at the start of the character's turn | +1 | 100% | `FactionType histri and Trait ReligionAssigned < 1` |
+| when the agent is trained | +1 | 100% | is a diplomat · belongs to Histri (plus hidden conditions) |
+| when the agent is trained | +1 | 100% | is an assassin · belongs to Histri (plus hidden conditions) |
+| when the agent is trained | +1 | 100% | is a spy · belongs to Histri (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Histri |
+| when offered for marriage | +1 | 100% | belongs to Histri |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Histri |
+| on accepting a bribe | +1 | 100% | belongs to Histri (plus hidden conditions) |
+| at the start of the character's turn | +1 | 100% | belongs to Histri (plus hidden conditions) |
 
 </details>
 
@@ -997,12 +997,12 @@ Appears on every character, agents included.
 > With more 'friends' than anyone could count and fluency in dozen languages, this man knows how to blend in, charm the crowd, and disappear faster than a thief at the market.
 
 <details>
-<summary>How it is gained — 2 triggers, agent created</summary>
+<summary>How it is gained — when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| agent created | +1 | 5% | `not FactionType slave and AgentType = spy` |
-| agent created | +1 | 5% | `not FactionType slave and AgentType = assassin` |
+| when the agent is trained | +1 | 5% | does not belong to Free Peoples · is a spy |
+| when the agent is trained | +1 | 5% | does not belong to Free Peoples · is an assassin |
 
 </details>
 
@@ -1010,7 +1010,7 @@ Appears on every character, agents included.
 
 ### Vexillum
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · cannot fall back below level 4 · never on 21 of the cultures.
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · never on 21 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1038,14 +1038,14 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 4 triggers, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 10% | `IsGeneral and GeneralFoughtInCombat and WonBattle and BattleSuccess = crushing and BattleOdds > 1.0 and BattleOdds < 1.4 and not Trait Coward > 0 and not Trait Senate_Outcome_Bad > 2 and ( FactionType romans_julii or Fac…` |
-| after a battle | +1 | 20% | `IsGeneral and GeneralFoughtInCombat and WonBattle and BattleSuccess >= clear and BattleOdds > 0.9 and BattleOdds < 1.1 and not Trait Coward > 0 and not Trait Senate_Outcome_Bad > 2 and ( FactionType romans_julii or Facti…` |
-| after a battle | +1 | 30% | `IsGeneral and GeneralFoughtInCombat and WonBattle and BattleOdds > 0.7 and BattleOdds < 1.0 and BattleSuccess >= average and not Trait Coward > 0 and not Trait Senate_Outcome_Bad > 2 and ( FactionType romans_julii or Fac…` |
-| after a battle | +1 | 40% | `IsGeneral and GeneralFoughtInCombat and WonBattle and BattleOdds < 0.8 and BattleSuccess >= close and not Trait Coward > 0 and not Trait Senate_Outcome_Bad > 2 and ( FactionType romans_julii or FactionType roman_rebels_1…` |
+| after a battle | +1 | 10% | is a general · fought in person · won the battle · the outcome was crushing · battle odds above 1.0 (his strength against the enemy's) · battle odds below 1.4 (his strength against the enemy's) · does not have [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) · has at most level 2 of [Light Senatorial Fine](/Tarnholm/ris-wiki/wiki/traits-l#light-senatorial-fine) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 20% | is a general · fought in person · won the battle · the outcome was clear or more decisive · battle odds above 0.9 (his strength against the enemy's) · battle odds below 1.1 (his strength against the enemy's) · does not have [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) · has at most level 2 of [Light Senatorial Fine](/Tarnholm/ris-wiki/wiki/traits-l#light-senatorial-fine) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 30% | is a general · fought in person · won the battle · battle odds above 0.7 (his strength against the enemy's) · battle odds below 1.0 (his strength against the enemy's) · the outcome was average or more decisive · does not have [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) · has at most level 2 of [Light Senatorial Fine](/Tarnholm/ris-wiki/wiki/traits-l#light-senatorial-fine) · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 40% | is a general · fought in person · won the battle · battle odds below 0.8 (his strength against the enemy's) · the outcome was close or more decisive · does not have [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) · has at most level 2 of [Light Senatorial Fine](/Tarnholm/ris-wiki/wiki/traits-l#light-senatorial-fine) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -1060,17 +1060,17 @@ Appears on every character, agents included · pulls against [Deep Sleeper](/Tar
 > This man sleeps with one eye open, or so the rumours go. He is so alert that most assassins think twice before attempting anything under his watch.
 
 <details>
-<summary>How it is gained — 7 triggers, at the start of the character's turn, at the end of the character's turn</summary>
+<summary>How it is gained — at the start of the character's turn, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +1 | 1% | `Trait Anxious_Besieged = 1 and IsUnderSiege and Trait AnxiousGeneral < 2 and Trait Under_Siege > 2` |
-| at the end of the character's turn | +1 | 2% | `Trait Paranoia > 0 and Trait LightSleeper < 1` |
-| at the end of the character's turn | +1 | 1% | `Trait Xenophobia > 0 and Trait LightSleeper < 1` |
-| at the end of the character's turn | +1 | 1% | `Trait Drink > 2 and Trait LightSleeper < 1` |
-| at the end of the character's turn | +1 | 1% | `Trait Energetic > 0 and Trait LightSleeper < 1` |
-| at the end of the character's turn | +1 | 5% | `Trait AnxiousGeneral > 0 and Trait LightSleeper < 1` |
-| at the end of the character's turn | +1 | 5% | `Trait Noctophobia > 1 and Trait LightSleeper < 1` |
+| at the start of the character's turn | +1 | 1% | has [Anxious under Siege](/Tarnholm/ris-wiki/wiki/traits-a#anxious-under-siege) · under siege · has less than level 2 of [Nervous General](/Tarnholm/ris-wiki/wiki/traits-n#nervous-general) · has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 3 or higher |
+| at the end of the character's turn | +1 | 2% | has [Scant Trust](/Tarnholm/ris-wiki/wiki/traits-s#scant-trust) · does not have [Vigilant Watcher](/Tarnholm/ris-wiki/wiki/traits-v#vigilant-watcher) |
+| at the end of the character's turn | +1 | 1% | has [Distrusts Outsiders](/Tarnholm/ris-wiki/wiki/traits-d#distrusts-outsiders) · does not have [Vigilant Watcher](/Tarnholm/ris-wiki/wiki/traits-v#vigilant-watcher) |
+| at the end of the character's turn | +1 | 1% | has [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) at level 3 or higher · does not have [Vigilant Watcher](/Tarnholm/ris-wiki/wiki/traits-v#vigilant-watcher) |
+| at the end of the character's turn | +1 | 1% | has [Lively](/Tarnholm/ris-wiki/wiki/traits-l#lively) · does not have [Vigilant Watcher](/Tarnholm/ris-wiki/wiki/traits-v#vigilant-watcher) |
+| at the end of the character's turn | +1 | 5% | has [Nervous General](/Tarnholm/ris-wiki/wiki/traits-n#nervous-general) · does not have [Vigilant Watcher](/Tarnholm/ris-wiki/wiki/traits-v#vigilant-watcher) |
+| at the end of the character's turn | +1 | 5% | has [Alone in the Dark](/Tarnholm/ris-wiki/wiki/traits-a#alone-in-the-dark) at level 2 or higher · does not have [Vigilant Watcher](/Tarnholm/ris-wiki/wiki/traits-v#vigilant-watcher) |
 
 </details>
 

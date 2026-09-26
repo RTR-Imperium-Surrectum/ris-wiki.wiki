@@ -6,10 +6,6 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
-## Description
-
-Needs description
-
 ## Stats
 
 | | | Rank in roster |
@@ -22,8 +18,8 @@ Needs description
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | impetuous | |
-| Training | trained | |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Trained | |
 | Recruitment cost | 2,544 dn | `███████···` 72% |
 | Upkeep per turn | 1,024 dn | `█████████·` 89% |
 | Turns to recruit | 4 |  |
@@ -36,8 +32,6 @@ Needs description
 | Charge bonus | 31 | 25 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | piercing |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -47,32 +41,32 @@ Needs description
 | Armour | 13 | — |
 | Defence skill | 18 | — |
 | Shield | 4 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | heavy horse |
 | Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
-| Heat penalty | 4 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.19 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 4 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Good stamina
 
-<details>
-<summary>The full attribute list (3)</summary>
-
-`sea_faring`, `hide_forest`, `hardy`
-
-</details>
 
 ## Who can recruit it
 
@@ -89,7 +83,7 @@ Any faction holding one of the provinces below can field it.
 |---|---|
 | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
 | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Messapian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#messapian) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Messapian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#messapian) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

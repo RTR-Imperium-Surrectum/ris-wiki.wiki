@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** light · **Category:** infantry
+**Class:** light · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -16,6 +16,7 @@ Jordanes described the Gauts as a "race of men bold and quick to fight,” and t
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 36 | `██████····` 62% |
@@ -23,11 +24,9 @@ Jordanes described the Gauts as a "race of men bold and quick to fight,” and t
 |   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 2,667 dn | `████████··` 75% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 651 dn | `█████·····` 53% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -37,8 +36,6 @@ Jordanes described the Gauts as a "race of men bold and quick to fight,” and t
 | Charge bonus | 5 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | — |
 
 ### Defence
 
@@ -48,30 +45,32 @@ Jordanes described the Gauts as a "race of men bold and quick to fight,” and t
 | Armour | 3 | — |
 | Defence skill | 28 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 0.8 x 1 / 1.6 x 2 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 1.12 |
+| Spacing between men: close / loose | 0.8 × 1 m / 1.6 × 2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `extremely_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -88,8 +87,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Atmonia Vetus](/Tarnholm/ris-wiki/wiki/regions-Atmonia_Vetus) · [Bastarnia Vetus](/Tarnholm/ris-wiki/wiki/regions-Bastarnia_Vetus) · [Burgundia](/Tarnholm/ris-wiki/wiki/regions-Burgundia) · [Gutia](/Tarnholm/ris-wiki/wiki/regions-Gutia) · [Gutia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Gutia_Orientalis) · [Hillevionia](/Tarnholm/ris-wiki/wiki/regions-Hillevionia) · [Insula Gutarum](/Tarnholm/ris-wiki/wiki/regions-Insula_Gutarum) · [Sciria](/Tarnholm/ris-wiki/wiki/regions-Sciria) · [Sidonia Vetus](/Tarnholm/ris-wiki/wiki/regions-Sidonia_Vetus) · [Varinia](/Tarnholm/ris-wiki/wiki/regions-Varinia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

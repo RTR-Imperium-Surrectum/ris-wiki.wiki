@@ -4,14 +4,13 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_elite_archers_info.png" alt="Arab Elite Archers info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arab_elite_archers.png" alt="Arab Elite Archers unit card" width="164" height="224" align="right">
 
-**Class:** missile · **Category:** infantry
-
-> This unit has no written description in the mod yet.
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 20 | `██········` 20% |
@@ -19,8 +18,8 @@
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 1,767 dn | `███·······` 34% |
 | Upkeep per turn | 647 dn | `█████·····` 52% |
 | Turns to recruit | 4 |  |
@@ -36,8 +35,6 @@
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 25 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -47,31 +44,33 @@
 | Armour | 6 | — |
 | Defence skill | 14 | — |
 | Shield | 0 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
-| Bonus against mounts | elephant -1 |
+| Hit points | 1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | -2 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1.1 x 2.6 / 1.98 x 4.68 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | -2 |
+| Collision mass per man (1.0 is normal) | 0.94 |
+| Spacing between men: close / loose | 1.1 × 2.6 m / 1.98 × 4.68 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

@@ -28,7 +28,7 @@ Rome only properly started to appreciate slingers once it expanded beyond the co
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 10 | `█·········` 1% |
@@ -36,8 +36,8 @@ Rome only properly started to appreciate slingers once it expanded beyond the co
 |   · defence skill | 9 | `█·········` 3% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 5 | `█·········` 4% |
-| Discipline | low | |
-| Training | untrained | |
+| Discipline | Low | |
+| Training | Untrained | |
 | Recruitment cost | 712 dn | `█·········` 0% |
 | Upkeep per turn | 261 dn | `█·········` 7% |
 | Turns to recruit | 2 |  |
@@ -53,8 +53,6 @@ Rome only properly started to appreciate slingers once it expanded beyond the co
 | Projectile | stone | — |
 | Range | 140 | — |
 | Ammunition | 35 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -64,37 +62,38 @@ Rome only properly started to appreciate slingers once it expanded beyond the co
 | Armour | 1 | — |
 | Defence skill | 9 | — |
 | Shield | 0 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.81 |
-| Formation: close / loose | 1.1 x 2.6 / 1.98 x 4.68 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.81 |
+| Spacing between men: close / loose | 1.1 × 2.6 m / 1.98 × 4.68 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (3)</summary>
-
-`sea_faring`, `hide_forest`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
 A core roster unit for 5 factions, each able to raise it anywhere they hold the right building:
 
-[Italics](/Tarnholm/ris-wiki/wiki/factions-italics) · [Roman Rebels `roman_rebels_1`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Roman Rebels `roman_rebels_2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+[Italics](/Tarnholm/ris-wiki/wiki/factions-italics) · [Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Roman Rebels (second civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (3)</summary>

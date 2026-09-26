@@ -34,7 +34,7 @@ Seeing that Kios was weakened, in 202 BC Philip V of Macedon launched a campaign
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 20 | `██········` 20% |
@@ -42,8 +42,8 @@ Seeing that Kios was weakened, in 202 BC Philip V of Macedon launched a campaign
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 8 | `██········` 19% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 2,330 dn | `██████····` 62% |
 | Upkeep per turn | 568 dn | `███·······` 33% |
 | Turns to recruit | 3 |  |
@@ -59,8 +59,6 @@ Seeing that Kios was weakened, in 202 BC Philip V of Macedon launched a campaign
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 25 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -70,36 +68,36 @@ Seeing that Kios was weakened, in 202 BC Philip V of Macedon launched a campaign
 | Armour | 3 | — |
 | Defence skill | 14 | — |
 | Shield | 3 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
-| Bonus against mounts | elephant -1 |
+| Hit points | 1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.88 |
-| Formation: close / loose | 1.1 x 2.6 / 1.98 x 4.68 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.88 |
+| Spacing between men: close / loose | 1.1 × 2.6 m / 1.98 × 4.68 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
-This unit is defined as a mercenary but **no mercenary pool anywhere on the map offers
-it**, so there is nowhere on the campaign map to hire it as the mod ships today.
+**No mercenary pool on the campaign map offers this unit**, so it cannot be hired.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

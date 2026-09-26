@@ -50,7 +50,7 @@ Chariots had a long history in the East. As warfare changed, so did their form a
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 18 | `█·········` 6% |
+| Men per unit | 18 | `█·········` 7% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 14 | `██████····` 59% |
 | Defence | 34 | `██████····` 56% |
@@ -58,11 +58,9 @@ Chariots had a long history in the East. As warfare changed, so did their form a
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 8,211 dn | `██████████` 99% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 2,003 dn | `██████████` 100% |
-| Turns to recruit | 4 |  |
 
 ### Weapons
 
@@ -77,8 +75,7 @@ Chariots had a long history in the East. As warfare changed, so did their form a
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | ap · launching |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | Armour-piercing (counts only half the target's armour) · may throw men into the air |
 
 ### Defence
 
@@ -88,33 +85,33 @@ Chariots had a long history in the East. As warfare changed, so did their form a
 | Armour | 16 | 14 |
 | Defence skill | 18 | 8 |
 | Shield | 0 | — |
-| Material | metal | metal |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 · scythed chariot 8 |
 | Mount | scythed chariot |
-| Bonus against mounts | horse -35, chariot -35 |
+| Modifier against mounts | horse -35 · chariot -35 |
 | Ground: scrub / sand / forest / snow | -8 / -5 / -8 / -5 |
-| Heat penalty | 3 |
 | Charge distance | 60 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 22.52 |
-| Formation: close / loose | 10 x 12 / 15 x 18 · 2 ranks · square |
-| Men per unit | 18 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 3 |
+| Spacing between men: close / loose | 10 × 12 m / 15 × 18 m |
+| Default ranks | 2 |
+
+</details>
 
 
 **In battle:** Frighten nearby enemy infantry
 
-<details>
-<summary>The full attribute list (3)</summary>
-
-`sea_faring`, `frighten_foot`, `mercenary_unit`
-
-</details>
 
 ## Where to hire it
 
@@ -131,8 +128,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Gadilonitis](/Tarnholm/ris-wiki/wiki/regions-Gadilonitis) · [Hieratikos Pontos](/Tarnholm/ris-wiki/wiki/regions-Hieratikos_Pontos) · [Phanaroia](/Tarnholm/ris-wiki/wiki/regions-Phanaroia) · [Pimolisene](/Tarnholm/ris-wiki/wiki/regions-Pimolisene) · [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos) · [Saramene](/Tarnholm/ris-wiki/wiki/regions-Saramene) · [Themiskyra Pedion](/Tarnholm/ris-wiki/wiki/regions-Themiskyra_Pedion) · [Zelitis](/Tarnholm/ris-wiki/wiki/regions-Zelitis)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

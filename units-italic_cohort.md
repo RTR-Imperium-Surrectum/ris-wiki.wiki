@@ -4,15 +4,11 @@
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
-## Description
-
-Needs description
-
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 11 | `████······` 39% |
 | Defence | 39 | `███████···` 72% |
@@ -20,8 +16,8 @@ Needs description
 |   · defence skill | 20 | `█████·····` 49% |
 |   · shield | 6 | `█████████·` 91% |
 | Morale | 13 | `███████···` 71% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 1,922 dn | `█████·····` 46% |
 | Upkeep per turn | 703 dn | `███████···` 66% |
 | Turns to recruit | 3 |  |
@@ -37,8 +33,7 @@ Needs description
 | Projectile | pilum_early | — |
 | Range | 40 | — |
 | Ammunition | 2 | — |
-| Attributes | ap · prec | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Armour-piercing (counts only half the target's armour) · used just before charging into combat | — |
 
 ### Defence
 
@@ -48,34 +43,35 @@ Needs description
 | Armour | 13 | — |
 | Defence skill | 20 | — |
 | Shield | 6 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -2 / 0 / -2 |
-| Heat penalty | 4 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.33 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Testudo |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 4 |
+| Collision mass per man (1.0 is normal) | 1.33 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `no_custom`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
-_No recruitment route for this unit was found in the building files._
+This unit cannot be recruited from any building.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

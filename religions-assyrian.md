@@ -2,12 +2,12 @@
 
 [← all beliefs](/Tarnholm/ris-wiki/wiki/religions) · [all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `assyrian`, in the Assyrian group. **43** of 1,312 regions · named as a people in **46** · **1** faction default to it
+Part of the Assyrian group. Held in **43** of 1,305 regions · its people live in **46** · the state belief of **1** faction
 
 
 ## Where it is on the map
 
-**43** of the 1,312 regions carry a `rel_assyrian_…` tag — **3.3%** of the map. What matters is whether it is the **majority** belief in the settlement or a **minority** one. The file records a finer number behind that, and it is not a percentage — the one place it shows is how much `religious_belief` a building generates, which is the table further down.
+**43** of the 1,305 regions hold this belief — **3.3%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -30,7 +30,7 @@ Internal token `assyrian`, in the Assyrian group. **43** of 1,312 regions · nam
 
 ## The people it belongs to
 
-**Assyrian** is named as a people living in **46** regions, 17 of them as the majority. Those shares sum to 100 and are a different measurement from the strength tier above; the two are not comparable.
+**Assyrian** people live in **46** regions, and are the majority in 17 of them. The share is of each region's population.
 
 <details>
 <summary>Where its people live (46)</summary>
@@ -86,23 +86,19 @@ Internal token `assyrian`, in the Assyrian group. **43** of 1,312 regions · nam
 
 </details>
 
-The two vocabularies do not line up exactly. **3** regions name this people but carry no belief tag for it — [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
+In **3** regions its people live but do not hold the belief — [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike), [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus), [Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat).
 
 ## Who follows it
 
-**1** of the 239 factions hold this as their state belief. Between them they hold **0** of the 1,306 settlements the campaign file places.
+**1** of the 239 factions hold this as their state belief. Between them they hold **0** settlements at the campaign start.
 
 | Faction | Culture | Provinces |
 |---|---|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/osrhoene.png" alt="" width="24" height="24" style="vertical-align:middle"> [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene) | [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) | — |
 
-The temples and government levels test a separate list, `faction_religion_assyrian`. It names **1** entry.
-
-
-
 ## What builds it
 
-These building levels generate the belief in a region that already carries its tag, and the amount is what the tier decides. This is what the 1-4 tier is *for*.
+These buildings strengthen the belief where it is already held. How much they add depends on how strong it already is there: the columns run from a weak minority (**1**) to where it is the **majority**.
 
 | Where | 1 | 2 | 3 | majority |
 |---|---:|---:|---:|---:|
@@ -113,40 +109,26 @@ These building levels generate the belief in a region that already carries its t
 
 
 
-### Spread by conversion — 26 lines
+### Other buildings that spread it
 
-Beyond the tier table, **26** further `religious_belief assyrian` lines grant it on conditions that are not about the tier — who owns the settlement, what government it has, whether the belief is present at all. These are the conversion and temple rules.
+These also add the belief, depending on who owns the settlement, what government it has, or whether the belief is already there.
 
-| Where | Lines | Amounts |
-|---|---:|---|
-| [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | 11 | +1, +2, +4, +6, +8, +10 |
-| [**Racing Course (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | 4 | +1, +2 |
-| [**Town Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | 4 | +2, +5, +7 |
-| [**Small School (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Great Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | 3 | +1, +2, +3 |
-| [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court), [**Magnificent Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) | 2 | +1, +2 |
-| [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1 | +16 |
-| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1 | +16 |
-
-## What it gates
-
-_**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief. A
-belief is a number a settlement carries, not a key that opens anything._
-
-## Unrest and identity
-
-| | |
+| Where | Amounts |
 |---|---|
-| Group | Assyrian (`assyrian`) |
-| Character trait | `BeingAssyrian` |
-| Unrest against its own group | **0** |
-| Unrest against other groups | **0** |
-| Hidden at zero presence | yes |
-| Unrest message | “Assyrian culture is causing unrest in this settlement” |
+| [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | +1, +2, +4, +6, +8, +10 |
+| [**Racing Course (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | +1, +2 |
+| [**Town Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | +2, +5, +7 |
+| [**Small School (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Great Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | +1, +2, +3 |
+| [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court), [**Magnificent Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) | +1, +2 |
+| [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | +16 |
+| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | +16 |
 
-Every one of the 51 beliefs RIS declares sets both multipliers to **0**. No belief in this mod creates unrest against another, whether they share a group or not — the religious tension of the base game is switched off across the board, and what the belief system is used for instead is the numbers above.
+## What it unlocks
+
+_**Nothing.** No building and no unit depends on a belief. Nor does any belief cause unrest against another in RIS, whether they share a group or not._
 
 ## Its group
 
-The **Assyrian** group (`assyrian`) holds this belief alone — no other belief names it.
+The **Assyrian** group holds this belief alone.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

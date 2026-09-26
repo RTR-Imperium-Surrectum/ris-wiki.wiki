@@ -26,7 +26,7 @@ Though the machimoi are still obscure in sources and documents at the start of t
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 89% |
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 23 | `███·······` 26% |
@@ -34,8 +34,8 @@ Though the machimoi are still obscure in sources and documents at the start of t
 |   · defence skill | 11 | `█·········` 6% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 9 | `███·······` 27% |
-| Discipline | low | |
-| Training | highly_trained | |
+| Discipline | Low | |
+| Training | Highly trained | |
 | Recruitment cost | 1,575 dn | `██········` 23% |
 | Upkeep per turn | 576 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
@@ -48,8 +48,7 @@ Though the machimoi are still obscure in sources and documents at the start of t
 | Charge bonus | 0 | 0 |
 | Type | melee · blade | melee · simple |
 | Damage | piercing | piercing |
-| Attributes | spear · spear_bonus_8 · long_pike | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Long spear (bonus against cavalry, penalty against infantry) · +8 attack against cavalry · very long pike (phalanx) | — |
 
 ### Defence
 
@@ -59,31 +58,32 @@ Though the machimoi are still obscure in sources and documents at the start of t
 | Armour | 9 | — |
 | Defence skill | 11 | — |
 | Shield | 3 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -4 / -1 / -6 / -1 |
-| Heat penalty | -1 |
 | Charge distance | 0 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.04 |
-| Formation: close / loose | 1 x 1 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 60 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Phalanx |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | -1 |
+| Collision mass per man (1.0 is normal) | 1.04 |
+| Spacing between men: close / loose | 1 × 1 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `frighten_mounted`, `hardy`
-
-</details>
 
 ## Who can recruit it
 

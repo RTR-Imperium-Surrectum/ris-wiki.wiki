@@ -28,11 +28,9 @@ The Illyrians' shortage of cavalry meant they could be vulnerable to harrassing 
 |   · defence skill | 13 | `█·········` 14% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 11% |
-| Discipline | normal | |
-| Training | untrained | |
-| Recruitment cost | 1,948 dn | `█████·····` 47% |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Upkeep per turn | 523 dn | `██········` 23% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -45,8 +43,7 @@ The Illyrians' shortage of cavalry meant they could be vulnerable to harrassing 
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -56,32 +53,32 @@ The Illyrians' shortage of cavalry meant they could be vulnerable to harrassing 
 | Armour | 3 | — |
 | Defence skill | 13 | — |
 | Shield | 0 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 7 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.83 |
-| Formation: close / loose | 2 x 4.8 / 3.6 x 6.72 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -100,8 +97,5 @@ Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wi
 [Akrokeraunia](/Tarnholm/ris-wiki/wiki/regions-Akrokeraunia) · [Ardiaia](/Tarnholm/ris-wiki/wiki/regions-Ardiaia) · [Atintania](/Tarnholm/ris-wiki/wiki/regions-Atintania) · [Baktriane](/Tarnholm/ris-wiki/wiki/regions-Baktriane) · [Basilike Dassaretia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Dassaretia) · [Boreia Labeataia](/Tarnholm/ris-wiki/wiki/regions-Boreios_Labeataia) · [Byllionia-Amantia](/Tarnholm/ris-wiki/wiki/regions-Byllionia-Amantia) · [Dassaretia](/Tarnholm/ris-wiki/wiki/regions-Dassaretia) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Epidamnia](/Tarnholm/ris-wiki/wiki/regions-Epidamnia) · [Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gortynia) · [Gylakeia](/Tarnholm/ris-wiki/wiki/regions-Gylakeia) · [Illyria](/Tarnholm/ris-wiki/wiki/regions-Illyria) · [Kaouia](/Tarnholm/ris-wiki/wiki/regions-Kaouia) · [Labeataia](/Tarnholm/ris-wiki/wiki/regions-Labeataia) · [Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lyttos) · [Olkinia](/Tarnholm/ris-wiki/wiki/regions-Olkinia) · [Orestike Dassaretia](/Tarnholm/ris-wiki/wiki/regions-Orestike_Dassaretia) · [Parthinia](/Tarnholm/ris-wiki/wiki/regions-Parthinia) · [Penestia](/Tarnholm/ris-wiki/wiki/regions-Penestia) · [Taulantia](/Tarnholm/ris-wiki/wiki/regions-Taulantia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

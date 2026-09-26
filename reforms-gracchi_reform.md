@@ -6,7 +6,7 @@
 
 </div>
 
-**Who gets it:** [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (`roman_rebels_1`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#roman-rebels-roman-rebels-1), [Roman Rebels (`roman_rebels_2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#roman-rebels-roman-rebels-2) and [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+**Who gets it:** [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) and [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 > Tiberius Gracchus, as Tribune of the Plebs sought to heal the growing divide in the Republic by passing the Lex Agraria. This land reform aimed to confiscate excess public lands hoarded by the elite and redistribute them to Rome's landless citizens and impoverished veterans. 
 > 
@@ -27,17 +27,6 @@ Checked at the start of each turn, all of these hold:
 - [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) has happened
 - at least 5 of these buildings stand in settlements held by any [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman#roman)-culture faction (AI factions included): **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)** or **Great Droveways (Husbandry)**
 - then a further 35% chance
-
-<details>
-<summary>The script, step by step</summary>
-
-**`gracchi_event_done`** is kept by the campaign script. It changes:
-
-- At the start of each turn, if `gracchi_event_done` = 0, it is turn 100 (246 BC) or later, a 35% chance each round, [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) has happened and `gracchi_farms` >= 5: is set to 1
-- `gracchi_farms`:
-  - Recounted over every settlement held by any [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman#roman)-culture faction (AI factions included): 1 for each of these buildings standing in one — **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)** or **Great Droveways (Husbandry)**
-
-</details>
 
 The game checks this at the end of every round.
 

@@ -34,20 +34,17 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**6** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-6) |
 | Terrain | [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills) |
 | Climate | [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical) |
-| Port | [Port level 3](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-3) |
+| Port | [Natural harbour up to Dockyard](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-dockyard) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (3)</summary>
+<summary>Which recruitment zones and homelands this region counts as (2)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Ankonitan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ankonitan), [Greek](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek), [Hispana early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#hispana-early) |
 | Specialty recruitment | [Euzonoi](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#euzonoi), [Camillan](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#camillan) |
-| Geography and gating | `italy`, N italy, `greece` |
 
 </details>
 

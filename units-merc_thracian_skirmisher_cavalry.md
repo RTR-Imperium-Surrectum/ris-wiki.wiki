@@ -36,11 +36,9 @@ Even though heavy cavalry was already widely used by Thessalians and Macedonians
 |   · defence skill | 12 | `█·········` 10% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
-| Discipline | normal | |
-| Training | untrained | |
-| Recruitment cost | 2,024 dn | `█████·····` 51% |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Upkeep per turn | 543 dn | `███·······` 25% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -53,8 +51,7 @@ Even though heavy cavalry was already widely used by Thessalians and Macedonians
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -64,32 +61,32 @@ Even though heavy cavalry was already widely used by Thessalians and Macedonians
 | Armour | 4 | — |
 | Defence skill | 12 | — |
 | Shield | 0 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -3 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.85 |
-| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -110,8 +107,5 @@ Some pools additionally restrict it to [Aetolian League](/Tarnholm/ris-wiki/wiki
 _…and 12 more._
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

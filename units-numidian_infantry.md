@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_infantry_info.png" alt="Numidian Infantry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_infantry.png" alt="Numidian Infantry unit card" width="164" height="224" align="right">
 
-**Class:** light · **Category:** infantry
+**Class:** light · **Category:** infantry · **Men per unit:** 40
 
 **Reforms:** Unlocked by [Numidian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-massylii_reforms)
 
@@ -16,6 +16,7 @@ This Numidian Infantry is equipped with an oval thureos shield with spine and wi
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 38 | `███████···` 69% |
@@ -23,8 +24,8 @@ This Numidian Infantry is equipped with an oval thureos shield with spine and wi
 |   · defence skill | 24 | `███████···` 68% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 1,912 dn | `█████·····` 46% |
 | Upkeep per turn | 700 dn | `███████···` 66% |
 | Turns to recruit | 3 |  |
@@ -40,8 +41,7 @@ This Numidian Infantry is equipped with an oval thureos shield with spine and wi
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | — |
 
 ### Defence
 
@@ -51,30 +51,32 @@ This Numidian Infantry is equipped with an oval thureos shield with spine and wi
 | Armour | 9 | — |
 | Defence skill | 24 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | -1 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | -1 |
+| Collision mass per man (1.0 is normal) | 1.07 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

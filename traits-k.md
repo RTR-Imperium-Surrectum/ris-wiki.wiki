@@ -7,7 +7,7 @@
 
 ### Kainoi
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures. Once it reaches **Kainoi** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Kainian_
 
@@ -20,13 +20,13 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Kallatian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kallatian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Kallatis_
 
@@ -40,19 +40,19 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 9 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kallatis = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kallatis = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kallatis = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kallatis = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kallatis = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kallatis = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kallatis = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kallatis = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kallatis = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Kallatis is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Kallatis is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Kallatis is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Kallatis is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Kallatis is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Kallatis is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Kallatis is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Kallatis is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Kallatis is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -74,11 +74,11 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 5% | `WonBattle and IsFactionLeader and not FactionType greeks and Trait VictorOthersVirtue > 2 and ( CultureType e_hellenistic or CultureType w_hellenistic or CultureType greek ) and GeneralFoughtInCombat and Trait Soter < 1 …` |
+| after a battle | +1 | 5% | won the battle · is the faction leader · does not belong to Greek City States · has [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renowned) at level 3 or higher · of Eastern Hellenistic, Western Hellenistic or Greek culture · fought in person · does not have [Soter](/Tarnholm/ris-wiki/wiki/traits-s#soter) · does not have [Kallinikos](/Tarnholm/ris-wiki/wiki/traits-k#kallinikos) · has [Struggling for Legitimacy](/Tarnholm/ris-wiki/wiki/traits-s#struggling-for-legitimacy) at level 4 or higher |
 
 </details>
 
@@ -100,11 +100,11 @@ Appears on family members — generals, governors, leaders · at most **4** char
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | `Trait Handsome = 4 and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic ) and Attribute Command > 3 and Trait Aniketos < 1 and Trait Monophthalmus < 1 and Trait Kalos < 1 and Trait Poliorkete…` |
+| at the end of the character's turn | +1 | 1% | has [Good Looking](/Tarnholm/ris-wiki/wiki/traits-g#good-looking) at level 4 · of Greek, Western Hellenistic or Eastern Hellenistic culture · Command above 3 · does not have [Aniketos](/Tarnholm/ris-wiki/wiki/traits-a#aniketos) · does not have [Monophtalmos](/Tarnholm/ris-wiki/wiki/traits-m#monophtalmos) · does not have [Kalos](/Tarnholm/ris-wiki/wiki/traits-k#kalos) · does not have [Poliorketes](/Tarnholm/ris-wiki/wiki/traits-p#poliorketes) |
 
 </details>
 
@@ -112,7 +112,7 @@ Appears on family members — generals, governors, leaders · at most **4** char
 
 ### Kaloslimenian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kaloslimenian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Kalos Limen_
 
@@ -126,22 +126,22 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 12 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kanatha = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kanatha = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kanatha = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Ailana = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Ailana = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Ailana = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Ailana = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Ailana = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Ailana = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Ailana = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Ailana = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Ailana = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Kanatha is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Kanatha is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Kanatha is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Ailana is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Ailana is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Ailana is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Ailana is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Ailana is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Ailana is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Ailana is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Ailana is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Ailana is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -149,7 +149,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Kamarinaian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kamarinaian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Kamarina_
 
@@ -163,25 +163,25 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 15 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kamarina = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kamarina = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kamarina = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Kamarina = syracuse and RandomPercent < 5` |
-| when offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Kamarina = syracuse and RandomPercent < 5` |
-| lesser general offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Kamarina = syracuse and RandomPercent < 5` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kamarina = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kamarina = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kamarina = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kamarina = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kamarina = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kamarina = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kamarina = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kamarina = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kamarina = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Kamarina is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Kamarina is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Kamarina is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Syracuse · Kamarina is held by Syracuse · 5% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Syracuse · Kamarina is held by Syracuse · 5% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Syracuse · Kamarina is held by Syracuse · 5% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Kamarina is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Kamarina is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Kamarina is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Kamarina is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Kamarina is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Kamarina is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Kamarina is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Kamarina is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Kamarina is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -189,7 +189,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Kanysian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kanysian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Kanysion_
 
@@ -203,25 +203,25 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 15 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Canusium = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Canusium = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Canusium = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Canusium = syracuse and RandomPercent < 4` |
-| when offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Canusium = syracuse and RandomPercent < 4` |
-| lesser general offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Canusium = syracuse and RandomPercent < 4` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Canusium = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Canusium = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Canusium = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Canusium = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Canusium = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Canusium = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Canusium = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Canusium = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Canusium = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Canusium is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Canusium is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Canusium is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Syracuse · Canusium is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Syracuse · Canusium is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Syracuse · Canusium is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Canusium is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Canusium is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Canusium is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Canusium is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Canusium is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Canusium is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Canusium is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Canusium is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Canusium is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -229,7 +229,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Kaouoi
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures. Once it reaches **Kaouoi** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Kaouian_
 
@@ -242,7 +242,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
@@ -262,11 +262,11 @@ Appears on family members — generals, governors, leaders · at most **6** char
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | `Trait Pious > 1 and Attribute Influence >= 2 and ( FactionType odrysians or FactionType paeonia or FactionType bithynia or FactionType tylis or FactionType bessi or FactionType cabyle or FactionType asti or FactionType t…` |
+| ending a turn in a settlement | +1 | 1% | has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) at level 2 or higher · Influence 2 or more · belongs to Odrysian Kingdom, Paeonia, Bithynia, Tylis, Bessi, Cabyle, Asti, Triballi, Dentheletae or Maedi · does not have [Kapnobates](/Tarnholm/ris-wiki/wiki/traits-k#kapnobates) · has [Mysian](/Tarnholm/ris-wiki/wiki/traits-m#mysian) |
 
 </details>
 
@@ -274,7 +274,7 @@ Appears on family members — generals, governors, leaders · at most **6** char
 
 ### Karian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Karian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Karian_
 
@@ -287,13 +287,13 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Karkinian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Karkinian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Karkine_
 
@@ -306,13 +306,13 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Kassandreian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kassandreian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Kassandreia_
 
@@ -326,22 +326,22 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 12 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kassandreia = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kassandreia = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kassandreia = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kassandreia = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kassandreia = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kassandreia = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kassandreia = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kassandreia = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kassandreia = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kassandreia = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kassandreia = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kassandreia = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Kassandreia is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Kassandreia is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Kassandreia is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Kassandreia is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Kassandreia is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Kassandreia is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Kassandreia is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Kassandreia is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Kassandreia is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Kassandreia is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Kassandreia is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Kassandreia is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -349,7 +349,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Katanian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Katanian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Katane_
 
@@ -363,25 +363,25 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 15 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Katane = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Katane = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Katane = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Katane = syracuse and RandomPercent < 5` |
-| when offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Katane = syracuse and RandomPercent < 5` |
-| lesser general offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Katane = syracuse and RandomPercent < 5` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Katane = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Katane = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Katane = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Katane = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Katane = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Katane = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Katane = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Katane = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Katane = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Katane is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Katane is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Katane is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Syracuse · Katane is held by Syracuse · 5% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Syracuse · Katane is held by Syracuse · 5% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Syracuse · Katane is held by Syracuse · 5% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Katane is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Katane is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Katane is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Katane is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Katane is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Katane is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Katane is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Katane is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Katane is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -389,7 +389,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Kaukoitian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures. Once it reaches **Kaukoitian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Kaukoitian_
 
@@ -402,13 +402,13 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Kerasian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kerasian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Kerasous_
 
@@ -422,22 +422,22 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 12 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kerasous = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kerasous = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kerasous = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kerasous = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kerasous = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kerasous = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kerasous = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kerasous = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kerasous = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kerasous = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kerasous = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kerasous = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Kerasous is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Kerasous is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Kerasous is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Kerasous is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Kerasous is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Kerasous is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Kerasous is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Kerasous is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Kerasous is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Kerasous is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Kerasous is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Kerasous is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -459,11 +459,11 @@ Appears on family members — generals, governors, leaders · at most **4** char
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | `Trait Energetic >= 2 and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic ) and Trait Aniketos < 1 and Trait Keraunos < 1 and Trait Epiphanes < 1 and Trait Nikephoros < 1 and Trait Kallinikos…` |
+| at the end of the character's turn | +1 | 1% | has [Lively](/Tarnholm/ris-wiki/wiki/traits-l#lively) at level 2 or higher · of Greek, Western Hellenistic or Eastern Hellenistic culture · does not have [Aniketos](/Tarnholm/ris-wiki/wiki/traits-a#aniketos) · does not have [Keraunos](/Tarnholm/ris-wiki/wiki/traits-k#keraunos) · does not have [Epiphanes](/Tarnholm/ris-wiki/wiki/traits-e#epiphanes) · does not have [Nikephoros](/Tarnholm/ris-wiki/wiki/traits-n#nikephoros) · does not have [Kallinikos](/Tarnholm/ris-wiki/wiki/traits-k#kallinikos) · does not have [Nikator](/Tarnholm/ris-wiki/wiki/traits-n#nikator) · does not have [Soter](/Tarnholm/ris-wiki/wiki/traits-s#soter) |
 
 </details>
 
@@ -471,7 +471,7 @@ Appears on family members — generals, governors, leaders · at most **4** char
 
 ### Kerkinitan
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kerkinitan** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Kerkinitis_
 
@@ -485,25 +485,25 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 15 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Atintanopolis = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Atintanopolis = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Atintanopolis = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Atintanopolis = syracuse and RandomPercent < 4` |
-| when offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Atintanopolis = syracuse and RandomPercent < 4` |
-| lesser general offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Atintanopolis = syracuse and RandomPercent < 4` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Atintanopolis = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Atintanopolis = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Atintanopolis = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Atintanopolis = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Atintanopolis = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Atintanopolis = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Atintanopolis = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Atintanopolis = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Atintanopolis = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Atintanopolis is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Atintanopolis is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Atintanopolis is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Syracuse · Atintanopolis is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Syracuse · Atintanopolis is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Syracuse · Atintanopolis is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Atintanopolis is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Atintanopolis is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Atintanopolis is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Atintanopolis is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Atintanopolis is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Atintanopolis is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Atintanopolis is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Atintanopolis is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Atintanopolis is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -511,7 +511,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Kian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Kios_
 
@@ -525,25 +525,25 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 15 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kios = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kios = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kios = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kios = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kios = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kios = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kios = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kios = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kios = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kios = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kios = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kios = antigonid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType cius and Trait GreekCityAssigned < 1 and RandomPercent < 40` |
-| when offered for adoption | +1 | 100% | `FactionType cius and Trait GreekCityAssigned < 1 and RandomPercent < 40` |
-| lesser general offered for adoption | +1 | 100% | `FactionType cius and Trait GreekCityAssigned < 1 and RandomPercent < 40` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Kios is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Kios is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Kios is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Kios is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Kios is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Kios is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Kios is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Kios is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Kios is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Kios is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Kios is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Kios is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Cius · 40% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Cius · 40% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Cius · 40% chance (plus hidden conditions) |
 
 </details>
 
@@ -551,7 +551,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Kieran
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kieran** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Kieros_
 
@@ -565,22 +565,22 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 12 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kieros = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kieros = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kieros = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kieros = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kieros = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kieros = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kieros = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kieros = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kieros = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kieros = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kieros = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kieros = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Kieros is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Kieros is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Kieros is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Kieros is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Kieros is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Kieros is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Kieros is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Kieros is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Kieros is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Kieros is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Kieros is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Kieros is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -588,7 +588,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Kikone
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures. Once it reaches **Kikone** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Kikone_
 
@@ -601,13 +601,13 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Kilikian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kilikian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Kilikian_
 
@@ -620,25 +620,25 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Killed a Man
 
-Appears on family members — generals, governors, leaders · pulls against Sane · at most **2** characters may hold it.
+Appears on family members — generals, governors, leaders · at most **2** characters may hold it.
 
 **Effects:** -2 Influence · grants the epithet _the Murderer_
 
 > It’s no secret that he once killed an acquaintance after a minor disagreement with him. His anger got out of control and he snapped, running his sword into the man’s side, then walking away like nothing had happened. It certainly causes his servants to treat him very carefully when they deliver any bad news.
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | `Trait Insane > 1 and Trait Killed_Man < 1 and RandomPercent < 10` |
-| at the end of the character's turn | +1 | 1% | `Trait Deranged > 1 and Trait Killed_Man < 1 and RandomPercent < 10` |
+| at the end of the character's turn | +1 | 1% | has [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) at level 2 or higher · does not have [Killed a Man](/Tarnholm/ris-wiki/wiki/traits-k#killed-a-man) · 10% chance |
+| at the end of the character's turn | +1 | 1% | has [Unusual](/Tarnholm/ris-wiki/wiki/traits-u#unusual) at level 2 or higher · does not have [Killed a Man](/Tarnholm/ris-wiki/wiki/traits-k#killed-a-man) · 10% chance |
 
 </details>
 
@@ -660,13 +660,13 @@ Appears on family members — generals, governors, leaders · pulls against [Kin
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, at the start of the character's turn (1 remove points)</summary>
+<summary>How it is gained and lost — at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | loses1 | 100% | `FactionType sparta and Trait GreekleaderSparta > 0` |
-| at the start of the character's turn | +1 | 100% | `FactionType sparta and IsFactionLeader and Trait Agiads > 0` |
-| at the start of the character's turn | +1 | 100% | `FactionType sparta and Trait GreekleaderSparta < 1 and Trait Agiads > 0` |
+| at the start of the character's turn | loses 1 | 100% | belongs to Sparta · has [King](/Tarnholm/ris-wiki/wiki/traits-k#king) |
+| at the start of the character's turn | +1 | 100% | belongs to Sparta · is the faction leader · has [Agiad Dynasty](/Tarnholm/ris-wiki/wiki/traits-a#agiad-dynasty) |
+| at the start of the character's turn | +1 | 100% | belongs to Sparta · does not have [King](/Tarnholm/ris-wiki/wiki/traits-k#king) · has [Agiad Dynasty](/Tarnholm/ris-wiki/wiki/traits-a#agiad-dynasty) |
 
 </details>
 
@@ -688,13 +688,13 @@ Appears on family members — generals, governors, leaders · pulls against [Kin
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, at the start of the character's turn (1 remove points)</summary>
+<summary>How it is gained and lost — at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | loses1 | 100% | `FactionType sparta and Trait GreekleaderSparta2 > 0` |
-| at the start of the character's turn | +1 | 100% | `FactionType sparta and IsFactionLeader and Trait Eurypontids > 0` |
-| at the start of the character's turn | +1 | 100% | `FactionType sparta and Trait GreekleaderSparta2 < 1 and Trait Eurypontids > 0` |
+| at the start of the character's turn | loses 1 | 100% | belongs to Sparta · has [King](/Tarnholm/ris-wiki/wiki/traits-k#king-greekleadersparta2) |
+| at the start of the character's turn | +1 | 100% | belongs to Sparta · is the faction leader · has [Eurypontid Dynasty](/Tarnholm/ris-wiki/wiki/traits-e#eurypontid-dynasty) |
+| at the start of the character's turn | +1 | 100% | belongs to Sparta · does not have [King](/Tarnholm/ris-wiki/wiki/traits-k#king-greekleadersparta2) · has [Eurypontid Dynasty](/Tarnholm/ris-wiki/wiki/traits-e#eurypontid-dynasty) |
 
 </details>
 
@@ -709,12 +709,12 @@ Appears on family members — generals, governors, leaders.
 > The Cretan poleis have been finally united! Once more, Crete speaks with one voice, with its own destiny to forge. Whether ruled with great wisdom or great force, the throne of Minos is now occupied by a powerful ruler, and the destiny of the island is now only his to decide!
 
 <details>
-<summary>How it is gained — 2 triggers, at the start of the character's turn, on becoming faction leader</summary>
+<summary>How it is gained — at the start of the character's turn, on becoming faction leader</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +2 | 100% | `FactionType knossos and Trait King_Of_Crete < 1 and IsFactionLeader and I_SettlementOwner Knosos = knossos and I_SettlementOwner Gortyna = knossos and I_SettlementOwner Lyktos = knossos and I_SettlementOwner Itanos = kno…` |
-| on becoming faction leader | +1 | 100% | `FactionType knossos and Trait King_Of_Crete < 1 and I_SettlementOwner Knosos = knossos and I_SettlementOwner Gortyna = knossos and I_SettlementOwner Lyktos = knossos and I_SettlementOwner Itanos = knossos and I_Settlemen…` |
+| at the start of the character's turn | +2 | 100% | belongs to Knossos · does not have [King of Crete](/Tarnholm/ris-wiki/wiki/traits-k#king-of-crete) · is the faction leader · Knosos is held by Knossos · Gortyna is held by Knossos · Lyktos is held by Knossos · Itanos is held by Knossos · Polyrrhenia is held by Knossos · Lato is held by Knossos |
+| on becoming faction leader | +1 | 100% | belongs to Knossos · does not have [King of Crete](/Tarnholm/ris-wiki/wiki/traits-k#king-of-crete) · Knosos is held by Knossos · Gortyna is held by Knossos · Lyktos is held by Knossos · Itanos is held by Knossos · Polyrrhenia is held by Knossos · Lato is held by Knossos |
 
 </details>
 
@@ -736,13 +736,13 @@ Appears on family members — generals, governors, leaders · never on 15 of the
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, at the start of the character's turn</summary>
+<summary>How it is gained — at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +1 | 100% | `FactionType ardiaei and IsFactionLeader and Trait Illyrian_King < 1 and I_SettlementOwner Lissos = ardiaei and I_SettlementOwner Rhizon = ardiaei` |
-| at the start of the character's turn | +1 | 100% | `FactionType labeatae and IsFactionLeader and Trait Illyrian_King < 1 and I_SettlementOwner Lissos = labeatae and I_SettlementOwner Skodra = labeatae` |
-| at the start of the character's turn | +1 | 100% | `FactionType illyrian_kingdom and IsFactionLeader and Trait Illyrian_King < 1 and I_SettlementOwner Lissos = illyrian_kingdom and I_SettlementOwner Epidamnos = illyrian_kingdom` |
+| at the start of the character's turn | +1 | 100% | belongs to Ardiaei · is the faction leader · does not have [King of Illyria](/Tarnholm/ris-wiki/wiki/traits-k#king-of-illyria) · Lissos is held by Ardiaei · Rhizon is held by Ardiaei |
+| at the start of the character's turn | +1 | 100% | belongs to Labeatae · is the faction leader · does not have [King of Illyria](/Tarnholm/ris-wiki/wiki/traits-k#king-of-illyria) · Lissos is held by Labeatae · Skodra is held by Labeatae |
+| at the start of the character's turn | +1 | 100% | belongs to Illyrian Kingdom · is the faction leader · does not have [King of Illyria](/Tarnholm/ris-wiki/wiki/traits-k#king-of-illyria) · Lissos is held by Illyrian Kingdom · Epidamnos is held by Illyrian Kingdom |
 
 </details>
 
@@ -757,11 +757,11 @@ Appears on family members — generals, governors, leaders.
 > This man has accomplished what many thought impossible: he has united the fiercely independent, warring clans of the rugged interior and sweep down upon the foreign coastal occupiers. By conquering their cities and taking control over their ports, he has become the undisputed King of Sardinia!
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 100% | `FactionType sardinians and IsFactionLeader and Trait King_of_Sardinia < 1 and I_SettlementOwner Caralis = sardinians and I_SettlementOwner Olbia-Sardinia = sardinians and I_SettlementOwner Cornus = sardinians and I_Settl…` |
+| at the end of the character's turn | +1 | 100% | belongs to Sardinians · is the faction leader · does not have [King of Sardinia](/Tarnholm/ris-wiki/wiki/traits-k#king-of-sardinia) · Caralis is held by Sardinians · Olbia-Sardinia is held by Sardinians · Cornus is held by Sardinians · Uselis is held by Sardinians · Sulci is held by Sardinians · Pluvium is held by Sardinians |
 
 </details>
 
@@ -776,11 +776,11 @@ Appears on family members — generals, governors, leaders.
 > Ankyra has fallen! You have led your armies across Europe and into Asia Minor, following in the footsteps of the Gallic tribes who came before. By taking the main city of Galatia, you have claimed the title of King of the Gauls, securing your place as the ruler of these lands. The Galatians once marauded these lands, but now, under your rule, order has been restored.
 
 <details>
-<summary>How it is gained — 1 trigger, on capturing a settlement</summary>
+<summary>How it is gained — on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on capturing a settlement | +1 | 100% | `SettlementName Ankyra and Trait Ankyra_Captured < 1 and CultureType barbarian` |
+| on capturing a settlement | +1 | 100% | in Ankyra · does not have [King of the Gauls](/Tarnholm/ris-wiki/wiki/traits-k#king-of-the-gauls) · of Gallic culture |
 
 </details>
 
@@ -802,11 +802,11 @@ Appears on family members — generals, governors, leaders · pulls against [Dis
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 100% | `IsFactionHeir and FactionType seleucid and Trait Upper_Satrapies_King = 0` |
+| at the end of the character's turn | +1 | 100% | is the faction heir · belongs to Seleucid Empire · does not have [King of the Upper Satrapies](/Tarnholm/ris-wiki/wiki/traits-k#king-of-the-upper-satrapies) |
 
 </details>
 
@@ -814,7 +814,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dis
 
 ### Klazomenian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Klazomenian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Klazomenai_
 
@@ -828,22 +828,22 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 12 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Priene = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Priene = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Priene = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Priene is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Priene is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Priene is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Erythrai is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Erythrai is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Erythrai is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Erythrai is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Erythrai is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Erythrai is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Erythrai is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Erythrai is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Erythrai is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -851,7 +851,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Knidan
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Knidan** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Knidos_
 
@@ -865,22 +865,22 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 12 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Knidos = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Knidos = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Knidos = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Knidos = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Knidos = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Knidos = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Knidos = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Knidos = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Knidos = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Knidos = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Knidos = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Knidos = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Knidos is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Knidos is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Knidos is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Knidos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Knidos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Knidos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Knidos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Knidos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Knidos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Knidos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Knidos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Knidos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -888,7 +888,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Koilaletai
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures. Once it reaches **Koilaletai** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Koilaletaian_
 
@@ -901,13 +901,13 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Komogrammateus
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Epistates Komes](/Tarnholm/ris-wiki/wiki/traits-e#epistates-komes), [Ioeutes](/Tarnholm/ris-wiki/wiki/traits-i#ioeutes) · cannot fall back below level 5 · never on 16 of the cultures.
+Appears on family members — generals, governors, leaders · **4** levels · pulls against [Epistates Komes](/Tarnholm/ris-wiki/wiki/traits-e#epistates-komes), [Ioeutes](/Tarnholm/ris-wiki/wiki/traits-i#ioeutes) · never on 16 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -938,14 +938,14 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 4 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 45% | `CultureType greek and not FactionType greeks and not Trait Ignorance > 0 and not Trait Administrative_Career > 0 and not Trait Financial_Career > 0 and not Trait Record_Keeping_Career > 0 and not Trait Archimedes_School_…` |
-| ending a turn in a settlement | +1 | 2% | `Trait Record_Keeping_Career > 0 and SettlementBuildingExists = academy and RandomPercent < 45` |
-| ending a turn in a settlement | +1 | 5% | `Trait Record_Keeping_Career > 0 and SettlementBuildingExists >= scriptorium and RandomPercent < 45` |
-| ending a turn in a settlement | +1 | 3% | `Trait Record_Keeping_Career > 0 and Trait Duty > 0 and SettlementBuildingExists = academy and RandomPercent < 45` |
+| ending a turn in a settlement | +1 | 45% | of Greek culture · does not belong to Greek City States · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Epistates Komes](/Tarnholm/ris-wiki/wiki/traits-e#epistates-komes) · does not have [Ioeutes](/Tarnholm/ris-wiki/wiki/traits-i#ioeutes) · does not have [Komogrammateus](/Tarnholm/ris-wiki/wiki/traits-k#komogrammateus) · does not have [Engineering Schools](/Tarnholm/ris-wiki/wiki/traits-e#engineering-schools) · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | has [Komogrammateus](/Tarnholm/ris-wiki/wiki/traits-k#komogrammateus) · the settlement has Small School (Civic) · 45% chance |
+| ending a turn in a settlement | +1 | 5% | has [Komogrammateus](/Tarnholm/ris-wiki/wiki/traits-k#komogrammateus) · the settlement has Academy (Civic) or better · 45% chance |
+| ending a turn in a settlement | +1 | 3% | has [Komogrammateus](/Tarnholm/ris-wiki/wiki/traits-k#komogrammateus) · has [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · the settlement has Small School (Civic) · 45% chance |
 
 </details>
 
@@ -953,7 +953,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 
 ### Koreloi
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures. Once it reaches **Koreloi** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Korelian_
 
@@ -966,13 +966,13 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Korinthian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Korinthian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Korinthian_
 
@@ -985,13 +985,13 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Korkyran
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Korkyran** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Korkyra_
 
@@ -1005,25 +1005,25 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 15 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Korkyra = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Korkyra = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Korkyra = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Korkyra = syracuse and RandomPercent < 4` |
-| when offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Korkyra = syracuse and RandomPercent < 4` |
-| lesser general offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Korkyra = syracuse and RandomPercent < 4` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Korkyra = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Korkyra = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Korkyra = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Korkyra = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Korkyra = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Korkyra = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Korkyra = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Korkyra = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Korkyra = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Korkyra is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Korkyra is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Korkyra is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Syracuse · Korkyra is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Syracuse · Korkyra is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Syracuse · Korkyra is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Korkyra is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Korkyra is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Korkyra is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Korkyra is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Korkyra is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Korkyra is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Korkyra is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Korkyra is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Korkyra is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -1031,7 +1031,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Kosian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kosian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Kos_
 
@@ -1045,25 +1045,25 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 15 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kos = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kos = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kos = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Kos = syracuse and RandomPercent < 4` |
-| when offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Kos = syracuse and RandomPercent < 4` |
-| lesser general offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Kos = syracuse and RandomPercent < 4` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kos = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kos = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kos = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kos = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kos = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kos = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kos = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kos = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kos = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Kos is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Kos is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Kos is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Syracuse · Kos is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Syracuse · Kos is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Syracuse · Kos is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Kos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Kos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Kos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Kos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Kos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Kos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Kos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Kos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Kos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -1071,7 +1071,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Kotyoran
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kotyoran** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Kotyora_
 
@@ -1085,22 +1085,22 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 12 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kotyora = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kotyora = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kotyora = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kotyora = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kotyora = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kotyora = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kotyora = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kotyora = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kotyora = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kotyora = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kotyora = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kotyora = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Kotyora is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Kotyora is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Kotyora is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Kotyora is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Kotyora is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Kotyora is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Kotyora is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Kotyora is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Kotyora is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Kotyora is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Kotyora is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Kotyora is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -1108,7 +1108,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Kretan
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kretan** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Kretan_
 
@@ -1121,7 +1121,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
@@ -1141,11 +1141,11 @@ Appears on every character, agents included · never on 14 of the cultures.
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 2% | `FactionType sparta and AgentType = family and Trait Spartiates > 0 and Trait Spartan_Agoge = 2 and Trait Krypteia = 0` |
+| at the end of the character's turn | +1 | 2% | belongs to Sparta · is a family member · has [Spartiates](/Tarnholm/ris-wiki/wiki/traits-s#spartiates) · has [Spartan Agoge - Training](/Tarnholm/ris-wiki/wiki/traits-s#spartan-agoge-training) at level 2 · does not have [Krypteia](/Tarnholm/ris-wiki/wiki/traits-k#krypteia) |
 
 </details>
 
@@ -1153,7 +1153,7 @@ Appears on every character, agents included · never on 14 of the cultures.
 
 ### Kymian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kymian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Kyme_
 
@@ -1167,22 +1167,22 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 12 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyme = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyme = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyme = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyme = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyme = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyme = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyme = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyme = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyme = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyme = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyme = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyme = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Kyme is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Kyme is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Kyme is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Kyme is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Kyme is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Kyme is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Kyme is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Kyme is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Kyme is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Kyme is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Kyme is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Kyme is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -1190,7 +1190,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Kypriot Greek
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kypriot Greek** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Kypriot Greek_
 
@@ -1203,13 +1203,13 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Kyrenian
 
-Appears on family members — generals, governors, leaders · never on 17 of the cultures.
+Appears on family members — generals, governors, leaders · never on 17 of the cultures. Once it reaches **Kyrenian** it cannot drop back.
 
 **Effects:** +1 Health · grants the epithet _of Kyrene_
 
@@ -1222,13 +1222,13 @@ Appears on family members — generals, governors, leaders · never on 17 of the
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Kyrmiainai
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures. Once it reaches **Kyrmiainai** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Kyrmanaian_
 
@@ -1241,13 +1241,13 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Kytheran
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kytheran** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Kythera_
 
@@ -1261,22 +1261,22 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 12 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kythera = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kythera = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kythera = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kythera = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kythera = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kythera = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kythera = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kythera = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kythera = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kythera = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kythera = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kythera = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Kythera is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Kythera is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Kythera is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Kythera is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Kythera is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Kythera is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Kythera is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Kythera is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Kythera is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Kythera is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Kythera is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Kythera is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -1284,7 +1284,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Kytoronian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kytoronian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Kytoron_
 
@@ -1298,22 +1298,22 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 12 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Tieion = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Tieion = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Tieion = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kimiata = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kimiata = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kimiata = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kimiata = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kimiata = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kimiata = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Koloussa = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Koloussa = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Koloussa = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Tieion is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Tieion is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Tieion is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Kimiata is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Kimiata is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Kimiata is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Kimiata is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Kimiata is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Kimiata is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Koloussa is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Koloussa is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Koloussa is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -1321,7 +1321,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Kyzikian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Kyzikian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Kyzikos_
 
@@ -1335,25 +1335,25 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 15 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyzikos = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyzikos = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyzikos = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyzikos = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyzikos = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyzikos = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyzikos = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyzikos = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyzikos = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyzikos = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyzikos = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Kyzikos = antigonid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType cyzicus and Trait GreekCityAssigned < 1 and RandomPercent < 40` |
-| when offered for adoption | +1 | 100% | `FactionType cyzicus and Trait GreekCityAssigned < 1 and RandomPercent < 40` |
-| lesser general offered for adoption | +1 | 100% | `FactionType cyzicus and Trait GreekCityAssigned < 1 and RandomPercent < 40` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Kyzikos is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Kyzikos is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Kyzikos is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Kyzikos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Kyzikos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Kyzikos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Kyzikos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Kyzikos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Kyzikos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Kyzikos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Kyzikos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Kyzikos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Cyzicus · 40% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Cyzicus · 40% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Cyzicus · 40% chance (plus hidden conditions) |
 
 </details>
 

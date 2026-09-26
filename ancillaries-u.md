@@ -13,7 +13,7 @@
 
 > Every good governor needs an administrator capable of reorganizing entire urban districts according to rational principles and population needs. Sure, some may have to leave their homes, but it’s all for the greater good, our vision of the greater good, at least.
 
-Acquisition is tied to traits: [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator), NaturalCharisma, NaturalIntelligence, [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality).
+Acquisition is tied to traits: [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator), [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality).
 
 <details>
 <summary>Cultures that never receive it (6)</summary>
@@ -23,13 +23,13 @@ Acquisition is tied to traits: [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= curia and Trait Prim >= 1` |
-| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= aqueduct and Trait GoodAdministrator >= 2` |
-| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and Trait GoodAdministrator >= 1 and Trait NaturalIntelligence >= 3 and Trait NaturalCharisma >= 3 and Attribute Management > 5` |
+| ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Great Forum or better · has [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality) |
+| ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Aqueduct (Sanitation) or better · has [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) at level 2 or higher |
+| ending a turn in a settlement | 1% | over 90% of his movement left · has [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) · Management above 5 (plus hidden conditions) |
 
 </details>
 

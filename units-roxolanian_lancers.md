@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roxolanian_lancers_info.png" alt="Saka Noble Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roxolanian_lancers.png" alt="Saka Noble Cavalry unit card" width="164" height="224" align="right">
 
-**Class:** missile · **Category:** cavalry
+**Class:** missile · **Category:** cavalry · **Men per unit:** 32
 
 ## Description
 
@@ -14,6 +14,7 @@ Sarmatian Roxolani lancers are the horse archer killers. While enemy horse arche
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `██········` 23% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 23 | `████████··` 79% |
 | Defence | 18 | `██········` 16% |
@@ -21,8 +22,8 @@ Sarmatian Roxolani lancers are the horse archer killers. While enemy horse arche
 |   · defence skill | 13 | `█·········` 14% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 71% |
-| Discipline | impetuous | |
-| Training | trained | |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Trained | |
 | Recruitment cost | 2,396 dn | `███████···` 66% |
 | Upkeep per turn | 965 dn | `█████████·` 87% |
 | Turns to recruit | 3 |  |
@@ -38,8 +39,6 @@ Sarmatian Roxolani lancers are the horse archer killers. While enemy horse arche
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 30 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -49,32 +48,33 @@ Sarmatian Roxolani lancers are the horse archer killers. While enemy horse arche
 | Armour | 5 | — |
 | Defence skill | 13 | — |
 | Shield | 0 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 11 |
+| Hit points | 1 |
 | Mount | light horse |
-| Bonus against mounts | elephant -1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -1 / 0 / -4 / 0 |
-| Heat penalty | 1 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2 x 4.8 / 3.6 x 6.72 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

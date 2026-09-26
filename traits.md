@@ -2,23 +2,21 @@
 
 [← wiki index](/Tarnholm/ris-wiki/wiki/README) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [all units](/Tarnholm/ris-wiki/wiki/units)
 
-Characters in **RTR: Imperium Surrectum** are shaped by **3,874** visible traits — the virtues,
+Characters in **RTR: Imperium Surrectum** are shaped by **3,874** traits — the virtues,
 vices, offices, wounds, habits and reputations that appear on a general's, governor's or
-agent's scroll. Behind them the file also declares **132** hidden bookkeeping traits the player
-never sees; they are counted here and excluded everywhere else.
+agent's scroll.
 
 ## How traits work
 
-- **A trait is a ladder of levels.** Points accumulate through triggers — battles fought,
-  turns idle, buildings raised — and each level shows once its points reach that level's
-  threshold. The 3,874 visible traits carry 5,431 levels between them, fed by 14,381 triggers and
-  25,738 award rules.
-- **Traits pull against each other.** 2,343 of the visible traits name anti-traits: points in
-  one drain the other, so a character drifts toward drink or sobriety, courage or cowardice,
-  never both.
-- **872** traits can pass from father to son at birth.
-- **1,069** trait levels grant an epithet — the "the Great" and "the Mad" a name carries.
-- Some traits are one-way: past a `NoGoingBackLevel`, the ladder no longer goes down.
+- **A trait is a ladder of levels.** A character earns points in a trait from what he does
+  and where he is — battles fought, turns spent idle, buildings raised — and each new level
+  shows once he has enough points for it.
+- **Traits pull against each other.** Points in one drain its opposite, so a character drifts
+  toward drink or sobriety, courage or cowardice, never both.
+- **Some traits run in families.** Sons can inherit them from their father at birth.
+- **Some levels grant an epithet** — the "the Great" and "the Mad" a name carries.
+- **Some traits are one-way.** Once they reach a certain level they cannot drop back; each
+  trait's entry says so where it applies.
 
 ## Where to look
 
@@ -57,25 +55,6 @@ never sees; they are counted here and excluded everywhere else.
 - [**W**](/Tarnholm/ris-wiki/wiki/traits-w) — 20 traits
 - [**Y**](/Tarnholm/ris-wiki/wiki/traits-y) — 1 trait
 - [**Z**](/Tarnholm/ris-wiki/wiki/traits-z) — 1 trait
-
-## What traits touch
-
-The twelve stats trait effects reach most often, across the 3,874 visible traits:
-
-| Stat | Effect lines |
-|---|---:|
-| Management | 1,617 |
-| Influence | 1,025 |
-| Troop Morale | 391 |
-| Command | 323 |
-| Law | 235 |
-| Unrest | 194 |
-| Movement Points | 182 |
-| Personal Security | 180 |
-| Line of Sight | 156 |
-| Bribe Resistance | 134 |
-| Trading | 116 |
-| Tax Collection | 91 |
 
 Who the traits appear on: **2,842** on family members — generals, governors, leaders · **913** on every character, agents included · **56** on admirals · **55** on diplomats · **4** on spies · **4** on assassins.
 

@@ -42,19 +42,10 @@ The work is risky, but for the artisan, each glass is a small victory against th
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Barter or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the glass resource
-- no building tagged `urban_exploits` is built or queued here (`no_other_urban_exploits`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market trader and nobuilding and resource glass and no_other_urban_exploits and requires_gov`
-
-</details>
+- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- Only one urban industry building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -85,18 +76,9 @@ Soon, nobles and merchants alike will clamour to toast in glasses so fine, they 
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Market or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the glass resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market market and nobuilding and resource glass and requires_gov`
-
-</details>
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -129,18 +111,10 @@ This region is now famed for its glassware, known throughout the world for its c
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of 14 factions, listed in the condition below (`advanced_crafts_factions`)
-- Local Market at Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the glass resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `advanced_crafts_factions and building_present_min_level market forum and nobuilding and resource glass and requires_gov`
-
-</details>
+- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -170,34 +144,13 @@ This region may be humble, but its glass is priceless, attracting a price as mag
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of 14 factions, listed in the condition below (`advanced_crafts_factions`)
-- Local Market at Large Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the glass resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `advanced_crafts_factions and building_present_min_level market great_forum and nobuilding and resource glass and requires_gov`
-
-</details>
+- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Glass](/Tarnholm/ris-wiki/wiki/goods-glass)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - +6 trade income
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (4)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `advanced_crafts_factions` | `factions { carthaginian, eastern, anatolian, egyptian, iranian, indian, greek, w_hellenistic, e_hellenistic, roman, ethiopian, arab, libyan, iberian, }` |
-| `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -34,8 +34,8 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 97% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 5,354 dn | `██████████` 98% |
 | Upkeep per turn | 81 dn | `█·········` 5% |
 | Turns to recruit | 4 |  |
@@ -48,8 +48,6 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 | Charge bonus | 38 | 29 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -59,38 +57,38 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 | Armour | 17 | — |
 | Defence skill | 21 | — |
 | Shield | 0 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 15 |
+| Hit points | 1 |
 | Mount | hetairoi horse |
 | Ground: scrub / sand / forest / snow | -6 / -1 / -8 / -1 |
-| Heat penalty | 4 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.85 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 6 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 4 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** A unit suitable for a general · Powerful charge
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `general_unit`, `extremely_hardy`, `power_charge`
-
-</details>
 
 ## Who can recruit it
 
 A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
 
-[Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+[Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

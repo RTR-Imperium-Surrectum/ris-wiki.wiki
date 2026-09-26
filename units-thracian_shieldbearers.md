@@ -24,7 +24,7 @@ This unit is further armed with xiphos swords like those found at the Zimnica ne
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 16 | `███████···` 68% |
 | Defence | 30 | `████······` 44% |
@@ -32,8 +32,8 @@ This unit is further armed with xiphos swords like those found at the Zimnica ne
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 1,984 dn | `█████·····` 49% |
 | Upkeep per turn | 726 dn | `███████···` 69% |
 | Turns to recruit | 2 |  |
@@ -46,8 +46,6 @@ This unit is further armed with xiphos swords like those found at the Zimnica ne
 | Charge bonus | 16 | — |
 | Type | melee · blade | — |
 | Damage | slashing | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | — |
 
 ### Defence
 
@@ -57,31 +55,32 @@ This unit is further armed with xiphos swords like those found at the Zimnica ne
 | Armour | 3 | — |
 | Defence skill | 22 | — |
 | Shield | 5 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.98 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.98 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `extremely_hardy`
-
-</details>
 
 ## Who can recruit it
 

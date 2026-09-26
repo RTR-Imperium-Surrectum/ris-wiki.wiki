@@ -35,20 +35,18 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**1** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-1) |
 | Terrain | [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) |
 | Climate | [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid) |
-| Port | [Port level 0](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-0) |
+| Port | [No natural harbour](/Tarnholm/ris-wiki/wiki/tags-ports#no-natural-harbour) |
+| Mine deposits | Gold (quantity 2) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (3)</summary>
+<summary>Which recruitment zones and homelands this region counts as (2)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Arab](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#arab), [Egyptian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#egyptian), [Cyrenaica early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cyrenaica-early) |
 | Cultural homeland | [Egyptian](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#egyptian) |
-| Geography and gating | Has mine deposits, Qty gold 2 |
 
 </details>
 

@@ -20,7 +20,7 @@ According to some authors Rhodes, too, possessed an ephebeia at least from the t
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 89% |
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 29 | `████······` 41% |
@@ -28,8 +28,8 @@ According to some authors Rhodes, too, possessed an ephebeia at least from the t
 |   · defence skill | 27 | `████████··` 84% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 11% |
-| Discipline | low | |
-| Training | untrained | |
+| Discipline | Low | |
+| Training | Untrained | |
 | Recruitment cost | 1,505 dn | `██········` 18% |
 | Upkeep per turn | 551 dn | `███·······` 28% |
 | Turns to recruit | 2 |  |
@@ -42,8 +42,7 @@ According to some authors Rhodes, too, possessed an ephebeia at least from the t
 | Charge bonus | 3 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | light_spear · spear_bonus_8 | — |
-| Min delay between blows | 25 | — |
+| Properties | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry | — |
 
 ### Defence
 
@@ -53,31 +52,32 @@ According to some authors Rhodes, too, possessed an ephebeia at least from the t
 | Armour | 2 | — |
 | Defence skill | 27 | — |
 | Shield | 0 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -2 / 0 / -4 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.82 |
-| Formation: close / loose | 1.1 x 1.3 / 2.2 x 2.6 · 5 ranks · square |
-| Men per unit | 60 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.82 |
+| Spacing between men: close / loose | 1.1 × 1.3 m / 2.2 × 2.6 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (3)</summary>
-
-`sea_faring`, `hide_forest`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

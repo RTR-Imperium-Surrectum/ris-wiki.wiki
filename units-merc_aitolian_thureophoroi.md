@@ -24,7 +24,7 @@ The preferred usage of the thureos shield for skirmishers can be explained by it
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 35 | `██████····` 59% |
@@ -32,11 +32,9 @@ The preferred usage of the thureos shield for skirmishers can be explained by it
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 2,358 dn | `██████····` 64% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 575 dn | `████······` 35% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -49,8 +47,7 @@ The preferred usage of the thureos shield for skirmishers can be explained by it
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | light_spear · spear_bonus_8 |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
 
 ### Defence
 
@@ -60,31 +57,32 @@ The preferred usage of the thureos shield for skirmishers can be explained by it
 | Armour | 7 | — |
 | Defence skill | 23 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.04 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 1.04 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `extremely_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -103,8 +101,5 @@ Some pools additionally restrict it to [Knossos](/Tarnholm/ris-wiki/wiki/faction
 [Acheloos](/Tarnholm/ris-wiki/wiki/regions-Acheloos) · [Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aitolia) · [Akarnania](/Tarnholm/ris-wiki/wiki/regions-Akarnania) · [Amphilochia](/Tarnholm/ris-wiki/wiki/regions-Amphilochia) · [Minoa](/Tarnholm/ris-wiki/wiki/regions-Minoa) · [Ozolia Lokris](/Tarnholm/ris-wiki/wiki/regions-Ozolia_Lokris)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

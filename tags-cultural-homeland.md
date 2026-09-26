@@ -2,18 +2,10 @@
 
 [← reference tables](/Tarnholm/ris-wiki/wiki/tags) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-A homeland tag marks the region a faction comes from. **222** of them exist, one per
-faction with a homeland, and between them they cover **555** of the
-1,312 regions on the map.
+A homeland is the land a faction comes from. Every homeland does the same thing:
 
-**They all do the same thing, and the effect is not per-tag.** Each one exists so the mod can
-write a paired condition — `requires factions { massalia, } and hidden_resource
-homeland_massaliote` — and all 222 of those pairs are or-ed together into one
-`homeland` condition. That condition is what has consequences:
-
-- **It is required by [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd).** A faction can only install that government in its own homeland, and that level carries 2,926 recruit lines of its own.
-- **It blocks 7 other levels**: [Abandon Settlement](/Tarnholm/ris-wiki/wiki/buildings-liberation), [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Local Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-autonomous_mint). Your own homeland cannot be given a lesser government, made a colony, or given a local mint.
-- The tag only counts **for the faction it belongs to**. Anyone else holding the region gets nothing from it — the condition tests the owner as well as the tag.
+- **Only the faction the homeland belongs to benefits, and only it can install the [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) government there.** Anyone else holding the region gets nothing from it.
+- **In your own homeland you cannot build** [Abandon Settlement](/Tarnholm/ris-wiki/wiki/buildings-liberation), [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Small Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Large Colony](/Tarnholm/ris-wiki/wiki/buildings-colony), [Local Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-autonomous_mint). It cannot be given a lesser government, made a colony, or given a local mint.
 
 | Homeland | Faction | Regions |
 |---|---|---:|
@@ -873,7 +865,7 @@ Regions: [Liburnia](/Tarnholm/ris-wiki/wiki/regions-Liburnia) · [Liburnia Orien
 ## Libyan
 
 The homeland of **Libyans**.
-**No region carries this tag**, so it can never be satisfied as the mod ships.
+No region is this homeland at the start of the campaign.
 
 ## Lihyanite
 

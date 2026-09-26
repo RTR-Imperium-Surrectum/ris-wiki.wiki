@@ -28,7 +28,7 @@ In the course of the 3rd century BC, most of the Arcadian cities joined the Acha
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 21 | `██········` 22% |
@@ -36,11 +36,9 @@ In the course of the 3rd century BC, most of the Arcadian cities joined the Acha
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
-| Discipline | low | |
-| Training | untrained | |
-| Recruitment cost | 1,587 dn | `██········` 23% |
+| Discipline | Low | |
+| Training | Untrained | |
 | Upkeep per turn | 387 dn | `█·········` 14% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -53,8 +51,7 @@ In the course of the 3rd century BC, most of the Arcadian cities joined the Acha
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -64,31 +61,32 @@ In the course of the 3rd century BC, most of the Arcadian cities joined the Acha
 | Armour | 5 | — |
 | Defence skill | 14 | — |
 | Shield | 2 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.9 |
-| Formation: close / loose | 1.1 x 2.6 / 1.98 x 4.68 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.9 |
+| Spacing between men: close / loose | 1.1 × 2.6 m / 1.98 × 4.68 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -107,8 +105,5 @@ Some pools additionally restrict it to [Gortyn](/Tarnholm/ris-wiki/wiki/factions
 [Achaia](/Tarnholm/ris-wiki/wiki/regions-Achaia) · [Anatolike Achaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Achaia) · [Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gortynia) · [Hesperos Achaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Achaia) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia) · [Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lyttos) · [Sikyonia](/Tarnholm/ris-wiki/wiki/regions-Sikyonia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -24,7 +24,7 @@ Our Phrygian javelinmen represent the equipment with short spears and javelins d
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 18 | `██········` 16% |
@@ -32,11 +32,9 @@ Our Phrygian javelinmen represent the equipment with short spears and javelins d
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 4 | `█·········` 0% |
-| Discipline | impetuous | |
-| Training | untrained | |
-| Recruitment cost | 1,226 dn | `█·········` 8% |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Untrained | |
 | Upkeep per turn | 299 dn | `█·········` 9% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -49,8 +47,7 @@ Our Phrygian javelinmen represent the equipment with short spears and javelins d
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | light_spear · spear_bonus_8 |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
 
 ### Defence
 
@@ -60,31 +57,32 @@ Our Phrygian javelinmen represent the equipment with short spears and javelins d
 | Armour | 2 | — |
 | Defence skill | 14 | — |
 | Shield | 2 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 8 / 0 / 7 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.84 |
-| Formation: close / loose | 1.1 x 2.6 / 1.98 x 4.68 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.84 |
+| Spacing between men: close / loose | 1.1 × 2.6 m / 1.98 × 4.68 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -101,8 +99,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Aizanitis](/Tarnholm/ris-wiki/wiki/regions-Aizanitis) · [Anatolike Phrygia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Phrygia) · [Charonia](/Tarnholm/ris-wiki/wiki/regions-Charonia) · [Dorylaia](/Tarnholm/ris-wiki/wiki/regions-Dorylaia) · [Korbeous](/Tarnholm/ris-wiki/wiki/regions-Korbeous) · [Megale Phrygia](/Tarnholm/ris-wiki/wiki/regions-Megale_Phrygia) · [Mlaundos](/Tarnholm/ris-wiki/wiki/regions-Mlaundos) · [Orgasia](/Tarnholm/ris-wiki/wiki/regions-Orgasia) · [Paroreia Phrygia](/Tarnholm/ris-wiki/wiki/regions-Paroreia_Phrygia) · [Pessinountis](/Tarnholm/ris-wiki/wiki/regions-Pessinountis) · [Synnadia](/Tarnholm/ris-wiki/wiki/regions-Synnadia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

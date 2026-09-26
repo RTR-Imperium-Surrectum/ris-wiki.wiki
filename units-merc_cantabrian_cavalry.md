@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** missile · **Category:** cavalry
+**Class:** missile · **Category:** cavalry · **Men per unit:** 32
 
 ## Description
 
@@ -16,6 +16,7 @@ Cantabrian cavalry are javelin-armed mounted skirmishers who can strike quickly 
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `██········` 23% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 16 | `█·········` 10% |
@@ -23,11 +24,9 @@ Cantabrian cavalry are javelin-armed mounted skirmishers who can strike quickly 
 |   · defence skill | 12 | `█·········` 10% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 1,986 dn | `█████·····` 49% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 533 dn | `██········` 24% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -40,8 +39,7 @@ Cantabrian cavalry are javelin-armed mounted skirmishers who can strike quickly 
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -51,31 +49,32 @@ Cantabrian cavalry are javelin-armed mounted skirmishers who can strike quickly 
 | Armour | 2 | — |
 | Defence skill | 12 | — |
 | Shield | 2 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -3 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -92,8 +91,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Cantabria](/Tarnholm/ris-wiki/wiki/regions-Cantabria) · [Cantabria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Cantabria_Meridionalis)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

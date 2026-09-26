@@ -28,8 +28,8 @@ The Odrysian cavalry, fighting as hippakontistai, was armed with javelins of cor
 |   · defence skill | 11 | `█·········` 6% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 8 | `██········` 19% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 1,340 dn | `█·········` 11% |
 | Upkeep per turn | 539 dn | `██········` 24% |
 | Turns to recruit | 2 |  |
@@ -45,8 +45,7 @@ The Odrysian cavalry, fighting as hippakontistai, was armed with javelins of cor
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -56,32 +55,32 @@ The Odrysian cavalry, fighting as hippakontistai, was armed with javelins of cor
 | Armour | 3 | — |
 | Defence skill | 11 | — |
 | Shield | 3 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -3 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.89 |
-| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

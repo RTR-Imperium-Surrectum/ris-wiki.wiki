@@ -34,8 +34,8 @@ Even though the Macedonians entered Asia as conquerors, they, or at least their 
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 3,244 dn | `█████████·` 88% |
 | Upkeep per turn | 1,306 dn | `██████████` 98% |
 | Turns to recruit | 4 |  |
@@ -53,8 +53,6 @@ Even though the Macedonians entered Asia as conquerors, they, or at least their 
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 25 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -64,31 +62,30 @@ Even though the Macedonians entered Asia as conquerors, they, or at least their 
 | Armour | 16 | — |
 | Defence skill | 22 | — |
 | Shield | 0 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | hetairoi horse |
-| Bonus against mounts | elephant -1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
-| Heat penalty | 2 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.2 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
-
+| Formations | Square · Wedge |
 
 <details>
-<summary>The full attribute list (3)</summary>
+<summary>Technical stats</summary>
 
-`sea_faring`, `hide_forest`, `extremely_hardy`
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
 
 </details>
+
 
 ## Who can recruit it
 

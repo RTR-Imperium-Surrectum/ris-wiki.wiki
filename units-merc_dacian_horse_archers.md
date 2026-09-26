@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** missile · **Category:** cavalry
+**Class:** missile · **Category:** cavalry · **Men per unit:** 32
 
 ## Description
 
@@ -16,6 +16,7 @@ Dacians are good horse archers, well able to inflict losses as they harass enemi
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `██········` 23% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 19 | `███████···` 73% |
 | Defence | 19 | `██········` 18% |
@@ -23,11 +24,9 @@ Dacians are good horse archers, well able to inflict losses as they harass enemi
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 2,980 dn | `████████··` 83% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 800 dn | `████████··` 77% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -40,8 +39,6 @@ Dacians are good horse archers, well able to inflict losses as they harass enemi
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 25 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -51,32 +48,33 @@ Dacians are good horse archers, well able to inflict losses as they harass enemi
 | Armour | 4 | — |
 | Defence skill | 15 | — |
 | Shield | 0 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 10 |
+| Hit points | 1 |
 | Mount | medium horse |
-| Bonus against mounts | elephant -1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -1 / 0 / -5 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -95,8 +93,5 @@ Some pools additionally restrict it to [Asti](/Tarnholm/ris-wiki/wiki/factions-a
 [Albocensia](/Tarnholm/ris-wiki/wiki/regions-Albocensia) · [Albocensia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Albocensia_Orientalis) · [Ansamenia](/Tarnholm/ris-wiki/wiki/regions-Ansamenia) · [Apula](/Tarnholm/ris-wiki/wiki/regions-Apula) · [Arpia](/Tarnholm/ris-wiki/wiki/regions-Arpia) · [Biephia](/Tarnholm/ris-wiki/wiki/regions-Biephia) · [Biessia](/Tarnholm/ris-wiki/wiki/regions-Biessia) · [Buridavensia](/Tarnholm/ris-wiki/wiki/regions-Buridavensia) · [Buridavensia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Buridavensia_Meridionalis) · [Carpiania](/Tarnholm/ris-wiki/wiki/regions-Carpiania) · [Caucoensia](/Tarnholm/ris-wiki/wiki/regions-Caucoensia) · [Ceiagisia](/Tarnholm/ris-wiki/wiki/regions-Ceiagisia) · [Coisstobocia](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia) · [Coisstobocia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Meridionalis) · [Coisstobocia Transmontana](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Transmontana) · [Cotensia](/Tarnholm/ris-wiki/wiki/regions-Cotensia) · [Dacia](/Tarnholm/ris-wiki/wiki/regions-Dacia) · [Getaia](/Tarnholm/ris-wiki/wiki/regions-Getaia) · [Hesperos Getaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Getaia) · [Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia) · [Krobyzia](/Tarnholm/ris-wiki/wiki/regions-Krobyzia) · [Napocaea](/Tarnholm/ris-wiki/wiki/regions-Napocaea) · [Notia Bithynia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bithynia) · [Piephigia](/Tarnholm/ris-wiki/wiki/regions-Piephigia) · [Potulatensia](/Tarnholm/ris-wiki/wiki/regions-Potulatensia) · [Predavensia](/Tarnholm/ris-wiki/wiki/regions-Predavensia) · [Ratiariai](/Tarnholm/ris-wiki/wiki/regions-Ratiariai) · [Rhatacensia](/Tarnholm/ris-wiki/wiki/regions-Rhatacensia) · [Saldensia](/Tarnholm/ris-wiki/wiki/regions-Saldensia) · [Sensia](/Tarnholm/ris-wiki/wiki/regions-Sensia) · [Skaia](/Tarnholm/ris-wiki/wiki/regions-Skaia) · [Triballia](/Tarnholm/ris-wiki/wiki/regions-Triballia) · [Trogodytaia](/Tarnholm/ris-wiki/wiki/regions-Trogodytaia) · [Tyragetia](/Tarnholm/ris-wiki/wiki/regions-Tyragetia) · [Tyrasia](/Tarnholm/ris-wiki/wiki/regions-Tyrasia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

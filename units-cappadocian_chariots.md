@@ -6,13 +6,11 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 18
 
-> This unit has no written description in the mod yet.
-
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 18 | `█·········` 6% |
+| Men per unit | 18 | `█·········` 7% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 11 | `████······` 39% |
 | Defence | 24 | `███·······` 27% |
@@ -20,8 +18,8 @@
 |   · defence skill | 19 | `█████·····` 45% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 3,870 dn | `█████████·` 91% |
 | Upkeep per turn | 1,416 dn | `██████████` 98% |
 | Turns to recruit | 3 |  |
@@ -39,8 +37,7 @@
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | ap · launching |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | Armour-piercing (counts only half the target's armour) · may throw men into the air |
 
 ### Defence
 
@@ -50,33 +47,33 @@
 | Armour | 5 | 14 |
 | Defence skill | 19 | 8 |
 | Shield | 0 | — |
-| Material | flesh | metal |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 · scythed chariot 8 |
 | Mount | scythed chariot |
-| Bonus against mounts | horse -35, chariot -35 |
+| Modifier against mounts | horse -35 · chariot -35 |
 | Ground: scrub / sand / forest / snow | -8 / -4 / -8 / -4 |
-| Heat penalty | 3 |
 | Charge distance | 60 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 22.1 |
-| Formation: close / loose | 10 x 12 / 15 x 18 · 2 ranks · square |
-| Men per unit | 18 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 3 |
+| Spacing between men: close / loose | 10 × 12 m / 15 × 18 m |
+| Default ranks | 2 |
+
+</details>
 
 
 **In battle:** Frighten nearby enemy infantry
 
-<details>
-<summary>The full attribute list (2)</summary>
-
-`sea_faring`, `frighten_foot`
-
-</details>
 
 ## Who can recruit it
 

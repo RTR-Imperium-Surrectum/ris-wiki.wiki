@@ -24,8 +24,8 @@ In their armament, the Spartan bodyguards (hippeis) were no different than the r
 |   · defence skill | 40 | `██████████` 100% |
 |   · shield | 7 | `█████████·` 92% |
 | Morale | 17 | `██████████` 100% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 16,327 dn | `██████████` 100% |
 | Upkeep per turn | 224 dn | `█·········` 7% |
 | Turns to recruit | 4 |  |
@@ -38,8 +38,7 @@ In their armament, the Spartan bodyguards (hippeis) were no different than the r
 | Charge bonus | 16 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | light_spear · spear_bonus_8 | — |
-| Min delay between blows | 25 | — |
+| Properties | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry | — |
 
 ### Defence
 
@@ -49,31 +48,32 @@ In their armament, the Spartan bodyguards (hippeis) were no different than the r
 | Armour | 11 | — |
 | Defence skill | 40 | — |
 | Shield | 7 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -1 / -1 / -4 / -1 |
-| Heat penalty | 3 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.28 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 20 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 3 |
+| Collision mass per man (1.0 is normal) | 1.28 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** A unit suitable for a general
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `general_unit`, `extremely_hardy`
-
-</details>
 
 ## Who can recruit it
 

@@ -9,12 +9,14 @@ around him, and members can be traded between characters who meet.
 
 ## How retinue works
 
-- **A member arrives by trigger or by script.** 1,805 triggers with 1,807 grant rules bring
-  985 of the 1,118; the other 133 come from the campaign script and events.
-- **788** members' acquisition is conditioned on the character's traits — the drunkard
-  attracts drinking companions, the scholar attracts philosophers. Those pages link both ways.
-- **275** are unique: one in the world at a time.
-- **843** exclude other members — rival followers who will not share a tent.
+- **Most members are earned in play.** They join a character when he does the right thing in
+  the right place — wins a battle, governs a city with a school, holds an office. A few are
+  granted only by events.
+- **Traits attract retinue.** What a character is shapes who seeks him out — the drunkard
+  attracts drinking companions, the scholar attracts philosophers. Trait and retinue pages
+  link both ways.
+- **Some members are unique:** only one exists in the world at a time.
+- **Some members exclude others** — rival followers who will not share a tent.
 
 ## Where to look
 
@@ -50,22 +52,5 @@ around him, and members can be traded between characters who meet.
 - [**X**](/Tarnholm/ris-wiki/wiki/ancillaries-x) — 4 members
 - [**Y**](/Tarnholm/ris-wiki/wiki/ancillaries-y) — 1 member
 - [**Z**](/Tarnholm/ris-wiki/wiki/ancillaries-z) — 10 members
-
-## What retinue touches
-
-| Stat | Effect lines |
-|---|---:|
-| Influence | 387 |
-| Management | 277 |
-| Command | 178 |
-| Law | 149 |
-| Naval Command | 115 |
-| Trading | 93 |
-| Troop Morale | 93 |
-| Unrest | 91 |
-| Fertility | 69 |
-| Personal Security | 63 |
-| Training Units | 58 |
-| Farming | 55 |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

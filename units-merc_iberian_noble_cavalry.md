@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** missile · **Category:** cavalry
+**Class:** missile · **Category:** cavalry · **Men per unit:** 32
 
 ## Description
 
@@ -16,6 +16,7 @@ The East was renowned for its horse-archers, and these one may have strongly par
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 23 | `████████··` 79% |
 | Defence | 27 | `████······` 35% |
@@ -23,11 +24,9 @@ The East was renowned for its horse-archers, and these one may have strongly par
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 3,969 dn | `█████████·` 92% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 1,065 dn | `█████████·` 92% |
-| Turns to recruit | 4 |  |
 
 ### Weapons
 
@@ -40,8 +39,6 @@ The East was renowned for its horse-archers, and these one may have strongly par
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 25 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -51,32 +48,33 @@ The East was renowned for its horse-archers, and these one may have strongly par
 | Armour | 12 | — |
 | Defence skill | 15 | — |
 | Shield | 0 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 11 |
+| Hit points | 1 |
 | Mount | generals horse |
-| Bonus against mounts | elephant -1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
-| Heat penalty | 1 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2 x 4.8 / 3.6 x 6.72 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -95,8 +93,5 @@ Some pools additionally restrict it to [Pontus](/Tarnholm/ris-wiki/wiki/factions
 [Chorzene](/Tarnholm/ris-wiki/wiki/regions-Chorzene) · [Hesperos Iberia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Iberia) · [Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberia) · [Kambysene-Gogarene](/Tarnholm/ris-wiki/wiki/regions-Kambysene-Gogarene) · [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

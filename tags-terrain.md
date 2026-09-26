@@ -6,8 +6,6 @@ Every region on the map carries one terrain tag. Terrain decides which of the mo
 land-use chains you may build — farms, irrigated farming, rainfed farming, the four
 pastoralism chains, qanats, marsh reclamation — and several of them carry a standing penalty.
 
-**13** values. 13 have an effect established in the files; 0 do not.
-
 | Terrain | Regions | Builds | Blocks | Effects | Units |
 |---|---:|---:|---:|---:|---:|
 | [Desert](#desert) | 87 | 9 | 9 | 5 | — |

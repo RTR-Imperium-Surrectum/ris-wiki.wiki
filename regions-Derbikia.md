@@ -34,20 +34,17 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**2** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-2) |
 | Terrain | [Steppe](/Tarnholm/ris-wiki/wiki/tags-terrain#steppe) |
 | Climate | [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid) |
-| Irrigation | [Irrigation aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-aquifer) |
-| Port | [Port level 0](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-0) |
+| Water source | [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer) |
+| Port | [No natural harbour](/Tarnholm/ris-wiki/wiki/tags-ports#no-natural-harbour) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (2)</summary>
+<summary>Which recruitment zones and homelands this region counts as (1)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Persian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#persian), [Asian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#asian) |
-| Geography and gating | Upper satrapies |
 
 </details>
 

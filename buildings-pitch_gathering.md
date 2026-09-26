@@ -37,18 +37,9 @@ At this remote site workers gather the mysterious and usefull substances that ca
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the pitch resource
-- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and resource pitch and no_other_heavy_ind and requires_gov`
-
-</details>
+- The region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch)
+- Only one heavy industry building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -73,18 +64,9 @@ The pitch that is gathered here was previously directly brought to town, but now
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Barter or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the pitch resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market trader and nobuilding and resource pitch and requires_gov`
-
-</details>
+- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -94,10 +76,10 @@ The pitch that is gathered here was previously directly brought to town, but now
 - -1 public order (happiness)
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in some circumstances</summary>
 
-- construction cost bonus defensive +10 — only when `hidden_resource aor_babylonian or hidden_resource assyrian`
-- Additional cost reduction for walls in Mesopotamia as pitch is used as a mortar for their fortifications — only when `hidden_resource aor_babylonian or hidden_resource assyrian`
+- construction cost bonus defensive +10 — only when the region is in the [Babylonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) area of recruitment
+- Additional cost reduction for walls in Mesopotamia as pitch is used as a mortar for their fortifications — only when the region is in the [Babylonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) area of recruitment
 
 </details>
 
@@ -119,19 +101,10 @@ All over the coasts great shipyards turn out and maintain numerous warships and 
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Market or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the pitch resource
-- anywhere in your empire does not have the hidden resource `pitch_supply_built` (`not_pitch_supply_built`)
-- Direct Rule or Homeland
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market market and nobuilding and resource pitch and not_pitch_supply_built and direct_govs`
-
-</details>
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch)
+- No [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
@@ -142,24 +115,10 @@ All over the coasts great shipyards turn out and maintain numerous warships and 
 - (Faction) Ports gain +1 special attack for ships and slingers (does not stack with local pitch, but can stack with hemp and timber on higher level ports)
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in some circumstances</summary>
 
-- construction cost bonus defensive +15 — only when `hidden_resource aor_babylonian or hidden_resource assyrian`
-- Additional cost reduction for walls in Mesopotamia as pitch is used as a mortar for their fortifications — only when `hidden_resource aor_babylonian or hidden_resource assyrian`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (5)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `direct_govs` | `building_present governmentC or building_present governmentD` |
-| `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_pitch_supply_built` | `not hidden_resource pitch_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
+- construction cost bonus defensive +15 — only when the region is in the [Babylonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) area of recruitment
+- Additional cost reduction for walls in Mesopotamia as pitch is used as a mortar for their fortifications — only when the region is in the [Babylonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) area of recruitment
 
 </details>
 

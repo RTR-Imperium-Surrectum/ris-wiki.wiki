@@ -36,22 +36,20 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**8** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-8) |
 | Terrain | [Grassland](/Tarnholm/ris-wiki/wiki/tags-terrain#grassland) |
 | Climate | [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) |
-| Irrigation | [Irrigation springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-springs) |
-| Port | [Port level 2](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-2) |
-| Hazards and river trade | [Rivertrade](/Tarnholm/ris-wiki/wiki/tags-hazards-and-river-trade#rivertrade) |
+| Water source | [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs) |
+| Port | [Natural harbour up to Shipwright](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright) |
+| River trade | [Navigable river](/Tarnholm/ris-wiki/wiki/tags-hazards-and-river-trade#navigable-river) |
+| Mine deposits | Iron (quantity 2) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (3)</summary>
+<summary>Which recruitment zones and homelands this region counts as (2)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Volcaean](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#volcaean), [Gallic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic), [Alaudae early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#alaudae-early) |
 | Cultural homeland | [Volcaean](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#volcaean) |
-| Geography and gating | Has mine deposits, Qty iron 2 |
 
 </details>
 

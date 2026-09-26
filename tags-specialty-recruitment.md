@@ -2,11 +2,8 @@
 
 [← reference tables](/Tarnholm/ris-wiki/wiki/tags) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Five zones that mark a kind of soldier or a military era rather than a place. Provincia's own
-region panel keeps them on a separate tab and the region pages give them their own row, so they
-get their own page here too. Mechanically they are ordinary recruitment zones.
-
-**5** zones, covering **5** distinct units. 4 unlock at least one unit; 5 cover at least one region. **1** unlock nothing: Camillan.
+Five zones that mark a kind of soldier or a military era rather than a place. They work like
+any other recruitment zone.
 
 | Zone | Units | Regions |
 |---|---:|---:|
@@ -22,7 +19,7 @@ get their own page here too. Mechanically they are ordinary recruitment zones.
 
 ![Regions carrying Camillan](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-8ff5b2e06841.webp)
 
-**No unit is gated on this zone.** 41 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
+**No unit is recruited through this zone** in the current version.
 
 <details>
 <summary>Regions in this zone (41)</summary>

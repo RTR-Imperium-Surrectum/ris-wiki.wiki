@@ -26,8 +26,6 @@ Costs in denarii, build time in turns.
 
 The rule of law reigns in this city and every ne'er-do-well knowns that only one misstepp can lead them in front of the magistrate. While each man may present his case as best as he can before this lawgiver mercy is never in great supply.
 
-_Wording varies by culture: 5 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 5,000 denarii |
@@ -37,31 +35,22 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `civic` is built or queued here (`no_other_civic`)
-- Local Market at Forum or above is built here
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and requires_gov and no_other_civic and building_present_min_level market forum`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one civic building per settlement: no other may already be built or being built here
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 
 **What it does**
 
-- taxable income -8 to -4, scaling with settlement size
+- taxable income -8 to -4, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in some circumstances</summary>
 
-- +2 public order (law) — only when `indirect_govs`
-- +3 public order (law) — only when `direct_govs`
-- +1 public order (happiness) — only when `indirect_govs`
-- Local law (client state or indirect rule): gives a happiness bonus but a decreased law bonus — only when `indirect_govs`
-- State law (homeland or direct rule): gives increased law bonus and culture conversion — only when `direct_govs`
+- +2 public order (law) — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) is built here
+- +3 public order (law) — only when [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- +1 public order (happiness) — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) is built here
+- Local law (client state or indirect rule): gives a happiness bonus but a decreased law bonus — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) is built here
+- State law (homeland or direct rule): gives increased law bonus and culture conversion — only when [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
 
 </details>
 
@@ -73,8 +62,6 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 
 In this great basilica many officials sit in judgement on matters from the most mundane contract disputes to the most profound matters of state. Each lawsuit is treated as a matter of religion. In the portico's of the court lawyers can be found to plead any case no matter their merit. While laws are codified and set in stone it is still as much a matter of retorical art whether one can get away with misdeeds or get there way in a dispute. Yet as long as the people feel they are protected by law the city benefits greatly.
 
-_Wording varies by culture: 2 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 10,000 denarii |
@@ -84,38 +71,30 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of `carthaginian, eastern, anatolian, egyptian, iranian, indian, greek, w_hellenistic, e_hellenistic, roman, iberian` (`written_law_factions`)
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `civic` is built or queued here (`no_other_civic`)
-- Local Market at Forum or above is built here
-- Indirect Rule
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `written_law_factions and nobuilding and requires_gov and no_other_civic and building_present_min_level market forum and gov_tier_2`
-
-</details>
+- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one civic building per settlement: no other may already be built or being built here
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb)
 
 **What it does**
 
-- taxable income -12 to -8, scaling with settlement size
+- taxable income -12 to -8, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 11 effects that apply only in the circumstances shown</summary>
+<summary>Show 11 effects that apply only in some circumstances</summary>
 
-- +3 public order (law) — only when `indirect_govs and not paper_resource and written_law_factions`
-- +4 public order (law) — only when `direct_govs and not paper_resource and written_law_factions`
-- +4 public order (law) — only when `indirect_govs and paper_resource and written_law_factions`
-- +5 public order (law) — only when `direct_govs and paper_resource and written_law_factions`
-- +2 public order (law) — only when `indirect_govs and not written_law_factions`
-- +3 public order (law) — only when `direct_govs and not written_law_factions`
-- +2 public order (happiness) — only when `indirect_govs and written_law_factions`
-- Local law (client state or indirect rule): gives a happiness bonus but a decreased law bonus — only when `indirect_govs`
-- State law (homeland or direct rule): gives increased law bonus and culture conversion — only when `direct_govs`
-- Additional law bonus due to paper resources: papyrus or parchment(livestock) — only when `paper_resource and written_law_factions`
-- No additional law bonus due to lack of paper resources: papyrus or parchment(livestock) — only when `not paper_resource and written_law_factions`
+- +3 public order (law) — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) is built here, the region has no [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), neither [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) nor [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built anywhere in your empire and you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- +4 public order (law) — only when [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here, the region has no [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), neither [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) nor [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built anywhere in your empire and you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- +4 public order (law) — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) is built here, and either the region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), or [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) or [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built somewhere in your empire, and you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- +5 public order (law) — only when [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here, and either the region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), or [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) or [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built somewhere in your empire, and you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- +2 public order (law) — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) is built here and you do not play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- +3 public order (law) — only when [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here and you do not play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- +2 public order (happiness) — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) is built here and you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- Local law (client state or indirect rule): gives a happiness bonus but a decreased law bonus — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) is built here
+- State law (homeland or direct rule): gives increased law bonus and culture conversion — only when [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- Additional law bonus due to paper resources: papyrus or parchment(livestock) — only when either the region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), or [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) or [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built somewhere in your empire, and you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- No additional law bonus due to lack of paper resources: papyrus or parchment(livestock) — only when the region has no [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), neither [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) nor [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built anywhere in your empire and you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
 
 </details>
 
@@ -124,29 +103,29 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 <details>
 <summary>Show the 23 beliefs</summary>
 
-- Aeolian +1
-- Arcadian +1
-- Armenian +1
-- Assyrian +1
-- Bosporan +1
-- Cappadocian +1
-- Carian +1
-- Cilician +1
-- Dorian +1
-- Epirote +1
-- Greco-Bactrian +1
-- Indian +1
-- Ionian +1
-- Iranian +1
-- Italic +1
-- Judaean +1
-- Lycian +1
-- Macedonian +1
-- Mesopotamian +1
-- Northwest Greek +1
-- Paphlagonian +1
-- Phoenician +1
-- Pisidian +1
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +1
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +1
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +1
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +1
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +1
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +1
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +1
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +1
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +1
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +1
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +1
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +1
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +1
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +1
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +1
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +1
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +1
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +1
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +1
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +1
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +1
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +1
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +1
 
 </details>
 
@@ -158,8 +137,6 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 In these great halls many legal matters are considered and rendered judgement upon by the highest elected judiciary officials. At times a lawsuit may even be considered a matter of state and brought before the consuls themselves, as the highest legal authority of the Republic. While it may be a place no citizen necessarily wants to end up, its presence is a great reassurence to the law-abiding and the honest. While the bodies of the less abiding and less honest fill the cells, the torture chambers and end up hung on crosses at the city entrance.
 
-_Wording varies by culture: 2 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 15,000 denarii |
@@ -168,38 +145,30 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of `carthaginian, eastern, anatolian, egyptian, iranian, indian, greek, w_hellenistic, e_hellenistic, roman, iberian` (`written_law_factions`)
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `civic` is built or queued here (`no_other_civic`)
-- Local Market at Large Forum or above is built here
-- Direct Rule or Homeland
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `written_law_factions and nobuilding and requires_gov and no_other_civic and building_present_min_level market great_forum and direct_govs`
-
-</details>
+- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one civic building per settlement: no other may already be built or being built here
+- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
-- taxable income -16 to -12, scaling with settlement size
+- taxable income -16 to -12, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 11 effects that apply only in the circumstances shown</summary>
+<summary>Show 11 effects that apply only in some circumstances</summary>
 
-- +3 public order (law) — only when `indirect_govs and not paper_resource and written_law_factions`
-- +5 public order (law) — only when `direct_govs and not paper_resource and written_law_factions`
-- +5 public order (law) — only when `indirect_govs and paper_resource and written_law_factions`
-- +7 public order (law) — only when `direct_govs and paper_resource and written_law_factions`
-- +1 public order (law) — only when `indirect_govs and not written_law_factions`
-- +2 public order (law) — only when `direct_govs and not written_law_factions`
-- +2 public order (happiness) — only when `indirect_govs and written_law_factions`
-- Local law (client state or indirect rule): gives a happiness bonus but a decreased law bonus — only when `indirect_govs`
-- State law (homeland or direct rule): gives increased law bonus and culture conversion — only when `direct_govs`
-- Additional law bonus due to paper resources: papyrus or parchment(livestock) — only when `paper_resource and written_law_factions`
-- No additional law bonus due to lack of paper resources: papyrus or parchment(livestock) — only when `not paper_resource and written_law_factions`
+- +3 public order (law) — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) is built here, the region has no [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), neither [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) nor [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built anywhere in your empire and you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- +5 public order (law) — only when [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here, the region has no [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), neither [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) nor [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built anywhere in your empire and you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- +5 public order (law) — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) is built here, and either the region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), or [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) or [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built somewhere in your empire, and you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- +7 public order (law) — only when [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here, and either the region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), or [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) or [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built somewhere in your empire, and you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- +1 public order (law) — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) is built here and you do not play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- +2 public order (law) — only when [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here and you do not play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- +2 public order (happiness) — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) is built here and you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- Local law (client state or indirect rule): gives a happiness bonus but a decreased law bonus — only when [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) is built here
+- State law (homeland or direct rule): gives increased law bonus and culture conversion — only when [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- Additional law bonus due to paper resources: papyrus or parchment(livestock) — only when either the region has [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), or [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) or [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built somewhere in your empire, and you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- No additional law bonus due to lack of paper resources: papyrus or parchment(livestock) — only when the region has no [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus), neither [Papyrus Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-papyrus_maker) nor [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built anywhere in your empire and you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
 
 </details>
 
@@ -208,47 +177,29 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 <details>
 <summary>Show the 23 beliefs</summary>
 
-- Aeolian +2
-- Arcadian +2
-- Armenian +2
-- Assyrian +2
-- Bosporan +2
-- Cappadocian +2
-- Carian +2
-- Cilician +2
-- Dorian +2
-- Epirote +2
-- Greco-Bactrian +2
-- Indian +2
-- Ionian +2
-- Iranian +2
-- Italic +2
-- Judaean +2
-- Lycian +2
-- Macedonian +2
-- Mesopotamian +2
-- Northwest Greek +2
-- Paphlagonian +2
-- Phoenician +2
-- Pisidian +2
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (9)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `direct_govs` | `building_present governmentC or building_present governmentD` |
-| `gov_tier_2` | `building_present_min_level governmentB gov2 or building_present_min_level governmentC gov3` |
-| `homeland` | any one of 221 alternatives — too long to quote here |
-| `indirect_govs` | `building_present governmentA or building_present governmentB` |
-| `no_other_civic` | `no_building_tagged civic queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `paper_resource` | `resource papyrus or hidden_resource papyrus_supply_built factionwide or hidden_resource hides_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-| `written_law_factions` | `factions { carthaginian, eastern, anatolian, egyptian, iranian, indian, greek, w_hellenistic, e_hellenistic, roman, iberian, }` |
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +2
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +2
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +2
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +2
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +2
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +2
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +2
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +2
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +2
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +2
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +2
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +2
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +2
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +2
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +2
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +2
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +2
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +2
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +2
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +2
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +2
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +2
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +2
 
 </details>
 

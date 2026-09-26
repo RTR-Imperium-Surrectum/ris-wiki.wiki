@@ -37,20 +37,18 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**7** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-7) |
 | Terrain | [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) |
 | Climate | [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate) |
-| Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |
+| Water source | [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) |
+| Mine deposits | Gold (quantity 2), Iron (quantity 2), Lead (quantity 2) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (3)</summary>
+<summary>Which recruitment zones and homelands this region counts as (2)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Arvernian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#arvernian), [Gallic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic), [Gallica early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallica-early) |
 | Cultural homeland | [Arvernian](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#arvernian) |
-| Geography and gating | Has mine deposits, Qty gold 2, Qty iron 2, Qty lead 2 |
 
 </details>
 

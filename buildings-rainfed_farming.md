@@ -59,30 +59,22 @@ Tier 1: mountains
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- `rainfed_farming_chain`
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `nobuilding and requires_gov and no_other_farm and rainfed_farming_chain`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- The region's terrain is not [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest), [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands) or [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert), the region's climate is not [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid), [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake), [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis) or [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer) — or — the region's terrain is not [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest), [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands) or [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert), the region's climate is not [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid), [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine), the region's water source is not [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer) and the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate) or [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic)
 
 **What it does**
 
 <details>
-<summary>Show 7 effects that apply only in the circumstances shown</summary>
+<summary>Show 7 effects that apply only in some circumstances</summary>
 
-- +1 farming level — only when `not wet_climate`
-- +2 farming level — only when `wet_climate`
-- +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource flax`
-- Additional +1 farming due to climate with sufficient rainfall — only when `wet_climate`
-- From tier 2 onwards this line will gain +1 farming due to resource: grain — only when `resource grain`
-- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when `sulphur_building_supply and not resource grain`
-- Trade bonus due to resources: fruits, olives, grapes, flax — only when `resource fruits or resource olive_oil or resource wine or resource flax`
+- +1 farming level — only when the region's climate is not [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical)
+- +2 farming level — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical)
+- +1 trade income — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine) or [Flax](/Tarnholm/ris-wiki/wiki/goods-flax)
+- Additional +1 farming due to climate with sufficient rainfall — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical)
+- From tier 2 onwards this line will gain +1 farming due to resource: grain — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire and the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- Trade bonus due to resources: fruits, olives, grapes, flax — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine) or [Flax](/Tarnholm/ris-wiki/wiki/goods-flax)
 
 </details>
 
@@ -125,33 +117,25 @@ Tier 1: mountains
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- `rainfed_farming_chain`
-- the region does not have the hidden resource `mountains` (`not_mountains`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `nobuilding and requires_gov and no_other_farm and rainfed_farming_chain and not_mountains`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- The region's terrain is not [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest), [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands) or [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert), the region's climate is not [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid), [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake), [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis) or [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer) — or — the region's terrain is not [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest), [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands) or [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert), the region's climate is not [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid), [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine), the region's water source is not [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer) and the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate) or [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic)
+- The region's terrain is not [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
 
 **What it does**
 
 <details>
-<summary>Show 9 effects that apply only in the circumstances shown</summary>
+<summary>Show 9 effects that apply only in some circumstances</summary>
 
-- +2 farming level — only when `not wet_climate and not resource grain`
-- +3 farming level — only when `wet_climate and not resource grain`
-- +3 farming level — only when `not wet_climate and resource grain`
-- +4 farming level — only when `wet_climate and resource grain`
-- +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource flax`
-- Additional +1 farming due to climate with sufficient rainfall — only when `wet_climate`
-- Additional +1 farming due to resource: grain — only when `resource grain`
-- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when `sulphur_building_supply and not resource grain`
-- Trade bonus due to resources: fruits, olives, grapes, flax — only when `resource fruits or resource olive_oil or resource wine or resource flax`
+- +2 farming level — only when the region's climate is not [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical) and the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- +3 farming level — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical) and the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- +3 farming level — only when the region's climate is not [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical) and the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- +4 farming level — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical) and the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- +1 trade income — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine) or [Flax](/Tarnholm/ris-wiki/wiki/goods-flax)
+- Additional +1 farming due to climate with sufficient rainfall — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical)
+- Additional +1 farming due to resource: grain — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire and the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- Trade bonus due to resources: fruits, olives, grapes, flax — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine) or [Flax](/Tarnholm/ris-wiki/wiki/goods-flax)
 
 </details>
 
@@ -194,36 +178,28 @@ Tier 1: mountains
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- `rainfed_farming_chain`
-- the region does not have the hidden resource `mountains` and the region does not have the hidden resource `steppe` and the region does not have the hidden resource `karst_terrain` (`rainfed_tier_3`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `nobuilding and requires_gov and no_other_farm and rainfed_farming_chain and rainfed_tier_3`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- The region's terrain is not [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest), [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands) or [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert), the region's climate is not [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid), [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake), [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis) or [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer) — or — the region's terrain is not [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest), [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands) or [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert), the region's climate is not [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid), [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine), the region's water source is not [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer) and the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate) or [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic)
+- The region's terrain is not [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains), [Steppe](/Tarnholm/ris-wiki/wiki/tags-terrain#steppe) or [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain)
 
 **What it does**
 
 <details>
-<summary>Show 12 effects that apply only in the circumstances shown</summary>
+<summary>Show 12 effects that apply only in some circumstances</summary>
 
-- +3 farming level — only when `not wet_climate and not resource grain and not sulphur_building_supply`
-- +4 farming level — only when `wet_climate and not resource grain and not sulphur_building_supply`
-- +4 farming level — only when `not wet_climate and resource grain and not sulphur_building_supply`
-- +4 farming level — only when `not wet_climate and not resource grain and sulphur_building_supply`
-- +4 farming level — only when `not wet_climate and resource grain and sulphur_building_supply`
-- +5 farming level — only when `wet_climate and not resource grain and sulphur_building_supply`
-- +5 farming level — only when `wet_climate and resource grain and not sulphur_building_supply`
-- +5 farming level — only when `wet_climate and resource grain and sulphur_building_supply`
-- +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource flax`
-- Additional +1 farming due to climate with sufficient rainfall — only when `wet_climate`
-- Additional +1 farming due to resources: grain, sulphur — only when `resource grain or sulphur_building_supply`
-- Trade bonus due to resources: fruits, olives, grapes, flax — only when `resource fruits or resource olive_oil or resource wine or resource flax`
+- +3 farming level — only when the region's climate is not [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +4 farming level — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +4 farming level — only when the region's climate is not [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +4 farming level — only when the region's climate is not [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +4 farming level — only when the region's climate is not [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +5 farming level — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +5 farming level — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +5 farming level — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +1 trade income — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine) or [Flax](/Tarnholm/ris-wiki/wiki/goods-flax)
+- Additional +1 farming due to climate with sufficient rainfall — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical)
+- Additional +1 farming due to resources: grain, sulphur — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- Trade bonus due to resources: fruits, olives, grapes, flax — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine) or [Flax](/Tarnholm/ris-wiki/wiki/goods-flax)
 
 </details>
 
@@ -266,39 +242,31 @@ Tier 1: mountains
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- `rainfed_farming_chain`
-- `rainfed_tier_4`
-- `faction_sed_estate_farming`
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `nobuilding and requires_gov and no_other_farm and rainfed_farming_chain and rainfed_tier_4 and faction_sed_estate_farming`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- The region's terrain is not [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest), [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands) or [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert), the region's climate is not [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid), [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake), [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis) or [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer) — or — the region's terrain is not [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest), [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands) or [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert), the region's climate is not [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid), [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine), the region's water source is not [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer) and the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate) or [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic)
+- The region's terrain is not [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains), [Steppe](/Tarnholm/ris-wiki/wiki/tags-terrain#steppe), [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain) or [Small islands and rocky coast](/Tarnholm/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast)
+- You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) (other than [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia)) or [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) faction, or [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia), [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians), [Kush](/Tarnholm/ris-wiki/wiki/factions-kush), [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu), [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene), [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene), [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo), [Asta](/Tarnholm/ris-wiki/wiki/factions-asta), [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) or [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia)
 
 **What it does**
 
 <details>
-<summary>Show 14 effects that apply only in the circumstances shown</summary>
+<summary>Show 14 effects that apply only in some circumstances</summary>
 
-- +5 farming level — only when `not wet_climate and not resource grain and not sulphur_building_supply`
-- +6 farming level — only when `wet_climate and not resource grain and not sulphur_building_supply`
-- +6 farming level — only when `not wet_climate and resource grain and not sulphur_building_supply`
-- +6 farming level — only when `not wet_climate and not resource grain and sulphur_building_supply`
-- +6 farming level — only when `not wet_climate and resource grain and sulphur_building_supply`
-- +7 farming level — only when `wet_climate and not resource grain and sulphur_building_supply`
-- +7 farming level — only when `wet_climate and resource grain and not sulphur_building_supply`
-- +7 farming level — only when `wet_climate and resource grain and sulphur_building_supply`
-- +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource flax`
-- +5 taxable income — only when `slave_trade_building_supply`
-- Additional +1 farming due to climate with sufficient rainfall — only when `wet_climate`
-- Additional +1 farming due to resources: grain, sulphur — only when `resource grain or sulphur_building_supply`
-- Trade bonus due to resources: fruits, olives, grapes, flax — only when `resource fruits or resource olive_oil or resource wine or resource flax`
-- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
+- +5 farming level — only when the region's climate is not [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +6 farming level — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +6 farming level — only when the region's climate is not [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +6 farming level — only when the region's climate is not [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +6 farming level — only when the region's climate is not [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +7 farming level — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +7 farming level — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +7 farming level — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +1 trade income — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine) or [Flax](/Tarnholm/ris-wiki/wiki/goods-flax)
+- +5 taxable income — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Additional +1 farming due to climate with sufficient rainfall — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical)
+- Additional +1 farming due to resources: grain, sulphur — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- Trade bonus due to resources: fruits, olives, grapes, flax — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine) or [Flax](/Tarnholm/ris-wiki/wiki/goods-flax)
+- Tax bonus is due to local slave trade or factionwide supply — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
@@ -332,8 +300,6 @@ Tier 2: steppe, karst terrain
 
 Tier 1: mountains
 
-_Wording varies by culture: 2 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 8,600 denarii |
@@ -342,65 +308,33 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- `rainfed_farming_chain`
-- `rainfed_tier_5`
-- `faction_sed_estate_farming`
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `nobuilding and requires_gov and no_other_farm and rainfed_farming_chain and rainfed_tier_5 and faction_sed_estate_farming`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- The region's terrain is not [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest), [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands) or [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert), the region's climate is not [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid), [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake), [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis) or [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer) — or — the region's terrain is not [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest), [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands) or [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert), the region's climate is not [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid), [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine), the region's water source is not [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer) and the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate) or [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic)
+- The region's terrain is not [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains), [Steppe](/Tarnholm/ris-wiki/wiki/tags-terrain#steppe), [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain), [Small islands and rocky coast](/Tarnholm/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast) or [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills)
+- You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) (other than [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia)) or [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) faction, or [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia), [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians), [Kush](/Tarnholm/ris-wiki/wiki/factions-kush), [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu), [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene), [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene), [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo), [Asta](/Tarnholm/ris-wiki/wiki/factions-asta), [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) or [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia)
 
 **What it does**
 
 - -2 public order (happiness)
 
 <details>
-<summary>Show 14 effects that apply only in the circumstances shown</summary>
+<summary>Show 14 effects that apply only in some circumstances</summary>
 
-- +6 farming level — only when `not wet_climate and not resource grain and not sulphur_building_supply`
-- +7 farming level — only when `wet_climate and not resource grain and not sulphur_building_supply`
-- +7 farming level — only when `not wet_climate and resource grain and not sulphur_building_supply`
-- +7 farming level — only when `not wet_climate and not resource grain and sulphur_building_supply`
-- +7 farming level — only when `not wet_climate and resource grain and sulphur_building_supply`
-- +8 farming level — only when `wet_climate and not resource grain and sulphur_building_supply`
-- +8 farming level — only when `wet_climate and resource grain and not sulphur_building_supply`
-- +8 farming level — only when `wet_climate and resource grain and sulphur_building_supply`
-- +2 trade income — only when `resource fruits or resource olive_oil or resource wine or resource flax`
-- +10 taxable income — only when `slave_trade_building_supply`
-- Additional +1 farming due to climate with sufficient rainfall — only when `wet_climate`
-- Additional +1 farming due to resources: grain, sulphur — only when `resource grain or sulphur_building_supply`
-- Trade bonus due to resources: fruits, olives, grapes, flax — only when `resource fruits or resource olive_oil or resource wine or resource flax`
-- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (15)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `faction_sed_estate_farming` | `factions { paeonia, kush, timbuktu, cappadocia, chrysaoria, cilicians, lycia, pontus, armenia, armenia_minor, colchians, iberians, sophene, commagene, egypt, acarnania, achaea, acragas, aetolia, argos, athens, boeotia, bosporan, byzantium, chersonesus, chios, cius, elis, emporion, gortyn, heraclea_pontica, issa, knossos, kydonia, lyttos, massalia, messene, miletus, olbia, pentapolis, priene, rhodes, selge, sinope, sparta, syracuse, taras, thessaly, trapezus, sarsinates, cyzicus, antigonid, bactria, cyrene, histria, epirus, lysiad, megalopolis, carmo, asta, arse, pergamon, ptolemaic, seleucid, ptolemaic_rebels, seleucid_rebels, seleucid_rebels2, mauryan, indians, volsinii, picentes, sarsinates, bruttians, lucanians, mamertines, messapians, capua, italics, arados, tyre, hasmonean, osrhoene, sidon, characene, atropatene, chorasmia, persis, parni, carthage, gades, roman, romans_julii, roman_rebels_1, roman_rebels_2, roman_senate, bithynia, cabyle, odrysians, }` |
-| `no_other_farm` | `no_building_tagged food queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_hills` | `not hidden_resource hills` |
-| `not_karst_terrain` | `not hidden_resource karst_terrain` |
-| `not_mountains` | `not hidden_resource mountains` |
-| `not_small_islands` | `not hidden_resource small_islands_and_rocky_coast` |
-| `rainfed_farming_chain` | any one of 2 alternatives — too long to quote here |
-| `rainfed_tier_3` | `not_mountains and not hidden_resource steppe and not_karst_terrain` |
-| `rainfed_tier_4` | `not_mountains and not hidden_resource steppe and not_karst_terrain and not_small_islands` |
-| `rainfed_tier_5` | `not_mountains and not hidden_resource steppe and not_karst_terrain and not_small_islands and not_hills` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-| `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
-| `sulphur_building_supply` | `hidden_resource sulphur_supply_built factionwide` |
-| `wet_climate` | `hidden_resource continental or hidden_resource temperate or hidden_resource oceanic or hidden_resource mediterranean or hidden_resource humid_sub_tropical` |
+- +6 farming level — only when the region's climate is not [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +7 farming level — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +7 farming level — only when the region's climate is not [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +7 farming level — only when the region's climate is not [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +7 farming level — only when the region's climate is not [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +8 farming level — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +8 farming level — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +8 farming level — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical), the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +2 trade income — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine) or [Flax](/Tarnholm/ris-wiki/wiki/goods-flax)
+- +10 taxable income — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Additional +1 farming due to climate with sufficient rainfall — only when the region's climate is [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) or [Humid sub tropical](/Tarnholm/ris-wiki/wiki/tags-climate#humid-sub-tropical)
+- Additional +1 farming due to resources: grain, sulphur — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- Trade bonus due to resources: fruits, olives, grapes, flax — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine) or [Flax](/Tarnholm/ris-wiki/wiki/goods-flax)
+- Tax bonus is due to local slave trade or factionwide supply — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 

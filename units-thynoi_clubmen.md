@@ -22,7 +22,7 @@ Though it is only a relatively short passage in the source, it shows how dangero
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 89% |
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 22 | `██········` 24% |
@@ -30,8 +30,8 @@ Though it is only a relatively short passage in the source, it shows how dangero
 |   · defence skill | 17 | `████······` 36% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 7 | `█·········` 11% |
-| Discipline | low | |
-| Training | untrained | |
+| Discipline | Low | |
+| Training | Untrained | |
 | Recruitment cost | 1,519 dn | `██········` 18% |
 | Upkeep per turn | 556 dn | `███·······` 29% |
 | Turns to recruit | 2 |  |
@@ -47,8 +47,7 @@ Though it is only a relatively short passage in the source, it shows how dangero
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 5 | — |
-| Attributes | prec · thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat · thrown | — |
 
 ### Defence
 
@@ -58,31 +57,32 @@ Though it is only a relatively short passage in the source, it shows how dangero
 | Armour | 2 | — |
 | Defence skill | 17 | — |
 | Shield | 3 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.88 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 60 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.88 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
@@ -95,7 +95,7 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Thynian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#thynian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Thynian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#thynian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

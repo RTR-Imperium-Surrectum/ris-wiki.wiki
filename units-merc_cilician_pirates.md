@@ -60,7 +60,7 @@ Herodotos (VII, 91) states on Cilician marines during the Persian invasion of Gr
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 9 | `███·······` 33% |
 | Defence | 23 | `███·······` 26% |
@@ -68,11 +68,9 @@ Herodotos (VII, 91) states on Cilician marines during the Persian invasion of Gr
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 11 | `████······` 40% |
-| Discipline | impetuous | |
-| Training | trained | |
-| Recruitment cost | 2,382 dn | `███████···` 65% |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Trained | |
 | Upkeep per turn | 581 dn | `████······` 35% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -85,8 +83,7 @@ Herodotos (VII, 91) states on Cilician marines during the Persian invasion of Gr
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 5 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -96,31 +93,32 @@ Herodotos (VII, 91) states on Cilician marines during the Persian invasion of Gr
 | Armour | 2 | — |
 | Defence skill | 18 | — |
 | Shield | 3 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.84 |
-| Formation: close / loose | 1.1 x 1.3 / 2.2 x 2.6 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.84 |
+| Spacing between men: close / loose | 1.1 × 1.3 m / 2.2 × 2.6 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -131,7 +129,7 @@ offered by **5 pools** covering **12 regions**, at **3,785–4,240 dn** to hire 
 
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
-Some pools additionally restrict it to [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 12 regions where this unit appears in a mercenary pool</summary>
@@ -139,8 +137,5 @@ Some pools additionally restrict it to [Pontus](/Tarnholm/ris-wiki/wiki/factions
 [Aipeia](/Tarnholm/ris-wiki/wiki/regions-Aipeia) · [Amathousia](/Tarnholm/ris-wiki/wiki/regions-Amathousia) · [Issikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Issikos_Kolpos) · [Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kilikia) · [Mallotis](/Tarnholm/ris-wiki/wiki/regions-Mallotis) · [Mese Kilikia](/Tarnholm/ris-wiki/wiki/regions-Mese_Kilikia) · [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) · [Paphia](/Tarnholm/ris-wiki/wiki/regions-Paphia) · [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos) · [Pyramos](/Tarnholm/ris-wiki/wiki/regions-Pyramos) · [Salamina](/Tarnholm/ris-wiki/wiki/regions-Salamina) · [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -30,7 +30,7 @@ In this story, several moments of tension can be observed. First, some of the ma
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 44 | `█████████·` 85% |
@@ -38,8 +38,8 @@ In this story, several moments of tension can be observed. First, some of the ma
 |   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 2,094 dn | `█████·····` 53% |
 | Upkeep per turn | 766 dn | `███████···` 74% |
 | Turns to recruit | 4 |  |
@@ -55,8 +55,7 @@ In this story, several moments of tension can be observed. First, some of the ma
 | Projectile | pilum_early | — |
 | Range | 40 | — |
 | Ammunition | 2 | — |
-| Attributes | ap · prec | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Armour-piercing (counts only half the target's armour) · used just before charging into combat | — |
 
 ### Defence
 
@@ -66,31 +65,32 @@ In this story, several moments of tension can be observed. First, some of the ma
 | Armour | 11 | — |
 | Defence skill | 28 | — |
 | Shield | 5 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | 3 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.3 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 3 |
+| Collision mass per man (1.0 is normal) | 1.3 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `hardy`
-
-</details>
 
 ## Who can recruit it
 
@@ -107,7 +107,7 @@ Any faction holding one of the provinces below can field it.
 |---|---|
 | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Etruscan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#etruscan) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Etruscan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#etruscan) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

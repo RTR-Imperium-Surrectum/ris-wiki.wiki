@@ -3,24 +3,20 @@
 [← all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
 RIS replaces the base game's handful of religions with **51** local beliefs — one per people, near
-enough — and spreads them across the map as a **strength tier** rather than a share. Every one
-has its own page: where it is, who its people are, who follows it, and what the mod does with it.
+enough. In each region a belief is either the **majority** or a **minority** held alongside a
+larger one. Every belief has its own page: where it is, who its people are, who follows it, and
+what builds it.
 
-**51** of the 51 are on the map at the campaign start, carried between them by 1,923
-region tags across 1,312 regions. 
+**51** of the 51 are on the map at the campaign start, across 1,305 regions. 
 
 ## What a belief does, and what it does not
 
-- **It is a number, not a key.** No building level and no recruitment line in the mod is
-  conditioned on a belief. All 274 building level blocks and all 29,841 `recruit` lines were
-  checked against every `rel_<belief>_<tier>` token: **0** levels and **0** recruit lines
-  came back. Nothing is unlocked by what a province believes.
-- **No belief creates unrest against another.** All 51 declare a heretic multiplier of
-  0 and a heathen multiplier of 0. The base game's religious
-  friction is switched off across the board.
-- **What the tier does decide** is how much `religious_belief` a settlement's own buildings
-  generate: the same level grants a different amount at each of the four tiers, and each page
-  prints that mapping for its own belief.
+- **Beliefs do not unlock buildings or units.**
+- **No belief creates unrest against another.** The base game's religious friction is switched
+  off across the board.
+- **What a belief's strength does decide** is how much a settlement's own buildings add to it:
+  the same building adds a different amount where the belief is weak than where it is the
+  majority, and each page shows that for its own belief.
 - **Culture and belief are separate axes.** 10 of the 22 cultures have factions on more than one belief. The cultures are on [their own pages](/Tarnholm/ris-wiki/wiki/cultures).
 
 ## The 51 beliefs, by group
@@ -29,10 +25,6 @@ region tags across 1,312 regions.
 ones where it is held alongside a larger one. Together they are every province that holds it.
 **Factions** is not a count of provinces — it is how many factions have this as their state
 belief, so a faction with forty provinces counts once.
-
-A group has no name of its own in the mod: there is only a token. 21 of the 22 group tokens are also belief tokens and take that belief's own
-declared name; the one that is not — `hellenic` — is printed as it stands, in lower case, rather than
-given a name this wiki made up.
 
 ### Anatolian group · 12 beliefs · 105 regions
 
@@ -51,7 +43,7 @@ given a name this wiki made up.
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/pamphylian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Pamphylian](/Tarnholm/ris-wiki/wiki/religions-pamphylian) | 1 | 2 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/isaurian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Isaurian](/Tarnholm/ris-wiki/wiki/religions-isaurian) | 2 | — | — |
 
-### hellenic group · 12 beliefs · 434 regions
+### Hellenic group · 12 beliefs · 434 regions
 
 | Belief | Majority | Minority | Factions |
 |---|---:|---:|---:|

@@ -8,15 +8,11 @@
 
 **Class:** light · **Category:** infantry · **Men per unit:** 40
 
-## Description
-
-Needs description
-
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 14 | `██████····` 59% |
 | Defence | 43 | `████████··` 83% |
@@ -24,11 +20,9 @@ Needs description
 |   · defence skill | 30 | `█████████·` 93% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 3,225 dn | `█████████·` 88% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 787 dn | `████████··` 76% |
-| Turns to recruit | 4 |  |
 
 ### Weapons
 
@@ -41,8 +35,7 @@ Needs description
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | — |
 
 ### Defence
 
@@ -52,31 +45,32 @@ Needs description
 | Armour | 8 | — |
 | Defence skill | 30 | — |
 | Shield | 5 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | 1 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.12 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Collision mass per man (1.0 is normal) | 1.12 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -93,8 +87,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Ankon Petra](/Tarnholm/ris-wiki/wiki/regions-Ankon_Petra) · [Frentania](/Tarnholm/ris-wiki/wiki/regions-Frentania) · [Latium](/Tarnholm/ris-wiki/wiki/regions-Latium) · [Latium Novum](/Tarnholm/ris-wiki/wiki/regions-Latium_Novum) · [Marrucinia-Vestinia](/Tarnholm/ris-wiki/wiki/regions-Marrucinia-Vestinia) · [Paelignia-Marsica](/Tarnholm/ris-wiki/wiki/regions-Paelignia-Marsica) · [Picenum](/Tarnholm/ris-wiki/wiki/regions-Picenum) · [Roma](/Tarnholm/ris-wiki/wiki/regions-Roma) · [Sabinia-Aequia](/Tarnholm/ris-wiki/wiki/regions-Sabinia-Aequia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -38,21 +38,18 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**9** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-9) |
 | Terrain | [Grassland](/Tarnholm/ris-wiki/wiki/tags-terrain#grassland) |
 | Climate | [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) |
-| Irrigation | [Irrigation springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-springs) |
-| Port | [Port level 3](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-3) |
+| Water source | [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs) |
+| Port | [Natural harbour up to Dockyard](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-dockyard) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (3)</summary>
+<summary>Which recruitment zones and homelands this region counts as (2)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Libyan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan), [Kyrenaean](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#kyrenaean), [Greek](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek), [Cyrenaica early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cyrenaica-early) |
 | Cultural homeland | [Kyrenaean](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#kyrenaean) |
-| Geography and gating | `cyrenaica`, Merc center |
 
 </details>
 

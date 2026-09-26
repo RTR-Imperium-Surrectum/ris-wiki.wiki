@@ -26,7 +26,7 @@ Since the members of the agela trained while hunting, we have designed them as a
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 25 | `███·······` 29% |
@@ -34,8 +34,8 @@ Since the members of the agela trained while hunting, we have designed them as a
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
-| Discipline | low | |
-| Training | untrained | |
+| Discipline | Low | |
+| Training | Untrained | |
 | Recruitment cost | 1,388 dn | `█·········` 13% |
 | Upkeep per turn | 508 dn | `██········` 21% |
 | Turns to recruit | 2 |  |
@@ -51,8 +51,7 @@ Since the members of the agela trained while hunting, we have designed them as a
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 25 | — |
-| Attributes | — | light_spear · spear_bonus_8 |
-| Min delay between blows | 25 | 25 |
+| Properties | — | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
 
 ### Defence
 
@@ -62,32 +61,33 @@ Since the members of the agela trained while hunting, we have designed them as a
 | Armour | 7 | — |
 | Defence skill | 16 | — |
 | Shield | 2 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
-| Bonus against mounts | elephant -1 |
+| Hit points | 1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -1 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.97 |
-| Formation: close / loose | 1.2 x 2.8 / 2.16 x 5.04 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.97 |
+| Spacing between men: close / loose | 1.2 × 2.8 m / 2.16 × 5.04 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (3)</summary>
-
-`sea_faring`, `hide_forest`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

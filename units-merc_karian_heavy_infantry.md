@@ -24,7 +24,7 @@ These Karians fight for whoever pays most. However, don't make the mistake of un
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 39 | `███████···` 72% |
@@ -32,11 +32,9 @@ These Karians fight for whoever pays most. However, don't make the mistake of un
 |   · defence skill | 24 | `███████···` 68% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 3,212 dn | `█████████·` 88% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 784 dn | `████████··` 75% |
-| Turns to recruit | 4 |  |
 
 ### Weapons
 
@@ -46,8 +44,7 @@ These Karians fight for whoever pays most. However, don't make the mistake of un
 | Charge bonus | 15 | — |
 | Type | melee · blade | — |
 | Damage | slashing | — |
-| Attributes | ap | — |
-| Min delay between blows | 25 | — |
+| Properties | Armour-piercing (counts only half the target's armour) | — |
 
 ### Defence
 
@@ -57,31 +54,32 @@ These Karians fight for whoever pays most. However, don't make the mistake of un
 | Armour | 10 | — |
 | Defence skill | 24 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | 1 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.17 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 1 |
+| Collision mass per man (1.0 is normal) | 1.17 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -102,8 +100,5 @@ Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wi
 _…and 27 more._
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

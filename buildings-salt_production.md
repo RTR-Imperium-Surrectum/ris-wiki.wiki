@@ -32,8 +32,6 @@ Well, it may not be gold, but its value is in every kitchen and at every table. 
 
 Gold may shine, but salt preserves food and life.
 
-_Wording varies by culture: 6 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 1,600 denarii |
@@ -43,29 +41,20 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the salt resource
-- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and resource salt and no_other_heavy_ind and requires_gov`
-
-</details>
+- The region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt)
+- Only one heavy industry building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - +1 trade income
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +3 taxable income — only when `not slave_trade_building_supply`
-- +5 taxable income — only when `slave_trade_building_supply`
-- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
+- +3 taxable income — only when the region has no [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
+- +5 taxable income — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
@@ -85,8 +74,6 @@ The salt from here pays the armies marching and promotes trade in the entire reg
 
 Salt might not build temples, but it’s what keeps the granaries filled and the legions fed, and for every shipment sent, a small fortune comes home.
 
-_Wording varies by culture: 3 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 4,000 denarii |
@@ -96,18 +83,9 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Barter or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the salt resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market trader and nobuilding and resource salt and requires_gov`
-
-</details>
+- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -116,11 +94,11 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - -1 public order (happiness)
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +4 taxable income — only when `not slave_trade_building_supply`
-- +8 taxable income — only when `slave_trade_building_supply`
-- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
+- +4 taxable income — only when the region has no [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
+- +8 taxable income — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
@@ -136,8 +114,6 @@ The salt industry in this region has become a massive operation, exporting vast 
 
 Fields of salt shine under the sun, like white gold, filling amphorae destined for distant markets and ensuring that this mineral reaches every corner of the empire. The salt extracted from here is prosperity itself. Whether it’s seasoning a feast or preserving food for winter, salt from this region fortifies both the body and our treasury, proving that the smallest mineral can be the pillar on which a powerful and wealthy nation can stand.
 
-_Wording varies by culture: 4 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 14,400 denarii |
@@ -146,19 +122,10 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Market or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the salt resource
-- anywhere in your empire does not have the hidden resource `salt_supply_built` (`not_salt_supply_built`)
-- Direct Rule or Homeland
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market market and nobuilding and resource salt and not_salt_supply_built and direct_govs`
-
-</details>
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt)
+- No [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
@@ -169,26 +136,11 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - (Faction) Fish salting industries gain +10% trade bonus (does not stack with local salt)
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +6 taxable income — only when `not slave_trade_building_supply`
-- +10 taxable income — only when `slave_trade_building_supply`
-- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (6)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `direct_govs` | `building_present governmentC or building_present governmentD` |
-| `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_salt_supply_built` | `not hidden_resource salt_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-| `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
+- +6 taxable income — only when the region has no [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
+- +10 taxable income — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 

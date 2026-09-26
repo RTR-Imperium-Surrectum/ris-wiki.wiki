@@ -22,8 +22,8 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 16 | `██████████` 97% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 4,908 dn | `██████████` 96% |
 | Upkeep per turn | 74 dn | `█·········` 3% |
 | Turns to recruit | 4 |  |
@@ -39,8 +39,7 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | — |
 
 ### Defence
 
@@ -50,32 +49,32 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | Armour | 15 | — |
 | Defence skill | 18 | — |
 | Shield | 5 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 11 |
+| Hit points | 1 |
 | Mount | heavy horse |
 | Ground: scrub / sand / forest / snow | -2 / -2 / -6 / -2 |
-| Heat penalty | 5 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.33 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 6 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 5 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** A unit suitable for a general · Powerful charge
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `general_unit`, `extremely_hardy`, `power_charge`
-
-</details>
 
 ## Who can recruit it
 

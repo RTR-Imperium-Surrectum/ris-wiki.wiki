@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nubian_spearmen_info.png" alt="Nubian Spearmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nubian_spearmen.png" alt="Nubian Spearmen unit card" width="164" height="224" align="right">
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
 ## Description
 
@@ -14,6 +14,7 @@ The spearmen of Nubia are the rank and file warriors of their country. Their spe
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 28 | `████······` 39% |
@@ -21,8 +22,8 @@ The spearmen of Nubia are the rank and file warriors of their country. Their spe
 |   · defence skill | 24 | `███████···` 68% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 7 | `█·········` 11% |
-| Discipline | low | |
-| Training | untrained | |
+| Discipline | Low | |
+| Training | Untrained | |
 | Recruitment cost | 1,492 dn | `██········` 17% |
 | Upkeep per turn | 546 dn | `███·······` 26% |
 | Turns to recruit | 2 |  |
@@ -35,8 +36,7 @@ The spearmen of Nubia are the rank and file warriors of their country. Their spe
 | Charge bonus | 3 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | light_spear · spear_bonus_8 | — |
-| Min delay between blows | 25 | — |
+| Properties | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry | — |
 
 ### Defence
 
@@ -46,30 +46,32 @@ The spearmen of Nubia are the rank and file warriors of their country. Their spe
 | Armour | 1 | — |
 | Defence skill | 24 | — |
 | Shield | 3 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -2 / 0 / -4 / 0 |
-| Heat penalty | -2 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1.1 x 1.3 / 2.2 x 2.6 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | -2 |
+| Collision mass per man (1.0 is normal) | 0.82 |
+| Spacing between men: close / loose | 1.1 × 1.3 m / 2.2 × 2.6 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `no_custom`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
@@ -82,7 +84,7 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Ethiopian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ethiopian) · not [Macedonian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#macedonian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Ethiopian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ethiopian) · not [Macedonian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#macedonian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

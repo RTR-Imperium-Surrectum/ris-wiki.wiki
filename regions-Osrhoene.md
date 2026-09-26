@@ -37,14 +37,12 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**5** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-5) |
 | Terrain | [Steppe](/Tarnholm/ris-wiki/wiki/tags-terrain#steppe) |
 | Climate | [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) |
-| Irrigation | [Irrigation springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-springs) |
+| Water source | [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs) |
 
 <details>
 <summary>Which recruitment zones and homelands this region counts as (2)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|

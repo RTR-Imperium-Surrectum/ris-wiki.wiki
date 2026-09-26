@@ -12,7 +12,7 @@ If you see this: Run!
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 37 | `███████···` 66% |
@@ -20,8 +20,8 @@ If you see this: Run!
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 1,970 dn | `█████·····` 48% |
 | Upkeep per turn | 721 dn | `███████···` 69% |
 | Turns to recruit | 3 |  |
@@ -37,8 +37,7 @@ If you see this: Run!
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | — |
 
 ### Defence
 
@@ -48,34 +47,35 @@ If you see this: Run!
 | Armour | 12 | — |
 | Defence skill | 21 | — |
 | Shield | 4 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | 3 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.24 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 3 |
+| Collision mass per man (1.0 is normal) | 1.24 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
-_No recruitment route for this unit was found in the building files._
+This unit cannot be recruited from any building.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -21,8 +21,6 @@ You will also have acces to all buildings such as grain imports, resource export
 
 This form of government is only available in specific regions per factions, other forms of government are not available in these regions.
 
-_Wording varies by culture: 11 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 500 denarii |
@@ -31,17 +29,8 @@ _Wording varies by culture: 11 versions of this description exist in the game fi
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- `homeland`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Building this item requires the destruction of an existing government building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and homeland and nobuilding and no_other_government`
-
-</details>
+- The region is your faction's own [homeland](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland)
+- Only one government building per settlement: no other may already be built or being built here
 
 **What it does**
 
@@ -50,9 +39,9 @@ _Wording varies by culture: 11 versions of this description exist in the game fi
 - +10 taxable income
 
 <details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
+<summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +1 population growth — only when `not not_slave_supply_built`
+- +1 population growth — only when [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
@@ -61,52 +50,52 @@ _Wording varies by culture: 11 versions of this description exist in the game fi
 <details>
 <summary>Show the 42 beliefs</summary>
 
-- Aeolian +16
-- Arab +16
-- Arcadian +16
-- Armenian +16
-- Assyrian +16
-- Baltic +16
-- Bithynian +16
-- Bosporan +16
-- Cappadocian +16
-- Carian +16
-- Caucasian +16
-- Celtic +16
-- Cilician +16
-- Dardanian +16
-- delmato_pannonian (no name in the text files) +16
-- Dorian +16
-- Egyptian +16
-- Epirote +16
-- Ethiopian +16
-- Germanic +16
-- Greco-Bactrian +16
-- Iberian +16
-- Illyrian +16
-- Indian +16
-- Ionian +16
-- Iranian +16
-- Italic +16
-- Judaean +16
-- Liburnian +16
-- Libyan +16
-- Lycian +16
-- Macedonian +16
-- Mesopotamian +16
-- Northwest Greek +16
-- Paeonian +16
-- Paphlagonian +16
-- Phoenician +16
-- Pisidian +16
-- Scythian +16
-- Thracian +16
-- Triballian +16
-- Venetic +16
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +16
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +16
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +16
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +16
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +16
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +16
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +16
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +16
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +16
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +16
+- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +16
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +16
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +16
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +16
+- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +16
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +16
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +16
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +16
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +16
+- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +16
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +16
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +16
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +16
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +16
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +16
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +16
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +16
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +16
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +16
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +16
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +16
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +16
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +16
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +16
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +16
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +16
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +16
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +16
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +16
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +16
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +16
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +16
 
 </details>
 
-**Recruitment** — unlocks 690 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 690 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 <details>
 <summary>Show the 690 units</summary>
@@ -801,19 +790,6 @@ _Wording varies by culture: 11 versions of this description exist in the game fi
 - Warband (Angons and Swords)
 - Warband (Frameae)
 - Xystophoroi
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (4)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `homeland` | any one of 221 alternatives — too long to quote here |
-| `no_other_government` | `no_building_tagged government queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_slave_supply_built` | `not hidden_resource slave_supply_built factionwide` |
 
 </details>
 

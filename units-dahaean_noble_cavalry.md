@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dahaean_noble_cavalry_info.png" alt="Dahaean Noble Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dahaean_noble_cavalry.png" alt="Dahaean Noble Cavalry unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 32
 
 ## Description
 
@@ -14,6 +14,7 @@ The Dahae are not a subtle people....when they arm themselves for close combat, 
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `██········` 23% |
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 36 | `██████████` 97% |
 | Defence | 38 | `███████···` 69% |
@@ -21,8 +22,8 @@ The Dahae are not a subtle people....when they arm themselves for close combat, 
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 3,149 dn | `█████████·` 87% |
 | Upkeep per turn | 1,268 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
@@ -35,8 +36,6 @@ The Dahae are not a subtle people....when they arm themselves for close combat, 
 | Charge bonus | 36 | 34 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -46,31 +45,32 @@ The Dahae are not a subtle people....when they arm themselves for close combat, 
 | Armour | 15 | — |
 | Defence skill | 23 | — |
 | Shield | 0 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 10 |
+| Hit points | 1 |
 | Mount | generals horse |
 | Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
-| Heat penalty | 3 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 3 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina · Powerful charge
 
-<details>
-<summary>The full attribute list (6)</summary>
-
-`sea_faring`, `hide_forest`, `no_custom`, `mercenary_unit`, `very_hardy`, `power_charge`
-
-</details>
 
 ## Who can recruit it
 
@@ -83,7 +83,7 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dahae area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#dahae) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dahae area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#dahae) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

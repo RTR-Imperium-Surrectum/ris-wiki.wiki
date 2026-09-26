@@ -4,14 +4,13 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nabataean_cavalry_info.png" alt="Nabataean Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/nabataean_cavalry.png" alt="Nabataean Cavalry unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** cavalry
-
-> This unit has no written description in the mod yet.
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 32
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 23 | `████████··` 79% |
 | Defence | 28 | `████······` 39% |
@@ -19,8 +18,8 @@
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 1,856 dn | `████······` 42% |
 | Upkeep per turn | 747 dn | `███████···` 73% |
 | Turns to recruit | 4 |  |
@@ -38,8 +37,7 @@
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 6 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -49,31 +47,32 @@
 | Armour | 7 | — |
 | Defence skill | 18 | — |
 | Shield | 3 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 7 |
+| Hit points | 1 |
 | Mount | medium horse |
 | Ground: scrub / sand / forest / snow | -1 / -1 / -4 / -1 |
-| Heat penalty | 0 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (3)</summary>
-
-`sea_faring`, `hide_forest`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_info.png" alt="Freemen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen.png" alt="Freemen unit card" width="164" height="224" align="right">
 
-**Class:** light · **Category:** infantry
+**Class:** light · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -14,6 +14,7 @@ Armed with shields and frameae-spears, Germanic freemen fight tenaciously for th
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 33 | `█████·····` 54% |
@@ -21,8 +22,8 @@ Armed with shields and frameae-spears, Germanic freemen fight tenaciously for th
 |   · defence skill | 25 | `███████···` 74% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 1,676 dn | `███·······` 30% |
 | Upkeep per turn | 613 dn | `█████·····` 46% |
 | Turns to recruit | 2 |  |
@@ -38,8 +39,7 @@ Armed with shields and frameae-spears, Germanic freemen fight tenaciously for th
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 3 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -49,30 +49,32 @@ Armed with shields and frameae-spears, Germanic freemen fight tenaciously for th
 | Armour | 3 | — |
 | Defence skill | 25 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 0.8 x 1 / 1.6 x 2 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 1.14 |
+| Spacing between men: close / loose | 0.8 × 1 m / 1.6 × 2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
@@ -87,7 +89,7 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Germanic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanic) · not [Gothonic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gothonic) · not [Chattian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#chattian) · not [Bastarnian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#bastarnian) · not [Chaucian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#chaucian) · not [Gallic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Germanic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanic) · not [Gothonic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gothonic) · not [Chattian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#chattian) · not [Bastarnian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#bastarnian) · not [Chaucian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#chaucian) · not [Gallic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |

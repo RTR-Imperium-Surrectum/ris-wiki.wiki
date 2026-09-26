@@ -30,7 +30,7 @@ Our Phrygian spearmen thus resemble the Paphlagonian units in some aspects. The 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 89% |
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 26 | `███·······` 33% |
@@ -38,11 +38,9 @@ Our Phrygian spearmen thus resemble the Paphlagonian units in some aspects. The 
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 7 | `█·········` 11% |
-| Discipline | impetuous | |
-| Training | untrained | |
-| Recruitment cost | 2,229 dn | `██████····` 58% |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Untrained | |
 | Upkeep per turn | 544 dn | `███·······` 25% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -52,8 +50,7 @@ Our Phrygian spearmen thus resemble the Paphlagonian units in some aspects. The 
 | Charge bonus | 3 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | light_spear · spear_bonus_8 | — |
-| Min delay between blows | 25 | — |
+| Properties | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry | — |
 
 ### Defence
 
@@ -63,31 +60,32 @@ Our Phrygian spearmen thus resemble the Paphlagonian units in some aspects. The 
 | Armour | 2 | — |
 | Defence skill | 22 | — |
 | Shield | 2 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -2 / 0 / -4 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.84 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 60 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.84 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -104,8 +102,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Aizanitis](/Tarnholm/ris-wiki/wiki/regions-Aizanitis) · [Anatolike Phrygia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Phrygia) · [Anatolike Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tolistobogia) · [Charonia](/Tarnholm/ris-wiki/wiki/regions-Charonia) · [Dorylaia](/Tarnholm/ris-wiki/wiki/regions-Dorylaia) · [Korbeous](/Tarnholm/ris-wiki/wiki/regions-Korbeous) · [Megale Phrygia](/Tarnholm/ris-wiki/wiki/regions-Megale_Phrygia) · [Mlaundos](/Tarnholm/ris-wiki/wiki/regions-Mlaundos) · [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) · [Orgasia](/Tarnholm/ris-wiki/wiki/regions-Orgasia) · [Paroreia Phrygia](/Tarnholm/ris-wiki/wiki/regions-Paroreia_Phrygia) · [Pessinountis](/Tarnholm/ris-wiki/wiki/regions-Pessinountis) · [Synnadia](/Tarnholm/ris-wiki/wiki/regions-Synnadia) · [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia) · [Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Tolistobogia) · [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

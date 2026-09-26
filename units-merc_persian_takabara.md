@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** light · **Category:** infantry
+**Class:** light · **Category:** infantry · **Men per unit:** 60
 
 ## Description
 
@@ -16,6 +16,7 @@ The Persians recruited a particularly ferocious Iranian tribe (known to them as 
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 7 | `█·········` 9% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 22 | `██········` 24% |
@@ -23,11 +24,9 @@ The Persians recruited a particularly ferocious Iranian tribe (known to them as 
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 7 | `█·········` 11% |
-| Discipline | low | |
-| Training | untrained | |
-| Recruitment cost | 2,301 dn | `██████····` 61% |
+| Discipline | Low | |
+| Training | Untrained | |
 | Upkeep per turn | 561 dn | `███·······` 31% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -40,8 +39,7 @@ The Persians recruited a particularly ferocious Iranian tribe (known to them as 
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 4 | — |
-| Attributes | prec · thrown | ap |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat · thrown | Armour-piercing (counts only half the target's armour) |
 
 ### Defence
 
@@ -51,30 +49,32 @@ The Persians recruited a particularly ferocious Iranian tribe (known to them as 
 | Armour | 3 | — |
 | Defence skill | 16 | — |
 | Shield | 3 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | -2 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | -2 |
+| Collision mass per man (1.0 is normal) | 0.88 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (6)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -85,7 +85,7 @@ offered by **2 pools** covering **32 regions**, at **3,297–3,692 dn** to hire 
 
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
-Some pools additionally restrict it to [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 32 regions where this unit appears in a mercenary pool</summary>
@@ -93,8 +93,5 @@ Some pools additionally restrict it to [Seleucid Empire](/Tarnholm/ris-wiki/wiki
 [Anaouon](/Tarnholm/ris-wiki/wiki/regions-Anaouon) · [Anatolike Baktriane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Baktriane) · [Anatolike Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Sogdiane) · [Ano Baktriane](/Tarnholm/ris-wiki/wiki/regions-Ano_Baktriane) · [Ano Persia](/Tarnholm/ris-wiki/wiki/regions-Ano_Persia) · [Arachosia](/Tarnholm/ris-wiki/wiki/regions-Arachosia) · [Ariane](/Tarnholm/ris-wiki/wiki/regions-Ariane) · [Baktriane](/Tarnholm/ris-wiki/wiki/regions-Baktriane) · [Boreia Baktriane](/Tarnholm/ris-wiki/wiki/regions-Boreia_Baktriane) · [Darapsia](/Tarnholm/ris-wiki/wiki/regions-Darapsia) · [Drangiane](/Tarnholm/ris-wiki/wiki/regions-Drangiane) · [Elymais](/Tarnholm/ris-wiki/wiki/regions-Elymais) · [Eoritia](/Tarnholm/ris-wiki/wiki/regions-Eoritia) · [Gedrosia](/Tarnholm/ris-wiki/wiki/regions-Gedrosia) · [Hesperos Ariane](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Ariane) · [Iaxartes](/Tarnholm/ris-wiki/wiki/regions-Iaxartes) · [Karmania](/Tarnholm/ris-wiki/wiki/regions-Karmania) · [Kossaia-Mardia](/Tarnholm/ris-wiki/wiki/regions-Kossaia-Mardia) · [Kyreschata](/Tarnholm/ris-wiki/wiki/regions-Kyreschata) · [Mardyenia](/Tarnholm/ris-wiki/wiki/regions-Mardyenia) · [Media](/Tarnholm/ris-wiki/wiki/regions-Media) · [Mese Ariane](/Tarnholm/ris-wiki/wiki/regions-Mese_Ariane) · [Notia Karmania](/Tarnholm/ris-wiki/wiki/regions-Notia_Karmania) · [Notia Margiane](/Tarnholm/ris-wiki/wiki/regions-Notia_Margiane) · [Ouxia-Paraitakene](/Tarnholm/ris-wiki/wiki/regions-Ouxia-Paraitakene) · [Oxeiane](/Tarnholm/ris-wiki/wiki/regions-Oxeiane) · [Oxos](/Tarnholm/ris-wiki/wiki/regions-Oxos) · [Pasargadaia-Kyrtia](/Tarnholm/ris-wiki/wiki/regions-Pasargadaia-Kyrtia) · [Persia](/Tarnholm/ris-wiki/wiki/regions-Persia) · [Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Sogdiane) · [Sousiane](/Tarnholm/ris-wiki/wiki/regions-Sousiane) · [Taokene](/Tarnholm/ris-wiki/wiki/regions-Taokene)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

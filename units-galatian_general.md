@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_general_info.png" alt="Galatian General's Bodyguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galatian_general.png" alt="Galatian General's Bodyguard unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
 ## Description
 
@@ -14,6 +14,7 @@ A Galatian warlord surrounds himself with fierce warriors as a personal guard. T
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 6 | `█·········` 0% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 31 | `█████████·` 92% |
 | Defence | 45 | `█████████·` 87% |
@@ -21,8 +22,8 @@ A Galatian warlord surrounds himself with fierce warriors as a personal guard. T
 |   · defence skill | 25 | `███████···` 74% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 4,802 dn | `██████████` 96% |
 | Upkeep per turn | 72 dn | `█·········` 3% |
 | Turns to recruit | 4 |  |
@@ -37,8 +38,6 @@ A Galatian warlord surrounds himself with fierce warriors as a personal guard. T
 | Charge bonus | 31 | 25 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -48,31 +47,32 @@ A Galatian warlord surrounds himself with fierce warriors as a personal guard. T
 | Armour | 16 | — |
 | Defence skill | 25 | — |
 | Shield | 4 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 14 |
+| Hit points | 1 |
 | Mount | heavy horse |
 | Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
-| Heat penalty | 5 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 5 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** A unit suitable for a general · Good stamina · Powerful charge
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `general_unit`, `hardy`, `power_charge`
-
-</details>
 
 ## Who can recruit it
 

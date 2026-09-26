@@ -16,7 +16,7 @@ Falarica Infantry are light infantry armed with a special javelin, the Falarica.
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 19 | `██████████` 97% |
 | Charge bonus | 16 | `███████···` 68% |
 | Defence | 28 | `████······` 39% |
@@ -24,11 +24,9 @@ Falarica Infantry are light infantry armed with a special javelin, the Falarica.
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 1 | `███·······` 25% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | normal | |
-| Training | untrained | |
-| Recruitment cost | 2,670 dn | `████████··` 75% |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Upkeep per turn | 651 dn | `█████·····` 53% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -41,8 +39,7 @@ Falarica Infantry are light infantry armed with a special javelin, the Falarica.
 | Projectile | falarica | — |
 | Range | 40 | — |
 | Ammunition | 2 | — |
-| Attributes | ap · prec · thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Armour-piercing (counts only half the target's armour) · used just before charging into combat · thrown | — |
 
 ### Defence
 
@@ -52,31 +49,32 @@ Falarica Infantry are light infantry armed with a special javelin, the Falarica.
 | Armour | 5 | — |
 | Defence skill | 22 | — |
 | Shield | 1 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 7 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.94 |
-| Formation: close / loose | 1.1 x 1.3 / 2.2 x 2.6 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.94 |
+| Spacing between men: close / loose | 1.1 × 1.3 m / 2.2 × 2.6 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (6)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -95,8 +93,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 _…and 72 more._
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

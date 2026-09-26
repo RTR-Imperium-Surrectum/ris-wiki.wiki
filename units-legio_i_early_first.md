@@ -4,13 +4,11 @@
 
 **Class:** heavy · **Category:** infantry · **Men per unit:** 60
 
-> This unit has no written description in the mod yet.
-
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 89% |
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 42 | `████████··` 81% |
@@ -18,8 +16,8 @@
 |   · defence skill | 20 | `█████·····` 49% |
 |   · shield | 7 | `█████████·` 92% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 2,740 dn | `████████··` 77% |
 | Upkeep per turn | 1,003 dn | `█████████·` 88% |
 | Turns to recruit | 3 |  |
@@ -35,8 +33,7 @@
 | Projectile | pilum_early | — |
 | Range | 40 | — |
 | Ammunition | 2 | — |
-| Attributes | ap · prec | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Armour-piercing (counts only half the target's armour) · used just before charging into combat | — |
 
 ### Defence
 
@@ -46,34 +43,35 @@
 | Armour | 15 | — |
 | Defence skill | 20 | — |
 | Shield | 7 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 7 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -2 / 0 / -2 |
-| Heat penalty | 5 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.41 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 60 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Testudo |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 5 |
+| Collision mass per man (1.0 is normal) | 1.41 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · A command unit
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `command`, `extremely_hardy`
-
-</details>
 
 ## Who can recruit it
 
-_No recruitment route for this unit was found in the building files._
+This unit cannot be recruited from any building.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

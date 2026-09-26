@@ -36,7 +36,7 @@ Many of these deities appeared strange to the Greeks and the Romans, and they th
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 89% |
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 7 | `█·········` 9% |
 | Charge bonus | 7 | `███·······` 29% |
 | Defence | 20 | `██········` 20% |
@@ -44,8 +44,8 @@ Many of these deities appeared strange to the Greeks and the Romans, and they th
 |   · defence skill | 19 | `█████·····` 45% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 11% |
-| Discipline | impetuous | |
-| Training | untrained | |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Untrained | |
 | Recruitment cost | 1,399 dn | `█·········` 14% |
 | Upkeep per turn | 512 dn | `██········` 23% |
 | Turns to recruit | 2 |  |
@@ -58,8 +58,6 @@ Many of these deities appeared strange to the Greeks and the Romans, and they th
 | Charge bonus | 7 | — |
 | Type | melee · blade | — |
 | Damage | blunt | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | — |
 
 ### Defence
 
@@ -69,31 +67,32 @@ Many of these deities appeared strange to the Greeks and the Romans, and they th
 | Armour | 1 | — |
 | Defence skill | 19 | — |
 | Shield | 0 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.83 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 60 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.83 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

@@ -28,7 +28,7 @@ While Akarnania continuously suffered from Epirote and Aitolian attacks (both po
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 15 | `█·········` 8% |
@@ -36,11 +36,9 @@ While Akarnania continuously suffered from Epirote and Aitolian attacks (both po
 |   · defence skill | 12 | `█·········` 10% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 9 | `███·······` 27% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 2,775 dn | `████████··` 78% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 677 dn | `██████····` 61% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -53,8 +51,6 @@ While Akarnania continuously suffered from Epirote and Aitolian attacks (both po
 | Projectile | stone | — |
 | Range | 140 | — |
 | Ammunition | 35 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -64,31 +60,32 @@ While Akarnania continuously suffered from Epirote and Aitolian attacks (both po
 | Armour | 1 | — |
 | Defence skill | 12 | — |
 | Shield | 2 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.84 |
-| Formation: close / loose | 1.2 x 2.8 / 2.16 x 5.04 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.84 |
+| Spacing between men: close / loose | 1.2 × 2.8 m / 2.16 × 5.04 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -107,8 +104,5 @@ Some pools additionally restrict it to [Epirus](/Tarnholm/ris-wiki/wiki/factions
 [Acheloos](/Tarnholm/ris-wiki/wiki/regions-Acheloos) · [Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aitolia) · [Akarnania](/Tarnholm/ris-wiki/wiki/regions-Akarnania) · [Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ambrakikos_Kolpos) · [Amphilochia](/Tarnholm/ris-wiki/wiki/regions-Amphilochia) · [Ozolia Lokris](/Tarnholm/ris-wiki/wiki/regions-Ozolia_Lokris)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

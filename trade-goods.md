@@ -6,24 +6,17 @@ A trade good is a resource placed on the campaign map at a fixed spot. Whoever h
 region around it has it, and it does three things: it is worth trade income, it may let the
 settlement build something, and it may let the region raise troops nobody else can.
 
-RIS declares **46** of them. 42 are placed on the map — 5,554 markers
-in total, and between them they reach **every one of the 1,312 regions**, because
-one of them is on all of them. The other 4 are declared but placed nowhere at all.
+RIS has **42** of them, on 5,547 sites — between them they reach **every one of the 1,305 regions**, because one of them is on all of them.
 
-5 have nothing in the mod conditioned on
-them: [Slaves](/Tarnholm/ris-wiki/wiki/goods-slaves), [Textiles](/Tarnholm/ris-wiki/wiki/goods-textiles), [Village](/Tarnholm/ris-wiki/wiki/goods-villages), [Old Shipwreck](/Tarnholm/ris-wiki/wiki/goods-shipwrecks), [Aqueduct](/Tarnholm/ris-wiki/wiki/goods-aqueduct). That is a finding, not a gap —
-each of those pages says which other files were searched before the claim was made.
+[Slaves](/Tarnholm/ris-wiki/wiki/goods-slaves) is needed by no building or unit.
 
-Reading the table: **tier** and **trade value** are the good's own declared numbers — tier its
-rank, trade value what a unit of it is worth in trade. 4 goods have their tier line
-commented out in the mod file and show **—**, which means not declared, not zero. **Regions**
-is how many regions have it; **quantity** is those markers' amounts added up, which is the
-number that varies, since a good is placed at most once per region (the single exception in the whole file is Slaves, which has one region carrying two markers).
+Reading the table: **tier** is the good's rank and **trade value** what one unit of it is worth
+in trade; **—** means the good has none. **Regions** is how many regions have it; **quantity**
+is the amounts on those sites added up.
 
 | | Good | Kind | Tier | Trade value | Regions | Quantity | Builds | Effects | Units |
 |:-:|---|---|---:|---:|---:|---:|---:|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/amber.png" alt="" width="24"> | [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) | traded | 3 | 2 | 42 | 69 | 3 | 8 | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/aqueduct.png" alt="" width="24"> | [Aqueduct](/Tarnholm/ris-wiki/wiki/goods-aqueduct) | traded | — | 0 | 0 | 0 | — | — | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/camels.png" alt="" width="24"> | [Camels](/Tarnholm/ris-wiki/wiki/goods-camels) | traded | 2 | 1 | 44 | 78 | 3 | 15 | 5 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/coal.png" alt="" width="24"> | [Coal](/Tarnholm/ris-wiki/wiki/goods-coal) | mined | 1 | 1 | 32 | 44 | 5 | 11 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/copper.png" alt="" width="24"> | [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) | mined | 4 | 2 | 125 | 211 | 9 | 15 | — |
@@ -47,7 +40,6 @@ number that varies, since a good is placed at most once per region (the single e
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/lead.png" alt="" width="24"> | [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) | mined | 3 | 1 | 63 | 102 | 6 | 12 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="24"> | [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) | traded | 2 | 1 | 283 | 465 | 7 | 70 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/marble.png" alt="" width="24"> | [Marble](/Tarnholm/ris-wiki/wiki/goods-marble) | traded | 4 | 2 | 44 | 89 | 3 | 2 | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/shipwrecks.png" alt="" width="24"> | [Old Shipwreck](/Tarnholm/ris-wiki/wiki/goods-shipwrecks) | traded | — | 0 | 0 | 0 | — | — | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/olive_oil.png" alt="" width="24"> | [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) | traded | 2 | 1 | 125 | 230 | 4 | 22 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/papyrus.png" alt="" width="24"> | [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus) | traded | 3 | 2 | 24 | 42 | 4 | 25 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/perfumes.png" alt="" width="24"> | [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes) | traded | 3 | 1 | 126 | 252 | 3 | 19 | — |
@@ -59,14 +51,12 @@ number that varies, since a good is placed at most once per region (the single e
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silk.png" alt="" width="24"> | [Silk](/Tarnholm/ris-wiki/wiki/goods-silk) | traded | 5 | 3 | 78 | 124 | 4 | — | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/silver.png" alt="" width="24"> | [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) | mined | 5 | 3 | 90 | 132 | 6 | 23 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/slave_trade.png" alt="" width="24"> | [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) | traded | 4 | 2 | 100 | 135 | 3 | 36 | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/slaves.png" alt="" width="24"> | [Slaves](/Tarnholm/ris-wiki/wiki/goods-slaves) | slaves | — | 1 | 1,312 | 1,313 | — | — | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/slaves.png" alt="" width="24"> | [Slaves](/Tarnholm/ris-wiki/wiki/goods-slaves) | slaves | — | 1 | 1,305 | 1,306 | — | — | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/spices.png" alt="" width="24"> | [Spices](/Tarnholm/ris-wiki/wiki/goods-spices) | traded | 5 | 3 | 75 | 128 | 3 | — | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/stone.png" alt="" width="24"> | [Stone](/Tarnholm/ris-wiki/wiki/goods-stone) | traded | 2 | 1 | 118 | 217 | 3 | 2 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/sulphur.png" alt="" width="24"> | [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) | traded | 3 | 1 | 35 | 58 | 3 | 14 | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/textiles.png" alt="" width="24"> | [Textiles](/Tarnholm/ris-wiki/wiki/goods-textiles) | traded | 2 | 1 | 0 | 0 | — | — | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/timber.png" alt="" width="24"> | [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) | traded | 3 | 1 | 176 | 311 | 3 | 15 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/tin.png" alt="" width="24"> | [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) | mined | 4 | 2 | 31 | 51 | 6 | 8 | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/villages.png" alt="" width="24"> | [Village](/Tarnholm/ris-wiki/wiki/goods-villages) | traded | — | 0 | 0 | 0 | — | — | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/wild_animals.png" alt="" width="24"> | [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) | traded | 3 | 2 | 151 | 270 | 3 | 19 | — |
 
 ## Groups
@@ -77,11 +67,10 @@ The mod sorts some goods into groups:
 |---|---|
 | **Agricultural goods** | [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) · [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) · [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine) |
 | **All minerals** | [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) · [Silver](/Tarnholm/ris-wiki/wiki/goods-silver) · [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) · [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) · [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) · [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) |
-| **Ambience** | [Old Shipwreck](/Tarnholm/ris-wiki/wiki/goods-shipwrecks) · [Aqueduct](/Tarnholm/ris-wiki/wiki/goods-aqueduct) |
 | **Base minerals** | [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) · [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) · [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) · [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) |
 | **Building supplies** | [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) · [Marble](/Tarnholm/ris-wiki/wiki/goods-marble) |
-| **Fabrics dyes** | [Textiles](/Tarnholm/ris-wiki/wiki/goods-textiles) · [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) · [Silk](/Tarnholm/ris-wiki/wiki/goods-silk) |
-| **Fun** | [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine) · [Textiles](/Tarnholm/ris-wiki/wiki/goods-textiles) · [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) · [Silk](/Tarnholm/ris-wiki/wiki/goods-silk) |
+| **Fabrics dyes** | [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) · [Silk](/Tarnholm/ris-wiki/wiki/goods-silk) |
+| **Fun** | [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine) · [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) · [Silk](/Tarnholm/ris-wiki/wiki/goods-silk) |
 | **Healing** | [Incense](/Tarnholm/ris-wiki/wiki/goods-incense) · [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) |
 | **Homewares** | [Pottery](/Tarnholm/ris-wiki/wiki/goods-pottery) · [Glass](/Tarnholm/ris-wiki/wiki/goods-glass) |
 | **Hunting** | [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) · [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) |

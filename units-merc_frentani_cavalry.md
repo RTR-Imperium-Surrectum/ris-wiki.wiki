@@ -6,10 +6,6 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
-## Description
-
-Needs description
-
 ## Stats
 
 | | | Rank in roster |
@@ -22,8 +18,8 @@ Needs description
 |   · defence skill | 17 | `████······` 36% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 3,108 dn | `█████████·` 86% |
 | Upkeep per turn | 834 dn | `████████··` 79% |
 | Turns to recruit | 4 |  |
@@ -36,8 +32,6 @@ Needs description
 | Charge bonus | 28 | 22 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | piercing |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -47,36 +41,35 @@ Needs description
 | Armour | 10 | — |
 | Defence skill | 17 | — |
 | Shield | 4 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | medium horse |
 | Ground: scrub / sand / forest / snow | -2 / -1 / -7 / -1 |
-| Heat penalty | 2 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.1 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `hardy`
-
-</details>
 
 ## Where to hire it
 
-This unit is defined as a mercenary but **no mercenary pool anywhere on the map offers
-it**, so there is nowhere on the campaign map to hire it as the mod ships today.
+**No mercenary pool on the campaign map offers this unit**, so it cannot be hired.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

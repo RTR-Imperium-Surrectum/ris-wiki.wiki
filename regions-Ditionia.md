@@ -34,20 +34,18 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**6** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-6) |
 | Terrain | [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) |
 | Climate | [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate) |
-| Irrigation | [Irrigation springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-springs) |
-| Hazards and river trade | [Rivertrade](/Tarnholm/ris-wiki/wiki/tags-hazards-and-river-trade#rivertrade) |
+| Water source | [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs) |
+| River trade | [Navigable river](/Tarnholm/ris-wiki/wiki/tags-hazards-and-river-trade#navigable-river) |
+| Mine deposits | Iron (quantity 1) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (2)</summary>
+<summary>Which recruitment zones and homelands this region counts as (1)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Dalmatian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#dalmatian), [Southern illyrian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian), [Gemina early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gemina-early) |
-| Geography and gating | Has mine deposits, Qty iron 1 |
 
 </details>
 

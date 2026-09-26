@@ -15,11 +15,11 @@ Appears on admirals · pulls against [Master of Retreat](/Tarnholm/ris-wiki/wiki
 > This admiral seems to thrive on near-death experiences, surviving battles with his ship barely afloat. His crew, however, is less fond of his risky tactics.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 1% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 1% | is an admiral |
 
 </details>
 
@@ -34,11 +34,11 @@ Appears on admirals · pulls against [Master of Retreat](/Tarnholm/ris-wiki/wiki
 > This admiral believes that naval battles should be fought like land battles, with swords drawn and boarding parties ready. While not always effective, it certainly keeps things exciting.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 1% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 1% | is an admiral |
 
 </details>
 
@@ -53,14 +53,14 @@ Appears on admirals.
 > After the last victory, this admiral managed to capture a great number of ships, cargo and prisioners from the enemy.
 
 <details>
-<summary>How it is gained — 4 triggers, after a battle, at the end of the character's turn, character selected (2 remove points)</summary>
+<summary>How it is gained and lost — after a battle, at the end of the character's turn, when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 5% | `AgentType = admiral and CharacterIsLocal and Trait Captured_Flagship < 1 and Trait Captured_Ships < 1 and Trait Captured_Many_Ships < 1 and WonBattle and ( CultureType roman or CultureType greek or CultureType w_hellenis…` |
-| after a battle | +1 | 3% | `AgentType = admiral and CharacterIsLocal and Trait Captured_Flagship < 1 and Trait Captured_Ships < 1 and Trait Captured_Many_Ships < 1 and Trait AdmiralExperience > 3 and WonBattle and ( CultureType roman or CultureType…` |
-| at the end of the character's turn | loses1 | 100% | `AgentType = admiral and Trait Captured_Many_Ships > 0` |
-| character selected | loses1 | 100% | `Trait Captured_Many_Ships > 0` |
+| after a battle | +1 | 5% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
+| after a battle | +1 | 3% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · has [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
+| at the end of the character's turn | loses 1 | 100% | is an admiral · has [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships) |
+| when selected | loses 1 | 100% | has [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships) |
 
 </details>
 
@@ -75,14 +75,14 @@ Appears on admirals.
 > After the last victory, this admiral managed to capture a good number of ships, cargo and prisioners from the enemy.
 
 <details>
-<summary>How it is gained — 4 triggers, after a battle, at the end of the character's turn, character selected (2 remove points)</summary>
+<summary>How it is gained and lost — after a battle, at the end of the character's turn, when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 15% | `AgentType = admiral and CharacterIsLocal and Trait Captured_Flagship < 1 and Trait Captured_Ships < 1 and Trait Captured_Many_Ships < 1 and WonBattle and ( CultureType roman or CultureType greek or CultureType w_hellenis…` |
-| after a battle | +1 | 5% | `AgentType = admiral and CharacterIsLocal and Trait Captured_Flagship < 1 and Trait Captured_Ships < 1 and Trait Captured_Many_Ships < 1 and Trait AdmiralExperience > 3 and WonBattle and ( CultureType roman or CultureType…` |
-| at the end of the character's turn | loses1 | 100% | `AgentType = admiral and Trait Captured_Ships > 0` |
-| character selected | loses1 | 100% | `Trait Captured_Ships > 0` |
+| after a battle | +1 | 15% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
+| after a battle | +1 | 5% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · has [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
+| at the end of the character's turn | loses 1 | 100% | is an admiral · has [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) |
+| when selected | loses 1 | 100% | has [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) |
 
 </details>
 
@@ -97,14 +97,14 @@ Appears on admirals.
 > This Admiral has become quite famous for not only being victorious over the enemy fleet and capturing a great number of their ships, but by also capturing intact the enemy flagship that carried their commander. A nice trophy to bring home!
 
 <details>
-<summary>How it is gained — 4 triggers, at the end of the character's turn, character selected, after a battle (2 remove points)</summary>
+<summary>How it is gained and lost — at the end of the character's turn, when selected, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | loses1 | 100% | `AgentType = admiral and Trait Captured_Flagship > 0` |
-| character selected | loses1 | 100% | `Trait Captured_Flagship > 0` |
-| after a battle | +1 | 3% | `AgentType = admiral and CharacterIsLocal and Trait Captured_Flagship < 1 and Trait Captured_Ships < 1 and Trait Captured_Many_Ships < 1 and WonBattle and ( CultureType roman or CultureType greek or CultureType w_hellenis…` |
-| after a battle | +1 | 7% | `AgentType = admiral and CharacterIsLocal and Trait Captured_Flagship < 1 and Trait Captured_Ships < 1 and Trait Captured_Many_Ships < 1 and Trait AdmiralExperience > 3 and WonBattle and ( CultureType roman or CultureType…` |
+| at the end of the character's turn | loses 1 | 100% | is an admiral · has [Captured Flagship](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-flagship) |
+| when selected | loses 1 | 100% | has [Captured Flagship](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-flagship) |
+| after a battle | +1 | 3% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
+| after a battle | +1 | 7% | is an admiral · in his own faction's lands · does not have [Captured Flagship](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-flagship) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships-captured-ships) · does not have [Captured Enemy Ships](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-enemy-ships) · has [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · won the battle · of Roman, Greek, Western Hellenistic, Eastern Hellenistic, Phoenician, Illyrian or Thracian culture |
 
 </details>
 
@@ -126,11 +126,11 @@ Appears on admirals · never on 21 of the cultures.
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 15% | `AgentType = admiral and WonBattle and BattleOdds > 0.9 and not Trait Corona_Navalis > 0 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| after a battle | +1 | 15% | is an admiral · won the battle · battle odds above 0.9 (his strength against the enemy's) · does not have [Corona Navalis](/Tarnholm/ris-wiki/wiki/traits-admirals#corona-navalis) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -145,11 +145,11 @@ Appears on admirals.
 > When this man was younger, pirates raided his home town and took him as a captive. He was soon ransomed and back to his people, but not before he swore to hunt down and crucify every pirate he finds. Now that he has become an admiral, he makes that promise a reality.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 5% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 5% | is an admiral |
 
 </details>
 
@@ -164,11 +164,11 @@ Appears on admirals · pulls against [Salt in Blood](/Tarnholm/ris-wiki/wiki/tra
 > "Water? No thanks, I'll take another round of that fermented nectar!" Known for indulging in far too much wine before naval engagements, this habit doesn't work well in his favour...
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 1% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 1% | is an admiral |
 
 </details>
 
@@ -183,11 +183,11 @@ Appears on admirals · pulls against [Lover of Luxury](/Tarnholm/ris-wiki/wiki/t
 > Admirals should know their maps well, but this one regularly mistakes "west" for "east" and "left" for "right."
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 1% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 1% | is an admiral |
 
 </details>
 
@@ -202,12 +202,12 @@ Appears on admirals.
 > Many ships under this fleet were found unfit for sea, left too long without inspection or care. Emergency repairs are now needed to be carried out at the port or the nearby coast.
 
 <details>
-<summary>How it is gained — 2 triggers, at the start of the character's turn, character selected</summary>
+<summary>How it is gained — at the start of the character's turn, when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +1 | 20% | `AgentType = admiral and Trait NavalSupplies = 1 and Trait Navy_Death < 1` |
-| character selected | +1 | 100% | `AgentType = admiral and Trait Navy_Death = 1` |
+| at the start of the character's turn | +1 | 20% | is an admiral · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 · does not have [Emergency Repairs Needed](/Tarnholm/ris-wiki/wiki/traits-admirals#emergency-repairs-needed) |
+| when selected | +1 | 100% | is an admiral · has [Emergency Repairs Needed](/Tarnholm/ris-wiki/wiki/traits-admirals#emergency-repairs-needed) |
 
 </details>
 
@@ -222,11 +222,11 @@ Appears on admirals · at most **1** character may hold it.
 > This admiral loves to tell tales of his (exaggerated) exploits, whether the crew wants to hear them or not, and making himself sound like the greatest naval hero of all time.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 2% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 2% | is an admiral |
 
 </details>
 
@@ -241,11 +241,11 @@ Appears on admirals.
 > This former infantry commander is still adjusting to naval life. His knowledge of sea tactics is limited at best, and he seems to be convinced that ships can move on formation as quick as soldiers on the ground.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 5% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 5% | is an admiral |
 
 </details>
 
@@ -260,11 +260,11 @@ Appears on admirals · at most **1** character may hold it.
 > Every voyage, no matter how short, begins with a long-winded, emotionally charged speech that leaves his crew equally inspired and exhausted.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 2% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 2% | is an admiral |
 
 </details>
 
@@ -279,11 +279,11 @@ Appears on admirals · pulls against [Rushes Deployment](/Tarnholm/ris-wiki/wiki
 > This admiral usually meets the enemy fleet at his own terms, with the ships at his command being correctly deployed and well-prepared for the engagement.
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | `AgentType = admiral and Trait NavalSupplies > 3 and Trait Deployed_For_Battle < 1 and Trait AdmiralExperience > 2 and CharacterIsLocal` |
+| at the end of the character's turn | +1 | 1% | is an admiral · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 4 or higher · does not have [Good at Deployment](/Tarnholm/ris-wiki/wiki/traits-admirals#good-at-deployment) · has [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) at level 3 or higher · in his own faction's lands |
 
 </details>
 
@@ -291,7 +291,7 @@ Appears on admirals · pulls against [Rushes Deployment](/Tarnholm/ris-wiki/wiki
 
 ### Good Sailor
 
-Appears on admirals · **5** levels · pulls against [Seasickness](/Tarnholm/ris-wiki/wiki/traits-admirals#seasickness) · cannot fall back below level 2.
+Appears on admirals · **5** levels · pulls against [Seasickness](/Tarnholm/ris-wiki/wiki/traits-admirals#seasickness). Once it reaches **Nautical Expert** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -318,11 +318,11 @@ Appears on admirals · **5** levels · pulls against [Seasickness](/Tarnholm/ris
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | `AgentType = admiral and WonBattle and BattleOdds < 2` |
+| after a battle | +1 | 100% | is an admiral · won the battle · battle odds below 2 (his strength against the enemy's) |
 
 </details>
 
@@ -337,12 +337,12 @@ Appears on admirals · at most **2** characters may hold it.
 > Facing the effects of a long war and the lack of manpower, this Admiral has hired slaves to work as oarsmen. While this was a needed measure in order to have sufficent man in the ships, it has reduced the morale of the ship crews.
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn (1 remove points)</summary>
+<summary>How it is gained and lost — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | `AgentType = admiral and FactionType carthage and Trait Oarsmen_Slaves < 1 and Treasury < 3000 and CharacterIsLocal` |
-| at the end of the character's turn | loses1 | 100% | `AgentType = admiral and FactionType carthage` |
+| at the end of the character's turn | +1 | 1% | is an admiral · belongs to Carthage · does not have [Hired Slaves](/Tarnholm/ris-wiki/wiki/traits-admirals#hired-slaves) · treasury below 3,000 · in his own faction's lands |
+| at the end of the character's turn | loses 1 | 100% | is an admiral · belongs to Carthage |
 
 </details>
 
@@ -350,7 +350,7 @@ Appears on admirals · at most **2** characters may hold it.
 
 ### Insecure Admiral
 
-Appears on admirals · **2** levels · pulls against [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position) · cannot fall back below level 3.
+Appears on admirals · **2** levels · pulls against [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -368,15 +368,15 @@ Appears on admirals · **2** levels · pulls against [Secure Position](/Tarnholm
 </details>
 
 <details>
-<summary>How it is gained — 5 triggers, new admiral created, after a battle, at the end of the character's turn</summary>
+<summary>How it is gained — when the admiral is appointed, after a battle, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +4 | 40% | `AgentType = admiral and FactionType carthage and CharacterIsLocal` |
-| after a battle | +1 | 100% | `AgentType = admiral and not WonBattle and FactionType carthage and CharacterIsLocal` |
-| after a battle | +1 | 50% | `AgentType = admiral and not WonBattle and FactionType carthage and CharacterIsLocal` |
-| at the end of the character's turn | +1 | 1% | `AgentType = admiral and FactionType carthage and Trait Sailor < 3 and Trait Political_PositionA < 1 and CharacterIsLocal` |
-| at the end of the character's turn | +1 | 100% | `AgentType = admiral and FactionType carthage and Trait Political_PositionA < 1 and Trait Political_PositionB < 1 and CharacterIsLocal` |
+| when the admiral is appointed | +4 | 40% | is an admiral · belongs to Carthage · in his own faction's lands |
+| after a battle | +1 | 100% | is an admiral · did not win the battle · belongs to Carthage · in his own faction's lands |
+| after a battle | +1 | 50% | is an admiral · did not win the battle · belongs to Carthage · in his own faction's lands |
+| at the end of the character's turn | +1 | 1% | is an admiral · belongs to Carthage · has less than level 3 of [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position) · in his own faction's lands |
+| at the end of the character's turn | +1 | 100% | is an admiral · belongs to Carthage · does not have [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position) · does not have [Insecure Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#insecure-admiral) · in his own faction's lands |
 
 </details>
 
@@ -384,7 +384,7 @@ Appears on admirals · **2** levels · pulls against [Secure Position](/Tarnholm
 
 ### Junior Admiral
 
-Appears on admirals · **6** levels · cannot fall back below level 7.
+Appears on admirals · **6** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -416,13 +416,13 @@ Appears on admirals · **6** levels · cannot fall back below level 7.
 Retinue whose arrival is tied to this trait: [Crew Specialist](/Tarnholm/ris-wiki/wiki/ancillaries-c#crew-specialist), [Naval Blockade Expert](/Tarnholm/ris-wiki/wiki/ancillaries-n#naval-blockade-expert), [Naval Infantry Officer](/Tarnholm/ris-wiki/wiki/ancillaries-n#naval-infantry-officer), [Navigator](/Tarnholm/ris-wiki/wiki/ancillaries-n#navigator), [Navigator](/Tarnholm/ris-wiki/wiki/ancillaries-n#navigator-navigator2), [Old Seadog](/Tarnholm/ris-wiki/wiki/ancillaries-o#old-seadog), [Phoenician Shipwright](/Tarnholm/ris-wiki/wiki/ancillaries-p#phoenician-shipwright), [Rhodian Cartographer](/Tarnholm/ris-wiki/wiki/ancillaries-r#rhodian-cartographer), [Seamaster](/Tarnholm/ris-wiki/wiki/ancillaries-s#seamaster), [Syracusan Shipwright](/Tarnholm/ris-wiki/wiki/ancillaries-s#syracusan-shipwright), [Trusted First Mate](/Tarnholm/ris-wiki/wiki/ancillaries-t#trusted-first-mate).
 
 <details>
-<summary>How it is gained — 3 triggers, at the start of the character's turn, new admiral created, after a battle</summary>
+<summary>How it is gained — at the start of the character's turn, when the admiral is appointed, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +1 | 100% | `AgentType = admiral and Trait NavalSupplies < 1` |
-| new admiral created | +1 | 100% | `AgentType = admiral` |
-| after a battle | +1 | 100% | `AgentType = admiral and Trait AdmiralExperience < 5 and WonBattle` |
+| at the start of the character's turn | +1 | 100% | is an admiral · does not have [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) |
+| when the admiral is appointed | +1 | 100% | is an admiral |
+| after a battle | +1 | 100% | is an admiral · has less than level 5 of [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) · won the battle |
 
 </details>
 
@@ -437,11 +437,11 @@ Appears on admirals · pulls against [Tight Purse](/Tarnholm/ris-wiki/wiki/trait
 > This admiral refuses to leave port without the finest silks, wines, and enough scented oils to supply a town. Unfortunately, his taste in luxury outweighs his other priorities.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 1% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 1% | is an admiral |
 
 </details>
 
@@ -456,12 +456,12 @@ Appears on admirals.
 > Assembled in one of the main Massaliote ports, this fleet is superior to others, thanks to the skills of its builders, the quality of its materials and/or the expertise of its Admiral and skilled sailors.
 
 <details>
-<summary>How it is gained — 2 triggers, new admiral created, at the start of the character's turn</summary>
+<summary>How it is gained — when the admiral is appointed, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 100% | `AgentType = admiral and FactionType massalia and SettlementBuildingExists >= shipwright and SettlementBuildingExists = gov4` |
-| at the start of the character's turn | +1 | 100% | `AgentType = admiral and FactionType massalia and Trait Naval_Tradition_Massalia < 1 and I_TurnNumber =  1` |
+| when the admiral is appointed | +1 | 100% | is an admiral · belongs to Massalia · the settlement has Shipwright or better · the settlement has Homeland |
+| at the start of the character's turn | +1 | 100% | is an admiral · belongs to Massalia · does not have [Massalian Naval Tradition](/Tarnholm/ris-wiki/wiki/traits-admirals#massalian-naval-tradition) · on turn 1 |
 
 </details>
 
@@ -476,11 +476,11 @@ Appears on admirals · pulls against ["Close Call" Expert](/Tarnholm/ris-wiki/wi
 > Known for his "tactical withdrawals," this admiral has perfected the art of retreating just before things get too dangerous. His fleet is often intact, but his courage is questionable.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 1% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 1% | is an admiral |
 
 </details>
 
@@ -495,11 +495,11 @@ Appears on admirals · at most **1** character may hold it.
 > This admiral always finds room for "extra cargo", though the crew wonders how he keeps managing to pack in more without sinking the ship.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 1% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 1% | is an admiral |
 
 </details>
 
@@ -514,11 +514,11 @@ Appears on admirals · at most **1** character may hold it.
 > Convinced he’s seen a mermaid, this admiral regularly orders the fleet to slow down, just in case she returns.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 1% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 1% | is an admiral |
 
 </details>
 
@@ -533,11 +533,11 @@ Appears on admirals · at most **1** character may hold it.
 > This man has been nominated as Nauarchos, that is, as supreme commander of the fleet. Acting independently of the kings and hampered by no colleague, this office holds much prestige, but is regarded as inferior to land commander's in most of the world.
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | `AgentType = admiral and FactionType athens and Trait Sailor > 0 and Trait Nauarchos_Athens < 1` |
+| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Athens · has [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Athenians](/Tarnholm/ris-wiki/wiki/traits-admirals#nauarchos-of-the-athenians) |
 
 </details>
 
@@ -552,11 +552,11 @@ Appears on admirals · at most **1** character may hold it.
 > This man has been nominated as Nauarchos, that is, as supreme commander of the Carthaginian fleet. Selected by the council of Carthage, he has equal status to the commanders of the land armies, and only very rarely are the two forces commanded by the same person. Each ship is run by three officers, one of whom is the navigator.
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | `AgentType = admiral and FactionType carthage and Trait Sailor > 0 and Trait Nauarchos_Carthage < 1` |
+| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Carthage · has [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Carthaginian fleet](/Tarnholm/ris-wiki/wiki/traits-admirals#nauarchos-of-the-carthaginian-fleet) |
 
 </details>
 
@@ -571,11 +571,11 @@ Appears on admirals · at most **1** character may hold it.
 > This man has been nominated as Nauarchos, that is, as supreme commander of the fleet. Acting independently of the kings and hampered by no colleague, this office holds much prestige, but is regarded as inferior to land commander's in most of the world.
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | `AgentType = admiral and FactionType chrysaoria and Trait Sailor > 0 and Trait Nauarchos_Chrysaoria < 1` |
+| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Chrysaorian League · has [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Chrysaorians](/Tarnholm/ris-wiki/wiki/traits-admirals#nauarchos-of-the-chrysaorians) |
 
 </details>
 
@@ -590,11 +590,11 @@ Appears on admirals · at most **1** character may hold it.
 > This man has been nominated as Nauarchos, that is, as supreme commander of the fleet. Acting independently of the kings and hampered by no colleague, this office holds much prestige, but is regarded as inferior to land commander's in most of the world.
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | `AgentType = admiral and FactionType lycia and Trait Sailor > 0 and Trait Nauarchos_Lycia < 1` |
+| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Lycian League · has [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Lycians](/Tarnholm/ris-wiki/wiki/traits-admirals#nauarchos-of-the-lycians) |
 
 </details>
 
@@ -609,11 +609,11 @@ Appears on admirals · at most **1** character may hold it.
 > This man has been nominated as Nauarchos, that is, as supreme commander of the fleet. Acting independently of the kings and hampered by no colleague, this office holds much prestige, but is regarded as inferior to land commander's in most of the world.
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | `AgentType = admiral and FactionType antigonid and Trait Sailor > 0 and Trait Nauarchos_Macedonia < 1` |
+| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Antigonid Kingdom · has [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Makedonians](/Tarnholm/ris-wiki/wiki/traits-admirals#nauarchos-of-the-makedonians) |
 
 </details>
 
@@ -628,11 +628,11 @@ Appears on admirals · at most **1** character may hold it.
 > This man has been nominated as Nauarchos, that is, as supreme commander of the fleet. Acting independently of the kings and hampered by no colleague, this office holds much prestige, but is regarded as inferior to land commander's in most of the world.
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | `AgentType = admiral and FactionType ptolemaic and Trait Sailor > 0 and Trait Nauarchos_Ptolemaic < 1` |
+| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Ptolemaic Empire · has [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Ptolemaics](/Tarnholm/ris-wiki/wiki/traits-admirals#nauarchos-of-the-ptolemaics) |
 
 </details>
 
@@ -647,11 +647,11 @@ Appears on admirals · at most **1** character may hold it.
 > This man has been nominated as Nauarchos, that is, as supreme commander of the fleet. Acting independently of the kings and hampered by no colleague, this office holds much prestige, but is regarded as inferior to land commander's in most of the world.
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | `AgentType = admiral and FactionType rhodes and Trait Sailor > 0 and Trait Nauarchos_Rhodes < 1` |
+| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Rhodes · has [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Rhodians](/Tarnholm/ris-wiki/wiki/traits-admirals#nauarchos-of-the-rhodians) |
 
 </details>
 
@@ -666,11 +666,11 @@ Appears on admirals · at most **1** character may hold it.
 > This man has been nominated as Nauarchos, that is, as supreme commander of the fleet. Acting independently of the kings and hampered by no colleague, this office holds much prestige, but is regarded as inferior to land commander's in most of the world.
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | `AgentType = admiral and FactionType seleucid and Trait Sailor > 0 and Trait Nauarchos_Seleucid < 1` |
+| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Seleucid Empire · has [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Seleukids](/Tarnholm/ris-wiki/wiki/traits-admirals#nauarchos-of-the-seleukids) |
 
 </details>
 
@@ -685,11 +685,11 @@ Appears on admirals · at most **1** character may hold it.
 > This man has been nominated as Nauarchos, that is, as supreme commander of the fleet. Acting independently of the kings and hampered by no colleague, this office holds much prestige, but is regarded as inferior to land commander's in most of the world.
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | `AgentType = admiral and FactionType syracuse and Trait Sailor > 0 and Trait Nauarchos_Syracuse < 1` |
+| at the end of the character's turn | +1 | 10% | is an admiral · belongs to Syracuse · has [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Nauarchos of the Syracusans](/Tarnholm/ris-wiki/wiki/traits-admirals#nauarchos-of-the-syracusans) |
 
 </details>
 
@@ -697,7 +697,7 @@ Appears on admirals · at most **1** character may hold it.
 
 ### Out of Supplies
 
-Appears on admirals · **6** levels · cannot fall back below level 1.
+Appears on admirals · **6** levels. Once it reaches **Out of Supplies** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -727,38 +727,38 @@ Appears on admirals · **6** levels · cannot fall back below level 1.
 </details>
 
 <details>
-<summary>How it is gained — 28 triggers, at the start of the character's turn, at the end of the character's turn, character selected, new admiral created (5 remove points)</summary>
+<summary>How it is gained and lost — at the start of the character's turn, at the end of the character's turn, when selected, when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +5 | 100% | `AgentType = admiral and Trait NavalSupplies < 1` |
-| at the start of the character's turn | +1 | 50% | `AgentType = admiral and Trait NavalSupplies < 1` |
-| at the start of the character's turn | +1 | 25% | `AgentType = admiral and Trait NavalSupplies < 1` |
-| at the end of the character's turn | +4 | 100% | `AgentType = admiral and RemainingMPPercentage > 60 and Trait NavalSupplies = 1` |
-| at the end of the character's turn | +1 | 50% | `AgentType = admiral and RemainingMPPercentage > 60 and Trait NavalSupplies = 1` |
-| at the end of the character's turn | +1 | 50% | `AgentType = admiral and RemainingMPPercentage > 60 and Trait NavalSupplies = 1` |
-| at the end of the character's turn | +2 | 100% | `AgentType = admiral and RemainingMPPercentage > 60 and Trait NavalSupplies = 2` |
-| at the end of the character's turn | +1 | 50% | `AgentType = admiral and RemainingMPPercentage > 60 and Trait NavalSupplies = 2` |
-| at the end of the character's turn | +1 | 50% | `AgentType = admiral and RemainingMPPercentage > 60 and Trait NavalSupplies = 2` |
-| at the end of the character's turn | +1 | 100% | `AgentType = admiral and RemainingMPPercentage > 60 and Trait NavalSupplies = 3` |
-| at the end of the character's turn | +1 | 50% | `AgentType = admiral and RemainingMPPercentage > 60 and Trait NavalSupplies = 3` |
-| at the end of the character's turn | +1 | 50% | `AgentType = admiral and RemainingMPPercentage > 60 and Trait NavalSupplies = 3` |
-| at the end of the character's turn | +2 | 100% | `AgentType = admiral and RemainingMPPercentage > 60 and Trait NavalSupplies = 4` |
-| at the end of the character's turn | +1 | 100% | `AgentType = admiral and RemainingMPPercentage > 60 and Trait NavalSupplies = 5` |
-| character selected | +5 | 100% | `AgentType = admiral and DistanceCapital < 3 and Trait NavalSupplies = 1` |
-| character selected | +3 | 100% | `AgentType = admiral and DistanceCapital < 3 and Trait NavalSupplies = 2` |
-| character selected | +2 | 100% | `AgentType = admiral and DistanceCapital < 3 and Trait NavalSupplies = 3` |
-| character selected | +2 | 100% | `AgentType = admiral and DistanceCapital < 3 and Trait NavalSupplies = 4` |
-| character selected | +1 | 100% | `AgentType = admiral and DistanceCapital < 3 and Trait NavalSupplies = 5` |
-| at the end of the character's turn | loses1 | 100% | `RemainingMPPercentage < 60 and Trait NavalSupplies > 1 and CharacterIsLocal` |
-| at the end of the character's turn | loses1 | 50% | `RemainingMPPercentage < 40 and Trait NavalSupplies > 1 and CharacterIsLocal` |
-| at the end of the character's turn | loses1 | 20% | `RemainingMPPercentage < 50 and Trait NavalSupplies > 2 and not CharacterIsLocal` |
-| at the end of the character's turn | +1 | 40% | `AgentType = admiral and Trait NavalSupplies < 4 and not CharacterIsLocal` |
-| at the end of the character's turn | loses1 | 40% | `Trait NavalSupplies > 1 and Trait Storm_Damaged_Ships > 0 and CharacterIsLocal` |
-| at the end of the character's turn | loses1 | 20% | `AgentType = admiral and Trait NavalSupplies > 1 and Treasury < 1000 and CharacterIsLocal` |
-| new admiral created | +6 | 100% | `AgentType = admiral` |
-| new admiral created | +1 | 75% | `AgentType = admiral` |
-| new admiral created | +1 | 20% | `AgentType = admiral` |
+| at the start of the character's turn | +5 | 100% | is an admiral · does not have [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) |
+| at the start of the character's turn | +1 | 50% | is an admiral · does not have [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) |
+| at the start of the character's turn | +1 | 25% | is an admiral · does not have [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) |
+| at the end of the character's turn | +4 | 100% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 |
+| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 |
+| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 |
+| at the end of the character's turn | +2 | 100% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 |
+| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 |
+| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 |
+| at the end of the character's turn | +1 | 100% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 |
+| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 |
+| at the end of the character's turn | +1 | 50% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 |
+| at the end of the character's turn | +2 | 100% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 4 |
+| at the end of the character's turn | +1 | 100% | is an admiral · over 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 5 |
+| when selected | +5 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 1 |
+| when selected | +3 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 |
+| when selected | +2 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 |
+| when selected | +2 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 4 |
+| when selected | +1 | 100% | is an admiral · distance to the capital below 3 · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 5 |
+| at the end of the character's turn | loses 1 | 100% | under 60% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher · in his own faction's lands |
+| at the end of the character's turn | loses 1 | 50% | under 40% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher · in his own faction's lands |
+| at the end of the character's turn | loses 1 | 20% | under 50% of his movement left · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 3 or higher · outside his own faction's lands |
+| at the end of the character's turn | +1 | 40% | is an admiral · has less than level 4 of [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) · outside his own faction's lands |
+| at the end of the character's turn | loses 1 | 40% | has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher · has [Ships Damaged by Storm](/Tarnholm/ris-wiki/wiki/traits-admirals#ships-damaged-by-storm) · in his own faction's lands |
+| at the end of the character's turn | loses 1 | 20% | is an admiral · has [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) at level 2 or higher · treasury below 1,000 · in his own faction's lands |
+| when the admiral is appointed | +6 | 100% | is an admiral |
+| when the admiral is appointed | +1 | 75% | is an admiral |
+| when the admiral is appointed | +1 | 20% | is an admiral |
 
 </details>
 
@@ -773,11 +773,11 @@ Appears on admirals · pulls against [Master of Retreat](/Tarnholm/ris-wiki/wiki
 > This admiral often claims victory is certain before the battle even starts. His confidence can be contagious... or lead to disastrous overestimations, as he's known for sailing into battle with the assumption that his fleet is invincible.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 1% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 1% | is an admiral |
 
 </details>
 
@@ -792,11 +792,11 @@ Appears on admirals · at most **1** character may hold it.
 > Refuses to sail on certain days, demands animal sacrifices before every journey, and won’t allow battles if the omens aren't good.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 1% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 1% | is an admiral |
 
 </details>
 
@@ -811,12 +811,12 @@ Appears on admirals.
 > Assembled in one of the main Phoenician/Punic ports, this fleet is superior to others, thanks to the skills of its builders, the quality of its materials and/or the expertise of its Admiral and sailors. Aside from naval battles, the Carthaginian fleet is vital for transporting armies, resupplying them by providing an escort for transport ships, coastal raids, attacking enemy supply ships, blockading enemy ports, and relieving their garrisons when they are themselves besieged. The navy is also employed to sink trading vessels from rival states if they attempt to promote commercial activity in places where Carthage considers it part of its trade monopoly.
 
 <details>
-<summary>How it is gained — 2 triggers, new admiral created, at the start of the character's turn</summary>
+<summary>How it is gained — when the admiral is appointed, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 100% | `AgentType = admiral and FactionType carthage and SettlementBuildingExists >= shipwright and SettlementBuildingExists = gov4` |
-| at the start of the character's turn | +1 | 100% | `AgentType = admiral and FactionType carthage and Trait Naval_Tradition_Carthage < 1 and I_TurnNumber =  1` |
+| when the admiral is appointed | +1 | 100% | is an admiral · belongs to Carthage · the settlement has Shipwright or better · the settlement has Homeland |
+| at the start of the character's turn | +1 | 100% | is an admiral · belongs to Carthage · does not have [Phoenician Naval Tradition](/Tarnholm/ris-wiki/wiki/traits-admirals#phoenician-naval-tradition) · on turn 1 |
 
 </details>
 
@@ -842,11 +842,11 @@ Appears on admirals · **2** levels.
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | `AgentType = admiral and WonBattle and TargetFactionType slave and Trait Pirate_Hunter < 2` |
+| after a battle | +1 | 100% | is an admiral · won the battle · the target faction is Free Peoples · has less than level 2 of [Pirate Hunter](/Tarnholm/ris-wiki/wiki/traits-admirals#pirate-hunter) |
 
 </details>
 
@@ -861,12 +861,12 @@ Appears on admirals.
 > Due to the recent lost of a great number of Carthaginian citizens in a naval combat or in a storm, the city of Carthage has established a public mourning for the memory of their lost ones.
 
 <details>
-<summary>How it is gained — 2 triggers, after a battle, at the end of the character's turn</summary>
+<summary>How it is gained — after a battle, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 30% | `AgentType = admiral and not WonBattle and FactionType carthage` |
-| at the end of the character's turn | +1 | 100% | `AgentType = admiral and Trait Mourning_In_Carthage > 0 and FactionType carthage and CharacterIsLocal` |
+| after a battle | +1 | 30% | is an admiral · did not win the battle · belongs to Carthage |
+| at the end of the character's turn | +1 | 100% | is an admiral · has [Public Mourning In Carthage](/Tarnholm/ris-wiki/wiki/traits-admirals#public-mourning-in-carthage) · belongs to Carthage · in his own faction's lands |
 
 </details>
 
@@ -881,11 +881,11 @@ Appears on admirals · pulls against [Salt in Blood](/Tarnholm/ris-wiki/wiki/tra
 > While skilled at commanding ships, this admiral has a deep fear of water, preferring not to get too close to the very element he sails on.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 2% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 2% | is an admiral |
 
 </details>
 
@@ -900,12 +900,12 @@ Appears on admirals.
 > Assembled in one of the main Rhodian ports, this fleet is superior to others, thanks to the skills of its builders, the quality of its materials and/or the expertise of its Admiral and skilled sailors.
 
 <details>
-<summary>How it is gained — 2 triggers, new admiral created, at the start of the character's turn</summary>
+<summary>How it is gained — when the admiral is appointed, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 100% | `AgentType = admiral and FactionType rhodes and SettlementBuildingExists >= shipwright and SettlementBuildingExists = gov4` |
-| at the start of the character's turn | +1 | 100% | `AgentType = admiral and FactionType rhodes and Trait Naval_Tradition_Rhodes < 1 and I_TurnNumber =  1` |
+| when the admiral is appointed | +1 | 100% | is an admiral · belongs to Rhodes · the settlement has Shipwright or better · the settlement has Homeland |
+| at the start of the character's turn | +1 | 100% | is an admiral · belongs to Rhodes · does not have [Rhodian Naval Tradition](/Tarnholm/ris-wiki/wiki/traits-admirals#rhodian-naval-tradition) · on turn 1 |
 
 </details>
 
@@ -913,7 +913,7 @@ Appears on admirals.
 
 ### Rushes Deployment
 
-Appears on admirals · **2** levels · pulls against [Good at Deployment](/Tarnholm/ris-wiki/wiki/traits-admirals#good-at-deployment) · cannot fall back below level 3.
+Appears on admirals · **2** levels · pulls against [Good at Deployment](/Tarnholm/ris-wiki/wiki/traits-admirals#good-at-deployment).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -931,12 +931,12 @@ Appears on admirals · **2** levels · pulls against [Good at Deployment](/Tarnh
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn, new admiral created</summary>
+<summary>How it is gained — at the end of the character's turn, when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | `AgentType = admiral and Trait NavalSupplies < 4 and Trait Rushes_Deployment < 2 and Trait AdmiralExperience < 4 and CharacterIsLocal` |
-| new admiral created | +1 | 1% | `AgentType = admiral` |
+| at the end of the character's turn | +1 | 1% | is an admiral · has less than level 4 of [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) · has less than level 2 of [Rushes Deployment](/Tarnholm/ris-wiki/wiki/traits-admirals#rushes-deployment) · has less than level 4 of [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) · in his own faction's lands |
+| when the admiral is appointed | +1 | 1% | is an admiral |
 
 </details>
 
@@ -951,11 +951,11 @@ Appears on admirals · pulls against [Seasick Admiral](/Tarnholm/ris-wiki/wiki/t
 > This man was practically born with barnacles on his back. He’s spent so much time at sea that he might start growing gills any day now. The gods that rule the sea seem to tolerate his constant presence, and even protect him at certain times.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 1% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 1% | is an admiral |
 
 </details>
 
@@ -970,11 +970,11 @@ Appears on admirals · at most **1** character may hold it.
 > No seagull is safe from this admiral’s wrath. He has a deep hate against them and will kill anyone for defiling his ship.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 1% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 1% | is an admiral |
 
 </details>
 
@@ -989,11 +989,11 @@ Appears on admirals · pulls against [Lover of Luxury](/Tarnholm/ris-wiki/wiki/t
 > A natural-born seaman, this admiral strikes fear into enemy ships, sinking them with ruthless efficiency.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 1% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 1% | is an admiral |
 
 </details>
 
@@ -1008,11 +1008,11 @@ Appears on admirals · pulls against [Salt in Blood](/Tarnholm/ris-wiki/wiki/tra
 > Despite a long career at sea, this admiral has never quite conquered his sensitive stomach. He may command the men, but his stomach definitely doesn't agree with the sea.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 1% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 1% | is an admiral |
 
 </details>
 
@@ -1020,7 +1020,7 @@ Appears on admirals · pulls against [Salt in Blood](/Tarnholm/ris-wiki/wiki/tra
 
 ### Seasickness
 
-Appears on admirals · **3** levels · pulls against [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · cannot fall back below level 4.
+Appears on admirals · **3** levels · pulls against [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1041,13 +1041,13 @@ Appears on admirals · **3** levels · pulls against [Good Sailor](/Tarnholm/ris
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, at the end of the character's turn, after a battle</summary>
+<summary>How it is gained — at the end of the character's turn, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | `AgentType = admiral and Trait NavalSupplies < 3 and CharacterIsLocal` |
-| at the end of the character's turn | +1 | 50% | `AgentType = admiral and Trait Storm_Damaged_Ships > 0` |
-| after a battle | +1 | 100% | `AgentType = admiral and not WonBattle and BattleOdds > 1.2` |
+| at the end of the character's turn | +1 | 10% | is an admiral · has less than level 3 of [Out of Supplies](/Tarnholm/ris-wiki/wiki/traits-admirals#out-of-supplies) · in his own faction's lands |
+| at the end of the character's turn | +1 | 50% | is an admiral · has [Ships Damaged by Storm](/Tarnholm/ris-wiki/wiki/traits-admirals#ships-damaged-by-storm) |
+| after a battle | +1 | 100% | is an admiral · did not win the battle · battle odds above 1.2 (his strength against the enemy's) |
 
 </details>
 
@@ -1055,7 +1055,7 @@ Appears on admirals · **3** levels · pulls against [Good Sailor](/Tarnholm/ris
 
 ### Secure Position
 
-Appears on admirals · **2** levels · pulls against [Insecure Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#insecure-admiral) · cannot fall back below level 3.
+Appears on admirals · **2** levels · pulls against [Insecure Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#insecure-admiral).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1073,16 +1073,16 @@ Appears on admirals · **2** levels · pulls against [Insecure Admiral](/Tarnhol
 </details>
 
 <details>
-<summary>How it is gained — 6 triggers, new admiral created, after a battle, at the end of the character's turn</summary>
+<summary>How it is gained — when the admiral is appointed, after a battle, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +2 | 100% | `AgentType = admiral and FactionType carthage and CharacterIsLocal` |
-| after a battle | +1 | 50% | `AgentType = admiral and WonBattle and Trait Political_PositionA = 1 and FactionType carthage and CharacterIsLocal` |
-| after a battle | +1 | 30% | `AgentType = admiral and WonBattle and Trait Political_PositionA = 1 and FactionType carthage and CharacterIsLocal` |
-| after a battle | +2 | 100% | `AgentType = admiral and WonBattle and Trait Political_PositionB > 0 and FactionType carthage and CharacterIsLocal` |
-| at the end of the character's turn | +1 | 25% | `AgentType = admiral and FactionType carthage and Trait Captured_Flagship > 0 and CharacterIsLocal` |
-| at the end of the character's turn | +1 | 50% | `AgentType = admiral and FactionType carthage and Trait Political_PositionA < 1 and Trait Political_PositionB < 1 and CharacterIsLocal` |
+| when the admiral is appointed | +2 | 100% | is an admiral · belongs to Carthage · in his own faction's lands |
+| after a battle | +1 | 50% | is an admiral · won the battle · has [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position) at level 1 · belongs to Carthage · in his own faction's lands |
+| after a battle | +1 | 30% | is an admiral · won the battle · has [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position) at level 1 · belongs to Carthage · in his own faction's lands |
+| after a battle | +2 | 100% | is an admiral · won the battle · has [Insecure Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#insecure-admiral) · belongs to Carthage · in his own faction's lands |
+| at the end of the character's turn | +1 | 25% | is an admiral · belongs to Carthage · has [Captured Flagship](/Tarnholm/ris-wiki/wiki/traits-admirals#captured-flagship) · in his own faction's lands |
+| at the end of the character's turn | +1 | 50% | is an admiral · belongs to Carthage · does not have [Secure Position](/Tarnholm/ris-wiki/wiki/traits-admirals#secure-position) · does not have [Insecure Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#insecure-admiral) · in his own faction's lands |
 
 </details>
 
@@ -1097,13 +1097,13 @@ Appears on admirals.
 > "Storms? What storms? Those clouds are a good omen!" That's what the admiral probably said before the ships were caught and damaged by a storm. While most of the crew was fine, the sea claimed a few unlucky souls, swallowed by the waves.
 
 <details>
-<summary>How it is gained — 3 triggers, at the end of the character's turn (1 remove points)</summary>
+<summary>How it is gained and lost — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | loses1 | 100% | `AgentType = admiral and Trait Storm_Damaged_Ships > 0` |
-| at the end of the character's turn | +1 | 1% | `AgentType = admiral and Trait Sailor < 4 and Trait Storm_Dodger < 1 and RandomPercent < 10 and CharacterIsLocal` |
-| at the end of the character's turn | +1 | 1% | `AgentType = admiral and Trait AdmiralExperience < 3 and Trait Storm_Dodger < 1 and RandomPercent < 10 and CharacterIsLocal` |
+| at the end of the character's turn | loses 1 | 100% | is an admiral · has [Ships Damaged by Storm](/Tarnholm/ris-wiki/wiki/traits-admirals#ships-damaged-by-storm) |
+| at the end of the character's turn | +1 | 1% | is an admiral · has less than level 4 of [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) · does not have [Storm Dodger](/Tarnholm/ris-wiki/wiki/traits-admirals#storm-dodger) · 10% chance · in his own faction's lands |
+| at the end of the character's turn | +1 | 1% | is an admiral · has less than level 3 of [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) · does not have [Storm Dodger](/Tarnholm/ris-wiki/wiki/traits-admirals#storm-dodger) · 10% chance · in his own faction's lands |
 
 </details>
 
@@ -1111,7 +1111,7 @@ Appears on admirals.
 
 ### Skilled Navigator
 
-Appears on admirals · **3** levels · pulls against [Seasickness](/Tarnholm/ris-wiki/wiki/traits-admirals#seasickness) · at most **3** characters may hold it · cannot fall back below level 4.
+Appears on admirals · **3** levels · pulls against [Seasickness](/Tarnholm/ris-wiki/wiki/traits-admirals#seasickness) · at most **3** characters may hold it.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1132,11 +1132,11 @@ Appears on admirals · **3** levels · pulls against [Seasickness](/Tarnholm/ris
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 2% | `AgentType = admiral and WonBattle and BattleOdds < 2.25 and Trait NaturalNavalSkill < 3 and Trait Sailor > 2 and ( CultureType carthaginian or CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic o…` |
+| after a battle | +1 | 2% | is an admiral · won the battle · battle odds below 2.25 (his strength against the enemy's) · has less than level 3 of [Skilled Navigator](/Tarnholm/ris-wiki/wiki/traits-admirals#skilled-navigator) · has [Good Sailor](/Tarnholm/ris-wiki/wiki/traits-admirals#good-sailor) at level 3 or higher · of Phoenician, Greek, Western Hellenistic, Eastern Hellenistic or Roman culture |
 
 </details>
 
@@ -1151,11 +1151,11 @@ Appears on admirals · at most **2** characters may hold it.
 > For this man his pay isn't enough for him to live by. So he improves his wages by smuggling a few goods. If one looks at his cargo he may find a very expensive set of robes died in Tyrian purple, some spices from the Far East, gold, jewellery, slaves, weapons, amphorae of wine and olives, and much more.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 2% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 2% | is an admiral |
 
 </details>
 
@@ -1170,11 +1170,11 @@ Appears on admirals · at most **1** character may hold it.
 > Known for his great ability to avoid storms while commanding the ships, this admiral always seems to find a way to steer his fleet into calm waters, leaving the enemy in the tempest.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 1% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 1% | is an admiral |
 
 </details>
 
@@ -1189,11 +1189,11 @@ Appears on admirals · pulls against [Lover of Luxury](/Tarnholm/ris-wiki/wiki/t
 > This admiral is so tight with the fleet’s budget that he overlooks on repairs, food, and pay.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 1% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 1% | is an admiral |
 
 </details>
 
@@ -1208,11 +1208,11 @@ Appears on admirals · at most **3** characters may hold it.
 > When Alexander, the Makedonian King attacked our mother city of Tyre, many Tyrians were evacuated from the city, especially women and children, to be received with open arms at Carthage. After the fall of the great city in 332 BCE, other Tyrians were able to escape with whatever wealth they had, establishing Carthage as the new centre of Phoenician trade.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 5% | `AgentType = admiral and FactionType carthage and SettlementBuildingExists >= shipwright and SettlementBuildingExists = gov4` |
+| when the admiral is appointed | +1 | 5% | is an admiral · belongs to Carthage · the settlement has Shipwright or better · the settlement has Homeland |
 
 </details>
 
@@ -1227,12 +1227,12 @@ Appears on admirals · at most **2** characters may hold it.
 > Several months under full sails and without payment have taken their price. Where are the funds which should have paid the navy? Where they appropriated by our leaders to fund their own purposes? Who knows. Until the rowers get paid, don't expect them to row faster...
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 100% | `AgentType = admiral and Trait Delayed_Payments > 0 and Treasury > 1000` |
-| at the end of the character's turn | +1 | 1% | `AgentType = admiral and not Trait Delayed_Payments > 0 and Treasury < 2000 and CharacterIsLocal` |
+| at the end of the character's turn | +1 | 100% | is an admiral · has [Unpaid Crew](/Tarnholm/ris-wiki/wiki/traits-admirals#unpaid-crew) · treasury above 1,000 |
+| at the end of the character's turn | +1 | 1% | is an admiral · does not have [Unpaid Crew](/Tarnholm/ris-wiki/wiki/traits-admirals#unpaid-crew) · treasury below 2,000 · in his own faction's lands |
 
 </details>
 
@@ -1247,11 +1247,11 @@ Appears on admirals · at most **1** character may hold it.
 > After a successful battle, this admiral forces his crew to join him in a inspiring sea shanty.
 
 <details>
-<summary>How it is gained — 1 trigger, new admiral created</summary>
+<summary>How it is gained — when the admiral is appointed</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| new admiral created | +1 | 1% | `AgentType = admiral` |
+| when the admiral is appointed | +1 | 1% | is an admiral |
 
 </details>
 
@@ -1266,11 +1266,11 @@ Appears on admirals.
 > While fighting bravely during a naval battle, this admiral was injured after a projectile hit his head. Sadly, he lost one of his eyes.
 
 <details>
-<summary>How it is gained — 1 trigger, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 1% | `AgentType = admiral and WonBattle and Trait Eye_Patch < 1` |
+| after a battle | +1 | 1% | is an admiral · won the battle · does not have [Wears an Eye Patch](/Tarnholm/ris-wiki/wiki/traits-admirals#wears-an-eye-patch) |
 
 </details>
 

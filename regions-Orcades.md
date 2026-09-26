@@ -34,20 +34,18 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**3** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-3) |
 | Terrain | [Small islands and rocky coast](/Tarnholm/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast) |
 | Climate | [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic) |
-| Irrigation | [Irrigation lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-lake) |
-| Port | [Port level 2](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-2) |
+| Water source | [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) |
+| Port | [Natural harbour up to Shipwright](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright) |
+| Location | Island settlement |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (2)</summary>
+<summary>Which recruitment zones and homelands this region counts as (1)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Brittonic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#brittonic), [Caledonian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#caledonian) |
-| Geography and gating | Island settlement |
 
 </details>
 

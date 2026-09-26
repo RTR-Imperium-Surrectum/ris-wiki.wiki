@@ -14,7 +14,7 @@ The Spartan helots were conscripted for service in the armies of Sparta, serving
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 11 | `█·········` 2% |
@@ -22,8 +22,8 @@ The Spartan helots were conscripted for service in the armies of Sparta, serving
 |   · defence skill | 10 | `█·········` 5% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 5 | `█·········` 4% |
-| Discipline | low | |
-| Training | untrained | |
+| Discipline | Low | |
+| Training | Untrained | |
 | Recruitment cost | 916 dn | `█·········` 3% |
 | Upkeep per turn | 335 dn | `█·········` 11% |
 | Turns to recruit | 2 |  |
@@ -39,8 +39,6 @@ The Spartan helots were conscripted for service in the armies of Sparta, serving
 | Projectile | stone | — |
 | Range | 140 | — |
 | Ammunition | 35 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -50,31 +48,32 @@ The Spartan helots were conscripted for service in the armies of Sparta, serving
 | Armour | 1 | — |
 | Defence skill | 10 | — |
 | Shield | 0 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.81 |
-| Formation: close / loose | 1.2 x 2.8 / 2.16 x 5.04 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.81 |
+| Spacing between men: close / loose | 1.2 × 2.8 m / 2.16 × 5.04 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (3)</summary>
-
-`sea_faring`, `hide_forest`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

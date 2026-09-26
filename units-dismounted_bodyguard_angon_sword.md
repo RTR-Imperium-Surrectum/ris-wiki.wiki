@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dismounted_bodyguard_angon_sword_info.png" alt="Dismounted Bodyguard (Swords and Angons) info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dismounted_bodyguard_angon_sword.png" alt="Dismounted Bodyguard (Swords and Angons) unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** infantry
+**Class:** heavy · **Category:** infantry · **Men per unit:** 20
 
 **Reforms:** Unlocked by [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2)
 
@@ -16,6 +16,7 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 20 | `█·········` 7% |
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 16 | `███████···` 68% |
 | Defence | 50 | `█████████·` 94% |
@@ -23,8 +24,8 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 |   · defence skill | 31 | `██████████` 95% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 14,613 dn | `██████████` 100% |
 | Upkeep per turn | 201 dn | `█·········` 6% |
 | Turns to recruit | 4 |  |
@@ -42,8 +43,7 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 | Projectile | pilum_imperial | — |
 | Range | 40 | — |
 | Ammunition | 1 | — |
-| Attributes | ap · prec · thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Armour-piercing (counts only half the target's armour) · used just before charging into combat · thrown | — |
 
 ### Defence
 
@@ -53,29 +53,30 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 | Armour | 14 | — |
 | Defence skill | 31 | — |
 | Shield | 5 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
-| Bonus against mounts | horse +5, chariot +5, camel +5 |
+| Hit points | 1 |
+| Modifier against mounts | horse +5 · chariot +5 · camel +5 |
 | Ground: scrub / sand / forest / snow | 0 / -2 / 0 / -2 |
-| Heat penalty | 4 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 0.8 x 1 / 1.6 x 2 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
-
+| Formations | Square |
 
 <details>
-<summary>The full attribute list (4)</summary>
+<summary>Technical stats</summary>
 
-`sea_faring`, `hide_forest`, `general_unit_upgrade "suebi_reforms_2"`, `extremely_hardy`
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 4 |
+| Collision mass per man (1.0 is normal) | 1.59 |
+| Spacing between men: close / loose | 0.8 × 1 m / 1.6 × 2 m |
+| Default ranks | 5 |
 
 </details>
+
 
 ## Who can recruit it
 

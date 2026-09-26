@@ -35,8 +35,6 @@ Tyrian Purple, prized since the Bronze Age, is a dye extracted from the murex sh
 
 For everyone else, it’s just a bad-smelling job. But a profitable one!
 
-_Wording varies by culture: 2 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 2,500 denarii |
@@ -46,19 +44,11 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of 14 factions, listed in the condition below (`advanced_crafts_factions`)
-- Local Market at Local Barter or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the purple dye resource
-- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `advanced_crafts_factions and building_present_min_level market trader and nobuilding and resource purple_dye and no_other_heavy_ind and requires_gov`
-
-</details>
+- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye)
+- Only one heavy industry building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -83,8 +73,6 @@ Phoenician myth tells the tale of a beautiful sea nymph, Tyrus, and the god Melq
 
 Today, it's not love but wealth that drives the dye industry, so bring on the snails, the dye, and the riches. Just remember to not breathe too deeply.
 
-_Wording varies by culture: 3 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 5,000 denarii |
@@ -94,18 +82,10 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of 14 factions, listed in the condition below (`advanced_crafts_factions`)
-- Local Market at Local Market or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the purple dye resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `advanced_crafts_factions and building_present_min_level market market and nobuilding and resource purple_dye and requires_gov`
-
-</details>
+- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -133,8 +113,6 @@ But the payout is unmatched, as nobles, generals, and even foreign royalty pay a
 
 Sure, some may question your wisdom for entering this line of work, but your coffers will silence them all! Money does not stink after all...
 
-_Wording varies by culture: 3 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 7,500 denarii |
@@ -144,18 +122,10 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of 14 factions, listed in the condition below (`advanced_crafts_factions`)
-- Local Market at Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the purple dye resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `advanced_crafts_factions and building_present_min_level market forum and nobuilding and resource purple_dye and requires_gov`
-
-</details>
+- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -183,8 +153,6 @@ Their names are mentioned in foreign courts, not for politics or war, but for th
 
 This region now supplies your empire with purple dye, owning the colour of royalty gives us not only riches, but also a law bonus in all our regions.
 
-_Wording varies by culture: 7 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 15,000 denarii |
@@ -193,19 +161,11 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of 14 factions, listed in the condition below (`advanced_crafts_factions`)
-- Local Market at Large Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the purple dye resource
-- anywhere in your empire does not have the hidden resource `purple_dye_supply_built` (`not_purple_dye_supply_built`)
-- Direct Rule or Homeland
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `advanced_crafts_factions and building_present_min_level market great_forum and nobuilding and resource purple_dye and not_purple_dye_supply_built and direct_govs`
-
-</details>
+- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye)
+- No [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built anywhere in your empire
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
@@ -213,20 +173,5 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 - -4 public order (happiness)
 - (Faction) Minor, large and huge cities gain +5% law
 - (Faction) Textile industries (tier 2-3) gain +10% trade, on tier 3 textiles purple dye can stack with 'regular' dyes
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (6)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `advanced_crafts_factions` | `factions { carthaginian, eastern, anatolian, egyptian, iranian, indian, greek, w_hellenistic, e_hellenistic, roman, ethiopian, arab, libyan, iberian, }` |
-| `direct_govs` | `building_present governmentC or building_present governmentD` |
-| `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_purple_dye_supply_built` | `not hidden_resource purple_dye_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -27,8 +27,6 @@ Costs in denarii, build time in turns.
 
 A town theatre is a somewhat crude wooden structure used for all the drama and comedy that the Greek and Roman cultures have to offer. One will not find the best artists on this stage, but they will surely provide the audience with a moment of entertainment.
 
-_Wording varies by culture: 10 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 2,000 denarii |
@@ -38,71 +36,60 @@ _Wording varies by culture: 10 versions of this description exist in the game fi
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
-- Local Market at Local Market or above is built here — or — Any Temple
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and requires_gov and no_other_entertainment and building_present_min_level market market or temple`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), only one entertainment building per settlement: no other may already be built or being built here and [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here — or — [Any Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
 - +2 public order (happiness)
-- taxable income -6 to -2, scaling with settlement size
+- taxable income -6 to -2, depending on how many settlements your empire holds
 
 **Religious belief** — spreads 42 beliefs, by how much depending on what the region already believes.
 
 <details>
 <summary>Show the 42 beliefs</summary>
 
-- Aeolian +2
-- Arab +2
-- Arcadian +2
-- Armenian +2
-- Assyrian +2
-- Baltic +2
-- Bithynian +2
-- Bosporan +2
-- Cappadocian +2
-- Carian +2
-- Caucasian +2
-- Celtic +2
-- Cilician +2
-- Dardanian +2
-- delmato_pannonian (no name in the text files) +2
-- Dorian +2
-- Egyptian +2
-- Epirote +2
-- Ethiopian +2
-- Germanic +2
-- Greco-Bactrian +2
-- Iberian +2
-- Illyrian +2
-- Indian +2
-- Ionian +2
-- Iranian +2
-- Italic +2
-- Judaean +2
-- Liburnian +2
-- Libyan +2
-- Lycian +2
-- Macedonian +2
-- Mesopotamian +2
-- Northwest Greek +2
-- Paeonian +2
-- Paphlagonian +2
-- Phoenician +2
-- Pisidian +2
-- Scythian +2
-- Thracian +2
-- Triballian +2
-- Venetic +2
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +2
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +2
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +2
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +2
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +2
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +2
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +2
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +2
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +2
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +2
+- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +2
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +2
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +2
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +2
+- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +2
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +2
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +2
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +2
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +2
+- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +2
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +2
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +2
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +2
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +2
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +2
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +2
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +2
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +2
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +2
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +2
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +2
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +2
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +2
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +2
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +2
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +2
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +2
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +2
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +2
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +2
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +2
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +2
 
 </details>
 
@@ -116,8 +103,6 @@ This theatrical space is cleverly designed so that a poet's words can carry to t
 
 Drama contests draw works from some of the finest playwrights in the world, and confer great prestige on the cities where they are held.
 
-_Wording varies by culture: 11 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 4,000 denarii |
@@ -127,71 +112,60 @@ _Wording varies by culture: 11 versions of this description exist in the game fi
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
-- Local Market at Local Market or above is built here — or — Any Temple
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and requires_gov and no_other_entertainment and building_present_min_level market market or temple`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), only one entertainment building per settlement: no other may already be built or being built here and [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here — or — [Any Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
 - +4 public order (happiness)
-- taxable income -8 to -4, scaling with settlement size
+- taxable income -8 to -4, depending on how many settlements your empire holds
 
 **Religious belief** — spreads 42 beliefs, by how much depending on what the region already believes.
 
 <details>
 <summary>Show the 42 beliefs</summary>
 
-- Aeolian +5
-- Arab +5
-- Arcadian +5
-- Armenian +5
-- Assyrian +5
-- Baltic +5
-- Bithynian +5
-- Bosporan +5
-- Cappadocian +5
-- Carian +5
-- Caucasian +5
-- Celtic +5
-- Cilician +5
-- Dardanian +5
-- delmato_pannonian (no name in the text files) +5
-- Dorian +5
-- Egyptian +5
-- Epirote +5
-- Ethiopian +5
-- Germanic +5
-- Greco-Bactrian +5
-- Iberian +5
-- Illyrian +5
-- Indian +5
-- Ionian +5
-- Iranian +5
-- Italic +5
-- Judaean +5
-- Liburnian +5
-- Libyan +5
-- Lycian +5
-- Macedonian +5
-- Mesopotamian +5
-- Northwest Greek +5
-- Paeonian +5
-- Paphlagonian +5
-- Phoenician +5
-- Pisidian +5
-- Scythian +5
-- Thracian +5
-- Triballian +5
-- Venetic +5
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +5
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +5
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +5
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +5
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +5
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +5
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +5
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +5
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +5
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +5
+- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +5
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +5
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +5
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +5
+- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +5
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +5
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +5
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +5
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +5
+- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +5
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +5
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +5
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +5
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +5
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +5
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +5
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +5
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +5
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +5
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +5
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +5
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +5
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +5
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +5
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +5
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +5
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +5
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +5
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +5
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +5
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +5
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +5
 
 </details>
 
@@ -203,8 +177,6 @@ _Wording varies by culture: 11 versions of this description exist in the game fi
 
 The Greeks have admittedly brought the world many things, not least of which is the drama and the Theatre. Roman engineers have perfected the original design though and we build these imposing structures without needing to lean on existing geography, where hills are lacking Romans simply build upwards to create the perfect viewing and listening experience.
 
-_Wording varies by culture: 7 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 6,000 denarii |
@@ -214,28 +186,17 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of `greek, w_hellenistic, e_hellenistic, roman, indian, anatolian, eastern, iranian, carthaginian`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
-- Local Market at Forum or above is built here — or — Any Large Temple
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { greek, w_hellenistic, e_hellenistic, roman, indian, anatolian, eastern, iranian, carthaginian, } and nobuilding and requires_gov and no_other_entertainment and building_present_min_level market forum or large_temple`
-
-</details>
+- You play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) or [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), only one entertainment building per settlement: no other may already be built or being built here and [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here — or — [Any Large Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
-- taxable income -12 to -8, scaling with settlement size
+- taxable income -12 to -8, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +5 public order (happiness) — only when `not factions { greek, w_hellenistic, e_hellenistic, roman, indian, anatolian, eastern, carthaginian, }`
-- +6 public order (happiness) — only when `factions { greek, w_hellenistic, e_hellenistic, roman, indian, anatolian, eastern, carthaginian, }`
+- +5 public order (happiness) — only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) or [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
+- +6 public order (happiness) — only when you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) or [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
 
 </details>
 
@@ -244,48 +205,48 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 <details>
 <summary>Show the 42 beliefs</summary>
 
-- Aeolian +7
-- Arab +5
-- Arcadian +7
-- Armenian +7
-- Assyrian +7
-- Baltic +5
-- Bithynian +5
-- Bosporan +7
-- Cappadocian +7
-- Carian +7
-- Caucasian +7
-- Celtic +5
-- Cilician +7
-- Dardanian +5
-- delmato_pannonian (no name in the text files) +5
-- Dorian +7
-- Egyptian +5
-- Epirote +7
-- Ethiopian +5
-- Germanic +5
-- Greco-Bactrian +7
-- Iberian +5
-- Illyrian +5
-- Indian +7
-- Ionian +7
-- Iranian +7
-- Italic +7
-- Judaean +7
-- Liburnian +5
-- Libyan +5
-- Lycian +7
-- Macedonian +7
-- Mesopotamian +7
-- Northwest Greek +7
-- Paeonian +5
-- Paphlagonian +7
-- Phoenician +7
-- Pisidian +7
-- Scythian +5
-- Thracian +5
-- Triballian +5
-- Venetic +5
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +7
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +5
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +7
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +7
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +7
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +5
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +5
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +7
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +7
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +7
+- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +7
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +5
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +7
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +5
+- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +5
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +7
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +5
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +7
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +5
+- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +5
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +7
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +5
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +5
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +7
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +7
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +7
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +7
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +7
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +5
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +5
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +7
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +7
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +7
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +7
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +5
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +7
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +7
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +7
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +5
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +5
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +5
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +5
 
 </details>
 
@@ -297,8 +258,6 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 
 The artform of drama and music have long since stopped to be the sole province of the Greeks now that Rome has take over the torch of driving back barbarism. What use is building an empire if it does not also shine with a glorious cultural life. This massive Theatre stretches high above the city streets as a marvel to any yet unfamiliar with what our people can do, and to build one for the people is an excellent way for the most powerfull patricians to have their names forever tied to the eternal city.
 
-_Wording varies by culture: 4 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 9,000 denarii |
@@ -307,29 +266,21 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of `greek, w_hellenistic, e_hellenistic, roman, indian`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
-- Local Market at Large Forum or above is built here
-- Any Large Temple
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { greek, w_hellenistic, e_hellenistic, roman, indian, } and nobuilding and requires_gov and no_other_entertainment and building_present_min_level market great_forum and large_temple`
-
-</details>
+- You play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one entertainment building per settlement: no other may already be built or being built here
+- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Any Large Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
-- taxable income -13 to -9, scaling with settlement size
+- taxable income -13 to -9, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +6 public order (happiness) — only when `not factions { greek, w_hellenistic, e_hellenistic, roman, indian, }`
-- +7 public order (happiness) — only when `factions { greek, w_hellenistic, e_hellenistic, roman, indian, }`
+- +6 public order (happiness) — only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
+- +7 public order (happiness) — only when you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
 
 </details>
 
@@ -338,62 +289,48 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 <details>
 <summary>Show the 42 beliefs</summary>
 
-- Aeolian +9
-- Arab +5
-- Arcadian +9
-- Armenian +9
-- Assyrian +7
-- Baltic +5
-- Bithynian +5
-- Bosporan +9
-- Cappadocian +7
-- Carian +7
-- Caucasian +7
-- Celtic +5
-- Cilician +7
-- Dardanian +5
-- delmato_pannonian (no name in the text files) +5
-- Dorian +9
-- Egyptian +5
-- Epirote +9
-- Ethiopian +5
-- Germanic +5
-- Greco-Bactrian +9
-- Iberian +5
-- Illyrian +5
-- Indian +9
-- Ionian +9
-- Iranian +7
-- Italic +9
-- Judaean +7
-- Liburnian +5
-- Libyan +5
-- Lycian +7
-- Macedonian +9
-- Mesopotamian +7
-- Northwest Greek +9
-- Paeonian +5
-- Paphlagonian +7
-- Phoenician +7
-- Pisidian +7
-- Scythian +5
-- Thracian +5
-- Triballian +5
-- Venetic +5
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (5)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `large_temple` | `building_present_min_level temples_standard large_temple` |
-| `no_other_entertainment` | `no_building_tagged entertainment queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-| `temple` | `building_present_min_level temples_standard temple` |
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +9
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +5
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +9
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +9
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +7
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +5
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +5
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +9
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +7
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +7
+- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +7
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +5
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +7
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +5
+- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +5
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +9
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +5
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +9
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +5
+- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +5
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +9
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +5
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +5
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +9
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +9
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +7
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +9
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +7
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +5
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +5
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +7
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +9
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +7
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +9
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +5
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +7
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +7
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +7
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +5
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +5
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +5
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +5
 
 </details>
 

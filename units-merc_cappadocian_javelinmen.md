@@ -24,7 +24,7 @@ Throughout the 3rd to 1st centuries BC under the Ariarathid dynasty, javelin-arm
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 18 | `██········` 16% |
@@ -32,11 +32,9 @@ Throughout the 3rd to 1st centuries BC under the Ariarathid dynasty, javelin-arm
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 4 | `█·········` 0% |
-| Discipline | low | |
-| Training | untrained | |
-| Recruitment cost | 1,226 dn | `█·········` 8% |
+| Discipline | Low | |
+| Training | Untrained | |
 | Upkeep per turn | 299 dn | `█·········` 9% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -49,8 +47,7 @@ Throughout the 3rd to 1st centuries BC under the Ariarathid dynasty, javelin-arm
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | light_spear · spear_bonus_8 |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
 
 ### Defence
 
@@ -60,31 +57,32 @@ Throughout the 3rd to 1st centuries BC under the Ariarathid dynasty, javelin-arm
 | Armour | 2 | — |
 | Defence skill | 14 | — |
 | Shield | 2 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 8 / 0 / 7 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.84 |
-| Formation: close / loose | 1.1 x 2.6 / 1.98 x 4.68 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.84 |
+| Spacing between men: close / loose | 1.1 × 2.6 m / 1.98 × 4.68 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -101,8 +99,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Garsaouritis](/Tarnholm/ris-wiki/wiki/regions-Garsaouritis) · [Kamisene](/Tarnholm/ris-wiki/wiki/regions-Kamisene) · [Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia) · [Kappadokike Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kappadokike_Kilikia) · [Kappadoxia](/Tarnholm/ris-wiki/wiki/regions-Kappadoxia) · [Kataonia](/Tarnholm/ris-wiki/wiki/regions-Kataonia) · [Melitene](/Tarnholm/ris-wiki/wiki/regions-Melitene) · [Morimene-Chammanene](/Tarnholm/ris-wiki/wiki/regions-Morimene-Chammanene) · [Saraouene-Laouiniasene](/Tarnholm/ris-wiki/wiki/regions-Saraouene-Laouiniasene) · [Tyanitis](/Tarnholm/ris-wiki/wiki/regions-Tyanitis)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

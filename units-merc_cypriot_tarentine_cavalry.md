@@ -36,11 +36,9 @@ The first Roman intervention in Cyprus happened in 168 BC, when Popillius Laenas
 |   · defence skill | 12 | `█·········` 10% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | untrained | |
-| Recruitment cost | 2,608 dn | `███████···` 74% |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Upkeep per turn | 700 dn | `███████···` 66% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -53,8 +51,7 @@ The first Roman intervention in Cyprus happened in 168 BC, when Popillius Laenas
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -64,32 +61,32 @@ The first Roman intervention in Cyprus happened in 168 BC, when Popillius Laenas
 | Armour | 3 | — |
 | Defence skill | 12 | — |
 | Shield | 5 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | 0 / -1 / -3 / -1 |
-| Heat penalty | -2 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.97 |
-| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | -2 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -106,8 +103,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Aipeia](/Tarnholm/ris-wiki/wiki/regions-Aipeia) · [Amathousia](/Tarnholm/ris-wiki/wiki/regions-Amathousia) · [Paphia](/Tarnholm/ris-wiki/wiki/regions-Paphia) · [Salamina](/Tarnholm/ris-wiki/wiki/regions-Salamina)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

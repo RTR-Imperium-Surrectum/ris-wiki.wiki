@@ -28,7 +28,7 @@ Thracian foot soldiers were so popular that most Hellenistic kings attempted to 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 11 | `████······` 39% |
 | Defence | 26 | `███·······` 33% |
@@ -36,11 +36,9 @@ Thracian foot soldiers were so popular that most Hellenistic kings attempted to 
 |   · defence skill | 17 | `████······` 36% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
-| Discipline | impetuous | |
-| Training | untrained | |
-| Recruitment cost | 2,494 dn | `███████···` 70% |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Untrained | |
 | Upkeep per turn | 609 dn | `█████·····` 45% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -53,8 +51,7 @@ Thracian foot soldiers were so popular that most Hellenistic kings attempted to 
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | ap |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | Armour-piercing (counts only half the target's armour) |
 
 ### Defence
 
@@ -64,31 +61,32 @@ Thracian foot soldiers were so popular that most Hellenistic kings attempted to 
 | Armour | 4 | — |
 | Defence skill | 17 | — |
 | Shield | 5 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.98 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.98 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (6)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -99,7 +97,7 @@ offered by **10 pools** covering **65 regions**, at **3,503–3,924 dn** to hire
 
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
-Some pools additionally restrict it to [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) · [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope).
+Some pools additionally restrict it to [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) · [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope).
 
 <details>
 <summary>The 65 regions where this unit appears in a mercenary pool</summary>
@@ -109,8 +107,5 @@ Some pools additionally restrict it to [Aetolian League](/Tarnholm/ris-wiki/wiki
 _…and 25 more._
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

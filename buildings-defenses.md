@@ -26,8 +26,6 @@ Costs in denarii, build time in turns.
 
 A wall of logs around a settlement gives a comforting sense of security, but it cannot delay attackers for very long. It's enough to keep livestock from straying at night. That said a palisade like this is cheap and easy to erect even for an unskilled work force. It will help make a settlement feel like a homely place where people live, work and prosper.
 
-_Wording varies by culture: 4 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 1,800 denarii |
@@ -37,16 +35,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and requires_gov`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -64,8 +53,6 @@ Relatively easy to construct with a skilled workforce, this minor stone wall off
 
 These walls represent a settlement's growing prosperity, a step beyond simple wooden barriers toward proper fortifications. The stonework, though basic, keeps locals and their livestock safe at night and gives a sense of permanence to a town. Improving the walls also adds grain stores to extend the time a settlement can resist a siege.
 
-_Wording varies by culture: 4 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 3,000 denarii |
@@ -75,16 +62,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and requires_gov`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -94,9 +72,9 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - -6 taxable income
 
 <details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
+<summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +1 public order (law) — only when `is_toggled "settlement condition"`
+- +1 public order (law) — only when the "Settlement condition" campaign setting is on
 
 </details>
 
@@ -110,8 +88,6 @@ Stone walls are fairly substantial but truly determined attackers will be able t
 
 The need for security - and Roman pride - will mean that stone walls are desirable. These are defences that can protect the local people and offer protection to rural folk who flee from raiders. Improving the walls also adds grain stores to extend the time a settlement can resist a siege.
 
-_Wording varies by culture: 5 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 8,000 denarii |
@@ -121,16 +97,7 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and requires_gov`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -141,9 +108,9 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 - -9 taxable income
 
 <details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
+<summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +1 public order (law) — only when `is_toggled "settlement condition"`
+- +1 public order (law) — only when the "Settlement condition" campaign setting is on
 
 </details>
 
@@ -166,16 +133,8 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of 15 factions, listed in the condition below
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, parni, egyptian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and requires_gov`
-
-</details>
+- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -186,9 +145,9 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 - -13 taxable income
 
 <details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
+<summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +2 public order (law) — only when `is_toggled "settlement condition"`
+- +2 public order (law) — only when the "Settlement condition" campaign setting is on
 
 </details>
 
@@ -210,16 +169,8 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of 15 factions, listed in the condition below
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, parni, egyptian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and requires_gov`
-
-</details>
+- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -230,20 +181,9 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 - -18 taxable income
 
 <details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
+<summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +2 public order (law) — only when `is_toggled "settlement condition"`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (2)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
+- +2 public order (law) — only when the "Settlement condition" campaign setting is on
 
 </details>
 

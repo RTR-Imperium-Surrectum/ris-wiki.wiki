@@ -34,7 +34,7 @@ Swords, body armour, helmets, and clothes are rounded off with some Celtic torqu
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 14 | `██████····` 59% |
 | Defence | 52 | `██████████` 98% |
@@ -42,8 +42,8 @@ Swords, body armour, helmets, and clothes are rounded off with some Celtic torqu
 |   · defence skill | 29 | `█████████·` 91% |
 |   · shield | 7 | `█████████·` 92% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 2,816 dn | `████████··` 79% |
 | Upkeep per turn | 1,031 dn | `█████████·` 90% |
 | Turns to recruit | 4 |  |
@@ -56,8 +56,6 @@ Swords, body armour, helmets, and clothes are rounded off with some Celtic torqu
 | Charge bonus | 14 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | — |
 
 ### Defence
 
@@ -67,31 +65,32 @@ Swords, body armour, helmets, and clothes are rounded off with some Celtic torqu
 | Armour | 16 | — |
 | Defence skill | 29 | — |
 | Shield | 7 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -2 / 0 / -2 |
-| Heat penalty | 5 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.38 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 5 |
+| Collision mass per man (1.0 is normal) | 1.38 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `hardy`
-
-</details>
 
 ## Who can recruit it
 

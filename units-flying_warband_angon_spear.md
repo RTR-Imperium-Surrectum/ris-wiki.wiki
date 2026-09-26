@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/flying_warband_angon_spear_info.png" alt="Flying Warband (Angons and Spears) info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/flying_warband_angon_spear.png" alt="Flying Warband (Angons and Spears) unit card" width="164" height="224" align="right">
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
 **Reforms:** Unlocked by [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2)
 
@@ -16,6 +16,7 @@ These men acted as a dedicated flanking force called a flying company by Vegetiu
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 16 | `█████████·` 89% |
 | Charge bonus | 14 | `██████····` 59% |
 | Defence | 44 | `█████████·` 85% |
@@ -23,8 +24,8 @@ These men acted as a dedicated flanking force called a flying company by Vegetiu
 |   · defence skill | 31 | `██████████` 95% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 2,239 dn | `██████····` 59% |
 | Upkeep per turn | 819 dn | `████████··` 79% |
 | Turns to recruit | 3 |  |
@@ -40,8 +41,7 @@ These men acted as a dedicated flanking force called a flying company by Vegetiu
 | Projectile | pilum_imperial | — |
 | Range | 40 | — |
 | Ammunition | 2 | — |
-| Attributes | ap · thrown | spear · spear_bonus_8 |
-| Min delay between blows | 25 | 25 |
+| Properties | Armour-piercing (counts only half the target's armour) · thrown | Long spear (bonus against cavalry, penalty against infantry) · +8 attack against cavalry |
 
 ### Defence
 
@@ -51,31 +51,33 @@ These men acted as a dedicated flanking force called a flying company by Vegetiu
 | Armour | 8 | — |
 | Defence skill | 31 | — |
 | Shield | 5 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
-| Bonus against mounts | horse +5, chariot +5, camel +5 |
+| Hit points | 1 |
+| Modifier against mounts | horse +5 · chariot +5 · camel +5 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | 2 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1.2 x 1.4 / 2.4 x 2.8 · 7 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Schiltrom |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Collision mass per man (1.0 is normal) | 1.42 |
+| Spacing between men: close / loose | 1.2 × 1.4 m / 2.4 × 2.8 m |
+| Default ranks | 7 |
+
+</details>
 
 
 **In battle:** Can sap
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `frighten_mounted`, `extremely_hardy`
-
-</details>
 
 ## Who can recruit it
 

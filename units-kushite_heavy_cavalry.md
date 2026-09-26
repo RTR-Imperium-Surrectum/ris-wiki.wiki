@@ -4,14 +4,13 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_heavy_cavalry_info.png" alt="Kushite Heavy Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kushite_heavy_cavalry.png" alt="Kushite Heavy Cavalry unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** cavalry
-
-> This unit has no written description in the mod yet.
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 28 | `█████████·` 86% |
 | Defence | 32 | `█████·····` 51% |
@@ -19,8 +18,8 @@
 |   · defence skill | 20 | `█████·····` 49% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 2,210 dn | `██████····` 57% |
 | Upkeep per turn | 890 dn | `█████████·` 85% |
 | Turns to recruit | 3 |  |
@@ -33,8 +32,6 @@
 | Charge bonus | 28 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | — |
 
 ### Defence
 
@@ -44,31 +41,32 @@
 | Armour | 10 | — |
 | Defence skill | 20 | — |
 | Shield | 2 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | heavy horse |
 | Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
-| Heat penalty | 0 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (3)</summary>
-
-`sea_faring`, `hide_forest`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

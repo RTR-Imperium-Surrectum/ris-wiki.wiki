@@ -28,7 +28,7 @@ Mysian mercenaries were also hired by the Antigonid kings, as is implied by Plut
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 13 | `█·········` 5% |
@@ -36,11 +36,9 @@ Mysian mercenaries were also hired by the Antigonid kings, as is implied by Plut
 |   · defence skill | 9 | `█·········` 3% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
-| Discipline | low | |
-| Training | untrained | |
-| Recruitment cost | 1,882 dn | `████······` 43% |
+| Discipline | Low | |
+| Training | Untrained | |
 | Upkeep per turn | 459 dn | `██········` 18% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -53,8 +51,6 @@ Mysian mercenaries were also hired by the Antigonid kings, as is implied by Plut
 | Projectile | arrow | — |
 | Range | 120 | — |
 | Ammunition | 25 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -64,32 +60,33 @@ Mysian mercenaries were also hired by the Antigonid kings, as is implied by Plut
 | Armour | 2 | — |
 | Defence skill | 9 | — |
 | Shield | 2 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
-| Bonus against mounts | elephant -1 |
+| Hit points | 1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.85 |
-| Formation: close / loose | 1.2 x 2.8 / 2.16 x 5.04 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.85 |
+| Spacing between men: close / loose | 1.2 × 2.8 m / 2.16 × 5.04 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -100,7 +97,7 @@ offered by **4 pools** covering **13 regions**, at **3,519–3,942 dn** to hire 
 
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
-Some pools additionally restrict it to [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 13 regions where this unit appears in a mercenary pool</summary>
@@ -108,8 +105,5 @@ Some pools additionally restrict it to [Galatians](/Tarnholm/ris-wiki/wiki/facti
 [Adramyttenos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Adramyttenos_Kolpos) · [Ano Troias](/Tarnholm/ris-wiki/wiki/regions-Ano_Troias) · [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos) · [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos) · [Lydia](/Tarnholm/ris-wiki/wiki/regions-Lydia) · [Mysia](/Tarnholm/ris-wiki/wiki/regions-Mysia) · [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) · [Phrykonis](/Tarnholm/ris-wiki/wiki/regions-Phrykonis) · [Pityoussa](/Tarnholm/ris-wiki/wiki/regions-Pityoussa) · [Propontis](/Tarnholm/ris-wiki/wiki/regions-Propontis) · [Troias](/Tarnholm/ris-wiki/wiki/regions-Troias)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

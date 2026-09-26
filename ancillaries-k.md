@@ -16,12 +16,12 @@
 Acquisition is tied to traits: [Fond of Linguistics](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-linguistics), [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured).
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Languages > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and not FactionwideAncillaryExists Epigrammata and I_TurnNumber >=  41 and I_TurnNumber <=  920` |
-| ending a turn in a settlement | 1% | `Trait Scholarly > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and not FactionwideAncillaryExists Epigrammata and I_TurnNumber >=  41 and I_TurnNumber <=  920` |
+| ending a turn in a settlement | 1% | has [Fond of Linguistics](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-linguistics) · over 90% of his movement left · the settlement has Academy (Civic) or better · no one in his faction has [Kallimachos - Epigrammata](/Tarnholm/ris-wiki/wiki/ancillaries-k#kallimachos-epigrammata) · from turn 41 on · up to turn 920 |
+| ending a turn in a settlement | 1% | has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · over 90% of his movement left · the settlement has Academy (Civic) or better · no one in his faction has [Kallimachos - Epigrammata](/Tarnholm/ris-wiki/wiki/ancillaries-k#kallimachos-epigrammata) · from turn 41 on · up to turn 920 |
 
 </details>
 
@@ -38,12 +38,12 @@ Acquisition is tied to traits: [Fond of Linguistics](/Tarnholm/ris-wiki/wiki/tra
 Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `Trait Wealthy >= 2 and HasResource asia_minor and Attribute Influence > 4 and RemainingMPPercentage > 90 and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic or CultureType anatolian or Cultu…` |
-| ending a turn in a settlement | 5% | `AgentType = diplomat and HasResource asia_minor and ( CultureType greek or CultureType w_hellenistic or CultureType e_hellenistic or CultureType anatolian or CultureType iranian )` |
+| ending a turn in a settlement | 2% | has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher · Influence above 4 · over 90% of his movement left · of Greek, Western Hellenistic, Eastern Hellenistic, Anatolian or Iranian culture (plus hidden conditions) |
+| ending a turn in a settlement | 5% | is a diplomat · of Greek, Western Hellenistic, Eastern Hellenistic, Anatolian or Iranian culture (plus hidden conditions) |
 
 </details>
 
@@ -60,11 +60,11 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 Acquisition is tied to the trait: [Healthy](/Tarnholm/ris-wiki/wiki/traits-h#healthy).
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | `Trait HaleAndHearty > 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= baths and not CultureType barbarian and not CultureType celtiberian and not CultureType brittonic and not CultureType germanic and no…` |
+| ending a turn in a settlement | 40% | has [Healthy](/Tarnholm/ris-wiki/wiki/traits-h#healthy) at level 2 or higher · over 90% of his movement left · the settlement has Public Baths (Sanitation) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · from turn 120 on · up to turn 180 |
 
 </details>
 
@@ -88,11 +88,11 @@ Acquisition is tied to the trait: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#re
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and HasResource thracian and CultureType thracian and Trait Pious > 1 and Attribute Influence > 2` |
+| ending a turn in a settlement | 1% | is a general · of Thracian culture · has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) at level 2 or higher · Influence above 2 (plus hidden conditions) |
 
 </details>
 

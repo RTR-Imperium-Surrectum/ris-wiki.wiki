@@ -23,12 +23,12 @@ Acquisition is tied to traits: [Understands Natural Philosophy](/Tarnholm/ris-wi
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 3% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists = ludus_magnus and Trait NaturalPhilosophySkill >= 1` |
-| ending a turn in a settlement | 3% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists = ludus_magnus and Trait Scholarly >= 3` |
+| ending a turn in a settlement | 3% | is a general · over 90% of his movement left · the settlement has Great Academy (Civic) · has [Understands Natural Philosophy](/Tarnholm/ris-wiki/wiki/traits-u#understands-natural-philosophy) |
+| ending a turn in a settlement | 3% | is a general · over 90% of his movement left · the settlement has Great Academy (Civic) · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 3 or higher |
 
 </details>
 
@@ -45,11 +45,11 @@ Acquisition is tied to traits: [Understands Natural Philosophy](/Tarnholm/ris-wi
 Acquisition is tied to the trait: [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral).
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 2% | `AgentType = admiral and Trait AdmiralExperience > 3 and EndedInEnemyZOC` |
+| at the end of the character's turn | 2% | is an admiral · has [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · ended the turn in an enemy's zone of control |
 
 </details>
 
@@ -66,11 +66,11 @@ Acquisition is tied to the trait: [Junior Admiral](/Tarnholm/ris-wiki/wiki/trait
 Acquisition is tied to the trait: [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral).
 
 <details>
-<summary>How it is gained — 1 trigger, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| after a battle | 5% | `AgentType = admiral and WonBattle and Trait AdmiralExperience > 2` |
+| after a battle | 5% | is an admiral · won the battle · has [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) at level 3 or higher |
 
 </details>
 
@@ -94,12 +94,12 @@ Acquisition is tied to the trait: [Junior Admiral](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn, new admiral created</summary>
+<summary>How it is gained — at the end of the character's turn, when the admiral is appointed</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 5% | `RemainingMPPercentage < 40 and Trait AdmiralExperience > 3 and IsAdmiral` |
-| new admiral created | 1% | `SettlementBuildingExists >= awesome_temple` |
+| at the end of the character's turn | 5% | under 40% of his movement left · has [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · is an admiral |
+| when the admiral is appointed | 1% | the settlement has Awesome Temple or better |
 
 </details>
 
@@ -123,11 +123,11 @@ Acquisition is tied to the trait: [Junior Admiral](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 5% | `RemainingMPPercentage < 40 and Trait AdmiralExperience > 3 and IsAdmiral` |
+| at the end of the character's turn | 5% | under 40% of his movement left · has [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) at level 4 or higher · is an admiral |
 
 </details>
 
@@ -148,7 +148,7 @@ Acquisition is tied to the trait: [Junior Admiral](/Tarnholm/ris-wiki/wiki/trait
 
 </details>
 
-_No trigger grants this — it comes from the campaign script or an event._
+_Granted by events._
 
 ---
 
@@ -168,11 +168,11 @@ _No trigger grants this — it comes from the campaign script or an event._
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= forum and not FactionType antigonid and not FactionType greeks and not FactionType sparta and not FactionType pergamon` |
+| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Forum or better · does not belong to Antigonid Kingdom · does not belong to Greek City States · does not belong to Sparta · does not belong to Pergamon |
 
 </details>
 
@@ -194,11 +194,11 @@ _No trigger grants this — it comes from the campaign script or an event._
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, assassination mission</summary>
+<summary>How it is gained — on an assassination mission</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| assassination mission | 9% | `MissionSucceeded and AgentType = assassin` |
+| on an assassination mission | 9% | the mission succeeded · is an assassin |
 
 </details>
 
@@ -222,12 +222,12 @@ Acquisition is tied to traits: [Healthy](/Tarnholm/ris-wiki/wiki/traits-h#health
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= hospital_2 and I_TurnNumber >=  220 and I_TurnNumber <=  320 and Trait HaleAndHearty >= 1 and not Trait PublicAtheism >= 1 and not Trait Pr…` |
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= hospital_2 and I_TurnNumber >=  220 and I_TurnNumber <=  320 and Trait HaleAndHearty >= 1 and not Trait PublicAtheism >= 1 and not Trait Pr…` |
+| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Physician's Clinics (Healing) or better · from turn 220 on · up to turn 320 · has [Healthy](/Tarnholm/ris-wiki/wiki/traits-h#healthy) · does not have [Faithless](/Tarnholm/ris-wiki/wiki/traits-f#faithless) · has less than level 2 of [Rational Beliefs](/Tarnholm/ris-wiki/wiki/traits-r#rational-beliefs) · does not have [Irreverent](/Tarnholm/ris-wiki/wiki/traits-i#irreverent) |
+| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Physician's Clinics (Healing) or better · from turn 220 on · up to turn 320 · has [Healthy](/Tarnholm/ris-wiki/wiki/traits-h#healthy) · does not have [Faithless](/Tarnholm/ris-wiki/wiki/traits-f#faithless) · has less than level 2 of [Rational Beliefs](/Tarnholm/ris-wiki/wiki/traits-r#rational-beliefs) · does not have [Irreverent](/Tarnholm/ris-wiki/wiki/traits-i#irreverent) |
 
 </details>
 
@@ -244,11 +244,11 @@ Acquisition is tied to traits: [Healthy](/Tarnholm/ris-wiki/wiki/traits-h#health
 Acquisition is tied to the trait: [Skilled Cavalry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-cavalry-commander).
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage > 90 and Trait GoodCavalryGeneral > 1` |
+| ending a turn in a settlement | 1% | is a general · over 90% of his movement left · has [Skilled Cavalry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-cavalry-commander) at level 2 or higher |
 
 </details>
 
@@ -270,11 +270,11 @@ Acquisition is tied to the trait: [Skilled Cavalry Commander](/Tarnholm/ris-wiki
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| after a battle | 8% | `WonBattle and PercentageEnemyKilled >= 40 and GeneralFoughtCulture scythian and IsGeneral` |
+| after a battle | 8% | won the battle · killed at least 40% of the enemy · fought a faction of Scythian culture · is a general |
 
 </details>
 
@@ -298,11 +298,11 @@ Acquisition is tied to the trait: [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 10% | `FactionType ptolemaic and IsGeneral and not IsFactionHeir and not IsFactionLeader and Attribute Management > 2 and I_NumberOfSettlements ptolemaic > 15 and not FactionwideAncillaryExists Nomarch1 and Trait LoyaltyLevel >…` |
+| at the end of the character's turn | 10% | belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Management above 2 · Ptolemaic Empire holds above 15 settlements · no one in his faction has [Nomarch](/Tarnholm/ris-wiki/wiki/ancillaries-n#nomarch) · has [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
 
 </details>
 
@@ -326,11 +326,11 @@ Acquisition is tied to the trait: [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `FactionType ptolemaic and IsGeneral and not IsFactionHeir and not IsFactionLeader and Attribute Management > 2 and I_NumberOfSettlements ptolemaic > 30 and not FactionwideAncillaryExists Nomarch2 and Trait LoyaltyLevel >…` |
+| at the end of the character's turn | 40% | belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Management above 2 · Ptolemaic Empire holds above 30 settlements · no one in his faction has [Nomarch](/Tarnholm/ris-wiki/wiki/ancillaries-n#nomarch-nomarch2) · has [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
 
 </details>
 
@@ -354,11 +354,11 @@ Acquisition is tied to the trait: [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 10% | `FactionType ptolemaic and IsGeneral and not IsFactionHeir and not IsFactionLeader and Attribute Management > 2 and I_NumberOfSettlements ptolemaic > 45 and not FactionwideAncillaryExists Nomarch3 and Trait LoyaltyLevel >…` |
+| at the end of the character's turn | 10% | belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Management above 2 · Ptolemaic Empire holds above 45 settlements · no one in his faction has [Nomarch](/Tarnholm/ris-wiki/wiki/ancillaries-n#nomarch-nomarch3) · has [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
 
 </details>
 
@@ -382,11 +382,11 @@ Acquisition is tied to the trait: [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 10% | `FactionType ptolemaic and IsGeneral and not IsFactionHeir and not IsFactionLeader and Attribute Management > 2 and I_NumberOfSettlements ptolemaic > 60 and not FactionwideAncillaryExists Nomarch4 and Trait LoyaltyLevel >…` |
+| at the end of the character's turn | 10% | belongs to Ptolemaic Empire · is a general · is not the faction heir · is not the faction leader · Management above 2 · Ptolemaic Empire holds above 60 settlements · no one in his faction has [Nomarch](/Tarnholm/ris-wiki/wiki/ancillaries-n#nomarch-nomarch4) · has [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher |
 
 </details>
 
@@ -410,11 +410,11 @@ Acquisition is tied to the trait: [Strict Governor](/Tarnholm/ris-wiki/wiki/trai
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, on coming of age</summary>
+<summary>How it is gained — on coming of age</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| on coming of age | 3% | `FatherTrait Authoritarian >= 1` |
+| on coming of age | 3% | his father has [Strict Governor](/Tarnholm/ris-wiki/wiki/traits-s#strict-governor) |
 
 </details>
 
@@ -438,12 +438,12 @@ Acquisition is tied to traits: [Libyan Culture](/Tarnholm/ris-wiki/wiki/traits-l
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, when a unit is trained in the governed city</summary>
+<summary>How it is gained — when a unit is trained in the governed city</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| when a unit is trained in the governed city | 1% | `TrainedUnitCategory cavalry and Trait BeingLibyan >= 1 and IsFromFaction fgroup_carthaginian and IsGeneral` |
-| when a unit is trained in the governed city | 2% | `TrainedUnitCategory cavalry and Trait GoodCavalryGeneral >= 1 and IsFromFaction fgroup_carthaginian and IsGeneral` |
+| when a unit is trained in the governed city | 1% | the unit trained is cavalry · has [Libyan Culture](/Tarnholm/ris-wiki/wiki/traits-l#libyan-culture) · from a Carthaginian-group faction · is a general |
+| when a unit is trained in the governed city | 2% | the unit trained is cavalry · has [Skilled Cavalry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-cavalry-commander) · from a Carthaginian-group faction · is a general |
 
 </details>
 
@@ -457,7 +457,7 @@ Acquisition is tied to traits: [Libyan Culture](/Tarnholm/ris-wiki/wiki/traits-l
 
 > Coinage carries the symbols and the names of the powerful. No man can buy or sell without realising who his overlord is.
 
-Acquisition is tied to traits: [Mints New Coins](/Tarnholm/ris-wiki/wiki/traits-m#mints-new-coins), [Educated in Carthage](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-carthage), [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader), NaturalIntelligence.
+Acquisition is tied to traits: [Mints New Coins](/Tarnholm/ris-wiki/wiki/traits-m#mints-new-coins), [Educated in Carthage](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-carthage), [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader).
 
 <details>
 <summary>Cultures that never receive it (5)</summary>
@@ -467,16 +467,16 @@ Acquisition is tied to traits: [Mints New Coins](/Tarnholm/ris-wiki/wiki/traits-
 </details>
 
 <details>
-<summary>How it is gained — 6 triggers, ending a turn in a settlement, on coming of age</summary>
+<summary>How it is gained — ending a turn in a settlement, on coming of age</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait NaturalIntelligence >= 4 and RemainingMPPercentage > 90 and SettlementBuildingExists >= great_forum and Trait GoodTrader >= 2` |
-| ending a turn in a settlement | 1% | `Trait Barbarian_Mints = 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= great_forum and Trait NaturalIntelligence >= 4` |
-| ending a turn in a settlement | 1% | `Trait NaturalIntelligence >= 3 and RemainingMPPercentage > 90 and SettlementBuildingExists >= large_treasury` |
-| ending a turn in a settlement | 1% | `Trait NaturalIntelligence >= 3 and RemainingMPPercentage > 90 and SettlementBuildingExists = centralized_mint` |
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= large_treasury and SettlementBuildingExists >= forum and RandomPercent < 10` |
-| on coming of age | 10% | `Trait CarthageEducation = 1 and RandomPercent < 10` |
+| ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Large Forum or better · has [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) at level 2 or higher (plus hidden conditions) |
+| ending a turn in a settlement | 1% | has [Mints New Coins](/Tarnholm/ris-wiki/wiki/traits-m#mints-new-coins) · over 90% of his movement left · the settlement has Large Forum or better (plus hidden conditions) |
+| ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Treasury or better (plus hidden conditions) |
+| ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has State Mint (Civic) (plus hidden conditions) |
+| ending a turn in a settlement | 2% | is a general · over 90% of his movement left · the settlement has Treasury or better · the settlement has Forum or better · 10% chance |
+| on coming of age | 10% | has [Educated in Carthage](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-carthage) at level 1 · 10% chance |
 
 </details>
 

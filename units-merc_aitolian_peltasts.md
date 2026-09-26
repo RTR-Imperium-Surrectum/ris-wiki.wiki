@@ -30,7 +30,7 @@ The success of the peltasts carried on into Hellenistic times, where even parts 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 21 | `██········` 22% |
@@ -38,11 +38,9 @@ The success of the peltasts carried on into Hellenistic times, where even parts 
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 2,102 dn | `█████·····` 53% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 513 dn | `██········` 23% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -55,8 +53,7 @@ The success of the peltasts carried on into Hellenistic times, where even parts 
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -66,31 +63,32 @@ The success of the peltasts carried on into Hellenistic times, where even parts 
 | Armour | 2 | — |
 | Defence skill | 16 | — |
 | Shield | 3 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.89 |
-| Formation: close / loose | 1.1 x 2.6 / 1.98 x 4.68 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.89 |
+| Spacing between men: close / loose | 1.1 × 2.6 m / 1.98 × 4.68 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -109,8 +107,5 @@ Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wi
 [Achaia Phthiotis](/Tarnholm/ris-wiki/wiki/regions-Achaia_Phthiotis) · [Acheloos](/Tarnholm/ris-wiki/wiki/regions-Acheloos) · [Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aitolia) · [Akarnania](/Tarnholm/ris-wiki/wiki/regions-Akarnania) · [Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ambrakikos_Kolpos) · [Amphilochia](/Tarnholm/ris-wiki/wiki/regions-Amphilochia) · [Dolopia-Oitaia](/Tarnholm/ris-wiki/wiki/regions-Dolopia-Oitaia) · [Halikarnassia](/Tarnholm/ris-wiki/wiki/regions-Halikarnassia) · [Kephallenia](/Tarnholm/ris-wiki/wiki/regions-Kephallenia) · [Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia) · [Leukas](/Tarnholm/ris-wiki/wiki/regions-Leukas) · [Opountia Lokris](/Tarnholm/ris-wiki/wiki/regions-Opountia_Lokris) · [Ozolia Lokris](/Tarnholm/ris-wiki/wiki/regions-Ozolia_Lokris) · [Phokis-Doris](/Tarnholm/ris-wiki/wiki/regions-Phokis-Doris) · [Pytho](/Tarnholm/ris-wiki/wiki/regions-Pytho) · [Zakynthos](/Tarnholm/ris-wiki/wiki/regions-Zakynthos)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

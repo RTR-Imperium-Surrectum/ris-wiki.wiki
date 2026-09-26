@@ -26,7 +26,7 @@ These Galato-Pontic Epibatai (marines) have been equipped with little body armou
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 16 | `███████···` 68% |
 | Defence | 25 | `███·······` 29% |
@@ -34,8 +34,8 @@ These Galato-Pontic Epibatai (marines) have been equipped with little body armou
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 1,819 dn | `████······` 39% |
 | Upkeep per turn | 666 dn | `██████····` 57% |
 | Turns to recruit | 3 |  |
@@ -53,8 +53,6 @@ These Galato-Pontic Epibatai (marines) have been equipped with little body armou
 | Projectile | stone | — |
 | Range | 130 | — |
 | Ammunition | 27 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -64,31 +62,32 @@ These Galato-Pontic Epibatai (marines) have been equipped with little body armou
 | Armour | 3 | — |
 | Defence skill | 18 | — |
 | Shield | 4 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.91 |
-| Formation: close / loose | 1.2 x 1.4 / 2.4 x 2.8 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.91 |
+| Spacing between men: close / loose | 1.2 × 1.4 m / 2.4 × 2.8 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

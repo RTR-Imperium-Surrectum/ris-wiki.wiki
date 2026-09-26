@@ -45,15 +45,18 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- `sedentary_animal_husbandry_chain`
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- Depends on the region's terrain and your faction — see the full conditions below
 
 <details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
+<summary>Show the full conditions</summary>
 
-- `nobuilding and requires_gov and no_other_farm and sedentary_animal_husbandry_chain`
+- Any one of these:
+  - The region's terrain is [River valley](/Tarnholm/ris-wiki/wiki/tags-terrain#river-valley), [Floodplains delta](/Tarnholm/ris-wiki/wiki/tags-terrain#floodplains-delta) or [Small islands and rocky coast](/Tarnholm/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast)
+  - All of these:
+    - The region's terrain is [Grassland](/Tarnholm/ris-wiki/wiki/tags-terrain#grassland)
+    - You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) (other than [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) (other than [Tyragetae](/Tarnholm/ris-wiki/wiki/factions-tyragetae)), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) (other than [Gauls](/Tarnholm/ris-wiki/wiki/factions-gauls)), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) (other than [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics)), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks) and [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia)) or [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) (other than [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi) and [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia)) faction, or [Axum](/Tarnholm/ris-wiki/wiki/factions-axum), [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli), [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii), [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri), [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia), [Saba](/Tarnholm/ris-wiki/wiki/factions-saba), [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) or [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar)
 
 </details>
 
@@ -62,14 +65,14 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - -1 population growth
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +2 farming level — only when `not resource livestock`
-- +3 farming level — only when `resource livestock`
-- +1 trade income — only when `sedentary_trade_animals`
-- Additional +1 farming due to resource: livestock — only when `resource livestock`
-- Trade bonus 10% due to resources: livestock, sheep, horses — only when `sedentary_trade_animals`
-- From tier 2 onwards this line will gain trade bonus 10% due to resource: salt — only when `salt_building_supply`
+- +2 farming level — only when the region has no [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +3 farming level — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +1 trade income — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- Additional +1 farming due to resource: livestock — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- Trade bonus 10% due to resources: livestock, sheep, horses — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- From tier 2 onwards this line will gain trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 
@@ -98,15 +101,18 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- `sedentary_animal_husbandry_chain`
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- Depends on the region's terrain and your faction — see the full conditions below
 
 <details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
+<summary>Show the full conditions</summary>
 
-- `nobuilding and requires_gov and no_other_farm and sedentary_animal_husbandry_chain`
+- Any one of these:
+  - The region's terrain is [River valley](/Tarnholm/ris-wiki/wiki/tags-terrain#river-valley), [Floodplains delta](/Tarnholm/ris-wiki/wiki/tags-terrain#floodplains-delta) or [Small islands and rocky coast](/Tarnholm/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast)
+  - All of these:
+    - The region's terrain is [Grassland](/Tarnholm/ris-wiki/wiki/tags-terrain#grassland)
+    - You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) (other than [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) (other than [Tyragetae](/Tarnholm/ris-wiki/wiki/factions-tyragetae)), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) (other than [Gauls](/Tarnholm/ris-wiki/wiki/factions-gauls)), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) (other than [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics)), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks) and [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia)) or [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) (other than [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi) and [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia)) faction, or [Axum](/Tarnholm/ris-wiki/wiki/factions-axum), [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli), [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii), [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri), [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia), [Saba](/Tarnholm/ris-wiki/wiki/factions-saba), [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) or [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar)
 
 </details>
 
@@ -115,16 +121,16 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - -2 population growth
 
 <details>
-<summary>Show 8 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in some circumstances</summary>
 
-- +4 farming level — only when `not resource livestock`
-- +5 farming level — only when `resource livestock`
-- +1 trade income — only when `salt_building_supply and not sedentary_trade_animals`
-- +1 trade income — only when `not salt_building_supply and sedentary_trade_animals`
-- +2 trade income — only when `salt_building_supply and sedentary_trade_animals`
-- Additional +1 farming due to resource: livestock — only when `resource livestock`
-- Trade bonus 10% due to resources: livestock, sheep, horses — only when `sedentary_trade_animals`
-- Trade bonus 10% due to resource: salt — only when `salt_building_supply`
+- +4 farming level — only when the region has no [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +5 farming level — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +1 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- +1 trade income — only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- +2 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- Additional +1 farming due to resource: livestock — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- Trade bonus 10% due to resources: livestock, sheep, horses — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- Trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 
@@ -153,15 +159,18 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- `sedentary_animal_husbandry_chain`
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- Depends on the region's terrain and your faction — see the full conditions below
 
 <details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
+<summary>Show the full conditions</summary>
 
-- `nobuilding and requires_gov and no_other_farm and sedentary_animal_husbandry_chain`
+- Any one of these:
+  - The region's terrain is [River valley](/Tarnholm/ris-wiki/wiki/tags-terrain#river-valley), [Floodplains delta](/Tarnholm/ris-wiki/wiki/tags-terrain#floodplains-delta) or [Small islands and rocky coast](/Tarnholm/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast)
+  - All of these:
+    - The region's terrain is [Grassland](/Tarnholm/ris-wiki/wiki/tags-terrain#grassland)
+    - You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) (other than [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) (other than [Tyragetae](/Tarnholm/ris-wiki/wiki/factions-tyragetae)), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) (other than [Gauls](/Tarnholm/ris-wiki/wiki/factions-gauls)), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) (other than [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics)), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks) and [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia)) or [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) (other than [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi) and [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia)) faction, or [Axum](/Tarnholm/ris-wiki/wiki/factions-axum), [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli), [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii), [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri), [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia), [Saba](/Tarnholm/ris-wiki/wiki/factions-saba), [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) or [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar)
 
 </details>
 
@@ -170,16 +179,16 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - -3 population growth
 
 <details>
-<summary>Show 8 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in some circumstances</summary>
 
-- +6 farming level — only when `not resource livestock`
-- +7 farming level — only when `resource livestock`
-- +1 trade income — only when `salt_building_supply and not sedentary_trade_animals`
-- +1 trade income — only when `not salt_building_supply and sedentary_trade_animals`
-- +2 trade income — only when `salt_building_supply and sedentary_trade_animals`
-- Additional +1 farming due to resource: livestock — only when `resource livestock`
-- Trade bonus 10% due to resources: livestock, sheep, horses — only when `sedentary_trade_animals`
-- Trade bonus 10% due to resource: salt — only when `salt_building_supply`
+- +6 farming level — only when the region has no [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +7 farming level — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +1 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- +1 trade income — only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- +2 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- Additional +1 farming due to resource: livestock — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- Trade bonus 10% due to resources: livestock, sheep, horses — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- Trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 
@@ -208,17 +217,20 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- `sedentary_animal_husbandry_chain`
-- the region does not have the hidden resource `small_islands_and_rocky_coast` (`not_small_islands`)
-- `faction_sed_estate_farming`
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- Depends on the region's terrain and your faction — see the full conditions below
+- The region's terrain is not [Small islands and rocky coast](/Tarnholm/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast)
+- You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) (other than [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia)) or [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) faction, or [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia), [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians), [Kush](/Tarnholm/ris-wiki/wiki/factions-kush), [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu), [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene), [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene), [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo), [Asta](/Tarnholm/ris-wiki/wiki/factions-asta), [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) or [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia)
 
 <details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
+<summary>Show the full conditions</summary>
 
-- `nobuilding and requires_gov and no_other_farm and sedentary_animal_husbandry_chain and not_small_islands and faction_sed_estate_farming`
+- Any one of these:
+  - The region's terrain is [River valley](/Tarnholm/ris-wiki/wiki/tags-terrain#river-valley), [Floodplains delta](/Tarnholm/ris-wiki/wiki/tags-terrain#floodplains-delta) or [Small islands and rocky coast](/Tarnholm/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast)
+  - All of these:
+    - The region's terrain is [Grassland](/Tarnholm/ris-wiki/wiki/tags-terrain#grassland)
+    - You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) (other than [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) (other than [Tyragetae](/Tarnholm/ris-wiki/wiki/factions-tyragetae)), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) (other than [Gauls](/Tarnholm/ris-wiki/wiki/factions-gauls)), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) (other than [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics)), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks) and [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia)) or [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) (other than [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi) and [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia)) faction, or [Axum](/Tarnholm/ris-wiki/wiki/factions-axum), [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli), [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii), [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri), [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia), [Saba](/Tarnholm/ris-wiki/wiki/factions-saba), [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) or [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar)
 
 </details>
 
@@ -227,16 +239,16 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - -5 population growth
 
 <details>
-<summary>Show 8 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in some circumstances</summary>
 
-- +9 farming level — only when `not resource livestock`
-- +10 farming level — only when `resource livestock`
-- +1 trade income — only when `salt_building_supply and not sedentary_trade_animals`
-- +2 trade income — only when `not salt_building_supply and sedentary_trade_animals`
-- +3 trade income — only when `salt_building_supply and sedentary_trade_animals`
-- Additional +1 farming due to resource: livestock — only when `resource livestock`
-- Trade bonus 10% due to resources: livestock, sheep, horses — only when `sedentary_trade_animals`
-- Trade bonus 10% due to resource: salt — only when `salt_building_supply`
+- +9 farming level — only when the region has no [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +10 farming level — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +1 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- +2 trade income — only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- +3 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- Additional +1 farming due to resource: livestock — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- Trade bonus 10% due to resources: livestock, sheep, horses — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- Trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 
@@ -256,8 +268,6 @@ Some levels of this building chain might have both positive and negative growth 
 
 Tip: put any building in the building queue (and only that one) and look at the 'Settlement income' and 'Settlement details' tabs to see its complete effects highlighted in green and red.
 
-_Wording varies by culture: 2 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 8,500 denarii |
@@ -266,17 +276,20 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- `sedentary_animal_husbandry_chain`
-- the region does not have the hidden resource `small_islands_and_rocky_coast` and the region does not have the hidden resource `floodplains_delta` (`sedentary_animal_husbandry_tier_5`)
-- `faction_sed_estate_farming`
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- Depends on the region's terrain and your faction — see the full conditions below
+- The region's terrain is not [Small islands and rocky coast](/Tarnholm/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast) or [Floodplains delta](/Tarnholm/ris-wiki/wiki/tags-terrain#floodplains-delta)
+- You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) (other than [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia)) or [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) faction, or [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia), [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians), [Kush](/Tarnholm/ris-wiki/wiki/factions-kush), [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu), [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene), [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene), [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo), [Asta](/Tarnholm/ris-wiki/wiki/factions-asta), [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) or [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia)
 
 <details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
+<summary>Show the full conditions</summary>
 
-- `nobuilding and requires_gov and no_other_farm and sedentary_animal_husbandry_chain and sedentary_animal_husbandry_tier_5 and faction_sed_estate_farming`
+- Any one of these:
+  - The region's terrain is [River valley](/Tarnholm/ris-wiki/wiki/tags-terrain#river-valley), [Floodplains delta](/Tarnholm/ris-wiki/wiki/tags-terrain#floodplains-delta) or [Small islands and rocky coast](/Tarnholm/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast)
+  - All of these:
+    - The region's terrain is [Grassland](/Tarnholm/ris-wiki/wiki/tags-terrain#grassland)
+    - You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) (other than [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) (other than [Tyragetae](/Tarnholm/ris-wiki/wiki/factions-tyragetae)), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) (other than [Gauls](/Tarnholm/ris-wiki/wiki/factions-gauls)), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) (other than [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics)), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks) and [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia)) or [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) (other than [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi) and [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia)) faction, or [Axum](/Tarnholm/ris-wiki/wiki/factions-axum), [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli), [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii), [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri), [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia), [Saba](/Tarnholm/ris-wiki/wiki/factions-saba), [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) or [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar)
 
 </details>
 
@@ -286,35 +299,16 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - -1 public order (happiness)
 
 <details>
-<summary>Show 8 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in some circumstances</summary>
 
-- +11 farming level — only when `not resource livestock`
-- +12 farming level — only when `resource livestock`
-- +1 trade income — only when `salt_building_supply and not sedentary_trade_animals`
-- +2 trade income — only when `not salt_building_supply and sedentary_trade_animals`
-- +3 trade income — only when `salt_building_supply and sedentary_trade_animals`
-- Additional +1 farming due to resource: livestock — only when `resource livestock`
-- Trade bonus 10% due to resources: livestock, sheep, horses — only when `sedentary_trade_animals`
-- Trade bonus 10% due to resource: salt — only when `salt_building_supply`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (10)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `faction_sed_estate_farming` | `factions { paeonia, kush, timbuktu, cappadocia, chrysaoria, cilicians, lycia, pontus, armenia, armenia_minor, colchians, iberians, sophene, commagene, egypt, acarnania, achaea, acragas, aetolia, argos, athens, boeotia, bosporan, byzantium, chersonesus, chios, cius, elis, emporion, gortyn, heraclea_pontica, issa, knossos, kydonia, lyttos, massalia, messene, miletus, olbia, pentapolis, priene, rhodes, selge, sinope, sparta, syracuse, taras, thessaly, trapezus, sarsinates, cyzicus, antigonid, bactria, cyrene, histria, epirus, lysiad, megalopolis, carmo, asta, arse, pergamon, ptolemaic, seleucid, ptolemaic_rebels, seleucid_rebels, seleucid_rebels2, mauryan, indians, volsinii, picentes, sarsinates, bruttians, lucanians, mamertines, messapians, capua, italics, arados, tyre, hasmonean, osrhoene, sidon, characene, atropatene, chorasmia, persis, parni, carthage, gades, roman, romans_julii, roman_rebels_1, roman_rebels_2, roman_senate, bithynia, cabyle, odrysians, }` |
-| `no_other_farm` | `no_building_tagged food queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_floodplains` | `not hidden_resource floodplains_delta` |
-| `not_small_islands` | `not hidden_resource small_islands_and_rocky_coast` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-| `salt_building_supply` | `resource salt or hidden_resource salt_supply_built factionwide` |
-| `sedentary_animal_husbandry_chain` | any one of 4 alternatives — too long to quote here |
-| `sedentary_animal_husbandry_tier_5` | `not_small_islands and not_floodplains` |
-| `sedentary_trade_animals` | `resource sheep or resource livestock or resource horses` |
+- +11 farming level — only when the region has no [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +12 farming level — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +1 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- +2 trade income — only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- +3 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- Additional +1 farming due to resource: livestock — only when the region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- Trade bonus 10% due to resources: livestock, sheep, horses — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- Trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 

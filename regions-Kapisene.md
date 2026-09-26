@@ -37,19 +37,17 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**5** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-5) |
 | Terrain | [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains) |
 | Climate | [Cold semi arid](/Tarnholm/ris-wiki/wiki/tags-climate#cold-semi-arid) |
-| Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |
+| Water source | [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) |
+| Mine deposits | Copper (quantity 2) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (2)</summary>
+<summary>Which recruitment zones and homelands this region counts as (1)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Greek](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) |
-| Geography and gating | Upper satrapies, Has mine deposits, Qty copper 2 |
 
 </details>
 

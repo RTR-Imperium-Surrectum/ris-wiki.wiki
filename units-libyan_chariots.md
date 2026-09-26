@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_chariots_info.png" alt="Libyan Chariots info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_chariots.png" alt="Libyan Chariots unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 12
 
 ## Description
 
@@ -14,6 +14,7 @@ Westward of the river Triton and adjoining upon the Auseans, are other Libyans w
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 12 | `█·········` 6% |
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 7 | `███·······` 29% |
 | Defence | 16 | `█·········` 10% |
@@ -21,8 +22,8 @@ Westward of the river Triton and adjoining upon the Auseans, are other Libyans w
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 2,111 dn | `█████·····` 54% |
 | Upkeep per turn | 773 dn | `███████···` 74% |
 | Turns to recruit | 3 |  |
@@ -40,8 +41,7 @@ Westward of the river Triton and adjoining upon the Auseans, are other Libyans w
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 25 | — |
-| Attributes | — | launching |
-| Min delay between blows | 25 | 25 |
+| Properties | — | May throw men into the air |
 
 ### Defence
 
@@ -51,32 +51,33 @@ Westward of the river Triton and adjoining upon the Auseans, are other Libyans w
 | Armour | 1 | 14 |
 | Defence skill | 15 | 2 |
 | Shield | 0 | — |
-| Material | flesh | flesh |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 4 |
+| Hit points | 1 · libyan chariot 4 |
 | Mount | libyan chariot |
-| Bonus against mounts | horse -35, elephant -1, chariot -35 |
+| Modifier against mounts | horse -35 · elephant -1 · chariot -35 |
 | Ground: scrub / sand / forest / snow | -7 / -2 / -8 / -2 |
-| Heat penalty | 0 |
 | Charge distance | 60 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 10 x 12 / 15 x 18 · 2 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 10 × 12 m / 15 × 18 m |
+| Default ranks | 2 |
+
+</details>
 
 
 **In battle:** Frighten nearby enemy infantry
 
-<details>
-<summary>The full attribute list (2)</summary>
-
-`sea_faring`, `frighten_foot`
-
-</details>
 
 ## Who can recruit it
 

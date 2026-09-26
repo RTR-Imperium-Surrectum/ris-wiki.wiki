@@ -16,7 +16,7 @@ From its roots crossing the waters from Tyre, Carthage has had a rich naval trad
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 40 | `████████··` 75% |
@@ -24,8 +24,8 @@ From its roots crossing the waters from Tyre, Carthage has had a rich naval trad
 |   · defence skill | 24 | `███████···` 68% |
 |   · shield | 6 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 2,209 dn | `██████····` 57% |
 | Upkeep per turn | 808 dn | `████████··` 78% |
 | Turns to recruit | 4 |  |
@@ -41,8 +41,7 @@ From its roots crossing the waters from Tyre, Carthage has had a rich naval trad
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 5 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -52,31 +51,32 @@ From its roots crossing the waters from Tyre, Carthage has had a rich naval trad
 | Armour | 10 | — |
 | Defence skill | 24 | — |
 | Shield | 6 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | -1 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.17 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | -1 |
+| Collision mass per man (1.0 is normal) | 1.17 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

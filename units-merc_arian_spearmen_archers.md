@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** missile · **Category:** infantry
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -16,6 +16,7 @@ The Arians are situated just to the west of Bactria and are an Iranian people th
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 19 | `██········` 18% |
@@ -23,11 +24,9 @@ The Arians are situated just to the west of Bactria and are an Iranian people th
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
-| Discipline | normal | |
-| Training | untrained | |
-| Recruitment cost | 2,313 dn | `██████····` 62% |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Upkeep per turn | 564 dn | `███·······` 31% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -40,8 +39,6 @@ The Arians are situated just to the west of Bactria and are an Iranian people th
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 25 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -51,31 +48,33 @@ The Arians are situated just to the west of Bactria and are an Iranian people th
 | Armour | 3 | — |
 | Defence skill | 16 | — |
 | Shield | 0 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
-| Bonus against mounts | elephant -1 |
+| Hit points | 1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | -2 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1 x 2.4 / 1.8 x 4.32 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | -2 |
+| Collision mass per man (1.0 is normal) | 0.83 |
+| Spacing between men: close / loose | 1 × 2.4 m / 1.8 × 4.32 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -92,8 +91,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Anaouon](/Tarnholm/ris-wiki/wiki/regions-Anaouon) · [Anatolike Baktriane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Baktriane) · [Anatolike Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Sogdiane) · [Ano Baktriane](/Tarnholm/ris-wiki/wiki/regions-Ano_Baktriane) · [Ano Persia](/Tarnholm/ris-wiki/wiki/regions-Ano_Persia) · [Arachosia](/Tarnholm/ris-wiki/wiki/regions-Arachosia) · [Ariane](/Tarnholm/ris-wiki/wiki/regions-Ariane) · [Baktriane](/Tarnholm/ris-wiki/wiki/regions-Baktriane) · [Boreia Baktriane](/Tarnholm/ris-wiki/wiki/regions-Boreia_Baktriane) · [Darapsia](/Tarnholm/ris-wiki/wiki/regions-Darapsia) · [Drangiane](/Tarnholm/ris-wiki/wiki/regions-Drangiane) · [Elymais](/Tarnholm/ris-wiki/wiki/regions-Elymais) · [Eoritia](/Tarnholm/ris-wiki/wiki/regions-Eoritia) · [Gedrosia](/Tarnholm/ris-wiki/wiki/regions-Gedrosia) · [Hesperos Ariane](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Ariane) · [Iaxartes](/Tarnholm/ris-wiki/wiki/regions-Iaxartes) · [Karmania](/Tarnholm/ris-wiki/wiki/regions-Karmania) · [Kossaia-Mardia](/Tarnholm/ris-wiki/wiki/regions-Kossaia-Mardia) · [Kyreschata](/Tarnholm/ris-wiki/wiki/regions-Kyreschata) · [Mardyenia](/Tarnholm/ris-wiki/wiki/regions-Mardyenia) · [Mese Ariane](/Tarnholm/ris-wiki/wiki/regions-Mese_Ariane) · [Notia Karmania](/Tarnholm/ris-wiki/wiki/regions-Notia_Karmania) · [Notia Margiane](/Tarnholm/ris-wiki/wiki/regions-Notia_Margiane) · [Ouxia-Paraitakene](/Tarnholm/ris-wiki/wiki/regions-Ouxia-Paraitakene) · [Oxeiane](/Tarnholm/ris-wiki/wiki/regions-Oxeiane) · [Oxos](/Tarnholm/ris-wiki/wiki/regions-Oxos) · [Pasargadaia-Kyrtia](/Tarnholm/ris-wiki/wiki/regions-Pasargadaia-Kyrtia) · [Persia](/Tarnholm/ris-wiki/wiki/regions-Persia) · [Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Sogdiane) · [Sousiane](/Tarnholm/ris-wiki/wiki/regions-Sousiane) · [Taokene](/Tarnholm/ris-wiki/wiki/regions-Taokene)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

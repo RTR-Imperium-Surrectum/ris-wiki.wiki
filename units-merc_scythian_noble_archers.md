@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** missile · **Category:** cavalry
+**Class:** missile · **Category:** cavalry · **Men per unit:** 32
 
 ## Description
 
@@ -16,6 +16,7 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `██········` 23% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 23 | `████████··` 79% |
 | Defence | 25 | `███·······` 29% |
@@ -23,11 +24,9 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 |   · defence skill | 13 | `█·········` 14% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 71% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 4,180 dn | `█████████·` 93% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 1,122 dn | `██████████` 95% |
-| Turns to recruit | 4 |  |
 
 ### Weapons
 
@@ -40,8 +39,6 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 30 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -51,32 +48,33 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 | Armour | 12 | — |
 | Defence skill | 13 | — |
 | Shield | 0 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 11 |
+| Hit points | 1 |
 | Mount | medium horse |
-| Bonus against mounts | elephant -1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
-| Heat penalty | 4 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2 x 4.8 / 3.6 x 6.72 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 4 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -95,8 +93,5 @@ Some pools additionally restrict it to [Bosporans](/Tarnholm/ris-wiki/wiki/facti
 [Anatolike Skythia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Skythia) · [Ano Aorsia](/Tarnholm/ris-wiki/wiki/regions-Ano_Aorsia) · [Aorsia](/Tarnholm/ris-wiki/wiki/regions-Aorsia) · [Basilike Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Sauromataia) · [Iaxamataia](/Tarnholm/ris-wiki/wiki/regions-Iaxamataia) · [Iazygia](/Tarnholm/ris-wiki/wiki/regions-Iazygia) · [Isondaia-Olondaia](/Tarnholm/ris-wiki/wiki/regions-Isondaia-Olondaia) · [Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Oudia-Orgasia](/Tarnholm/ris-wiki/wiki/regions-Oudia-Orgasia) · [Pandaia](/Tarnholm/ris-wiki/wiki/regions-Pandaia) · [Perierbidia](/Tarnholm/ris-wiki/wiki/regions-Perierbidia) · [Rhoxolania](/Tarnholm/ris-wiki/wiki/regions-Rhoxolania) · [Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Sauromataia) · [Sirakene](/Tarnholm/ris-wiki/wiki/regions-Sirakene) · [Thyssagetaia-Iyrkaia](/Tarnholm/ris-wiki/wiki/regions-Thyssagetaia-Iyrkaia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

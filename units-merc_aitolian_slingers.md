@@ -28,7 +28,7 @@ This effectiveness of the Aitolians in ranged combat made them popular as mercen
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 12 | `█·········` 4% |
@@ -36,11 +36,9 @@ This effectiveness of the Aitolians in ranged combat made them popular as mercen
 |   · defence skill | 9 | `█·········` 3% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 7 | `█·········` 11% |
-| Discipline | low | |
-| Training | untrained | |
-| Recruitment cost | 1,906 dn | `████······` 44% |
+| Discipline | Low | |
+| Training | Untrained | |
 | Upkeep per turn | 465 dn | `██········` 18% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -53,8 +51,6 @@ This effectiveness of the Aitolians in ranged combat made them popular as mercen
 | Projectile | stone | — |
 | Range | 140 | — |
 | Ammunition | 35 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -64,31 +60,32 @@ This effectiveness of the Aitolians in ranged combat made them popular as mercen
 | Armour | 1 | — |
 | Defence skill | 9 | — |
 | Shield | 2 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.84 |
-| Formation: close / loose | 1.2 x 2.8 / 2.16 x 5.04 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.84 |
+| Spacing between men: close / loose | 1.2 × 2.8 m / 2.16 × 5.04 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -107,8 +104,5 @@ Some pools additionally restrict it to [Knossos](/Tarnholm/ris-wiki/wiki/faction
 [Acheloos](/Tarnholm/ris-wiki/wiki/regions-Acheloos) · [Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aitolia) · [Akarnania](/Tarnholm/ris-wiki/wiki/regions-Akarnania) · [Amphilochia](/Tarnholm/ris-wiki/wiki/regions-Amphilochia) · [Kephallenia](/Tarnholm/ris-wiki/wiki/regions-Kephallenia) · [Leukas](/Tarnholm/ris-wiki/wiki/regions-Leukas) · [Minoa](/Tarnholm/ris-wiki/wiki/regions-Minoa) · [Ozolia Lokris](/Tarnholm/ris-wiki/wiki/regions-Ozolia_Lokris) · [Zakynthos](/Tarnholm/ris-wiki/wiki/regions-Zakynthos)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

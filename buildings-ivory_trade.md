@@ -41,19 +41,10 @@ Ivory is the symbol of wealth and status; every gleaming tusk whispers of audaci
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Barter or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the elephants resource
-- no building tagged `rural_exploits` is built or queued here (`no_other_rural_exploits`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market trader and nobuilding and resource elephants and no_other_rural_exploits and requires_gov`
-
-</details>
+- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
+- Only one rural industry building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -80,18 +71,9 @@ Sculptures of mythic heroes, divine figures, and luxurious ornaments emerge from
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Market or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the elephants resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market market and nobuilding and resource elephants and requires_gov`
-
-</details>
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -117,33 +99,12 @@ Ivory has a way of proclaiming status, and the more a patron spends, the more th
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the elephants resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market forum and nobuilding and resource elephants and requires_gov`
-
-</details>
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - +5 trade income
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (3)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

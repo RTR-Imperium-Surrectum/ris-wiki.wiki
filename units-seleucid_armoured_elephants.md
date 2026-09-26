@@ -32,7 +32,7 @@ Through the years of facing these beasts of war in battles, Hellenistic generals
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 24 | `█·········` 7% |
+| Men per unit | 24 | `█·········` 8% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 10 | `█·········` 1% |
@@ -40,8 +40,8 @@ Through the years of facing these beasts of war in battles, Hellenistic generals
 |   · defence skill | 1 | `█·········` 0% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 71% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 5,737 dn | `██████████` 99% |
 | Upkeep per turn | 2,100 dn | `██████████` 100% |
 | Turns to recruit | 4 |  |
@@ -59,8 +59,7 @@ Through the years of facing these beasts of war in battles, Hellenistic generals
 | Projectile | arrow | — |
 | Range | 120 | — |
 | Ammunition | 25 | — |
-| Attributes | — | ap · launching · area |
-| Min delay between blows | 25 | 25 |
+| Properties | — | Armour-piercing (counts only half the target's armour) · may throw men into the air · hits an area, not just one man |
 
 ### Defence
 
@@ -70,39 +69,39 @@ Through the years of facing these beasts of war in battles, Hellenistic generals
 | Armour | 9 | 20 |
 | Defence skill | 1 | 32 |
 | Shield | 0 | — |
-| Material | leather | metal |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 15 |
+| Hit points | 1 · elephant indian 15 |
 | Mount | elephant indian |
-| Bonus against mounts | elephant -1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -8 |
-| Heat penalty | 2 |
 | Charge distance | 60 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 42.41 |
-| Formation: close / loose | 7.7 x 9.1 / 11 x 13 · 2 ranks · square |
-| Men per unit | 24 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Spacing between men: close / loose | 7.7 × 9.1 m / 11 × 13 m |
+| Default ranks | 2 |
+
+</details>
 
 
 **In battle:** Frighten nearby enemy infantry · Animals may run amok
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `frighten_foot`, `frighten_mounted`, `can_run_amok`
-
-</details>
 
 ## Who can recruit it
 
 A core roster unit for 3 factions, each able to raise it anywhere they hold the right building:
 
-[Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+[Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable)
 
 <details>
 <summary>Exactly what a settlement must have, route by route (2)</summary>

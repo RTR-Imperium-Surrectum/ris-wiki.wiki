@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** missile · **Category:** infantry
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -16,6 +16,7 @@ Caucasia is a mountainous land encompassing the modern nations of Armenia, Georg
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 17 | `█·········` 13% |
@@ -23,11 +24,9 @@ Caucasia is a mountainous land encompassing the modern nations of Armenia, Georg
 |   · defence skill | 9 | `█·········` 3% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 11% |
-| Discipline | low | |
-| Training | untrained | |
-| Recruitment cost | 1,953 dn | `█████·····` 47% |
+| Discipline | Low | |
+| Training | Untrained | |
 | Upkeep per turn | 477 dn | `██········` 19% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -40,8 +39,6 @@ Caucasia is a mountainous land encompassing the modern nations of Armenia, Georg
 | Projectile | stone | — |
 | Range | 140 | — |
 | Ammunition | 35 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -51,30 +48,32 @@ Caucasia is a mountainous land encompassing the modern nations of Armenia, Georg
 | Armour | 8 | — |
 | Defence skill | 9 | — |
 | Shield | 0 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1 x 2.4 / 1.8 x 4.32 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 1.11 |
+| Spacing between men: close / loose | 1 × 2.4 m / 1.8 × 4.32 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -93,8 +92,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 _…and 7 more._
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

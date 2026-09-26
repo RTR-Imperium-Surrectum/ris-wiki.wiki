@@ -34,11 +34,9 @@ Further protection was afforded by body armour. The Homeric king Rhesos was famo
 |   · defence skill | 19 | `█████·····` 45% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 4,419 dn | `█████████·` 93% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 1,186 dn | `██████████` 96% |
-| Turns to recruit | 4 |  |
 
 ### Weapons
 
@@ -51,8 +49,6 @@ Further protection was afforded by body armour. The Homeric king Rhesos was famo
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -62,32 +58,32 @@ Further protection was afforded by body armour. The Homeric king Rhesos was famo
 | Armour | 16 | — |
 | Defence skill | 19 | — |
 | Shield | 4 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | heavy horse |
 | Ground: scrub / sand / forest / snow | -2 / -1 / -6 / -1 |
-| Heat penalty | 5 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.29 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 5 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Good stamina · Powerful charge
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `hardy`, `power_charge`
-
-</details>
 
 ## Where to hire it
 
@@ -106,8 +102,5 @@ Some pools additionally restrict it to [Achaean League](/Tarnholm/ris-wiki/wiki/
 [Achaia](/Tarnholm/ris-wiki/wiki/regions-Achaia) · [Akte](/Tarnholm/ris-wiki/wiki/regions-Akte) · [Amphaxitis](/Tarnholm/ris-wiki/wiki/regions-Amphaxitis) · [Anatolike Achaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Achaia) · [Ano Troias](/Tarnholm/ris-wiki/wiki/regions-Ano_Troias) · [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos) · [Bisaltia-Krestonia](/Tarnholm/ris-wiki/wiki/regions-Bisaltia-Krestonia) · [Bosporos](/Tarnholm/ris-wiki/wiki/regions-Bosporos) · [Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Bottiaia) · [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia) · [Chalkidike](/Tarnholm/ris-wiki/wiki/regions-Chalkidike) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Hesperos Achaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Achaia) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos) · [Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia) · [Lynkestis-Eordaia](/Tarnholm/ris-wiki/wiki/regions-Lynkestis-Eordaia) · [Mygdonia](/Tarnholm/ris-wiki/wiki/regions-Mygdonia) · [Mysia](/Tarnholm/ris-wiki/wiki/regions-Mysia) · [Notia Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bottiaia) · [Orestis-Elimeia](/Tarnholm/ris-wiki/wiki/regions-Orestis-Elimeia) · [Pityoussa](/Tarnholm/ris-wiki/wiki/regions-Pityoussa) · [Propontis](/Tarnholm/ris-wiki/wiki/regions-Propontis) · [Sikyonia](/Tarnholm/ris-wiki/wiki/regions-Sikyonia) · [Sithonia](/Tarnholm/ris-wiki/wiki/regions-Sithonia) · [Troias](/Tarnholm/ris-wiki/wiki/regions-Troias)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

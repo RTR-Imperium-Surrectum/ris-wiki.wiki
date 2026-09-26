@@ -37,18 +37,9 @@ In Iberia and northern Africa meanwhile the hemp plant has not yet appeared, how
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the hemp resource
-- no building tagged `rural_exploits` is built or queued here (`no_other_rural_exploits`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and resource hemp and no_other_rural_exploits and requires_gov`
-
-</details>
+- The region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp)
+- Only one rural industry building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -73,29 +64,20 @@ In Iberia and northern Africa meanwhile the hemp plant has not yet appeared, how
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the hemp resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and resource hemp and requires_gov`
-
-</details>
+- The region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - +12 taxable income
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +1 public order (happiness) — only when `not hidden_resource aor_iberian and not hidden_resource aor_libyan and not hidden_resource aor_numidian and factions { indian, scythian, }`
-- Additional happiness as people of your culture enjoy using hemp for intoxication — only when `not hidden_resource aor_iberian and not hidden_resource aor_libyan and not hidden_resource aor_numidian and factions { indian, scythian, }`
-- +1 trade income — only when `hidden_resource aor_iberian or hidden_resource aor_libyan or hidden_resource aor_numidian`
-- Additional trade bonus due to esparto grass instead of hemp in Iberia, Mauretania and Libya — only when `hidden_resource aor_iberian or hidden_resource aor_libyan or hidden_resource aor_numidian`
+- +1 public order (happiness) — only when the region is not in the [Iberian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian), [Libyan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) or [Numidian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#numidian) areas of recruitment and you play an [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) or [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
+- Additional happiness as people of your culture enjoy using hemp for intoxication — only when the region is not in the [Iberian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian), [Libyan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) or [Numidian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#numidian) areas of recruitment and you play an [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) or [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
+- +1 trade income — only when the region is in the [Iberian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian), [Libyan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) or [Numidian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#numidian) areas of recruitment
+- Additional trade bonus due to esparto grass instead of hemp in Iberia, Mauretania and Libya — only when the region is in the [Iberian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian), [Libyan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) or [Numidian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#numidian) areas of recruitment
 
 </details>
 
@@ -117,19 +99,10 @@ In Iberia and northern Africa meanwhile the hemp plant has not yet appeared, how
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Market or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the hemp resource
-- anywhere in your empire does not have the hidden resource `hemp_supply_built` (`not_hemp_supply_built`)
-- Direct Rule or Homeland
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market market and nobuilding and resource hemp and not_hemp_supply_built and direct_govs`
-
-</details>
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp)
+- No [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built anywhere in your empire
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
@@ -137,27 +110,13 @@ In Iberia and northern Africa meanwhile the hemp plant has not yet appeared, how
 - (Faction) Ports gain +1 special attack for ships and slingers (does not stack with local hemp, but can stack with pitch and timber on higher level ports)
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in some circumstances</summary>
 
-- +2 public order (happiness) — only when `not hidden_resource aor_iberian and not hidden_resource aor_libyan and not hidden_resource aor_numidian and factions { indian, scythian, }`
-- Additional happiness as people of your culture enjoy using hemp for intoxication — only when `not hidden_resource aor_iberian and not hidden_resource aor_libyan and not hidden_resource aor_numidian and factions { indian, scythian, }`
-- +1 trade income — only when `not hidden_resource aor_iberian and not hidden_resource aor_libyan and not hidden_resource aor_numidian`
-- +2 trade income — only when `hidden_resource aor_iberian or hidden_resource aor_libyan or hidden_resource aor_numidian`
-- Additional trade bonus due to esparto grass instead of hemp in Iberia, Mauretania and Libya — only when `hidden_resource aor_iberian or hidden_resource aor_libyan or hidden_resource aor_numidian`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (5)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `direct_govs` | `building_present governmentC or building_present governmentD` |
-| `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_hemp_supply_built` | `not hidden_resource hemp_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
+- +2 public order (happiness) — only when the region is not in the [Iberian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian), [Libyan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) or [Numidian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#numidian) areas of recruitment and you play an [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) or [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
+- Additional happiness as people of your culture enjoy using hemp for intoxication — only when the region is not in the [Iberian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian), [Libyan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) or [Numidian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#numidian) areas of recruitment and you play an [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) or [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
+- +1 trade income — only when the region is not in the [Iberian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian), [Libyan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) or [Numidian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#numidian) areas of recruitment
+- +2 trade income — only when the region is in the [Iberian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian), [Libyan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) or [Numidian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#numidian) areas of recruitment
+- Additional trade bonus due to esparto grass instead of hemp in Iberia, Mauretania and Libya — only when the region is in the [Iberian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian), [Libyan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) or [Numidian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#numidian) areas of recruitment
 
 </details>
 

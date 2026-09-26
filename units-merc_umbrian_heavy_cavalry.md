@@ -8,10 +8,6 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
-## Description
-
-Needs description
-
 ## Stats
 
 | | | Rank in roster |
@@ -24,11 +20,9 @@ Needs description
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 3,734 dn | `█████████·` 91% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 1,002 dn | `█████████·` 88% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -40,8 +34,6 @@ Needs description
 | Charge bonus | 29 | 23 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -51,32 +43,32 @@ Needs description
 | Armour | 12 | — |
 | Defence skill | 18 | — |
 | Shield | 4 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | medium horse |
 | Ground: scrub / sand / forest / snow | -3 / -1 / -8 / -1 |
-| Heat penalty | 1 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.05 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -93,8 +85,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Ager Gallicus](/Tarnholm/ris-wiki/wiki/regions-Ager_Gallicus) · [Camertia-Nahartia](/Tarnholm/ris-wiki/wiki/regions-Camertia-Nahartia) · [Etruria](/Tarnholm/ris-wiki/wiki/regions-Etruria) · [Etruria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Etruria_Meridionalis) · [Etruria Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Etruria_Occidentalis) · [Etruria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Etruria_Orientalis) · [Etruria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Etruria_Septentrionalis) · [Faliscia](/Tarnholm/ris-wiki/wiki/regions-Faliscia) · [Sassinia](/Tarnholm/ris-wiki/wiki/regions-Sassinia) · [Umbria](/Tarnholm/ris-wiki/wiki/regions-Umbria) · [Velzna](/Tarnholm/ris-wiki/wiki/regions-Velzna)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

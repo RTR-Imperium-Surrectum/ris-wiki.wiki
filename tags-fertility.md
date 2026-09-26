@@ -2,12 +2,9 @@
 
 [← reference tables](/Tarnholm/ris-wiki/wiki/tags) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-A region's farmland quality, on a 1–14 scale, carried as a `farm` tag. This is the number the
-Fertility row on a region page shows. Note what it does and does not do: the engine adds
-+0.5% population growth per fertility point, and the region-information building subtracts
-exactly that back again, so fertility describes the land without changing how fast it grows.
-
-**14** values. 14 have an effect established in the files; 0 do not.
+How rich a region's farmland is, on a scale of 1 to 14: the Fertility row on a region page.
+It describes the land but does not speed up population growth in RIS: the growth the game
+gives for each point of fertility is taken back by the Region Information Scroll.
 
 | Fertility | Regions | Builds | Blocks | Effects | Units |
 |---|---:|---:|---:|---:|---:|

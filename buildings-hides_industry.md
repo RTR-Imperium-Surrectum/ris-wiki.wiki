@@ -40,19 +40,10 @@ This is where hides lose their former life and gain new purpose.
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Barter or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the livestock resource
-- no building tagged `urban_exploits` is built or queued here (`no_other_urban_exploits`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market trader and nobuilding and resource livestock and no_other_urban_exploits and requires_gov`
-
-</details>
+- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- Only one urban industry building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -80,18 +71,9 @@ Every suit of leather armour is a testament to craftsmanship and the notion that
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Market or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the livestock resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market market and nobuilding and resource livestock and requires_gov`
-
-</details>
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -120,19 +102,11 @@ The process may be laborious, but the results endure far beyond leather sandals 
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of 14 factions, listed in the condition below (`advanced_crafts_factions`)
-- Local Market at Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the livestock resource
-- Small School (Civic) at Small School (Civic) or above is built here
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `advanced_crafts_factions and building_present_min_level market forum and nobuilding and resource livestock and building_present_min_level academic academy and requires_gov`
-
-</details>
+- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- [Small School (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) or a higher level is built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -159,20 +133,12 @@ Scrolls crafted here hold the decrees of kings, the philosophies of sages, and s
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of 14 factions, listed in the condition below (`advanced_crafts_factions`)
-- Local Market at Large Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the livestock resource
-- Small School (Civic) at Academy (Civic) or above is built here
-- Direct Rule or Homeland
-- anywhere in your empire does not have the hidden resource `hides_supply_built` (`not_hides_supply_built`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `advanced_crafts_factions and building_present_min_level market great_forum and nobuilding and resource livestock and building_present_min_level academic scriptorium and direct_govs and not_hides_supply_built`
-
-</details>
+- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) or [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) faction
+- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- [Academy (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) or a higher level is built here
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- No [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built anywhere in your empire
 
 **What it does**
 
@@ -181,20 +147,5 @@ Scrolls crafted here hold the decrees of kings, the philosophies of sages, and s
 - +1 public order (law)
 - -1 public order (happiness)
 - (Faction) Law courts (tier 2-3) and Academies (tier 2-3) gain bonus law (local livestock does not give this bonus) (does not stack with papyrus bonus)
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (6)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `advanced_crafts_factions` | `factions { carthaginian, eastern, anatolian, egyptian, iranian, indian, greek, w_hellenistic, e_hellenistic, roman, ethiopian, arab, libyan, iberian, }` |
-| `direct_govs` | `building_present governmentC or building_present governmentD` |
-| `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_hides_supply_built` | `not hidden_resource hides_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

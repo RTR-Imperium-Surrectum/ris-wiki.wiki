@@ -38,20 +38,19 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**4** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-4) |
 | Terrain | [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) |
 | Climate | [Cold semi arid](/Tarnholm/ris-wiki/wiki/tags-climate#cold-semi-arid) |
-| Irrigation | [Irrigation aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-aquifer) |
+| Water source | [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer) |
+| Mine deposits | Gold (quantity 1) |
+| Trade centre | Inland trade centre |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (3)</summary>
+<summary>Which recruitment zones and homelands this region counts as (2)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Arab](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#arab), [Parthica early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#parthica-early) |
 | Cultural homeland | [Nabataean](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#nabataean) |
-| Geography and gating | Has mine deposits, Qty gold 1, Inland trade centre |
 
 </details>
 

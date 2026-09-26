@@ -10,17 +10,16 @@
 
 | | |
 |---|---|
-| Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
+| Kind | **Traded good** |
 | Tier | **4** |
 | Trade value | **2** |
-| Groups | _none declared_ |
 
 ## What it does
 
 
 - **Lets you build** — 3 building levels: [Elephant Hunters (Rural)](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade), [Ivory Workshop (Rural)](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade), [Ivory Trader (Rural)](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade)
-- **Numeric effects where it is present** — farming level +3 (Assart Clearings (Crops)); farming level +4 (Rotational Grove Fields (Crops)); farming level +5 to +6 (Lowland Deforestation (Crops)); farming level +7 to +8 (Reclaimed Woodland Estates (Crops)); farming level +3 (Mast Pasturing (Adaptive husbandry)); farming level +4 (Forest Gardening (Adaptive husbandry)); farming level +7 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 to +2 (Jewellery Crafter (Industry)); trade income +3 to +4 (Artisan Jeweller (Industry)); trade income +4 to +5 (Jewellers Quarter (Industry)); trade income +5 to +7 (Jewellery Exports (Industry)); public order (happiness) +4 to +6 (Amphitheatre (Leisure)); public order (happiness) +6 to +9 (Colosseum (Leisure))
-- **Numeric effects it withholds** — these are granted only where it is absent: farming level +2 (Assart Clearings (Crops)); farming level +3 (Rotational Grove Fields (Crops)); farming level +2 (Mast Pasturing (Adaptive husbandry)); farming level +3 (Forest Gardening (Adaptive husbandry)); farming level +6 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 (Jewellery Crafter (Industry)); trade income +3 (Artisan Jeweller (Industry)); trade income +4 (Jewellers Quarter (Industry)); trade income +5 (Jewellery Exports (Industry)); public order (happiness) +3 to +5 (Amphitheatre (Leisure)); public order (happiness) +4 to +7 (Colosseum (Leisure))
+- **Bonuses where it is present** — farming level +3 (Assart Clearings (Crops)); farming level +4 (Rotational Grove Fields (Crops)); farming level +5 to +6 (Lowland Deforestation (Crops)); farming level +7 to +8 (Reclaimed Woodland Estates (Crops)); farming level +3 (Mast Pasturing (Adaptive husbandry)); farming level +4 (Forest Gardening (Adaptive husbandry)); farming level +7 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 to +2 (Jewellery Crafter (Industry)); trade income +3 to +4 (Artisan Jeweller (Industry)); trade income +4 to +5 (Jewellers Quarter (Industry)); trade income +5 to +7 (Jewellery Exports (Industry)); public order (happiness) +4 to +6 (Amphitheatre (Leisure)); public order (happiness) +6 to +9 (Colosseum (Leisure))
+- **Bonuses only where it is absent** — farming level +2 (Assart Clearings (Crops)); farming level +3 (Rotational Grove Fields (Crops)); farming level +2 (Mast Pasturing (Adaptive husbandry)); farming level +3 (Forest Gardening (Adaptive husbandry)); farming level +6 (Managed Woodland Pastures (Adaptive husbandry)); trade income +1 (Jewellery Crafter (Industry)); trade income +3 (Artisan Jeweller (Industry)); trade income +4 (Jewellers Quarter (Industry)); trade income +5 (Jewellery Exports (Industry)); public order (happiness) +3 to +5 (Amphitheatre (Leisure)); public order (happiness) +4 to +7 (Colosseum (Leisure))
 
 ## What it lets you raise
 
@@ -36,14 +35,14 @@
 
 ## Where it is found
 
-**31** markers on the map, 57 in total quantity, across **31** regions.
+**31** sites on the map, 57 in total quantity, across **31** regions.
 
 <details>
 <summary>Who holds those regions at the campaign start (10 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
-| Rebels | 16 |
+| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 16 |
 | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | 4 |
 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 3 |
 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2 |
@@ -62,35 +61,35 @@
 | Region | Amount | Held at the campaign start by |
 |---|---:|---|
 | [The Road to Methora](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Methora) | 5 | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) |
-| [Adouli](/Tarnholm/ris-wiki/wiki/regions-Adouli) | 3 | Rebels |
+| [Adouli](/Tarnholm/ris-wiki/wiki/regions-Adouli) | 3 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Audoumbaria](/Tarnholm/ris-wiki/wiki/regions-Audoumbaria) | 3 | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) |
 | [Kounindia](/Tarnholm/ris-wiki/wiki/regions-Kounindia) | 3 | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) |
-| [Nigiria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Meridionalis) | 3 | Rebels |
-| [Notia Trogodytike](/Tarnholm/ris-wiki/wiki/regions-Notia_Trogodytike) | 3 | Rebels |
-| [Aithiopia](/Tarnholm/ris-wiki/wiki/regions-Aithiopia) | 2 | Rebels |
-| [Arachosia](/Tarnholm/ris-wiki/wiki/regions-Arachosia) | 2 | Rebels |
-| [Azania](/Tarnholm/ris-wiki/wiki/regions-Azania) | 2 | Rebels |
-| [Blemmyia](/Tarnholm/ris-wiki/wiki/regions-Blemmyia) | 2 | Rebels |
+| [Nigiria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Meridionalis) | 3 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Notia Trogodytike](/Tarnholm/ris-wiki/wiki/regions-Notia_Trogodytike) | 3 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Aithiopia](/Tarnholm/ris-wiki/wiki/regions-Aithiopia) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Arachosia](/Tarnholm/ris-wiki/wiki/regions-Arachosia) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Azania](/Tarnholm/ris-wiki/wiki/regions-Azania) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Blemmyia](/Tarnholm/ris-wiki/wiki/regions-Blemmyia) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Deire](/Tarnholm/ris-wiki/wiki/regions-Deire) | 2 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Epi Theron](/Tarnholm/ris-wiki/wiki/regions-Epi_Theron) | 2 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
-| [Mauretania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Mauretania_Meridionalis) | 2 | Rebels |
-| [Mauretania Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Mauretania_Septentrionalis) | 2 | Rebels |
-| [Megabaria](/Tarnholm/ris-wiki/wiki/regions-Megabaria) | 2 | Rebels |
-| [Nigiria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Orientalis) | 2 | Rebels |
+| [Mauretania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Mauretania_Meridionalis) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Mauretania Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Mauretania_Septentrionalis) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Megabaria](/Tarnholm/ris-wiki/wiki/regions-Megabaria) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Nigiria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Orientalis) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Pandoouia](/Tarnholm/ris-wiki/wiki/regions-Pandoouia) | 2 | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) |
-| [Trogodytike](/Tarnholm/ris-wiki/wiki/regions-Trogodytike) | 2 | Rebels |
+| [Trogodytike](/Tarnholm/ris-wiki/wiki/regions-Trogodytike) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Adraistaia](/Tarnholm/ris-wiki/wiki/regions-Adraistaia) | 1 | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) |
 | [Apamene](/Tarnholm/ris-wiki/wiki/regions-Apamene) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
-| [Arsa](/Tarnholm/ris-wiki/wiki/regions-Arsa) | 1 | Rebels |
+| [Arsa](/Tarnholm/ris-wiki/wiki/regions-Arsa) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Axoumitis](/Tarnholm/ris-wiki/wiki/regions-Axoumitis) | 1 | [Axum](/Tarnholm/ris-wiki/wiki/factions-axum) |
 | [Ay-Khol](/Tarnholm/ris-wiki/wiki/regions-Ay-Khol) | 1 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
 | [Darapsia](/Tarnholm/ris-wiki/wiki/regions-Darapsia) | 1 | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) |
-| [Machlya](/Tarnholm/ris-wiki/wiki/regions-Machlya) | 1 | Rebels |
+| [Machlya](/Tarnholm/ris-wiki/wiki/regions-Machlya) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Masaesylia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Masaesylia_Septentrionalis) | 1 | [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli) |
-| [Nigiria Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Occidentalis) | 1 | Rebels |
+| [Nigiria Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Occidentalis) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Qart-Khadasht](/Tarnholm/ris-wiki/wiki/regions-Qart-Khadasht) | 1 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
 | [Rush Adir](/Tarnholm/ris-wiki/wiki/regions-Rush_Adir) | 1 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
-| [Thipaxatan](/Tarnholm/ris-wiki/wiki/regions-Thipaxatan) | 1 | Rebels |
+| [Thipaxatan](/Tarnholm/ris-wiki/wiki/regions-Thipaxatan) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Zama Meizon](/Tarnholm/ris-wiki/wiki/regions-Zama_Meizon) | 1 | [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii) |
 
 </details>

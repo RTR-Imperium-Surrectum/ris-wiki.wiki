@@ -12,10 +12,10 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [Shrine](#shrine) | 1,000 | 2 | town | Temple, requires, no_other_temple |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [Temple](#temple) | 2,000 | 4 | large town | Large Temple, requires, no_other_large_temple |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__large_temple.png" alt="" width="56"> | [Large Temple](#large-temple) | 6,000 | 6 | city | Awesome Temple, requires, no_other_awesome_temple |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="56"> | [Awesome Temple](#awesome-temple) | 9,000 | 9 | large city | Pantheion, requires, no_other_pantheon |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__shrine.png" alt="" width="56"> | [Shrine](#shrine) | 1,000 | 2 | town | Temple |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__temple.png" alt="" width="56"> | [Temple](#temple) | 2,000 | 4 | large town | Large Temple |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__large_temple.png" alt="" width="56"> | [Large Temple](#large-temple) | 6,000 | 6 | city | Awesome Temple |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__awesome_temple.png" alt="" width="56"> | [Awesome Temple](#awesome-temple) | 9,000 | 9 | large city | Pantheion |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__pantheon.png" alt="" width="56"> | [Pantheion](#pantheion) | 12,000 | 12 | huge city | — |
 
 Costs in denarii, build time in turns.
@@ -35,74 +35,65 @@ The effects of this temple depend on your government and what faction built it. 
 | Cost | 1,000 denarii |
 | Build time | 2 turns |
 | Minimum settlement | town |
-| Upgrades to | Temple, requires, no_other_temple |
+| Upgrades to | Temple |
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Building this item requires the destruction of an existing temple
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and no_other_temple and nobuilding and requires_gov`
-
-</details>
+- Only one temple building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - +1 public order (happiness)
-- taxable income -5 to -1, scaling with settlement size
+- taxable income -5 to -1, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 44 effects that apply only in the circumstances shown</summary>
+<summary>Show 44 effects that apply only in some circumstances</summary>
 
-- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when `direct_govs`
-- Additional happiness due to your culture being the majority culture — only when `own_religion_majority`
-- +1 public order (happiness) — only when `majority_religion italic and faction_religion_italic`
-- +1 public order (happiness) — only when `majority_religion germanic and faction_religion_germanic`
-- +1 public order (happiness) — only when `majority_religion celtic and faction_religion_celtic`
-- +1 public order (happiness) — only when `majority_religion thracian and faction_religion_thracian`
-- +1 public order (happiness) — only when `majority_religion bithynian and faction_religion_bithynian`
-- +1 public order (happiness) — only when `majority_religion paeonian and faction_religion_paeonian`
-- +1 public order (happiness) — only when `majority_religion triballian and faction_religion_triballian`
-- +1 public order (happiness) — only when `majority_religion scythian and faction_religion_scythian`
-- +1 public order (happiness) — only when `majority_religion iberian and faction_religion_iberian`
-- +1 public order (happiness) — only when `majority_religion illyrian and faction_religion_illyrian`
-- +1 public order (happiness) — only when `majority_religion venetic and faction_religion_venetic`
-- +1 public order (happiness) — only when `majority_religion liburnian and faction_religion_liburnian`
-- +1 public order (happiness) — only when `majority_religion dardanian and faction_religion_dardanian`
-- +1 public order (happiness) — only when `majority_religion delmato_pannonian and faction_religion_delmato_pannonian`
-- +1 public order (happiness) — only when `majority_religion baltic and faction_religion_baltic`
-- +1 public order (happiness) — only when `majority_religion libyan and faction_religion_libyan`
-- +1 public order (happiness) — only when `majority_religion phoenician and faction_religion_phoenician`
-- +1 public order (happiness) — only when `majority_religion carian and faction_religion_carian`
-- +1 public order (happiness) — only when `majority_religion lycian and faction_religion_lycian`
-- +1 public order (happiness) — only when `majority_religion pisidian and faction_religion_pisidian`
-- +1 public order (happiness) — only when `majority_religion paphlagonian and faction_religion_paphlagonian`
-- +1 public order (happiness) — only when `majority_religion cilician and faction_religion_cilician`
-- +1 public order (happiness) — only when `majority_religion cappadocian and faction_religion_cappadocian`
-- +1 public order (happiness) — only when `majority_religion assyrian and faction_religion_assyrian`
-- +1 public order (happiness) — only when `majority_religion mesopotamian and faction_religion_mesopotamian`
-- +1 public order (happiness) — only when `majority_religion judaean and faction_religion_judaean`
-- +1 public order (happiness) — only when `majority_religion egyptian and faction_religion_egyptian`
-- +1 public order (happiness) — only when `majority_religion ethiopian and faction_religion_ethiopian`
-- +1 public order (happiness) — only when `majority_religion arab and faction_religion_arab`
-- +1 public order (happiness) — only when `majority_religion caucasian and faction_religion_caucasian`
-- +1 public order (happiness) — only when `majority_religion armenian and faction_religion_armenian`
-- +1 public order (happiness) — only when `majority_religion iranian and faction_religion_iranian`
-- +1 public order (happiness) — only when `majority_religion indian and faction_religion_indian`
-- +1 public order (happiness) — only when `majority_religion dorian and faction_religion_dorian`
-- +1 public order (happiness) — only when `majority_religion ionian and faction_religion_ionian`
-- +1 public order (happiness) — only when `majority_religion arcadian and faction_religion_arcadian`
-- +1 public order (happiness) — only when `majority_religion aeolian and faction_religion_aeolian`
-- +1 public order (happiness) — only when `majority_religion northwest_greek and faction_religion_northwest_greek`
-- +1 public order (happiness) — only when `majority_religion epirote and faction_religion_epirote`
-- +1 public order (happiness) — only when `majority_religion greco_bactrian and faction_religion_greco_bactrian`
-- +1 public order (happiness) — only when `majority_religion macedonian and faction_religion_macedonian`
-- +1 public order (happiness) — only when `majority_religion bosporan and faction_religion_bosporan`
+- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- Additional happiness due to your culture being the majority culture — only when the region's majority religion is your faction's own
+- +1 public order (happiness) — only when the region's majority religion is [Italic](/Tarnholm/ris-wiki/wiki/religions-italic), and you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction, or [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians)
+- +1 public order (happiness) — only when the region's majority religion is [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) and you play a [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) (other than [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics) and [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae)) faction
+- +1 public order (happiness) — only when the region's majority religion is [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) and you play a [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) or [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) (other than [Gauls](/Tarnholm/ris-wiki/wiki/factions-gauls) and [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti)) faction
+- +1 public order (happiness) — only when the region's majority religion is [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian), and you play a [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction, or [Asti](/Tarnholm/ris-wiki/wiki/factions-asti), [Dentheletae](/Tarnholm/ris-wiki/wiki/factions-dentheletae), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Maedi](/Tarnholm/ris-wiki/wiki/factions-maedi), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) or [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi)
+- +1 public order (happiness) — only when the region's majority religion is [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) and you play [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia)
+- +1 public order (happiness) — only when the region's majority religion is [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) and you play [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia)
+- +1 public order (happiness) — only when the region's majority religion is [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) and you play [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi)
+- +1 public order (happiness) — only when the region's majority religion is [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) and you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) (other than [Scythians](/Tarnholm/ris-wiki/wiki/factions-scythians)) faction
+- +1 public order (happiness) — only when the region's majority religion is [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) and you play an [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) (other than [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians)) faction
+- +1 public order (happiness) — only when the region's majority religion is [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) and you play [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei), [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) or [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom)
+- +1 public order (happiness) — only when the region's majority religion is [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) and you play [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) or [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti)
+- +1 public order (happiness) — only when the region's majority religion is [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) and you play [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni)
+- +1 public order (happiness) — only when the region's majority religion is [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) and you play [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania)
+- +1 public order (happiness) — only when the region's majority religion is [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) and you play [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes), [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) or [Daesitiates](/Tarnholm/ris-wiki/wiki/factions-daesitiates)
+- +1 public order (happiness) — only when the region's majority religion is [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) and you play [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae)
+- +1 public order (happiness) — only when the region's majority religion is [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) and you play a [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) faction
+- +1 public order (happiness) — only when the region's majority religion is [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) and you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
+- +1 public order (happiness) — only when the region's majority religion is [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) and you play [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria)
+- +1 public order (happiness) — only when the region's majority religion is [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) and you play [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia)
+- +1 public order (happiness) — only when the region's majority religion is [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) and you play [Selge](/Tarnholm/ris-wiki/wiki/factions-selge)
+- +1 public order (happiness) — only when the region's majority religion is [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) and you play [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia)
+- +1 public order (happiness) — only when the region's majority religion is [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) and you play [Cilician Pirates](/Tarnholm/ris-wiki/wiki/factions-cilicians)
+- +1 public order (happiness) — only when the region's majority religion is [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) and you play [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
+- +1 public order (happiness) — only when the region's majority religion is [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) and you play [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene)
+- +1 public order (happiness) — only when the region's majority religion is [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) and you play [Characene](/Tarnholm/ris-wiki/wiki/factions-characene)
+- +1 public order (happiness) — only when the region's majority religion is [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) and you play [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)
+- +1 public order (happiness) — only when the region's majority religion is [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) and you play an [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) faction
+- +1 public order (happiness) — only when the region's majority religion is [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) and you play an [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) faction
+- +1 public order (happiness) — only when the region's majority religion is [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) and you play an [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) faction
+- +1 public order (happiness) — only when the region's majority religion is [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) and you play [Heniochi](/Tarnholm/ris-wiki/wiki/factions-heniochi), [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) or [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians)
+- +1 public order (happiness) — only when the region's majority religion is [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) and you play [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) or [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene)
+- +1 public order (happiness) — only when the region's majority religion is [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) and you play [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene), [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
+- +1 public order (happiness) — only when the region's majority religion is [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) and you play [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan)
+- +1 public order (happiness) — only when the region's majority religion is [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) and you play [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania), [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea), [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas), [Argos](/Tarnholm/ris-wiki/wiki/factions-argos), [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium), [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus), [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn), [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica), [Issa](/Tarnholm/ris-wiki/wiki/factions-issa), [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos), [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia), [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos), [Messene](/Tarnholm/ris-wiki/wiki/factions-messene), [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes), [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta), [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) or [Taras](/Tarnholm/ris-wiki/wiki/factions-taras)
+- +1 public order (happiness) — only when the region's majority religion is [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) and you play [Athens](/Tarnholm/ris-wiki/wiki/factions-athens), [Chios](/Tarnholm/ris-wiki/wiki/factions-chios), [Cius](/Tarnholm/ris-wiki/wiki/factions-cius), [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus), [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion), [Histria](/Tarnholm/ris-wiki/wiki/factions-histria), [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia), [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus), [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia), [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis), [Priene](/Tarnholm/ris-wiki/wiki/factions-priene), [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) or [Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus)
+- +1 public order (happiness) — only when the region's majority religion is [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) and you play [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis)
+- +1 public order (happiness) — only when the region's majority religion is [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) and you play [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) or [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly)
+- +1 public order (happiness) — only when the region's majority religion is [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) and you play [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) or [Elis](/Tarnholm/ris-wiki/wiki/factions-elis)
+- +1 public order (happiness) — only when the region's majority religion is [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) and you play [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus)
+- +1 public order (happiness) — only when the region's majority religion is [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) and you play [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria)
+- +1 public order (happiness) — only when the region's majority religion is [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian), and you play an [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) and [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid), [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) or [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad)
+- +1 public order (happiness) — only when the region's majority religion is [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) and you play [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan)
 
 </details>
 
@@ -111,48 +102,48 @@ The effects of this temple depend on your government and what faction built it. 
 <details>
 <summary>Show the 42 beliefs</summary>
 
-- Aeolian +2
-- Arab +2
-- Arcadian +2
-- Armenian +2
-- Assyrian +2
-- Baltic +2
-- Bithynian +2
-- Bosporan +2
-- Cappadocian +2
-- Carian +2
-- Caucasian +2
-- Celtic +2
-- Cilician +2
-- Dardanian +2
-- delmato_pannonian (no name in the text files) +2
-- Dorian +2
-- Egyptian +2
-- Epirote +2
-- Ethiopian +2
-- Germanic +2
-- Greco-Bactrian +2
-- Iberian +2
-- Illyrian +2
-- Indian +2
-- Ionian +2
-- Iranian +2
-- Italic +2
-- Judaean +2
-- Liburnian +2
-- Libyan +2
-- Lycian +2
-- Macedonian +2
-- Mesopotamian +2
-- Northwest Greek +2
-- Paeonian +2
-- Paphlagonian +2
-- Phoenician +2
-- Pisidian +2
-- Scythian +2
-- Thracian +2
-- Triballian +2
-- Venetic +2
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +2
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +2
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +2
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +2
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +2
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +2
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +2
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +2
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +2
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +2
+- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +2
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +2
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +2
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +2
+- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +2
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +2
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +2
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +2
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +2
+- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +2
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +2
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +2
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +2
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +2
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +2
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +2
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +2
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +2
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +2
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +2
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +2
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +2
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +2
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +2
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +2
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +2
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +2
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +2
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +2
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +2
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +2
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +2
 
 </details>
 
@@ -171,73 +162,64 @@ The effects of this temple depend on your government and what faction built it. 
 | Cost | 2,000 denarii |
 | Build time | 4 turns |
 | Minimum settlement | large town |
-| Upgrades to | Large Temple, requires, no_other_large_temple |
+| Upgrades to | Large Temple |
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and requires_gov`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - +3 public order (happiness)
-- taxable income -6 to -2, scaling with settlement size
+- taxable income -6 to -2, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 44 effects that apply only in the circumstances shown</summary>
+<summary>Show 44 effects that apply only in some circumstances</summary>
 
-- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when `direct_govs`
-- Additional happiness due to your culture being the majority culture — only when `own_religion_majority`
-- +1 public order (happiness) — only when `majority_religion italic and faction_religion_italic`
-- +1 public order (happiness) — only when `majority_religion germanic and faction_religion_germanic`
-- +1 public order (happiness) — only when `majority_religion celtic and faction_religion_celtic`
-- +1 public order (happiness) — only when `majority_religion thracian and faction_religion_thracian`
-- +1 public order (happiness) — only when `majority_religion bithynian and faction_religion_bithynian`
-- +1 public order (happiness) — only when `majority_religion paeonian and faction_religion_paeonian`
-- +1 public order (happiness) — only when `majority_religion triballian and faction_religion_triballian`
-- +1 public order (happiness) — only when `majority_religion scythian and faction_religion_scythian`
-- +1 public order (happiness) — only when `majority_religion iberian and faction_religion_iberian`
-- +1 public order (happiness) — only when `majority_religion illyrian and faction_religion_illyrian`
-- +1 public order (happiness) — only when `majority_religion venetic and faction_religion_venetic`
-- +1 public order (happiness) — only when `majority_religion liburnian and faction_religion_liburnian`
-- +1 public order (happiness) — only when `majority_religion dardanian and faction_religion_dardanian`
-- +1 public order (happiness) — only when `majority_religion delmato_pannonian and faction_religion_delmato_pannonian`
-- +1 public order (happiness) — only when `majority_religion baltic and faction_religion_baltic`
-- +1 public order (happiness) — only when `majority_religion libyan and faction_religion_libyan`
-- +1 public order (happiness) — only when `majority_religion phoenician and faction_religion_phoenician`
-- +1 public order (happiness) — only when `majority_religion carian and faction_religion_carian`
-- +1 public order (happiness) — only when `majority_religion lycian and faction_religion_lycian`
-- +1 public order (happiness) — only when `majority_religion pisidian and faction_religion_pisidian`
-- +1 public order (happiness) — only when `majority_religion paphlagonian and faction_religion_paphlagonian`
-- +1 public order (happiness) — only when `majority_religion cilician and faction_religion_cilician`
-- +1 public order (happiness) — only when `majority_religion cappadocian and faction_religion_cappadocian`
-- +1 public order (happiness) — only when `majority_religion assyrian and faction_religion_assyrian`
-- +1 public order (happiness) — only when `majority_religion mesopotamian and faction_religion_mesopotamian`
-- +1 public order (happiness) — only when `majority_religion judaean and faction_religion_judaean`
-- +1 public order (happiness) — only when `majority_religion egyptian and faction_religion_egyptian`
-- +1 public order (happiness) — only when `majority_religion ethiopian and faction_religion_ethiopian`
-- +1 public order (happiness) — only when `majority_religion arab and faction_religion_arab`
-- +1 public order (happiness) — only when `majority_religion caucasian and faction_religion_caucasian`
-- +1 public order (happiness) — only when `majority_religion armenian and faction_religion_armenian`
-- +1 public order (happiness) — only when `majority_religion iranian and faction_religion_iranian`
-- +1 public order (happiness) — only when `majority_religion indian and faction_religion_indian`
-- +1 public order (happiness) — only when `majority_religion dorian and faction_religion_dorian`
-- +1 public order (happiness) — only when `majority_religion ionian and faction_religion_ionian`
-- +1 public order (happiness) — only when `majority_religion arcadian and faction_religion_arcadian`
-- +1 public order (happiness) — only when `majority_religion aeolian and faction_religion_aeolian`
-- +1 public order (happiness) — only when `majority_religion northwest_greek and faction_religion_northwest_greek`
-- +1 public order (happiness) — only when `majority_religion epirote and faction_religion_epirote`
-- +1 public order (happiness) — only when `majority_religion greco_bactrian and faction_religion_greco_bactrian`
-- +1 public order (happiness) — only when `majority_religion macedonian and faction_religion_macedonian`
-- +1 public order (happiness) — only when `majority_religion bosporan and faction_religion_bosporan`
+- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- Additional happiness due to your culture being the majority culture — only when the region's majority religion is your faction's own
+- +1 public order (happiness) — only when the region's majority religion is [Italic](/Tarnholm/ris-wiki/wiki/religions-italic), and you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction, or [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians)
+- +1 public order (happiness) — only when the region's majority religion is [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) and you play a [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) (other than [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics) and [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae)) faction
+- +1 public order (happiness) — only when the region's majority religion is [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) and you play a [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) or [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) (other than [Gauls](/Tarnholm/ris-wiki/wiki/factions-gauls) and [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti)) faction
+- +1 public order (happiness) — only when the region's majority religion is [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian), and you play a [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction, or [Asti](/Tarnholm/ris-wiki/wiki/factions-asti), [Dentheletae](/Tarnholm/ris-wiki/wiki/factions-dentheletae), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Maedi](/Tarnholm/ris-wiki/wiki/factions-maedi), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) or [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi)
+- +1 public order (happiness) — only when the region's majority religion is [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) and you play [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia)
+- +1 public order (happiness) — only when the region's majority religion is [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) and you play [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia)
+- +1 public order (happiness) — only when the region's majority religion is [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) and you play [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi)
+- +1 public order (happiness) — only when the region's majority religion is [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) and you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) (other than [Scythians](/Tarnholm/ris-wiki/wiki/factions-scythians)) faction
+- +1 public order (happiness) — only when the region's majority religion is [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) and you play an [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) (other than [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians)) faction
+- +1 public order (happiness) — only when the region's majority religion is [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) and you play [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei), [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) or [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom)
+- +1 public order (happiness) — only when the region's majority religion is [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) and you play [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) or [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti)
+- +1 public order (happiness) — only when the region's majority religion is [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) and you play [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni)
+- +1 public order (happiness) — only when the region's majority religion is [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) and you play [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania)
+- +1 public order (happiness) — only when the region's majority religion is [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) and you play [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes), [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) or [Daesitiates](/Tarnholm/ris-wiki/wiki/factions-daesitiates)
+- +1 public order (happiness) — only when the region's majority religion is [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) and you play [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae)
+- +1 public order (happiness) — only when the region's majority religion is [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) and you play a [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) faction
+- +1 public order (happiness) — only when the region's majority religion is [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) and you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
+- +1 public order (happiness) — only when the region's majority religion is [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) and you play [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria)
+- +1 public order (happiness) — only when the region's majority religion is [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) and you play [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia)
+- +1 public order (happiness) — only when the region's majority religion is [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) and you play [Selge](/Tarnholm/ris-wiki/wiki/factions-selge)
+- +1 public order (happiness) — only when the region's majority religion is [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) and you play [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia)
+- +1 public order (happiness) — only when the region's majority religion is [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) and you play [Cilician Pirates](/Tarnholm/ris-wiki/wiki/factions-cilicians)
+- +1 public order (happiness) — only when the region's majority religion is [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) and you play [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
+- +1 public order (happiness) — only when the region's majority religion is [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) and you play [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene)
+- +1 public order (happiness) — only when the region's majority religion is [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) and you play [Characene](/Tarnholm/ris-wiki/wiki/factions-characene)
+- +1 public order (happiness) — only when the region's majority religion is [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) and you play [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)
+- +1 public order (happiness) — only when the region's majority religion is [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) and you play an [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) faction
+- +1 public order (happiness) — only when the region's majority religion is [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) and you play an [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) faction
+- +1 public order (happiness) — only when the region's majority religion is [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) and you play an [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) faction
+- +1 public order (happiness) — only when the region's majority religion is [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) and you play [Heniochi](/Tarnholm/ris-wiki/wiki/factions-heniochi), [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) or [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians)
+- +1 public order (happiness) — only when the region's majority religion is [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) and you play [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) or [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene)
+- +1 public order (happiness) — only when the region's majority religion is [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) and you play [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene), [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
+- +1 public order (happiness) — only when the region's majority religion is [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) and you play [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan)
+- +1 public order (happiness) — only when the region's majority religion is [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) and you play [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania), [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea), [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas), [Argos](/Tarnholm/ris-wiki/wiki/factions-argos), [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium), [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus), [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn), [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica), [Issa](/Tarnholm/ris-wiki/wiki/factions-issa), [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos), [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia), [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos), [Messene](/Tarnholm/ris-wiki/wiki/factions-messene), [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes), [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta), [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) or [Taras](/Tarnholm/ris-wiki/wiki/factions-taras)
+- +1 public order (happiness) — only when the region's majority religion is [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) and you play [Athens](/Tarnholm/ris-wiki/wiki/factions-athens), [Chios](/Tarnholm/ris-wiki/wiki/factions-chios), [Cius](/Tarnholm/ris-wiki/wiki/factions-cius), [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus), [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion), [Histria](/Tarnholm/ris-wiki/wiki/factions-histria), [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia), [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus), [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia), [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis), [Priene](/Tarnholm/ris-wiki/wiki/factions-priene), [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) or [Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus)
+- +1 public order (happiness) — only when the region's majority religion is [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) and you play [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis)
+- +1 public order (happiness) — only when the region's majority religion is [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) and you play [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) or [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly)
+- +1 public order (happiness) — only when the region's majority religion is [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) and you play [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) or [Elis](/Tarnholm/ris-wiki/wiki/factions-elis)
+- +1 public order (happiness) — only when the region's majority religion is [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) and you play [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus)
+- +1 public order (happiness) — only when the region's majority religion is [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) and you play [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria)
+- +1 public order (happiness) — only when the region's majority religion is [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian), and you play an [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) and [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid), [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) or [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad)
+- +1 public order (happiness) — only when the region's majority religion is [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) and you play [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan)
 
 </details>
 
@@ -246,48 +228,48 @@ The effects of this temple depend on your government and what faction built it. 
 <details>
 <summary>Show the 42 beliefs</summary>
 
-- Aeolian +4
-- Arab +4
-- Arcadian +4
-- Armenian +4
-- Assyrian +4
-- Baltic +4
-- Bithynian +4
-- Bosporan +4
-- Cappadocian +4
-- Carian +4
-- Caucasian +4
-- Celtic +4
-- Cilician +4
-- Dardanian +4
-- delmato_pannonian (no name in the text files) +4
-- Dorian +4
-- Egyptian +4
-- Epirote +4
-- Ethiopian +4
-- Germanic +4
-- Greco-Bactrian +4
-- Iberian +4
-- Illyrian +4
-- Indian +4
-- Ionian +4
-- Iranian +4
-- Italic +4
-- Judaean +4
-- Liburnian +4
-- Libyan +4
-- Lycian +4
-- Macedonian +4
-- Mesopotamian +4
-- Northwest Greek +4
-- Paeonian +4
-- Paphlagonian +4
-- Phoenician +4
-- Pisidian +4
-- Scythian +4
-- Thracian +4
-- Triballian +4
-- Venetic +4
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +4
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +4
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +4
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +4
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +4
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +4
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +4
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +4
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +4
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +4
+- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +4
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +4
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +4
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +4
+- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +4
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +4
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +4
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +4
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +4
+- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +4
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +4
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +4
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +4
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +4
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +4
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +4
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +4
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +4
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +4
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +4
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +4
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +4
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +4
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +4
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +4
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +4
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +4
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +4
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +4
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +4
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +4
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +4
 
 </details>
 
@@ -301,81 +283,70 @@ Strategy
 
 The effects of this temple depend on your government and what faction built it. If you have direct rule or homeland here your own people's pantheon is honoured and you gain culture conversion to your culture. If the temple was built by another faction it spreads their culture, upgrade it or destroy it and rebuild to ensure it doesn't spread another culture anymore. The happiness bonus is increased as well if the majority culture in the region matches your own.
 
-_Wording varies by culture: 2 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 6,000 denarii |
 | Build time | 6 turns |
 | Minimum settlement | city |
-| Upgrades to | Awesome Temple, requires, no_other_awesome_temple |
+| Upgrades to | Awesome Temple |
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and requires_gov`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - +5 public order (happiness)
 - can stage games
-- taxable income -7 to -3, scaling with settlement size
+- taxable income -7 to -3, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 44 effects that apply only in the circumstances shown</summary>
+<summary>Show 44 effects that apply only in some circumstances</summary>
 
-- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when `direct_govs`
-- Additional happiness due to your culture being the majority culture — only when `own_religion_majority`
-- +1 public order (happiness) — only when `majority_religion italic and faction_religion_italic`
-- +1 public order (happiness) — only when `majority_religion germanic and faction_religion_germanic`
-- +1 public order (happiness) — only when `majority_religion celtic and faction_religion_celtic`
-- +1 public order (happiness) — only when `majority_religion thracian and faction_religion_thracian`
-- +1 public order (happiness) — only when `majority_religion bithynian and faction_religion_bithynian`
-- +1 public order (happiness) — only when `majority_religion paeonian and faction_religion_paeonian`
-- +1 public order (happiness) — only when `majority_religion triballian and faction_religion_triballian`
-- +1 public order (happiness) — only when `majority_religion scythian and faction_religion_scythian`
-- +1 public order (happiness) — only when `majority_religion iberian and faction_religion_iberian`
-- +1 public order (happiness) — only when `majority_religion illyrian and faction_religion_illyrian`
-- +1 public order (happiness) — only when `majority_religion venetic and faction_religion_venetic`
-- +1 public order (happiness) — only when `majority_religion liburnian and faction_religion_liburnian`
-- +1 public order (happiness) — only when `majority_religion dardanian and faction_religion_dardanian`
-- +1 public order (happiness) — only when `majority_religion delmato_pannonian and faction_religion_delmato_pannonian`
-- +1 public order (happiness) — only when `majority_religion baltic and faction_religion_baltic`
-- +1 public order (happiness) — only when `majority_religion libyan and faction_religion_libyan`
-- +1 public order (happiness) — only when `majority_religion phoenician and faction_religion_phoenician`
-- +1 public order (happiness) — only when `majority_religion carian and faction_religion_carian`
-- +1 public order (happiness) — only when `majority_religion lycian and faction_religion_lycian`
-- +1 public order (happiness) — only when `majority_religion pisidian and faction_religion_pisidian`
-- +1 public order (happiness) — only when `majority_religion paphlagonian and faction_religion_paphlagonian`
-- +1 public order (happiness) — only when `majority_religion cilician and faction_religion_cilician`
-- +1 public order (happiness) — only when `majority_religion cappadocian and faction_religion_cappadocian`
-- +1 public order (happiness) — only when `majority_religion assyrian and faction_religion_assyrian`
-- +1 public order (happiness) — only when `majority_religion mesopotamian and faction_religion_mesopotamian`
-- +1 public order (happiness) — only when `majority_religion judaean and faction_religion_judaean`
-- +1 public order (happiness) — only when `majority_religion egyptian and faction_religion_egyptian`
-- +1 public order (happiness) — only when `majority_religion ethiopian and faction_religion_ethiopian`
-- +1 public order (happiness) — only when `majority_religion arab and faction_religion_arab`
-- +1 public order (happiness) — only when `majority_religion caucasian and faction_religion_caucasian`
-- +1 public order (happiness) — only when `majority_religion armenian and faction_religion_armenian`
-- +1 public order (happiness) — only when `majority_religion iranian and faction_religion_iranian`
-- +1 public order (happiness) — only when `majority_religion indian and faction_religion_indian`
-- +1 public order (happiness) — only when `majority_religion dorian and faction_religion_dorian`
-- +1 public order (happiness) — only when `majority_religion ionian and faction_religion_ionian`
-- +1 public order (happiness) — only when `majority_religion arcadian and faction_religion_arcadian`
-- +1 public order (happiness) — only when `majority_religion aeolian and faction_religion_aeolian`
-- +1 public order (happiness) — only when `majority_religion northwest_greek and faction_religion_northwest_greek`
-- +1 public order (happiness) — only when `majority_religion epirote and faction_religion_epirote`
-- +1 public order (happiness) — only when `majority_religion greco_bactrian and faction_religion_greco_bactrian`
-- +1 public order (happiness) — only when `majority_religion macedonian and faction_religion_macedonian`
-- +1 public order (happiness) — only when `majority_religion bosporan and faction_religion_bosporan`
+- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- Additional happiness due to your culture being the majority culture — only when the region's majority religion is your faction's own
+- +1 public order (happiness) — only when the region's majority religion is [Italic](/Tarnholm/ris-wiki/wiki/religions-italic), and you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction, or [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians)
+- +1 public order (happiness) — only when the region's majority religion is [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) and you play a [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) (other than [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics) and [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae)) faction
+- +1 public order (happiness) — only when the region's majority religion is [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) and you play a [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) or [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) (other than [Gauls](/Tarnholm/ris-wiki/wiki/factions-gauls) and [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti)) faction
+- +1 public order (happiness) — only when the region's majority religion is [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian), and you play a [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction, or [Asti](/Tarnholm/ris-wiki/wiki/factions-asti), [Dentheletae](/Tarnholm/ris-wiki/wiki/factions-dentheletae), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Maedi](/Tarnholm/ris-wiki/wiki/factions-maedi), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) or [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi)
+- +1 public order (happiness) — only when the region's majority religion is [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) and you play [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia)
+- +1 public order (happiness) — only when the region's majority religion is [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) and you play [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia)
+- +1 public order (happiness) — only when the region's majority religion is [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) and you play [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi)
+- +1 public order (happiness) — only when the region's majority religion is [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) and you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) (other than [Scythians](/Tarnholm/ris-wiki/wiki/factions-scythians)) faction
+- +1 public order (happiness) — only when the region's majority religion is [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) and you play an [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) (other than [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians)) faction
+- +1 public order (happiness) — only when the region's majority religion is [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) and you play [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei), [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) or [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom)
+- +1 public order (happiness) — only when the region's majority religion is [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) and you play [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) or [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti)
+- +1 public order (happiness) — only when the region's majority religion is [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) and you play [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni)
+- +1 public order (happiness) — only when the region's majority religion is [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) and you play [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania)
+- +1 public order (happiness) — only when the region's majority religion is [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) and you play [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes), [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) or [Daesitiates](/Tarnholm/ris-wiki/wiki/factions-daesitiates)
+- +1 public order (happiness) — only when the region's majority religion is [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) and you play [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae)
+- +1 public order (happiness) — only when the region's majority religion is [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) and you play a [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) faction
+- +1 public order (happiness) — only when the region's majority religion is [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) and you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
+- +1 public order (happiness) — only when the region's majority religion is [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) and you play [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria)
+- +1 public order (happiness) — only when the region's majority religion is [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) and you play [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia)
+- +1 public order (happiness) — only when the region's majority religion is [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) and you play [Selge](/Tarnholm/ris-wiki/wiki/factions-selge)
+- +1 public order (happiness) — only when the region's majority religion is [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) and you play [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia)
+- +1 public order (happiness) — only when the region's majority religion is [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) and you play [Cilician Pirates](/Tarnholm/ris-wiki/wiki/factions-cilicians)
+- +1 public order (happiness) — only when the region's majority religion is [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) and you play [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
+- +1 public order (happiness) — only when the region's majority religion is [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) and you play [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene)
+- +1 public order (happiness) — only when the region's majority religion is [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) and you play [Characene](/Tarnholm/ris-wiki/wiki/factions-characene)
+- +1 public order (happiness) — only when the region's majority religion is [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) and you play [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)
+- +1 public order (happiness) — only when the region's majority religion is [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) and you play an [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) faction
+- +1 public order (happiness) — only when the region's majority religion is [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) and you play an [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) faction
+- +1 public order (happiness) — only when the region's majority religion is [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) and you play an [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) faction
+- +1 public order (happiness) — only when the region's majority religion is [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) and you play [Heniochi](/Tarnholm/ris-wiki/wiki/factions-heniochi), [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) or [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians)
+- +1 public order (happiness) — only when the region's majority religion is [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) and you play [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) or [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene)
+- +1 public order (happiness) — only when the region's majority religion is [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) and you play [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene), [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
+- +1 public order (happiness) — only when the region's majority religion is [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) and you play [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan)
+- +1 public order (happiness) — only when the region's majority religion is [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) and you play [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania), [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea), [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas), [Argos](/Tarnholm/ris-wiki/wiki/factions-argos), [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium), [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus), [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn), [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica), [Issa](/Tarnholm/ris-wiki/wiki/factions-issa), [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos), [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia), [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos), [Messene](/Tarnholm/ris-wiki/wiki/factions-messene), [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes), [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta), [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) or [Taras](/Tarnholm/ris-wiki/wiki/factions-taras)
+- +1 public order (happiness) — only when the region's majority religion is [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) and you play [Athens](/Tarnholm/ris-wiki/wiki/factions-athens), [Chios](/Tarnholm/ris-wiki/wiki/factions-chios), [Cius](/Tarnholm/ris-wiki/wiki/factions-cius), [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus), [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion), [Histria](/Tarnholm/ris-wiki/wiki/factions-histria), [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia), [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus), [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia), [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis), [Priene](/Tarnholm/ris-wiki/wiki/factions-priene), [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) or [Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus)
+- +1 public order (happiness) — only when the region's majority religion is [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) and you play [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis)
+- +1 public order (happiness) — only when the region's majority religion is [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) and you play [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) or [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly)
+- +1 public order (happiness) — only when the region's majority religion is [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) and you play [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) or [Elis](/Tarnholm/ris-wiki/wiki/factions-elis)
+- +1 public order (happiness) — only when the region's majority religion is [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) and you play [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus)
+- +1 public order (happiness) — only when the region's majority religion is [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) and you play [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria)
+- +1 public order (happiness) — only when the region's majority religion is [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian), and you play an [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) and [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid), [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) or [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad)
+- +1 public order (happiness) — only when the region's majority religion is [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) and you play [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan)
 
 </details>
 
@@ -384,48 +355,48 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 <details>
 <summary>Show the 42 beliefs</summary>
 
-- Aeolian +6
-- Arab +6
-- Arcadian +6
-- Armenian +6
-- Assyrian +6
-- Baltic +6
-- Bithynian +6
-- Bosporan +6
-- Cappadocian +6
-- Carian +6
-- Caucasian +6
-- Celtic +6
-- Cilician +6
-- Dardanian +6
-- delmato_pannonian (no name in the text files) +6
-- Dorian +6
-- Egyptian +6
-- Epirote +6
-- Ethiopian +6
-- Germanic +6
-- Greco-Bactrian +6
-- Iberian +6
-- Illyrian +6
-- Indian +6
-- Ionian +6
-- Iranian +6
-- Italic +6
-- Judaean +6
-- Liburnian +6
-- Libyan +6
-- Lycian +6
-- Macedonian +6
-- Mesopotamian +6
-- Northwest Greek +6
-- Paeonian +6
-- Paphlagonian +6
-- Phoenician +6
-- Pisidian +6
-- Scythian +6
-- Thracian +6
-- Triballian +6
-- Venetic +6
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +6
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +6
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +6
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +6
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +6
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +6
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +6
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +6
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +6
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +6
+- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +6
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +6
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +6
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +6
+- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +6
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +6
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +6
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +6
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +6
+- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +6
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +6
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +6
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +6
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +6
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +6
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +6
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +6
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +6
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +6
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +6
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +6
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +6
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +6
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +6
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +6
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +6
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +6
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +6
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +6
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +6
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +6
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +6
 
 </details>
 
@@ -444,74 +415,65 @@ The effects of this temple depend on your government and what faction built it. 
 | Cost | 9,000 denarii |
 | Build time | 9 turns |
 | Minimum settlement | large city |
-| Upgrades to | Pantheion, requires, no_other_pantheon |
+| Upgrades to | Pantheion |
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and requires_gov`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - +6 public order (happiness)
 - can stage games
-- taxable income -8 to -4, scaling with settlement size
+- taxable income -8 to -4, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 44 effects that apply only in the circumstances shown</summary>
+<summary>Show 44 effects that apply only in some circumstances</summary>
 
-- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when `direct_govs`
-- Additional happiness due to your culture being the majority culture — only when `own_religion_majority`
-- +2 public order (happiness) — only when `majority_religion italic and faction_religion_italic`
-- +2 public order (happiness) — only when `majority_religion germanic and faction_religion_germanic`
-- +2 public order (happiness) — only when `majority_religion celtic and faction_religion_celtic`
-- +2 public order (happiness) — only when `majority_religion thracian and faction_religion_thracian`
-- +2 public order (happiness) — only when `majority_religion bithynian and faction_religion_bithynian`
-- +2 public order (happiness) — only when `majority_religion paeonian and faction_religion_paeonian`
-- +2 public order (happiness) — only when `majority_religion triballian and faction_religion_triballian`
-- +2 public order (happiness) — only when `majority_religion scythian and faction_religion_scythian`
-- +2 public order (happiness) — only when `majority_religion iberian and faction_religion_iberian`
-- +2 public order (happiness) — only when `majority_religion illyrian and faction_religion_illyrian`
-- +2 public order (happiness) — only when `majority_religion venetic and faction_religion_venetic`
-- +2 public order (happiness) — only when `majority_religion liburnian and faction_religion_liburnian`
-- +2 public order (happiness) — only when `majority_religion dardanian and faction_religion_dardanian`
-- +2 public order (happiness) — only when `majority_religion delmato_pannonian and faction_religion_delmato_pannonian`
-- +2 public order (happiness) — only when `majority_religion baltic and faction_religion_baltic`
-- +2 public order (happiness) — only when `majority_religion libyan and faction_religion_libyan`
-- +2 public order (happiness) — only when `majority_religion phoenician and faction_religion_phoenician`
-- +2 public order (happiness) — only when `majority_religion carian and faction_religion_carian`
-- +2 public order (happiness) — only when `majority_religion lycian and faction_religion_lycian`
-- +2 public order (happiness) — only when `majority_religion pisidian and faction_religion_pisidian`
-- +2 public order (happiness) — only when `majority_religion paphlagonian and faction_religion_paphlagonian`
-- +2 public order (happiness) — only when `majority_religion cilician and faction_religion_cilician`
-- +2 public order (happiness) — only when `majority_religion cappadocian and faction_religion_cappadocian`
-- +2 public order (happiness) — only when `majority_religion assyrian and faction_religion_assyrian`
-- +2 public order (happiness) — only when `majority_religion mesopotamian and faction_religion_mesopotamian`
-- +2 public order (happiness) — only when `majority_religion judaean and faction_religion_judaean`
-- +2 public order (happiness) — only when `majority_religion egyptian and faction_religion_egyptian`
-- +2 public order (happiness) — only when `majority_religion ethiopian and faction_religion_ethiopian`
-- +2 public order (happiness) — only when `majority_religion arab and faction_religion_arab`
-- +2 public order (happiness) — only when `majority_religion caucasian and faction_religion_caucasian`
-- +2 public order (happiness) — only when `majority_religion armenian and faction_religion_armenian`
-- +2 public order (happiness) — only when `majority_religion iranian and faction_religion_iranian`
-- +2 public order (happiness) — only when `majority_religion indian and faction_religion_indian`
-- +2 public order (happiness) — only when `majority_religion dorian and faction_religion_dorian`
-- +2 public order (happiness) — only when `majority_religion ionian and faction_religion_ionian`
-- +2 public order (happiness) — only when `majority_religion arcadian and faction_religion_arcadian`
-- +2 public order (happiness) — only when `majority_religion aeolian and faction_religion_aeolian`
-- +2 public order (happiness) — only when `majority_religion northwest_greek and faction_religion_northwest_greek`
-- +2 public order (happiness) — only when `majority_religion epirote and faction_religion_epirote`
-- +2 public order (happiness) — only when `majority_religion greco_bactrian and faction_religion_greco_bactrian`
-- +2 public order (happiness) — only when `majority_religion macedonian and faction_religion_macedonian`
-- +2 public order (happiness) — only when `majority_religion bosporan and faction_religion_bosporan`
+- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- Additional happiness due to your culture being the majority culture — only when the region's majority religion is your faction's own
+- +2 public order (happiness) — only when the region's majority religion is [Italic](/Tarnholm/ris-wiki/wiki/religions-italic), and you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction, or [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians)
+- +2 public order (happiness) — only when the region's majority religion is [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) and you play a [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) (other than [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics) and [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae)) faction
+- +2 public order (happiness) — only when the region's majority religion is [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) and you play a [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) or [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) (other than [Gauls](/Tarnholm/ris-wiki/wiki/factions-gauls) and [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti)) faction
+- +2 public order (happiness) — only when the region's majority religion is [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian), and you play a [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction, or [Asti](/Tarnholm/ris-wiki/wiki/factions-asti), [Dentheletae](/Tarnholm/ris-wiki/wiki/factions-dentheletae), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Maedi](/Tarnholm/ris-wiki/wiki/factions-maedi), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) or [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi)
+- +2 public order (happiness) — only when the region's majority religion is [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) and you play [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia)
+- +2 public order (happiness) — only when the region's majority religion is [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) and you play [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia)
+- +2 public order (happiness) — only when the region's majority religion is [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) and you play [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi)
+- +2 public order (happiness) — only when the region's majority religion is [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) and you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) (other than [Scythians](/Tarnholm/ris-wiki/wiki/factions-scythians)) faction
+- +2 public order (happiness) — only when the region's majority religion is [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) and you play an [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) (other than [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians)) faction
+- +2 public order (happiness) — only when the region's majority religion is [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) and you play [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei), [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) or [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom)
+- +2 public order (happiness) — only when the region's majority religion is [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) and you play [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) or [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti)
+- +2 public order (happiness) — only when the region's majority religion is [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) and you play [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni)
+- +2 public order (happiness) — only when the region's majority religion is [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) and you play [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania)
+- +2 public order (happiness) — only when the region's majority religion is [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) and you play [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes), [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) or [Daesitiates](/Tarnholm/ris-wiki/wiki/factions-daesitiates)
+- +2 public order (happiness) — only when the region's majority religion is [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) and you play [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae)
+- +2 public order (happiness) — only when the region's majority religion is [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) and you play a [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) faction
+- +2 public order (happiness) — only when the region's majority religion is [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) and you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
+- +2 public order (happiness) — only when the region's majority religion is [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) and you play [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria)
+- +2 public order (happiness) — only when the region's majority religion is [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) and you play [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia)
+- +2 public order (happiness) — only when the region's majority religion is [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) and you play [Selge](/Tarnholm/ris-wiki/wiki/factions-selge)
+- +2 public order (happiness) — only when the region's majority religion is [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) and you play [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia)
+- +2 public order (happiness) — only when the region's majority religion is [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) and you play [Cilician Pirates](/Tarnholm/ris-wiki/wiki/factions-cilicians)
+- +2 public order (happiness) — only when the region's majority religion is [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) and you play [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
+- +2 public order (happiness) — only when the region's majority religion is [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) and you play [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene)
+- +2 public order (happiness) — only when the region's majority religion is [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) and you play [Characene](/Tarnholm/ris-wiki/wiki/factions-characene)
+- +2 public order (happiness) — only when the region's majority religion is [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) and you play [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)
+- +2 public order (happiness) — only when the region's majority religion is [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) and you play an [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) faction
+- +2 public order (happiness) — only when the region's majority religion is [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) and you play an [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) faction
+- +2 public order (happiness) — only when the region's majority religion is [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) and you play an [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) faction
+- +2 public order (happiness) — only when the region's majority religion is [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) and you play [Heniochi](/Tarnholm/ris-wiki/wiki/factions-heniochi), [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) or [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians)
+- +2 public order (happiness) — only when the region's majority religion is [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) and you play [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) or [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene)
+- +2 public order (happiness) — only when the region's majority religion is [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) and you play [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene), [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
+- +2 public order (happiness) — only when the region's majority religion is [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) and you play [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan)
+- +2 public order (happiness) — only when the region's majority religion is [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) and you play [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania), [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea), [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas), [Argos](/Tarnholm/ris-wiki/wiki/factions-argos), [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium), [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus), [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn), [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica), [Issa](/Tarnholm/ris-wiki/wiki/factions-issa), [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos), [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia), [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos), [Messene](/Tarnholm/ris-wiki/wiki/factions-messene), [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes), [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta), [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) or [Taras](/Tarnholm/ris-wiki/wiki/factions-taras)
+- +2 public order (happiness) — only when the region's majority religion is [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) and you play [Athens](/Tarnholm/ris-wiki/wiki/factions-athens), [Chios](/Tarnholm/ris-wiki/wiki/factions-chios), [Cius](/Tarnholm/ris-wiki/wiki/factions-cius), [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus), [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion), [Histria](/Tarnholm/ris-wiki/wiki/factions-histria), [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia), [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus), [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia), [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis), [Priene](/Tarnholm/ris-wiki/wiki/factions-priene), [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) or [Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus)
+- +2 public order (happiness) — only when the region's majority religion is [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) and you play [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis)
+- +2 public order (happiness) — only when the region's majority religion is [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) and you play [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) or [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly)
+- +2 public order (happiness) — only when the region's majority religion is [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) and you play [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) or [Elis](/Tarnholm/ris-wiki/wiki/factions-elis)
+- +2 public order (happiness) — only when the region's majority religion is [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) and you play [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus)
+- +2 public order (happiness) — only when the region's majority religion is [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) and you play [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria)
+- +2 public order (happiness) — only when the region's majority religion is [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian), and you play an [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) and [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid), [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) or [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad)
+- +2 public order (happiness) — only when the region's majority religion is [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) and you play [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan)
 
 </details>
 
@@ -520,48 +482,48 @@ The effects of this temple depend on your government and what faction built it. 
 <details>
 <summary>Show the 42 beliefs</summary>
 
-- Aeolian +8
-- Arab +8
-- Arcadian +8
-- Armenian +8
-- Assyrian +8
-- Baltic +8
-- Bithynian +8
-- Bosporan +8
-- Cappadocian +8
-- Carian +8
-- Caucasian +8
-- Celtic +8
-- Cilician +8
-- Dardanian +8
-- delmato_pannonian (no name in the text files) +8
-- Dorian +8
-- Egyptian +8
-- Epirote +8
-- Ethiopian +8
-- Germanic +8
-- Greco-Bactrian +8
-- Iberian +8
-- Illyrian +8
-- Indian +8
-- Ionian +8
-- Iranian +8
-- Italic +8
-- Judaean +8
-- Liburnian +8
-- Libyan +8
-- Lycian +8
-- Macedonian +8
-- Mesopotamian +8
-- Northwest Greek +8
-- Paeonian +8
-- Paphlagonian +8
-- Phoenician +8
-- Pisidian +8
-- Scythian +8
-- Thracian +8
-- Triballian +8
-- Venetic +8
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +8
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +8
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +8
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +8
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +8
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +8
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +8
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +8
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +8
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +8
+- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +8
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +8
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +8
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +8
+- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +8
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +8
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +8
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +8
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +8
+- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +8
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +8
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +8
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +8
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +8
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +8
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +8
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +8
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +8
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +8
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +8
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +8
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +8
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +8
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +8
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +8
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +8
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +8
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +8
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +8
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +8
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +8
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +8
 
 </details>
 
@@ -583,70 +545,61 @@ The effects of this temple depend on your government and what faction built it. 
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and requires_gov`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - +8 public order (happiness)
 - can stage games
-- taxable income -10 to -5, scaling with settlement size
+- taxable income -10 to -5, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 44 effects that apply only in the circumstances shown</summary>
+<summary>Show 44 effects that apply only in some circumstances</summary>
 
-- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when `direct_govs`
-- Additional happiness due to your culture being the majority culture — only when `own_religion_majority`
-- +2 public order (happiness) — only when `majority_religion italic and faction_religion_italic`
-- +2 public order (happiness) — only when `majority_religion germanic and faction_religion_germanic`
-- +2 public order (happiness) — only when `majority_religion celtic and faction_religion_celtic`
-- +2 public order (happiness) — only when `majority_religion thracian and faction_religion_thracian`
-- +2 public order (happiness) — only when `majority_religion bithynian and faction_religion_bithynian`
-- +2 public order (happiness) — only when `majority_religion paeonian and faction_religion_paeonian`
-- +2 public order (happiness) — only when `majority_religion triballian and faction_religion_triballian`
-- +2 public order (happiness) — only when `majority_religion scythian and faction_religion_scythian`
-- +2 public order (happiness) — only when `majority_religion iberian and faction_religion_iberian`
-- +2 public order (happiness) — only when `majority_religion illyrian and faction_religion_illyrian`
-- +2 public order (happiness) — only when `majority_religion venetic and faction_religion_venetic`
-- +2 public order (happiness) — only when `majority_religion liburnian and faction_religion_liburnian`
-- +2 public order (happiness) — only when `majority_religion dardanian and faction_religion_dardanian`
-- +2 public order (happiness) — only when `majority_religion delmato_pannonian and faction_religion_delmato_pannonian`
-- +2 public order (happiness) — only when `majority_religion baltic and faction_religion_baltic`
-- +2 public order (happiness) — only when `majority_religion libyan and faction_religion_libyan`
-- +2 public order (happiness) — only when `majority_religion phoenician and faction_religion_phoenician`
-- +2 public order (happiness) — only when `majority_religion carian and faction_religion_carian`
-- +2 public order (happiness) — only when `majority_religion lycian and faction_religion_lycian`
-- +2 public order (happiness) — only when `majority_religion pisidian and faction_religion_pisidian`
-- +2 public order (happiness) — only when `majority_religion paphlagonian and faction_religion_paphlagonian`
-- +2 public order (happiness) — only when `majority_religion cilician and faction_religion_cilician`
-- +2 public order (happiness) — only when `majority_religion cappadocian and faction_religion_cappadocian`
-- +2 public order (happiness) — only when `majority_religion assyrian and faction_religion_assyrian`
-- +2 public order (happiness) — only when `majority_religion mesopotamian and faction_religion_mesopotamian`
-- +2 public order (happiness) — only when `majority_religion judaean and faction_religion_judaean`
-- +2 public order (happiness) — only when `majority_religion egyptian and faction_religion_egyptian`
-- +2 public order (happiness) — only when `majority_religion ethiopian and faction_religion_ethiopian`
-- +2 public order (happiness) — only when `majority_religion arab and faction_religion_arab`
-- +2 public order (happiness) — only when `majority_religion caucasian and faction_religion_caucasian`
-- +2 public order (happiness) — only when `majority_religion armenian and faction_religion_armenian`
-- +2 public order (happiness) — only when `majority_religion iranian and faction_religion_iranian`
-- +2 public order (happiness) — only when `majority_religion indian and faction_religion_indian`
-- +2 public order (happiness) — only when `majority_religion dorian and faction_religion_dorian`
-- +2 public order (happiness) — only when `majority_religion ionian and faction_religion_ionian`
-- +2 public order (happiness) — only when `majority_religion arcadian and faction_religion_arcadian`
-- +2 public order (happiness) — only when `majority_religion aeolian and faction_religion_aeolian`
-- +2 public order (happiness) — only when `majority_religion northwest_greek and faction_religion_northwest_greek`
-- +2 public order (happiness) — only when `majority_religion epirote and faction_religion_epirote`
-- +2 public order (happiness) — only when `majority_religion greco_bactrian and faction_religion_greco_bactrian`
-- +2 public order (happiness) — only when `majority_religion macedonian and faction_religion_macedonian`
-- +2 public order (happiness) — only when `majority_religion bosporan and faction_religion_bosporan`
+- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
+- Additional happiness due to your culture being the majority culture — only when the region's majority religion is your faction's own
+- +2 public order (happiness) — only when the region's majority religion is [Italic](/Tarnholm/ris-wiki/wiki/religions-italic), and you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction, or [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians)
+- +2 public order (happiness) — only when the region's majority religion is [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) and you play a [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) (other than [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics) and [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae)) faction
+- +2 public order (happiness) — only when the region's majority religion is [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) and you play a [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) or [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) (other than [Gauls](/Tarnholm/ris-wiki/wiki/factions-gauls) and [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti)) faction
+- +2 public order (happiness) — only when the region's majority religion is [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian), and you play a [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) faction, or [Asti](/Tarnholm/ris-wiki/wiki/factions-asti), [Dentheletae](/Tarnholm/ris-wiki/wiki/factions-dentheletae), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Maedi](/Tarnholm/ris-wiki/wiki/factions-maedi), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) or [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi)
+- +2 public order (happiness) — only when the region's majority religion is [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) and you play [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia)
+- +2 public order (happiness) — only when the region's majority religion is [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) and you play [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia)
+- +2 public order (happiness) — only when the region's majority religion is [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) and you play [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi)
+- +2 public order (happiness) — only when the region's majority religion is [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) and you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) (other than [Scythians](/Tarnholm/ris-wiki/wiki/factions-scythians)) faction
+- +2 public order (happiness) — only when the region's majority religion is [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) and you play an [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) (other than [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians)) faction
+- +2 public order (happiness) — only when the region's majority religion is [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) and you play [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei), [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) or [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom)
+- +2 public order (happiness) — only when the region's majority religion is [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) and you play [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) or [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti)
+- +2 public order (happiness) — only when the region's majority religion is [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) and you play [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni)
+- +2 public order (happiness) — only when the region's majority religion is [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) and you play [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania)
+- +2 public order (happiness) — only when the region's majority religion is [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) and you play [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes), [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) or [Daesitiates](/Tarnholm/ris-wiki/wiki/factions-daesitiates)
+- +2 public order (happiness) — only when the region's majority religion is [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) and you play [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae)
+- +2 public order (happiness) — only when the region's majority religion is [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) and you play a [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) faction
+- +2 public order (happiness) — only when the region's majority religion is [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) and you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
+- +2 public order (happiness) — only when the region's majority religion is [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) and you play [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria)
+- +2 public order (happiness) — only when the region's majority religion is [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) and you play [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia)
+- +2 public order (happiness) — only when the region's majority religion is [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) and you play [Selge](/Tarnholm/ris-wiki/wiki/factions-selge)
+- +2 public order (happiness) — only when the region's majority religion is [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) and you play [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia)
+- +2 public order (happiness) — only when the region's majority religion is [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) and you play [Cilician Pirates](/Tarnholm/ris-wiki/wiki/factions-cilicians)
+- +2 public order (happiness) — only when the region's majority religion is [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) and you play [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus)
+- +2 public order (happiness) — only when the region's majority religion is [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) and you play [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene)
+- +2 public order (happiness) — only when the region's majority religion is [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) and you play [Characene](/Tarnholm/ris-wiki/wiki/factions-characene)
+- +2 public order (happiness) — only when the region's majority religion is [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) and you play [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)
+- +2 public order (happiness) — only when the region's majority religion is [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) and you play an [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) faction
+- +2 public order (happiness) — only when the region's majority religion is [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) and you play an [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) faction
+- +2 public order (happiness) — only when the region's majority religion is [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) and you play an [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) faction
+- +2 public order (happiness) — only when the region's majority religion is [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) and you play [Heniochi](/Tarnholm/ris-wiki/wiki/factions-heniochi), [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) or [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians)
+- +2 public order (happiness) — only when the region's majority religion is [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) and you play [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) or [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene)
+- +2 public order (happiness) — only when the region's majority religion is [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) and you play [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene), [Parni](/Tarnholm/ris-wiki/wiki/factions-parni), [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene) or [Persis](/Tarnholm/ris-wiki/wiki/factions-persis)
+- +2 public order (happiness) — only when the region's majority religion is [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) and you play [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan)
+- +2 public order (happiness) — only when the region's majority religion is [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) and you play [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania), [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea), [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas), [Argos](/Tarnholm/ris-wiki/wiki/factions-argos), [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium), [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus), [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn), [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica), [Issa](/Tarnholm/ris-wiki/wiki/factions-issa), [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos), [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia), [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos), [Messene](/Tarnholm/ris-wiki/wiki/factions-messene), [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes), [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta), [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) or [Taras](/Tarnholm/ris-wiki/wiki/factions-taras)
+- +2 public order (happiness) — only when the region's majority religion is [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) and you play [Athens](/Tarnholm/ris-wiki/wiki/factions-athens), [Chios](/Tarnholm/ris-wiki/wiki/factions-chios), [Cius](/Tarnholm/ris-wiki/wiki/factions-cius), [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus), [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion), [Histria](/Tarnholm/ris-wiki/wiki/factions-histria), [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia), [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus), [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia), [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis), [Priene](/Tarnholm/ris-wiki/wiki/factions-priene), [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) or [Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus)
+- +2 public order (happiness) — only when the region's majority religion is [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) and you play [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis)
+- +2 public order (happiness) — only when the region's majority religion is [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) and you play [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) or [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly)
+- +2 public order (happiness) — only when the region's majority religion is [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) and you play [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) or [Elis](/Tarnholm/ris-wiki/wiki/factions-elis)
+- +2 public order (happiness) — only when the region's majority religion is [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) and you play [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus)
+- +2 public order (happiness) — only when the region's majority religion is [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) and you play [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria)
+- +2 public order (happiness) — only when the region's majority religion is [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian), and you play an [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) and [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid), [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) or [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad)
+- +2 public order (happiness) — only when the region's majority religion is [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) and you play [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan)
 
 </details>
 
@@ -655,106 +608,48 @@ The effects of this temple depend on your government and what faction built it. 
 <details>
 <summary>Show the 42 beliefs</summary>
 
-- Aeolian +10
-- Arab +10
-- Arcadian +10
-- Armenian +10
-- Assyrian +10
-- Baltic +10
-- Bithynian +10
-- Bosporan +10
-- Cappadocian +10
-- Carian +10
-- Caucasian +10
-- Celtic +10
-- Cilician +10
-- Dardanian +10
-- delmato_pannonian (no name in the text files) +10
-- Dorian +10
-- Egyptian +10
-- Epirote +10
-- Ethiopian +10
-- Germanic +10
-- Greco-Bactrian +10
-- Iberian +10
-- Illyrian +10
-- Indian +10
-- Ionian +10
-- Iranian +10
-- Italic +10
-- Judaean +10
-- Liburnian +10
-- Libyan +10
-- Lycian +10
-- Macedonian +10
-- Mesopotamian +10
-- Northwest Greek +10
-- Paeonian +10
-- Paphlagonian +10
-- Phoenician +10
-- Pisidian +10
-- Scythian +10
-- Thracian +10
-- Triballian +10
-- Venetic +10
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (49)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `direct_govs` | `building_present governmentC or building_present governmentD` |
-| `faction_religion_aeolian` | `factions { boeotia, thessaly, }` |
-| `faction_religion_arab` | `factions { nabataea, saba, thamud, lihyan, minaeans, qataban, himyar, hadhramaut, gerrha, palmyra, }` |
-| `faction_religion_arcadian` | `factions { megalopolis, }` |
-| `faction_religion_armenian` | `factions { armenia, armenia_minor, sophene, commagene, }` |
-| `faction_religion_assyrian` | `factions { osrhoene, }` |
-| `faction_religion_baltic` | `factions { venedae, }` |
-| `faction_religion_bithynian` | `factions { bithynia, }` |
-| `faction_religion_bosporan` | `factions { bosporan, }` |
-| `faction_religion_cappadocian` | `factions { cappadocia, pontus, }` |
-| `faction_religion_carian` | `factions { chrysaoria, }` |
-| `faction_religion_caucasian` | `factions { heniochi, mossynoeci, colchians, iberians, albanians, }` |
-| `faction_religion_celtic` | `factions { aedui, allobroges, arevaci, arverni, belgae, boii, galatians, insubres, lusitani, scordisci, trinovantes, tylis, volcae, astures, cantabri, carpetani, celtici, gallaeci, vaccaei, vascones, vettones, anartes, apuani, ingauni, helvetii, cenomani, vindelici, veneti_gallia, bituriges, norici, salassi, eravisci, osismii, salluvii, senones, sequani, sotiates, taurisci, aulerci, ubii, usipetes, tencteri, eburones, treveri, nervii, ordovices, dumnonii, silures, durotriges, catuvellauni, caledonii, brigantes, belli, corsi, cadurci, breuni, teurisci, ambrones, volcae_gallia, cisalpine_boii, iverni, cantiaci, }` |
-| `faction_religion_cilician` | `factions { cilicians, }` |
-| `faction_religion_dardanian` | `factions { dardania, }` |
-| `faction_religion_delmato_pannonian` | `factions { iapodes, delmatae, daesitiates, }` |
-| `faction_religion_dorian` | `factions { acarnania, achaea, acragas, argos, byzantium, chersonesus, gortyn, heraclea_pontica, issa, knossos, kydonia, lyttos, messene, rhodes, sparta, syracuse, taras, }` |
-| `faction_religion_egyptian` | `factions { egypt, }` |
-| `faction_religion_epirote` | `factions { epirus, }` |
-| `faction_religion_ethiopian` | `factions { kush, axum, timbuktu, }` |
-| `faction_religion_germanic` | `factions { chatti, cimbri, lugii, suebi, sugambri, frisii, chauci, cherusci, gauts, bastarnae, langobardi, marcomanni, quadi, hermunduri, }` |
-| `faction_religion_greco_bactrian` | `factions { bactria, }` |
-| `faction_religion_iberian` | `factions { edeta, basti, ilici, ilergetes, lacetani, oretani, asta, carmo, arse, }` |
-| `faction_religion_illyrian` | `factions { ardiaei, labeatae, illyrian_kingdom, }` |
-| `faction_religion_indian` | `factions { mauryan, }` |
-| `faction_religion_ionian` | `factions { athens, chios, cius, cyzicus, emporion, histria, massalia, miletus, olbia, pentapolis, priene, sinope, trapezus, }` |
-| `faction_religion_iranian` | `factions { atropatene, parni, osrhoene, persis, }` |
-| `faction_religion_italic` | `factions { roman, volsinii, picentes, sarsinates, capua, samnites, lucanians, messapians, bruttians, italics, mamertines, sardinians, romans_julii, roman_rebels_1, roman_rebels_2, roman_senate, }` |
-| `faction_religion_judaean` | `factions { hasmonean, }` |
-| `faction_religion_liburnian` | `factions { liburni, }` |
-| `faction_religion_libyan` | `factions { masaesyli, massylii, mauri, musulamii, garamantes, nasamones, libyans, }` |
-| `faction_religion_lycian` | `factions { lycia, }` |
-| `faction_religion_macedonian` | `factions { antigonid, cyrene, lysiad, pergamon, ptolemaic, ptolemaic_rebels, seleucid, seleucid_rebels, seleucid_rebels2, }` |
-| `faction_religion_mesopotamian` | `factions { characene, }` |
-| `faction_religion_northwest_greek` | `factions { aetolia, elis, }` |
-| `faction_religion_paeonian` | `factions { paeonia, }` |
-| `faction_religion_paphlagonian` | `factions { paphlagonia, }` |
-| `faction_religion_phoenician` | `factions { carthage, arados, tyre, gades, sidon, }` |
-| `faction_religion_pisidian` | `factions { selge, }` |
-| `faction_religion_scythian` | `factions { saka, siraces, royal_scythians, royal_sarmatians, aorsi, iazyges, rhoxolani, arshi, kucha, chorasmia, }` |
-| `faction_religion_thracian` | `factions { asti, dentheletae, getae, cabyle, maedi, odrysians, bessi, costoboci, buri, crobyzi, tyragetae, }` |
-| `faction_religion_triballian` | `factions { triballi, }` |
-| `faction_religion_venetic` | `factions { histri, veneti, }` |
-| `homeland` | any one of 221 alternatives — too long to quote here |
-| `no_other_temple` | `no_building_tagged temple queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `own_religion_majority` | any one of 42 alternatives — too long to quote here |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-| `temple` | `building_present_min_level temples_standard temple` |
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +10
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +10
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +10
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +10
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +10
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +10
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +10
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +10
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +10
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +10
+- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +10
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +10
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +10
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +10
+- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +10
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +10
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +10
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +10
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +10
+- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +10
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +10
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +10
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +10
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +10
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +10
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +10
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +10
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +10
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +10
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +10
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +10
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +10
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +10
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +10
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +10
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +10
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +10
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +10
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +10
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +10
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +10
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +10
 
 </details>
 

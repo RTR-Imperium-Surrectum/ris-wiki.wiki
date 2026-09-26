@@ -28,7 +28,7 @@ The Thracian warriors of the Hellenistic period were equipped to the standards o
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 19 | `██········` 18% |
@@ -36,11 +36,9 @@ The Thracian warriors of the Hellenistic period were equipped to the standards o
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 8 | `██········` 19% |
-| Discipline | normal | |
-| Training | untrained | |
-| Recruitment cost | 1,782 dn | `████······` 35% |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Upkeep per turn | 435 dn | `██········` 17% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -53,8 +51,7 @@ The Thracian warriors of the Hellenistic period were equipped to the standards o
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -64,31 +61,32 @@ The Thracian warriors of the Hellenistic period were equipped to the standards o
 | Armour | 2 | — |
 | Defence skill | 14 | — |
 | Shield | 3 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.88 |
-| Formation: close / loose | 1.2 x 2.8 / 2.16 x 5.04 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.88 |
+| Spacing between men: close / loose | 1.2 × 2.8 m / 2.16 × 5.04 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -105,8 +103,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Akte](/Tarnholm/ris-wiki/wiki/regions-Akte) · [Amphaxitis](/Tarnholm/ris-wiki/wiki/regions-Amphaxitis) · [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike) · [Bisaltia-Krestonia](/Tarnholm/ris-wiki/wiki/regions-Bisaltia-Krestonia) · [Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Bottiaia) · [Chalkidike](/Tarnholm/ris-wiki/wiki/regions-Chalkidike) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Lynkestis-Eordaia](/Tarnholm/ris-wiki/wiki/regions-Lynkestis-Eordaia) · [Megaris](/Tarnholm/ris-wiki/wiki/regions-Megaris) · [Mygdonia](/Tarnholm/ris-wiki/wiki/regions-Mygdonia) · [Notia Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bottiaia) · [Orestis-Elimeia](/Tarnholm/ris-wiki/wiki/regions-Orestis-Elimeia) · [Peiraieus](/Tarnholm/ris-wiki/wiki/regions-Peiraieus) · [Sithonia](/Tarnholm/ris-wiki/wiki/regions-Sithonia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

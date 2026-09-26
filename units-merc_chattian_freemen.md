@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** light · **Category:** infantry
+**Class:** light · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -16,6 +16,7 @@ Tacitus described the Chatti as being remarkable for their exceptionally well-or
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 41 | `████████··` 77% |
@@ -23,11 +24,9 @@ Tacitus described the Chatti as being remarkable for their exceptionally well-or
 |   · defence skill | 32 | `██████████` 97% |
 |   · shield | 6 | `█████████·` 91% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 2,826 dn | `████████··` 79% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 690 dn | `██████····` 63% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -40,8 +39,7 @@ Tacitus described the Chatti as being remarkable for their exceptionally well-or
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 3 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -51,30 +49,32 @@ Tacitus described the Chatti as being remarkable for their exceptionally well-or
 | Armour | 3 | — |
 | Defence skill | 32 | — |
 | Shield | 6 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 0.75 x 0.9 / 1 x 1.4 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 1.14 |
+| Spacing between men: close / loose | 0.75 × 0.9 m / 1 × 1.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -91,8 +91,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Canninefatia Vetus](/Tarnholm/ris-wiki/wiki/regions-Canninefatia_Vetus) · [Chattia](/Tarnholm/ris-wiki/wiki/regions-Chattia) · [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus) · [Mattiaca](/Tarnholm/ris-wiki/wiki/regions-Mattiaca)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

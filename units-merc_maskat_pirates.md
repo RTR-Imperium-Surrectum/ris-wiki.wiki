@@ -6,14 +6,13 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** light · **Category:** infantry
-
-> This unit has no written description in the mod yet.
+**Class:** light · **Category:** infantry · **Men per unit:** 40
 
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 9 | `███·······` 33% |
 | Defence | 27 | `████······` 35% |
@@ -21,11 +20,9 @@
 |   · defence skill | 20 | `█████·····` 49% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | untrained | |
-| Recruitment cost | 2,460 dn | `███████···` 68% |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Upkeep per turn | 600 dn | `████······` 41% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -38,8 +35,7 @@
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 4 | — |
-| Attributes | prec · thrown | ap |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat · thrown | Armour-piercing (counts only half the target's armour) |
 
 ### Defence
 
@@ -49,30 +45,32 @@
 | Armour | 5 | — |
 | Defence skill | 20 | — |
 | Shield | 2 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | -1 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | -1 |
+| Collision mass per man (1.0 is normal) | 0.98 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (6)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -89,8 +87,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Aboukaia-Leanitaia](/Tarnholm/ris-wiki/wiki/regions-Aboukaia-Leanitaia) · [Anatolike Omanitis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Omanitis) · [Chattenia](/Tarnholm/ris-wiki/wiki/regions-Chattenia) · [Gerrhaia](/Tarnholm/ris-wiki/wiki/regions-Gerrhaia) · [Hesperos Chattenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chattenia) · [Ikaros](/Tarnholm/ris-wiki/wiki/regions-Ikaros) · [Katharrheia](/Tarnholm/ris-wiki/wiki/regions-Katharrheia) · [Libanophoria](/Tarnholm/ris-wiki/wiki/regions-Libanophoria) · [Notia Charakene](/Tarnholm/ris-wiki/wiki/regions-Notia_Charakene) · [Notia Omanitis](/Tarnholm/ris-wiki/wiki/regions-Notia_Omanitis) · [Omanitis](/Tarnholm/ris-wiki/wiki/regions-Omanitis) · [Paralia Chaldaia](/Tarnholm/ris-wiki/wiki/regions-Paralia_Chaldaia) · [Tylos](/Tarnholm/ris-wiki/wiki/regions-Tylos)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

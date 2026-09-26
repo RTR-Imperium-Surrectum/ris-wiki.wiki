@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_falxmen_info.png" alt="Getic Falxmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_falxmen.png" alt="Getic Falxmen unit card" width="164" height="224" align="right">
 
-**Class:** light · **Category:** infantry
+**Class:** light · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -14,6 +14,7 @@ The falxmen were the shock troops of the Getic army. Often half naked and carryi
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 17 | `█████████·` 90% |
 | Charge bonus | 41 | `██████████` 100% |
 | Defence | 24 | `███·······` 27% |
@@ -21,8 +22,8 @@ The falxmen were the shock troops of the Getic army. Often half naked and carryi
 |   · defence skill | 20 | `█████·····` 49% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 1,998 dn | `█████·····` 50% |
 | Upkeep per turn | 731 dn | `███████···` 70% |
 | Turns to recruit | 3 |  |
@@ -35,8 +36,7 @@ The falxmen were the shock troops of the Getic army. Often half naked and carryi
 | Charge bonus | 41 | — |
 | Type | melee · blade | — |
 | Damage | slashing | — |
-| Attributes | ap | — |
-| Min delay between blows | 25 | — |
+| Properties | Armour-piercing (counts only half the target's armour) | — |
 
 ### Defence
 
@@ -46,31 +46,33 @@ The falxmen were the shock troops of the Getic army. Often half naked and carryi
 | Armour | 4 | — |
 | Defence skill | 20 | — |
 | Shield | 0 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
-| Bonus against mounts | horse +2, camel +2 |
+| Hit points | 1 |
+| Modifier against mounts | horse +2 · camel +2 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -2 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1.1 x 1.3 / 2.2 x 2.6 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.85 |
+| Spacing between men: close / loose | 1.1 × 1.3 m / 2.2 × 2.6 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Frighten nearby enemy infantry · Warcry improves attack · Very good stamina
 
-<details>
-<summary>The full attribute list (7)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `frighten_foot`, `warcry`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

@@ -32,8 +32,6 @@ Yet these bastions of civilization serve more than a martial purpose. Traders fi
 
 A conquered land is never truly pacified until Rome’s will is firmly established. Fortified garrisons serve as a symbol of the Republic’s dominion, housing the soldiers necessary to enforce law and suppress unrest. These outposts are manned by legionaries and auxiliaries alike, ensuring swift response to rebellion or foreign incursion. These fortifications also serve a secondary purpose, providing a haven for traders and messengers, ensuring the safe passage of goods and information across the province. As Rome’s road network expands, these garrisons become essential to maintaining the Republic’s growing influence.
 
-_Wording varies by culture: 8 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 3,200 denarii |
@@ -43,32 +41,23 @@ _Wording varies by culture: 8 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- not `building_present military_industrial_complex queued` (`not_mic`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and requires_gov and not_mic`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- No level of [Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) is built or being built here
 
 **What it does**
 
-- taxable income -12 to -8, scaling with settlement size
+- taxable income -12 to -8, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +2 public order (law) — only when `not hidden_resource hills and not hidden_resource mountain_valley and not hidden_resource mountains`
-- +3 public order (law) — only when `hidden_resource hills or hidden_resource mountain_valley or hidden_resource mountains`
-- Additional law bonus in terrain types: hills, mountain valleys, mountains (these terrains have an inherent law penalty) — only when `hidden_resource hills or hidden_resource mountain_valley or hidden_resource mountains`
+- +2 public order (law) — only when the region's terrain is not [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- +3 public order (law) — only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- Additional law bonus in terrain types: hills, mountain valleys, mountains (these terrains have an inherent law penalty) — only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
 
 </details>
 
-**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 - Celtic Light Cavalry
 - Celtic Spearmen
@@ -88,8 +77,6 @@ Rome's expansion is not merely a matter of conquest, but of control. A newly tak
 
 Within these walls, battle-hardened legionaries stand ready to stamp out unrest before it takes hold, their discipline an uncompromising testament to Roman order. But these fortifications do more than bristle with spears, they facilitate the steady march of progress. Here, weary merchants find security, messengers change mounts, and supplies are stockpiled for armies that must always be prepared to march. Under Rome’s careful watch, roads become arteries of trade, and a well-guarded province becomes a thriving one.
 
-_Wording varies by culture: 6 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 6,400 denarii |
@@ -99,33 +86,24 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Indirect Rule
-- not `building_present military_industrial_complex queued` (`not_mic`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and gov_tier_2 and not_mic`
-
-</details>
+- [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb)
+- No level of [Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) is built or being built here
 
 **What it does**
 
-- taxable income -22 to -18, scaling with settlement size
+- taxable income -22 to -18, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +4 public order (law) — only when `not hidden_resource hills and not hidden_resource mountain_valley and not hidden_resource mountains`
-- +5 public order (law) — only when `hidden_resource hills or hidden_resource mountain_valley`
-- +6 public order (law) — only when `hidden_resource mountains`
-- Additional law bonus in terrain types: hills, mountain valleys, mountains (these terrains have an inherent law penalty) — only when `hidden_resource hills or hidden_resource mountain_valley or hidden_resource mountains`
+- +4 public order (law) — only when the region's terrain is not [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- +5 public order (law) — only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills) or [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley)
+- +6 public order (law) — only when the region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- Additional law bonus in terrain types: hills, mountain valleys, mountains (these terrains have an inherent law penalty) — only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
 
 </details>
 
-**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 - Celtic Light Cavalry
 - Celtic Spearmen
@@ -145,8 +123,6 @@ With Rome’s relentless expansion, temporary marching camps have given way to g
 
 More than simple defenses, these camps impose order upon the local populace. Watchful sentries patrol roads and countryside, ever vigilant for signs of rebellion or unrest. To the conquered, these fortresses are an unwelcome sign of subjugation, but to Rome, they are the foundation of stability and prosperity.
 
-_Wording varies by culture: 5 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 12,800 denarii |
@@ -155,52 +131,29 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Direct Rule
-- not `building_present military_industrial_complex queued` (`not_mic`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and gov_tier_3 and not_mic`
-
-</details>
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)
+- No level of [Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) is built or being built here
 
 **What it does**
 
-- taxable income -32 to -28, scaling with settlement size
+- taxable income -32 to -28, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +6 public order (law) — only when `not hidden_resource hills and not hidden_resource mountain_valley and not hidden_resource mountains`
-- +7 public order (law) — only when `hidden_resource hills or hidden_resource mountain_valley`
-- +8 public order (law) — only when `hidden_resource mountains`
-- Additional law bonus in terrain types: hills, mountain valleys, mountains (these terrains have an inherent law penalty) — only when `hidden_resource hills or hidden_resource mountain_valley or hidden_resource mountains`
+- +6 public order (law) — only when the region's terrain is not [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- +7 public order (law) — only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills) or [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley)
+- +8 public order (law) — only when the region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- Additional law bonus in terrain types: hills, mountain valleys, mountains (these terrains have an inherent law penalty) — only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
 
 </details>
 
-**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 - Celtic Light Cavalry (1 experience)
 - Celtic Spearmen (1 experience)
 - Celtic Swordsmen (1 experience)
 
 > **Excludes:** building this rules out Training Grounds. Choose deliberately — this is not reversible by demolition in every case.
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (5)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `gov_tier_2` | `building_present_min_level governmentB gov2 or building_present_min_level governmentC gov3` |
-| `gov_tier_3` | `building_present_min_level governmentC gov3` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_mic` | `not building_present military_industrial_complex queued` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

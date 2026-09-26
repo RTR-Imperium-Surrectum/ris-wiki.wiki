@@ -40,32 +40,15 @@ This trader is not just selling fabric, he’s selling mystery, magic, and a hin
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Barter or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the silk resource
-- no building tagged `urban_exploits` is built or queued here (`no_other_urban_exploits`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market trader and nobuilding and resource silk and no_other_urban_exploits and requires_gov`
-
-</details>
+- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Silk](/Tarnholm/ris-wiki/wiki/goods-silk)
+- Only one urban industry building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - +1 trade income
-
-<details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
-
-- +1 population growth — only when `not hidden_resource silk_road`
-- +2 population growth — only when `hidden_resource silk_road`
-- Additional growth bonus 0.5% due to this being an especially important silk road centre — only when `hidden_resource silk_road`
-
-</details>
+- +1 population growth
 
 ## Silk Caravan (Urban)
 
@@ -88,31 +71,14 @@ The caravan is a glimpse into the mystical East, with tales and treasures that e
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Market or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the silk resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market market and nobuilding and resource silk and requires_gov`
-
-</details>
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Silk](/Tarnholm/ris-wiki/wiki/goods-silk)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - +3 trade income
-
-<details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
-
-- +2 population growth — only when `not hidden_resource silk_road`
-- +3 population growth — only when `hidden_resource silk_road`
-- Additional growth bonus 0.5% due to this being an especially important silk road centre — only when `hidden_resource silk_road`
-
-</details>
+- +2 population growth
 
 ## Silk Market (Urban)
 
@@ -133,32 +99,15 @@ Amid the barter and banter, the city’s economy flourishes, with the market’s
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the silk resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market forum and nobuilding and resource silk and requires_gov`
-
-</details>
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Silk](/Tarnholm/ris-wiki/wiki/goods-silk)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - +5 trade income
 - +1 public order (happiness)
-
-<details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
-
-- +2 population growth — only when `not hidden_resource silk_road`
-- +3 population growth — only when `hidden_resource silk_road`
-- Additional growth bonus 0.5% due to this being an especially important silk road centre — only when `hidden_resource silk_road`
-
-</details>
+- +2 population growth
 
 ## Silk Trade Route (Urban)
 
@@ -178,46 +127,15 @@ Nobles strut in shimmering attire, commoners whisper of riches beyond reach, and
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Large Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the silk resource
-- anywhere in your empire does not have the hidden resource `silk_supply_built` (`not_silk_supply_built`)
-- Direct Rule or Homeland
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market great_forum and nobuilding and resource silk and not_silk_supply_built and direct_govs`
-
-</details>
+- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Silk](/Tarnholm/ris-wiki/wiki/goods-silk)
+- No [Silk Trade Route (Urban)](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) is built anywhere in your empire
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
 - +6 trade income
 - +1 public order (happiness)
-
-<details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
-
-- +2 population growth — only when `not hidden_resource silk_road`
-- +3 population growth — only when `hidden_resource silk_road`
-- Additional growth bonus 0.5% due to this being an especially important silk road centre — only when `hidden_resource silk_road`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (5)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `direct_govs` | `building_present governmentC or building_present governmentD` |
-| `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_silk_supply_built` | `not hidden_resource silk_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-
-</details>
+- +2 population growth
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

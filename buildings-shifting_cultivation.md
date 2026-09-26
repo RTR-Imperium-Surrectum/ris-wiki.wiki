@@ -49,18 +49,10 @@ Limited to: Tier 5: forest
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- the region has the hidden resource `forest`
-- the region does not have the hidden resource `sub_artic` and the region does not have the hidden resource `alpine` (`not_extreme_cold`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `nobuilding and requires_gov and no_other_farm and hidden_resource forest and not_extreme_cold`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- The region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest)
+- The region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine)
 
 **What it does**
 
@@ -68,12 +60,12 @@ Limited to: Tier 5: forest
 - +1 population growth
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +1 trade income — only when `resource fruits or resource honey or resource hemp or resource perfumes`
-- From tier 2 onwards this line will gain +1 farming due to resources: grain, elephants — only when `resource grain or resource elephants`
-- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when `sulphur_building_supply and not resource grain and not resource elephants`
-- Trade bonus due to resources: fruits, honey, hemp, medicinal herbs&perfumes — only when `resource fruits or resource honey or resource hemp or resource perfumes`
+- +1 trade income — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes)
+- From tier 2 onwards this line will gain +1 farming due to resources: grain, elephants — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire and the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
+- Trade bonus due to resources: fruits, honey, hemp, medicinal herbs&perfumes — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes)
 
 </details>
 
@@ -106,30 +98,22 @@ Limited to: Tier 5: forest
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- the region has the hidden resource `forest`
-- the region does not have the hidden resource `sub_artic` and the region does not have the hidden resource `alpine` (`not_extreme_cold`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `nobuilding and requires_gov and no_other_farm and hidden_resource forest and not_extreme_cold`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- The region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest)
+- The region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine)
 
 **What it does**
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +2 farming level — only when `not resource grain and not resource elephants`
-- +3 farming level — only when `resource grain or resource elephants`
-- +1 trade income — only when `resource fruits or resource honey or resource hemp or resource perfumes`
-- Additional +1 farming due to resources: grain, elephants — only when `resource grain or resource elephants`
-- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when `sulphur_building_supply and not resource grain and not resource elephants`
-- Trade bonus due to resources: fruits, honey, hemp, medicinal herbs&perfumes — only when `resource fruits or resource honey or resource hemp or resource perfumes`
+- +2 farming level — only when the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
+- +3 farming level — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
+- +1 trade income — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes)
+- Additional +1 farming due to resources: grain, elephants — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
+- From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire and the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
+- Trade bonus due to resources: fruits, honey, hemp, medicinal herbs&perfumes — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes)
 
 </details>
 
@@ -162,17 +146,16 @@ Limited to: Tier 5: forest
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- the region has the hidden resource `forest`
-- the region does not have the hidden resource `sub_artic` and the region does not have the hidden resource `alpine` (`not_extreme_cold`)
-- `faction_forest_adaptanddeforest_farming`
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- The region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest)
+- The region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine)
+- Depends on your faction — see the full conditions below
 
 <details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
+<summary>Show the full conditions</summary>
 
-- `nobuilding and requires_gov and no_other_farm and hidden_resource forest and not_extreme_cold and faction_forest_adaptanddeforest_farming`
+- You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) (other than [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics)), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) (other than [Belli](/Tarnholm/ris-wiki/wiki/factions-belli) and [Carpetani](/Tarnholm/ris-wiki/wiki/factions-carpetani)), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Caledonii](/Tarnholm/ris-wiki/wiki/factions-caledonii), [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes), [Iverni](/Tarnholm/ris-wiki/wiki/factions-iverni), [Anartes](/Tarnholm/ris-wiki/wiki/factions-anartes), [Teurisci](/Tarnholm/ris-wiki/wiki/factions-teurisci), [Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui), [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae), [Boii](/Tarnholm/ris-wiki/wiki/factions-boii), [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres), [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci), [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis), [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae), [Apuani](/Tarnholm/ris-wiki/wiki/factions-apuani), [Ingauni](/Tarnholm/ris-wiki/wiki/factions-ingauni), [Veneti (Gauls)](/Tarnholm/ris-wiki/wiki/factions-veneti_gallia), [Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges), [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii), [Senones](/Tarnholm/ris-wiki/wiki/factions-senones), [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani), [Sotiates](/Tarnholm/ris-wiki/wiki/factions-sotiates), [Aulerci](/Tarnholm/ris-wiki/wiki/factions-aulerci), [Nervii](/Tarnholm/ris-wiki/wiki/factions-nervii), [Cadurci](/Tarnholm/ris-wiki/wiki/factions-cadurci), [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia), [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni), [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii), [Vindelici](/Tarnholm/ris-wiki/wiki/factions-vindelici), [Ubii](/Tarnholm/ris-wiki/wiki/factions-ubii), [Usipetes](/Tarnholm/ris-wiki/wiki/factions-usipetes), [Tencteri](/Tarnholm/ris-wiki/wiki/factions-tencteri), [Eburones](/Tarnholm/ris-wiki/wiki/factions-eburones), [Treveri](/Tarnholm/ris-wiki/wiki/factions-treveri), [Ambrones](/Tarnholm/ris-wiki/wiki/factions-ambrones), [Corsi](/Tarnholm/ris-wiki/wiki/factions-corsi), [Costoboci](/Tarnholm/ris-wiki/wiki/factions-costoboci), [Buri](/Tarnholm/ris-wiki/wiki/factions-buri), [Basti](/Tarnholm/ris-wiki/wiki/factions-basti), [Ilergetes](/Tarnholm/ris-wiki/wiki/factions-ilergetes), [Lacetani](/Tarnholm/ris-wiki/wiki/factions-lacetani), [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians), [Arse](/Tarnholm/ris-wiki/wiki/factions-arse), [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes), [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae), [Daesitiates](/Tarnholm/ris-wiki/wiki/factions-daesitiates), [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania), [Siraces](/Tarnholm/ris-wiki/wiki/factions-siraces), [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia), [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene), [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene) or [Selge](/Tarnholm/ris-wiki/wiki/factions-selge)
 
 </details>
 
@@ -181,13 +164,13 @@ Limited to: Tier 5: forest
 - -1 population growth
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in some circumstances</summary>
 
-- +3 farming level — only when `not resource grain and not sulphur_building_supply and not resource elephants`
-- +4 farming level — only when `resource grain or sulphur_building_supply or resource elephants`
-- +1 trade income — only when `resource fruits or resource honey or resource hemp or resource perfumes`
-- Additional +1 farming due to resources: grain, elephants, sulphur — only when `resource grain or sulphur_building_supply or resource elephants`
-- Trade bonus due to resources: fruits, honey, hemp, medicinal herbs&perfumes — only when `resource fruits or resource honey or resource hemp or resource perfumes`
+- +3 farming level — only when the region has neither [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) nor [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire
+- +4 farming level — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +1 trade income — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes)
+- Additional +1 farming due to resources: grain, elephants, sulphur — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- Trade bonus due to resources: fruits, honey, hemp, medicinal herbs&perfumes — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes)
 
 </details>
 
@@ -220,32 +203,24 @@ Limited to: Tier 5: forest
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- the region has the hidden resource `forest`
-- the region does not have the hidden resource `sub_artic` and the region does not have the hidden resource `alpine` (`not_extreme_cold`)
-- `faction_deforest_farming`
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `nobuilding and requires_gov and no_other_farm and hidden_resource forest and not_extreme_cold and faction_deforest_farming`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- The region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest)
+- The region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine)
+- You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene), [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene), [Selge](/Tarnholm/ris-wiki/wiki/factions-selge), [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) or [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia)
 
 **What it does**
 
 <details>
-<summary>Show 7 effects that apply only in the circumstances shown</summary>
+<summary>Show 7 effects that apply only in some circumstances</summary>
 
-- +5 farming level — only when `not resource grain and not sulphur_building_supply or resource elephants`
-- +6 farming level — only when `resource grain or sulphur_building_supply or resource elephants`
-- +1 trade income — only when `resource fruits or resource honey or resource wine or resource hemp or resource olive_oil or resource flax`
-- +5 taxable income — only when `slave_trade_building_supply`
-- Additional +1 farming due to resources: grain, elephants, sulphur — only when `resource grain or sulphur_building_supply or resource elephants`
-- Trade bonus due to resources: fruits, honey, hemp, grapes, olives, flax — only when `resource fruits or resource honey or resource wine or resource olive_oil or resource flax`
-- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
+- +5 farming level — only when the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire — or — the region has [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
+- +6 farming level — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +1 trade income — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Flax](/Tarnholm/ris-wiki/wiki/goods-flax)
+- +5 taxable income — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Additional +1 farming due to resources: grain, elephants, sulphur — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- Trade bonus due to resources: fruits, honey, hemp, grapes, olives, flax — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Flax](/Tarnholm/ris-wiki/wiki/goods-flax)
+- Tax bonus is due to local slave trade or factionwide supply — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
@@ -269,8 +244,6 @@ Only available in forest terrain regions. Forest regions allow only Forest Clear
 
 Limited to: Tier 5: forest
 
-_Wording varies by culture: 2 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 9,200 denarii |
@@ -279,19 +252,11 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- the region has the hidden resource `forest`
-- the region does not have the hidden resource `sub_artic` and the region does not have the hidden resource `alpine` (`not_extreme_cold`)
-- `faction_deforest_farming`
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `nobuilding and requires_gov and no_other_farm and hidden_resource forest and not_extreme_cold and faction_deforest_farming`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- The region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest)
+- The region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine)
+- You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) or [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) (other than [Hasmonean Kingdom](/Tarnholm/ris-wiki/wiki/factions-hasmonean)) faction, or [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene), [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene), [Selge](/Tarnholm/ris-wiki/wiki/factions-selge), [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) or [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia)
 
 **What it does**
 
@@ -299,32 +264,15 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - -2 public order (happiness)
 
 <details>
-<summary>Show 7 effects that apply only in the circumstances shown</summary>
+<summary>Show 7 effects that apply only in some circumstances</summary>
 
-- +7 farming level — only when `not resource grain and not sulphur_building_supply or resource elephants`
-- +8 farming level — only when `resource grain or sulphur_building_supply or resource elephants`
-- +2 trade income — only when `resource fruits or resource honey or resource wine or resource hemp or resource olive_oil or resource flax`
-- +10 taxable income — only when `slave_trade_building_supply`
-- Additional +1 farming due to resources: grain, elephants, sulphur — only when `resource grain or sulphur_building_supply or resource elephants`
-- Trade bonus due to resources: fruits, honey, hemp, grapes, olives, flax — only when `resource fruits or resource honey or resource wine or resource hemp or resource olive_oil or resource flax`
-- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (8)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `faction_deforest_farming` | `factions { armenia, colchians, iberians, sophene, commagene, acarnania, achaea, acragas, aetolia, argos, athens, boeotia, bosporan, byzantium, chersonesus, chios, cius, elis, emporion, gortyn, heraclea_pontica, issa, knossos, kydonia, lyttos, massalia, messene, miletus, olbia, pentapolis, priene, rhodes, selge, sinope, sparta, syracuse, taras, thessaly, sarsinates, trapezus, histria, cyzicus, antigonid, bactria, cyrene, epirus, lysiad, megalopolis, pergamon, ptolemaic, seleucid, ptolemaic_rebels, seleucid_rebels, seleucid_rebels2, arse, volsinii, capua, arados, tyre, sidon, chorasmia, carthage, gades, roman, romans_julii, roman_rebels_1, roman_rebels_2, roman_senate, }` |
-| `faction_forest_adaptanddeforest_farming` | `factions { caledonii, brigantes, iverni, anartes, costoboci, buri, teurisci, aedui, belgae, boii, insubres, scordisci, tylis, volcae, apuani, ingauni, veneti_gallia, bituriges, osismii, senones, sequani, sotiates, aulerci, nervii, cadurci, volcae_gallia, arverni, chatti, cimbri, lugii, suebi, helvetii, vindelici, frisii, ubii, usipetes, tencteri, eburones, treveri, sugambri, chauci, cherusci, gauts, bastarnae, langobardi, marcomanni, quadi, hermunduri, venedae, ambrones, lusitani, astures, basti, arevaci, vaccaei, vettones, cantabri, celtici, gallaeci, ilergetes, lacetani, vascones, iapodes, delmatae, daesitiates, dardania, mauryan, indians, picentes, samnites, lucanians, corsi, sardinians, siraces, armenia, colchians, iberians, sophene, commagene, acarnania, achaea, acragas, aetolia, argos, athens, boeotia, bosporan, byzantium, chersonesus, chios, cius, elis, emporion, gortyn, heraclea_pontica, issa, knossos, kydonia, lyttos, massalia, messene, miletus, olbia, pentapolis, priene, rhodes, selge, sinope, sparta, syracuse, taras, thessaly, trapezus, sarsinates, histria, cyzicus, antigonid, bactria, cyrene, epirus, lysiad, megalopolis, pergamon, ptolemaic, seleucid, ptolemaic_rebels, seleucid_rebels, seleucid_rebels2, arse, volsinii, capua, arados, tyre, sidon, chorasmia, carthage, gades, roman, romans_julii, roman_rebels_1, roman_rebels_2, roman_senate, }` |
-| `no_other_farm` | `no_building_tagged food queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_extreme_cold` | `not hidden_resource sub_artic and not hidden_resource alpine` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-| `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
-| `sulphur_building_supply` | `hidden_resource sulphur_supply_built factionwide` |
+- +7 farming level — only when the region has no [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) and no [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built anywhere in your empire — or — the region has [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants)
+- +8 farming level — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- +2 trade income — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Flax](/Tarnholm/ris-wiki/wiki/goods-flax)
+- +10 taxable income — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Additional +1 farming due to resources: grain, elephants, sulphur — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry) is built somewhere in your empire
+- Trade bonus due to resources: fruits, honey, hemp, grapes, olives, flax — only when the region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits), [Honey](/Tarnholm/ris-wiki/wiki/goods-honey), [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) or [Flax](/Tarnholm/ris-wiki/wiki/goods-flax)
+- Tax bonus is due to local slave trade or factionwide supply — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 

@@ -36,18 +36,16 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**3** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-3) |
 | Terrain | [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains) |
 | Climate | [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental) |
+| Mine deposits | Gold (quantity 1) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (2)</summary>
+<summary>Which recruitment zones and homelands this region counts as (1)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Median](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#median), [Asian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#asian) |
-| Geography and gating | Upper satrapies, Has mine deposits, Qty gold 1 |
 
 </details>
 

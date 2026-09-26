@@ -38,22 +38,20 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**7** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-7) |
 | Terrain | [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) |
 | Climate | [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) |
-| Irrigation | [Irrigation lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-lake) |
-| Port | [Port level 1](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-1) |
-| Hazards and river trade | [Rivertrade](/Tarnholm/ris-wiki/wiki/tags-hazards-and-river-trade#rivertrade) |
+| Water source | [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) |
+| Port | [Natural harbour up to Trade Port](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port) |
+| River trade | [Navigable river](/Tarnholm/ris-wiki/wiki/tags-hazards-and-river-trade#navigable-river) |
+| Mine deposits | Copper (quantity 1) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (3)</summary>
+<summary>Which recruitment zones and homelands this region counts as (2)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Bithynian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#bithynian), [Greek](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek), [Ferrata early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ferrata-early) |
 | Cultural homeland | [Bithynian](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#bithynian) |
-| Geography and gating | Asia minor, Merc center no port, Has mine deposits, Qty copper 1 |
 
 </details>
 

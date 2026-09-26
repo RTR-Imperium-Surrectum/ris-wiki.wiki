@@ -35,16 +35,14 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**5** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-5) |
 | Terrain | [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands) |
 | Climate | [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic) |
-| Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |
-| Port | [Port level 1](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-1) |
-| Hazards and river trade | [Rivertrade](/Tarnholm/ris-wiki/wiki/tags-hazards-and-river-trade#rivertrade) |
+| Water source | [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) |
+| Port | [Natural harbour up to Trade Port](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port) |
+| River trade | [Navigable river](/Tarnholm/ris-wiki/wiki/tags-hazards-and-river-trade#navigable-river) |
 
 <details>
 <summary>Which recruitment zones and homelands this region counts as (2)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|

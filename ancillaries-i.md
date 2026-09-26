@@ -14,11 +14,11 @@
 > This General has formed an alliance with an Iberian minor king or aristocrat that attended the assembly in the New City to represent his lands and interests of the Assembly. Is he a real friend? Is he a mere hostage? Or, does he have his own reasons to collaborate? It does not matter. His current influence, as ally, will be useful when issues related with tribute and contribution of soldiers arise in the assembly.
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `FactionType carthage and IsGeneral and HasResource aor_iberian and RemainingMPPercentage > 90 and Attribute Influence > 2 and Attribute Command >= 2 and RandomPercent < 5` |
+| ending a turn in a settlement | 1% | belongs to Carthage · is a general · in the [Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · Influence above 2 · Command 2 or more · 5% chance |
 
 </details>
 
@@ -32,15 +32,15 @@
 
 > This noble woman belongs to one of the most respected lineages in the region. Like her mother before her, and her grandmother before her, wrapped in rich robes once woven in the bosom of her home, she accompanies local rites with the music of her aulos and sings of the deeds of her city's ancient heroes. This woman's knowledge of local memory and rituals could become a useful political tool if your stay in these lands is going to be a lengthy one.
 
-Acquisition is tied to traits: [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor), NaturalCharisma, [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
+Acquisition is tied to traits: [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Attribute Influence > 4 and HasResource aor_iberian and RemainingMPPercentage > 90 and Trait Wealthy >= 1 and Trait AttunedGovernor = 1 and Trait NaturalCharisma > 2 and RandomPercent < 5` |
-| ending a turn in a settlement | 1% | `Attribute Influence > 4 and HasResource aor_iberian and RemainingMPPercentage > 90 and Trait Wealthy >= 1 and Trait NaturalCharisma > 2 and RandomPercent < 5` |
+| ending a turn in a settlement | 1% | Influence above 4 · in the [Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · 5% chance (plus hidden conditions) |
+| ending a turn in a settlement | 1% | Influence above 4 · in the [Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · 5% chance (plus hidden conditions) |
 
 </details>
 
@@ -54,15 +54,15 @@ Acquisition is tied to traits: [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits
 
 > This noble woman belongs to one of the most respected lineages in the region. Like her mother before her, and her grandmother before her, wrapped in rich robes once woven in the bosom of her home, she accompanies local rites with the music of her aulos and sings of the deeds of her city's ancient heroes. This woman's knowledge of local memory and rituals could become a useful political tool if your stay in these lands is going to be a lengthy one.
 
-Acquisition is tied to traits: [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor), NaturalCharisma, [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
+Acquisition is tied to traits: [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait NaturalCharisma > 2 and HasResource aor_iberian and RemainingMPPercentage > 90 and Trait Wealthy >= 1 and Trait AttunedGovernor = 1 and Attribute Influence > 3` |
-| ending a turn in a settlement | 1% | `Attribute Influence > 4 and HasResource aor_iberian and RemainingMPPercentage > 90 and Trait Wealthy >= 1 and Trait NaturalCharisma > 2` |
+| ending a turn in a settlement | 1% | in the [Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · Influence above 3 (plus hidden conditions) |
+| ending a turn in a settlement | 1% | Influence above 4 · in the [Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) (plus hidden conditions) |
 
 </details>
 
@@ -77,11 +77,11 @@ Acquisition is tied to traits: [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits
 > Her father begged for mercy, but now his daughter belongs to me. It is the price of power. I have assured him that her dignity will be respected. In spite of that, many men will look upon her with desire. If her father remains loyal to us, his children will not be dishonored. But in case he tries to rebel, the most terrible fate will fall upon her.
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `FactionType carthage and IsGeneral and HasResource aor_iberian and RemainingMPPercentage > 90 and Attribute Influence > 2 and RandomPercent < 5` |
+| ending a turn in a settlement | 1% | belongs to Carthage · is a general · in the [Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · Influence above 2 · 5% chance |
 
 </details>
 
@@ -105,14 +105,14 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/Tarnholm/ris-wiki/w
 </details>
 
 <details>
-<summary>How it is gained — 4 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= smiths_workshop and HasResource aor_iberian and not FactionType arverni and not FactionType trinovantes` |
-| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= smiths_workshop and HasResource aor_iberian and Trait Xenophilia >= 1 and not FactionType arverni and not FactionType trinovantes` |
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and HasResource aor_iberian and FactionType arevaci` |
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and HasResource aor_iberian and FactionType arevaci` |
+| ending a turn in a settlement | 2% | is a general · over 90% of his movement left · the settlement has Armourer (Industry) or better · in the [Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) · does not belong to Arverni · does not belong to Trinovantes |
+| ending a turn in a settlement | 1% | is a general · over 90% of his movement left · the settlement has Armourer (Industry) or better · in the [Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) · has [Welcoming To Foreigners](/Tarnholm/ris-wiki/wiki/traits-w#welcoming-to-foreigners) · does not belong to Arverni · does not belong to Trinovantes |
+| ending a turn in a settlement | 2% | is a general · over 90% of his movement left · the settlement has Awesome Temple or better · in the [Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) · belongs to Arevaci |
+| ending a turn in a settlement | 2% | is a general · over 90% of his movement left · the settlement has Awesome Temple or better · in the [Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) · belongs to Arevaci |
 
 </details>
 
@@ -127,11 +127,11 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/Tarnholm/ris-wiki/w
 > Seeing that the prospects of this man are now brighter than his own people, this Iberian noble and his entourage of relatives, friends and clients have come to an understanding with each other and joined this general. Thus, after addressing some words of encouragement and promising support against their traditional enemies, as well as suitable gifts of friendship, this man welcomed their advances and made a formal alliance with them.
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `FactionType carthage and IsGeneral and HasResource aor_iberian and RemainingMPPercentage > 90 and Attribute Influence > 2 and RandomPercent < 5` |
+| ending a turn in a settlement | 1% | belongs to Carthage · is a general · in the [Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · Influence above 2 · 5% chance |
 
 </details>
 
@@ -146,13 +146,13 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/Tarnholm/ris-wiki/w
 > After emerging victorious on the battlefield, this man has subdued his enemy and taken from him the most important of his daughters. She is now this man's hostage and her fate awaits her to dwell indefinitely in this man's home. Crestfallen and subdued, this woman ensures that her relatives, this man's enemies, lose ambition in their eyes and keep their swords sheathed.
 
 <details>
-<summary>How it is gained — 3 triggers, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| after a battle | 20% | `CultureType celtiberian and GeneralFoughtCulture iberian and IsGeneral and WonBattle` |
-| after a battle | 20% | `CultureType celtiberian and GeneralFoughtCulture iberian and IsGeneral and WonBattle` |
-| after a battle | 20% | `CultureType iberian and GeneralFoughtCulture celtiberian and IsGeneral and WonBattle` |
+| after a battle | 20% | of Celtiberian culture · fought a faction of Iberian culture · is a general · won the battle |
+| after a battle | 20% | of Celtiberian culture · fought a faction of Iberian culture · is a general · won the battle |
+| after a battle | 20% | of Iberian culture · fought a faction of Celtiberian culture · is a general · won the battle |
 
 </details>
 
@@ -166,14 +166,12 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/Tarnholm/ris-wiki/w
 
 > Having distinguished himself among his peers, either by his diplomatic eloquence or his courage on the battlefield, this man has been presented with a beautiful maiden as a gift from an allied community. With this gift, this community hopes to gain this man's eternal friendship and influence in the hard times to come.
 
-Acquisition is tied to the trait: NaturalCharisma.
-
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait NaturalCharisma >= 3 and HasResource aor_iberian and RemainingMPPercentage > 90 and Attribute Influence > 2 and Attribute Command >= 2 and RandomPercent < 5` |
+| ending a turn in a settlement | 1% | in the [Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) · over 90% of his movement left · Influence above 2 · Command 2 or more · 5% chance (plus hidden conditions) |
 
 </details>
 
@@ -190,12 +188,12 @@ Acquisition is tied to the trait: NaturalCharisma.
 Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — 2 triggers, on marriage</summary>
+<summary>How it is gained — on marriage</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| on marriage | 10% | `FactionType edeta and Attribute Influence > 3 and Trait Wealthy >= 1` |
-| on marriage | 5% | `FactionType arevaci and Attribute Influence > 2 and Trait Wealthy >= 1` |
+| on marriage | 10% | belongs to Edeta · Influence above 3 · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) |
+| on marriage | 5% | belongs to Arevaci · Influence above 2 · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) |
 
 </details>
 
@@ -212,15 +210,15 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 Acquisition is tied to traits: [Archon of Hibera](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits), [Archon of Gades](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits), [Archon of Mastia](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits), [Archon of Toletum](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — 5 triggers, on marriage</summary>
+<summary>How it is gained — on marriage</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| on marriage | 25% | `FactionType carthage and Attribute Influence < 5 and Trait Wealthy >= 1 and Trait Archon_Mastia = 1` |
-| on marriage | 25% | `FactionType carthage and Attribute Influence < 5 and Trait Wealthy >= 1 and Trait Archon_Toletum = 1` |
-| on marriage | 25% | `FactionType carthage and Attribute Influence < 5 and Trait Wealthy >= 1 and Trait Archon_Dertosa = 1` |
-| on marriage | 25% | `FactionType carthage and Attribute Influence < 5 and Trait Wealthy >= 1 and Trait Archon_Toletum = 1` |
-| on marriage | 25% | `FactionType carthage and Attribute Influence < 5 and Trait Wealthy >= 1 and Trait Archon_Gades = 1` |
+| on marriage | 25% | belongs to Carthage · Influence below 5 · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · has [Archon of Mastia](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits) |
+| on marriage | 25% | belongs to Carthage · Influence below 5 · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · has [Archon of Toletum](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits) |
+| on marriage | 25% | belongs to Carthage · Influence below 5 · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · has [Archon of Hibera](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits) |
+| on marriage | 25% | belongs to Carthage · Influence below 5 · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · has [Archon of Toletum](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits) |
+| on marriage | 25% | belongs to Carthage · Influence below 5 · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · has [Archon of Gades](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits) |
 
 </details>
 
@@ -242,11 +240,11 @@ Acquisition is tied to traits: [Archon of Hibera](/Tarnholm/ris-wiki/wiki/traits
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| after a battle | 100% | `IsGeneral and WonBattle and BattleSuccess >= clear and I_ConflictType Normal and BattleOdds < 1.5 and PercentageEnemyKilled >= 45 and not IsFactionLeader and not IsFactionHeir and FactionType arevaci and not FactionwideA…` |
+| after a battle | 100% | is a general · won the battle · the outcome was clear or more decisive · a field battle · battle odds below 1.5 (his strength against the enemy's) · killed at least 45% of the enemy · is not the faction leader · is not the faction heir · belongs to Arevaci · no one in his faction has [Iberian Warlord](/Tarnholm/ris-wiki/wiki/ancillaries-i#iberian-warlord) · Command 4 or more |
 
 </details>
 
@@ -267,7 +265,7 @@ Acquisition is tied to traits: [Archon of Hibera](/Tarnholm/ris-wiki/wiki/traits
 
 </details>
 
-_No trigger grants this — it comes from the campaign script or an event._
+_Granted by events._
 
 ---
 
@@ -287,11 +285,11 @@ _No trigger grants this — it comes from the campaign script or an event._
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= governors_palace and SettlementBuildingExists >= brewery` |
+| ending a turn in a settlement | 1% | is a general · over 90% of his movement left · the settlement has Governor's Palace or better · the settlement has Brewing Quarter (Urban) or better |
 
 </details>
 
@@ -312,7 +310,7 @@ _No trigger grants this — it comes from the campaign script or an event._
 
 </details>
 
-_No trigger grants this — it comes from the campaign script or an event._
+_Granted by events._
 
 ---
 
@@ -331,7 +329,7 @@ _No trigger grants this — it comes from the campaign script or an event._
 
 </details>
 
-_No trigger grants this — it comes from the campaign script or an event._
+_Granted by events._
 
 ---
 
@@ -346,11 +344,11 @@ _No trigger grants this — it comes from the campaign script or an event._
 Acquisition is tied to the trait: [Feeling Poorly](/Tarnholm/ris-wiki/wiki/traits-f#feeling-poorly).
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Hypochondriac >= 1 and RemainingMPPercentage > 90 and IsGeneral and HasResource aor_southern_illyrian` |
+| ending a turn in a settlement | 1% | has [Feeling Poorly](/Tarnholm/ris-wiki/wiki/traits-f#feeling-poorly) · over 90% of his movement left · is a general · in the [Southern Illyrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) |
 
 </details>
 
@@ -365,11 +363,11 @@ Acquisition is tied to the trait: [Feeling Poorly](/Tarnholm/ris-wiki/wiki/trait
 > Following a less-than-glorious defeat, this Illyrian noble, along with his loyal entourage, decided to switch allegiances to the victorious general, pledging their swords in return for future protection and favour.
 
 <details>
-<summary>How it is gained — 1 trigger, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| after a battle | 5% | `WonBattle and PercentageEnemyKilled >= 60 and GeneralFoughtCulture illyrian and Attribute Influence >= 3 and IsGeneral` |
+| after a battle | 5% | won the battle · killed at least 60% of the enemy · fought a faction of Illyrian culture · Influence 3 or more · is a general |
 
 </details>
 
@@ -384,11 +382,11 @@ Acquisition is tied to the trait: [Feeling Poorly](/Tarnholm/ris-wiki/wiki/trait
 > This man has agreed a marriage between a woman from his family and this Illyrian noble. This union, both matrimonial and diplomatic, ensures his influence grows and that relations with a key part of the Illyrian aristocracy remain cordial. It also gives him the edge when fighting Illyrians on the battlefield.
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Attribute Influence > 2 and HasResource aor_southern_illyrian and RandomPercent < 5` |
+| ending a turn in a settlement | 1% | Influence above 2 · in the [Southern Illyrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#southern-illyrian) · 5% chance |
 
 </details>
 
@@ -403,11 +401,11 @@ Acquisition is tied to the trait: [Feeling Poorly](/Tarnholm/ris-wiki/wiki/trait
 > This Illyrian seems to enjoy switching sides as much as he enjoys pillaging. Lucky for you, he has decided that he prefers the look of your coins more than his cousin’s friendship.
 
 <details>
-<summary>How it is gained — 1 trigger, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| after a battle | 5% | `WonBattle and PercentageEnemyKilled >= 60 and GeneralFoughtCulture illyrian and Attribute Influence >= 4 and IsGeneral` |
+| after a battle | 5% | won the battle · killed at least 60% of the enemy · fought a faction of Illyrian culture · Influence 4 or more · is a general |
 
 </details>
 
@@ -431,11 +429,11 @@ Acquisition is tied to the trait: [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 2% | `Trait Insane > 0` |
+| at the end of the character's turn | 2% | has [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) |
 
 </details>
 
@@ -459,12 +457,12 @@ Acquisition is tied to the trait: [Apprentice Trader](/Tarnholm/ris-wiki/wiki/tr
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and Trait GoodTrader >= 2 and HasResource incense` |
-| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= incense_1` |
+| ending a turn in a settlement | 1% | over 90% of his movement left · has [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) at level 2 or higher · in a region with Incense |
+| ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Incense Resin Collectors (Urban) or better |
 
 </details>
 
@@ -485,7 +483,7 @@ Acquisition is tied to the trait: [Apprentice Trader](/Tarnholm/ris-wiki/wiki/tr
 
 </details>
 
-_No trigger grants this — it comes from the campaign script or an event._
+_Granted by events._
 
 ---
 
@@ -500,11 +498,11 @@ _No trigger grants this — it comes from the campaign script or an event._
 Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `FactionType carthage and SettlementBuildingExists >= forum and Attribute Influence > 2 and Trait Wealthy >= 1 and RandomPercent < 10` |
+| ending a turn in a settlement | 1% | belongs to Carthage · the settlement has Forum or better · Influence above 2 · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · 10% chance |
 
 </details>
 
@@ -526,12 +524,12 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn, ending a turn in a settlement</summary>
+<summary>How it is gained — at the end of the character's turn, ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 2% | `not EndedInSettlement and RemainingMPPercentage <= 15 and InBarbarianLands and IsGeneral` |
-| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= forum and RandomPercent < 10` |
+| at the end of the character's turn | 2% | ended the turn outside a settlement · at most 15% of his movement left · in barbarian lands · is a general |
+| ending a turn in a settlement | 1% | is a general · over 90% of his movement left · the settlement has Forum or better · 10% chance |
 
 </details>
 
@@ -555,14 +553,14 @@ Acquisition is tied to traits: [Engineer](/Tarnholm/ris-wiki/wiki/traits-e#engin
 </details>
 
 <details>
-<summary>How it is gained — 4 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `Trait GoodEngineer >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium` |
-| ending a turn in a settlement | 2% | `Trait Wealthy >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium_sp1 and Trait Scholarly >= 2` |
-| ending a turn in a settlement | 2% | `Trait Interested_Sciences >= 2 and RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium and Trait Scholarly >= 1` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium_sp1 and Trait GoodEngineer >= 1` |
+| ending a turn in a settlement | 2% | has [Engineer](/Tarnholm/ris-wiki/wiki/traits-e#engineer) · over 90% of his movement left · the settlement has Academy (Civic) or better |
+| ending a turn in a settlement | 2% | has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · over 90% of his movement left · the settlement has Mouseion and the Great Library · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 2 or higher |
+| ending a turn in a settlement | 2% | has [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences) at level 2 or higher · over 90% of his movement left · the settlement has Academy (Civic) · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) |
+| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Mouseion and the Great Library · has [Engineer](/Tarnholm/ris-wiki/wiki/traits-e#engineer) |
 
 </details>
 
@@ -586,11 +584,11 @@ Acquisition is tied to the trait: [Good Scout](/Tarnholm/ris-wiki/wiki/traits-g#
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and IsGeneral and I_TurnNumber >=  480 and I_TurnNumber <=  540 and Trait Scout >= 1` |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · is a general · from turn 480 on · up to turn 540 · has [Good Scout](/Tarnholm/ris-wiki/wiki/traits-g#good-scout) |
 
 </details>
 
@@ -607,11 +605,11 @@ Acquisition is tied to the trait: [Good Scout](/Tarnholm/ris-wiki/wiki/traits-g#
 Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `FactionType carthage and SettlementBuildingExists >= forum and Attribute Influence > 4 and Trait Wealthy >= 2 and RandomPercent < 10` |
+| ending a turn in a settlement | 1% | belongs to Carthage · the settlement has Forum or better · Influence above 4 · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher · 10% chance |
 
 </details>
 
@@ -628,11 +626,11 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Wealthy = 3 and SettlementName Tarentum and Attribute Influence > 4 and SettlementBuildingExists >= forum and RandomPercent < 10` |
+| ending a turn in a settlement | 1% | has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) at level 3 · in Tarentum · Influence above 4 · the settlement has Forum or better · 10% chance |
 
 </details>
 
@@ -656,12 +654,12 @@ Acquisition is tied to the trait: [Italic Culture](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= aqueduct and CultureType roman and IsGeneral and I_TurnNumber >=  360 and I_TurnNumber <=  460 and Trait BeingItalic >= 2` |
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= aqueduct and CultureType roman and IsGeneral and I_TurnNumber >=  360 and I_TurnNumber <=  460 and Trait BeingItalic >= 2` |
+| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Aqueduct (Sanitation) or better · of Roman culture · is a general · from turn 360 on · up to turn 460 · has [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture) at level 2 or higher |
+| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Aqueduct (Sanitation) or better · of Roman culture · is a general · from turn 360 on · up to turn 460 · has [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture) at level 2 or higher |
 
 </details>
 

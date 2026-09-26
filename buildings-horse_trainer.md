@@ -39,18 +39,9 @@ Soon, every soldier and noble dreams of riding a horse bred here, galloping into
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the horses resource
-- no building tagged `rural_exploits` is built or queued here (`no_other_rural_exploits`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and resource horses and no_other_rural_exploits and requires_gov`
-
-</details>
+- The region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- Only one rural industry building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -67,8 +58,6 @@ This renowned stable produces steeds with strength, speed, and spirit, shaping e
 
 These horses are fit for everything, from chariot races to the heat of battle, each hoofbeat resounding like thunder across the plains.
 
-_Wording varies by culture: 2 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 5,000 denarii |
@@ -78,17 +67,8 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the horses resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and resource horses and requires_gov`
-
-</details>
+- The region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -96,10 +76,10 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - +16 taxable income
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +2 public order (happiness) — only when `factions { scythian, }`
-- Additional happiness as people of your culture enjoy fermented mare milk — only when `factions { scythian, }`
+- +2 public order (happiness) — only when you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
+- Additional happiness as people of your culture enjoy fermented mare milk — only when you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
 
 </details>
 
@@ -127,19 +107,10 @@ For with every hoofbeat, these horses bring prestige, power, and profit to the e
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Market or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the horses resource
-- anywhere in your empire does not have the hidden resource `horse_supply_built` (`not_horse_supply_built`)
-- Direct Rule or Homeland
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market market and nobuilding and resource horses and not_horse_supply_built and direct_govs`
-
-</details>
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
+- No [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built anywhere in your empire
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
@@ -148,24 +119,10 @@ For with every hoofbeat, these horses bring prestige, power, and profit to the e
 - (Faction) Enables recruitment of factional elite cavalry across all your regions
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +2 public order (happiness) — only when `factions { scythian, }`
-- Additional happiness as people of your culture enjoy fermented mare milk — only when `factions { scythian, }`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (5)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `direct_govs` | `building_present governmentC or building_present governmentD` |
-| `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_horse_supply_built` | `not hidden_resource horse_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
+- +2 public order (happiness) — only when you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
+- Additional happiness as people of your culture enjoy fermented mare milk — only when you play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
 
 </details>
 

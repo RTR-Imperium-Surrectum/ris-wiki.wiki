@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** missile · **Category:** cavalry
+**Class:** missile · **Category:** cavalry · **Men per unit:** 32
 
 ## Description
 
@@ -16,6 +16,7 @@ The Horse archer had a very wide and varied reign. The first to terrorise all of
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `██········` 23% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 14 | `█·········` 6% |
@@ -23,11 +24,9 @@ The Horse archer had a very wide and varied reign. The first to terrorise all of
 |   · defence skill | 13 | `█·········` 14% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 27% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 2,492 dn | `███████···` 70% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 669 dn | `██████····` 58% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -40,8 +39,6 @@ The Horse archer had a very wide and varied reign. The first to terrorise all of
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 25 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -51,32 +48,33 @@ The Horse archer had a very wide and varied reign. The first to terrorise all of
 | Armour | 1 | — |
 | Defence skill | 13 | — |
 | Shield | 0 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 10 |
+| Hit points | 1 |
 | Mount | light horse |
-| Bonus against mounts | elephant -1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -3 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -95,8 +93,5 @@ Some pools additionally restrict it to [Pontus](/Tarnholm/ris-wiki/wiki/factions
 [Kadousia](/Tarnholm/ris-wiki/wiki/regions-Kadousia) · [Matiane](/Tarnholm/ris-wiki/wiki/regions-Matiane) · [Media](/Tarnholm/ris-wiki/wiki/regions-Media) · [Notia Parthia](/Tarnholm/ris-wiki/wiki/regions-Notia_Parthia) · [Pedias Atropatene](/Tarnholm/ris-wiki/wiki/regions-Pedias_Atropatene) · [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos) · [Rhagiane](/Tarnholm/ris-wiki/wiki/regions-Rhagiane) · [Sagartia](/Tarnholm/ris-wiki/wiki/regions-Sagartia) · [Syromedia](/Tarnholm/ris-wiki/wiki/regions-Syromedia) · [Tracheia Atropatene](/Tarnholm/ris-wiki/wiki/regions-Tracheia_Atropatene)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

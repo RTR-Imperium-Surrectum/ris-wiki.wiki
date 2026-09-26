@@ -34,20 +34,18 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**5** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-5) |
 | Terrain | [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills) |
 | Climate | [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) |
-| Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |
-| Port | [Port level 0](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-0) |
+| Water source | [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) |
+| Port | [No natural harbour](/Tarnholm/ris-wiki/wiki/tags-ports#no-natural-harbour) |
+| Mine deposits | Coal (quantity 2) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (2)</summary>
+<summary>Which recruitment zones and homelands this region counts as (1)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Greek](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek), [Ferrata early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ferrata-early) |
-| Geography and gating | Has mine deposits, Qty coal 2 |
 
 </details>
 

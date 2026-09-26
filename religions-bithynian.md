@@ -2,12 +2,12 @@
 
 [← all beliefs](/Tarnholm/ris-wiki/wiki/religions) · [all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `bithynian`, in the Thracian group. **5** of 1,312 regions · named as a people in **7** · **1** faction default to it
+Part of the Thracian group. Held in **5** of 1,305 regions · its people live in **7** · the state belief of **1** faction
 
 
 ## Where it is on the map
 
-**5** of the 1,312 regions carry a `rel_bithynian_…` tag — **0.4%** of the map. What matters is whether it is the **majority** belief in the settlement or a **minority** one. The file records a finer number behind that, and it is not a percentage — the one place it shows is how much `religious_belief` a building generates, which is the table further down.
+**5** of the 1,305 regions hold this belief — **0.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -30,7 +30,7 @@ Internal token `bithynian`, in the Thracian group. **5** of 1,312 regions · nam
 
 ## The people it belongs to
 
-**Bithynian** is named as a people living in **7** regions, 2 of them as the majority. Those shares sum to 100 and are a different measurement from the strength tier above; the two are not comparable.
+**Bithynian** people live in **7** regions, and are the majority in 2 of them. The share is of each region's population.
 
 | Region | Share |
 |---|---:|
@@ -42,23 +42,19 @@ Internal token `bithynian`, in the Thracian group. **5** of 1,312 regions · nam
 | [Salone](/Tarnholm/ris-wiki/wiki/regions-Salone) | 10% |
 | [Astia](/Tarnholm/ris-wiki/wiki/regions-Astia) | 5% |
 
-The two vocabularies do not line up exactly. **2** regions name this people but carry no belief tag for it — [Astia](/Tarnholm/ris-wiki/wiki/regions-Astia), [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
+In **2** regions its people live but do not hold the belief — [Astia](/Tarnholm/ris-wiki/wiki/regions-Astia), [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia).
 
 ## Who follows it
 
-**1** of the 239 factions hold this as their state belief. Between them they hold **2** of the 1,306 settlements the campaign file places.
+**1** of the 239 factions hold this as their state belief. Between them they hold **2** settlements at the campaign start.
 
 | Faction | Culture | Provinces |
 |---|---|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bithynia.png" alt="" width="24" height="24" style="vertical-align:middle"> [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) | [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) | 2 |
 
-The temples and government levels test a separate list, `faction_religion_bithynian`. It names **1** entry.
-
-
-
 ## What builds it
 
-These building levels generate the belief in a region that already carries its tag, and the amount is what the tier decides. This is what the 1-4 tier is *for*.
+These buildings strengthen the belief where it is already held. How much they add depends on how strong it already is there: the columns run from a weak minority (**1**) to where it is the **majority**.
 
 | Where | 1 | 2 | 3 | majority |
 |---|---:|---:|---:|---:|
@@ -70,50 +66,34 @@ These building levels generate the belief in a region that already carries its t
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-2 further grants are made only where the belief is **not** already present — that is the conversion path, and it stops once the belief is there.
+These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
 
 | Where | What |
 |---|---|
 | [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | Bithynian belief +16 |
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | Bithynian belief +8 |
 
-### Spread by conversion — 30 lines
+### Other buildings that spread it
 
-Beyond the tier table, **30** further `religious_belief bithynian` lines grant it on conditions that are not about the tier — who owns the settlement, what government it has, whether the belief is present at all. These are the conversion and temple rules.
+These also add the belief, depending on who owns the settlement, what government it has, or whether the belief is already there.
 
-| Where | Lines | Amounts |
-|---|---:|---|
-| [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | 11 | +1, +2, +4, +6, +8, +10 |
-| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony), [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | 6 | +2, +4, +6, +8, +10, +16 |
-| [**Racing Course (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | 4 | +1, +2 |
-| [**Town Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | 4 | +2, +5 |
-| [**Tavern (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-taverns), [**Feasting Hall (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-taverns) | 2 | +1, +2 |
-| [**Amber Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) | 1 | +2 |
-| [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1 | +16 |
-| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1 | +16 |
-
-## What it gates
-
-_**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief. A
-belief is a number a settlement carries, not a key that opens anything._
-
-## Unrest and identity
-
-| | |
+| Where | Amounts |
 |---|---|
-| Group | Thracian (`thracian`) — the buildings file tests this group directly, with `faction_religion_group_thracian` |
-| Character trait | `BeingBithynian` |
-| Unrest against its own group | **0** |
-| Unrest against other groups | **0** |
-| Hidden at zero presence | yes |
-| Unrest message | “Bithynian culture is causing unrest in this settlement” |
+| [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | +1, +2, +4, +6, +8, +10 |
+| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony), [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +2, +4, +6, +8, +10, +16 |
+| [**Racing Course (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | +1, +2 |
+| [**Town Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | +2, +5 |
+| [**Tavern (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-taverns), [**Feasting Hall (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-taverns) | +1, +2 |
+| [**Amber Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) | +2 |
+| [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | +16 |
+| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | +16 |
 
-Every one of the 51 beliefs RIS declares sets both multipliers to **0**. No belief in this mod creates unrest against another, whether they share a group or not — the religious tension of the base game is switched off across the board, and what the belief system is used for instead is the numbers above.
+## What it unlocks
+
+_**Nothing.** No building and no unit depends on a belief. Nor does any belief cause unrest against another in RIS, whether they share a group or not._
 
 ## Its group
 
-The **Thracian** group (`thracian`) holds **4** beliefs. The others are <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/paeonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/triballian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian).
-
-A group has no name of its own in the mod — the token `thracian` is all there is. The name above is the belief of that same token, which is the mod's own.
+The **Thracian** group holds **4** beliefs. The others are <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/paeonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian), <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/triballian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian).
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

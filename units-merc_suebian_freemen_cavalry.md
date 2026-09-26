@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
 ## Description
 
@@ -16,6 +16,7 @@ Even if the sources do not quite specify from which social group these cavalryme
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 24 | `████████··` 81% |
 | Defence | 35 | `██████····` 59% |
@@ -23,11 +24,9 @@ Even if the sources do not quite specify from which social group these cavalryme
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | impetuous | |
-| Training | highly_trained | |
-| Recruitment cost | 3,266 dn | `█████████·` 88% |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Highly trained | |
 | Upkeep per turn | 876 dn | `████████··` 84% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -40,8 +39,7 @@ Even if the sources do not quite specify from which social group these cavalryme
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -51,30 +49,30 @@ Even if the sources do not quite specify from which social group these cavalryme
 | Armour | 9 | — |
 | Defence skill | 21 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 7 |
+| Hit points | 1 |
 | Mount | generals horse |
-| Bonus against mounts | horse +9, chariot +9, camel +9 |
+| Modifier against mounts | horse +9 · chariot +9 · camel +9 |
 | Ground: scrub / sand / forest / snow | -2 / -1 / -6 / -1 |
-| Heat penalty | 2 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2.2 x 5.2 / 3.3 x 7.8 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
-
+| Formations | Square |
 
 <details>
-<summary>The full attribute list (5)</summary>
+<summary>Technical stats</summary>
 
-`sea_faring`, `hide_forest`, `frighten_mounted`, `mercenary_unit`, `extremely_hardy`
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.3 × 7.8 m |
+| Default ranks | 5 |
 
 </details>
+
 
 ## Where to hire it
 
@@ -91,8 +89,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Canninefatia Vetus](/Tarnholm/ris-wiki/wiki/regions-Canninefatia_Vetus) · [Chattia](/Tarnholm/ris-wiki/wiki/regions-Chattia) · [Cheruscia](/Tarnholm/ris-wiki/wiki/regions-Cheruscia) · [Fosia](/Tarnholm/ris-wiki/wiki/regions-Fosia) · [Hermunduria](/Tarnholm/ris-wiki/wiki/regions-Hermunduria) · [Marcomannia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marcomannia_Vetus) · [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus) · [Mugilonia-Sibinia](/Tarnholm/ris-wiki/wiki/regions-Mugilonia-Sibinia) · [Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions-Quadia_Vetus) · [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia) · [Variscia](/Tarnholm/ris-wiki/wiki/regions-Variscia) · [Zumia](/Tarnholm/ris-wiki/wiki/regions-Zumia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -16,6 +16,7 @@ Tacitus has left the only known written description of Germanic warriors dressed
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 25 | `██████████` 100% |
 | Charge bonus | 32 | `█████████·` 94% |
 | Defence | 19 | `██········` 18% |
@@ -23,11 +24,9 @@ Tacitus has left the only known written description of Germanic warriors dressed
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | impetuous | |
-| Training | untrained | |
-| Recruitment cost | 2,973 dn | `████████··` 83% |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Untrained | |
 | Upkeep per turn | 725 dn | `███████···` 69% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -37,8 +36,7 @@ Tacitus has left the only known written description of Germanic warriors dressed
 | Charge bonus | 32 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | spear · spear_bonus_8 · short_pike | — |
-| Min delay between blows | 25 | — |
+| Properties | Long spear (bonus against cavalry, penalty against infantry) · +8 attack against cavalry · short pike | — |
 
 ### Defence
 
@@ -48,30 +46,32 @@ Tacitus has left the only known written description of Germanic warriors dressed
 | Armour | 1 | — |
 | Defence skill | 18 | — |
 | Shield | 0 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -3 / 0 / -6 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1.1 x 1.3 / 2.2 x 2.6 · 67 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Schiltrom |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.82 |
+| Spacing between men: close / loose | 1.1 × 1.3 m / 2.2 × 2.6 m |
+| Default ranks | 67 |
+
+</details>
 
 
 **In battle:** Can sap · Frighten nearby enemy infantry · Warcry improves attack · Very good stamina
 
-<details>
-<summary>The full attribute list (7)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `frighten_foot`, `warcry`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -88,8 +88,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Bructeria Maior](/Tarnholm/ris-wiki/wiki/regions-Bructeria_Maior) · [Bructeria Minor](/Tarnholm/ris-wiki/wiki/regions-Bructeria_Minor) · [Marsia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marsia_Vetus) · [Mattiaca](/Tarnholm/ris-wiki/wiki/regions-Mattiaca) · [Sugambria](/Tarnholm/ris-wiki/wiki/regions-Sugambria) · [Tubantia](/Tarnholm/ris-wiki/wiki/regions-Tubantia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

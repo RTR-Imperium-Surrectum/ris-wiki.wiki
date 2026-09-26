@@ -28,8 +28,6 @@ Many kinds of fish benefit from salting and maturing to bring out the true flavo
 
 Preserved, these fish can now travel far and wide, feeding nobles, cities, and kings, even those who’ve never seen the sea. Thanks to the wonders of salt, what starts as a catch at dawn becomes the lasting sustenance of distant lands.
 
-_Wording varies by culture: 2 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 1,800 denarii |
@@ -39,28 +37,20 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the fish resource
-- Local Market at Local Barter or above is built here
-- no building tagged `urban_exploits` is built or queued here (`no_other_urban_exploits`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `nobuilding and resource fish and building_present_min_level market trader and no_other_urban_exploits and requires_gov`
-
-</details>
+- The region has [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
+- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Only one urban industry building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - +1 population health
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +1 trade income — only when `salt_building_supply`
-- Trade bonus 10% due to resource: salt — only when `salt_building_supply`
+- +1 trade income — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
+- Trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 
@@ -76,8 +66,6 @@ A salted fish market gathers these small workshops under one roof, giving mercha
 
 What would otherwise be an expensive meal becomes affordable and a great stream of coin flows to the fishmongers who keep the empire well-fed, one salty fish at a time.
 
-_Wording varies by culture: 2 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 4,200 denarii |
@@ -87,28 +75,20 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the fish resource
-- Local Market at Local Market or above is built here
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `nobuilding and resource fish and building_present_min_level market market and requires_gov`
-
-</details>
+- The region has [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - +2 population health
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +1 trade income — only when `not salt_building_supply`
-- +2 trade income — only when `salt_building_supply`
-- Trade bonus 10% due to resource: salt — only when `salt_building_supply`
+- +1 trade income — only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) and no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire
+- +2 trade income — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
+- Trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 
@@ -126,8 +106,6 @@ This factory is the pride of the local industry, drawing labourers, artisans, an
 
 The demand for garum enriches both the factory's owners and the local economy, making it a centre of commerce and cultural influence, but also creates a rather… distinct fragrance that wafts across the coast.
 
-_Wording varies by culture: 2 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 8,400 denarii |
@@ -136,38 +114,17 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of `roman, greek, carthaginian, pontus, anatolian, iberian, libyans, e_hellenistic, w_hellenistic`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the fish resource
-- the region has the salt resource — or — anywhere in your empire has the hidden resource `salt_supply_built` (`salt_building_supply`)
-- Local Market at Forum or above is built here
-- Government Building
-- Trade Port is built here
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { roman, greek, carthaginian, pontus, anatolian, iberian, libyans, e_hellenistic, w_hellenistic, } and nobuilding and resource fish and salt_building_supply and building_present_min_level market forum and requires_gov and building_present port_buildings`
-
-</details>
+- You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) or [Libyans](/Tarnholm/ris-wiki/wiki/factions-libyans)
+- The region has [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
+- The region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Any level of [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) is built here
 
 **What it does**
 
 - +4 trade income
 - +2 population health
 - -1 public order (happiness)
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (4)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-| `salt_building_supply` | `resource salt or hidden_resource salt_supply_built factionwide` |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

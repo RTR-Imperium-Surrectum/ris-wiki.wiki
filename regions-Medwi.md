@@ -39,21 +39,20 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**9** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-9) |
 | Terrain | [Floodplains delta](/Tarnholm/ris-wiki/wiki/tags-terrain#floodplains-delta) |
 | Climate | [Hot semi arid](/Tarnholm/ris-wiki/wiki/tags-climate#hot-semi-arid) |
-| Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |
-| Hazards and river trade | [Rivertrade](/Tarnholm/ris-wiki/wiki/tags-hazards-and-river-trade#rivertrade) |
+| Water source | [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) |
+| River trade | [Navigable river](/Tarnholm/ris-wiki/wiki/tags-hazards-and-river-trade#navigable-river) |
+| Mine deposits | Copper (quantity 1), Gold (quantity 1), Iron (quantity 4) |
+| Trade centre | Inland trade centre |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (3)</summary>
+<summary>Which recruitment zones and homelands this region counts as (2)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Ethiopian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ethiopian) |
 | Cultural homeland | [Kushite](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#kushite) |
-| Geography and gating | Has mine deposits, Qty copper 1, Qty gold 1, Qty iron 4, Inland trade centre |
 
 </details>
 

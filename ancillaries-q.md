@@ -20,7 +20,7 @@
 
 </details>
 
-_No trigger grants this — it comes from the campaign script or an event._
+_Granted by events._
 
 ---
 
@@ -39,7 +39,7 @@ _No trigger grants this — it comes from the campaign script or an event._
 
 </details>
 
-_No trigger grants this — it comes from the campaign script or an event._
+_Granted by events._
 
 ---
 
@@ -58,7 +58,7 @@ _No trigger grants this — it comes from the campaign script or an event._
 
 </details>
 
-_No trigger grants this — it comes from the campaign script or an event._
+_Granted by events._
 
 ---
 
@@ -77,7 +77,7 @@ _No trigger grants this — it comes from the campaign script or an event._
 
 </details>
 
-_No trigger grants this — it comes from the campaign script or an event._
+_Granted by events._
 
 ---
 
@@ -99,13 +99,13 @@ Acquisition is tied to traits: [Army Connections](/Tarnholm/ris-wiki/wiki/traits
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `Trait LogisticalSkill >= 1 and SettlementBuildingExists >= mic_2` |
-| ending a turn in a settlement | 2% | `Trait GoodGeneral >= 1 and Trait LogisticalSkill >= 1` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= mic_3 and Trait LogisticalSkill >= 2 and IsGeneral` |
+| ending a turn in a settlement | 2% | has [Understanding of Logistics](/Tarnholm/ris-wiki/wiki/traits-u#understanding-of-logistics) · the settlement has Basic Armoury or better |
+| ending a turn in a settlement | 2% | has [Army Connections](/Tarnholm/ris-wiki/wiki/traits-a#army-connections) · has [Understanding of Logistics](/Tarnholm/ris-wiki/wiki/traits-u#understanding-of-logistics) |
+| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Barracks and Armoury or better · has [Understanding of Logistics](/Tarnholm/ris-wiki/wiki/traits-u#understanding-of-logistics) at level 2 or higher · is a general |
 
 </details>
 
@@ -129,12 +129,12 @@ Acquisition is tied to the trait: [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wik
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and IsGeneral and I_TurnNumber >=  122 and I_TurnNumber <=  224 and Trait PoeticSkill >= 2` |
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and IsGeneral and I_TurnNumber >=  122 and I_TurnNumber <=  224 and Trait PoeticSkill >= 2` |
+| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general · from turn 122 on · up to turn 224 · has [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) at level 2 or higher |
+| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general · from turn 122 on · up to turn 224 · has [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) at level 2 or higher |
 
 </details>
 
@@ -151,12 +151,12 @@ Acquisition is tied to the trait: [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wik
 Acquisition is tied to traits: [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities), [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences), [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured).
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Sciences > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and CultureType roman and Trait Scholarly >= 1 and not FactionwideAncillaryExists Annales and I_TurnNumber >=  300` |
-| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and CultureType roman and Trait Scholarly >= 1 and not FactionwideAncillaryExists Annales and I_TurnNumber >=  300` |
+| ending a turn in a settlement | 1% | has [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences) · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · no one in his faction has [Quintus Ennius - Annales](/Tarnholm/ris-wiki/wiki/ancillaries-q#quintus-ennius-annales) · from turn 300 on |
+| ending a turn in a settlement | 1% | has [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities) · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · no one in his faction has [Quintus Ennius - Annales](/Tarnholm/ris-wiki/wiki/ancillaries-q#quintus-ennius-annales) · from turn 300 on |
 
 </details>
 
@@ -180,11 +180,11 @@ Acquisition is tied to the trait: [Fluent Speaker](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= odeon and IsGeneral and I_TurnNumber >=  348 and I_TurnNumber <=  436 and Trait RhetoricSkill >= 1` |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Odeon (Leisure) or better · is a general · from turn 348 on · up to turn 436 · has [Fluent Speaker](/Tarnholm/ris-wiki/wiki/traits-f#fluent-speaker) |
 
 </details>
 

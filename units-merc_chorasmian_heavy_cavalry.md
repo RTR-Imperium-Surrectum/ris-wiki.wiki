@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** missile · **Category:** cavalry
+**Class:** missile · **Category:** cavalry · **Men per unit:** 32
 
 ## Description
 
@@ -16,6 +16,7 @@ The Chorasmian Heavy Cavalry is a heavily armoured mercenary cavalry unit. Altho
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `██········` 23% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 31 | `█████████·` 92% |
 | Defence | 32 | `█████·····` 51% |
@@ -23,11 +24,9 @@ The Chorasmian Heavy Cavalry is a heavily armoured mercenary cavalry unit. Altho
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 6,044 dn | `██████████` 99% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 1,622 dn | `██████████` 99% |
-| Turns to recruit | 4 |  |
 
 ### Weapons
 
@@ -40,8 +39,6 @@ The Chorasmian Heavy Cavalry is a heavily armoured mercenary cavalry unit. Altho
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 30 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -51,32 +48,33 @@ The Chorasmian Heavy Cavalry is a heavily armoured mercenary cavalry unit. Altho
 | Armour | 18 | — |
 | Defence skill | 14 | — |
 | Shield | 0 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 11 |
+| Hit points | 1 |
 | Mount | horse cataphract |
-| Bonus against mounts | elephant -1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -6 / -1 / -8 / -1 |
-| Heat penalty | 5 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2 x 4.8 / 3.6 x 6.72 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 5 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -93,8 +91,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Anatolike Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chorasmene) · [Apasiakaia](/Tarnholm/ris-wiki/wiki/regions-Apasiakaia) · [Attasia](/Tarnholm/ris-wiki/wiki/regions-Attasia) · [Boreia Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Boreia_Chorasmene) · [Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Chorasmene) · [Derbikia](/Tarnholm/ris-wiki/wiki/regions-Derbikia) · [Hesperos Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chorasmene) · [Massagetaia](/Tarnholm/ris-wiki/wiki/regions-Massagetaia) · [Parnia](/Tarnholm/ris-wiki/wiki/regions-Parnia) · [Xandia-Paria](/Tarnholm/ris-wiki/wiki/regions-Xandia-Paria)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

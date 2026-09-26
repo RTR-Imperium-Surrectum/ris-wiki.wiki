@@ -32,7 +32,7 @@ The thureos shield first appears in the Sindike in the 3rd century BC. A coffin 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 89% |
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 25 | `███·······` 29% |
@@ -40,11 +40,9 @@ The thureos shield first appears in the Sindike in the 3rd century BC. A coffin 
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 7 | `█·········` 11% |
-| Discipline | low | |
-| Training | untrained | |
-| Recruitment cost | 2,342 dn | `██████····` 63% |
+| Discipline | Low | |
+| Training | Untrained | |
 | Upkeep per turn | 571 dn | `███·······` 34% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -57,8 +55,7 @@ The thureos shield first appears in the Sindike in the 3rd century BC. A coffin 
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | — |
 
 ### Defence
 
@@ -68,31 +65,32 @@ The thureos shield first appears in the Sindike in the 3rd century BC. A coffin 
 | Armour | 6 | — |
 | Defence skill | 14 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.03 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 60 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 1.03 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (6)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -109,8 +107,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Aspourgiania](/Tarnholm/ris-wiki/wiki/regions-Aspourgiania) · [Korokondamitis](/Tarnholm/ris-wiki/wiki/regions-Korokondamitis) · [Phanagoreion](/Tarnholm/ris-wiki/wiki/regions-Phanagoreion) · [Sindike](/Tarnholm/ris-wiki/wiki/regions-Sindike)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

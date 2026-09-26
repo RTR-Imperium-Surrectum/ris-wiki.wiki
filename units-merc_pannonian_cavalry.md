@@ -36,11 +36,9 @@ Now let us examine the Pannonian Cavalry themselves as they are represented in R
 |   · defence skill | 13 | `█·········` 14% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 11% |
-| Discipline | normal | |
-| Training | untrained | |
-| Recruitment cost | 1,904 dn | `████······` 44% |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Upkeep per turn | 511 dn | `██········` 22% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -53,8 +51,7 @@ Now let us examine the Pannonian Cavalry themselves as they are represented in R
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -64,32 +61,32 @@ Now let us examine the Pannonian Cavalry themselves as they are represented in R
 | Armour | 1 | — |
 | Defence skill | 13 | — |
 | Shield | 0 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 7 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.82 |
-| Formation: close / loose | 2 x 4.8 / 3.6 x 6.72 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -106,8 +103,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Amantinia](/Tarnholm/ris-wiki/wiki/regions-Amantinia) · [Andizetia-Azalia](/Tarnholm/ris-wiki/wiki/regions-Andizetia-Azalia) · [Autariataia](/Tarnholm/ris-wiki/wiki/regions-Autariataia) · [Breucia](/Tarnholm/ris-wiki/wiki/regions-Breucia) · [Daesitiatia](/Tarnholm/ris-wiki/wiki/regions-Daesitiatia) · [Daorsia](/Tarnholm/ris-wiki/wiki/regions-Daorsia) · [Delmatia](/Tarnholm/ris-wiki/wiki/regions-Delmatia) · [Ditionia](/Tarnholm/ris-wiki/wiki/regions-Ditionia) · [Epetia-Salonitis](/Tarnholm/ris-wiki/wiki/regions-Epetia-Salonitis) · [Hesperos Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Skordiskia) · [Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapodia) · [Issa](/Tarnholm/ris-wiki/wiki/regions-Issa) · [Liburnia](/Tarnholm/ris-wiki/wiki/regions-Liburnia) · [Liburnia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Liburnia_Orientalis) · [Liburnia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Liburnia_Septentrionalis) · [Liburnonesoi](/Tarnholm/ris-wiki/wiki/regions-Liburnonesoi) · [Maezaeia](/Tarnholm/ris-wiki/wiki/regions-Maezaeia) · [Mania](/Tarnholm/ris-wiki/wiki/regions-Mania) · [Melaina Korkyra](/Tarnholm/ris-wiki/wiki/regions-Melaina_Korkyra) · [Narensia](/Tarnholm/ris-wiki/wiki/regions-Narensia) · [Savia](/Tarnholm/ris-wiki/wiki/regions-Savia) · [Seniensia](/Tarnholm/ris-wiki/wiki/regions-Seniensia) · [Sinus Liburnicus](/Tarnholm/ris-wiki/wiki/regions-Sinus_Liburnicus) · [Tragouria](/Tarnholm/ris-wiki/wiki/regions-Tragouria)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

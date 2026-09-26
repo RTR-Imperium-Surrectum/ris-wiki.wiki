@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_ambacti_info.png" alt="Celtic Heavy Swordsmen info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_ambacti.png" alt="Celtic Heavy Swordsmen unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** infantry
+**Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -14,6 +14,7 @@ These warriors, known as Ambacti, were excellent swordsmen and feared throughout
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 17 | `█████████·` 90% |
 | Charge bonus | 28 | `█████████·` 86% |
 | Defence | 44 | `█████████·` 85% |
@@ -21,8 +22,8 @@ These warriors, known as Ambacti, were excellent swordsmen and feared throughout
 |   · defence skill | 25 | `███████···` 74% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 13 | `███████···` 71% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 2,280 dn | `██████····` 60% |
 | Upkeep per turn | 834 dn | `████████··` 79% |
 | Turns to recruit | 4 |  |
@@ -35,8 +36,6 @@ These warriors, known as Ambacti, were excellent swordsmen and feared throughout
 | Charge bonus | 28 | — |
 | Type | melee · blade | — |
 | Damage | slashing | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | — |
 
 ### Defence
 
@@ -46,30 +45,32 @@ These warriors, known as Ambacti, were excellent swordsmen and feared throughout
 | Armour | 14 | — |
 | Defence skill | 25 | — |
 | Shield | 5 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -2 / 0 / -2 |
-| Heat penalty | 4 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 4 |
+| Collision mass per man (1.0 is normal) | 1.3 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
@@ -84,10 +85,10 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Gallic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic) · not [Allobrogian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#allobrogian) · not [Belgic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#belgic) · not [Salluvian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#salluvian) · not [Volcaean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#volcaean) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Gallic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic) · not [Allobrogian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#allobrogian) · not [Belgic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#belgic) · not [Salluvian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#salluvian) · not [Volcaean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#volcaean) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Gallic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic) · not [Allobrogian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#allobrogian) · not [Belgic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#belgic) · not [Salluvian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#salluvian) · not [Volcaean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#volcaean) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Gallic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic) · not [Allobrogian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#allobrogian) · not [Belgic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#belgic) · not [Salluvian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#salluvian) · not [Volcaean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#volcaean) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

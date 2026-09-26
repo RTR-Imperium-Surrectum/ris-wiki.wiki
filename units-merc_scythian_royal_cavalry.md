@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** missile · **Category:** cavalry
+**Class:** missile · **Category:** cavalry · **Men per unit:** 32
 
 ## Description
 
@@ -16,6 +16,7 @@ The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `██········` 23% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 26 | `████████··` 84% |
 | Defence | 29 | `████······` 41% |
@@ -23,11 +24,9 @@ The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 5,067 dn | `██████████` 97% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 1,360 dn | `██████████` 98% |
-| Turns to recruit | 4 |  |
 
 ### Weapons
 
@@ -40,8 +39,6 @@ The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 30 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -51,32 +48,33 @@ The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon
 | Armour | 15 | — |
 | Defence skill | 14 | — |
 | Shield | 0 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 11 |
+| Hit points | 1 |
 | Mount | half armoured horse |
-| Bonus against mounts | elephant -1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -4 / -1 / -7 / -1 |
-| Heat penalty | 5 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2 x 4.8 / 3.6 x 6.72 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 5 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -95,8 +93,5 @@ Some pools additionally restrict it to [Bosporans](/Tarnholm/ris-wiki/wiki/facti
 [Agathyrsia](/Tarnholm/ris-wiki/wiki/regions-Agathyrsia) · [Androphagia](/Tarnholm/ris-wiki/wiki/regions-Androphagia) · [Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Skythia) · [Borysthenes](/Tarnholm/ris-wiki/wiki/regions-Borysthenes) · [Boudinia-Gelonia](/Tarnholm/ris-wiki/wiki/regions-Boudinia-Gelonia) · [Gerrhoia](/Tarnholm/ris-wiki/wiki/regions-Gerrhoia) · [Hesperos Georgike Skythia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Georgike_Skythia) · [Hylaia](/Tarnholm/ris-wiki/wiki/regions-Hylaia) · [Kallippidia-Alazonia](/Tarnholm/ris-wiki/wiki/regions-Kallippidia-Alazonia) · [Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Megale Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Megale_Chersonesos) · [Nomadike Skythia](/Tarnholm/ris-wiki/wiki/regions-Nomadike_Skythia) · [Notia Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Notia_Basilike_Skythia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -23,11 +23,11 @@ Acquisition is tied to the trait: [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ig
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, on coming of age</summary>
+<summary>How it is gained — on coming of age</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| on coming of age | 2% | `Trait Ignorance < 2 and FatherTrait Ignorance < 2 and not FactionType antigonid and not FactionType greeks and not FactionType sparta and not FactionType pergamon` |
+| on coming of age | 2% | has less than level 2 of [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · his father has less than level 2 of [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not belong to Antigonid Kingdom · does not belong to Greek City States · does not belong to Sparta · does not belong to Pergamon |
 
 </details>
 
@@ -51,11 +51,11 @@ Acquisition is tied to the trait: [Rational Concerns](/Tarnholm/ris-wiki/wiki/tr
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 3% | `Trait Superstitious >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= magistrate_court and IsGeneral` |
+| ending a turn in a settlement | 3% | has [Rational Concerns](/Tarnholm/ris-wiki/wiki/traits-r#rational-concerns) · over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better · is a general |
 
 </details>
 
@@ -77,11 +77,11 @@ Acquisition is tied to the trait: [Rational Concerns](/Tarnholm/ris-wiki/wiki/tr
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, governor city riots</summary>
+<summary>How it is gained — when the governed city riots</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| governor city riots | 4% | `SettlementBuildingExists >= governors_palace and IsGeneral` |
+| when the governed city riots | 4% | the settlement has Governor's Palace or better · is a general |
 
 </details>
 
@@ -98,11 +98,11 @@ Acquisition is tied to the trait: [Rational Concerns](/Tarnholm/ris-wiki/wiki/tr
 Acquisition is tied to the trait: [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities).
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and CultureType roman and not FactionwideAncillaryExists De_Agricultura and I_TurnNumber >=  400 and IsGeneral` |
+| ending a turn in a settlement | 1% | has [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities) · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · no one in his faction has [Mago - De Agricultura](/Tarnholm/ris-wiki/wiki/ancillaries-m#mago-de-agricultura) · from turn 400 on · is a general |
 
 </details>
 
@@ -126,11 +126,11 @@ Acquisition is tied to the trait: [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grow
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and FactionType carthage and I_TurnNumber >=  100 and I_TurnNumber <=  200 and Trait GoodFarmer >= 1` |
+| ending a turn in a settlement | 40% | over 90% of his movement left · the settlement has Small School (Civic) or better · belongs to Carthage · from turn 100 on · up to turn 200 · has [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) |
 
 </details>
 
@@ -147,11 +147,11 @@ Acquisition is tied to the trait: [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grow
 Acquisition is tied to traits: [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower), [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured).
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `FactionType carthage and SettlementName Carthage and not FactionwideAncillaryExists Mago_Book and Trait GoodFarmer >= 1 and Trait Scholarly >= 2` |
+| ending a turn in a settlement | 1% | belongs to Carthage · in Carthage · no one in his faction has [Mago's Agricultural Treatise](/Tarnholm/ris-wiki/wiki/ancillaries-m#mago-s-agricultural-treatise) · has [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 2 or higher |
 
 </details>
 
@@ -173,11 +173,11 @@ Acquisition is tied to traits: [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower)
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= large_temple and RandomPercent < 10 and IsGeneral` |
+| at the end of the character's turn | 2% | ended the turn in a settlement · over 90% of his movement left · the settlement has Large Temple or better · 10% chance · is a general |
 
 </details>
 
@@ -199,11 +199,11 @@ Acquisition is tied to traits: [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower)
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, when a unit is trained in the governed city</summary>
+<summary>How it is gained — when a unit is trained in the governed city</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| when a unit is trained in the governed city | 40% | `Attribute Command >= 3 and FactionType carthage and IsGeneral and I_TurnNumber >=  200 and I_TurnNumber <=  400` |
+| when a unit is trained in the governed city | 40% | Command 3 or more · belongs to Carthage · is a general · from turn 200 on · up to turn 400 |
 
 </details>
 
@@ -218,12 +218,12 @@ Acquisition is tied to traits: [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower)
 > This man has agreed a marriage between a woman from his family and this Makedonian noble. The new alliance, which has been signed through marriage and other productive pacts, will allow this man to gain influence and maintain good relations between our faction and a powerful section of the Makedonian aristocracy. Also, he gets a kick out of fighting Greeks.
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement, after a battle</summary>
+<summary>How it is gained — ending a turn in a settlement, after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and ( SettlementName Pella or SettlementName Larissa or SettlementName Corinth or SettlementName Amphipolis or SettlementName Thessalonike ) and RemainingMPPercentage > 90 and Attribute Influence > 2 and Random…` |
-| after a battle | 10% | `WonBattle and IsGeneral and GeneralFoughtFaction antigonid and Attribute Influence > 2` |
+| ending a turn in a settlement | 1% | is a general · in Pella, Larissa, Corinth, Amphipolis or Thessalonike · over 90% of his movement left · Influence above 2 · 10% chance |
+| after a battle | 10% | won the battle · is a general · fought Antigonid Kingdom · Influence above 2 |
 
 </details>
 
@@ -237,14 +237,14 @@ Acquisition is tied to traits: [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower)
 
 > Set free by this man, this former slave has obtained a new political status and is considered a Man of Sidon. This means that in spite of the fact that he is now a freeman, he is also this man's servant to which he is attached by a tie of clientship.
 
-Acquisition is tied to traits: [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner), Selflessness.
+Acquisition is tied to the trait: [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner).
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `FactionType carthage and SettlementBuildingExists >= forum and Trait EstatesC >= 2 and Trait Selflessness >= 3 and RandomPercent < 10` |
+| ending a turn in a settlement | 1% | belongs to Carthage · the settlement has Forum or better · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · 10% chance (plus hidden conditions) |
 
 </details>
 
@@ -258,14 +258,14 @@ Acquisition is tied to traits: [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#e
 
 > Set free by this man, this former slave has obtained a new political status and is considered a Man of Sidon. This means that in spite of the fact that he is now a freeman, he is also this man's servant to which he is attached by a tie of clientship.
 
-Acquisition is tied to traits: [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner), Selflessness.
+Acquisition is tied to the trait: [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner).
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `FactionType carthage and SettlementBuildingExists >= forum and Trait EstatesC >= 2 and Trait EstatesC >= 2 and Trait Selflessness >= 3 and RandomPercent < 10` |
+| ending a turn in a settlement | 1% | belongs to Carthage · the settlement has Forum or better · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · 10% chance (plus hidden conditions) |
 
 </details>
 
@@ -279,14 +279,14 @@ Acquisition is tied to traits: [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#e
 
 > Set free by this man, this former slave has obtained a new political status and is considered a Man of Sidon. This means that in spite of the fact that he is now a freeman, he is also this man's servant to which he is attached by a tie of clientship.
 
-Acquisition is tied to traits: [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner), Selflessness.
+Acquisition is tied to the trait: [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner).
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `FactionType carthage and SettlementBuildingExists >= forum and Trait EstatesC >= 2 and Trait EstatesC >= 2 and Trait Selflessness >= 3 and RandomPercent < 10` |
+| ending a turn in a settlement | 1% | belongs to Carthage · the settlement has Forum or better · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher · 10% chance (plus hidden conditions) |
 
 </details>
 
@@ -310,13 +310,13 @@ Acquisition is tied to traits: [Insensitive Ruler](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, enslave population</summary>
+<summary>How it is gained — on enslaving a captured city</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| enslave population | 2% | `( CultureType barbarian or CultureType celtiberian or CultureType brittonic or CultureType germanic or CultureType dacian or CultureType thracian ) and Trait Slothful >= 1` |
-| enslave population | 2% | `( CultureType barbarian or CultureType celtiberian or CultureType brittonic or CultureType germanic or CultureType dacian or CultureType thracian ) and Trait HarshRuler >= 1` |
-| enslave population | 2% | `( CultureType barbarian or CultureType celtiberian or CultureType brittonic or CultureType germanic or CultureType dacian or CultureType thracian ) and Trait Warlord >= 3` |
+| on enslaving a captured city | 2% | of Gallic, Celtiberian, Brittonic, Germanic, Dacian or Thracian culture · has [Rather Lazy](/Tarnholm/ris-wiki/wiki/traits-r#rather-lazy) |
+| on enslaving a captured city | 2% | of Gallic, Celtiberian, Brittonic, Germanic, Dacian or Thracian culture · has [Insensitive Ruler](/Tarnholm/ris-wiki/wiki/traits-i#insensitive-ruler) |
+| on enslaving a captured city | 2% | of Gallic, Celtiberian, Brittonic, Germanic, Dacian or Thracian culture · has [War Chief](/Tarnholm/ris-wiki/wiki/traits-w#war-chief) at level 3 or higher |
 
 </details>
 
@@ -337,7 +337,7 @@ Acquisition is tied to traits: [Insensitive Ruler](/Tarnholm/ris-wiki/wiki/trait
 
 </details>
 
-_No trigger grants this — it comes from the campaign script or an event._
+_Granted by events._
 
 ---
 
@@ -359,12 +359,12 @@ Acquisition is tied to traits: [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and Trait BeingEgyptian > 0 and FactionType ptolemaic and IsGeneral and I_TurnNumber >=  1 and I_TurnNumber <=  80 and not Trait PublicAtheism >= 1 and not Trait Pragmatic…` |
-| at the end of the character's turn | 20% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and FactionType ptolemaic and IsGeneral and I_TurnNumber >=  1 and I_TurnNumber <=  80 and not Trait PublicAtheism >= 1 and …` |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · belongs to Ptolemaic Empire · is a general · from turn 1 on · up to turn 80 · does not have [Faithless](/Tarnholm/ris-wiki/wiki/traits-f#faithless) · has less than level 2 of [Rational Beliefs](/Tarnholm/ris-wiki/wiki/traits-r#rational-beliefs) · does not have [Irreverent](/Tarnholm/ris-wiki/wiki/traits-i#irreverent) |
+| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · belongs to Ptolemaic Empire · is a general · from turn 1 on · up to turn 80 · does not have [Faithless](/Tarnholm/ris-wiki/wiki/traits-f#faithless) · has less than level 2 of [Rational Beliefs](/Tarnholm/ris-wiki/wiki/traits-r#rational-beliefs) · does not have [Irreverent](/Tarnholm/ris-wiki/wiki/traits-i#irreverent) |
 
 </details>
 
@@ -386,11 +386,11 @@ Acquisition is tied to traits: [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, when a unit is trained in the governed city</summary>
+<summary>How it is gained — when a unit is trained in the governed city</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| when a unit is trained in the governed city | 2% | `TrainedUnitCategory infantry and Attribute Command >= 4 and IsGeneral` |
+| when a unit is trained in the governed city | 2% | the unit trained is infantry · Command 4 or more · is a general |
 
 </details>
 
@@ -414,11 +414,11 @@ Acquisition is tied to the trait: [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wik
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and IsGeneral and I_TurnNumber >=  260 and I_TurnNumber <=  400 and Trait PoeticSkill >= 1` |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · is a general · from turn 260 on · up to turn 400 · has [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) |
 
 </details>
 
@@ -435,11 +435,11 @@ Acquisition is tied to the trait: [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wik
 Acquisition is tied to traits: [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences), [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured).
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Sciences > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and CultureType roman and not FactionwideAncillaryExists De_Re_Rustica and Trait Scholarly >= 2 and I_TurnNumber >=  48…` |
+| ending a turn in a settlement | 1% | has [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences) · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · no one in his faction has [Marcus Porcius Cato - De Re Rustica](/Tarnholm/ris-wiki/wiki/ancillaries-m#marcus-porcius-cato-de-re-rustica) · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · from turn 480 on |
 
 </details>
 
@@ -463,11 +463,11 @@ Acquisition is tied to the trait: [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= proconsuls_palace and IsGeneral and I_TurnNumber >=  132 and I_TurnNumber <=  262 and Trait Upright >= 1` |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Pro-Consul's Palace or better · is a general · from turn 132 on · up to turn 262 · has [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) |
 
 </details>
 
@@ -491,11 +491,11 @@ Acquisition is tied to the trait: [Understands Natural Philosophy](/Tarnholm/ris
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= ludus_magnus and SettlementBuildingExists >= city_plumbing and IsGeneral and I_TurnNumber >=  368 and I_TurnNumber <=  506 and Trait Natura…` |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Great Academy (Civic) or better · the settlement has Great Bathhouse (Sanitation) or better · is a general · from turn 368 on · up to turn 506 · has [Understands Natural Philosophy](/Tarnholm/ris-wiki/wiki/traits-u#understands-natural-philosophy) |
 
 </details>
 
@@ -512,11 +512,11 @@ Acquisition is tied to the trait: [Understands Natural Philosophy](/Tarnholm/ris
 Acquisition is tied to the trait: [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities).
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Humanities > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and CultureType roman and not FactionwideAncillaryExists Re_rustica and IsGeneral and I_TurnNumber >=  892 and I_Turn…` |
+| ending a turn in a settlement | 1% | has [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities) · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · no one in his faction has [Marcus Terentius Varro - Rerum rusticarum](/Tarnholm/ris-wiki/wiki/ancillaries-m#marcus-terentius-varro-rerum-rusticarum) · is a general · from turn 892 on · up to turn 920 |
 
 </details>
 
@@ -538,12 +538,12 @@ Acquisition is tied to the trait: [Curious about Humanities](/Tarnholm/ris-wiki/
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and CultureType roman and IsGeneral and I_TurnNumber >=  388 and I_TurnNumber <=  500 and Attribute Influence > 6` |
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and CultureType roman and IsGeneral and I_TurnNumber >=  388 and I_TurnNumber <=  500 and Attribute Influence > 6` |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · of Roman culture · is a general · from turn 388 on · up to turn 500 · Influence above 6 |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · of Roman culture · is a general · from turn 388 on · up to turn 500 · Influence above 6 |
 
 </details>
 
@@ -567,11 +567,11 @@ Acquisition is tied to the trait: [Gate Breaker](/Tarnholm/ris-wiki/wiki/traits-
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= mic_2 and IsGeneral and I_TurnNumber >=  440 and I_TurnNumber <=  530 and Trait GoodSiegeAttacker >= 1` |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Basic Armoury or better · is a general · from turn 440 on · up to turn 530 · has [Gate Breaker](/Tarnholm/ris-wiki/wiki/traits-g#gate-breaker) |
 
 </details>
 
@@ -593,22 +593,22 @@ Acquisition is tied to the trait: [Gate Breaker](/Tarnholm/ris-wiki/wiki/traits-
 </details>
 
 <details>
-<summary>How it is gained — 12 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 100% | `EndedInSettlement and SettlementName Arretium and SettlementBuildingExists = imperial_palace and I_SettlementOwner Arretium = romans_julii and not FactionwideAncillaryExists marius and IsGeneral and ( FactionType romans_…` |
-| at the end of the character's turn | 100% | `EndedInSettlement and SettlementName Ankon and SettlementBuildingExists = imperial_palace and I_SettlementOwner Ankon = romans_julii and not FactionwideAncillaryExists marius and IsGeneral and ( FactionType romans_julii …` |
-| at the end of the character's turn | 100% | `EndedInSettlement and SettlementName Tarentum and SettlementBuildingExists = imperial_palace and I_SettlementOwner Tarentum = romans_julii and not FactionwideAncillaryExists marius and IsGeneral and ( FactionType romans_…` |
-| at the end of the character's turn | 100% | `EndedInSettlement and SettlementName Capua and SettlementBuildingExists = imperial_palace and I_SettlementOwner Capua = romans_julii and not FactionwideAncillaryExists marius and IsGeneral and ( FactionType romans_julii …` |
-| at the end of the character's turn | 100% | `EndedInSettlement and SettlementName Petelia and SettlementBuildingExists = imperial_palace and I_SettlementOwner Petelia = romans_julii and not FactionwideAncillaryExists marius and IsGeneral and ( FactionType romans_ju…` |
-| at the end of the character's turn | 100% | `EndedInSettlement and SettlementName Maleventum and SettlementBuildingExists = imperial_palace and I_SettlementOwner Maleventum = romans_julii and not FactionwideAncillaryExists marius and FactionType romans_julii and Is…` |
-| at the end of the character's turn | 3% | `EndedInSettlement and SettlementName Arretium and SettlementBuildingExists = imperial_palace and I_SettlementOwner Arretium = romans_julii and FactionType romans_julii and IsGeneral` |
-| at the end of the character's turn | 3% | `EndedInSettlement and SettlementName Ankon and SettlementBuildingExists = imperial_palace and I_SettlementOwner Ankon = romans_julii and FactionType romans_julii and IsGeneral` |
-| at the end of the character's turn | 3% | `EndedInSettlement and SettlementName Tarentum and SettlementBuildingExists = imperial_palace and I_SettlementOwner Tarentum = romans_julii and FactionType romans_julii and IsGeneral` |
-| at the end of the character's turn | 3% | `EndedInSettlement and SettlementName Capua and SettlementBuildingExists = imperial_palace and I_SettlementOwner Capua = romans_julii and FactionType romans_julii and IsGeneral` |
-| at the end of the character's turn | 3% | `EndedInSettlement and SettlementName Petelia and SettlementBuildingExists = imperial_palace and I_SettlementOwner Petelia = romans_julii and FactionType romans_julii and IsGeneral` |
-| at the end of the character's turn | 3% | `EndedInSettlement and SettlementName Maleventum and SettlementBuildingExists = imperial_palace and I_SettlementOwner Maleventum = romans_julii and FactionType romans_julii and IsGeneral` |
+| at the end of the character's turn | 100% | ended the turn in a settlement · in Arretium · the settlement has Imperial Palace · Arretium is held by Rome · no one in his faction has [Gaius Marius](/Tarnholm/ris-wiki/wiki/ancillaries-g#gaius-marius) · is a general · belongs to Rome or Roman Rebels |
+| at the end of the character's turn | 100% | ended the turn in a settlement · in Ankon · the settlement has Imperial Palace · Ankon is held by Rome · no one in his faction has [Gaius Marius](/Tarnholm/ris-wiki/wiki/ancillaries-g#gaius-marius) · is a general · belongs to Rome or Roman Rebels |
+| at the end of the character's turn | 100% | ended the turn in a settlement · in Tarentum · the settlement has Imperial Palace · Tarentum is held by Rome · no one in his faction has [Gaius Marius](/Tarnholm/ris-wiki/wiki/ancillaries-g#gaius-marius) · is a general · belongs to Rome or Roman Rebels |
+| at the end of the character's turn | 100% | ended the turn in a settlement · in Capua · the settlement has Imperial Palace · Capua is held by Rome · no one in his faction has [Gaius Marius](/Tarnholm/ris-wiki/wiki/ancillaries-g#gaius-marius) · is a general · belongs to Rome or Roman Rebels |
+| at the end of the character's turn | 100% | ended the turn in a settlement · in Petelia · the settlement has Imperial Palace · Petelia is held by Rome · no one in his faction has [Gaius Marius](/Tarnholm/ris-wiki/wiki/ancillaries-g#gaius-marius) · is a general · belongs to Rome or Roman Rebels |
+| at the end of the character's turn | 100% | ended the turn in a settlement · in Maleventum · the settlement has Imperial Palace · Maleventum is held by Rome · no one in his faction has [Gaius Marius](/Tarnholm/ris-wiki/wiki/ancillaries-g#gaius-marius) · belongs to Rome · is a general |
+| at the end of the character's turn | 3% | ended the turn in a settlement · in Arretium · the settlement has Imperial Palace · Arretium is held by Rome · belongs to Rome · is a general |
+| at the end of the character's turn | 3% | ended the turn in a settlement · in Ankon · the settlement has Imperial Palace · Ankon is held by Rome · belongs to Rome · is a general |
+| at the end of the character's turn | 3% | ended the turn in a settlement · in Tarentum · the settlement has Imperial Palace · Tarentum is held by Rome · belongs to Rome · is a general |
+| at the end of the character's turn | 3% | ended the turn in a settlement · in Capua · the settlement has Imperial Palace · Capua is held by Rome · belongs to Rome · is a general |
+| at the end of the character's turn | 3% | ended the turn in a settlement · in Petelia · the settlement has Imperial Palace · Petelia is held by Rome · belongs to Rome · is a general |
+| at the end of the character's turn | 3% | ended the turn in a settlement · in Maleventum · the settlement has Imperial Palace · Maleventum is held by Rome · belongs to Rome · is a general |
 
 </details>
 
@@ -625,11 +625,11 @@ Acquisition is tied to the trait: [Gate Breaker](/Tarnholm/ris-wiki/wiki/traits-
 Acquisition is tied to traits: [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `FactionType carthage and SettlementBuildingExists >= forum and Attribute Management > 3 and Trait EstatesC >= 1 and Trait Wealthy >= 1 and RandomPercent < 10` |
+| ending a turn in a settlement | 1% | belongs to Carthage · the settlement has Forum or better · Management above 3 · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · 10% chance |
 
 </details>
 
@@ -643,7 +643,7 @@ Acquisition is tied to traits: [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#e
 
 > From the highlands of the Appenines, this veteran is a fierce warrior with the combat tradition of the Sabellian mountain tribes. Considered by observers to be "quite as warlike as the Samnites", he has served extensively in major campaigns and serves you well now, giving advice when needed.
 
-_No trigger grants this — it comes from the campaign script or an event._
+_Granted by events._
 
 ---
 
@@ -658,11 +658,11 @@ _No trigger grants this — it comes from the campaign script or an event._
 Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Wealthy >= 1 and HasResource c_italy and RandomPercent < 29` |
+| ending a turn in a settlement | 1% | has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · 29% chance (plus hidden conditions) |
 
 </details>
 
@@ -677,11 +677,11 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 > This man has agreed a marriage between a woman from his family and this noble scion of the Massaesylian royal family. This shall be done to maintain good relations between Carthage and a section of the Western Numidian nobility. Now, the alliance has been signed through marriage and other productive pacts.
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `FactionType carthage and IsGeneral and HasResource aor_libyan and RemainingMPPercentage > 90 and Attribute Influence > 2 and Attribute Command >= 2 and RandomPercent < 5` |
+| ending a turn in a settlement | 1% | belongs to Carthage · is a general · in the [Libyan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) · over 90% of his movement left · Influence above 2 · Command 2 or more · 5% chance |
 
 </details>
 
@@ -696,11 +696,11 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 > This man has agreed a marriage between a woman from his family and this noble scion of the Massylian royal family. This shall be done to maintain good relations between Carthage and a section of the Eastern Numidian nobility. Now, the alliance has been signed through marriage and other productive pacts.
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `FactionType carthage and IsGeneral and HasResource aor_libyan and RemainingMPPercentage > 90 and Attribute Influence > 2 and Attribute Command >= 2 and RandomPercent < 5` |
+| ending a turn in a settlement | 1% | belongs to Carthage · is a general · in the [Libyan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) · over 90% of his movement left · Influence above 2 · Command 2 or more · 5% chance |
 
 </details>
 
@@ -724,11 +724,11 @@ Acquisition is tied to the trait: [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devo
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 3% | `Trait PublicFaith >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists = hospital_2 and IsGeneral` |
+| ending a turn in a settlement | 3% | has [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devout) · over 90% of his movement left · the settlement has Physician's Clinics (Healing) · is a general |
 
 </details>
 
@@ -745,12 +745,12 @@ Acquisition is tied to the trait: [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devo
 Acquisition is tied to the trait: [Good Ambusher](/Tarnholm/ris-wiki/wiki/traits-g#good-ambusher).
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 1% | `not EndedInSettlement and RemainingMPPercentage > 90 and InBarbarianLands and Trait GoodAmbusher >= 1 and IsGeneral` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= hunters and RandomPercent < 10 and IsGeneral` |
+| at the end of the character's turn | 1% | ended the turn outside a settlement · over 90% of his movement left · in barbarian lands · has [Good Ambusher](/Tarnholm/ris-wiki/wiki/traits-g#good-ambusher) · is a general |
+| at the end of the character's turn | 2% | ended the turn in a settlement · over 90% of his movement left · the settlement has Hunting Grounds (Rural) or better · 10% chance · is a general |
 
 </details>
 
@@ -771,7 +771,7 @@ Acquisition is tied to the trait: [Good Ambusher](/Tarnholm/ris-wiki/wiki/traits
 
 </details>
 
-_No trigger grants this — it comes from the campaign script or an event._
+_Granted by events._
 
 ---
 
@@ -793,15 +793,15 @@ Acquisition is tied to traits: [Pillager](/Tarnholm/ris-wiki/wiki/traits-p#pilla
 </details>
 
 <details>
-<summary>How it is gained — 5 triggers, ending a turn in a settlement, when a unit is trained in the governed city, at the end of the character's turn</summary>
+<summary>How it is gained — ending a turn in a settlement, when a unit is trained in the governed city, at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= mic_2` |
-| when a unit is trained in the governed city | 1% | `Trait GoodInfantryGeneral >= 1 and IsGeneral` |
-| ending a turn in a settlement | 2% | `Trait Despoiler >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= mic_3` |
-| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage > 90 and Trait Despoiler >= 1` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= mic_3 and Trait Despoiler >= 1 and IsGeneral` |
+| ending a turn in a settlement | 1% | is a general · over 90% of his movement left · the settlement has Basic Armoury or better |
+| when a unit is trained in the governed city | 1% | has [Skilled Infantry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-infantry-commander) · is a general |
+| ending a turn in a settlement | 2% | has [Pillager](/Tarnholm/ris-wiki/wiki/traits-p#pillager) · over 90% of his movement left · the settlement has Barracks and Armoury or better |
+| ending a turn in a settlement | 1% | is a general · over 90% of his movement left · has [Pillager](/Tarnholm/ris-wiki/wiki/traits-p#pillager) |
+| at the end of the character's turn | 2% | ended the turn in a settlement · over 90% of his movement left · the settlement has Barracks and Armoury or better · has [Pillager](/Tarnholm/ris-wiki/wiki/traits-p#pillager) · is a general |
 
 </details>
 
@@ -825,11 +825,11 @@ Acquisition is tied to traits: [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and Trait GeneralExperience >= 3 and Trait Disciplinarian >= 1` |
+| ending a turn in a settlement | 2% | over 90% of his movement left · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · has [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer) |
 
 </details>
 
@@ -853,12 +853,12 @@ Acquisition is tied to traits: [Clean Hands](/Tarnholm/ris-wiki/wiki/traits-c#cl
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, when ordered to assassinate, on coming of age</summary>
+<summary>How it is gained — when ordered to assassinate, on coming of age</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| when ordered to assassinate | 1% | `Trait AssassinMaster = 0` |
-| on coming of age | 2% | `Trait CarthageEducation = 1 and RandomPercent < 10` |
+| when ordered to assassinate | 1% | does not have [Clean Hands](/Tarnholm/ris-wiki/wiki/traits-c#clean-hands) |
+| on coming of age | 2% | has [Educated in Carthage](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-carthage) at level 1 · 10% chance |
 
 </details>
 
@@ -882,13 +882,13 @@ Acquisition is tied to the trait: [Skilled Cavalry Commander](/Tarnholm/ris-wiki
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, when a unit is trained in the governed city, at the end of the character's turn</summary>
+<summary>How it is gained — when a unit is trained in the governed city, at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| when a unit is trained in the governed city | 7% | `TrainedUnitCategory cavalry and Trait GoodCavalryGeneral >= 1 and IsGeneral` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= small_stadium and Trait GoodCavalryGeneral >= 1 and IsGeneral` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= mic_3 and Trait GoodCavalryGeneral >= 1 and IsGeneral` |
+| when a unit is trained in the governed city | 7% | the unit trained is cavalry · has [Skilled Cavalry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-cavalry-commander) · is a general |
+| at the end of the character's turn | 2% | ended the turn in a settlement · over 90% of his movement left · the settlement has Racing Course (Leisure) or better · has [Skilled Cavalry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-cavalry-commander) · is a general |
+| at the end of the character's turn | 2% | ended the turn in a settlement · over 90% of his movement left · the settlement has Barracks and Armoury or better · has [Skilled Cavalry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-cavalry-commander) · is a general |
 
 </details>
 
@@ -905,11 +905,11 @@ Acquisition is tied to the trait: [Skilled Cavalry Commander](/Tarnholm/ris-wiki
 Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `FactionType syracuse and SettlementName Syracuse and Attribute Influence > 3 and RandomPercent < 5 and Trait Wealthy >= 1` |
+| ending a turn in a settlement | 1% | belongs to Syracuse · in Syracuse · Influence above 3 · 5% chance · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) |
 
 </details>
 
@@ -924,12 +924,12 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 > A highly skilled man, able to look after all the weapons of an army with his assistants.
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= smiths_workshop` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium_sp2 and SettlementBuildingExists >= smiths_workshop and RandomPercent < 10 and IsGeneral` |
+| ending a turn in a settlement | 1% | is a general · over 90% of his movement left · the settlement has Armourer (Industry) or better |
+| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Library of Pergamum · the settlement has Armourer (Industry) or better · 10% chance · is a general |
 
 </details>
 
@@ -953,13 +953,13 @@ Acquisition is tied to the trait: [Understands Mathematics](/Tarnholm/ris-wiki/w
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait MathematicsSkill >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and IsGeneral` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium_sp1 and Trait MathematicsSkill >= 1 and IsGeneral` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium_sp3 and Trait MathematicsSkill >= 1` |
+| ending a turn in a settlement | 1% | has [Understands Mathematics](/Tarnholm/ris-wiki/wiki/traits-u#understands-mathematics) · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general |
+| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Mouseion and the Great Library · has [Understands Mathematics](/Tarnholm/ris-wiki/wiki/traits-u#understands-mathematics) · is a general |
+| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Plato's Academy or better · has [Understands Mathematics](/Tarnholm/ris-wiki/wiki/traits-u#understands-mathematics) |
 
 </details>
 
@@ -981,11 +981,11 @@ Acquisition is tied to the trait: [Understands Mathematics](/Tarnholm/ris-wiki/w
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | `EndedInSettlement and RemainingMPPercentage > 90 and IsUnderSiege and FactionType arevaci and IsGeneral and I_TurnNumber >=  250 and I_TurnNumber <=  300` |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · under siege · belongs to Arevaci · is a general · from turn 250 on · up to turn 300 |
 
 </details>
 
@@ -1006,7 +1006,7 @@ Acquisition is tied to the trait: [Understands Mathematics](/Tarnholm/ris-wiki/w
 
 </details>
 
-_No trigger grants this — it comes from the campaign script or an event._
+_Granted by events._
 
 ---
 
@@ -1019,11 +1019,11 @@ _No trigger grants this — it comes from the campaign script or an event._
 > Years of hard times dealing with hard men make a mercenary captain a wily advisor on tactics, recruitment and pillage, but his loyalty comes with a high price.
 
 <details>
-<summary>How it is gained — 1 trigger, hire mercenaries</summary>
+<summary>How it is gained — on hiring mercenaries</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| hire mercenaries | 2% | always |
+| on hiring mercenaries | 2% | always |
 
 </details>
 
@@ -1038,11 +1038,11 @@ _No trigger grants this — it comes from the campaign script or an event._
 > With the troubles Sparta has faced since the loss of their helots (Messenian slave laborers), many have hired themselves out to bring in more financial support to their families and to themselves. This man is a Spartiate, or Spartan citizen-peer. He has his mannerisms, but his military knowledge and training make him an excellent addition to your staff, provided he is well compensated for his loyalty.
 
 <details>
-<summary>How it is gained — 1 trigger, when a unit is trained in the governed city</summary>
+<summary>How it is gained — when a unit is trained in the governed city</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| when a unit is trained in the governed city | 1% | `FactionType carthage and RandomPercent < 12` |
+| when a unit is trained in the governed city | 1% | belongs to Carthage · 12% chance |
 
 </details>
 
@@ -1059,13 +1059,13 @@ _No trigger grants this — it comes from the campaign script or an event._
 Acquisition is tied to the trait: [Educated in Carthage](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-carthage).
 
 <details>
-<summary>How it is gained — 3 triggers, ending a turn in a settlement, at the end of the character's turn, on coming of age</summary>
+<summary>How it is gained — ending a turn in a settlement, at the end of the character's turn, on coming of age</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= great_forum and SettlementBuildingExists >= port` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= forum and RandomPercent < 10 and IsGeneral` |
-| on coming of age | 10% | `Trait CarthageEducation = 1 and RandomPercent < 10` |
+| ending a turn in a settlement | 1% | is a general · over 90% of his movement left · the settlement has Large Forum or better · the settlement has Trade Port or better |
+| at the end of the character's turn | 2% | ended the turn in a settlement · over 90% of his movement left · the settlement has Forum or better · 10% chance · is a general |
+| on coming of age | 10% | has [Educated in Carthage](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-carthage) at level 1 · 10% chance |
 
 </details>
 
@@ -1086,7 +1086,7 @@ Acquisition is tied to the trait: [Educated in Carthage](/Tarnholm/ris-wiki/wiki
 
 </details>
 
-_No trigger grants this — it comes from the campaign script or an event._
+_Granted by events._
 
 ---
 
@@ -1108,11 +1108,11 @@ Acquisition is tied to the trait: [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= odeon and I_TurnNumber >=  360 and I_TurnNumber <=  440 and Trait Generous >= 1` |
+| ending a turn in a settlement | 40% | is a general · over 90% of his movement left · the settlement has Odeon (Leisure) or better · from turn 360 on · up to turn 440 · has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) |
 
 </details>
 
@@ -1134,12 +1134,12 @@ Acquisition is tied to the trait: [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 4% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and SettlementBuildingExists >= smiths_workshop and SettlementBuildingExists >= mic_2` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium_sp1 and SettlementBuildingExists >= smiths_workshop and RandomPercent < 10 and IsGeneral` |
+| ending a turn in a settlement | 4% | is a general · over 90% of his movement left · the settlement has Academy (Civic) or better · the settlement has Armourer (Industry) or better · the settlement has Basic Armoury or better |
+| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Mouseion and the Great Library · the settlement has Armourer (Industry) or better · 10% chance · is a general |
 
 </details>
 
@@ -1154,11 +1154,11 @@ Acquisition is tied to the trait: [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o
 > This man has been appointed military governor of the powerful city of Syrakousai! He has administrative control of the region and can organize local garrisons. He has limited, yet quite autonomous power in times of peace as long as he follows the orders from the Elders.
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 100% | `FactionType carthage and SettlementName Syracuse and not FactionwideAncillaryExists BSicily and Attribute Influence > 1` |
+| ending a turn in a settlement | 100% | belongs to Carthage · in Syracuse · no one in his faction has [Military Governor of Syrakousai](/Tarnholm/ris-wiki/wiki/ancillaries-m#military-governor-of-syrakousai) · Influence above 1 |
 
 </details>
 
@@ -1175,12 +1175,12 @@ Acquisition is tied to the trait: [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o
 Acquisition is tied to traits: [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts), [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured).
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `FactionType carthage and Trait Scholarly >= 2 and SettlementBuildingExists >= academy and Attribute Command >= 2` |
-| ending a turn in a settlement | 1% | `FactionType carthage and Trait Interested_Military >= 1 and SettlementBuildingExists >= academy and Attribute Command >= 2 and Trait Scholarly >= 2` |
+| ending a turn in a settlement | 1% | belongs to Carthage · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · the settlement has Small School (Civic) or better · Command 2 or more |
+| ending a turn in a settlement | 1% | belongs to Carthage · has [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) · the settlement has Small School (Civic) or better · Command 2 or more · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 2 or higher |
 
 </details>
 
@@ -1204,11 +1204,11 @@ Acquisition is tied to the trait: [Vanquisher](/Tarnholm/ris-wiki/wiki/traits-v#
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| after a battle | 4% | `Trait VictorRomanVirtue >= 1 and Attribute Command >= 4 and IsGeneral and WonBattle` |
+| after a battle | 4% | has [Vanquisher](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher) · Command 4 or more · is a general · won the battle |
 
 </details>
 
@@ -1232,15 +1232,15 @@ Acquisition is tied to the trait: [Likes Sciences](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — 5 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= mines and SettlementBuildingExists >= scriptorium` |
-| ending a turn in a settlement | 2% | `Trait Interested_Sciences >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= mines and SettlementBuildingExists >= scriptorium` |
-| ending a turn in a settlement | 2% | `Trait Interested_Sciences >= 2 and RemainingMPPercentage > 90 and SettlementBuildingExists = iron_supply and SettlementBuildingExists >= scriptorium` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and RandomPercent < 10 and IsGeneral` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists = scriptorium_sp2 and RandomPercent < 10 and IsGeneral` |
+| ending a turn in a settlement | 2% | is a general · over 90% of his movement left · the settlement has Mines (Industry) or better · the settlement has Academy (Civic) or better |
+| ending a turn in a settlement | 2% | has [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences) · over 90% of his movement left · the settlement has Mines (Industry) or better · the settlement has Academy (Civic) or better |
+| ending a turn in a settlement | 2% | has [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences) at level 2 or higher · over 90% of his movement left · the settlement has Iron Exports (Special exports) · the settlement has Academy (Civic) or better |
+| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Small School (Civic) or better · 10% chance · is a general |
+| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Library of Pergamum · 10% chance · is a general |
 
 </details>
 
@@ -1262,11 +1262,11 @@ Acquisition is tied to the trait: [Likes Sciences](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 2% | `EndedInSettlement and FactionType parni and RemainingMPPercentage > 90 and SettlementBuildingExists >= market and FactionType parni and IsGeneral` |
+| at the end of the character's turn | 2% | ended the turn in a settlement · belongs to Parni · over 90% of his movement left · the settlement has Local Market or better · belongs to Parni · is a general |
 
 </details>
 
@@ -1290,13 +1290,13 @@ Acquisition is tied to traits: [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Girls >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= governors_palace` |
-| ending a turn in a settlement | 1% | `Trait WifelyStats = 2 and RemainingMPPercentage > 90 and SettlementBuildingExists >= governors_palace` |
-| ending a turn in a settlement | 2% | `Trait Pious >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= mic_3 and Trait Girls >= 1 and IsGeneral` |
+| ending a turn in a settlement | 1% | has [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) · over 90% of his movement left · the settlement has Governor's Palace or better |
+| ending a turn in a settlement | 1% | has [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) at level 2 · over 90% of his movement left · the settlement has Governor's Palace or better |
+| ending a turn in a settlement | 2% | has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) · over 90% of his movement left · the settlement has Barracks and Armoury or better · has [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) · is a general |
 
 </details>
 
@@ -1318,11 +1318,11 @@ Acquisition is tied to traits: [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 100% | `IsGeneral and not FactionwideAncillaryExists Supporter_of_Kingship and FactionwideAncillaryExists Marian_Legion_Instructor and not FactionLeaderTrait Imperator > 0` |
+| at the end of the character's turn | 100% | is a general · no one in his faction has [Monarchist](/Tarnholm/ris-wiki/wiki/ancillaries-m#monarchist) · someone in his faction already has [Marian Legion Instructor](/Tarnholm/ris-wiki/wiki/ancillaries-m#marian-legion-instructor) · the faction leader does not have [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) |
 
 </details>
 
@@ -1336,15 +1336,13 @@ Acquisition is tied to traits: [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits
 
 > Entertainment at the end of a day's labours is important, even for the busiest general or governor.
 
-Acquisition is tied to the trait: Temperament.
-
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 3% | `Trait Temperament >= 3 and RemainingMPPercentage > 90 and SettlementBuildingExists >= theatre` |
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= brewery and RandomPercent < 10` |
+| ending a turn in a settlement | 3% | over 90% of his movement left · the settlement has Great Theatre (Leisure) or better (plus hidden conditions) |
+| ending a turn in a settlement | 2% | is a general · over 90% of his movement left · the settlement has Brewing Quarter (Urban) or better · 10% chance |
 
 </details>
 
@@ -1368,13 +1366,13 @@ Acquisition is tied to the trait: [Clean Hands](/Tarnholm/ris-wiki/wiki/traits-c
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and FactionType trinovantes and Trait AssassinMaster >= 1` |
-| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and Trait AssassinMaster >= 1` |
-| ending a turn in a settlement | 1% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= hospital_1 and Trait AssassinMaster >= 1` |
+| ending a turn in a settlement | 1% | over 90% of his movement left · belongs to Trinovantes · has [Clean Hands](/Tarnholm/ris-wiki/wiki/traits-c#clean-hands) |
+| ending a turn in a settlement | 1% | over 90% of his movement left · has [Clean Hands](/Tarnholm/ris-wiki/wiki/traits-c#clean-hands) |
+| ending a turn in a settlement | 1% | is a general · over 90% of his movement left · the settlement has Local Healer (Healing) or better · has [Clean Hands](/Tarnholm/ris-wiki/wiki/traits-c#clean-hands) |
 
 </details>
 
@@ -1398,11 +1396,11 @@ Acquisition is tied to the trait: [Rational Concerns](/Tarnholm/ris-wiki/wiki/tr
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= baths and Trait Superstitious >= 1` |
+| ending a turn in a settlement | 2% | is a general · over 90% of his movement left · the settlement has Public Baths (Sanitation) or better · has [Rational Concerns](/Tarnholm/ris-wiki/wiki/traits-r#rational-concerns) |
 
 </details>
 

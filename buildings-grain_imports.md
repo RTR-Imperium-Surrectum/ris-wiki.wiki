@@ -2,9 +2,9 @@
 
 [← all buildings](/Tarnholm/ris-wiki/wiki/buildings) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-3 levels, each replacing the one before it — you upgrade in place rather than building alongside.
+4 levels, each replacing the one before it — you upgrade in place rather than building alongside.
 
-**Grain Imports (Food trade) → Large Grain Imports (Food trade) → Grain Import Network (Food trade)**
+**Grain Imports (Food trade) → Large Grain Imports (Food trade) → Grain Import Network (Food trade) → Huge Grain Import Network (Food trade)**
 
 
 
@@ -14,7 +14,8 @@
 |:-:|---|---:|---:|---|---|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__grain.png" alt="" width="56"> | Grain Imports (Food trade) | 2,500 | 1 | town | Large Grain Imports (Food trade) | Small Granary (Food trade) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__grain_1.png" alt="" width="56"> | Large Grain Imports (Food trade) | 5,000 | 1 | large town | Grain Import Network (Food trade) | Small Granary (Food trade) |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__grain_2.png" alt="" width="56"> | Grain Import Network (Food trade) | 10,000 | 1 | large city | — | Small Granary (Food trade) |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__grain_2.png" alt="" width="56"> | Grain Import Network (Food trade) | 7,500 | 1 | city | Huge Grain Import Network (Food trade) | Small Granary (Food trade) |
+|  | Huge Grain Import Network (Food trade) | 10,000 | 1 | large city | — | Small Granary (Food trade) |
 
 Costs in denarii, build time in turns.
 
@@ -41,19 +42,11 @@ For a few extra coins, even the most rebellious citizen is content to wait in li
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Direct Rule or Homeland
-- anywhere in your empire has the hidden resource `can_build_grain_imports` (`can_import_grain`)
-- Small Granary (Food trade) is not built here and not `building_present food_storage queued` (`not_granary`)
-- Local Market at Local Barter or above is built here
-- Roads or Trading Port or River Port or above
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `nobuilding and direct_govs and can_import_grain and not_granary and building_present_min_level market trader and any_transport`
-
-</details>
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- Your empire has grain points not yet spent on imports (and fewer than 16 already are)
+- No level of [Granary](/Tarnholm/ris-wiki/wiki/buildings-food_storage) is built or being built here
+- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) or Trading Port ([River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port) or [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/Tarnholm/ris-wiki/wiki/buildings-river_port) or above
 
 **What it does**
 
@@ -61,46 +54,9 @@ For a few extra coins, even the most rebellious citizen is content to wait in li
 - +2 public order (happiness)
 - -10 taxable income
 - -1 trade income
-- Consumes 1 grain supply point from your faction. \nAny faction starts with 1 base grain supply point. \nGrain supply points can be increased by building grain supply chain
-
-<details>
-<summary>Show 33 effects that apply only in the circumstances shown</summary>
-
-- Current grain points: 1 — only when `hidden_resource grain_supply_1 factionwide`
-- Current grain points: 2 — only when `hidden_resource grain_supply_2 factionwide`
-- Current grain points: 3 — only when `hidden_resource grain_supply_3 factionwide`
-- Current grain points: 4 — only when `hidden_resource grain_supply_4 factionwide`
-- Current grain points: 5 — only when `hidden_resource grain_supply_5 factionwide`
-- Current grain points: 6 — only when `hidden_resource grain_supply_6 factionwide`
-- Current grain points: 7 — only when `hidden_resource grain_supply_7 factionwide`
-- Current grain points: 8 — only when `hidden_resource grain_supply_8 factionwide`
-- Current grain points: 9 — only when `hidden_resource grain_supply_9 factionwide`
-- Current grain points: 10 — only when `hidden_resource grain_supply_10 factionwide`
-- Current grain points: 11 — only when `hidden_resource grain_supply_11 factionwide`
-- Current grain points: 12 — only when `hidden_resource grain_supply_12 factionwide`
-- Current grain points: 13 — only when `hidden_resource grain_supply_13 factionwide`
-- Current grain points: 14 — only when `hidden_resource grain_supply_14 factionwide`
-- Current grain points: 15 — only when `hidden_resource grain_supply_15 factionwide`
-- Current grain points: 16 (maximum reached) — only when `hidden_resource grain_supply_16 factionwide`
-- Of which spent on imports: 0 — only when `hidden_resource grain_imports_0 factionwide`
-- Of which spent on imports: 1 — only when `hidden_resource grain_imports_1 factionwide`
-- Of which spent on imports: 2 — only when `hidden_resource grain_imports_2 factionwide`
-- Of which spent on imports: 3 — only when `hidden_resource grain_imports_3 factionwide`
-- Of which spent on imports: 4 — only when `hidden_resource grain_imports_4 factionwide`
-- Of which spent on imports: 5 — only when `hidden_resource grain_imports_5 factionwide`
-- Of which spent on imports: 6 — only when `hidden_resource grain_imports_6 factionwide`
-- Of which spent on imports: 7 — only when `hidden_resource grain_imports_7 factionwide`
-- Of which spent on imports: 8 — only when `hidden_resource grain_imports_8 factionwide`
-- Of which spent on imports: 9 — only when `hidden_resource grain_imports_9 factionwide`
-- Of which spent on imports: 10 — only when `hidden_resource grain_imports_10 factionwide`
-- Of which spent on imports: 11 — only when `hidden_resource grain_imports_11 factionwide`
-- Of which spent on imports: 12 — only when `hidden_resource grain_imports_12 factionwide`
-- Of which spent on imports: 13 — only when `hidden_resource grain_imports_13 factionwide`
-- Of which spent on imports: 14 — only when `hidden_resource grain_imports_14 factionwide`
-- Of which spent on imports: 15 — only when `hidden_resource grain_imports_15 factionwide`
-- Of which spent on imports: 16 (maximum reached) — only when `hidden_resource grain_imports_16 factionwide`
-
-</details>
+- Consumes 1 grain supply point from your faction. Any faction starts with 1 base grain supply point. Grain supply points can be increased by building grain supply chain
+- Current grain points: the card shows your empire's current figure
+- Of which spent on imports: the card shows your empire's current figure
 
 > **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately — this is not reversible by demolition in every case.
 
@@ -127,19 +83,11 @@ The people may not notice the rising costs, but the city’s leaders certainly d
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Direct Rule or Homeland
-- anywhere in your empire has the hidden resource `can_build_grain_imports` (`can_import_grain`)
-- Small Granary (Food trade) is not built here and not `building_present food_storage queued` (`not_granary`)
-- Local Market at Local Market or above is built here
-- Paved Roads or Trading Port or River Port or above
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `nobuilding and direct_govs and can_import_grain and not_granary and building_present_min_level market market and any_transport_2`
-
-</details>
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- Your empire has grain points not yet spent on imports (and fewer than 16 already are)
+- No level of [Granary](/Tarnholm/ris-wiki/wiki/buildings-food_storage) is built or being built here
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) or Trading Port ([River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port) or [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/Tarnholm/ris-wiki/wiki/buildings-river_port) or above
 
 **What it does**
 
@@ -147,46 +95,9 @@ The people may not notice the rising costs, but the city’s leaders certainly d
 - +4 public order (happiness)
 - -20 taxable income
 - -1 trade income
-- Consumes 2 grain supply points from your faction. \nAny faction starts with 1 base grain supply point. \nGrain supply points can be increased by building grain supply chain
-
-<details>
-<summary>Show 33 effects that apply only in the circumstances shown</summary>
-
-- Current grain points: 1 — only when `hidden_resource grain_supply_1 factionwide`
-- Current grain points: 2 — only when `hidden_resource grain_supply_2 factionwide`
-- Current grain points: 3 — only when `hidden_resource grain_supply_3 factionwide`
-- Current grain points: 4 — only when `hidden_resource grain_supply_4 factionwide`
-- Current grain points: 5 — only when `hidden_resource grain_supply_5 factionwide`
-- Current grain points: 6 — only when `hidden_resource grain_supply_6 factionwide`
-- Current grain points: 7 — only when `hidden_resource grain_supply_7 factionwide`
-- Current grain points: 8 — only when `hidden_resource grain_supply_8 factionwide`
-- Current grain points: 9 — only when `hidden_resource grain_supply_9 factionwide`
-- Current grain points: 10 — only when `hidden_resource grain_supply_10 factionwide`
-- Current grain points: 11 — only when `hidden_resource grain_supply_11 factionwide`
-- Current grain points: 12 — only when `hidden_resource grain_supply_12 factionwide`
-- Current grain points: 13 — only when `hidden_resource grain_supply_13 factionwide`
-- Current grain points: 14 — only when `hidden_resource grain_supply_14 factionwide`
-- Current grain points: 15 — only when `hidden_resource grain_supply_15 factionwide`
-- Current grain points: 16 (maximum reached) — only when `hidden_resource grain_supply_16 factionwide`
-- Of which spent on imports: 0 — only when `hidden_resource grain_imports_0 factionwide`
-- Of which spent on imports: 1 — only when `hidden_resource grain_imports_1 factionwide`
-- Of which spent on imports: 2 — only when `hidden_resource grain_imports_2 factionwide`
-- Of which spent on imports: 3 — only when `hidden_resource grain_imports_3 factionwide`
-- Of which spent on imports: 4 — only when `hidden_resource grain_imports_4 factionwide`
-- Of which spent on imports: 5 — only when `hidden_resource grain_imports_5 factionwide`
-- Of which spent on imports: 6 — only when `hidden_resource grain_imports_6 factionwide`
-- Of which spent on imports: 7 — only when `hidden_resource grain_imports_7 factionwide`
-- Of which spent on imports: 8 — only when `hidden_resource grain_imports_8 factionwide`
-- Of which spent on imports: 9 — only when `hidden_resource grain_imports_9 factionwide`
-- Of which spent on imports: 10 — only when `hidden_resource grain_imports_10 factionwide`
-- Of which spent on imports: 11 — only when `hidden_resource grain_imports_11 factionwide`
-- Of which spent on imports: 12 — only when `hidden_resource grain_imports_12 factionwide`
-- Of which spent on imports: 13 — only when `hidden_resource grain_imports_13 factionwide`
-- Of which spent on imports: 14 — only when `hidden_resource grain_imports_14 factionwide`
-- Of which spent on imports: 15 — only when `hidden_resource grain_imports_15 factionwide`
-- Of which spent on imports: 16 (maximum reached) — only when `hidden_resource grain_imports_16 factionwide`
-
-</details>
+- Consumes 2 grain supply points from your faction. Any faction starts with 1 base grain supply point. Grain supply points can be increased by building grain supply chain
+- Current grain points: the card shows your empire's current figure
+- Of which spent on imports: the card shows your empire's current figure
 
 > **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately — this is not reversible by demolition in every case.
 
@@ -204,123 +115,63 @@ It’s almost enough to make one forget the astronomical costs. The coffers may 
 
 | | |
 |---|---|
+| Cost | 7,500 denarii |
+| Build time | 1 turn |
+| Minimum settlement | city |
+| Upgrades to | Huge Grain Import Network (Food trade) |
+
+**Requirements** — all of these must hold before this level can be built.
+
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- Your empire has grain points not yet spent on imports (and fewer than 16 already are)
+- No level of [Granary](/Tarnholm/ris-wiki/wiki/buildings-food_storage) is built or being built here
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Trading Port ([River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port) or [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/Tarnholm/ris-wiki/wiki/buildings-river_port) or above
+
+**What it does**
+
+- +6 population growth
+- +6 public order (happiness)
+- -20 taxable income
+- -2 trade income
+- Consumes 3 grain supply points from your faction. Any faction starts with 1 base grain supply point. Grain supply points can be increased by building grain supply chain
+- Current grain points: the card shows your empire's current figure
+- Of which spent on imports: the card shows your empire's current figure
+
+> **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately — this is not reversible by demolition in every case.
+
+## Huge Grain Import Network (Food trade)
+
+**Grain exports increase taxable income and provide a steady stream of wealth to the city.**
+
+Blessed is the land that feeds not only its own, but the whole empire.
+
+Some regions are so fertile that they produce grain in abundance. Exporting excess grain is a sure path to wealth, with gold flowing in as steadily as the grain flows out. And while other cities grow hungry and desperate, you get to count your profits, one coin at a time.
+
+| | |
+|---|---|
 | Cost | 10,000 denarii |
 | Build time | 1 turn |
 | Minimum settlement | large city |
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Direct Rule or Homeland
-- anywhere in your empire has the hidden resource `can_build_grain_imports` (`can_import_grain`)
-- Small Granary (Food trade) is not built here and not `building_present food_storage queued` (`not_granary`)
-- Local Market at Local Market or above is built here
-- Trading Port or River Port or above
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `nobuilding and direct_govs and can_import_grain and not_granary and building_present_min_level market market and water_transport`
-
-</details>
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- Your empire has grain points not yet spent on imports (and fewer than 16 already are)
+- No level of [Granary](/Tarnholm/ris-wiki/wiki/buildings-food_storage) is built or being built here
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) or above or [Inland Trade Centre](/Tarnholm/ris-wiki/wiki/buildings-river_port)
 
 **What it does**
 
-- population growth +6 to +8
-- happiness +6 to +8
+- +8 population growth
+- +8 public order (happiness)
 - -20 taxable income
-- trade base income -3 to -2
-- Consumes 3 grain supply points from your faction. \nAny faction starts with 1 base grain supply point. \nGrain supply points can be increased by building grain supply chain
-- Consumes 4 grain supply points from your faction. \nAny faction starts with 1 base grain supply point. \nGrain supply points can be increased by building grain supply chain
-
-<details>
-<summary>Show 66 effects that apply only in the circumstances shown</summary>
-
-- Current grain points: 1 — only when `hidden_resource grain_supply_1 factionwide`
-- Current grain points: 2 — only when `hidden_resource grain_supply_2 factionwide`
-- Current grain points: 3 — only when `hidden_resource grain_supply_3 factionwide`
-- Current grain points: 4 — only when `hidden_resource grain_supply_4 factionwide`
-- Current grain points: 5 — only when `hidden_resource grain_supply_5 factionwide`
-- Current grain points: 6 — only when `hidden_resource grain_supply_6 factionwide`
-- Current grain points: 7 — only when `hidden_resource grain_supply_7 factionwide`
-- Current grain points: 8 — only when `hidden_resource grain_supply_8 factionwide`
-- Current grain points: 9 — only when `hidden_resource grain_supply_9 factionwide`
-- Current grain points: 10 — only when `hidden_resource grain_supply_10 factionwide`
-- Current grain points: 11 — only when `hidden_resource grain_supply_11 factionwide`
-- Current grain points: 12 — only when `hidden_resource grain_supply_12 factionwide`
-- Current grain points: 13 — only when `hidden_resource grain_supply_13 factionwide`
-- Current grain points: 14 — only when `hidden_resource grain_supply_14 factionwide`
-- Current grain points: 15 — only when `hidden_resource grain_supply_15 factionwide`
-- Current grain points: 16 (maximum reached) — only when `hidden_resource grain_supply_16 factionwide`
-- Of which spent on imports: 0 — only when `hidden_resource grain_imports_0 factionwide`
-- Of which spent on imports: 1 — only when `hidden_resource grain_imports_1 factionwide`
-- Of which spent on imports: 2 — only when `hidden_resource grain_imports_2 factionwide`
-- Of which spent on imports: 3 — only when `hidden_resource grain_imports_3 factionwide`
-- Of which spent on imports: 4 — only when `hidden_resource grain_imports_4 factionwide`
-- Of which spent on imports: 5 — only when `hidden_resource grain_imports_5 factionwide`
-- Of which spent on imports: 6 — only when `hidden_resource grain_imports_6 factionwide`
-- Of which spent on imports: 7 — only when `hidden_resource grain_imports_7 factionwide`
-- Of which spent on imports: 8 — only when `hidden_resource grain_imports_8 factionwide`
-- Of which spent on imports: 9 — only when `hidden_resource grain_imports_9 factionwide`
-- Of which spent on imports: 10 — only when `hidden_resource grain_imports_10 factionwide`
-- Of which spent on imports: 11 — only when `hidden_resource grain_imports_11 factionwide`
-- Of which spent on imports: 12 — only when `hidden_resource grain_imports_12 factionwide`
-- Of which spent on imports: 13 — only when `hidden_resource grain_imports_13 factionwide`
-- Of which spent on imports: 14 — only when `hidden_resource grain_imports_14 factionwide`
-- Of which spent on imports: 15 — only when `hidden_resource grain_imports_15 factionwide`
-- Of which spent on imports: 16 (maximum reached) — only when `hidden_resource grain_imports_16 factionwide`
-- Current grain points: 1 — only when `hidden_resource grain_supply_1 factionwide`
-- Current grain points: 2 — only when `hidden_resource grain_supply_2 factionwide`
-- Current grain points: 3 — only when `hidden_resource grain_supply_3 factionwide`
-- Current grain points: 4 — only when `hidden_resource grain_supply_4 factionwide`
-- Current grain points: 5 — only when `hidden_resource grain_supply_5 factionwide`
-- Current grain points: 6 — only when `hidden_resource grain_supply_6 factionwide`
-- Current grain points: 7 — only when `hidden_resource grain_supply_7 factionwide`
-- Current grain points: 8 — only when `hidden_resource grain_supply_8 factionwide`
-- Current grain points: 9 — only when `hidden_resource grain_supply_9 factionwide`
-- Current grain points: 10 — only when `hidden_resource grain_supply_10 factionwide`
-- Current grain points: 11 — only when `hidden_resource grain_supply_11 factionwide`
-- Current grain points: 12 — only when `hidden_resource grain_supply_12 factionwide`
-- Current grain points: 13 — only when `hidden_resource grain_supply_13 factionwide`
-- Current grain points: 14 — only when `hidden_resource grain_supply_14 factionwide`
-- Current grain points: 15 — only when `hidden_resource grain_supply_15 factionwide`
-- Current grain points: 16 (maximum reached) — only when `hidden_resource grain_supply_16 factionwide`
-- Of which spent on imports: 0 — only when `hidden_resource grain_imports_0 factionwide`
-- Of which spent on imports: 1 — only when `hidden_resource grain_imports_1 factionwide`
-- Of which spent on imports: 2 — only when `hidden_resource grain_imports_2 factionwide`
-- Of which spent on imports: 3 — only when `hidden_resource grain_imports_3 factionwide`
-- Of which spent on imports: 4 — only when `hidden_resource grain_imports_4 factionwide`
-- Of which spent on imports: 5 — only when `hidden_resource grain_imports_5 factionwide`
-- Of which spent on imports: 6 — only when `hidden_resource grain_imports_6 factionwide`
-- Of which spent on imports: 7 — only when `hidden_resource grain_imports_7 factionwide`
-- Of which spent on imports: 8 — only when `hidden_resource grain_imports_8 factionwide`
-- Of which spent on imports: 9 — only when `hidden_resource grain_imports_9 factionwide`
-- Of which spent on imports: 10 — only when `hidden_resource grain_imports_10 factionwide`
-- Of which spent on imports: 11 — only when `hidden_resource grain_imports_11 factionwide`
-- Of which spent on imports: 12 — only when `hidden_resource grain_imports_12 factionwide`
-- Of which spent on imports: 13 — only when `hidden_resource grain_imports_13 factionwide`
-- Of which spent on imports: 14 — only when `hidden_resource grain_imports_14 factionwide`
-- Of which spent on imports: 15 — only when `hidden_resource grain_imports_15 factionwide`
-- Of which spent on imports: 16 (maximum reached) — only when `hidden_resource grain_imports_16 factionwide`
-
-</details>
+- -3 trade income
+- Consumes 4 grain supply points from your faction. Any faction starts with 1 base grain supply point. Grain supply points can be increased by building grain supply chain
+- Current grain points: the card shows your empire's current figure
+- Of which spent on imports: the card shows your empire's current figure
 
 > **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately — this is not reversible by demolition in every case.
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (7)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `any_transport` | `building_present_min_level river_port river_port1 or building_present_min_level port_buildings port or building_present_min_level hinterland_roads roads` |
-| `any_transport_2` | `building_present_min_level river_port river_port1 or building_present_min_level port_buildings port or building_present_min_level hinterland_roads paved_roads` |
-| `can_import_grain` | `hidden_resource can_build_grain_imports factionwide` |
-| `direct_govs` | `building_present governmentC or building_present governmentD` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_granary` | `not building_present food_storage and not building_present food_storage queued` |
-| `water_transport` | `building_present_min_level river_port river_port1 or building_present_min_level port_buildings port` |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

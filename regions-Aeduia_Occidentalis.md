@@ -35,19 +35,17 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**5** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-5) |
 | Terrain | [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills) |
 | Climate | [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic) |
+| Mine deposits | Coal (quantity 2), Iron (quantity 3) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (3)</summary>
+<summary>Which recruitment zones and homelands this region counts as (2)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Aeduian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#aeduian), [Gallic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallic), [Equestris early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#equestris-early) |
 | Cultural homeland | [Aeduian](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#aeduian) |
-| Geography and gating | Has mine deposits, Qty coal 2, Qty iron 3 |
 
 </details>
 

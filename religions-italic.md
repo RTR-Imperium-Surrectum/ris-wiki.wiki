@@ -2,12 +2,12 @@
 
 [← all beliefs](/Tarnholm/ris-wiki/wiki/religions) · [all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `italic`, in the Italic group. **59** of 1,312 regions · named as a people in **61** · **14** factions default to it
+Part of the Italic group. Held in **59** of 1,305 regions · its people live in **61** · the state belief of **14** factions
 
 
 ## Where it is on the map
 
-**59** of the 1,312 regions carry a `rel_italic_…` tag — **4.5%** of the map. What matters is whether it is the **majority** belief in the settlement or a **minority** one. The file records a finer number behind that, and it is not a percentage — the one place it shows is how much `religious_belief` a building generates, which is the table further down.
+**59** of the 1,305 regions hold this belief — **4.5%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -30,7 +30,7 @@ Internal token `italic`, in the Italic group. **59** of 1,312 regions · named a
 
 ## The people it belongs to
 
-**Italic** is named as a people living in **61** regions, 39 of them as the majority. Those shares sum to 100 and are a different measurement from the strength tier above; the two are not comparable.
+**Italic** people live in **61** regions, and are the majority in 39 of them. The share is of each region's population.
 
 <details>
 <summary>Where its people live (61)</summary>
@@ -101,11 +101,11 @@ Internal token `italic`, in the Italic group. **59** of 1,312 regions · named a
 
 </details>
 
-The two vocabularies do not line up exactly. **2** regions name this people but carry no belief tag for it — [Roman Rebels 1 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_1_Region), [Roman Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_2_Region). **0** carry the tag without naming the people. Which of the two the mod means as authoritative is **not determined**.
+In **2** regions its people live but do not hold the belief — [Roman Rebels 1 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_1_Region), [Roman Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Roman_Rebels_2_Region).
 
 ## Who follows it
 
-**14** of the 239 factions hold this as their state belief. Between them they hold **41** of the 1,306 settlements the campaign file places.
+**14** of the 239 factions hold this as their state belief. Between them they hold **41** settlements at the campaign start.
 
 <details>
 <summary>The 14 factions</summary>
@@ -129,13 +129,9 @@ The two vocabularies do not line up exactly. **2** regions name this people but 
 
 </details>
 
-The temples and government levels test a separate list, `faction_religion_italic`. It names **16** entries, 1 of which is a culture rather than a faction ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
-
-**The two files disagree.** The alias names [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians), whose faction block gives a different default religion.
-
 ## What builds it
 
-These building levels generate the belief in a region that already carries its tag, and the amount is what the tier decides. This is what the 1-4 tier is *for*.
+These buildings strengthen the belief where it is already held. How much they add depends on how strong it already is there: the columns run from a weak minority (**1**) to where it is the **majority**.
 
 | Where | 1 | 2 | 3 | majority |
 |---|---:|---:|---:|---:|
@@ -147,51 +143,37 @@ These building levels generate the belief in a region that already carries its t
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-2 further grants are made only where the belief is **not** already present — that is the conversion path, and it stops once the belief is there.
+These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
 
 | Where | What |
 |---|---|
 | [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | Italic belief +16 |
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | Italic belief +8 |
 
-### Spread by conversion — 41 lines
+### Other buildings that spread it
 
-Beyond the tier table, **41** further `religious_belief italic` lines grant it on conditions that are not about the tier — who owns the settlement, what government it has, whether the belief is present at all. These are the conversion and temple rules.
+These also add the belief, depending on who owns the settlement, what government it has, or whether the belief is already there.
 
-| Where | Lines | Amounts |
-|---|---:|---|
-| [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | 11 | +1, +2, +4, +6, +8, +10 |
-| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony), [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | 6 | +2, +4, +6, +8, +10, +16 |
-| [**Wooden Arena (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-amphitheatres), [**Arena (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-amphitheatres), [**Amphitheatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-amphitheatres), [**Colosseum (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-amphitheatres) | 5 | +1, +2, +3, +5, +8 |
-| [**Racing Course (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | 4 | +1, +2, +3 |
-| [**Town Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | 4 | +2, +5, +7, +9 |
-| [**Small School (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Great Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | 3 | +1, +2, +3 |
-| [**Public Baths (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Aqueduct (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Great Bathhouse (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) | 3 | +2, +4 |
-| [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court), [**Magnificent Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) | 2 | +1, +2 |
-| [**Amber Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) | 1 | +2 |
-| [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1 | +16 |
-| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1 | +16 |
-
-## What it gates
-
-_**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief. A
-belief is a number a settlement carries, not a key that opens anything._
-
-## Unrest and identity
-
-| | |
+| Where | Amounts |
 |---|---|
-| Group | Italic (`italic`) |
-| Character trait | `BeingItalic` |
-| Unrest against its own group | **0** |
-| Unrest against other groups | **0** |
-| Hidden at zero presence | yes |
-| Unrest message | “Italic culture is causing unrest in this settlement” |
+| [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | +1, +2, +4, +6, +8, +10 |
+| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony), [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +2, +4, +6, +8, +10, +16 |
+| [**Wooden Arena (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-amphitheatres), [**Arena (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-amphitheatres), [**Amphitheatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-amphitheatres), [**Colosseum (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-amphitheatres) | +1, +2, +3, +5, +8 |
+| [**Racing Course (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | +1, +2, +3 |
+| [**Town Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | +2, +5, +7, +9 |
+| [**Small School (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Great Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | +1, +2, +3 |
+| [**Public Baths (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Aqueduct (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health), [**Great Bathhouse (Sanitation)**](/Tarnholm/ris-wiki/wiki/buildings-health) | +2, +4 |
+| [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court), [**Magnificent Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) | +1, +2 |
+| [**Amber Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) | +2 |
+| [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | +16 |
+| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | +16 |
 
-Every one of the 51 beliefs RIS declares sets both multipliers to **0**. No belief in this mod creates unrest against another, whether they share a group or not — the religious tension of the base game is switched off across the board, and what the belief system is used for instead is the numbers above.
+## What it unlocks
+
+_**Nothing.** No building and no unit depends on a belief. Nor does any belief cause unrest against another in RIS, whether they share a group or not._
 
 ## Its group
 
-The **Italic** group (`italic`) holds this belief alone — no other belief names it.
+The **Italic** group holds this belief alone.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

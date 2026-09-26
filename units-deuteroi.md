@@ -16,7 +16,7 @@ The word Deuteroi means "the second ones" in ancient Greek. There is no safe evi
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 89% |
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 23 | `███·······` 26% |
@@ -24,8 +24,8 @@ The word Deuteroi means "the second ones" in ancient Greek. There is no safe evi
 |   · defence skill | 10 | `█·········` 5% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 9 | `███·······` 27% |
-| Discipline | low | |
-| Training | highly_trained | |
+| Discipline | Low | |
+| Training | Highly trained | |
 | Recruitment cost | 1,652 dn | `███·······` 29% |
 | Upkeep per turn | 605 dn | `████······` 43% |
 | Turns to recruit | 2 |  |
@@ -38,8 +38,7 @@ The word Deuteroi means "the second ones" in ancient Greek. There is no safe evi
 | Charge bonus | 0 | 0 |
 | Type | melee · blade | melee · simple |
 | Damage | piercing | piercing |
-| Attributes | spear · spear_bonus_8 · long_pike | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Long spear (bonus against cavalry, penalty against infantry) · +8 attack against cavalry · very long pike (phalanx) | — |
 
 ### Defence
 
@@ -49,31 +48,32 @@ The word Deuteroi means "the second ones" in ancient Greek. There is no safe evi
 | Armour | 10 | — |
 | Defence skill | 10 | — |
 | Shield | 3 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -4 / -1 / -6 / -1 |
-| Heat penalty | 1 |
 | Charge distance | 0 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.05 |
-| Formation: close / loose | 1 x 1 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 60 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Phalanx |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Collision mass per man (1.0 is normal) | 1.05 |
+| Spacing between men: close / loose | 1 × 1 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `frighten_mounted`, `hardy`
-
-</details>
 
 ## Who can recruit it
 
@@ -88,7 +88,7 @@ A further 8 factions can raise it in the provinces below.
 
 | Building | Also requires |
 |---|---|
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · [Deuteroi area of recruitment](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#deuteroi) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · [Deuteroi area of recruitment](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#deuteroi) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |

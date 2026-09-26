@@ -29,8 +29,6 @@ Even a small capital must keep its coin somewhere, lest it end up in the hands o
 
 Every city requires a secure place to store its wealth, and this small treasury ensures that tax revenue does not mysteriously vanish between collection and expenditure. Guarded by trusted officials (or at least the ones who haven't been caught yet), it holds the funds necessary for governance, military upkeep, and the occasional lavish festival to keep the people from rioting.
 
-_Wording varies by culture: 5 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 5,000 denarii |
@@ -40,27 +38,19 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of 13 factions, listed in the condition below
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the hidden resource `capital`
-- Direct Rule or Homeland
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { carthaginian, iberian, eastern, anatolian, illyrian, thracian, iranian, arab, indian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and hidden_resource capital and direct_govs`
-
-</details>
+- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
+- This settlement is your capital
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +1 trade income — only when `hidden_resource capital`
-- +5 taxable income — only when `hidden_resource capital`
-- +1 public order (law) — only when `hidden_resource capital`
-- Treasury bonuses only apply in your own current capital, if you moved your capital destroy it in the old capital. If you've captured another factions capital this is yours to plunder! — only when `not hidden_resource capital`
+- +1 trade income — only when this settlement is your capital
+- +5 taxable income — only when this settlement is your capital
+- +1 public order (law) — only when this settlement is your capital
+- Treasury bonuses only apply in your own current capital, if you moved your capital destroy it in the old capital. If you've captured another factions capital this is yours to plunder! — only when this settlement is not your capital
 
 </details>
 
@@ -76,8 +66,6 @@ As Rome expands, so too does its need for financial oversight. This treasury, re
 
 In Roman mythology, Saturn ruled during the Golden Age, and he continued to be associated with wealth. His temple housed the treasury, the aerarium, where the Roman Republic's reserves of gold and silver were stored. The state archives and the insignia and official scale for the weighing of metals were also housed there.
 
-_Wording varies by culture: 5 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 10,000 denarii |
@@ -87,27 +75,19 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of 13 factions, listed in the condition below
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the hidden resource `capital`
-- Direct Rule or Homeland
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { carthaginian, iberian, eastern, anatolian, illyrian, thracian, iranian, arab, indian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and hidden_resource capital and direct_govs`
-
-</details>
+- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
+- This settlement is your capital
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +2 trade income — only when `hidden_resource capital`
-- +10 taxable income — only when `hidden_resource capital`
-- +1 public order (law) — only when `hidden_resource capital`
-- Treasury bonuses only apply in your own current capital, if you moved your capital destroy it in the old capital. If you've captured another factions capital this is yours to plunder! — only when `not hidden_resource capital`
+- +2 trade income — only when this settlement is your capital
+- +10 taxable income — only when this settlement is your capital
+- +1 public order (law) — only when this settlement is your capital
+- Treasury bonuses only apply in your own current capital, if you moved your capital destroy it in the old capital. If you've captured another factions capital this is yours to plunder! — only when this settlement is not your capital
 
 </details>
 
@@ -123,8 +103,6 @@ Now housed within mighty vaults, the Republic’s wealth is greater than ever. T
 
 In Roman mythology, Saturn ruled during the Golden Age, and he continued to be associated with wealth. His temple housed the treasury, the aerarium, where the Roman Republic's reserves of gold and silver were stored. The state archives and the insignia and official scale for the weighing of metals were also housed there.
 
-_Wording varies by culture: 6 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 15,000 denarii |
@@ -134,27 +112,19 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of 13 factions, listed in the condition below
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the hidden resource `capital`
-- Direct Rule or Homeland
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { carthaginian, iberian, eastern, anatolian, illyrian, thracian, iranian, arab, indian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and hidden_resource capital and direct_govs`
-
-</details>
+- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
+- This settlement is your capital
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +2 trade income — only when `hidden_resource capital`
-- +15 taxable income — only when `hidden_resource capital`
-- +2 public order (law) — only when `hidden_resource capital`
-- Treasury bonuses only apply in your own current capital, if you moved your capital destroy it in the old capital. If you've captured another factions capital this is yours to plunder! — only when `not hidden_resource capital`
+- +2 trade income — only when this settlement is your capital
+- +15 taxable income — only when this settlement is your capital
+- +2 public order (law) — only when this settlement is your capital
+- Treasury bonuses only apply in your own current capital, if you moved your capital destroy it in the old capital. If you've captured another factions capital this is yours to plunder! — only when this settlement is not your capital
 
 </details>
 
@@ -168,8 +138,6 @@ Rome’s might is built on its wealth. And its wealth is built on everyone else�
 
 The Republic is no more; an Empire rises in its place. With provinces stretched across the known world, the imperial treasury overflows with tax revenues, war spoils, and tributes from humbled rulers. Coin flows like the Tiber, making sure that the legions are never unpaid, building monuments, and ensuring Rome’s eternal rule. Of course, with such great wealth comes even greater corruption, but what is Rome without a few scandals?
 
-_Wording varies by culture: 4 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 19,000 denarii |
@@ -178,38 +146,19 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of 13 factions, listed in the condition below
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the hidden resource `capital`
-- Direct Rule or Homeland
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { carthaginian, iberian, eastern, anatolian, illyrian, thracian, iranian, arab, indian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and hidden_resource capital and direct_govs`
-
-</details>
+- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
+- This settlement is your capital
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in some circumstances</summary>
 
-- +3 trade income — only when `hidden_resource capital`
-- +20 taxable income — only when `hidden_resource capital`
-- +2 public order (law) — only when `hidden_resource capital`
-- Treasury bonuses only apply in your own current capital, if you moved your capital destroy it in the old capital. If you've captured another factions capital this is yours to plunder! — only when `not hidden_resource capital`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (2)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `direct_govs` | `building_present governmentC or building_present governmentD` |
-| `nobuilding` | `not hidden_resource nobuild` |
+- +3 trade income — only when this settlement is your capital
+- +20 taxable income — only when this settlement is your capital
+- +2 public order (law) — only when this settlement is your capital
+- Treasury bonuses only apply in your own current capital, if you moved your capital destroy it in the old capital. If you've captured another factions capital this is yours to plunder! — only when this settlement is not your capital
 
 </details>
 

@@ -43,18 +43,9 @@ Though modest in size, it keeps both bellies and markets content, ensuring there
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the dates resource
-- no building tagged `rural_exploits` is built or queued here (`no_other_rural_exploits`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and resource dates and no_other_rural_exploits and requires_gov`
-
-</details>
+- The region has [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
+- Only one rural industry building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -81,17 +72,8 @@ With alcohol now in the offering, expect more caravans to stop by and perhaps li
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the dates resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and resource dates and requires_gov`
-
-</details>
+- The region has [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -99,11 +81,11 @@ With alcohol now in the offering, expect more caravans to stop by and perhaps li
 - +1 trade income
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +1 population growth — only when `not hidden_resource irrigation_oasis`
-- +2 population growth — only when `hidden_resource irrigation_oasis`
-- Additional growth bonus 0.5% due to this being an oasis region — only when `hidden_resource irrigation_oasis`
+- +1 population growth — only when the region's water source is not [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
+- +2 population growth — only when the region's water source is [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
+- Additional growth bonus 0.5% due to this being an oasis region — only when the region's water source is [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
 
 </details>
 
@@ -131,17 +113,8 @@ The workers toil, the palms sway, and the wealth flows in. Just don’t let the 
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the dates resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and resource dates and requires_gov`
-
-</details>
+- The region has [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -149,23 +122,11 @@ The workers toil, the palms sway, and the wealth flows in. Just don’t let the 
 - +2 trade income
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +1 population growth — only when `not hidden_resource irrigation_oasis`
-- +2 population growth — only when `hidden_resource irrigation_oasis`
-- Additional growth bonus 0.5% due to this being an oasis region — only when `hidden_resource irrigation_oasis`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (3)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
+- +1 population growth — only when the region's water source is not [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
+- +2 population growth — only when the region's water source is [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
+- Additional growth bonus 0.5% due to this being an oasis region — only when the region's water source is [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
 
 </details>
 

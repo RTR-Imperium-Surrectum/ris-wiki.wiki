@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 32
 
 ## Description
 
@@ -16,6 +16,7 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `██········` 23% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 32 | `█████████·` 94% |
 | Defence | 35 | `██████····` 59% |
@@ -23,11 +24,9 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 4,610 dn | `██████████` 95% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 1,237 dn | `██████████` 97% |
-| Turns to recruit | 4 |  |
 
 ### Weapons
 
@@ -37,8 +36,6 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 | Charge bonus | 32 | 31 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -48,31 +45,32 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 | Armour | 16 | — |
 | Defence skill | 15 | — |
 | Shield | 4 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | armoured horse |
 | Ground: scrub / sand / forest / snow | -6 / -1 / -8 / -1 |
-| Heat penalty | 5 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 5 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina · Powerful charge
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`, `power_charge`
-
-</details>
 
 ## Where to hire it
 
@@ -89,8 +87,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Agathyrsia](/Tarnholm/ris-wiki/wiki/regions-Agathyrsia) · [Androphagia](/Tarnholm/ris-wiki/wiki/regions-Androphagia) · [Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Skythia) · [Borysthenes](/Tarnholm/ris-wiki/wiki/regions-Borysthenes) · [Boudinia-Gelonia](/Tarnholm/ris-wiki/wiki/regions-Boudinia-Gelonia) · [Gerrhoia](/Tarnholm/ris-wiki/wiki/regions-Gerrhoia) · [Hesperos Georgike Skythia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Georgike_Skythia) · [Hylaia](/Tarnholm/ris-wiki/wiki/regions-Hylaia) · [Kallippidia-Alazonia](/Tarnholm/ris-wiki/wiki/regions-Kallippidia-Alazonia) · [Megale Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Megale_Chersonesos) · [Nomadike Skythia](/Tarnholm/ris-wiki/wiki/regions-Nomadike_Skythia) · [Notia Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Notia_Basilike_Skythia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -16,6 +16,7 @@ These Judaean mercenaries are tough, disciplined men who are used to hardship an
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 8 | `███·······` 31% |
 | Defence | 39 | `███████···` 72% |
@@ -23,11 +24,9 @@ These Judaean mercenaries are tough, disciplined men who are used to hardship an
 |   · defence skill | 24 | `███████···` 68% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | untrained | |
-| Recruitment cost | 2,652 dn | `████████··` 75% |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Upkeep per turn | 647 dn | `█████·····` 52% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -40,8 +39,7 @@ These Judaean mercenaries are tough, disciplined men who are used to hardship an
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | light_spear · spear_bonus_8 |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
 
 ### Defence
 
@@ -51,30 +49,32 @@ These Judaean mercenaries are tough, disciplined men who are used to hardship an
 | Armour | 10 | — |
 | Defence skill | 24 | — |
 | Shield | 5 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 1.21 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Good stamina
 
-<details>
-<summary>The full attribute list (6)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `mercenary_unit`, `hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -91,8 +91,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Ake](/Tarnholm/ris-wiki/wiki/regions-Ake) · [Ashdud](/Tarnholm/ris-wiki/wiki/regions-Ashdud) · [Ashqalon](/Tarnholm/ris-wiki/wiki/regions-Ashqalon) · [Boreia Palaistine](/Tarnholm/ris-wiki/wiki/regions-Boreia_Palaistine) · [Gaulanitis](/Tarnholm/ris-wiki/wiki/regions-Gaulanitis) · [Gazaia](/Tarnholm/ris-wiki/wiki/regions-Gazaia) · [Idoumaia](/Tarnholm/ris-wiki/wiki/regions-Idoumaia) · [Ioudaia](/Tarnholm/ris-wiki/wiki/regions-Ioudaia) · [Paralia](/Tarnholm/ris-wiki/wiki/regions-Paralia) · [Shamerayin](/Tarnholm/ris-wiki/wiki/regions-Shamerayin)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

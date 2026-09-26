@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** light · **Category:** infantry
+**Class:** light · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -16,6 +16,7 @@ The infamous Harian terrors of the night. Weapons, shields and bodies painted pi
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 29 | `████······` 41% |
@@ -23,11 +24,9 @@ The infamous Harian terrors of the night. Weapons, shields and bodies painted pi
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | untrained | |
-| Recruitment cost | 2,446 dn | `███████···` 68% |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Upkeep per turn | 597 dn | `████······` 40% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -40,8 +39,7 @@ The infamous Harian terrors of the night. Weapons, shields and bodies painted pi
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 3 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -51,30 +49,32 @@ The infamous Harian terrors of the night. Weapons, shields and bodies painted pi
 | Armour | 1 | — |
 | Defence skill | 23 | — |
 | Shield | 5 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1.2 x 1.4 / 2.4 x 2.8 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.92 |
+| Spacing between men: close / loose | 1.2 × 1.4 m / 2.4 × 2.8 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Frighten nearby enemy infantry · Very good stamina
 
-<details>
-<summary>The full attribute list (7)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `frighten_foot`, `frighten_mounted`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -91,8 +91,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Atmonia Vetus](/Tarnholm/ris-wiki/wiki/regions-Atmonia_Vetus) · [Bastarnia Vetus](/Tarnholm/ris-wiki/wiki/regions-Bastarnia_Vetus) · [Burgundia](/Tarnholm/ris-wiki/wiki/regions-Burgundia) · [Buria](/Tarnholm/ris-wiki/wiki/regions-Buria) · [Didunia](/Tarnholm/ris-wiki/wiki/regions-Didunia) · [Haria](/Tarnholm/ris-wiki/wiki/regions-Haria) · [Helisia](/Tarnholm/ris-wiki/wiki/regions-Helisia) · [Helveconia](/Tarnholm/ris-wiki/wiki/regions-Helveconia) · [Hirria](/Tarnholm/ris-wiki/wiki/regions-Hirria) · [Manimia](/Tarnholm/ris-wiki/wiki/regions-Manimia) · [Naharvalia](/Tarnholm/ris-wiki/wiki/regions-Naharvalia) · [Sciria](/Tarnholm/ris-wiki/wiki/regions-Sciria) · [Sidonia Vetus](/Tarnholm/ris-wiki/wiki/regions-Sidonia_Vetus) · [Varinia](/Tarnholm/ris-wiki/wiki/regions-Varinia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

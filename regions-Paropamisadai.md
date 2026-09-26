@@ -36,19 +36,17 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**4** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-4) |
 | Terrain | [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains) |
 | Climate | [Cold semi arid](/Tarnholm/ris-wiki/wiki/tags-climate#cold-semi-arid) |
-| Irrigation | [Irrigation springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-springs) |
+| Water source | [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs) |
+| Mine deposits | Silver (quantity 2), Tin (quantity 1) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (2)</summary>
+<summary>Which recruitment zones and homelands this region counts as (1)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Persian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#persian), [Asian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#asian) |
-| Geography and gating | Has mine deposits, Qty silver 2, Qty tin 1 |
 
 </details>
 

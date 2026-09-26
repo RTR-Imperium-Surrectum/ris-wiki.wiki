@@ -38,21 +38,19 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**7** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-7) |
 | Terrain | [River valley](/Tarnholm/ris-wiki/wiki/tags-terrain#river-valley) |
 | Climate | [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) |
-| Irrigation | [Irrigation lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-lake) |
-| Port | [Port level 1](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-1) |
+| Water source | [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) |
+| Port | [Natural harbour up to Trade Port](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port) |
+| Mine deposits | Lead (quantity 2), Tin (quantity 1), Iron (quantity 3) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (3)</summary>
+<summary>Which recruitment zones and homelands this region counts as (2)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Etruscan](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#etruscan), [Gallica early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gallica-early) |
 | Specialty recruitment | [Camillan](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#camillan) |
-| Geography and gating | `italy`, N italy, Has mine deposits, Qty lead 2, Qty tin 1, Qty iron 3 |
 
 </details>
 

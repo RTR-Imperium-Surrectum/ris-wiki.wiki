@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_late_praetorian_info.png" alt="Late Praetorian Cohort info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_late_praetorian.png" alt="Late Praetorian Cohort unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** infantry
+**Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
 **Reforms:** Unlocked by [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_
 
@@ -16,6 +16,7 @@ This unit represents the Praetorians from the mid-1st century AD onwards. These 
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 51 | `██████████` 95% |
@@ -23,8 +24,8 @@ This unit represents the Praetorians from the mid-1st century AD onwards. These 
 |   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 7 | `█████████·` 92% |
 | Morale | 13 | `███████···` 71% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 1,907 dn | `████······` 44% |
 | Upkeep per turn | 698 dn | `██████····` 64% |
 | Turns to recruit | 4 |  |
@@ -40,8 +41,7 @@ This unit represents the Praetorians from the mid-1st century AD onwards. These 
 | Projectile | pilum_imperial | — |
 | Range | 40 | — |
 | Ammunition | 1 | — |
-| Attributes | ap · prec | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Armour-piercing (counts only half the target's armour) · used just before charging into combat | — |
 
 ### Defence
 
@@ -51,45 +51,35 @@ This unit represents the Praetorians from the mid-1st century AD onwards. These 
 | Armour | 16 | — |
 | Defence skill | 28 | — |
 | Shield | 7 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -2 / 0 / -2 |
-| Heat penalty | 5 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Testudo |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 5 |
+| Collision mass per man (1.0 is normal) | 1.41 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `no_custom`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
-A core roster unit for 4 factions, each able to raise it anywhere they hold the right building:
-
-[Roman Rebels `roman_rebels_1`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Roman Rebels `roman_rebels_2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) · [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)
-
-<details>
-<summary>Exactly what a settlement must have, route by route (2)</summary>
-
-| Building | Also requires |
-|---|---|
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 3 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) |
-
-</details>
+No building recruits this unit: every route to it needs [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms), a reform that is switched off in this version.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

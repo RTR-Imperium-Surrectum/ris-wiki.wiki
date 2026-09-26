@@ -32,7 +32,7 @@ As the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period, Ly
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 29 | `████······` 41% |
@@ -40,11 +40,9 @@ As the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period, Ly
 |   · defence skill | 19 | `█████·····` 45% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 2,538 dn | `███████···` 72% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 619 dn | `█████·····` 48% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -57,8 +55,7 @@ As the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period, Ly
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 5 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -68,31 +65,32 @@ As the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period, Ly
 | Armour | 10 | — |
 | Defence skill | 19 | — |
 | Shield | 0 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | 1 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.08 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Collision mass per man (1.0 is normal) | 1.08 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -111,8 +109,5 @@ Some pools additionally restrict it to [Ptolemaic Empire](/Tarnholm/ris-wiki/wik
 [Arinna](/Tarnholm/ris-wiki/wiki/regions-Arinna) · [Kos](/Tarnholm/ris-wiki/wiki/regions-Kos) · [Lykia](/Tarnholm/ris-wiki/wiki/regions-Lykia) · [Myros](/Tarnholm/ris-wiki/wiki/regions-Myros) · [Notios Rhodos](/Tarnholm/ris-wiki/wiki/regions-Notios_Rhodos) · [Phaselia](/Tarnholm/ris-wiki/wiki/regions-Phaselia) · [Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos) · [Telmessis](/Tarnholm/ris-wiki/wiki/regions-Telmessis) · [Tlawa](/Tarnholm/ris-wiki/wiki/regions-Tlawa) · [Tsenmure](/Tarnholm/ris-wiki/wiki/regions-Tsenmure) · [Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

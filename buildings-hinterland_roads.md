@@ -28,8 +28,6 @@ These minor roads have been made usable by the military only where necessary, an
 
 Military engineers improve these ancient ways a little with simple bridges, a stony roadbed in marshy spots and by cutting back vegetation. They are not ideal but are certainly better than nothing.
 
-_Wording varies by culture: 3 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 2,500 denarii |
@@ -39,26 +37,17 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and requires_gov`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - roads at level 0
-- taxable income -5 to -1, scaling with settlement size
+- taxable income -5 to -1, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
+<summary>Show 1 effect that apply only in some circumstances</summary>
 
-- Due to extreme climate this building's effects are disabled during winter — only when `not disabling_in_winter`
+- Due to extreme climate this building's effects are disabled during winter — only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
 
 </details>
 
@@ -67,8 +56,6 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 ![Paved Roads](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__paved_roads.png)
 
 These improved roads allow armies to assemble and then meet approaching enemies swiftly. Paved roads are built for military use first and foremost. They are carefully surveyed and constructed, often including cuttings and extensive causeways. They will not degenerate into muddy rivers in winter or dusty tracks in summer, no matter how hard the usage.
-
-_Wording varies by culture: 2 versions of this description exist in the game files._
 
 | | |
 |---|---|
@@ -79,26 +66,18 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is not one of `scythian, germanic, brittonic, libyan`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `not factions { scythian, germanic, brittonic, libyan, } and nobuilding and requires_gov`
-
-</details>
+- You do not play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) or [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) faction
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - roads at level 1
-- taxable income -10 to -5, scaling with settlement size
+- taxable income -10 to -5, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
+<summary>Show 1 effect that apply only in some circumstances</summary>
 
-- Due to extreme climate this building's effects are disabled during winter — only when `not disabling_in_winter`
+- Due to extreme climate this building's effects are disabled during winter — only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
 
 </details>
 
@@ -112,8 +91,6 @@ These Roman roads allow swift movement by large armies to defend the Empire. As 
 
 The straight-line simplicity of these roads hides the genius that has gone into their careful construction (few other nations can match Roman engineering), as they can carry almost limitless military traffic.
 
-_Wording varies by culture: 3 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 7,500 denarii |
@@ -122,39 +99,18 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of `roman, greek, w_hellenistic, e_hellenistic, anatolian, eastern, iranian, carthaginian`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { roman, greek, w_hellenistic, e_hellenistic, anatolian, eastern, iranian, carthaginian, } and nobuilding and requires_gov`
-
-</details>
+- You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) or [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - roads at level 2
-- taxable income -12 to -8, scaling with settlement size
+- taxable income -12 to -8, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
+<summary>Show 1 effect that apply only in some circumstances</summary>
 
-- Due to extreme climate this building's effects are disabled during winter — only when `not disabling_in_winter`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (4)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `disabling_in_winter` | `not_extreme_cold or not major_event "winter"` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_extreme_cold` | `not hidden_resource sub_artic and not hidden_resource alpine` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
+- Due to extreme climate this building's effects are disabled during winter — only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
 
 </details>
 

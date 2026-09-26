@@ -30,7 +30,7 @@ Centuries later, an epitaph from Gaza, written in elegiac form for a late Cretan
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 45 | `█████████·` 87% |
@@ -38,11 +38,9 @@ Centuries later, an epitaph from Gaza, written in elegiac form for a late Cretan
 |   · defence skill | 29 | `█████████·` 91% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 2,788 dn | `████████··` 79% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 680 dn | `██████····` 62% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -52,8 +50,7 @@ Centuries later, an epitaph from Gaza, written in elegiac form for a late Cretan
 | Charge bonus | 15 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | light_spear · spear_bonus_8 | — |
-| Min delay between blows | 25 | — |
+| Properties | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry | — |
 
 ### Defence
 
@@ -63,31 +60,32 @@ Centuries later, an epitaph from Gaza, written in elegiac form for a late Cretan
 | Armour | 11 | — |
 | Defence skill | 29 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -1 / -1 / -4 / -1 |
-| Heat penalty | 2 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.26 |
-| Formation: close / loose | 1 x 1.05 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 2 |
+| Collision mass per man (1.0 is normal) | 1.26 |
+| Spacing between men: close / loose | 1 × 1.05 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -106,8 +104,5 @@ Some pools additionally restrict it to [Sparta](/Tarnholm/ris-wiki/wiki/factions
 [Anatolike Kyklades](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Kyklades) · [Apteraia](/Tarnholm/ris-wiki/wiki/regions-Apteraia) · [Dytike Kyklades](/Tarnholm/ris-wiki/wiki/regions-Dytike_Kyklades) · [Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gortynia) · [Hierapytnia](/Tarnholm/ris-wiki/wiki/regions-Hierapytnia) · [Ida](/Tarnholm/ris-wiki/wiki/regions-Ida) · [Itania](/Tarnholm/ris-wiki/wiki/regions-Itania) · [Kalliste](/Tarnholm/ris-wiki/wiki/regions-Kalliste) · [Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis) · [Lakonikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Lakonikos_Kolpos) · [Latia](/Tarnholm/ris-wiki/wiki/regions-Latia) · [Lemnos](/Tarnholm/ris-wiki/wiki/regions-Lemnos) · [Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lyttos) · [Minoa](/Tarnholm/ris-wiki/wiki/regions-Minoa) · [Polyrhen](/Tarnholm/ris-wiki/wiki/regions-Polyrhen) · [Rithymna](/Tarnholm/ris-wiki/wiki/regions-Rithymna) · [Skyros](/Tarnholm/ris-wiki/wiki/regions-Skyros)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -16,6 +16,7 @@ These Celts were warriors, respected by all major powers of the Mediterranean. T
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 17 | `█████████·` 90% |
 | Charge bonus | 31 | `█████████·` 92% |
 | Defence | 28 | `████······` 39% |
@@ -23,11 +24,9 @@ These Celts were warriors, respected by all major powers of the Mediterranean. T
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | untrained | |
-| Recruitment cost | 2,858 dn | `████████··` 81% |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Upkeep per turn | 697 dn | `██████····` 64% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -37,8 +36,7 @@ These Celts were warriors, respected by all major powers of the Mediterranean. T
 | Charge bonus | 31 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | light_spear · spear_bonus_8 | — |
-| Min delay between blows | 25 | — |
+| Properties | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry | — |
 
 ### Defence
 
@@ -48,30 +46,32 @@ These Celts were warriors, respected by all major powers of the Mediterranean. T
 | Armour | 2 | — |
 | Defence skill | 21 | — |
 | Shield | 5 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -2 / 0 / -4 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1.1 x 1.3 / 2.2 x 2.6 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.92 |
+| Spacing between men: close / loose | 1.1 × 1.3 m / 2.2 × 2.6 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Frighten nearby enemy infantry · Warcry improves attack · Very good stamina
 
-<details>
-<summary>The full attribute list (8)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `frighten_foot`, `warcry`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -90,8 +90,5 @@ Every pool offering it is restricted. Only these factions can hire it:
 [Athesia](/Tarnholm/ris-wiki/wiki/regions-Athesia) · [Boia](/Tarnholm/ris-wiki/wiki/regions-Boia) · [Boia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Boia_Occidentalis) · [Cenomania](/Tarnholm/ris-wiki/wiki/regions-Cenomania) · [Cenomania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Cenomania_Meridionalis) · [Insubria](/Tarnholm/ris-wiki/wiki/regions-Insubria) · [Insubria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Insubria_Meridionalis) · [Lingonia Cisalpina](/Tarnholm/ris-wiki/wiki/regions-Lingonia_Cisalpina) · [Maricia-Laevia](/Tarnholm/ris-wiki/wiki/regions-Maricia-Laevia) · [Septem Maria](/Tarnholm/ris-wiki/wiki/regions-Septem_Maria) · [Taurinia](/Tarnholm/ris-wiki/wiki/regions-Taurinia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

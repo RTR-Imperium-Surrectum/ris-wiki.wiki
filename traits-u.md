@@ -45,42 +45,42 @@ Appears on family members — generals, governors, leaders · **8** levels.
 Retinue whose arrival is tied to this trait: [Mistress](/Tarnholm/ris-wiki/wiki/ancillaries-m#mistress).
 
 <details>
-<summary>How it is gained — 32 triggers, on marriage, when offered for adoption, when offered for marriage, lesser general offered for adoption</summary>
+<summary>How it is gained — on marriage, when offered for adoption, when offered for marriage, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on marriage | +1 | 100% | `Trait UglyWife > 0 and Trait IgnorantWife > 0 and Trait InteligentWife < 1 and Trait CharmingWife < 1 and Trait WifelyStats < 1` |
-| on marriage | +2 | 100% | `Trait UglyWife > 0 and Trait IgnorantWife < 1 and Trait InteligentWife < 1 and Trait CharmingWife < 1 and Trait WifelyStats < 1` |
-| on marriage | +3 | 100% | `Trait UglyWife > 0 and Trait InteligentWife > 0 and Trait IgnorantWife < 1 and Trait CharmingWife < 1 and Trait WifelyStats < 1` |
-| on marriage | +4 | 100% | `Trait IgnorantWife > 0 and Trait CharmingWife > 0 and Trait InteligentWife < 1 and Trait UglyWife < 1 and Trait WifelyStats < 1` |
-| on marriage | +5 | 100% | `Trait CharmingWife > 0 and Trait IgnorantWife < 1 and Trait InteligentWife < 1 and Trait UglyWife < 1 and Trait WifelyStats < 1` |
-| on marriage | +6 | 100% | `Trait CharmingWife > 0 and Trait InteligentWife > 0 and Trait UglyWife < 1 and Trait IgnorantWife < 1 and Trait WifelyStats < 1` |
-| on marriage | +7 | 100% | `Trait CharmingWife < 1 and Trait IgnorantWife > 0 and Trait UglyWife < 1 and Trait InteligentWife < 1 and Trait WifelyStats < 1` |
-| on marriage | +8 | 100% | `Trait CharmingWife < 1 and Trait InteligentWife > 0 and Trait IgnorantWife < 1 and Trait UglyWife < 1 and Trait WifelyStats < 1` |
-| when offered for adoption | +1 | 100% | `Trait UglyWife > 0 and Trait IgnorantWife > 0 and Trait InteligentWife < 1 and Trait CharmingWife < 1 and Trait WifelyStats < 1` |
-| when offered for adoption | +2 | 100% | `Trait UglyWife > 0 and Trait IgnorantWife < 1 and Trait InteligentWife < 1 and Trait CharmingWife < 1 and Trait WifelyStats < 1` |
-| when offered for adoption | +3 | 100% | `Trait UglyWife > 0 and Trait InteligentWife > 0 and Trait IgnorantWife < 1 and Trait CharmingWife < 1 and Trait WifelyStats < 1` |
-| when offered for adoption | +4 | 100% | `Trait IgnorantWife > 0 and Trait CharmingWife > 0 and Trait InteligentWife < 1 and Trait UglyWife < 1 and Trait WifelyStats < 1` |
-| when offered for adoption | +5 | 100% | `Trait CharmingWife > 0 and Trait IgnorantWife < 1 and Trait InteligentWife < 1 and Trait UglyWife < 1 and Trait WifelyStats < 1` |
-| when offered for adoption | +6 | 100% | `Trait CharmingWife > 0 and Trait InteligentWife > 0 and Trait UglyWife < 1 and Trait IgnorantWife < 1 and Trait WifelyStats < 1` |
-| when offered for adoption | +7 | 100% | `Trait CharmingWife < 1 and Trait IgnorantWife > 0 and Trait UglyWife < 1 and Trait InteligentWife < 1 and Trait WifelyStats < 1` |
-| when offered for adoption | +8 | 100% | `Trait CharmingWife < 1 and Trait InteligentWife > 0 and Trait IgnorantWife < 1 and Trait UglyWife < 1 and Trait WifelyStats < 1` |
-| when offered for marriage | +1 | 100% | `Trait UglyWife > 0 and Trait IgnorantWife > 0 and Trait InteligentWife < 1 and Trait CharmingWife < 1 and Trait WifelyStats < 1` |
-| when offered for marriage | +2 | 100% | `Trait UglyWife > 0 and Trait IgnorantWife < 1 and Trait InteligentWife < 1 and Trait CharmingWife < 1 and Trait WifelyStats < 1` |
-| when offered for marriage | +3 | 100% | `Trait UglyWife > 0 and Trait InteligentWife > 0 and Trait IgnorantWife < 1 and Trait CharmingWife < 1 and Trait WifelyStats < 1` |
-| when offered for marriage | +4 | 100% | `Trait IgnorantWife > 0 and Trait CharmingWife > 0 and Trait InteligentWife < 1 and Trait UglyWife < 1 and Trait WifelyStats < 1` |
-| when offered for marriage | +5 | 100% | `Trait CharmingWife > 0 and Trait IgnorantWife < 1 and Trait InteligentWife < 1 and Trait UglyWife < 1 and Trait WifelyStats < 1` |
-| when offered for marriage | +6 | 100% | `Trait CharmingWife > 0 and Trait InteligentWife > 0 and Trait UglyWife < 1 and Trait IgnorantWife < 1 and Trait WifelyStats < 1` |
-| when offered for marriage | +7 | 100% | `Trait CharmingWife < 1 and Trait IgnorantWife > 0 and Trait UglyWife < 1 and Trait InteligentWife < 1 and Trait WifelyStats < 1` |
-| when offered for marriage | +8 | 100% | `Trait CharmingWife < 1 and Trait InteligentWife > 0 and Trait IgnorantWife < 1 and Trait UglyWife < 1 and Trait WifelyStats < 1` |
-| lesser general offered for adoption | +1 | 100% | `Trait UglyWife > 0 and Trait IgnorantWife > 0 and Trait InteligentWife < 1 and Trait CharmingWife < 1 and Trait WifelyStats < 1` |
-| lesser general offered for adoption | +2 | 100% | `Trait UglyWife > 0 and Trait IgnorantWife < 1 and Trait InteligentWife < 1 and Trait CharmingWife < 1 and Trait WifelyStats < 1` |
-| lesser general offered for adoption | +3 | 100% | `Trait UglyWife > 0 and Trait InteligentWife > 0 and Trait IgnorantWife < 1 and Trait CharmingWife < 1 and Trait WifelyStats < 1` |
-| lesser general offered for adoption | +4 | 100% | `Trait IgnorantWife > 0 and Trait CharmingWife > 0 and Trait InteligentWife < 1 and Trait UglyWife < 1 and Trait WifelyStats < 1` |
-| lesser general offered for adoption | +5 | 100% | `Trait CharmingWife > 0 and Trait IgnorantWife < 1 and Trait InteligentWife < 1 and Trait UglyWife < 1 and Trait WifelyStats < 1` |
-| lesser general offered for adoption | +6 | 100% | `Trait CharmingWife > 0 and Trait InteligentWife > 0 and Trait UglyWife < 1 and Trait IgnorantWife < 1 and Trait WifelyStats < 1` |
-| lesser general offered for adoption | +7 | 100% | `Trait CharmingWife < 1 and Trait IgnorantWife > 0 and Trait UglyWife < 1 and Trait InteligentWife < 1 and Trait WifelyStats < 1` |
-| lesser general offered for adoption | +8 | 100% | `Trait CharmingWife < 1 and Trait InteligentWife > 0 and Trait IgnorantWife < 1 and Trait UglyWife < 1 and Trait WifelyStats < 1` |
+| on marriage | +1 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| on marriage | +2 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| on marriage | +3 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| on marriage | +4 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| on marriage | +5 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| on marriage | +6 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| on marriage | +7 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| on marriage | +8 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for adoption | +2 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for adoption | +3 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for adoption | +4 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for adoption | +5 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for adoption | +6 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for adoption | +7 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for adoption | +8 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for marriage | +2 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for marriage | +3 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for marriage | +4 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for marriage | +5 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for marriage | +6 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for marriage | +7 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for marriage | +8 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +2 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +3 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +4 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +5 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +6 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +7 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +8 | 100% | does not have [Ugly, Ignorant Wife](/Tarnholm/ris-wiki/wiki/traits-u#ugly-ignorant-wife) (plus hidden conditions) |
 
 </details>
 
@@ -95,16 +95,16 @@ Appears on family members — generals, governors, leaders · pulls against [Hap
 > This man’s patience is wearing thin with your latest orders, which he sees as borderline abusive. He’s uncomfortable with the harshness and might even be quietly undermining your commands. He’s not a fan of cruelty, and his unhappiness is starting to show.
 
 <details>
-<summary>How it is gained — 6 triggers, after a battle, ending a turn in a settlement, enslave population, exterminate population</summary>
+<summary>How it is gained — after a battle, ending a turn in a settlement, on enslaving a captured city, on exterminating a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 15% | `Trait Lenient > 0 and CharacterIsLocal and WonBattle` |
-| after a battle | +1 | 50% | `IsGeneral and CharacterIsLocal and WonBattle and Trait Lenient > 0 and PercentageEnemyKilled > 50 and Trait Temperament < 4` |
-| after a battle | +1 | 20% | `IsGeneral and CharacterIsLocal and WonBattle and Trait Lenient > 0 and PercentageEnemyKilled > 50 and Trait Temperament < 4` |
-| ending a turn in a settlement | +1 | 3% | `Trait Lenient > 0 and GovernorTaxLevel >= tax_high and CharacterIsLocal and not IsFactionLeader` |
-| enslave population | +1 | 4% | `Trait Lenient > 0 and CharacterIsLocal and not IsFactionLeader` |
-| exterminate population | +8 | 60% | `Trait Lenient > 0 and CharacterIsLocal and not IsFactionLeader and Trait Selflessness > 3` |
+| after a battle | +1 | 15% | has [Lenient Supervisor](/Tarnholm/ris-wiki/wiki/traits-l#lenient-supervisor) · in his own faction's lands · won the battle |
+| after a battle | +1 | 50% | is a general · in his own faction's lands · won the battle · has [Lenient Supervisor](/Tarnholm/ris-wiki/wiki/traits-l#lenient-supervisor) · killed over 50% of the enemy (plus hidden conditions) |
+| after a battle | +1 | 20% | is a general · in his own faction's lands · won the battle · has [Lenient Supervisor](/Tarnholm/ris-wiki/wiki/traits-l#lenient-supervisor) · killed over 50% of the enemy (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 3% | has [Lenient Supervisor](/Tarnholm/ris-wiki/wiki/traits-l#lenient-supervisor) · taxes at High or above · in his own faction's lands · is not the faction leader |
+| on enslaving a captured city | +1 | 4% | has [Lenient Supervisor](/Tarnholm/ris-wiki/wiki/traits-l#lenient-supervisor) · in his own faction's lands · is not the faction leader |
+| on exterminating a captured city | +8 | 60% | has [Lenient Supervisor](/Tarnholm/ris-wiki/wiki/traits-l#lenient-supervisor) · in his own faction's lands · is not the faction leader (plus hidden conditions) |
 
 </details>
 
@@ -151,47 +151,47 @@ Appears on family members — generals, governors, leaders · **9** levels.
 </details>
 
 <details>
-<summary>How it is gained — 37 triggers, after a battle, at the start of the character's turn, character selected, at the end of the character's turn (36 remove points)</summary>
+<summary>How it is gained and lost — after a battle, at the start of the character's turn, when selected, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | loses1 | 100% | `Trait Under_Siege = 1 and WonBattle and I_ConflictType SallyBesieger` |
-| after a battle | loses2 | 100% | `Trait Under_Siege = 2 and WonBattle and I_ConflictType SallyBesieger` |
-| after a battle | loses3 | 100% | `Trait Under_Siege = 3 and WonBattle and I_ConflictType SallyBesieger` |
-| after a battle | loses4 | 100% | `Trait Under_Siege = 4 and WonBattle and I_ConflictType SallyBesieger` |
-| after a battle | loses5 | 100% | `Trait Under_Siege = 5 and WonBattle and I_ConflictType SallyBesieger` |
-| after a battle | loses6 | 100% | `Trait Under_Siege = 6 and WonBattle and I_ConflictType SallyBesieger` |
-| after a battle | loses7 | 100% | `Trait Under_Siege = 7 and WonBattle and I_ConflictType SallyBesieger` |
-| after a battle | loses8 | 100% | `Trait Under_Siege = 8 and WonBattle and I_ConflictType SallyBesieger` |
-| after a battle | loses9 | 100% | `Trait Under_Siege = 9 and WonBattle and I_ConflictType SallyBesieger` |
-| at the start of the character's turn | loses1 | 100% | `Trait Under_Siege = 1 and not IsUnderSiege` |
-| at the start of the character's turn | loses2 | 100% | `Trait Under_Siege = 2 and not IsUnderSiege` |
-| at the start of the character's turn | loses3 | 100% | `Trait Under_Siege = 3 and not IsUnderSiege` |
-| at the start of the character's turn | loses4 | 100% | `Trait Under_Siege = 4 and not IsUnderSiege` |
-| at the start of the character's turn | loses5 | 100% | `Trait Under_Siege = 5 and not IsUnderSiege` |
-| at the start of the character's turn | loses6 | 100% | `Trait Under_Siege = 6 and not IsUnderSiege` |
-| at the start of the character's turn | loses7 | 100% | `Trait Under_Siege = 7 and not IsUnderSiege` |
-| at the start of the character's turn | loses8 | 100% | `Trait Under_Siege = 8 and not IsUnderSiege` |
-| at the start of the character's turn | loses9 | 100% | `Trait Under_Siege = 9 and not IsUnderSiege` |
-| at the start of the character's turn | +1 | 100% | `Trait Under_Siege < 9 and IsUnderSiege` |
-| character selected | loses1 | 100% | `Trait Under_Siege = 1 and not IsUnderSiege` |
-| character selected | loses2 | 100% | `Trait Under_Siege = 2 and not IsUnderSiege` |
-| character selected | loses3 | 100% | `Trait Under_Siege = 3 and not IsUnderSiege` |
-| character selected | loses4 | 100% | `Trait Under_Siege = 4 and not IsUnderSiege` |
-| character selected | loses5 | 100% | `Trait Under_Siege = 5 and not IsUnderSiege` |
-| character selected | loses6 | 100% | `Trait Under_Siege = 6 and not IsUnderSiege` |
-| character selected | loses7 | 100% | `Trait Under_Siege = 7 and not IsUnderSiege` |
-| character selected | loses8 | 100% | `Trait Under_Siege = 8 and not IsUnderSiege` |
-| character selected | loses9 | 100% | `Trait Under_Siege = 9 and not IsUnderSiege` |
-| at the end of the character's turn | loses1 | 100% | `Trait Under_Siege = 1 and not IsUnderSiege` |
-| at the end of the character's turn | loses2 | 100% | `Trait Under_Siege = 2 and not IsUnderSiege` |
-| at the end of the character's turn | loses3 | 100% | `Trait Under_Siege = 3 and not IsUnderSiege` |
-| at the end of the character's turn | loses4 | 100% | `Trait Under_Siege = 4 and not IsUnderSiege` |
-| at the end of the character's turn | loses5 | 100% | `Trait Under_Siege = 5 and not IsUnderSiege` |
-| at the end of the character's turn | loses6 | 100% | `Trait Under_Siege = 6 and not IsUnderSiege` |
-| at the end of the character's turn | loses7 | 100% | `Trait Under_Siege = 7 and not IsUnderSiege` |
-| at the end of the character's turn | loses8 | 100% | `Trait Under_Siege = 8 and not IsUnderSiege` |
-| at the end of the character's turn | loses9 | 100% | `Trait Under_Siege = 9 and not IsUnderSiege` |
+| after a battle | loses 1 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 1 · won the battle · a battle against a sally from a besieged town |
+| after a battle | loses 2 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 2 · won the battle · a battle against a sally from a besieged town |
+| after a battle | loses 3 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 3 · won the battle · a battle against a sally from a besieged town |
+| after a battle | loses 4 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 4 · won the battle · a battle against a sally from a besieged town |
+| after a battle | loses 5 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 5 · won the battle · a battle against a sally from a besieged town |
+| after a battle | loses 6 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 6 · won the battle · a battle against a sally from a besieged town |
+| after a battle | loses 7 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 7 · won the battle · a battle against a sally from a besieged town |
+| after a battle | loses 8 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 8 · won the battle · a battle against a sally from a besieged town |
+| after a battle | loses 9 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 9 · won the battle · a battle against a sally from a besieged town |
+| at the start of the character's turn | loses 1 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 1 · not under siege |
+| at the start of the character's turn | loses 2 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 2 · not under siege |
+| at the start of the character's turn | loses 3 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 3 · not under siege |
+| at the start of the character's turn | loses 4 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 4 · not under siege |
+| at the start of the character's turn | loses 5 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 5 · not under siege |
+| at the start of the character's turn | loses 6 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 6 · not under siege |
+| at the start of the character's turn | loses 7 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 7 · not under siege |
+| at the start of the character's turn | loses 8 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 8 · not under siege |
+| at the start of the character's turn | loses 9 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 9 · not under siege |
+| at the start of the character's turn | +1 | 100% | has less than level 9 of [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) · under siege |
+| when selected | loses 1 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 1 · not under siege |
+| when selected | loses 2 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 2 · not under siege |
+| when selected | loses 3 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 3 · not under siege |
+| when selected | loses 4 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 4 · not under siege |
+| when selected | loses 5 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 5 · not under siege |
+| when selected | loses 6 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 6 · not under siege |
+| when selected | loses 7 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 7 · not under siege |
+| when selected | loses 8 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 8 · not under siege |
+| when selected | loses 9 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 9 · not under siege |
+| at the end of the character's turn | loses 1 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 1 · not under siege |
+| at the end of the character's turn | loses 2 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 2 · not under siege |
+| at the end of the character's turn | loses 3 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 3 · not under siege |
+| at the end of the character's turn | loses 4 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 4 · not under siege |
+| at the end of the character's turn | loses 5 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 5 · not under siege |
+| at the end of the character's turn | loses 6 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 6 · not under siege |
+| at the end of the character's turn | loses 7 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 7 · not under siege |
+| at the end of the character's turn | loses 8 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 8 · not under siege |
+| at the end of the character's turn | loses 9 | 100% | has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 9 · not under siege |
 
 </details>
 
@@ -199,7 +199,7 @@ Appears on family members — generals, governors, leaders · **9** levels.
 
 ### Understanding of Logistics
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Poor Planner](/Tarnholm/ris-wiki/wiki/traits-p#poor-planner) · cannot fall back below level 5.
+Appears on family members — generals, governors, leaders · **4** levels · pulls against [Poor Planner](/Tarnholm/ris-wiki/wiki/traits-p#poor-planner).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -225,29 +225,29 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 Retinue whose arrival is tied to this trait: [Bematist](/Tarnholm/ris-wiki/wiki/ancillaries-b#bematist), [Geographer](/Tarnholm/ris-wiki/wiki/ancillaries-g#geographer), [Quartermaster](/Tarnholm/ris-wiki/wiki/ancillaries-q#quartermaster).
 
 <details>
-<summary>How it is gained — 19 triggers, at the end of the character's turn, on coming of age, ending a turn in a settlement</summary>
+<summary>How it is gained — at the end of the character's turn, on coming of age, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 3% | `not CharacterIsLocal and IsGeneral and InEnemyLands and Trait NaturalEnergy > 2 and Trait NaturalIntelligence > 2 and RandomPercent < 40` |
-| at the end of the character's turn | +1 | 5% | `not CharacterIsLocal and IsGeneral and InEnemyLands and RandomPercent < 50` |
-| at the end of the character's turn | +1 | 10% | `IsGeneral and CultureType roman and RandomPercent < 20 and not CharacterIsLocal` |
-| on coming of age | +3 | 8% | `Trait NaturalIntelligence > 2` |
-| at the end of the character's turn | +1 | 5% | `not EndedInSettlement and RemainingMPPercentage > 80 and InBarbarianLands and RandomPercent < 10 and Trait NaturalIntelligence > 3` |
-| at the end of the character's turn | +1 | 5% | `InEnemyLands and RemainingMPPercentage < 20 and Attribute Management >= 4 and Trait NaturalIntelligence > 2` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and RandomPercent < 40 and SettlementBuildingExists >= scriptorium and Trait Ignorance < 1 and Trait Insane <= 1 and not RemasteredEducation and Trait TurnsAlive < 5` |
-| ending a turn in a settlement | +1 | 2% | `Trait NaturalIntelligence > 2 and RandomPercent < 40 and SettlementBuildingExists >= scriptorium and Trait Ignorance < 1 and Trait Insane <= 1 and RemasteredEducation and Trait TurnsAlive < 5` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = ludus_magnus and not RemasteredEducation and Trait NaturalEnergy > 2 and Trait TurnsAlive < 5` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Alexandria and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Syracuse and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Carthage and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Pergamon and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Athens and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = ludus_magnus and CultureType roman and RemasteredEducation and Trait NaturalEnergy > 2 and Trait TurnsAlive < 5` |
-| ending a turn in a settlement | +1 | 1% | `IsGeneral and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = ludus_magnus and Trait Scholarly_Upbringing > 0 and Trait TurnsAlive < 5 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = centralized_mint and Trait TurnsAlive < 5 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = autonomous_mint and Trait TurnsAlive < 5 and RandomPercent < 10` |
-| at the end of the character's turn | +1 | 4% | `Trait NaturalIntelligence > 2 and InEnemyLands and Trait Supplies > 5 and Trait LogisticalSkill < 4 and Trait Bad_Logistics < 2` |
+| at the end of the character's turn | +1 | 3% | outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 5% | outside his own faction's lands · is a general · in enemy lands · 50% chance |
+| at the end of the character's turn | +1 | 10% | is a general · of Roman culture · 20% chance · outside his own faction's lands |
+| on coming of age | +3 | 8% | hidden conditions only |
+| at the end of the character's turn | +1 | 5% | ended the turn outside a settlement · over 80% of his movement left · in barbarian lands · 10% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 5% | in enemy lands · under 20% of his movement left · Management 4 or more (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | 40% chance · the settlement has Academy (Civic) or better · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · with the Remastered education setting off · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | 40% chance · the settlement has Academy (Civic) or better · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · with the Remastered education setting on · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · the settlement has Great Academy (Civic) · with the Remastered education setting off · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · in Alexandria · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · in Syracuse · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · in Carthage · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · in Pergamon · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · in Athens · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · the settlement has Great Academy (Civic) · of Roman culture · with the Remastered education setting on · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | is a general · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · the settlement has Great Academy (Civic) · has [Scholarly Upbringing](/Tarnholm/ris-wiki/wiki/traits-s#scholarly-upbringing) · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · 10% chance |
+| ending a turn in a settlement | +1 | 1% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · the settlement has State Mint (Civic) · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · the settlement has Local Mint (Civic) · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · 10% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 4% | in enemy lands · has [Starving to Death](/Tarnholm/ris-wiki/wiki/traits-s#starving-to-death) at level 6 or higher · has less than level 4 of [Understanding of Logistics](/Tarnholm/ris-wiki/wiki/traits-u#understanding-of-logistics) · has less than level 2 of [Poor Planner](/Tarnholm/ris-wiki/wiki/traits-p#poor-planner) (plus hidden conditions) |
 
 </details>
 
@@ -255,7 +255,7 @@ Retinue whose arrival is tied to this trait: [Bematist](/Tarnholm/ris-wiki/wiki/
 
 ### Understanding of Strategy
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant), [Reckless Strategist](/Tarnholm/ris-wiki/wiki/traits-r#reckless-strategist) · cannot fall back below level 5.
+Appears on family members — generals, governors, leaders · **4** levels · pulls against [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant), [Reckless Strategist](/Tarnholm/ris-wiki/wiki/traits-r#reckless-strategist).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -281,44 +281,44 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 Retinue whose arrival is tied to this trait: [Strategist](/Tarnholm/ris-wiki/wiki/ancillaries-s#strategist).
 
 <details>
-<summary>How it is gained — 34 triggers, lesser general offered for adoption, at the end of the character's turn, after a battle, on coming of age</summary>
+<summary>How it is gained — when offered for adoption as a man of the hour, at the end of the character's turn, after a battle, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| lesser general offered for adoption | +2 | 5% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy > 2` |
-| at the end of the character's turn | +1 | 2% | `not CharacterIsLocal and IsGeneral and InEnemyLands` |
-| at the end of the character's turn | +1 | 5% | `not CharacterIsLocal and IsGeneral and InEnemyLands and Trait NaturalEnergy > 2 and Trait NaturalIntelligence > 2 and RandomPercent < 40` |
-| at the end of the character's turn | +1 | 4% | `not CharacterIsLocal and IsGeneral and InEnemyLands and Trait NaturalIntelligence > 2 and Trait NaturalEnergy > 2 and RandomPercent < 30` |
-| at the end of the character's turn | +1 | 10% | `IsGeneral and CultureType roman and RandomPercent < 20 and not CharacterIsLocal` |
-| after a battle | +1 | 5% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and BattleOdds < 1.5 and not Toggled gradual trait loss` |
-| after a battle | +1 | 15% | `not WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and not Toggled gradual trait loss` |
-| after a battle | +1 | 15% | `not WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and Toggled gradual trait loss` |
-| after a battle | +1 | 20% | `WasAttacker and IsGeneral and WonBattle and PercentageOfArmyKilled < 30 and I_ConflictType Normal and BattleOdds >= 0.5 and BattleOdds < 1.5 and not Toggled gradual trait loss` |
-| after a battle | +1 | 20% | `WasAttacker and IsGeneral and WonBattle and PercentageOfArmyKilled < 30 and I_ConflictType Normal and BattleOdds >= 0.5 and BattleOdds < 1.5 and Toggled gradual trait loss and Trait BadAttacker = 0` |
-| after a battle | +1 | 15% | `not WasAttacker and IsGeneral and WonBattle and BattleSuccess = clear and I_ConflictType Normal and BattleOdds >= 0.5 and not Toggled gradual trait loss` |
-| after a battle | +1 | 15% | `not WasAttacker and IsGeneral and WonBattle and BattleSuccess = clear and I_ConflictType Normal and BattleOdds >= 0.5 and Toggled gradual trait loss` |
-| after a battle | +1 | 20% | `IsGeneral and WonBattle and not Toggled gradual trait loss` |
-| after a battle | +1 | 15% | `IsGeneral and WonBattle and not Toggled gradual trait loss` |
-| after a battle | +1 | 20% | `IsGeneral and WonBattle and Toggled gradual trait loss and Trait BadCommander = 0` |
-| after a battle | +1 | 15% | `IsGeneral and WonBattle and Toggled gradual trait loss and Trait BadCommander = 0` |
-| after a battle | +1 | 25% | `IsGeneral and WonBattle and BattleOdds >= 1.6 and BattleOdds < 2.4 and BattleSuccess >= clear and not Toggled gradual trait loss` |
-| after a battle | +1 | 25% | `IsGeneral and WonBattle and BattleOdds >= 1.2 and BattleOdds < 2.4 and BattleSuccess >= clear and Toggled gradual trait loss and Trait BadCommander = 0` |
-| on coming of age | +2 | 20% | `FatherTrait StrategicSkill >= 1` |
+| when offered for adoption as a man of the hour | +2 | 5% | hidden conditions only |
+| at the end of the character's turn | +1 | 2% | outside his own faction's lands · is a general · in enemy lands |
+| at the end of the character's turn | +1 | 5% | outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 4% | outside his own faction's lands · is a general · in enemy lands · 30% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 10% | is a general · of Roman culture · 20% chance · outside his own faction's lands |
+| after a battle | +1 | 5% | was the attacker · is a general · won the battle · the outcome was crushing · a field battle · battle odds 0.5 or more (his strength against the enemy's) · battle odds below 1.5 (his strength against the enemy's) · with the "gradual trait loss" setting off |
+| after a battle | +1 | 15% | was the defender · is a general · won the battle · the outcome was crushing · a field battle · battle odds 0.5 or more (his strength against the enemy's) · with the "gradual trait loss" setting off |
+| after a battle | +1 | 15% | was the defender · is a general · won the battle · the outcome was crushing · a field battle · battle odds 0.5 or more (his strength against the enemy's) · with the "gradual trait loss" setting on |
+| after a battle | +1 | 20% | was the attacker · is a general · won the battle · lost under 30% of his army · a field battle · battle odds 0.5 or more (his strength against the enemy's) · battle odds below 1.5 (his strength against the enemy's) · with the "gradual trait loss" setting off |
+| after a battle | +1 | 20% | was the attacker · is a general · won the battle · lost under 30% of his army · a field battle · battle odds 0.5 or more (his strength against the enemy's) · battle odds below 1.5 (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Indifferent Attacker](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-attacker) |
+| after a battle | +1 | 15% | was the defender · is a general · won the battle · the outcome was clear · a field battle · battle odds 0.5 or more (his strength against the enemy's) · with the "gradual trait loss" setting off |
+| after a battle | +1 | 15% | was the defender · is a general · won the battle · the outcome was clear · a field battle · battle odds 0.5 or more (his strength against the enemy's) · with the "gradual trait loss" setting on |
+| after a battle | +1 | 20% | is a general · won the battle · with the "gradual trait loss" setting off |
+| after a battle | +1 | 15% | is a general · won the battle · with the "gradual trait loss" setting off |
+| after a battle | +1 | 20% | is a general · won the battle · with the "gradual trait loss" setting on · does not have [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) |
+| after a battle | +1 | 15% | is a general · won the battle · with the "gradual trait loss" setting on · does not have [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) |
+| after a battle | +1 | 25% | is a general · won the battle · battle odds 1.6 or more (his strength against the enemy's) · battle odds below 2.4 (his strength against the enemy's) · the outcome was clear or more decisive · with the "gradual trait loss" setting off |
+| after a battle | +1 | 25% | is a general · won the battle · battle odds 1.2 or more (his strength against the enemy's) · battle odds below 2.4 (his strength against the enemy's) · the outcome was clear or more decisive · with the "gradual trait loss" setting on · does not have [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) |
+| on coming of age | +2 | 20% | his father has [Understanding of Strategy](/Tarnholm/ris-wiki/wiki/traits-u#understanding-of-strategy) |
 | on coming of age | +2 | 6% | always |
-| ending a turn in a settlement | +1 | 2% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = ludus_magnus and not RemasteredEducation and Trait NaturalEnergy > 2 and Trait TurnsAlive < 5` |
-| ending a turn in a settlement | +1 | 2% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Alexandria and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
-| ending a turn in a settlement | +1 | 2% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Syracuse and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
-| ending a turn in a settlement | +1 | 2% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Carthage and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
-| ending a turn in a settlement | +1 | 2% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Pergamon and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
-| ending a turn in a settlement | +1 | 2% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Athens and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
-| ending a turn in a settlement | +1 | 2% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = ludus_magnus and CultureType roman and RemasteredEducation and Trait NaturalEnergy > 2 and Trait TurnsAlive < 5` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalEnergy > 3 and ( Trait Interested_Sciences < 2 or Trait Interested_Humanities < 2 or Trait Interested_Languages < 2 or Trait Interested_Military < 2 ) and Trait NaturalMilitarySkill > 0 and Trait Scholarly >…` |
-| ending a turn in a settlement | +1 | 1% | `IsGeneral and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = ludus_magnus and Trait Scholarly_Upbringing > 0 and Trait TurnsAlive < 5 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = centralized_mint and Trait TurnsAlive < 5 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = autonomous_mint and Trait TurnsAlive < 5 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 1% | `Trait Interested_Geography > 1 and Attribute Command > 3 and Trait GeneralExperience > 3 and Trait Interested_Military < 3 and RandomPercent < 20` |
-| at the end of the character's turn | +1 | 1% | `Trait Interested_Military > 1 and Trait NaturalEnergy > 3 and Attribute Command > 2 and Trait GeneralExperience > 2 and Trait Duty > 0` |
-| lesser general offered for adoption | +1 | 10% | always |
+| ending a turn in a settlement | +1 | 2% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · the settlement has Great Academy (Civic) · with the Remastered education setting off · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · in Alexandria · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · in Syracuse · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · in Carthage · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · in Pergamon · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · in Athens · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · the settlement has Great Academy (Civic) · of Roman culture · with the Remastered education setting on · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | either has less than level 2 of [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences) or has less than level 2 of [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities) or has less than level 2 of [Fond of Linguistics](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-linguistics) or has less than level 2 of [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) · has [Natural Command Talent](/Tarnholm/ris-wiki/wiki/traits-n#natural-command-talent) · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · the settlement has Small School (Civic) or better · has less than level 4 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | is a general · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · the settlement has Great Academy (Civic) · has [Scholarly Upbringing](/Tarnholm/ris-wiki/wiki/traits-s#scholarly-upbringing) · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · 10% chance |
+| ending a turn in a settlement | +1 | 1% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · the settlement has State Mint (Civic) · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · the settlement has Local Mint (Civic) · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | has [Curious Cartographer](/Tarnholm/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · Command above 3 · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 4 or higher · has less than level 3 of [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) · 20% chance |
+| at the end of the character's turn | +1 | 1% | has [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) at level 2 or higher · Command above 2 · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · has [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 10% | always |
 
 </details>
 
@@ -326,7 +326,7 @@ Retinue whose arrival is tied to this trait: [Strategist](/Tarnholm/ris-wiki/wik
 
 ### Understands Mathematics
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · cannot fall back below level 1 · never on 1 of the cultures.
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · never on 1 of the cultures. Once it reaches **Understands Mathematics** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -356,33 +356,33 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Accountant](/Tarnholm/ris-wiki/wiki/ancillaries-a#accountant), [Archimedes](/Tarnholm/ris-wiki/wiki/ancillaries-a#archimedes), [Chaldean](/Tarnholm/ris-wiki/wiki/ancillaries-c#chaldean), [Lucius Taruntius Firmanus](/Tarnholm/ris-wiki/wiki/ancillaries-l#lucius-taruntius-firmanus), [Mathematician](/Tarnholm/ris-wiki/wiki/ancillaries-m#mathematician).
 
 <details>
-<summary>How it is gained — 23 triggers, on coming of age, when offered for marriage, when offered for adoption, ending a turn in a settlement</summary>
+<summary>How it is gained — on coming of age, when offered for marriage, when offered for adoption, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 5% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy > 2` |
-| when offered for marriage | +1 | 5% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy > 2` |
-| when offered for adoption | +1 | 5% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy > 2` |
-| when offered for adoption | +1 | 10% | `Trait NaturalIntelligence > 3` |
-| when offered for marriage | +1 | 10% | `Trait NaturalIntelligence > 3` |
-| on coming of age | +1 | 10% | `Trait NaturalIntelligence > 2` |
-| on coming of age | +3 | 5% | `Trait NaturalIntelligence > 2` |
-| on coming of age | +1 | 8% | `CultureType greek` |
-| on coming of age | +1 | 4% | `CultureType eastern` |
-| on coming of age | +1 | 15% | `Trait Scholarly > 0 and Trait Ignorance < 1 and FatherTrait Scholarly > 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |
-| on coming of age | +3 | 5% | `Trait Scholarly > 0 and Trait Ignorance < 1 and FatherTrait Scholarly > 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and RandomPercent < 40 and SettlementBuildingExists >= scriptorium and Trait Ignorance < 1 and Trait Insane <= 1 and not RemasteredEducation and Trait TurnsAlive < 5` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and RandomPercent < 40 and SettlementBuildingExists >= scriptorium and Trait Ignorance < 1 and Trait Insane <= 1 and RemasteredEducation and Trait TurnsAlive < 5` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = ludus_magnus and not RemasteredEducation and Trait NaturalEnergy > 2 and Trait TurnsAlive < 5` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Alexandria and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Syracuse and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Carthage and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Pergamon and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementName Athens and Trait NaturalEnergy > 2 and Trait TurnsAlive < 3` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = ludus_magnus and CultureType roman and RemasteredEducation and Trait NaturalEnergy > 2 and Trait TurnsAlive < 5` |
-| ending a turn in a settlement | +1 | 1% | `IsGeneral and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = ludus_magnus and Trait Scholarly_Upbringing > 0 and Trait TurnsAlive < 5 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 3% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = centralized_mint and Trait TurnsAlive < 5 and RandomPercent < 10` |
-| ending a turn in a settlement | +1 | 3% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = autonomous_mint and Trait TurnsAlive < 5 and RandomPercent < 10` |
+| on coming of age | +1 | 5% | hidden conditions only |
+| when offered for marriage | +1 | 5% | hidden conditions only |
+| when offered for adoption | +1 | 5% | hidden conditions only |
+| when offered for adoption | +1 | 10% | hidden conditions only |
+| when offered for marriage | +1 | 10% | hidden conditions only |
+| on coming of age | +1 | 10% | hidden conditions only |
+| on coming of age | +3 | 5% | hidden conditions only |
+| on coming of age | +1 | 8% | of Greek culture |
+| on coming of age | +1 | 4% | of Caucasian culture |
+| on coming of age | +1 | 15% | has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · his father has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · does not have [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) (plus hidden conditions) |
+| on coming of age | +3 | 5% | has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · his father has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · does not have [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | 40% chance · the settlement has Academy (Civic) or better · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · with the Remastered education setting off · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | 40% chance · the settlement has Academy (Civic) or better · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · with the Remastered education setting on · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · the settlement has Great Academy (Civic) · with the Remastered education setting off · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · in Alexandria · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · in Syracuse · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · in Carthage · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · in Pergamon · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · in Athens · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · the settlement has Great Academy (Civic) · of Roman culture · with the Remastered education setting on · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | is a general · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · the settlement has Great Academy (Civic) · has [Scholarly Upbringing](/Tarnholm/ris-wiki/wiki/traits-s#scholarly-upbringing) · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · 10% chance |
+| ending a turn in a settlement | +1 | 3% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · the settlement has State Mint (Civic) · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 3% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · the settlement has Local Mint (Civic) · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · 10% chance (plus hidden conditions) |
 
 </details>
 
@@ -390,7 +390,7 @@ Retinue whose arrival is tied to this trait: [Accountant](/Tarnholm/ris-wiki/wik
 
 ### Understands Natural Philosophy
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · cannot fall back below level 1 · never on 2 of the cultures.
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · never on 2 of the cultures. Once it reaches **Understands Natural Philosophy** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -420,20 +420,20 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Marcus Terentius Varro](/Tarnholm/ris-wiki/wiki/ancillaries-m#marcus-terentius-varro), [Natural Philosopher](/Tarnholm/ris-wiki/wiki/ancillaries-n#natural-philosopher), [Political Treatise](/Tarnholm/ris-wiki/wiki/ancillaries-p#political-treatise), [Themison of Laodicea](/Tarnholm/ris-wiki/wiki/ancillaries-t#themison-of-laodicea), [Treatise on Politics](/Tarnholm/ris-wiki/wiki/ancillaries-t#treatise-on-politics).
 
 <details>
-<summary>How it is gained — 10 triggers, on coming of age, ending a turn in a settlement</summary>
+<summary>How it is gained — on coming of age, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 15% | `Trait NaturalIntelligence > 3` |
-| on coming of age | +1 | 4% | `CultureType eastern` |
-| on coming of age | +1 | 10% | `Trait Scholarly > 0 and Trait Ignorance < 1 and FatherTrait Scholarly > 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 3 and RandomPercent < 10 and SettlementBuildingExists >= academy and Trait Ignorance < 1 and Trait Insane <= 1 and not RemasteredEducation and Trait TurnsAlive < 4` |
-| ending a turn in a settlement | +1 | 2% | `Trait NaturalIntelligence > 3 and RandomPercent < 40 and SettlementBuildingExists >= academy and Trait Ignorance < 1 and Trait Insane <= 1 and RemasteredEducation and Trait TurnsAlive < 4` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and RandomPercent < 40 and SettlementBuildingExists >= scriptorium and Trait Ignorance < 1 and Trait Insane <= 1 and not RemasteredEducation and Trait TurnsAlive < 5` |
-| ending a turn in a settlement | +1 | 2% | `Trait NaturalIntelligence > 2 and RandomPercent < 40 and SettlementBuildingExists >= scriptorium and Trait Ignorance < 1 and Trait Insane <= 1 and RemasteredEducation and Trait TurnsAlive < 5` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = ludus_magnus and not RemasteredEducation and Trait NaturalEnergy > 2 and Trait TurnsAlive < 5` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 3 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = ludus_magnus and RemasteredEducation and Trait TurnsAlive < 4` |
-| ending a turn in a settlement | +1 | 2% | `IsGeneral and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = ludus_magnus and Trait Scholarly_Upbringing > 0 and Trait TurnsAlive < 5 and RandomPercent < 10` |
+| on coming of age | +1 | 15% | hidden conditions only |
+| on coming of age | +1 | 4% | of Caucasian culture |
+| on coming of age | +1 | 10% | has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · his father has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · does not have [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | 10% chance · the settlement has Small School (Civic) or better · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · with the Remastered education setting off · has less than level 4 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | 40% chance · the settlement has Small School (Civic) or better · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · with the Remastered education setting on · has less than level 4 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | 40% chance · the settlement has Academy (Civic) or better · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · with the Remastered education setting off · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | 40% chance · the settlement has Academy (Civic) or better · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · with the Remastered education setting on · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · the settlement has Great Academy (Civic) · with the Remastered education setting off · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · the settlement has Great Academy (Civic) · with the Remastered education setting on · has less than level 4 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | is a general · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · the settlement has Great Academy (Civic) · has [Scholarly Upbringing](/Tarnholm/ris-wiki/wiki/traits-s#scholarly-upbringing) · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · 10% chance |
 
 </details>
 
@@ -441,7 +441,7 @@ Retinue whose arrival is tied to this trait: [Marcus Terentius Varro](/Tarnholm/
 
 ### Understands Tactics
 
-Appears on family members — generals, governors, leaders · **5** levels · pulls against [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant), [Clueless Tactician](/Tarnholm/ris-wiki/wiki/traits-c#clueless-tactician) · cannot fall back below level 6.
+Appears on family members — generals, governors, leaders · **5** levels · pulls against [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant), [Clueless Tactician](/Tarnholm/ris-wiki/wiki/traits-c#clueless-tactician).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -470,38 +470,38 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 Retinue whose arrival is tied to this trait: [Tactician](/Tarnholm/ris-wiki/wiki/ancillaries-t#tactician).
 
 <details>
-<summary>How it is gained — 28 triggers, on coming of age, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +3 | 5% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy > 2` |
-| when offered for marriage | +3 | 5% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy > 2` |
-| when offered for adoption | +3 | 5% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy > 2` |
-| lesser general offered for adoption | +3 | 5% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy > 2` |
-| when offered for marriage | +3 | 2% | `Trait Selflessness < 3 and Trait LoyaltyLevel > 5` |
-| when offered for adoption | +3 | 2% | `Trait Selflessness < 3 and Trait LoyaltyLevel < 5` |
-| lesser general offered for adoption | +5 | 4% | `Trait Selflessness < 3 and Trait LoyaltyLevel < 5` |
-| at the end of the character's turn | +1 | 1% | `not CharacterIsLocal and IsGeneral and InEnemyLands` |
-| at the end of the character's turn | +1 | 5% | `not CharacterIsLocal and IsGeneral and InEnemyLands and Trait NaturalEnergy > 2 and Trait NaturalIntelligence > 2 and RandomPercent < 40` |
-| at the end of the character's turn | +1 | 10% | `IsGeneral and CultureType roman and RandomPercent < 20 and not CharacterIsLocal` |
-| after a battle | +1 | 5% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and BattleOdds < 1.5 and not Toggled gradual trait loss` |
-| after a battle | +1 | 10% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and BattleOdds < 1.5 and Toggled gradual trait loss and Trait BadAttacker = 0` |
-| after a battle | +1 | 5% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and BattleOdds < 1.5 and Toggled gradual trait loss and Trait BadAttacker > 0` |
-| after a battle | +1 | 5% | `not WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and not Toggled gradual trait loss` |
-| after a battle | +1 | 5% | `not WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and I_ConflictType Normal and BattleOdds >= 0.5 and Toggled gradual trait loss` |
-| after a battle | +1 | 20% | `IsGeneral and WonBattle and BattleOdds >= 1.6 and BattleOdds < 2.4 and BattleSuccess >= clear and not Toggled gradual trait loss` |
-| after a battle | +1 | 20% | `IsGeneral and WonBattle and BattleOdds >= 1.2 and BattleOdds < 2.4 and BattleSuccess >= clear and Toggled gradual trait loss and Trait BadCommander = 0` |
-| after a battle | +1 | 50% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and BattleOdds <= 0.20 and not Toggled gradual trait loss` |
-| after a battle | +1 | 50% | `WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and BattleOdds <= 0.20 and Toggled gradual trait loss and Trait BadRiskyAttacker = 0` |
-| after a battle | +1 | 35% | `not WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and BattleOdds <= 0.16 and not Toggled gradual trait loss` |
-| after a battle | +1 | 30% | `not WasAttacker and IsGeneral and WonBattle and BattleSuccess = crushing and BattleOdds <= 0.16 and Toggled gradual trait loss and Trait BadRiskyDefender = 0` |
-| on coming of age | +3 | 20% | `FatherTrait TacticalSkill >= 1` |
+| on coming of age | +3 | 5% | hidden conditions only |
+| when offered for marriage | +3 | 5% | hidden conditions only |
+| when offered for adoption | +3 | 5% | hidden conditions only |
+| when offered for adoption as a man of the hour | +3 | 5% | hidden conditions only |
+| when offered for marriage | +3 | 2% | has [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) at level 6 or higher (plus hidden conditions) |
+| when offered for adoption | +3 | 2% | has less than level 5 of [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +5 | 4% | has less than level 5 of [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | outside his own faction's lands · is a general · in enemy lands |
+| at the end of the character's turn | +1 | 5% | outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 10% | is a general · of Roman culture · 20% chance · outside his own faction's lands |
+| after a battle | +1 | 5% | was the attacker · is a general · won the battle · the outcome was crushing · a field battle · battle odds 0.5 or more (his strength against the enemy's) · battle odds below 1.5 (his strength against the enemy's) · with the "gradual trait loss" setting off |
+| after a battle | +1 | 10% | was the attacker · is a general · won the battle · the outcome was crushing · a field battle · battle odds 0.5 or more (his strength against the enemy's) · battle odds below 1.5 (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Indifferent Attacker](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-attacker) |
+| after a battle | +1 | 5% | was the attacker · is a general · won the battle · the outcome was crushing · a field battle · battle odds 0.5 or more (his strength against the enemy's) · battle odds below 1.5 (his strength against the enemy's) · with the "gradual trait loss" setting on · has [Indifferent Attacker](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-attacker) |
+| after a battle | +1 | 5% | was the defender · is a general · won the battle · the outcome was crushing · a field battle · battle odds 0.5 or more (his strength against the enemy's) · with the "gradual trait loss" setting off |
+| after a battle | +1 | 5% | was the defender · is a general · won the battle · the outcome was crushing · a field battle · battle odds 0.5 or more (his strength against the enemy's) · with the "gradual trait loss" setting on |
+| after a battle | +1 | 20% | is a general · won the battle · battle odds 1.6 or more (his strength against the enemy's) · battle odds below 2.4 (his strength against the enemy's) · the outcome was clear or more decisive · with the "gradual trait loss" setting off |
+| after a battle | +1 | 20% | is a general · won the battle · battle odds 1.2 or more (his strength against the enemy's) · battle odds below 2.4 (his strength against the enemy's) · the outcome was clear or more decisive · with the "gradual trait loss" setting on · does not have [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) |
+| after a battle | +1 | 50% | was the attacker · is a general · won the battle · the outcome was crushing · battle odds 0.20 or less (his strength against the enemy's) · with the "gradual trait loss" setting off |
+| after a battle | +1 | 50% | was the attacker · is a general · won the battle · the outcome was crushing · battle odds 0.20 or less (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Risk Taker](/Tarnholm/ris-wiki/wiki/traits-r#risk-taker) |
+| after a battle | +1 | 35% | was the defender · is a general · won the battle · the outcome was crushing · battle odds 0.16 or less (his strength against the enemy's) · with the "gradual trait loss" setting off |
+| after a battle | +1 | 30% | was the defender · is a general · won the battle · the outcome was crushing · battle odds 0.16 or less (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Mediocre When Outnumbered](/Tarnholm/ris-wiki/wiki/traits-m#mediocre-when-outnumbered) |
+| on coming of age | +3 | 20% | his father has [Understands Tactics](/Tarnholm/ris-wiki/wiki/traits-u#understands-tactics) |
 | on coming of age | +3 | 8% | always |
-| ending a turn in a settlement | +1 | 2% | `Trait NaturalIntelligence > 2 and RandomPercent < 40 and SettlementBuildingExists >= scriptorium and Trait Ignorance < 1 and Trait Insane <= 1 and not RemasteredEducation and Trait TurnsAlive < 5` |
-| ending a turn in a settlement | +1 | 3% | `Trait NaturalIntelligence > 2 and RandomPercent < 40 and SettlementBuildingExists >= scriptorium and Trait Ignorance < 1 and Trait Insane <= 1 and RemasteredEducation and Trait TurnsAlive < 5` |
-| ending a turn in a settlement | +1 | 2% | `Trait NaturalIntelligence > 2 and Trait Ignorance < 1 and Trait Insane <= 1 and SettlementBuildingExists = ludus_magnus and CultureType roman and RemasteredEducation and Trait NaturalEnergy > 2 and Trait TurnsAlive < 5` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalEnergy > 3 and ( Trait Interested_Sciences < 2 or Trait Interested_Humanities < 2 or Trait Interested_Languages < 2 or Trait Interested_Military < 2 ) and Trait NaturalMilitarySkill > 0 and Trait Scholarly >…` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalEnergy > 3 and Trait Interested_Military > 0 and Trait Interested_Military < 3 and SettlementBuildingExists >= academy and Trait NaturalIntelligence > 2 and Trait TurnsAlive < 4` |
+| ending a turn in a settlement | +1 | 2% | 40% chance · the settlement has Academy (Civic) or better · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · with the Remastered education setting off · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 3% | 40% chance · the settlement has Academy (Civic) or better · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · with the Remastered education setting on · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · the settlement has Great Academy (Civic) · of Roman culture · with the Remastered education setting on · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | either has less than level 2 of [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences) or has less than level 2 of [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities) or has less than level 2 of [Fond of Linguistics](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-linguistics) or has less than level 2 of [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) · has [Natural Command Talent](/Tarnholm/ris-wiki/wiki/traits-n#natural-command-talent) · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · the settlement has Small School (Civic) or better · has less than level 4 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | has [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) · has less than level 3 of [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) · the settlement has Small School (Civic) or better · has less than level 4 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
 
 </details>
 
@@ -523,13 +523,13 @@ Appears on family members — generals, governors, leaders · pulls against [Eff
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, at the end of the character's turn (1 remove points)</summary>
+<summary>How it is gained and lost — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | loses1 | 100% | `Trait Sacred_Omens > 0` |
-| at the end of the character's turn | +1 | 1% | `Trait Pious > 1 and Trait Sacred_Omens < 1 and Trait Fake_Omens < 1 and RandomPercent < 40 and not IsBesieging and CultureType roman and InEnemyLands and CharacterIsLocal` |
-| at the end of the character's turn | +1 | 1% | `Trait PublicFaith > 1 and Trait Sacred_Omens < 1 and Trait Fake_Omens < 1 and CultureType roman and RandomPercent < 40 and not IsBesieging and InEnemyLands and CharacterIsLocal` |
+| at the end of the character's turn | loses 1 | 100% | has [Unfavorable Omen](/Tarnholm/ris-wiki/wiki/traits-u#unfavorable-omen) |
+| at the end of the character's turn | +1 | 1% | has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) at level 2 or higher · does not have [Unfavorable Omen](/Tarnholm/ris-wiki/wiki/traits-u#unfavorable-omen) · does not have [Fake Omens](/Tarnholm/ris-wiki/wiki/traits-f#fake-omens) · 40% chance · not besieging · of Roman culture · in enemy lands · in his own faction's lands |
+| at the end of the character's turn | +1 | 1% | has [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devout) at level 2 or higher · does not have [Unfavorable Omen](/Tarnholm/ris-wiki/wiki/traits-u#unfavorable-omen) · does not have [Fake Omens](/Tarnholm/ris-wiki/wiki/traits-f#fake-omens) · of Roman culture · 40% chance · not besieging · in enemy lands · in his own faction's lands |
 
 </details>
 
@@ -543,13 +543,13 @@ Appears on family members — generals, governors, leaders.
 
 > This general shows no leniency to captives or defeated foes. To him, enemy soldiers who yield have surrendered their right to live. Leniency only invites future insurrection, and captives should be put to the sword without hesitation.
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Uninspiring Leader
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Struggling for Legitimacy](/Tarnholm/ris-wiki/wiki/traits-s#struggling-for-legitimacy) · cannot fall back below level 5.
+Appears on family members — generals, governors, leaders · **4** levels · pulls against [Struggling for Legitimacy](/Tarnholm/ris-wiki/wiki/traits-s#struggling-for-legitimacy).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -573,37 +573,37 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 27 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 5% | `IsFactionLeader and Attribute Command < 2` |
-| at the end of the character's turn | +1 | 15% | `IsFactionLeader and ( Trait BadCommander > 2 or Trait BadSiegeAttacker > 1 or Trait TacticalSkill < 1 or Trait BadDisciplinarian > 1 or Trait BoringSpeaker >= 2 or Trait Unjust >= 1 or Trait GloriousFool >= 2 or Trait An…` |
-| at the end of the character's turn | +1 | 20% | `IsFactionLeader and ( Trait BadCommander > 2 or Trait BadSiegeAttacker > 1 or Trait TacticalSkill < 1 or Trait BadDisciplinarian > 1 or Trait BoringSpeaker >= 2 or Trait Unjust >= 1 or Trait GloriousFool >= 2 or Trait An…` |
-| at the end of the character's turn | +1 | 10% | `IsFactionLeader and ( Trait BadCommander > 2 or Trait BadSiegeAttacker > 1 or Trait TacticalSkill < 1 or Trait BadDisciplinarian > 1 or Trait BoringSpeaker >= 2 or Trait Unjust >= 1 or Trait GloriousFool >= 2 or Trait An…` |
-| at the end of the character's turn | +1 | 2% | `IsFactionLeader and Trait BadCommander > 0 and Trait BadCommander < 3` |
-| at the end of the character's turn | +1 | 5% | `IsFactionLeader and Trait Coward >= 2` |
-| at the end of the character's turn | +1 | 10% | `IsFactionLeader and CultureType barbarian and Trait Coward >= 2` |
-| at the end of the character's turn | +1 | 10% | `IsFactionLeader and CultureType barbarian and Trait Coward = 4` |
-| at the end of the character's turn | +1 | 15% | `IsFactionLeader and FactionType romans_julii and Trait LostEagle >= 1 and Trait Leader_Rating > 1` |
-| at the end of the character's turn | +1 | 9% | `IsFactionLeader and Trait BlackBileHumour > 0 and Trait Leader_Rating > 1` |
-| at the end of the character's turn | +1 | 2% | `IsFactionLeader and not CultureType barbarian and Trait Drink > 0 and Trait Drink < 3 and Trait Leader_Rating > 1` |
-| at the end of the character's turn | +1 | 10% | `IsFactionLeader and Trait Drink >= 3` |
-| at the end of the character's turn | +1 | 8% | `IsFactionLeader and Trait Deranged >= 2` |
-| at the end of the character's turn | +1 | 10% | `IsFactionLeader and ( Trait BadInfantryGeneral > 1 or Trait Noctophobia > 1 or Trait BadEngineer > 1 or Trait Corrupt > 1 or Trait Liar > 3 or Trait Ignorance = 1 or Trait NoPoliticsSkill > 1 or Trait PublicAtheism > 0 o…` |
-| at the end of the character's turn | +1 | 10% | `IsFactionLeader and ( Trait BadInfantryGeneral > 1 or Trait Noctophobia > 1 or Trait BadEngineer > 1 or Trait Corrupt > 1 or Trait Liar > 3 or Trait Ignorance = 1 or Trait NoPoliticsSkill > 1 or Trait PublicAtheism > 0 o…` |
-| at the end of the character's turn | +1 | 15% | `IsFactionLeader and ( Trait BadInfantryGeneral > 1 or Trait Noctophobia > 1 or Trait BadEngineer > 1 or Trait Corrupt > 1 or Trait Liar > 3 or Trait Ignorance = 1 or Trait NoPoliticsSkill > 1 or Trait PublicAtheism > 0 o…` |
-| at the end of the character's turn | +1 | 20% | `IsFactionLeader and ( Trait BadInfantryGeneral > 1 or Trait Noctophobia > 1 or Trait BadEngineer > 1 or Trait Corrupt > 1 or Trait Liar > 3 or Trait Ignorance = 1 or Trait NoPoliticsSkill > 1 or Trait PublicAtheism > 0 o…` |
-| at the end of the character's turn | +1 | 5% | `IsFactionLeader and Trait Feck >= 2 and not CultureType barbarian` |
-| at the end of the character's turn | +1 | 3% | `IsFactionLeader and Trait Girls > 1 and Trait Girls < 4 and CultureType greek` |
-| at the end of the character's turn | +1 | 6% | `IsFactionLeader and Trait Girls > 3 and CultureType greek` |
-| at the end of the character's turn | +1 | 5% | `IsFactionLeader and Trait Girls > 1 and Trait Girls < 4 and CultureType roman` |
-| at the end of the character's turn | +1 | 7% | `IsFactionLeader and Trait Girls > 3 and CultureType roman` |
-| at the end of the character's turn | +1 | 5% | `IsFactionLeader and not CultureType barbarian and Trait Epicurean = 3` |
-| at the end of the character's turn | +1 | 4% | `IsFactionLeader and CultureType roman and Trait ApicianRomanVice >= 2` |
-| at the end of the character's turn | +1 | 5% | `IsFactionLeader and Trait Perverted > 0 and Trait Perverted < 4` |
-| at the end of the character's turn | +1 | 3% | `IsFactionLeader and Trait Lewd > 0 and not CultureType barbarian` |
-| at the end of the character's turn | +1 | 4% | `IsFactionLeader and not CultureType roman and Trait BadTrader >= 1` |
+| at the end of the character's turn | +1 | 5% | is the faction leader · Command below 2 |
+| at the end of the character's turn | +1 | 15% | is the faction leader · either has [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) at level 3 or higher or has [Dislikes Attacking Walls](/Tarnholm/ris-wiki/wiki/traits-d#dislikes-attacking-walls) at level 2 or higher or does not have [Understands Tactics](/Tarnholm/ris-wiki/wiki/traits-u#understands-tactics) or has [Poor Disciplinarian](/Tarnholm/ris-wiki/wiki/traits-p#poor-disciplinarian) at level 2 or higher or has [Tedious Speaker](/Tarnholm/ris-wiki/wiki/traits-t#tedious-speaker) at level 2 or higher or has [Judgemental](/Tarnholm/ris-wiki/wiki/traits-j#judgemental) or has [First to Charge](/Tarnholm/ris-wiki/wiki/traits-f#first-to-charge) at level 2 or higher or has [Anger](/Tarnholm/ris-wiki/wiki/traits-a#anger) at level 2 or higher or has [Feeling Poorly](/Tarnholm/ris-wiki/wiki/traits-f#feeling-poorly) or has [Pawn of the Gods](/Tarnholm/ris-wiki/wiki/traits-p#pawn-of-the-gods) at level 2 or higher or has [Favour of the Gods](/Tarnholm/ris-wiki/wiki/traits-f#favour-of-the-gods) at level 3 or has [Lily-Livered](/Tarnholm/ris-wiki/wiki/traits-l#lily-livered) at level 1 or has [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) or has [Testy](/Tarnholm/ris-wiki/wiki/traits-t#testy) or has [Subject of Rumours](/Tarnholm/ris-wiki/wiki/traits-s#subject-of-rumours) or has [Weak-chinned](/Tarnholm/ris-wiki/wiki/traits-w#weak-chinned) or has [Plain](/Tarnholm/ris-wiki/wiki/traits-p#plain) at level 3 or higher or has [Worthless Taxman](/Tarnholm/ris-wiki/wiki/traits-w#worthless-taxman) or has [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) at level 2 or higher or has [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) at level 2 or higher or has [Flaccid](/Tarnholm/ris-wiki/wiki/traits-f#flaccid) or has [Risk Taker](/Tarnholm/ris-wiki/wiki/traits-r#risk-taker) at level 2 or higher or Influence below 4 |
+| at the end of the character's turn | +1 | 20% | is the faction leader · either has [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) at level 3 or higher or has [Dislikes Attacking Walls](/Tarnholm/ris-wiki/wiki/traits-d#dislikes-attacking-walls) at level 2 or higher or does not have [Understands Tactics](/Tarnholm/ris-wiki/wiki/traits-u#understands-tactics) or has [Poor Disciplinarian](/Tarnholm/ris-wiki/wiki/traits-p#poor-disciplinarian) at level 2 or higher or has [Tedious Speaker](/Tarnholm/ris-wiki/wiki/traits-t#tedious-speaker) at level 2 or higher or has [Judgemental](/Tarnholm/ris-wiki/wiki/traits-j#judgemental) or has [First to Charge](/Tarnholm/ris-wiki/wiki/traits-f#first-to-charge) at level 2 or higher or has [Anger](/Tarnholm/ris-wiki/wiki/traits-a#anger) at level 2 or higher or has [Feeling Poorly](/Tarnholm/ris-wiki/wiki/traits-f#feeling-poorly) or has [Pawn of the Gods](/Tarnholm/ris-wiki/wiki/traits-p#pawn-of-the-gods) at level 2 or higher or has [Favour of the Gods](/Tarnholm/ris-wiki/wiki/traits-f#favour-of-the-gods) at level 3 or has [Lily-Livered](/Tarnholm/ris-wiki/wiki/traits-l#lily-livered) at level 1 or has [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) or has [Testy](/Tarnholm/ris-wiki/wiki/traits-t#testy) or has [Subject of Rumours](/Tarnholm/ris-wiki/wiki/traits-s#subject-of-rumours) or has [Weak-chinned](/Tarnholm/ris-wiki/wiki/traits-w#weak-chinned) or has [Plain](/Tarnholm/ris-wiki/wiki/traits-p#plain) at level 3 or higher or has [Worthless Taxman](/Tarnholm/ris-wiki/wiki/traits-w#worthless-taxman) or has [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) at level 2 or higher or has [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) at level 2 or higher or has [Flaccid](/Tarnholm/ris-wiki/wiki/traits-f#flaccid) or has [Risk Taker](/Tarnholm/ris-wiki/wiki/traits-r#risk-taker) at level 2 or higher or Influence below 4 |
+| at the end of the character's turn | +1 | 10% | is the faction leader · either has [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) at level 3 or higher or has [Dislikes Attacking Walls](/Tarnholm/ris-wiki/wiki/traits-d#dislikes-attacking-walls) at level 2 or higher or does not have [Understands Tactics](/Tarnholm/ris-wiki/wiki/traits-u#understands-tactics) or has [Poor Disciplinarian](/Tarnholm/ris-wiki/wiki/traits-p#poor-disciplinarian) at level 2 or higher or has [Tedious Speaker](/Tarnholm/ris-wiki/wiki/traits-t#tedious-speaker) at level 2 or higher or has [Judgemental](/Tarnholm/ris-wiki/wiki/traits-j#judgemental) or has [First to Charge](/Tarnholm/ris-wiki/wiki/traits-f#first-to-charge) at level 2 or higher or has [Anger](/Tarnholm/ris-wiki/wiki/traits-a#anger) at level 2 or higher or has [Feeling Poorly](/Tarnholm/ris-wiki/wiki/traits-f#feeling-poorly) or has [Pawn of the Gods](/Tarnholm/ris-wiki/wiki/traits-p#pawn-of-the-gods) at level 2 or higher or has [Favour of the Gods](/Tarnholm/ris-wiki/wiki/traits-f#favour-of-the-gods) at level 3 or has [Lily-Livered](/Tarnholm/ris-wiki/wiki/traits-l#lily-livered) at level 1 or has [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) or has [Testy](/Tarnholm/ris-wiki/wiki/traits-t#testy) or has [Subject of Rumours](/Tarnholm/ris-wiki/wiki/traits-s#subject-of-rumours) or has [Weak-chinned](/Tarnholm/ris-wiki/wiki/traits-w#weak-chinned) or has [Plain](/Tarnholm/ris-wiki/wiki/traits-p#plain) at level 3 or higher or has [Worthless Taxman](/Tarnholm/ris-wiki/wiki/traits-w#worthless-taxman) or has [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) at level 2 or higher or has [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) at level 2 or higher or has [Flaccid](/Tarnholm/ris-wiki/wiki/traits-f#flaccid) or has [Risk Taker](/Tarnholm/ris-wiki/wiki/traits-r#risk-taker) at level 2 or higher or Influence below 4 |
+| at the end of the character's turn | +1 | 2% | is the faction leader · has [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) · has less than level 3 of [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) |
+| at the end of the character's turn | +1 | 5% | is the faction leader · has [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) at level 2 or higher |
+| at the end of the character's turn | +1 | 10% | is the faction leader · of Gallic culture · has [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) at level 2 or higher |
+| at the end of the character's turn | +1 | 10% | is the faction leader · of Gallic culture · has [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) at level 4 |
+| at the end of the character's turn | +1 | 15% | is the faction leader · belongs to Rome · has [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-losteagle) · has [Struggling for Legitimacy](/Tarnholm/ris-wiki/wiki/traits-s#struggling-for-legitimacy) at level 2 or higher |
+| at the end of the character's turn | +1 | 9% | is the faction leader · has [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy) · has [Struggling for Legitimacy](/Tarnholm/ris-wiki/wiki/traits-s#struggling-for-legitimacy) at level 2 or higher |
+| at the end of the character's turn | +1 | 2% | is the faction leader · not of Gallic culture · has [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) · has less than level 3 of [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) · has [Struggling for Legitimacy](/Tarnholm/ris-wiki/wiki/traits-s#struggling-for-legitimacy) at level 2 or higher |
+| at the end of the character's turn | +1 | 10% | is the faction leader · has [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) at level 3 or higher |
+| at the end of the character's turn | +1 | 8% | is the faction leader · has [Unusual](/Tarnholm/ris-wiki/wiki/traits-u#unusual) at level 2 or higher |
+| at the end of the character's turn | +1 | 10% | is the faction leader (plus hidden conditions) |
+| at the end of the character's turn | +1 | 10% | is the faction leader (plus hidden conditions) |
+| at the end of the character's turn | +1 | 15% | is the faction leader (plus hidden conditions) |
+| at the end of the character's turn | +1 | 20% | is the faction leader (plus hidden conditions) |
+| at the end of the character's turn | +1 | 5% | is the faction leader · has [Strong Language](/Tarnholm/ris-wiki/wiki/traits-s#strong-language) at level 2 or higher · not of Gallic culture |
+| at the end of the character's turn | +1 | 3% | is the faction leader · has [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) at level 2 or higher · has less than level 4 of [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) · of Greek culture |
+| at the end of the character's turn | +1 | 6% | is the faction leader · has [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) at level 4 or higher · of Greek culture |
+| at the end of the character's turn | +1 | 5% | is the faction leader · has [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) at level 2 or higher · has less than level 4 of [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) · of Roman culture |
+| at the end of the character's turn | +1 | 7% | is the faction leader · has [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) at level 4 or higher · of Roman culture |
+| at the end of the character's turn | +1 | 5% | is the faction leader · not of Gallic culture · has [Gourmet of Life](/Tarnholm/ris-wiki/wiki/traits-g#gourmet-of-life) at level 3 |
+| at the end of the character's turn | +1 | 4% | is the faction leader · of Roman culture · has [Gourmand](/Tarnholm/ris-wiki/wiki/traits-g#gourmand) at level 2 or higher |
+| at the end of the character's turn | +1 | 5% | is the faction leader · has [Immoral](/Tarnholm/ris-wiki/wiki/traits-i#immoral) · has less than level 4 of [Immoral](/Tarnholm/ris-wiki/wiki/traits-i#immoral) |
+| at the end of the character's turn | +1 | 3% | is the faction leader · has [Filthy Minded](/Tarnholm/ris-wiki/wiki/traits-f#filthy-minded) · not of Gallic culture |
+| at the end of the character's turn | +1 | 4% | is the faction leader · not of Roman culture · has [Poor Trader](/Tarnholm/ris-wiki/wiki/traits-p#poor-trader) |
 
 </details>
 
@@ -611,7 +611,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 
 ### Uninterested Linguist
 
-Appears on family members — generals, governors, leaders · **2** levels · pulls against [Fond of Linguistics](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-linguistics) · cannot fall back below level 3 · never on 9 of the cultures.
+Appears on family members — generals, governors, leaders · **2** levels · pulls against [Fond of Linguistics](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-linguistics) · never on 9 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -636,26 +636,26 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 16 triggers, ending a turn in a settlement, at the end of the character's turn, on coming of age, when offered for adoption</summary>
+<summary>How it is gained — ending a turn in a settlement, at the end of the character's turn, on coming of age, when offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | `IsGeneral and ( Trait Uninterested_Languages < 2 or Trait Uninterested_Humanities < 2 or Trait Uninterested_Sciences < 2 or Trait Uninterested_Military < 2 ) and Trait Scholarly < 1 and RandomPercent < 10 and Trait Natur…` |
-| at the end of the character's turn | +1 | 1% | `IsGeneral and ( Trait Uninterested_Languages < 2 or Trait Uninterested_Humanities < 2 or Trait Uninterested_Sciences < 2 or Trait Uninterested_Military < 2 ) and Trait Ignorance > 0 and RandomPercent < 10 and Trait Natur…` |
-| ending a turn in a settlement | +1 | 1% | `Trait Uninterested_Languages = 1 and RandomPercent < 10 and Trait NaturalEnergy < 4 and Trait NaturalIntelligence < 3` |
-| ending a turn in a settlement | +1 | 1% | `Trait Interested_Sciences > 1 and RandomPercent < 10 and Trait NaturalCharisma < 3 and Trait Scholarly > 1` |
-| on coming of age | +1 | 10% | `Trait NaturalIntelligence = 3 and Trait NaturalEnergy < 3` |
-| on coming of age | +1 | 15% | `Trait NaturalIntelligence = 2 and Trait NaturalEnergy < 3` |
-| on coming of age | +2 | 20% | `Trait NaturalIntelligence = 1 and Trait NaturalEnergy < 3` |
-| when offered for adoption | +1 | 10% | `Trait NaturalIntelligence = 3 and Trait NaturalEnergy < 3` |
-| when offered for adoption | +1 | 15% | `Trait NaturalIntelligence = 2 and Trait NaturalEnergy < 3` |
-| when offered for adoption | +2 | 20% | `Trait NaturalIntelligence = 1 and Trait NaturalEnergy < 3` |
-| when offered for marriage | +1 | 10% | `Trait NaturalIntelligence = 3 and Trait NaturalEnergy < 3` |
-| when offered for marriage | +1 | 15% | `Trait NaturalIntelligence = 2 and Trait NaturalEnergy < 3` |
-| when offered for marriage | +2 | 30% | `Trait NaturalIntelligence = 1 and Trait NaturalEnergy < 3` |
-| lesser general offered for adoption | +2 | 10% | `Trait NaturalIntelligence = 3 and Trait NaturalEnergy < 3` |
-| lesser general offered for adoption | +2 | 20% | `Trait NaturalIntelligence = 2 and Trait NaturalEnergy < 4` |
-| lesser general offered for adoption | +2 | 20% | `Trait NaturalIntelligence = 1 and Trait NaturalEnergy < 3` |
+| ending a turn in a settlement | +1 | 1% | is a general · either has less than level 2 of [Uninterested Linguist](/Tarnholm/ris-wiki/wiki/traits-u#uninterested-linguist) or has less than level 2 of [Dislikes Humanities](/Tarnholm/ris-wiki/wiki/traits-d#dislikes-humanities) or has less than level 2 of [Dislikes Sciences](/Tarnholm/ris-wiki/wiki/traits-d#dislikes-sciences) or has less than level 2 of [Ignores Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#ignores-military-arts) · does not have [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · 10% chance · the settlement has nothing above Small School (Civic) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | is a general · either has less than level 2 of [Uninterested Linguist](/Tarnholm/ris-wiki/wiki/traits-u#uninterested-linguist) or has less than level 2 of [Dislikes Humanities](/Tarnholm/ris-wiki/wiki/traits-d#dislikes-humanities) or has less than level 2 of [Dislikes Sciences](/Tarnholm/ris-wiki/wiki/traits-d#dislikes-sciences) or has less than level 2 of [Ignores Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#ignores-military-arts) · has [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | has [Uninterested Linguist](/Tarnholm/ris-wiki/wiki/traits-u#uninterested-linguist) at level 1 · 10% chance (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | has [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences) at level 2 or higher · 10% chance · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 2 or higher (plus hidden conditions) |
+| on coming of age | +1 | 10% | hidden conditions only |
+| on coming of age | +1 | 15% | hidden conditions only |
+| on coming of age | +2 | 20% | hidden conditions only |
+| when offered for adoption | +1 | 10% | hidden conditions only |
+| when offered for adoption | +1 | 15% | hidden conditions only |
+| when offered for adoption | +2 | 20% | hidden conditions only |
+| when offered for marriage | +1 | 10% | hidden conditions only |
+| when offered for marriage | +1 | 15% | hidden conditions only |
+| when offered for marriage | +2 | 30% | hidden conditions only |
+| when offered for adoption as a man of the hour | +2 | 10% | hidden conditions only |
+| when offered for adoption as a man of the hour | +2 | 20% | hidden conditions only |
+| when offered for adoption as a man of the hour | +2 | 20% | hidden conditions only |
 
 </details>
 
@@ -670,11 +670,11 @@ Appears on family members — generals, governors, leaders · at most **1** char
 > Cursed from birth or simply lacking in fortune, this man’s life is a string of failures. No matter how well he plans or how confidently he commands, disaster always follows him.
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | `Trait TheScholar < 1 and Trait TheSick < 1 and Trait TheWise < 1 and not IsFactionLeader and Trait TheBlessed < 1 and Trait HerculesDescendant < 1 and Trait Temperament < 3 and CharacterIsLocal` |
+| at the end of the character's turn | +1 | 1% | does not have [Highly Educated](/Tarnholm/ris-wiki/wiki/traits-h#highly-educated) · does not have [Constant Cough](/Tarnholm/ris-wiki/wiki/traits-c#constant-cough) · does not have [Wise](/Tarnholm/ris-wiki/wiki/traits-w#wise) · is not the faction leader · does not have [Blessed](/Tarnholm/ris-wiki/wiki/traits-b#blessed) · does not have [Descendant of Herakles](/Tarnholm/ris-wiki/wiki/traits-d#descendant-of-herakles) · in his own faction's lands (plus hidden conditions) |
 
 </details>
 
@@ -689,12 +689,12 @@ Appears on family members — generals, governors, leaders · pulls against [Eff
 > Due to the low amount of money in our treasuries, the army is complaining of lack of payment and thus the morale is getting very low around the soldiers and officers.
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn (1 remove points)</summary>
+<summary>How it is gained and lost — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | loses1 | 100% | `Trait UnpaidArmy > 0 and Treasury > 600` |
-| at the end of the character's turn | +1 | 5% | `IsGeneral and InEnemyLands and Treasury < 500 and Trait UnpaidArmy < 1 and CharacterIsLocal` |
+| at the end of the character's turn | loses 1 | 100% | has [Unpaid Army](/Tarnholm/ris-wiki/wiki/traits-u#unpaid-army) · treasury above 600 |
+| at the end of the character's turn | +1 | 5% | is a general · in enemy lands · treasury below 500 · does not have [Unpaid Army](/Tarnholm/ris-wiki/wiki/traits-u#unpaid-army) · in his own faction's lands |
 
 </details>
 
@@ -716,17 +716,17 @@ Appears on family members — generals, governors, leaders · pulls against [Ret
 </details>
 
 <details>
-<summary>How it is gained — 7 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 2% | `CultureType celtiberian and Trait Adequate_Warrior_Values < 1 and Trait Demonstrated_Warrior_Values < 1` |
-| when offered for marriage | +1 | 2% | `CultureType celtiberian and Trait Adequate_Warrior_Values < 1 and Trait Demonstrated_Warrior_Values < 1` |
-| when offered for adoption | +1 | 2% | `CultureType celtiberian and Trait Adequate_Warrior_Values < 1 and Trait Demonstrated_Warrior_Values < 1` |
-| lesser general offered for adoption | +1 | 2% | `CultureType celtiberian and Trait Adequate_Warrior_Values < 1 and Trait Demonstrated_Warrior_Values < 1` |
-| when offered for marriage | +1 | 2% | `CultureType iberian` |
-| when offered for adoption | +1 | 2% | `CultureType iberian` |
-| lesser general offered for adoption | +1 | 2% | `CultureType iberian` |
+| when offered for marriage | +1 | 2% | of Celtiberian culture · does not have [Demonstrated Warrior Values](/Tarnholm/ris-wiki/wiki/traits-d#demonstrated-warrior-values) · does not have [Excellent Warrior Values](/Tarnholm/ris-wiki/wiki/traits-e#excellent-warrior-values) |
+| when offered for marriage | +1 | 2% | of Celtiberian culture · does not have [Demonstrated Warrior Values](/Tarnholm/ris-wiki/wiki/traits-d#demonstrated-warrior-values) · does not have [Excellent Warrior Values](/Tarnholm/ris-wiki/wiki/traits-e#excellent-warrior-values) |
+| when offered for adoption | +1 | 2% | of Celtiberian culture · does not have [Demonstrated Warrior Values](/Tarnholm/ris-wiki/wiki/traits-d#demonstrated-warrior-values) · does not have [Excellent Warrior Values](/Tarnholm/ris-wiki/wiki/traits-e#excellent-warrior-values) |
+| when offered for adoption as a man of the hour | +1 | 2% | of Celtiberian culture · does not have [Demonstrated Warrior Values](/Tarnholm/ris-wiki/wiki/traits-d#demonstrated-warrior-values) · does not have [Excellent Warrior Values](/Tarnholm/ris-wiki/wiki/traits-e#excellent-warrior-values) |
+| when offered for marriage | +1 | 2% | of Iberian culture |
+| when offered for adoption | +1 | 2% | of Iberian culture |
+| when offered for adoption as a man of the hour | +1 | 2% | of Iberian culture |
 
 </details>
 
@@ -740,13 +740,13 @@ Appears on family members — generals, governors, leaders.
 
 > This leader cannot be bribed.
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Untouched By Fear
 
-Appears on family members — generals, governors, leaders · **5** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) · cannot fall back below level 3.
+Appears on family members — generals, governors, leaders · **5** levels · pulls against [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage). Once it reaches **Famously Courageous** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -775,26 +775,26 @@ Appears on family members — generals, governors, leaders · **5** levels · pu
 Retinue whose arrival is tied to this trait: [Floozy](/Tarnholm/ris-wiki/wiki/ancillaries-f#floozy), [Priest of Bandua](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Deimos & Phobos](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Gurzil](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Khursun](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Ull](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Vahagan](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Verethragna](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Hecate](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Sekhmet](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Rival](/Tarnholm/ris-wiki/wiki/ancillaries-r#rival), [Voice of Teutatis](/Tarnholm/ris-wiki/wiki/ancillaries-v#voice-of-teutatis).
 
 <details>
-<summary>How it is gained — 16 triggers, when offered for adoption, when offered for marriage, on coming of age, after a battle</summary>
+<summary>How it is gained — when offered for adoption, when offered for marriage, on coming of age, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | when offered for adoption | +5 | 10% | always |
 | when offered for marriage | +5 | 15% | always |
-| on coming of age | +5 | 10% | `FatherTrait Coward >= 1` |
+| on coming of age | +5 | 10% | his father has [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) |
 | on coming of age | +5 | 10% | always |
-| after a battle | +1 | 100% | `GeneralHPLostRatioinBattle > 0.3` |
-| after a battle | +1 | 30% | `GeneralHPLostRatioinBattle > 0.2 and Trait NaturalEnergy >= 3` |
-| after a battle | +1 | 25% | `GeneralNumKillsInBattle > 6` |
-| after a battle | +1 | 5% | `GeneralNumKillsInBattle > 4 and Trait NaturalEnergy >= 3` |
-| after a battle | +1 | 30% | `GeneralNumKillsInBattle > 8` |
-| when offered for marriage | +5 | 10% | `Trait CelticFeast < 1 and ( CultureType barbarian or CultureType dacian or CultureType brittonic or CultureType germanic )` |
-| when offered for marriage | +10 | 1% | `Trait CelticFeast < 1 and ( CultureType barbarian or CultureType dacian or CultureType brittonic or CultureType germanic )` |
-| when offered for adoption | +5 | 10% | `Trait CelticFeast < 1 and ( CultureType barbarian or CultureType dacian or CultureType brittonic or CultureType germanic )` |
-| when offered for adoption | +10 | 1% | `Trait CelticFeast < 1 and ( CultureType barbarian or CultureType dacian or CultureType brittonic or CultureType germanic )` |
-| lesser general offered for adoption | +5 | 10% | `Trait CelticFeast < 1 and ( CultureType barbarian or CultureType dacian or CultureType brittonic or CultureType germanic )` |
-| lesser general offered for adoption | +10 | 1% | `Trait CelticFeast < 1 and ( CultureType barbarian or CultureType dacian or CultureType brittonic or CultureType germanic )` |
-| at the end of the character's turn | +5 | 1% | `Trait CelticFeast < 1 and ( CultureType barbarian or CultureType dacian or CultureType brittonic or CultureType germanic ) and Trait TurnsAlive > 1` |
+| after a battle | +1 | 100% | the general's hit-point loss ratio above 0.3 |
+| after a battle | +1 | 30% | the general's hit-point loss ratio above 0.2 (plus hidden conditions) |
+| after a battle | +1 | 25% | the general's own unit killed above 6 men |
+| after a battle | +1 | 5% | the general's own unit killed above 4 men (plus hidden conditions) |
+| after a battle | +1 | 30% | the general's own unit killed above 8 men |
+| when offered for marriage | +5 | 10% | does not have [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) · of Gallic, Dacian, Brittonic or Germanic culture |
+| when offered for marriage | +10 | 1% | does not have [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) · of Gallic, Dacian, Brittonic or Germanic culture |
+| when offered for adoption | +5 | 10% | does not have [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) · of Gallic, Dacian, Brittonic or Germanic culture |
+| when offered for adoption | +10 | 1% | does not have [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) · of Gallic, Dacian, Brittonic or Germanic culture |
+| when offered for adoption as a man of the hour | +5 | 10% | does not have [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) · of Gallic, Dacian, Brittonic or Germanic culture |
+| when offered for adoption as a man of the hour | +10 | 1% | does not have [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) · of Gallic, Dacian, Brittonic or Germanic culture |
+| at the end of the character's turn | +5 | 1% | does not have [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) · of Gallic, Dacian, Brittonic or Germanic culture · has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 2 or higher |
 
 </details>
 
@@ -802,7 +802,7 @@ Retinue whose arrival is tied to this trait: [Floozy](/Tarnholm/ris-wiki/wiki/an
 
 ### Untruthful
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) · cannot fall back below level 5.
+Appears on family members — generals, governors, leaders · **4** levels · pulls against [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -826,18 +826,18 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 8 triggers, on coming of age, at the end of the character's turn</summary>
+<summary>How it is gained — on coming of age, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 8% | `Trait Selflessness < 2` |
-| on coming of age | +1 | 3% | `Trait Selflessness < 4` |
-| at the end of the character's turn | +1 | 1% | `Trait Gambling >= 1` |
-| at the end of the character's turn | +1 | 1% | `Trait Lewd >= 1` |
-| at the end of the character's turn | +1 | 1% | `Trait Liar >= 1` |
-| at the end of the character's turn | +1 | 1% | `Trait Secretive >= 1` |
-| at the end of the character's turn | +1 | 1% | `Trait Unjust >= 1` |
-| at the end of the character's turn | +1 | 1% | `Trait Corrupt >= 1 and not CultureType barbarian and not CultureType dacian and not CultureType brittonic and not CultureType germanic and not CultureType celtiberian` |
+| on coming of age | +1 | 8% | hidden conditions only |
+| on coming of age | +1 | 3% | hidden conditions only |
+| at the end of the character's turn | +1 | 1% | has [Likes a Flutter](/Tarnholm/ris-wiki/wiki/traits-l#likes-a-flutter) |
+| at the end of the character's turn | +1 | 1% | has [Filthy Minded](/Tarnholm/ris-wiki/wiki/traits-f#filthy-minded) |
+| at the end of the character's turn | +1 | 1% | has [Untruthful](/Tarnholm/ris-wiki/wiki/traits-u#untruthful) |
+| at the end of the character's turn | +1 | 1% | has [Discreet](/Tarnholm/ris-wiki/wiki/traits-d#discreet) |
+| at the end of the character's turn | +1 | 1% | has [Judgemental](/Tarnholm/ris-wiki/wiki/traits-j#judgemental) |
+| at the end of the character's turn | +1 | 1% | has [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible) · not of Gallic culture · not of Dacian culture · not of Brittonic culture · not of Germanic culture · not of Celtiberian culture |
 
 </details>
 
@@ -845,7 +845,7 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 
 ### Unusual
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against Sane · at most **30** characters may hold it · cannot fall back below level 2.
+Appears on family members — generals, governors, leaders · **3** levels · at most **30** characters may hold it. Once it reaches **Deranged** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -868,35 +868,35 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Spear of Achilles](/Tarnholm/ris-wiki/wiki/ancillaries-s#spear-of-achilles).
 
 <details>
-<summary>How it is gained — 25 triggers, on coming of age, when offered for marriage, when offered for adoption, on surviving an assassination attempt</summary>
+<summary>How it is gained — on coming of age, when offered for marriage, when offered for adoption, on surviving an assassination attempt</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +2 | 2% | `Trait STRating < 1 and Trait Temperament = 1 and Trait Selflessness = 2` |
-| on coming of age | +2 | 2% | `Trait STRating < 1 and Trait Temperament = 2 and Trait Selflessness = 1` |
-| on coming of age | +2 | 2% | `Trait STRating < 1 and Trait Temperament = 2 and Trait Selflessness = 2` |
-| on coming of age | +2 | 2% | `Trait STRating < 1 and Trait Selflessness = 3 and Trait Temperament = 3` |
-| on coming of age | +2 | 2% | `Trait STRating < 1 and Trait Selflessness = 1 and Trait Temperament = 1` |
-| when offered for marriage | +2 | 2% | `Trait STRating < 1 and Trait Temperament = 1 and Trait Selflessness = 2` |
-| when offered for marriage | +2 | 2% | `Trait STRating < 1 and Trait Temperament = 2 and Trait Selflessness = 1` |
-| when offered for marriage | +2 | 6% | `Trait STRating < 1 and Trait Temperament = 2 and Trait Selflessness = 2` |
-| when offered for marriage | +2 | 2% | `Trait STRating < 1 and Trait Selflessness > 2 and Trait Temperament < 3` |
-| when offered for adoption | +2 | 2% | `Trait STRating < 1 and Trait Temperament = 1 and Trait Selflessness = 2` |
-| when offered for adoption | +2 | 2% | `Trait STRating < 1 and Trait Temperament = 2 and Trait Selflessness = 1` |
-| when offered for adoption | +2 | 2% | `Trait STRating < 1 and Trait Temperament = 2 and Trait Selflessness = 2` |
-| when offered for adoption | +2 | 2% | `Trait STRating < 1 and Trait Selflessness < 3 and Trait Temperament > 2` |
-| when offered for adoption | +2 | 2% | `Trait STRating < 1 and Trait Selflessness > 2 and Trait Temperament < 3` |
+| on coming of age | +2 | 2% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| on coming of age | +2 | 2% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| on coming of age | +2 | 2% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| on coming of age | +2 | 2% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| on coming of age | +2 | 2% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for marriage | +2 | 2% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for marriage | +2 | 2% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for marriage | +2 | 6% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for marriage | +2 | 2% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for adoption | +2 | 2% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for adoption | +2 | 2% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for adoption | +2 | 2% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for adoption | +2 | 2% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for adoption | +2 | 2% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
 | on coming of age | +2 | 3% | always |
-| on coming of age | +1 | 2% | `Trait Temperament < 2` |
-| on coming of age | +1 | 2% | `Trait Temperament < 4` |
-| on surviving an assassination attempt | +1 | 5% | `Trait Paranoia >= 3` |
-| exterminate population | +1 | 10% | always |
-| at the end of the character's turn | +1 | 1% | `Trait Deranged >= 1 and RandomPercent < 45` |
-| at the end of the character's turn | +1 | 1% | `Trait Feck >= 1 and Trait Feck < 3` |
-| at the end of the character's turn | +1 | 1% | `Trait Insane >= 1 and RandomPercent < 40` |
-| at the end of the character's turn | +1 | 1% | `Trait Survivor >= 1 and Trait Survivor < 3 and Trait Temperament < 4 and Trait Selflessness > 2 and RandomPercent < 40` |
-| at the end of the character's turn | +1 | 1% | `Trait Hardened >= 1 and Trait Hardened < 3 and Trait Selflessness < 4 and Trait GeneralExperience > 2 and RandomPercent < 40` |
-| at the end of the character's turn | +1 | 1% | `Trait TurnsAlive > 5 and RandomPercent < 20` |
+| on coming of age | +1 | 2% | hidden conditions only |
+| on coming of age | +1 | 2% | hidden conditions only |
+| on surviving an assassination attempt | +1 | 5% | has [Scant Trust](/Tarnholm/ris-wiki/wiki/traits-s#scant-trust) at level 3 or higher |
+| on exterminating a captured city | +1 | 10% | always |
+| at the end of the character's turn | +1 | 1% | has [Unusual](/Tarnholm/ris-wiki/wiki/traits-u#unusual) · 45% chance |
+| at the end of the character's turn | +1 | 1% | has [Strong Language](/Tarnholm/ris-wiki/wiki/traits-s#strong-language) · has less than level 3 of [Strong Language](/Tarnholm/ris-wiki/wiki/traits-s#strong-language) |
+| at the end of the character's turn | +1 | 1% | has [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · 40% chance |
+| at the end of the character's turn | +1 | 1% | has [Affected by Personal Loss](/Tarnholm/ris-wiki/wiki/traits-a#affected-by-personal-loss) · has less than level 3 of [Affected by Personal Loss](/Tarnholm/ris-wiki/wiki/traits-a#affected-by-personal-loss) · 40% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | has [Hardened to Battle](/Tarnholm/ris-wiki/wiki/traits-h#hardened-to-battle) · has less than level 3 of [Hardened to Battle](/Tarnholm/ris-wiki/wiki/traits-h#hardened-to-battle) · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · 40% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 6 or higher · 20% chance |
 
 </details>
 
@@ -904,7 +904,7 @@ Retinue whose arrival is tied to this trait: [Spear of Achilles](/Tarnholm/ris-w
 
 ### Unwilling to Learn
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured), [Educated in Carthage](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-carthage), [Scholarly Upbringing](/Tarnholm/ris-wiki/wiki/traits-s#scholarly-upbringing), [Educated in Syracuse](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-syracuse), [Educated in Alexandria](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-alexandria) · cannot fall back below level 1.
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured), [Educated in Carthage](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-carthage), [Scholarly Upbringing](/Tarnholm/ris-wiki/wiki/traits-s#scholarly-upbringing), [Educated in Syracuse](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-syracuse), [Educated in Alexandria](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-alexandria). Once it reaches **Unwilling to Learn** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -925,21 +925,21 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 11 triggers, on coming of age, when offered for marriage, lesser general offered for adoption, when offered for adoption</summary>
+<summary>How it is gained — on coming of age, when offered for marriage, when offered for adoption as a man of the hour, when offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +3 | 20% | `Trait NaturalIntelligence < 3 and Trait NaturalCharisma < 3 and Trait NaturalEnergy < 3` |
-| when offered for marriage | +3 | 30% | `Trait NaturalIntelligence < 3 and Trait NaturalCharisma < 3 and Trait NaturalEnergy > 2` |
-| lesser general offered for adoption | +3 | 30% | `Trait NaturalIntelligence < 3 and Trait NaturalCharisma < 3 and Trait NaturalEnergy > 2` |
-| on coming of age | +3 | 15% | `CultureType carthaginian and Trait Ignorance > 0 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait CarthageEducation < 1 and Trait NaturalIntelligence < 3` |
-| on coming of age | +3 | 20% | `CultureType greek and Trait Ignorance > 0 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence < 3` |
-| on coming of age | +3 | 15% | `Trait Unschooled < 1 and Trait Scholarly < 1 and Trait NaturalIntelligence < 4` |
-| on coming of age | +3 | 15% | `Trait Scholarly < 1 and Trait MilitarySon_Good > 0 and Trait NaturalIntelligence < 5` |
-| on coming of age | +3 | 15% | `Trait Scholarly < 1 and Trait MilitarySon_Bad > 0 and Trait NaturalIntelligence < 4` |
-| when offered for adoption | +3 | 15% | `CultureType greek and Trait Ignorance < 1 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence < 4` |
-| at the end of the character's turn | +1 | 1% | `Trait Unschooled >= 1 and Trait Unschooled < 3` |
-| when offered for adoption | +4 | 20% | `FactionType carthage and Trait Punic_Citizen = 0 and Trait Numidian_Nobleman = 0` |
+| on coming of age | +3 | 20% | hidden conditions only |
+| when offered for marriage | +3 | 30% | hidden conditions only |
+| when offered for adoption as a man of the hour | +3 | 30% | hidden conditions only |
+| on coming of age | +3 | 15% | of Phoenician culture · has [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · does not have [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) · does not have [Educated in Carthage](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-carthage) (plus hidden conditions) |
+| on coming of age | +3 | 20% | of Greek culture · has [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · does not have [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) (plus hidden conditions) |
+| on coming of age | +3 | 15% | does not have [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) · does not have [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) (plus hidden conditions) |
+| on coming of age | +3 | 15% | does not have [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · has [Heir to his Father's Legacy](/Tarnholm/ris-wiki/wiki/traits-h#heir-to-his-father-s-legacy) (plus hidden conditions) |
+| on coming of age | +3 | 15% | does not have [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · has [Disappointment to his Father's Legacy](/Tarnholm/ris-wiki/wiki/traits-d#disappointment-to-his-father-s-legacy) (plus hidden conditions) |
+| when offered for adoption | +3 | 15% | of Greek culture · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · does not have [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | has [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) · has less than level 3 of [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) |
+| when offered for adoption | +4 | 20% | belongs to Carthage · does not have [Cannanite](/Tarnholm/ris-wiki/wiki/traits-c#cannanite) · does not have [Puno-Numidian](/Tarnholm/ris-wiki/wiki/traits-p#puno-numidian) |
 
 </details>
 
@@ -954,11 +954,11 @@ Appears on family members — generals, governors, leaders · pulls against [Use
 > 'Kastor and Polydeukes'. This man's watchwords are neither simple nor complicated, nor do they change constantly. It provides some measure of security, but could still be improved upon.
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | `Trait GeneralExperience > 1 and not EndedInSettlement and Trait Uses_Watchwords < 1 and ( Trait Duty > 0 or Trait GoodCommander > 0 or Trait Intelligent > 0 or Trait StrategicSkill > 0 or Trait TacticalSkill > 0 or Trait…` |
+| at the end of the character's turn | +1 | 1% | has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 2 or higher · ended the turn outside a settlement · does not have [Uses Good Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-good-watchwords) · of Greek, Western Hellenistic or Eastern Hellenistic culture (plus hidden conditions) |
 
 </details>
 
@@ -973,11 +973,11 @@ Appears on family members — generals, governors, leaders · pulls against [Use
 > 'Demeter and her daughter Persephone'. This man's watchwords are neither simple nor complicated, nor do they change constantly. It provides some measure of security, but could still be improved upon.
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 2% | `Trait GeneralExperience > 2 and not EndedInSettlement and Trait Uses_Watchwords_Cart < 1 and Trait Strong_Watchwords_Cart < 1 and ( Trait Duty > 0 or Trait GoodCommander > 0 or Trait Intelligent > 0 or Trait StrategicSki…` |
+| at the end of the character's turn | +1 | 2% | has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · ended the turn outside a settlement · does not have [Uses Good Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-good-watchwords-uses-watchwords-cart) · does not have [Uses Strong Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-strong-watchwords-strong-watchwords-cart) · of Phoenician culture (plus hidden conditions) |
 
 </details>
 
@@ -999,12 +999,12 @@ Appears on family members — generals, governors, leaders · at most **5** char
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | `IsGeneral and Trait PublicFaith > 1 and FactionType cilicians and HasResource asia_minor and Trait Uses_Healing_Water = 0` |
-| ending a turn in a settlement | +1 | 1% | `IsGeneral and Trait Pious > 1 and FactionType cilicians and HasResource asia_minor and Trait Uses_Healing_Water = 0` |
+| ending a turn in a settlement | +1 | 1% | is a general · has [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devout) at level 2 or higher · belongs to Cilician Pirates · does not have [Uses Healing Water](/Tarnholm/ris-wiki/wiki/traits-u#uses-healing-water) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | is a general · has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) at level 2 or higher · belongs to Cilician Pirates · does not have [Uses Healing Water](/Tarnholm/ris-wiki/wiki/traits-u#uses-healing-water) (plus hidden conditions) |
 
 </details>
 
@@ -1019,11 +1019,11 @@ Appears on family members — generals, governors, leaders · pulls against [Use
 > 'Apollon the bright, the far-shooter.' - 'His children Asklepios and Linos'. This general's watchwords are complicated and ever-changing, with his men often struggling to even keep them straight, sometimes almost to the point of injury. Do they lift their caps when replying, or was it putting their spear on the ground? Or was that for the day before? Regardless, they appreciate the increased security provided against any enemy ruses.
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 3% | `Trait GeneralExperience > 1 and not EndedInSettlement and Trait Strong_Watchwords < 1 and ( Trait Duty > 0 or Trait GoodCommander > 0 or Trait Intelligent > 0 or Trait StrategicSkill > 0 or Trait TacticalSkill > 0 or Tra…` |
+| at the end of the character's turn | +1 | 3% | has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 2 or higher · ended the turn outside a settlement · does not have [Uses Strong Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-strong-watchwords) · of Greek, Western Hellenistic or Eastern Hellenistic culture (plus hidden conditions) |
 
 </details>
 
@@ -1038,11 +1038,11 @@ Appears on family members — generals, governors, leaders · pulls against [Use
 > 'Baal the shield, the protector, the gift-giver' -. This man's watchwords are complicated and ever-changing, with his men often struggling to even keep them straight, sometimes almost to the point of injury. Do they lift their caps when replying, or was it putting their spear on the ground? Or was that for the day before? Regardless, they appreciate the increased security provided against any enemy ruses.
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 2% | `Trait GeneralExperience > 1 and not EndedInSettlement and Trait Strong_Watchwords_Cart < 1 and ( Trait Duty > 0 or Trait GoodCommander > 0 or Trait Intelligent > 0 or Trait StrategicSkill > 0 or Trait TacticalSkill > 0 o…` |
+| at the end of the character's turn | +1 | 2% | has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 2 or higher · ended the turn outside a settlement · does not have [Uses Strong Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-strong-watchwords-strong-watchwords-cart) · of Phoenician culture (plus hidden conditions) |
 
 </details>
 
@@ -1057,11 +1057,11 @@ Appears on family members — generals, governors, leaders · pulls against [Use
 > This man's watchwords are simple and easily guessed. Hunters call out 'Artemis', messengers 'Hermes'. Not very ingenious. It makes his troops susceptible to enemy ruses, though they are easier to remember, which will be appreciated by the rank-and-file until that weakness is at some point paid with blood.
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 2% | `Trait GeneralExperience > 1 and not EndedInSettlement and Trait Weak_Watchwords < 1 and ( Trait Slothful > 0 or Trait Ignorance > 0 or Trait BadCommander > 0 or Trait Bad_Scout > 0 or Trait BadAmbusher > 0 or Trait BadGe…` |
+| at the end of the character's turn | +1 | 2% | has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 2 or higher · ended the turn outside a settlement · does not have [Uses Weak Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-weak-watchwords) · of Greek, Western Hellenistic or Eastern Hellenistic culture (plus hidden conditions) |
 
 </details>
 
@@ -1076,11 +1076,11 @@ Appears on family members — generals, governors, leaders · pulls against [Use
 > This man's watchwords are simple and easily guessed, with Tanit face of Baal being the most common. Not very ingenious. It makes his troops susceptible to enemy ruses, though they are easier to remember, which will be appreciated by the rank-and-file until that weakness is at some point paid with blood.
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 2% | `Trait GeneralExperience > 1 and not EndedInSettlement and Trait Weak_Watchwords_Cart < 1 and Trait Strong_Watchwords_Cart < 1 and Trait Forgets_Watchwords_Cart < 1 and Trait No_Watchwords_Cart < 1 and ( Trait Slothful > …` |
+| at the end of the character's turn | +1 | 2% | has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 2 or higher · ended the turn outside a settlement · does not have [Uses Weak Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-weak-watchwords-weak-watchwords-cart) · does not have [Uses Strong Watchwords](/Tarnholm/ris-wiki/wiki/traits-u#uses-strong-watchwords-strong-watchwords-cart) · does not have [Forgets Watchwords](/Tarnholm/ris-wiki/wiki/traits-f#forgets-watchwords-forgets-watchwords-cart) · does not have [No Watchwords](/Tarnholm/ris-wiki/wiki/traits-n#no-watchwords-no-watchwords-cart) · of Phoenician culture (plus hidden conditions) |
 
 </details>
 

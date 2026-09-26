@@ -14,7 +14,7 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 24 | `█·········` 7% |
+| Men per unit | 24 | `█·········` 8% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 11 | `█·········` 2% |
@@ -22,8 +22,8 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 |   · defence skill | 1 | `█·········` 0% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 4,656 dn | `██████████` 95% |
 | Upkeep per turn | 1,704 dn | `██████████` 99% |
 | Turns to recruit | 3 |  |
@@ -41,8 +41,7 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 | Projectile | arrow | — |
 | Range | 120 | — |
 | Ammunition | 25 | — |
-| Attributes | — | ap · launching · area |
-| Min delay between blows | 25 | 25 |
+| Properties | — | Armour-piercing (counts only half the target's armour) · may throw men into the air · hits an area, not just one man |
 
 ### Defence
 
@@ -52,33 +51,33 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 | Armour | 10 | 13 |
 | Defence skill | 1 | 38 |
 | Shield | 0 | — |
-| Material | leather | leather |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 15 |
+| Hit points | 1 · elephant african 15 |
 | Mount | elephant african |
-| Bonus against mounts | elephant -1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -8 |
-| Heat penalty | 1 |
 | Charge distance | 60 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 32.45 |
-| Formation: close / loose | 7.7 x 9.1 / 11 x 13 · 2 ranks · square |
-| Men per unit | 24 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Spacing between men: close / loose | 7.7 × 9.1 m / 11 × 13 m |
+| Default ranks | 2 |
+
+</details>
 
 
 **In battle:** Frighten nearby enemy infantry · Animals may run amok
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `frighten_foot`, `frighten_mounted`, `can_run_amok`
-
-</details>
 
 ## Who can recruit it
 
@@ -93,11 +92,11 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants · not [Indian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#indian) · not [Greco Bactrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greco-bactrian) · not in a [Seleucid region](/Tarnholm/ris-wiki/wiki/tags-recruitment-other#seleucid) · not [Babylonian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) · not [Syrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#syrian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants · not [Indian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#indian) · not [Greco Bactrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greco-bactrian) · not in a [Seleucid region](/Tarnholm/ris-wiki/wiki/tags-recruitment-other#seleucid) · not [Babylonian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) · not [Syrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#syrian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants |
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants · not [Indian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#indian) · not [Greco Bactrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greco-bactrian) · not in a [Seleucid region](/Tarnholm/ris-wiki/wiki/tags-recruitment-other#seleucid) · not [Babylonian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) · not [Syrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#syrian) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) \| [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Elephants · not [Indian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#indian) · not [Greco Bactrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greco-bactrian) · not in a [Seleucid region](/Tarnholm/ris-wiki/wiki/tags-recruitment-other#seleucid) · not [Babylonian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#babylonian) · not [Syrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#syrian) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

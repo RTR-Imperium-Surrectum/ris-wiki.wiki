@@ -23,8 +23,6 @@ Costs in denarii, build time in turns.
 
 Drink! Drink! Drink! Life is short! The tavern fire is warm! There are heroic stories to tell! Let everyone hear how great it is to be one of our people! A Tavern is the perfect place for everyone to enjoy themselves, and let worries be drowned in ale and mead. Any man who leaves without a smile on his face and an urge to empty his bladder hasn't really been drinking like a true warrior!
 
-_Wording varies by culture: 2 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 3,000 denarii |
@@ -34,27 +32,19 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of `barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, } and nobuilding and requires_gov and no_other_entertainment`
-
-</details>
+- You play a [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) or [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one entertainment building per settlement: no other may already be built or being built here
 
 **What it does**
 
 - +1 public order (happiness)
-- taxable income -10 to -5, scaling with settlement size
+- taxable income -10 to -5, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
+<summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +1 population health — only when `is_toggled "tavern changes"`
+- +1 population health — only when the "Tavern changes" campaign setting is on
 
 </details>
 
@@ -63,19 +53,19 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 <details>
 <summary>Show the 13 beliefs</summary>
 
-- Baltic +1
-- Bithynian +1
-- Celtic +1
-- Dardanian +1
-- delmato_pannonian (no name in the text files) +1
-- Germanic +1
-- Illyrian +1
-- Liburnian +1
-- Paeonian +1
-- Scythian +1
-- Thracian +1
-- Triballian +1
-- Venetic +1
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +1
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +1
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +1
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +1
+- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +1
+- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +1
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +1
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +1
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +1
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +1
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +1
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +1
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +1
 
 </details>
 
@@ -95,28 +85,20 @@ A noble warlord should always be generous to his men and reward their loyal serv
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of `barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, } and nobuilding and requires_gov and no_other_entertainment`
-
-</details>
+- You play a [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) or [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one entertainment building per settlement: no other may already be built or being built here
 
 **What it does**
 
 - +2 public order (happiness)
-- taxable income -15 to -10, scaling with settlement size
+- taxable income -15 to -10, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in some circumstances</summary>
 
-- +1 population health — only when `is_toggled "tavern changes"`
-- +1 public order (law) — only when `is_toggled "tavern changes"`
+- +1 population health — only when the "Tavern changes" campaign setting is on
+- +1 public order (law) — only when the "Tavern changes" campaign setting is on
 
 </details>
 
@@ -125,31 +107,19 @@ A noble warlord should always be generous to his men and reward their loyal serv
 <details>
 <summary>Show the 13 beliefs</summary>
 
-- Baltic +2
-- Bithynian +2
-- Celtic +2
-- Dardanian +2
-- delmato_pannonian (no name in the text files) +2
-- Germanic +2
-- Illyrian +2
-- Liburnian +2
-- Paeonian +2
-- Scythian +2
-- Thracian +2
-- Triballian +2
-- Venetic +2
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (3)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `no_other_entertainment` | `no_building_tagged entertainment queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +2
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +2
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +2
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +2
+- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +2
+- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +2
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +2
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +2
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +2
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +2
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +2
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +2
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +2
 
 </details>
 

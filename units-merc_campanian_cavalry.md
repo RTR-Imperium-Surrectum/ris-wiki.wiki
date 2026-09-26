@@ -24,11 +24,9 @@ The Campanian Cavalry are superb heavy horsemen from southern Italy. Campania wa
 |   · defence skill | 19 | `█████·····` 45% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 3,124 dn | `█████████·` 87% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 839 dn | `████████··` 80% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -43,8 +41,7 @@ The Campanian Cavalry are superb heavy horsemen from southern Italy. Campania wa
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -54,32 +51,32 @@ The Campanian Cavalry are superb heavy horsemen from southern Italy. Campania wa
 | Armour | 8 | — |
 | Defence skill | 19 | — |
 | Shield | 0 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | 0 / -1 / -4 / -1 |
-| Heat penalty | 2 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.03 |
-| Formation: close / loose | 2.2 x 5.2 / 3.3 x 7.8 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.3 × 7.8 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -96,8 +93,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas) · [Anatolike Sikelia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Sikelia) · [Arik](/Tarnholm/ris-wiki/wiki/regions-Arik) · [Bruttium](/Tarnholm/ris-wiki/wiki/regions-Bruttium) · [Campania](/Tarnholm/ris-wiki/wiki/regions-Campania) · [Chonia](/Tarnholm/ris-wiki/wiki/regions-Chonia) · [Dytike Sikania](/Tarnholm/ris-wiki/wiki/regions-Dytike_Sikania) · [Elymia](/Tarnholm/ris-wiki/wiki/regions-Elymia) · [Epikrateia](/Tarnholm/ris-wiki/wiki/regions-Epikrateia) · [Hipparia](/Tarnholm/ris-wiki/wiki/regions-Hipparia) · [Hirpinia](/Tarnholm/ris-wiki/wiki/regions-Hirpinia) · [Katania](/Tarnholm/ris-wiki/wiki/regions-Katania) · [Kroton](/Tarnholm/ris-wiki/wiki/regions-Kroton) · [Lokroi Epizephyrioi](/Tarnholm/ris-wiki/wiki/regions-Lokroi_Epizephyrioi) · [Lucania](/Tarnholm/ris-wiki/wiki/regions-Lucania) · [Lucania Vetus](/Tarnholm/ris-wiki/wiki/regions-Lucania_Vetus) · [Maleth](/Tarnholm/ris-wiki/wiki/regions-Maleth) · [Mamertina](/Tarnholm/ris-wiki/wiki/regions-Mamertina) · [Notia Sikania](/Tarnholm/ris-wiki/wiki/regions-Notia_Sikania) · [Parthenope](/Tarnholm/ris-wiki/wiki/regions-Parthenope) · [Pentria-Carricinia](/Tarnholm/ris-wiki/wiki/regions-Pentria-Carricinia) · [Poseidonia](/Tarnholm/ris-wiki/wiki/regions-Poseidonia) · [Rhegion](/Tarnholm/ris-wiki/wiki/regions-Rhegion) · [Samnium](/Tarnholm/ris-wiki/wiki/regions-Samnium) · [Sikania](/Tarnholm/ris-wiki/wiki/regions-Sikania) · [Sikelia](/Tarnholm/ris-wiki/wiki/regions-Sikelia) · [Thourioi](/Tarnholm/ris-wiki/wiki/regions-Thourioi) · [Trinakria](/Tarnholm/ris-wiki/wiki/regions-Trinakria) · [Tyndaritis](/Tarnholm/ris-wiki/wiki/regions-Tyndaritis) · [Xouthia](/Tarnholm/ris-wiki/wiki/regions-Xouthia) · [Ziz](/Tarnholm/ris-wiki/wiki/regions-Ziz)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -24,7 +24,7 @@ The Ptolemies generally provided their soldiers’ equipment, as testified by Po
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 89% |
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 11 | `████······` 39% |
 | Defence | 35 | `██████····` 59% |
@@ -32,8 +32,8 @@ The Ptolemies generally provided their soldiers’ equipment, as testified by Po
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 13 | `███████···` 71% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 2,231 dn | `██████····` 58% |
 | Upkeep per turn | 817 dn | `████████··` 79% |
 | Turns to recruit | 4 |  |
@@ -46,8 +46,7 @@ The Ptolemies generally provided their soldiers’ equipment, as testified by Po
 | Charge bonus | 11 | 7 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
-| Attributes | light_spear · spear_bonus_8 | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry | — |
 
 ### Defence
 
@@ -57,31 +56,32 @@ The Ptolemies generally provided their soldiers’ equipment, as testified by Po
 | Armour | 10 | — |
 | Defence skill | 22 | — |
 | Shield | 3 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -4 / -1 / -6 / -1 |
-| Heat penalty | -1 |
 | Charge distance | 0 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.06 |
-| Formation: close / loose | 1 x 1 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 60 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Phalanx |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | -1 |
+| Collision mass per man (1.0 is normal) | 1.06 |
+| Spacing between men: close / loose | 1 × 1 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (6)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `frighten_mounted`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

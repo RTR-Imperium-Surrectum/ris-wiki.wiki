@@ -1,6 +1,6 @@
 # The Seleucid Revolts
 
-**Breaks away:** [Seleucid Rebels (`seleucid_rebels`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels) and [Seleucid Rebels (`seleucid_rebels2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels2) from the [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid)
+**Breaks away:** [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) and [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable) from the [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid)
 
 When a weak new king takes the Seleucid throne, the [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid)'s western and eastern provinces break away at once. Its settlements in Asia Minor join the Seleucid Rebels already on the map, and those in the Upper Satrapies form a second Seleucid Rebels faction.
 

@@ -8,8 +8,6 @@
 
 **Class:** missile · **Category:** cavalry · **Men per unit:** 30
 
-> This unit has no written description in the mod yet.
-
 ## Stats
 
 | | | Rank in roster |
@@ -22,11 +20,9 @@
 |   · defence skill | 13 | `█·········` 14% |
 |   · shield | 1 | `███·······` 25% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 2,385 dn | `███████···` 65% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 640 dn | `█████·····` 51% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -39,8 +35,7 @@
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -50,32 +45,32 @@
 | Armour | 5 | — |
 | Defence skill | 13 | — |
 | Shield | 1 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -3 / 0 |
-| Heat penalty | 1 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.91 |
-| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -92,8 +87,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Euantheia](/Tarnholm/ris-wiki/wiki/regions-Euantheia) · [Kaystros](/Tarnholm/ris-wiki/wiki/regions-Kaystros) · [Lydia](/Tarnholm/ris-wiki/wiki/regions-Lydia) · [Pelopeia](/Tarnholm/ris-wiki/wiki/regions-Pelopeia) · [Sipylos](/Tarnholm/ris-wiki/wiki/regions-Sipylos)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

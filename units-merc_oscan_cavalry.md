@@ -8,10 +8,6 @@
 
 **Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
-## Description
-
-Needs description
-
 ## Stats
 
 | | | Rank in roster |
@@ -24,11 +20,9 @@ Needs description
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 2,986 dn | `████████··` 83% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 802 dn | `████████··` 77% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -43,8 +37,7 @@ Needs description
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -54,32 +47,32 @@ Needs description
 | Armour | 7 | — |
 | Defence skill | 16 | — |
 | Shield | 4 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Mount | medium horse |
 | Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
-| Heat penalty | 1 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.02 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -96,8 +89,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Bruttium](/Tarnholm/ris-wiki/wiki/regions-Bruttium) · [Campania](/Tarnholm/ris-wiki/wiki/regions-Campania) · [Chonia](/Tarnholm/ris-wiki/wiki/regions-Chonia) · [Hirpinia](/Tarnholm/ris-wiki/wiki/regions-Hirpinia) · [Kroton](/Tarnholm/ris-wiki/wiki/regions-Kroton) · [Lokroi Epizephyrioi](/Tarnholm/ris-wiki/wiki/regions-Lokroi_Epizephyrioi) · [Lucania](/Tarnholm/ris-wiki/wiki/regions-Lucania) · [Lucania Vetus](/Tarnholm/ris-wiki/wiki/regions-Lucania_Vetus) · [Parthenope](/Tarnholm/ris-wiki/wiki/regions-Parthenope) · [Pentria-Carricinia](/Tarnholm/ris-wiki/wiki/regions-Pentria-Carricinia) · [Poseidonia](/Tarnholm/ris-wiki/wiki/regions-Poseidonia) · [Rhegion](/Tarnholm/ris-wiki/wiki/regions-Rhegion) · [Samnium](/Tarnholm/ris-wiki/wiki/regions-Samnium) · [Thourioi](/Tarnholm/ris-wiki/wiki/regions-Thourioi)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -28,7 +28,7 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 32 | `███·······` 26% |
+| Men per unit | 32 | `██········` 23% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 24 | `████████··` 81% |
 | Defence | 26 | `███·······` 33% |
@@ -36,11 +36,9 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 71% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 3,968 dn | `█████████·` 92% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 1,065 dn | `█████████·` 92% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -53,8 +51,6 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 30 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -64,33 +60,33 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 | Armour | 10 | — |
 | Defence skill | 16 | — |
 | Shield | 0 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 11 |
+| Hit points | 1 |
 | Mount | light horse |
-| Bonus against mounts | elephant -1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / -4 / -1 |
-| Heat penalty | 2 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.02 |
-| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
-| Men per unit | 32 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -107,8 +103,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Kriou Metopon](/Tarnholm/ris-wiki/wiki/regions-Kriou_Metopon) · [Stenopos](/Tarnholm/ris-wiki/wiki/regions-Stenopos)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

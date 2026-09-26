@@ -16,7 +16,7 @@ The ‘Epilektoi’ elite phalangites are equipped with the finest panoply avail
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 89% |
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 21 | `██████████` 99% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 31 | `█████·····` 47% |
@@ -24,8 +24,8 @@ The ‘Epilektoi’ elite phalangites are equipped with the finest panoply avail
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 2,222 dn | `██████····` 58% |
 | Upkeep per turn | 813 dn | `████████··` 78% |
 | Turns to recruit | 4 |  |
@@ -38,8 +38,7 @@ The ‘Epilektoi’ elite phalangites are equipped with the finest panoply avail
 | Charge bonus | 4 | 4 |
 | Type | melee · blade | melee · simple |
 | Damage | piercing | piercing |
-| Attributes | spear · spear_bonus_8 · long_pike | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Long spear (bonus against cavalry, penalty against infantry) · +8 attack against cavalry · very long pike (phalanx) | — |
 
 ### Defence
 
@@ -49,31 +48,32 @@ The ‘Epilektoi’ elite phalangites are equipped with the finest panoply avail
 | Armour | 12 | — |
 | Defence skill | 16 | — |
 | Shield | 3 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -4 / -1 / -6 / -1 |
-| Heat penalty | 3 |
 | Charge distance | 0 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.26 |
-| Formation: close / loose | 1 x 1 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 60 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Phalanx |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 3 |
+| Collision mass per man (1.0 is normal) | 1.26 |
+| Spacing between men: close / loose | 1 × 1 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `frighten_mounted`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

@@ -34,11 +34,9 @@ The prowess of Cappadocian horsemen was demonstrated on battlefields all over th
 |   · defence skill | 12 | `█·········` 10% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |
-| Discipline | impetuous | |
-| Training | highly_trained | |
-| Recruitment cost | 2,034 dn | `█████·····` 51% |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Highly trained | |
 | Upkeep per turn | 546 dn | `███·······` 26% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -51,8 +49,7 @@ The prowess of Cappadocian horsemen was demonstrated on battlefields all over th
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -62,32 +59,32 @@ The prowess of Cappadocian horsemen was demonstrated on battlefields all over th
 | Armour | 2 | — |
 | Defence skill | 12 | — |
 | Shield | 2 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.84 |
-| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -104,8 +101,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Gadilonitis](/Tarnholm/ris-wiki/wiki/regions-Gadilonitis) · [Garsaouritis](/Tarnholm/ris-wiki/wiki/regions-Garsaouritis) · [Hieratikos Pontos](/Tarnholm/ris-wiki/wiki/regions-Hieratikos_Pontos) · [Kamisene](/Tarnholm/ris-wiki/wiki/regions-Kamisene) · [Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia) · [Kappadokike Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kappadokike_Kilikia) · [Kappadoxia](/Tarnholm/ris-wiki/wiki/regions-Kappadoxia) · [Kataonia](/Tarnholm/ris-wiki/wiki/regions-Kataonia) · [Melitene](/Tarnholm/ris-wiki/wiki/regions-Melitene) · [Morimene-Chammanene](/Tarnholm/ris-wiki/wiki/regions-Morimene-Chammanene) · [Phanaroia](/Tarnholm/ris-wiki/wiki/regions-Phanaroia) · [Pimolisene](/Tarnholm/ris-wiki/wiki/regions-Pimolisene) · [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos) · [Saramene](/Tarnholm/ris-wiki/wiki/regions-Saramene) · [Saraouene-Laouiniasene](/Tarnholm/ris-wiki/wiki/regions-Saraouene-Laouiniasene) · [Themiskyra Pedion](/Tarnholm/ris-wiki/wiki/regions-Themiskyra_Pedion) · [Tyanitis](/Tarnholm/ris-wiki/wiki/regions-Tyanitis) · [Zelitis](/Tarnholm/ris-wiki/wiki/regions-Zelitis)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

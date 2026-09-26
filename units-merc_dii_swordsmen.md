@@ -22,7 +22,7 @@ In RIS, their armament includes machairas (‘machairophoroi’, i.e. sword bear
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 39 | `███████···` 72% |
@@ -30,11 +30,9 @@ In RIS, their armament includes machairas (‘machairophoroi’, i.e. sword bear
 |   · defence skill | 24 | `███████···` 68% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | impetuous | |
-| Training | untrained | |
-| Recruitment cost | 3,381 dn | `█████████·` 89% |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Untrained | |
 | Upkeep per turn | 825 dn | `████████··` 79% |
-| Turns to recruit | 4 |  |
 
 ### Weapons
 
@@ -47,8 +45,7 @@ In RIS, their armament includes machairas (‘machairophoroi’, i.e. sword bear
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | ap |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | Armour-piercing (counts only half the target's armour) |
 
 ### Defence
 
@@ -58,31 +55,32 @@ In RIS, their armament includes machairas (‘machairophoroi’, i.e. sword bear
 | Armour | 12 | — |
 | Defence skill | 24 | — |
 | Shield | 3 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | 2 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.19 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Collision mass per man (1.0 is normal) | 1.19 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (6)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -101,8 +99,5 @@ Some pools additionally restrict it to [Asti](/Tarnholm/ris-wiki/wiki/factions-a
 [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike) · [Brenaia](/Tarnholm/ris-wiki/wiki/regions-Brenaia) · [Briantike-Korpilike](/Tarnholm/ris-wiki/wiki/regions-Briantike-Korpilike) · [Datos](/Tarnholm/ris-wiki/wiki/regions-Datos) · [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike) · [Diotike](/Tarnholm/ris-wiki/wiki/regions-Diotike) · [Edonis](/Tarnholm/ris-wiki/wiki/regions-Edonis) · [Eumolpia](/Tarnholm/ris-wiki/wiki/regions-Eumolpia) · [Hebros](/Tarnholm/ris-wiki/wiki/regions-Hebros) · [Hellenike Bistonia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Bistonia) · [Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia) · [Koilaletia](/Tarnholm/ris-wiki/wiki/regions-Koilaletia) · [Maidia](/Tarnholm/ris-wiki/wiki/regions-Maidia) · [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia) · [Sapaia-Bistonia](/Tarnholm/ris-wiki/wiki/regions-Sapaia-Bistonia) · [Sintike-Odomantike](/Tarnholm/ris-wiki/wiki/regions-Sintike-Odomantike)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

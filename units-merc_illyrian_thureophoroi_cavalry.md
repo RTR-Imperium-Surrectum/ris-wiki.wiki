@@ -32,11 +32,9 @@ Illyrian Thureophoroi Cavalry meld the elite martial culture of the Illyrians wi
 |   · defence skill | 12 | `█·········` 10% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 9 | `███·······` 27% |
-| Discipline | normal | |
-| Training | untrained | |
-| Recruitment cost | 2,200 dn | `██████····` 57% |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Upkeep per turn | 591 dn | `████······` 38% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -49,8 +47,7 @@ Illyrian Thureophoroi Cavalry meld the elite martial culture of the Illyrians wi
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | — |
 
 ### Defence
 
@@ -60,32 +57,32 @@ Illyrian Thureophoroi Cavalry meld the elite martial culture of the Illyrians wi
 | Armour | 3 | — |
 | Defence skill | 12 | — |
 | Shield | 5 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.95 |
-| Formation: close / loose | 2 x 4.8 / 3.6 x 6.72 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -104,8 +101,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 _…and 6 more._
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

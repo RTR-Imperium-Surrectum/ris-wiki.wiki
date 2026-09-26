@@ -44,31 +44,23 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- the region has the hidden resource `mountains` — or — the region has the hidden resource `mountain_valley` — or — the region has the hidden resource `hills` — or — the region has the hidden resource `plateau` — or — the region has the hidden resource `karst_terrain` (`highland_pastoralism_chain`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `nobuilding and requires_gov and no_other_farm and highland_pastoralism_chain`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- The region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley), [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Plateau](/Tarnholm/ris-wiki/wiki/tags-terrain#plateau) or [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain)
 
 **What it does**
 
 - -1 population growth
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in some circumstances</summary>
 
-- +2 farming level — only when `not resource sheep and not resource livestock`
-- +3 farming level — only when `resource sheep or resource livestock`
-- +1 trade income — only when `highland_trade_animals`
-- Additional +1 farming due to resources: livestock, sheep — only when `resource sheep or resource livestock`
-- Trade bonus 10% due to resources: livestock, sheep, honey, medicinal herbs&perfumes — only when `highland_trade_animals`
-- From tier 2 onwards this line will gain trade bonus 10% due to resource: salt — only when `salt_building_supply`
+- +2 farming level — only when the region has neither [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep) nor [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +3 farming level — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep) or [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +1 trade income — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes) or [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
+- Additional +1 farming due to resources: livestock, sheep — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep) or [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- Trade bonus 10% due to resources: livestock, sheep, honey, medicinal herbs&perfumes — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes) or [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
+- From tier 2 onwards this line will gain trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 
@@ -97,33 +89,25 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- the region has the hidden resource `mountains` — or — the region has the hidden resource `mountain_valley` — or — the region has the hidden resource `hills` — or — the region has the hidden resource `plateau` — or — the region has the hidden resource `karst_terrain` (`highland_pastoralism_chain`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `nobuilding and requires_gov and no_other_farm and highland_pastoralism_chain`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- The region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley), [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Plateau](/Tarnholm/ris-wiki/wiki/tags-terrain#plateau) or [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain)
 
 **What it does**
 
 - -1 population growth
 
 <details>
-<summary>Show 8 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in some circumstances</summary>
 
-- +3 farming level — only when `not resource sheep and not resource livestock`
-- +4 farming level — only when `resource sheep or resource livestock`
-- +1 trade income — only when `salt_building_supply and not highland_trade_animals`
-- +1 trade income — only when `not salt_building_supply and highland_trade_animals`
-- +2 trade income — only when `salt_building_supply and highland_trade_animals`
-- Additional +1 farming due to resources: livestock, sheep — only when `resource sheep or resource livestock`
-- Trade bonus 10% due to resources: livestock, sheep, honey, medicinal herbs&perfumes — only when `highland_trade_animals`
-- Trade bonus 10% due to resource: salt — only when `salt_building_supply`
+- +3 farming level — only when the region has neither [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep) nor [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +4 farming level — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep) or [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +1 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes) or [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
+- +1 trade income — only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes) or [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
+- +2 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes) or [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
+- Additional +1 farming due to resources: livestock, sheep — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep) or [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- Trade bonus 10% due to resources: livestock, sheep, honey, medicinal herbs&perfumes — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes) or [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
+- Trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 
@@ -152,33 +136,25 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- the region has the hidden resource `mountains` — or — the region has the hidden resource `mountain_valley` — or — the region has the hidden resource `hills` — or — the region has the hidden resource `plateau` — or — the region has the hidden resource `karst_terrain` (`highland_pastoralism_chain`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `nobuilding and requires_gov and no_other_farm and highland_pastoralism_chain`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- The region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley), [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Plateau](/Tarnholm/ris-wiki/wiki/tags-terrain#plateau) or [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain)
 
 **What it does**
 
 - -2 population growth
 
 <details>
-<summary>Show 8 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in some circumstances</summary>
 
-- +5 farming level — only when `not resource sheep and not resource livestock`
-- +6 farming level — only when `resource sheep or resource livestock`
-- +1 trade income — only when `salt_building_supply and not highland_trade_animals`
-- +1 trade income — only when `not salt_building_supply and highland_trade_animals`
-- +2 trade income — only when `salt_building_supply and highland_trade_animals`
-- Additional +1 farming due to resources: livestock, sheep — only when `resource sheep or resource livestock`
-- Trade bonus 10% due to resources: livestock, sheep, honey, medicinal herbs&perfumes — only when `highland_trade_animals`
-- Trade bonus 10% due to resource: salt — only when `salt_building_supply`
+- +5 farming level — only when the region has neither [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep) nor [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +6 farming level — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep) or [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +1 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes) or [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
+- +1 trade income — only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes) or [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
+- +2 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes) or [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
+- Additional +1 farming due to resources: livestock, sheep — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep) or [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- Trade bonus 10% due to resources: livestock, sheep, honey, medicinal herbs&perfumes — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes) or [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
+- Trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 
@@ -206,18 +182,16 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **Requirements** — all of these must hold before this level can be built.
 
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `food` is built or queued here (`no_other_farm`)
-- the region has the hidden resource `mountains` — or — the region has the hidden resource `mountain_valley` — or — the region has the hidden resource `hills` — or — the region has the hidden resource `plateau` — or — the region has the hidden resource `karst_terrain` (`highland_pastoralism_chain`)
-- the region does not have the hidden resource `karst_terrain` (`not_karst_terrain`)
-- the region does not have the hidden resource `plateau` (`not_plateau`)
-- `faction_highland_farming`
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one farming building per settlement: no other may already be built or being built here
+- The region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley), [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Plateau](/Tarnholm/ris-wiki/wiki/tags-terrain#plateau) or [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain)
+- The region's terrain is not [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain) or [Plateau](/Tarnholm/ris-wiki/wiki/tags-terrain#plateau)
+- Depends on your faction — see the full conditions below
 
 <details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
+<summary>Show the full conditions</summary>
 
-- `nobuilding and requires_gov and no_other_farm and highland_pastoralism_chain and not_karst_terrain and not_plateau and faction_highland_farming`
+- You play a [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) (other than [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria)) or [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) (other than [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians)) faction, or [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia), [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi), [Asti](/Tarnholm/ris-wiki/wiki/factions-asti), [Dentheletae](/Tarnholm/ris-wiki/wiki/factions-dentheletae), [Maedi](/Tarnholm/ris-wiki/wiki/factions-maedi), [Axum](/Tarnholm/ris-wiki/wiki/factions-axum), [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia), [Osrhoene](/Tarnholm/ris-wiki/wiki/factions-osrhoene), [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene), [Persis](/Tarnholm/ris-wiki/wiki/factions-persis), [Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea), [Thamud](/Tarnholm/ris-wiki/wiki/factions-thamud), [Lihyan](/Tarnholm/ris-wiki/wiki/factions-lihyan), [Saba](/Tarnholm/ris-wiki/wiki/factions-saba), [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban), [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar), [Ordovices](/Tarnholm/ris-wiki/wiki/factions-ordovices), [Silures](/Tarnholm/ris-wiki/wiki/factions-silures), [Caledonii](/Tarnholm/ris-wiki/wiki/factions-caledonii), [Anartes](/Tarnholm/ris-wiki/wiki/factions-anartes), [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci), [Teurisci](/Tarnholm/ris-wiki/wiki/factions-teurisci), [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges), [Boii](/Tarnholm/ris-wiki/wiki/factions-boii), [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians), [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis), [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae), [Apuani](/Tarnholm/ris-wiki/wiki/factions-apuani), [Ingauni](/Tarnholm/ris-wiki/wiki/factions-ingauni), [Salassi](/Tarnholm/ris-wiki/wiki/factions-salassi), [Cenomani](/Tarnholm/ris-wiki/wiki/factions-cenomani), [Cadurci](/Tarnholm/ris-wiki/wiki/factions-cadurci), [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia), [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni), [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii), [Vindelici](/Tarnholm/ris-wiki/wiki/factions-vindelici), [Norici](/Tarnholm/ris-wiki/wiki/factions-norici), [Breuni](/Tarnholm/ris-wiki/wiki/factions-breuni), [Ambrones](/Tarnholm/ris-wiki/wiki/factions-ambrones), [Corsi](/Tarnholm/ris-wiki/wiki/factions-corsi), [Buri](/Tarnholm/ris-wiki/wiki/factions-buri), [Crobyzi](/Tarnholm/ris-wiki/wiki/factions-crobyzi), [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania), [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea), [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia), [Argos](/Tarnholm/ris-wiki/wiki/factions-argos), [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia), [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos), [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly), [Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus), [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad), [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis), [Sarsinates](/Tarnholm/ris-wiki/wiki/factions-sarsinates), [Picentes](/Tarnholm/ris-wiki/wiki/factions-picentes), [Samnites](/Tarnholm/ris-wiki/wiki/factions-samnites), [Lucanians](/Tarnholm/ris-wiki/wiki/factions-lucanians), [Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians), [Mamertines](/Tarnholm/ris-wiki/wiki/factions-mamertines), [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid), [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus), [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria), [Edeta](/Tarnholm/ris-wiki/wiki/factions-edeta), [Basti](/Tarnholm/ris-wiki/wiki/factions-basti), [Ilergetes](/Tarnholm/ris-wiki/wiki/factions-ilergetes), [Lacetani](/Tarnholm/ris-wiki/wiki/factions-lacetani), [Oretani](/Tarnholm/ris-wiki/wiki/factions-oretani), [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians), [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli), [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii), [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri) or [Saka](/Tarnholm/ris-wiki/wiki/factions-saka)
 
 </details>
 
@@ -226,34 +200,16 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - -4 population growth
 
 <details>
-<summary>Show 8 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in some circumstances</summary>
 
-- +7 farming level — only when `not resource sheep and not resource livestock`
-- +8 farming level — only when `resource sheep or resource livestock`
-- +1 trade income — only when `salt_building_supply and not highland_trade_animals`
-- +2 trade income — only when `not salt_building_supply and highland_trade_animals`
-- +3 trade income — only when `salt_building_supply and highland_trade_animals`
-- Additional +1 farming due to resources: livestock, sheep — only when `resource sheep or resource livestock`
-- Trade bonus 20% due to resources: livestock, sheep, honey, medicinal herbs&perfumes — only when `highland_trade_animals`
-- Trade bonus 10% due to resource: salt — only when `salt_building_supply`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (9)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `faction_highland_farming` | `factions { paeonia, bessi, axum, cappadocia, cilicians, lycia, paphlagonia, nabataea, thamud, lihyan, ordovices, silures, caledonii, armenia, armenia_minor, colchians, iberians, sophene, commagene, heniochi, mossynoeci, anartes, taurisci, buri, crobyzi, teurisci, allobroges, boii, galatians, tylis, volcae, apuani, ingauni, salassi, cenomani, cadurci, volcae_gallia, arverni, helvetii, vindelici, norici, breuni, ambrones, acarnania, achaea, aetolia, argos, kydonia, lyttos, selge, thessaly, trapezus, sarsinates, antigonid, bactria, epirus, lysiad, megalopolis, arevaci, edeta, lusitani, astures, basti, cantabri, carpetani, celtici, gallaeci, ilergetes, lacetani, oretani, vaccaei, vascones, vettones, belli, ardiaei, histri, liburni, iapodes, delmatae, daesitiates, labeatae, dardania, illyrian_kingdom, picentes, sarsinates, samnites, lucanians, corsi, bruttians, mamertines, sardinians, osrhoene, masaesyli, massylii, mauri, atropatene, persis, saba, qataban, himyar, saka, asti, dentheletae, maedi, }` |
-| `highland_pastoralism_chain` | `hidden_resource mountains or hidden_resource mountain_valley or hidden_resource hills or hidden_resource plateau or hidden_resource karst_terrain` |
-| `highland_trade_animals` | `resource sheep or resource livestock or resource perfumes or resource honey` |
-| `no_other_farm` | `no_building_tagged food queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_karst_terrain` | `not hidden_resource karst_terrain` |
-| `not_plateau` | `not hidden_resource plateau` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-| `salt_building_supply` | `resource salt or hidden_resource salt_supply_built factionwide` |
+- +7 farming level — only when the region has neither [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep) nor [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +8 farming level — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep) or [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- +1 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has none of [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes) or [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
+- +2 trade income — only when the region has no [Salt](/Tarnholm/ris-wiki/wiki/goods-salt), no [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built anywhere in your empire and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes) or [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
+- +3 trade income — only when either the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire, and the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes) or [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
+- Additional +1 farming due to resources: livestock, sheep — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep) or [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
+- Trade bonus 20% due to resources: livestock, sheep, honey, medicinal herbs&perfumes — only when the region has [Sheep](/Tarnholm/ris-wiki/wiki/goods-sheep), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Perfumes & Medicinal Herbs](/Tarnholm/ris-wiki/wiki/goods-perfumes) or [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
+- Trade bonus 10% due to resource: salt — only when the region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
 
 </details>
 

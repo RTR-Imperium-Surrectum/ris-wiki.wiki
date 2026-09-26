@@ -2,12 +2,12 @@
 
 [← all beliefs](/Tarnholm/ris-wiki/wiki/religions) · [all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `baltic`, in the Baltic group. **14** of 1,312 regions · named as a people in **14** · **0** factions default to it
+Part of the Baltic group. Held in **14** of 1,305 regions · its people live in **14** · the state belief of **0** factions
 
 
 ## Where it is on the map
 
-**14** of the 1,312 regions carry a `rel_baltic_…` tag — **1.1%** of the map. What matters is whether it is the **majority** belief in the settlement or a **minority** one. The file records a finer number behind that, and it is not a percentage — the one place it shows is how much `religious_belief` a building generates, which is the table further down.
+**14** of the 1,305 regions hold this belief — **1.1%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -30,7 +30,7 @@ Internal token `baltic`, in the Baltic group. **14** of 1,312 regions · named a
 
 ## The people it belongs to
 
-**Baltic** is named as a people living in **14** regions, 12 of them as the majority. Those shares sum to 100 and are a different measurement from the strength tier above; the two are not comparable.
+**Baltic** people live in **14** regions, and are the majority in 12 of them. The share is of each region's population.
 
 <details>
 <summary>Where its people live (14)</summary>
@@ -54,19 +54,15 @@ Internal token `baltic`, in the Baltic group. **14** of 1,312 regions · named a
 
 </details>
 
-Every region that names this people also carries its belief tag, and every region that carries the tag names the people.
+
 
 ## Who follows it
 
-_No faction states this as its default religion._
-
-The temples and government levels test a separate list, `faction_religion_baltic`. It names **1** entry.
-
-**The two files disagree.** The alias names [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae), whose faction block gives a different default religion.
+_No faction has this as its state belief._
 
 ## What builds it
 
-These building levels generate the belief in a region that already carries its tag, and the amount is what the tier decides. This is what the 1-4 tier is *for*.
+These buildings strengthen the belief where it is already held. How much they add depends on how strong it already is there: the columns run from a weak minority (**1**) to where it is the **majority**.
 
 | Where | 1 | 2 | 3 | majority |
 |---|---:|---:|---:|---:|
@@ -78,48 +74,34 @@ These building levels generate the belief in a region that already carries its t
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-2 further grants are made only where the belief is **not** already present — that is the conversion path, and it stops once the belief is there.
+These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
 
 | Where | What |
 |---|---|
 | [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | Baltic belief +16 |
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | Baltic belief +8 |
 
-### Spread by conversion — 30 lines
+### Other buildings that spread it
 
-Beyond the tier table, **30** further `religious_belief baltic` lines grant it on conditions that are not about the tier — who owns the settlement, what government it has, whether the belief is present at all. These are the conversion and temple rules.
+These also add the belief, depending on who owns the settlement, what government it has, or whether the belief is already there.
 
-| Where | Lines | Amounts |
-|---|---:|---|
-| [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | 11 | +1, +2, +4, +6, +8, +10 |
-| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony), [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | 6 | +2, +4, +6, +8, +10, +16 |
-| [**Racing Course (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | 4 | +1, +2 |
-| [**Town Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | 4 | +2, +5 |
-| [**Tavern (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-taverns), [**Feasting Hall (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-taverns) | 2 | +1, +2 |
-| [**Amber Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) | 1 | +2 |
-| [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1 | +16 |
-| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1 | +16 |
-
-## What it gates
-
-_**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief. A
-belief is a number a settlement carries, not a key that opens anything._
-
-## Unrest and identity
-
-| | |
+| Where | Amounts |
 |---|---|
-| Group | Baltic (`baltic`) |
-| Character trait | `BeingBaltic` |
-| Unrest against its own group | **0** |
-| Unrest against other groups | **0** |
-| Hidden at zero presence | yes |
-| Unrest message | “Baltic culture is causing unrest in this settlement” |
+| [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | +1, +2, +4, +6, +8, +10 |
+| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony), [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +2, +4, +6, +8, +10, +16 |
+| [**Racing Course (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | +1, +2 |
+| [**Town Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | +2, +5 |
+| [**Tavern (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-taverns), [**Feasting Hall (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-taverns) | +1, +2 |
+| [**Amber Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) | +2 |
+| [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | +16 |
+| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | +16 |
 
-Every one of the 51 beliefs RIS declares sets both multipliers to **0**. No belief in this mod creates unrest against another, whether they share a group or not — the religious tension of the base game is switched off across the board, and what the belief system is used for instead is the numbers above.
+## What it unlocks
+
+_**Nothing.** No building and no unit depends on a belief. Nor does any belief cause unrest against another in RIS, whether they share a group or not._
 
 ## Its group
 
-The **Baltic** group (`baltic`) holds this belief alone — no other belief names it.
+The **Baltic** group holds this belief alone.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

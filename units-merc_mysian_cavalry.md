@@ -24,11 +24,9 @@ The ancient city of Pergamon lay in the South West of a landscape called Mysia, 
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 3,639 dn | `█████████·` 90% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 977 dn | `█████████·` 87% |
-| Turns to recruit | 4 |  |
 
 ### Weapons
 
@@ -40,8 +38,6 @@ The ancient city of Pergamon lay in the South West of a landscape called Mysia, 
 | Charge bonus | 31 | 27 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -51,32 +47,32 @@ The ancient city of Pergamon lay in the South West of a landscape called Mysia, 
 | Armour | 14 | — |
 | Defence skill | 16 | — |
 | Shield | 5 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | medium horse |
 | Ground: scrub / sand / forest / snow | -2 / -2 / -7 / -2 |
-| Heat penalty | 5 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.32 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 5 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -95,8 +91,5 @@ Some pools additionally restrict it to [Kydonia](/Tarnholm/ris-wiki/wiki/faction
 [Ano Troias](/Tarnholm/ris-wiki/wiki/regions-Ano_Troias) · [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos) · [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos) · [Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis) · [Mysia](/Tarnholm/ris-wiki/wiki/regions-Mysia) · [Pityoussa](/Tarnholm/ris-wiki/wiki/regions-Pityoussa) · [Propontis](/Tarnholm/ris-wiki/wiki/regions-Propontis) · [Troias](/Tarnholm/ris-wiki/wiki/regions-Troias)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

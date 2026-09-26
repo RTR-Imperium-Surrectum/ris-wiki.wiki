@@ -16,7 +16,7 @@ The Numidian Cavalry were lightly armed and unprepossessing in appearance. They 
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 32 | `███·······` 26% |
+| Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 21 | `████████··` 75% |
 | Defence | 22 | `██········` 24% |
@@ -24,11 +24,9 @@ The Numidian Cavalry were lightly armed and unprepossessing in appearance. They 
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 2,504 dn | `███████···` 71% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 672 dn | `██████····` 59% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -41,8 +39,7 @@ The Numidian Cavalry were lightly armed and unprepossessing in appearance. They 
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -52,30 +49,29 @@ The Numidian Cavalry were lightly armed and unprepossessing in appearance. They 
 | Armour | 1 | — |
 | Defence skill | 18 | — |
 | Shield | 3 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
-| Heat penalty | -2 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.86 |
-| Formation: close / loose | 2.2 x 5.2 / 3.3 x 7.8 · 5 ranks · square |
-| Men per unit | 32 as the unit file states — the game multiplies this by your unit size |
-
+| Formations | Square |
 
 <details>
-<summary>The full attribute list (4)</summary>
+<summary>Technical stats</summary>
 
-`sea_faring`, `hide_forest`, `mercenary_unit`, `extremely_hardy`
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | -2 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.3 × 7.8 m |
+| Default ranks | 5 |
 
 </details>
+
 
 ## Where to hire it
 
@@ -94,8 +90,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 _…and 3 more._
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

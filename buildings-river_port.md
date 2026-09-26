@@ -25,8 +25,6 @@ Costs in denarii, build time in turns.
 
 River Ports played an important role in the economy of the ancient world. Most of the important fluvial ways of today were used just as heavily in ancient times and enabled the transport of valuable and numerous tradable goods, from food to tin.
 
-_Wording varies by culture: 2 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 5,000 denarii |
@@ -36,30 +34,21 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region has the hidden resource `rivertrade`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `port` is built or queued here (`no_other_port`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and hidden_resource rivertrade and nobuilding and requires_gov and no_other_port`
-
-</details>
+- The region has a [Navigable river](/Tarnholm/ris-wiki/wiki/tags-hazards-and-river-trade#navigable-river)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one port building per settlement: no other may already be built or being built here
 
 **What it does**
 
-- taxable income -10 to -2, scaling with settlement size
+- taxable income -10 to -2, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in some circumstances</summary>
 
-- trade level +1 — only when `disabling_in_winter`
-- +1 trade income — only when `disabling_in_winter and river_bulk_resource`
-- Additional trade bonus due to bulk resources: grain, timber, stone, marble — only when `river_bulk_resource`
-- Due to extreme climate this building's effects are disabled during winter — only when `not disabling_in_winter`
+- trade level +1 — except when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- +1 trade income — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain), [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), [Stone](/Tarnholm/ris-wiki/wiki/goods-stone) or [Marble](/Tarnholm/ris-wiki/wiki/goods-marble), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- Additional trade bonus due to bulk resources: grain, timber, stone, marble — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain), [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), [Stone](/Tarnholm/ris-wiki/wiki/goods-stone) or [Marble](/Tarnholm/ris-wiki/wiki/goods-marble)
+- Due to extreme climate this building's effects are disabled during winter — only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
 
 </details>
 
@@ -71,8 +60,6 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 The growth of fluvial trade led the Romans to improve their infrastructure. The inlands ports became very elaborated and were included in some oppida. Centred on a great jetty, the most important were place under the blessing of the divinities, who were later symbolized with big statues, like in Geneva. Moreover, this development also led to the establishment of a complete customs system all along the rivers.
 
-_Wording varies by culture: 6 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 7,500 denarii |
@@ -81,46 +68,22 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region has the hidden resource `rivertrade`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `port` is built or queued here (`no_other_port`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and hidden_resource rivertrade and nobuilding and requires_gov and no_other_port`
-
-</details>
+- The region has a [Navigable river](/Tarnholm/ris-wiki/wiki/tags-hazards-and-river-trade#navigable-river)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one port building per settlement: no other may already be built or being built here
 
 **What it does**
 
-- taxable income -12 to -4, scaling with settlement size
+- taxable income -12 to -4, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in some circumstances</summary>
 
-- trade level +2 — only when `disabling_in_winter`
-- +1 trade income — only when `disabling_in_winter and river_bulk_resource`
-- +1 population growth — only when `disabling_in_winter`
-- Additional trade bonus due to bulk resources: grain, timber, stone, marble — only when `river_bulk_resource`
-- Due to extreme climate this building's effects are disabled during winter — only when `not disabling_in_winter`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (6)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `disabling_in_winter` | `not_extreme_cold or not major_event "winter"` |
-| `no_other_port` | `no_building_tagged port queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_extreme_cold` | `not hidden_resource sub_artic and not hidden_resource alpine` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-| `river_bulk_resource` | `resource grain or resource timber or resource stone or resource marble` |
+- trade level +2 — except when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- +1 trade income — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain), [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), [Stone](/Tarnholm/ris-wiki/wiki/goods-stone) or [Marble](/Tarnholm/ris-wiki/wiki/goods-marble), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- +1 population growth — except when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- Additional trade bonus due to bulk resources: grain, timber, stone, marble — only when the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain), [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), [Stone](/Tarnholm/ris-wiki/wiki/goods-stone) or [Marble](/Tarnholm/ris-wiki/wiki/goods-marble)
+- Due to extreme climate this building's effects are disabled during winter — only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
 
 </details>
 

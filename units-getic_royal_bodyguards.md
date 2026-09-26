@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_royal_bodyguards_info.png" alt="Getic Royal Bodyguards info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/getic_royal_bodyguards.png" alt="Getic Royal Bodyguards unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 6
 
 ## Description
 
@@ -14,6 +14,7 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 6 | `█·········` 0% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 36 | `██████████` 97% |
 | Defence | 41 | `████████··` 77% |
@@ -21,8 +22,8 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 5,105 dn | `██████████` 97% |
 | Upkeep per turn | 77 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
@@ -35,8 +36,7 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | Charge bonus | 36 | 32 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
-| Attributes | — | ap |
-| Min delay between blows | 25 | 25 |
+| Properties | — | Armour-piercing (counts only half the target's armour) |
 
 ### Defence
 
@@ -46,31 +46,32 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | Armour | 18 | — |
 | Defence skill | 18 | — |
 | Shield | 5 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 13 |
+| Hit points | 1 |
 | Mount | generals armoured horse |
 | Ground: scrub / sand / forest / snow | -6 / -2 / -8 / -2 |
-| Heat penalty | 5 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 5 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** A unit suitable for a general · Good stamina · Powerful charge
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `general_unit`, `hardy`, `power_charge`
-
-</details>
 
 ## Who can recruit it
 

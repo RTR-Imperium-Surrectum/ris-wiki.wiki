@@ -8,15 +8,11 @@
 
 **Class:** spearmen · **Category:** infantry · **Men per unit:** 40
 
-## Description
-
-Needs description
-
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 40 | `████████··` 75% |
@@ -24,11 +20,9 @@ Needs description
 |   · defence skill | 26 | `████████··` 78% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
-| Discipline | impetuous | |
-| Training | highly_trained | |
-| Recruitment cost | 2,430 dn | `███████···` 67% |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Highly trained | |
 | Upkeep per turn | 593 dn | `████······` 38% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -41,8 +35,7 @@ Needs description
 | Projectile | pilum_early | — |
 | Range | 40 | — |
 | Ammunition | 2 | — |
-| Attributes | ap · prec | light_spear · spear_bonus_8 |
-| Min delay between blows | 25 | 25 |
+| Properties | Armour-piercing (counts only half the target's armour) · used just before charging into combat | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
 
 ### Defence
 
@@ -52,31 +45,32 @@ Needs description
 | Armour | 9 | — |
 | Defence skill | 26 | — |
 | Shield | 5 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
-| Heat penalty | 2 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.22 |
-| Formation: close / loose | 1 x 1.05 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Collision mass per man (1.0 is normal) | 1.22 |
+| Spacing between men: close / loose | 1 × 1.05 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -93,8 +87,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas) · [Anatolike Sikelia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Sikelia) · [Arik](/Tarnholm/ris-wiki/wiki/regions-Arik) · [Bruttium](/Tarnholm/ris-wiki/wiki/regions-Bruttium) · [Campania](/Tarnholm/ris-wiki/wiki/regions-Campania) · [Chonia](/Tarnholm/ris-wiki/wiki/regions-Chonia) · [Dytike Sikania](/Tarnholm/ris-wiki/wiki/regions-Dytike_Sikania) · [Elymia](/Tarnholm/ris-wiki/wiki/regions-Elymia) · [Epikrateia](/Tarnholm/ris-wiki/wiki/regions-Epikrateia) · [Hipparia](/Tarnholm/ris-wiki/wiki/regions-Hipparia) · [Hirpinia](/Tarnholm/ris-wiki/wiki/regions-Hirpinia) · [Katania](/Tarnholm/ris-wiki/wiki/regions-Katania) · [Kroton](/Tarnholm/ris-wiki/wiki/regions-Kroton) · [Lokroi Epizephyrioi](/Tarnholm/ris-wiki/wiki/regions-Lokroi_Epizephyrioi) · [Lucania](/Tarnholm/ris-wiki/wiki/regions-Lucania) · [Lucania Vetus](/Tarnholm/ris-wiki/wiki/regions-Lucania_Vetus) · [Maleth](/Tarnholm/ris-wiki/wiki/regions-Maleth) · [Mamertina](/Tarnholm/ris-wiki/wiki/regions-Mamertina) · [Notia Sikania](/Tarnholm/ris-wiki/wiki/regions-Notia_Sikania) · [Parthenope](/Tarnholm/ris-wiki/wiki/regions-Parthenope) · [Pentria-Carricinia](/Tarnholm/ris-wiki/wiki/regions-Pentria-Carricinia) · [Poseidonia](/Tarnholm/ris-wiki/wiki/regions-Poseidonia) · [Rhegion](/Tarnholm/ris-wiki/wiki/regions-Rhegion) · [Samnium](/Tarnholm/ris-wiki/wiki/regions-Samnium) · [Sikania](/Tarnholm/ris-wiki/wiki/regions-Sikania) · [Sikelia](/Tarnholm/ris-wiki/wiki/regions-Sikelia) · [Thourioi](/Tarnholm/ris-wiki/wiki/regions-Thourioi) · [Trinakria](/Tarnholm/ris-wiki/wiki/regions-Trinakria) · [Tyndaritis](/Tarnholm/ris-wiki/wiki/regions-Tyndaritis) · [Xouthia](/Tarnholm/ris-wiki/wiki/regions-Xouthia) · [Ziz](/Tarnholm/ris-wiki/wiki/regions-Ziz)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -7,7 +7,7 @@
 
 ### Oblivious about Geography
 
-Appears on family members — generals, governors, leaders · **2** levels · pulls against [Curious Cartographer](/Tarnholm/ris-wiki/wiki/traits-c#curious-cartographer), [Good Scout](/Tarnholm/ris-wiki/wiki/traits-g#good-scout) · cannot fall back below level 3 · never on 12 of the cultures.
+Appears on family members — generals, governors, leaders · **2** levels · pulls against [Curious Cartographer](/Tarnholm/ris-wiki/wiki/traits-c#curious-cartographer), [Good Scout](/Tarnholm/ris-wiki/wiki/traits-g#good-scout) · never on 12 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -32,12 +32,12 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | `IsGeneral and ( Trait Uninterested_Languages < 2 or Trait Uninterested_Humanities < 2 or Trait Uninterested_Sciences < 2 or Trait Uninterested_Military < 2 ) and Trait Scholarly < 1 and RandomPercent < 10 and Trait Natur…` |
-| ending a turn in a settlement | +1 | 1% | `Trait Uninterested_Geography = 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | is a general · either has less than level 2 of [Uninterested Linguist](/Tarnholm/ris-wiki/wiki/traits-u#uninterested-linguist) or has less than level 2 of [Dislikes Humanities](/Tarnholm/ris-wiki/wiki/traits-d#dislikes-humanities) or has less than level 2 of [Dislikes Sciences](/Tarnholm/ris-wiki/wiki/traits-d#dislikes-sciences) or has less than level 2 of [Ignores Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#ignores-military-arts) · does not have [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · 10% chance · the settlement has nothing above Small School (Civic) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | has [Oblivious about Geography](/Tarnholm/ris-wiki/wiki/traits-o#oblivious-about-geography) at level 1 · 10% chance |
 
 </details>
 
@@ -45,7 +45,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 
 ### Oboulensians
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures. Once it reaches **Oboulensians** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Obolensian_
 
@@ -58,13 +58,13 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Odessan
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Odessan** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Odessos_
 
@@ -78,19 +78,19 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 9 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Odessos = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Odessos = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Odessos = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Odessos = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Odessos = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Odessos = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Odessos = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Odessos = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Odessos = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Odessos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Odessos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Odessos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Odessos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Odessos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Odessos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Odessos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Odessos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Odessos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -98,7 +98,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Odomantoi
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures. Once it reaches **Odomantoi** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Odomantian_
 
@@ -111,13 +111,13 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Odrysai
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures. Once it reaches **Odrysai** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Odrysian_
 
@@ -130,7 +130,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
@@ -143,12 +143,12 @@ Appears on family members — generals, governors, leaders.
 > Following our conquest of an Odrysian city, some members of the Odrysian royal family were taken into custody. Unwilling to see their noble lineage broken, their kin sent emissaries with chests full of silver to purchase their freedom.
 
 <details>
-<summary>How it is gained — 2 triggers, enslave population, character selected (1 remove points)</summary>
+<summary>How it is gained and lost — on enslaving a captured city, when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| enslave population | +1 | 20% | `TargetFactionType odrysians and Trait Odrysian_Hostages < 1` |
-| character selected | loses1 | 100% | `Trait Odrysian_Hostages = 1` |
+| on enslaving a captured city | +1 | 20% | the target faction is Odrysian Kingdom · does not have [Odrysian Chieftains Ransomed](/Tarnholm/ris-wiki/wiki/traits-o#odrysian-chieftains-ransomed) |
+| when selected | loses 1 | 100% | has [Odrysian Chieftains Ransomed](/Tarnholm/ris-wiki/wiki/traits-o#odrysian-chieftains-ransomed) |
 
 </details>
 
@@ -162,7 +162,7 @@ Appears on family members — generals, governors, leaders · pulls against [Ex 
 
 > This man holds the office of Pontifex Maximvs, "Great Bridge-Builder". He is the chief religious officer of the state, and most senior of all Rome's priests. His primary duty is to maintain the pax deorvm, or "peace of the Gods". Historically, the position was an invention of the early Republic, assuming the duties the King once held as "Rex Sacorvm, or King of all things Sacred. In a typically Roman solution, the new rulers of the Senate simply created a position that was superior to the Rex Sacorvm. He was called Pontifex Maximvs, and he was elected like any other office. He supervised all the various members of the priestly colleges, pontifices, augurs, fetials, and other minor priests, and was also responsible for the Vestal Virgins. His home was at the Domus Publicvs, a state-owned mansion, which he shared with the Vestals. His official headquarters, though, was the small temple of the Regia within the Forvm Romanvm.
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
@@ -182,11 +182,11 @@ Appears on family members — generals, governors, leaders · pulls against [Str
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | `IsGeneral and ( FactionType seleucid or FactionType ptolemaic or FactionType bactria or FactionType syracuse or FactionType antigonid or FactionType cyrene or FactionType pergamon ) and Trait GeneralExperience >= 3 and A…` |
+| at the end of the character's turn | +1 | 10% | is a general · belongs to Seleucid Empire, Ptolemaic Empire, Bactria, Syracuse, Antigonid Kingdom, Cyrene or Pergamon · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · Influence 2 or more · is not the faction leader · does not have [Oikonomoi](/Tarnholm/ris-wiki/wiki/traits-o#oikonomoi) · does not have [Archistrategos](/Tarnholm/ris-wiki/wiki/traits-a#archistrategos) · does not have [Strategos Autokrator](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits) · does not have [Strategos](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits) · does not have [Strategos](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits) · does not have [Strategos](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits) · does not have [Strategos](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits) · does not have [Strategos](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits) · does not have [Strategos](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits) |
 
 </details>
 
@@ -194,7 +194,7 @@ Appears on family members — generals, governors, leaders · pulls against [Str
 
 ### Oitensians
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures. Once it reaches **Oitensians** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Oitensian_
 
@@ -207,13 +207,13 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Olbian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Olbian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Olbia Ligystike_
 
@@ -227,22 +227,22 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 12 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Antipolis = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Antipolis = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Antipolis = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Antipolis = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Antipolis = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Antipolis = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Antipolis = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Antipolis = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Antipolis = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Antipolis = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Antipolis = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Antipolis = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Antipolis is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Antipolis is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Antipolis is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Antipolis is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Antipolis is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Antipolis is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Antipolis is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Antipolis is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Antipolis is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Antipolis is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Antipolis is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Antipolis is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -250,7 +250,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Olbian (Olbian)
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Olbian** it cannot drop back.
 
 **Effects:** +5 Trading · grants the epithet _of Olbia_
 
@@ -263,13 +263,13 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Olbiopolitan
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Olbiopolitan** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Olbia_
 
@@ -283,22 +283,22 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 12 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Olbia = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Olbia = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Olbia = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Olbia = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Olbia = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Olbia = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Olbia = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Olbia = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Olbia = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Olbia = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Olbia = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Olbia = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Olbia is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Olbia is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Olbia is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Olbia is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Olbia is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Olbia is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Olbia is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Olbia is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Olbia is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Olbia is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Olbia is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Olbia is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -320,17 +320,17 @@ Appears on family members — generals, governors, leaders · pulls against [Dem
 </details>
 
 <details>
-<summary>How it is gained — 7 triggers, at the end of the character's turn, on coming of age, when offered for marriage, when offered for adoption</summary>
+<summary>How it is gained — at the end of the character's turn, on coming of age, when offered for marriage, when offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 45% | `( FactionType athens or FactionType byzantium or FactionType priene or FactionType miletus or FactionType sinope or FactionType olbia or FactionType cius or FactionType lyttos or FactionType rhodes or FactionType elis or…` |
-| on coming of age | +1 | 70% | `( FactionType athens or FactionType byzantium or FactionType priene or FactionType miletus or FactionType sinope or FactionType olbia or FactionType cius or FactionType lyttos or FactionType rhodes or FactionType elis or…` |
-| when offered for marriage | +1 | 20% | `( FactionType athens or FactionType byzantium or FactionType priene or FactionType miletus or FactionType sinope or FactionType olbia or FactionType cius or FactionType lyttos or FactionType rhodes or FactionType elis or…` |
-| when offered for adoption | +1 | 30% | `( FactionType athens or FactionType byzantium or FactionType priene or FactionType miletus or FactionType sinope or FactionType olbia or FactionType cius or FactionType lyttos or FactionType rhodes or FactionType elis or…` |
-| lesser general offered for adoption | +1 | 30% | `( FactionType athens or FactionType byzantium or FactionType priene or FactionType miletus or FactionType sinope or FactionType olbia or FactionType cius or FactionType lyttos or FactionType rhodes or FactionType elis or…` |
-| at the end of the character's turn | +2 | 100% | `IsGeneral and FactionLeaderTrait DemocratA > 0 and Trait OligarchB = 1` |
-| at the end of the character's turn | +2 | 100% | `IsGeneral and FactionLeaderTrait DemocratB > 0 and Trait OligarchB = 1` |
+| at the end of the character's turn | +1 | 45% | belongs to Athens, Byzantium, Priene, Miletus, Sinope, Olbia, Cius, Lyttos, Rhodes, Elis, Chersonesus, Chios, Messene, Cyzicus or Argos · does not have [Democrat](/Tarnholm/ris-wiki/wiki/traits-d#democrat) · does not have [Oligarch](/Tarnholm/ris-wiki/wiki/traits-o#oligarch) |
+| on coming of age | +1 | 70% | belongs to Athens, Byzantium, Priene, Miletus, Sinope, Olbia, Cius, Lyttos, Rhodes, Elis, Chersonesus, Chios, Messene, Cyzicus or Argos · his father has [Oligarch](/Tarnholm/ris-wiki/wiki/traits-o#oligarch) |
+| when offered for marriage | +1 | 20% | belongs to Athens, Byzantium, Priene, Miletus, Sinope, Olbia, Cius, Lyttos, Rhodes, Elis, Chersonesus, Chios, Messene, Cyzicus or Argos |
+| when offered for adoption | +1 | 30% | belongs to Athens, Byzantium, Priene, Miletus, Sinope, Olbia, Cius, Lyttos, Rhodes, Elis, Chersonesus, Chios, Messene, Cyzicus or Argos |
+| when offered for adoption as a man of the hour | +1 | 30% | belongs to Athens, Byzantium, Priene, Miletus, Sinope, Olbia, Cius, Lyttos, Rhodes, Elis, Chersonesus, Chios, Messene, Cyzicus or Argos |
+| at the end of the character's turn | +2 | 100% | is a general · the faction leader has [Democrat](/Tarnholm/ris-wiki/wiki/traits-d#democrat) · has [Oligarch](/Tarnholm/ris-wiki/wiki/traits-o#oligarch-oligarchb) |
+| at the end of the character's turn | +2 | 100% | is a general · the faction leader has [Democrat](/Tarnholm/ris-wiki/wiki/traits-d#democrat-democratb) · has [Oligarch](/Tarnholm/ris-wiki/wiki/traits-o#oligarch-oligarchb) |
 
 </details>
 
@@ -352,17 +352,17 @@ Appears on family members — generals, governors, leaders · pulls against [Dem
 </details>
 
 <details>
-<summary>How it is gained — 7 triggers, at the end of the character's turn, on coming of age, when offered for marriage, when offered for adoption</summary>
+<summary>How it is gained — at the end of the character's turn, on coming of age, when offered for marriage, when offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 70% | `( FactionType sparta or FactionType pentapolis or FactionType achaea or FactionType heraclea_pontica or FactionType knossos or FactionType gortyn or FactionType kydonia or FactionType acragas or FactionType acarnania or …` |
-| on coming of age | +1 | 70% | `( FactionType sparta or FactionType pentapolis or FactionType achaea or FactionType heraclea_pontica or FactionType knossos or FactionType gortyn or FactionType kydonia or FactionType acragas or FactionType acarnania or …` |
-| when offered for marriage | +1 | 40% | `( FactionType sparta or FactionType pentapolis or FactionType achaea or FactionType heraclea_pontica or FactionType knossos or FactionType gortyn or FactionType kydonia or FactionType acragas or FactionType acarnania or …` |
-| when offered for adoption | +1 | 40% | `( FactionType sparta or FactionType pentapolis or FactionType achaea or FactionType heraclea_pontica or FactionType knossos or FactionType gortyn or FactionType kydonia or FactionType acragas or FactionType acarnania or …` |
-| lesser general offered for adoption | +1 | 40% | `( FactionType sparta or FactionType pentapolis or FactionType achaea or FactionType heraclea_pontica or FactionType knossos or FactionType gortyn or FactionType kydonia or FactionType acragas or FactionType acarnania or …` |
-| at the end of the character's turn | +2 | 100% | `IsGeneral and FactionLeaderTrait OligarchA > 0 and Trait OligarchA = 1` |
-| at the end of the character's turn | +2 | 100% | `IsGeneral and FactionLeaderTrait OligarchB > 0 and Trait OligarchA = 1` |
+| at the end of the character's turn | +1 | 70% | belongs to Sparta, Pontic Pentapolis, Achaean League, Heraclea Pontica, Knossos, Gortyn, Kydonia, Acragas, Acarnanian League, Trapezus, Emporion, Histria, Aetolian League, Massalia, Boeotians, Taras, Thessalian League, Megalopolis or Issa · does not have [Democrat](/Tarnholm/ris-wiki/wiki/traits-d#democrat-democratb) · does not have [Oligarch](/Tarnholm/ris-wiki/wiki/traits-o#oligarch-oligarchb) |
+| on coming of age | +1 | 70% | belongs to Sparta, Pontic Pentapolis, Achaean League, Heraclea Pontica, Knossos, Gortyn, Kydonia, Acragas, Acarnanian League, Trapezus, Emporion, Histria, Aetolian League, Massalia, Boeotians, Taras, Thessalian League, Megalopolis or Issa · his father has [Oligarch](/Tarnholm/ris-wiki/wiki/traits-o#oligarch-oligarchb) |
+| when offered for marriage | +1 | 40% | belongs to Sparta, Pontic Pentapolis, Achaean League, Heraclea Pontica, Knossos, Gortyn, Kydonia, Acragas, Acarnanian League, Trapezus, Emporion, Histria, Aetolian League, Massalia, Boeotians, Taras, Thessalian League, Megalopolis or Issa |
+| when offered for adoption | +1 | 40% | belongs to Sparta, Pontic Pentapolis, Achaean League, Heraclea Pontica, Knossos, Gortyn, Kydonia, Acragas, Acarnanian League, Trapezus, Emporion, Histria, Aetolian League, Massalia, Boeotians, Taras, Thessalian League, Megalopolis or Issa |
+| when offered for adoption as a man of the hour | +1 | 40% | belongs to Sparta, Pontic Pentapolis, Achaean League, Heraclea Pontica, Knossos, Gortyn, Kydonia, Acragas, Acarnanian League, Trapezus, Emporion, Histria, Aetolian League, Massalia, Boeotians, Taras, Thessalian League, Megalopolis or Issa |
+| at the end of the character's turn | +2 | 100% | is a general · the faction leader has [Oligarch](/Tarnholm/ris-wiki/wiki/traits-o#oligarch) · has [Oligarch](/Tarnholm/ris-wiki/wiki/traits-o#oligarch) |
+| at the end of the character's turn | +2 | 100% | is a general · the faction leader has [Oligarch](/Tarnholm/ris-wiki/wiki/traits-o#oligarch-oligarchb) · has [Oligarch](/Tarnholm/ris-wiki/wiki/traits-o#oligarch) |
 
 </details>
 
@@ -384,13 +384,13 @@ Appears on family members — generals, governors, leaders · pulls against [Ago
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +2 | 15% | `Trait OlympicCompetitor = 1 and ( I_TurnNumber = 8 or I_TurnNumber = 24 or I_TurnNumber = 40 or I_TurnNumber = 56 or I_TurnNumber = 72 or I_TurnNumber = 88 or I_TurnNumber = 104 or I_TurnNumber = 120 or I_TurnNumber = 13…` |
-| at the end of the character's turn | +2 | 40% | `Trait OlympicCompetitor = 1 and ( I_TurnNumber = 8 or I_TurnNumber = 24 or I_TurnNumber = 40 or I_TurnNumber = 56 or I_TurnNumber = 72 or I_TurnNumber = 88 or I_TurnNumber = 104 or I_TurnNumber = 120 or I_TurnNumber = 13…` |
-| at the end of the character's turn | +2 | 60% | `Trait OlympicCompetitor = 1 and ( I_TurnNumber = 8 or I_TurnNumber = 24 or I_TurnNumber = 40 or I_TurnNumber = 56 or I_TurnNumber = 72 or I_TurnNumber = 88 or I_TurnNumber = 104 or I_TurnNumber = 120 or I_TurnNumber = 13…` |
+| at the end of the character's turn | +2 | 15% | has [Agonistes Olympiados](/Tarnholm/ris-wiki/wiki/traits-a#agonistes-olympiados) · either on turn 8 or on turn 24 or on turn 40 or on turn 56 or on turn 72 or on turn 88 or on turn 104 or on turn 120 or on turn 136 or on turn 152 or on turn 168 or on turn 184 or on turn 200 or on turn 216 or on turn 232 or on turn 248 or on turn 264 or on turn 280 or on turn 296 or on turn 312 or on turn 328 or on turn 344 or on turn 360 or on turn 376 or on turn 392 or on turn 408 or on turn 424 or on turn 440 or on turn 456 or on turn 472 or on turn 488 or on turn 504 or on turn 520 or on turn 536 or on turn 552 or on turn 568 or on turn 584 or on turn 600 or on turn 616 or on turn 632 or on turn 648 or on turn 664 or on turn 680 or on turn 696 or on turn 712 or on turn 728 or on turn 744 or on turn 760 or on turn 776 or on turn 792 or on turn 808 or on turn 824 or on turn 840 or on turn 856 or on turn 872 or on turn 888 or on turn 904 or on turn 920 or on turn 936 or on turn 952 or on turn 968 or on turn 984 or on turn 1000 · not under siege · has less than level 4 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| at the end of the character's turn | +2 | 40% | has [Agonistes Olympiados](/Tarnholm/ris-wiki/wiki/traits-a#agonistes-olympiados) · either on turn 8 or on turn 24 or on turn 40 or on turn 56 or on turn 72 or on turn 88 or on turn 104 or on turn 120 or on turn 136 or on turn 152 or on turn 168 or on turn 184 or on turn 200 or on turn 216 or on turn 232 or on turn 248 or on turn 264 or on turn 280 or on turn 296 or on turn 312 or on turn 328 or on turn 344 or on turn 360 or on turn 376 or on turn 392 or on turn 408 or on turn 424 or on turn 440 or on turn 456 or on turn 472 or on turn 488 or on turn 504 or on turn 520 or on turn 536 or on turn 552 or on turn 568 or on turn 584 or on turn 600 or on turn 616 or on turn 632 or on turn 648 or on turn 664 or on turn 680 or on turn 696 or on turn 712 or on turn 728 or on turn 744 or on turn 760 or on turn 776 or on turn 792 or on turn 808 or on turn 824 or on turn 840 or on turn 856 or on turn 872 or on turn 888 or on turn 904 or on turn 920 or on turn 936 or on turn 952 or on turn 968 or on turn 984 or on turn 1000 · not under siege · has less than level 4 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| at the end of the character's turn | +2 | 60% | has [Agonistes Olympiados](/Tarnholm/ris-wiki/wiki/traits-a#agonistes-olympiados) · either on turn 8 or on turn 24 or on turn 40 or on turn 56 or on turn 72 or on turn 88 or on turn 104 or on turn 120 or on turn 136 or on turn 152 or on turn 168 or on turn 184 or on turn 200 or on turn 216 or on turn 232 or on turn 248 or on turn 264 or on turn 280 or on turn 296 or on turn 312 or on turn 328 or on turn 344 or on turn 360 or on turn 376 or on turn 392 or on turn 408 or on turn 424 or on turn 440 or on turn 456 or on turn 472 or on turn 488 or on turn 504 or on turn 520 or on turn 536 or on turn 552 or on turn 568 or on turn 584 or on turn 600 or on turn 616 or on turn 632 or on turn 648 or on turn 664 or on turn 680 or on turn 696 or on turn 712 or on turn 728 or on turn 744 or on turn 760 or on turn 776 or on turn 792 or on turn 808 or on turn 824 or on turn 840 or on turn 856 or on turn 872 or on turn 888 or on turn 904 or on turn 920 or on turn 936 or on turn 952 or on turn 968 or on turn 984 or on turn 1000 · not under siege · has [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · has less than level 4 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
 
 </details>
 
@@ -412,11 +412,11 @@ Appears on family members — generals, governors, leaders · at most **20** cha
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the start of the character's turn</summary>
+<summary>How it is gained — at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +1 | 1% | `Trait OlympicVictor > 0 and Trait Agora_Statue < 1` |
+| at the start of the character's turn | +1 | 1% | has [Olympionikes](/Tarnholm/ris-wiki/wiki/traits-o#olympionikes) · does not have [Olympionikes Statue](/Tarnholm/ris-wiki/wiki/traits-o#olympionikes-statue) |
 
 </details>
 
@@ -424,18 +424,18 @@ Appears on family members — generals, governors, leaders · at most **20** cha
 
 ### On a Raid
 
-Appears on family members — generals, governors, leaders · pulls against Raid Ended.
+Appears on family members — generals, governors, leaders.
 
 **Effects:** no stat effects
 
 > This man has begun leading a band of raiders into enemy territory! Though whether he will succeed or fail as a raider remains to be seen... His raid will end once he resupplies and unloads his booty in friendly territory or captures a settlement. The longer he spends devastating enemy territory, the more experience he will gain in this area.
 
 <details>
-<summary>How it is gained — 1 trigger, general devastates tile</summary>
+<summary>How it is gained — on devastating land</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| general devastates tile | +1 | 100% | `Trait Raid < 1 and IsGeneral and Trait GoodRaider < 3 and ( CultureType barbarian or CultureType celtiberian or CultureType brittonic or CultureType germanic or CultureType dacian or CultureType thracian or CultureType s…` |
+| on devastating land | +1 | 100% | does not have [On a Raid](/Tarnholm/ris-wiki/wiki/traits-o#on-a-raid) · is a general · has less than level 3 of [Promising Raider](/Tarnholm/ris-wiki/wiki/traits-p#promising-raider) · of Gallic, Celtiberian, Brittonic, Germanic, Dacian, Thracian, Scythian, Libyan, Illyrian, Arab or Ethiopian culture |
 
 </details>
 
@@ -457,11 +457,11 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 1% | `GeneralHPLostRatioinBattle > 0.3` |
+| after a battle | +1 | 1% | the general's hit-point loss ratio above 0.3 |
 
 </details>
 
@@ -469,7 +469,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 ### Open-handed
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Careful With Money](/Tarnholm/ris-wiki/wiki/traits-c#careful-with-money) · cannot fall back below level 2.
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Careful With Money](/Tarnholm/ris-wiki/wiki/traits-c#careful-with-money). Once it reaches **Unstinting** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -492,26 +492,26 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Hieronymus](/Tarnholm/ris-wiki/wiki/ancillaries-h#hieronymus), [Metrobius](/Tarnholm/ris-wiki/wiki/ancillaries-m#metrobius), [Pious Plutocrat](/Tarnholm/ris-wiki/wiki/ancillaries-p#pious-plutocrat), [Titus Livius](/Tarnholm/ris-wiki/wiki/ancillaries-t#titus-livius).
 
 <details>
-<summary>How it is gained — 16 triggers, on coming of age, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 15% | `Trait STRating < 1 and Trait Selflessness = 5 and Trait Temperament = 5` |
-| when offered for marriage | +1 | 15% | `Trait STRating < 1 and Trait Selflessness = 5 and Trait Temperament = 5` |
-| when offered for adoption | +1 | 15% | `Trait STRating < 1 and Trait Selflessness = 5 and Trait Temperament = 5` |
-| lesser general offered for adoption | +1 | 15% | `Trait STRating < 1 and Trait Selflessness = 5 and Trait Temperament = 5` |
-| at the start of the character's turn | +1 | 25% | `Trait STRating < 1 and Trait Selflessness = 5 and Trait Temperament = 5 and AgentType = family` |
-| on coming of age | +1 | 45% | `FatherTrait Generous >= 1` |
-| on coming of age | +1 | 15% | `FatherTrait Miserly >= 1` |
-| on coming of age | +1 | 3% | `Trait NaturalCharisma >= 3` |
-| on coming of age | +1 | 5% | `CultureType egyptian` |
-| at the end of the character's turn | +1 | 1% | `Trait Generous >= 1 and not CultureType barbarian and not CultureType dacian and not CultureType brittonic and not CultureType germanic and not CultureType celtiberian and RandomPercent < 40` |
-| at the end of the character's turn | +1 | 1% | `Trait Generous >= 1 and ( CultureType barbarian or CultureType dacian or CultureType brittonic or CultureType germanic or CultureType celtiberian ) and RandomPercent < 40` |
-| ending a turn in a settlement | +1 | 2% | `Trait Wealthy > 2 and RandomPercent < 5` |
-| ending a turn in a settlement | +1 | 2% | `Trait Wealthy_Barbarian > 2 and RandomPercent < 5` |
-| at the end of the character's turn | +1 | 10% | `Trait SpoilsPopular > 0` |
-| at the end of the character's turn | +1 | 5% | `Trait SpoilsChampion > 0` |
-| at the end of the character's turn | +1 | 3% | `Trait TurnsAlive > 5 and Trait Wealthy > 0 and Trait Selflessness > 2 and RandomPercent < 10` |
+| on coming of age | +1 | 15% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for marriage | +1 | 15% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for adoption | +1 | 15% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 15% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| at the start of the character's turn | +1 | 25% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) · is a family member (plus hidden conditions) |
+| on coming of age | +1 | 45% | his father has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) |
+| on coming of age | +1 | 15% | his father has [Careful With Money](/Tarnholm/ris-wiki/wiki/traits-c#careful-with-money) |
+| on coming of age | +1 | 3% | hidden conditions only |
+| on coming of age | +1 | 5% | of Egyptian culture |
+| at the end of the character's turn | +1 | 1% | has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) · not of Gallic culture · not of Dacian culture · not of Brittonic culture · not of Germanic culture · not of Celtiberian culture · 40% chance |
+| at the end of the character's turn | +1 | 1% | has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) · of Gallic, Dacian, Brittonic, Germanic or Celtiberian culture · 40% chance |
+| ending a turn in a settlement | +1 | 2% | has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) at level 3 or higher · 5% chance |
+| ending a turn in a settlement | +1 | 2% | has [Wealthy Chieftain](/Tarnholm/ris-wiki/wiki/traits-w#wealthy-chieftain) at level 3 or higher · 5% chance |
+| at the end of the character's turn | +1 | 10% | has [Just Despoiler](/Tarnholm/ris-wiki/wiki/traits-j#just-despoiler) |
+| at the end of the character's turn | +1 | 5% | has [Generous Despoiler](/Tarnholm/ris-wiki/wiki/traits-g#generous-despoiler) |
+| at the end of the character's turn | +1 | 3% | has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 6 or higher · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · 10% chance (plus hidden conditions) |
 
 </details>
 
@@ -519,7 +519,7 @@ Retinue whose arrival is tied to this trait: [Hieronymus](/Tarnholm/ris-wiki/wik
 
 ### Open-minded
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Discontent](/Tarnholm/ris-wiki/wiki/traits-d#discontent), Remove · cannot fall back below level 5.
+Appears on family members — generals, governors, leaders · **4** levels · pulls against [Discontent](/Tarnholm/ris-wiki/wiki/traits-d#discontent).
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -543,17 +543,17 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 7 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +2 | 3% | `FactionLeaderTrait Leader_Rating > 1 and Trait LoyaltyLevel > 4 and Trait Approval_Good < 4` |
-| at the end of the character's turn | +2 | 2% | `FactionLeaderTrait Leader_Rating > 2 and Trait LoyaltyLevel > 4 and Trait Approval_Good < 4` |
-| at the end of the character's turn | +2 | 3% | `FactionLeaderTrait Leader_Rating > 3 and Trait Approval_Good < 4` |
-| at the end of the character's turn | +1 | 5% | `not IsFactionLeader and FactionLeaderTrait Just > 1 and Trait Just > 1 and Trait LoyaltyLevel > 4 and Trait Approval_Good < 4` |
-| at the end of the character's turn | +1 | 5% | `not IsFactionLeader and FactionLeaderTrait Generous > 1 and Trait Generous > 1 and Trait Approval_Good < 4` |
-| at the end of the character's turn | +1 | 10% | `FactionLeaderTrait Leader_Rating > 2 and FactionLeaderTrait KindRuler > 1 and Trait KindRuler > 1 and Trait Approval_Good < 4` |
-| at the end of the character's turn | +1 | 100% | `IsGeneral and FactionLeaderTrait Artemis_Patron > 0` |
+| at the end of the character's turn | +2 | 3% | the faction leader has [Struggling for Legitimacy](/Tarnholm/ris-wiki/wiki/traits-s#struggling-for-legitimacy) at level 2 or higher · has [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) at level 5 or higher · has less than level 4 of [Open-minded](/Tarnholm/ris-wiki/wiki/traits-o#open-minded) |
+| at the end of the character's turn | +2 | 2% | the faction leader has [Struggling for Legitimacy](/Tarnholm/ris-wiki/wiki/traits-s#struggling-for-legitimacy) at level 3 or higher · has [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) at level 5 or higher · has less than level 4 of [Open-minded](/Tarnholm/ris-wiki/wiki/traits-o#open-minded) |
+| at the end of the character's turn | +2 | 3% | the faction leader has [Struggling for Legitimacy](/Tarnholm/ris-wiki/wiki/traits-s#struggling-for-legitimacy) at level 4 or higher · has less than level 4 of [Open-minded](/Tarnholm/ris-wiki/wiki/traits-o#open-minded) |
+| at the end of the character's turn | +1 | 5% | is not the faction leader · the faction leader has [Impartial Judge](/Tarnholm/ris-wiki/wiki/traits-i#impartial-judge) at level 2 or higher · has [Impartial Judge](/Tarnholm/ris-wiki/wiki/traits-i#impartial-judge) at level 2 or higher · has [Rebellious](/Tarnholm/ris-wiki/wiki/traits-r#rebellious) at level 5 or higher · has less than level 4 of [Open-minded](/Tarnholm/ris-wiki/wiki/traits-o#open-minded) |
+| at the end of the character's turn | +1 | 5% | is not the faction leader · the faction leader has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher · has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher · has less than level 4 of [Open-minded](/Tarnholm/ris-wiki/wiki/traits-o#open-minded) |
+| at the end of the character's turn | +1 | 10% | the faction leader has [Struggling for Legitimacy](/Tarnholm/ris-wiki/wiki/traits-s#struggling-for-legitimacy) at level 3 or higher · the faction leader has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) at level 2 or higher · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) at level 2 or higher · has less than level 4 of [Open-minded](/Tarnholm/ris-wiki/wiki/traits-o#open-minded) |
+| at the end of the character's turn | +1 | 100% | is a general · the faction leader has [Patron of Artemis Potamia and Soteria](/Tarnholm/ris-wiki/wiki/traits-p#patron-of-artemis-potamia-and-soteria) |
 
 </details>
 
@@ -568,12 +568,12 @@ Appears on family members — generals, governors, leaders · pulls against [Lea
 > Neither this man or his allies support the Barcids, in fact, his political career keeps being undermined by the Barcids in power, something that he does not enjoy at all but cannot do anything while they concentrate the political power in Carthage...
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 15% | `IsGeneral and FactionType carthage and not IsFactionLeader and FactionLeaderTrait Barcid = 1 and Trait Hannonid = 1 and Trait Barcid < 1 and Trait Neutral < 1 and Trait Giscon < 1 and Trait BarcidLeaderB < 1` |
-| at the end of the character's turn | +1 | 5% | `IsGeneral and FactionType carthage and not IsFactionLeader and FactionLeaderTrait Barcid = 1 and Trait Magonnid = 1 and Trait BarcidLeaderB < 1 and Trait Neutral < 1 and Trait Giscon < 1` |
+| at the end of the character's turn | +1 | 15% | is a general · belongs to Carthage · is not the faction leader · the faction leader has [Barcid](/Tarnholm/ris-wiki/wiki/traits-b#barcid) · has [Hannonid](/Tarnholm/ris-wiki/wiki/traits-h#hannonid) · does not have [Barcid](/Tarnholm/ris-wiki/wiki/traits-b#barcid) · does not have [Neutral Stance](/Tarnholm/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Giscon](/Tarnholm/ris-wiki/wiki/traits-g#giscon) · does not have [Opposes Barcid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-barcid-rule) |
+| at the end of the character's turn | +1 | 5% | is a general · belongs to Carthage · is not the faction leader · the faction leader has [Barcid](/Tarnholm/ris-wiki/wiki/traits-b#barcid) · has [Magonnid](/Tarnholm/ris-wiki/wiki/traits-m#magonnid) · does not have [Opposes Barcid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-barcid-rule) · does not have [Neutral Stance](/Tarnholm/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Giscon](/Tarnholm/ris-wiki/wiki/traits-g#giscon) |
 
 </details>
 
@@ -588,11 +588,11 @@ Appears on family members — generals, governors, leaders · pulls against [Lea
 > Neither this man or his allies support the party that is in power, in fact, his political career keeps being undermined by members of that party, something that he does not enjoy at all but does not have the means to stop or prevent that, at least while they concentrate the political power in Carthage...
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | `IsGeneral and FactionType carthage and not IsFactionLeader and FactionLeaderTrait Neutral = 1 and Trait Carthaginian_Citizens < 1 and Trait Neutral < 1 and Trait Wealthy < 3 and Trait NeutralLeaderB < 1 and Trait Carthag…` |
+| at the end of the character's turn | +1 | 10% | is a general · belongs to Carthage · is not the faction leader · the faction leader has [Neutral Stance](/Tarnholm/ris-wiki/wiki/traits-n#neutral-stance) · does not have [Carthaginian Citizen](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-citizen) · does not have [Neutral Stance](/Tarnholm/ris-wiki/wiki/traits-n#neutral-stance) · has less than level 3 of [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · does not have [Opposes Faction in Power](/Tarnholm/ris-wiki/wiki/traits-o#opposes-faction-in-power) · does not have [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
 
 </details>
 
@@ -607,12 +607,12 @@ Appears on family members — generals, governors, leaders · pulls against [Lea
 > Neither this man or his allies support the Gisqon party that has the power in Carthage, in fact, his political career is constantly undermined by the members of that party, something that he does not enjoy at all but does not have the means to stop or prevent that, at least while they concentrate the political power in Carthage...
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | `IsGeneral and FactionType carthage and not IsFactionLeader and not IsFactionHeir and FactionLeaderTrait Giscon = 1 and Trait Hannonid = 1 and Trait NaturalCharisma < 4 and Trait Wealthy < 2 and Trait GiscoLeaderB < 1` |
-| at the end of the character's turn | +1 | 10% | `IsGeneral and FactionType carthage and not IsFactionLeader and FactionLeaderTrait Giscon = 1 and FactionLeaderTrait Corrupt > 1 and Trait Neutral = 1 and Trait NaturalCharisma < 4 and Trait Wealthy < 3 and Trait GiscoLea…` |
+| at the end of the character's turn | +1 | 10% | is a general · belongs to Carthage · is not the faction leader · is not the faction heir · the faction leader has [Giscon](/Tarnholm/ris-wiki/wiki/traits-g#giscon) · has [Hannonid](/Tarnholm/ris-wiki/wiki/traits-h#hannonid) · has less than level 2 of [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · does not have [Opposes Gisqon Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-gisqon-rule) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 10% | is a general · belongs to Carthage · is not the faction leader · the faction leader has [Giscon](/Tarnholm/ris-wiki/wiki/traits-g#giscon) · the faction leader has [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible) at level 2 or higher · has [Neutral Stance](/Tarnholm/ris-wiki/wiki/traits-n#neutral-stance) · has less than level 3 of [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · does not have [Opposes Gisqon Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-gisqon-rule) (plus hidden conditions) |
 
 </details>
 
@@ -627,11 +627,11 @@ Appears on family members — generals, governors, leaders · pulls against [Lea
 > Neither this man or his allies support the Hannonids, in fact, it seems that the Hannonids in power have actively undermined his military and political career, something that he does not enjoy at all...
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 15% | `IsGeneral and FactionType carthage and not IsFactionLeader and FactionLeaderTrait Hannonid = 1 and Trait Hannonid < 1 and Trait Barcid = 1 and Trait HannonidLeaderB < 1` |
+| at the end of the character's turn | +1 | 15% | is a general · belongs to Carthage · is not the faction leader · the faction leader has [Hannonid](/Tarnholm/ris-wiki/wiki/traits-h#hannonid) · does not have [Hannonid](/Tarnholm/ris-wiki/wiki/traits-h#hannonid) · has [Barcid](/Tarnholm/ris-wiki/wiki/traits-b#barcid) · does not have [Opposes Hannonid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-hannonid-rule) |
 
 </details>
 
@@ -646,12 +646,12 @@ Appears on family members — generals, governors, leaders · pulls against [Lea
 > Neither this man or his allies support the wealthy Magonnids that are in power. In fact, his political career is being constantly undermined by some members of that party, something that he does not enjoy at all, but does not have the means to prevent or stop that, at least while they hold the political power in Carthage...
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 10% | `IsGeneral and FactionType carthage and not IsFactionLeader and FactionLeaderTrait Magonnid = 1 and Trait Barcid = 1 and Trait NaturalCharisma < 4 and Trait Wealthy < 3 and Trait Magonnid < 1 and Trait MagonnidLeaderB < 1` |
-| at the end of the character's turn | +1 | 10% | `IsGeneral and FactionType carthage and not IsFactionLeader and FactionLeaderTrait Magonnid = 1 and Trait NaturalCharisma < 4 and Trait Wealthy < 3 and Trait Magonnid < 1 and Trait Carthaginian_Citizens < 1 and Trait Mago…` |
+| at the end of the character's turn | +1 | 10% | is a general · belongs to Carthage · is not the faction leader · the faction leader has [Magonnid](/Tarnholm/ris-wiki/wiki/traits-m#magonnid) · has [Barcid](/Tarnholm/ris-wiki/wiki/traits-b#barcid) · has less than level 3 of [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · does not have [Magonnid](/Tarnholm/ris-wiki/wiki/traits-m#magonnid) · does not have [Opposes Magonnid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-magonnid-rule) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 10% | is a general · belongs to Carthage · is not the faction leader · the faction leader has [Magonnid](/Tarnholm/ris-wiki/wiki/traits-m#magonnid) · has less than level 3 of [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · does not have [Magonnid](/Tarnholm/ris-wiki/wiki/traits-m#magonnid) · does not have [Carthaginian Citizen](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-citizen) · does not have [Opposes Magonnid Rule](/Tarnholm/ris-wiki/wiki/traits-o#opposes-magonnid-rule) · does not have [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) (plus hidden conditions) |
 
 </details>
 
@@ -659,7 +659,7 @@ Appears on family members — generals, governors, leaders · pulls against [Lea
 
 ### Optimate Sympathiser
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) · cannot fall back below level 3 · never on 21 of the cultures.
+Appears on family members — generals, governors, leaders · **4** levels · pulls against [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) · never on 21 of the cultures. Once it reaches **Staunch Optimate** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -690,66 +690,66 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 56 triggers, at the end of the character's turn, on coming of age, when offered for marriage, when offered for adoption</summary>
+<summary>How it is gained — at the end of the character's turn, on coming of age, when offered for marriage, when offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 15% | `Trait Patrician > 0 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Selflessness < 4 and Trait Popularis < 1 and Trait Optimate < 1` |
-| at the end of the character's turn | +1 | 15% | `Trait Xenophobia > 0 and Attribute Influence > 4 and Trait Optimate < 4 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| on coming of age | +2 | 50% | `Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when offered for marriage | +2 | 50% | `Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when offered for adoption | +2 | 50% | `Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| lesser general offered for adoption | +2 | 50% | `Trait Optimate < 1 and Trait Popularis < 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = gov3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = gov3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
-| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = gov1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = gov1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
-| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = treasury and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = treasury and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
-| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = imperial_treasury and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = imperial_treasury and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
-| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished >= slave_trader and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
-| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = farms+3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = farms+3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
-| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished = farms+4 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = farms+4 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3` |
-| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished >= silk_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished >= silk_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +2 | 100% | `SettlementBuildingFinished >= incense_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished >= incense_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished >= amber_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished >= amber_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished >= perfumes_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished >= perfumes_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished >= spices_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished >= spices_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished >= jewelry_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished >= jewelry_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished >= marble_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished >= marble_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished >= purple_dye_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished >= purple_dye_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished >= ivory_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished >= ivory_1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished >= temple and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished = centralized_mint and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +2 | 50% | `SettlementBuildingFinished = royal_mint and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 50% | `SettlementBuildingFinished = mic_3 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +2 | 60% | `SettlementBuildingFinished = mic_4 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished >= garrison and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +2 | 50% | `SettlementBuildingFinished = garrison+2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished >= stone_wall and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 30% | `SettlementBuildingFinished >= magistrate_court and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 30% | `SettlementBuildingFinished >= proconsuls_palace and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished = imperial_palace and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when a building completes in the governed city | +1 | 25% | `SettlementBuildingFinished = imperial_palace and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| ending a turn in a settlement | +1 | 10% | `GovernorLoyaltyLevel < loyalty_content and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and MajorEventActive "gracchi_reform"` |
-| at the end of the character's turn | +1 | 70% | `FatherTrait Optimate > 0 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis = 0 and Trait Optimate = 0` |
-| at the end of the character's turn | +2 | 15% | `FatherTrait Popularis > 2 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis = 0 and Trait Optimate = 0` |
-| at the end of the character's turn | +1 | 5% | `FactionLeaderTrait Optimate > 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3 and Trait Optimate < 4 and MajorEventActive "gracchi_reform"` |
-| at the end of the character's turn | +1 | 5% | `Attribute Command > 3 and DistanceCapital < 60 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Popularis < 3 and Trait BadGeneral > 0 and Trait Selflessness < 5 and …` |
-| when a building completes in the governed city | +1 | 60% | `SettlementBuildingFinished >= slave_trader and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Optimate > 2` |
-| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished = pantheon and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Optimate > 2 and MajorEventActive "gracchi_reform"` |
+| at the end of the character's turn | +1 | 15% | has [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) · belongs to Rome or Roman Rebels · does not have [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) · does not have [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 15% | has [Distrusts Outsiders](/Tarnholm/ris-wiki/wiki/traits-d#distrusts-outsiders) · Influence above 4 · has less than level 4 of [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) · belongs to Rome or Roman Rebels |
+| on coming of age | +2 | 50% | does not have [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) · does not have [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) · belongs to Rome or Roman Rebels |
+| when offered for marriage | +2 | 50% | does not have [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) · does not have [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) · belongs to Rome or Roman Rebels |
+| when offered for adoption | +2 | 50% | does not have [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) · does not have [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) · belongs to Rome or Roman Rebels |
+| when offered for adoption as a man of the hour | +2 | 50% | does not have [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) · does not have [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +2 | 100% | the building completed is Direct Rule · belongs to Rome or Roman Rebels · has less than level 3 of [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) |
+| when a building completes in the governed city | +1 | 25% | the building completed is Direct Rule · belongs to Rome or Roman Rebels · has less than level 3 of [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) |
+| when a building completes in the governed city | +1 | 100% | the building completed is Dependency · belongs to Rome or Roman Rebels · has less than level 3 of [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) |
+| when a building completes in the governed city | +1 | 25% | the building completed is Dependency · belongs to Rome or Roman Rebels · has less than level 3 of [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) |
+| when a building completes in the governed city | +1 | 100% | the building completed is Small Treasury · belongs to Rome or Roman Rebels · has less than level 3 of [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) |
+| when a building completes in the governed city | +1 | 25% | the building completed is Small Treasury · belongs to Rome or Roman Rebels · has less than level 3 of [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) |
+| when a building completes in the governed city | +2 | 100% | the building completed is Imperial Treasury · belongs to Rome or Roman Rebels · has less than level 3 of [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) |
+| when a building completes in the governed city | +1 | 25% | the building completed is Imperial Treasury · belongs to Rome or Roman Rebels · has less than level 3 of [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) |
+| when a building completes in the governed city | +2 | 100% | the building completed is Slave Trader (Urban) or a higher level · belongs to Rome or Roman Rebels · has less than level 3 of [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) |
+| when a building completes in the governed city | +2 | 100% | the building completed is Farms+3 · belongs to Rome or Roman Rebels · has less than level 3 of [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) |
+| when a building completes in the governed city | +1 | 25% | the building completed is Farms+3 · belongs to Rome or Roman Rebels · has less than level 3 of [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) |
+| when a building completes in the governed city | +2 | 100% | the building completed is Farms+4 · belongs to Rome or Roman Rebels · has less than level 3 of [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) |
+| when a building completes in the governed city | +1 | 25% | the building completed is Farms+4 · belongs to Rome or Roman Rebels · has less than level 3 of [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) |
+| when a building completes in the governed city | +2 | 100% | the building completed is Silk Trader (Urban) or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 25% | the building completed is Silk Trader (Urban) or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +2 | 100% | the building completed is Incense Resin Collectors (Urban) or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 25% | the building completed is Incense Resin Collectors (Urban) or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 100% | the building completed is Amber Collectors (Urban) or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 25% | the building completed is Amber Collectors (Urban) or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 100% | the building completed is Herb gatherer (Urban) or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 25% | the building completed is Herb gatherer (Urban) or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 100% | the building completed is Spice Stall (Urban) or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 25% | the building completed is Spice Stall (Urban) or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 100% | the building completed is Jewellery Crafter (Industry) or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 25% | the building completed is Jewellery Crafter (Industry) or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 100% | the building completed is Marble Pit (Industry) or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 25% | the building completed is Marble Pit (Industry) or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 100% | the building completed is Murex Snail Collectors (Industry) or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 25% | the building completed is Murex Snail Collectors (Industry) or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 100% | the building completed is Elephant Hunters (Rural) or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 25% | the building completed is Elephant Hunters (Rural) or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 40% | the building completed is Temple or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 40% | the building completed is State Mint (Civic) · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +2 | 50% | the building completed is Great Mint (Civic) · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 50% | the building completed is Barracks and Armoury · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +2 | 60% | the building completed is Barracks and Foundry Complex · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 40% | the building completed is Local Garrisons or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +2 | 50% | the building completed is Permanent Military Garrisons · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 25% | the building completed is Stone Wall or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 30% | the building completed is Magistrates' Court (Civic) or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 30% | the building completed is Pro-Consul's Palace or a higher level · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 100% | the building completed is Imperial Palace · belongs to Rome or Roman Rebels |
+| when a building completes in the governed city | +1 | 25% | the building completed is Imperial Palace · belongs to Rome or Roman Rebels |
+| ending a turn in a settlement | +1 | 10% | the city's mood is below Content · belongs to Rome or Roman Rebels · while the event "The Gracchan Reforms" is active |
+| at the end of the character's turn | +1 | 70% | his father has [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) · belongs to Rome or Roman Rebels · does not have [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) · does not have [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) |
+| at the end of the character's turn | +2 | 15% | his father has [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) at level 3 or higher · belongs to Rome or Roman Rebels · does not have [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) · does not have [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) |
+| at the end of the character's turn | +1 | 5% | the faction leader has [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) at level 2 or higher · belongs to Rome or Roman Rebels · has less than level 3 of [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) · has less than level 4 of [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) · while the event "The Gracchan Reforms" is active |
+| at the end of the character's turn | +1 | 5% | Command above 3 · distance to the capital below 60 · belongs to Rome or Roman Rebels · has less than level 3 of [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) · has [Bad Army Connections](/Tarnholm/ris-wiki/wiki/traits-b#bad-army-connections) · while the event "The Gracchan Reforms" is active (plus hidden conditions) |
+| when a building completes in the governed city | +1 | 60% | the building completed is Slave Trader (Urban) or a higher level · belongs to Rome or Roman Rebels · has [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) at level 3 or higher |
+| when a building completes in the governed city | +1 | 40% | the building completed is Pantheion · belongs to Rome or Roman Rebels · has [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) at level 3 or higher · while the event "The Gracchan Reforms" is active |
 
 </details>
 
@@ -771,13 +771,13 @@ Appears on family members — generals, governors, leaders · pulls against [Aqu
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, after a battle, at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained — after a battle, at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | `IsGeneral and WonBattle and Trait Plebeian = 1 and Trait Plebeian_Military_Tree = 0` |
-| at the end of the character's turn | +1 | 100% | `CultureType roman and not EndedInSettlement and Trait Plebeian = 1 and Trait Plebeian_Military_Tree > 0 and Trait Quaestor = 0 and Trait Aedile = 0 and Trait Curule_Aedile = 0 and Trait Praetor = 0 and Trait Propraetor =…` |
-| at the start of the character's turn | +1 | 100% | `CultureType roman and Trait Plebeian = 1 and Trait Plebeian_Military_Tree > 0 and IsUnderSiege and Trait Quaestor = 0 and Trait Aedile = 0 and Trait Curule_Aedile = 0 and Trait Praetor = 0 and Trait Propraetor = 0 and Tr…` |
+| after a battle | +1 | 100% | is a general · won the battle · has [Plebeian](/Tarnholm/ris-wiki/wiki/traits-p#plebeian) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 100% | of Roman culture · ended the turn outside a settlement · has [Plebeian](/Tarnholm/ris-wiki/wiki/traits-p#plebeian) · does not have [Quaestor](/Tarnholm/ris-wiki/wiki/traits-q#quaestor) · does not have [Aedile](/Tarnholm/ris-wiki/wiki/traits-a#aedile) · does not have [Curule Aedile](/Tarnholm/ris-wiki/wiki/traits-c#curule-aedile) · does not have [Praetor](/Tarnholm/ris-wiki/wiki/traits-p#praetor) · does not have [Propraetor](/Tarnholm/ris-wiki/wiki/traits-p#propraetor) · does not have [Consul](/Tarnholm/ris-wiki/wiki/traits-c#consul) · does not have [Proconsul](/Tarnholm/ris-wiki/wiki/traits-p#proconsul) · does not have [Censor](/Tarnholm/ris-wiki/wiki/traits-c#censor) · does not have [Optio Centuriae](/Tarnholm/ris-wiki/wiki/traits-o#optio-centuriae) · does not have [Aquilifer](/Tarnholm/ris-wiki/wiki/traits-a#aquilifer) · does not have [Centurion](/Tarnholm/ris-wiki/wiki/traits-c#centurion) · does not have [Primus Pilus](/Tarnholm/ris-wiki/wiki/traits-p#primus-pilus) · does not have [Praefectus Castrorum](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-castrorum) · does not have [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi) (plus hidden conditions) |
+| at the start of the character's turn | +1 | 100% | of Roman culture · has [Plebeian](/Tarnholm/ris-wiki/wiki/traits-p#plebeian) · under siege · does not have [Quaestor](/Tarnholm/ris-wiki/wiki/traits-q#quaestor) · does not have [Aedile](/Tarnholm/ris-wiki/wiki/traits-a#aedile) · does not have [Curule Aedile](/Tarnholm/ris-wiki/wiki/traits-c#curule-aedile) · does not have [Praetor](/Tarnholm/ris-wiki/wiki/traits-p#praetor) · does not have [Propraetor](/Tarnholm/ris-wiki/wiki/traits-p#propraetor) · does not have [Consul](/Tarnholm/ris-wiki/wiki/traits-c#consul) · does not have [Proconsul](/Tarnholm/ris-wiki/wiki/traits-p#proconsul) · does not have [Censor](/Tarnholm/ris-wiki/wiki/traits-c#censor) · does not have [Optio Centuriae](/Tarnholm/ris-wiki/wiki/traits-o#optio-centuriae) · does not have [Aquilifer](/Tarnholm/ris-wiki/wiki/traits-a#aquilifer) · does not have [Centurion](/Tarnholm/ris-wiki/wiki/traits-c#centurion) · does not have [Primus Pilus](/Tarnholm/ris-wiki/wiki/traits-p#primus-pilus) · does not have [Praefectus Castrorum](/Tarnholm/ris-wiki/wiki/traits-p#praefectus-castrorum) · does not have [Tribunus Militi](/Tarnholm/ris-wiki/wiki/traits-t#tribunus-militi) (plus hidden conditions) |
 
 </details>
 
@@ -785,7 +785,7 @@ Appears on family members — generals, governors, leaders · pulls against [Aqu
 
 ### Opuntian Lokrian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Opuntian Lokrian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Opuntian Lokrian_
 
@@ -798,7 +798,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
@@ -811,11 +811,11 @@ Appears on family members — generals, governors, leaders · pulls against [Boi
 > "Heir"--Risen high on the shoulders of his folk, recognized by those who wield judgement, this man is heir to the great Boii nation.
 
 <details>
-<summary>How it is gained — 1 trigger, on becoming faction heir</summary>
+<summary>How it is gained — on becoming faction heir</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on becoming faction heir | +1 | 100% | `FactionType boii` |
+| on becoming faction heir | +1 | 100% | belongs to Boii |
 
 </details>
 
@@ -823,7 +823,7 @@ Appears on family members — generals, governors, leaders · pulls against [Boi
 
 ### Orchomenan
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Orchomenan** it cannot drop back.
 
 **Effects:** +1 Farming · grants the epithet _of Orchomenos_
 
@@ -836,13 +836,13 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Orestaians
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures. Once it reaches **Orestaians** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Orestaian_
 
@@ -855,13 +855,13 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Orgameian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Orgameian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Orgame_
 
@@ -875,19 +875,19 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 9 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Trogodyton_Teichos = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Trogodyton_Teichos = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Trogodyton_Teichos = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Trogodyton_Teichos = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Trogodyton_Teichos = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Trogodyton_Teichos = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Trogodyton_Teichos = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Trogodyton_Teichos = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Trogodyton_Teichos = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Trogodyton Teichos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Trogodyton Teichos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Trogodyton Teichos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Trogodyton Teichos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Trogodyton Teichos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Trogodyton Teichos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Trogodyton Teichos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Trogodyton Teichos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Trogodyton Teichos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -895,7 +895,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Orikonian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Orikonian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Orikon_
 
@@ -909,40 +909,40 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 30 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = syracuse and RandomPercent < 4` |
-| when offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = syracuse and RandomPercent < 4` |
-| lesser general offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = syracuse and RandomPercent < 4` |
-| when offered for marriage | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = syracuse and RandomPercent < 4` |
-| when offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = syracuse and RandomPercent < 4` |
-| lesser general offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = syracuse and RandomPercent < 4` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = antigonid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Orikon = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Orikon is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Orikon is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Orikon is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Athens · Orikon is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Orikon is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Orikon is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Syracuse · Orikon is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Syracuse · Orikon is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Syracuse · Orikon is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Syracuse · Orikon is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Syracuse · Orikon is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Syracuse · Orikon is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Orikon is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Orikon is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Orikon is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Orikon is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Orikon is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Orikon is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Orikon is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Orikon is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Orikon is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Orikon is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Orikon is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Orikon is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Orikon is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Orikon is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Orikon is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Orikon is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Orikon is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Orikon is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -963,7 +963,7 @@ Appears on family members — generals, governors, leaders · pulls against [Dou
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
@@ -976,11 +976,11 @@ Appears on family members — generals, governors, leaders · pulls against [Lea
 > This man is both well situated among the aristocracy of the city, and also supported by the people as the second most popular man in Carthage. While power is still primarily held by the old aristocratic families of Carthage, influence in politics is also determined by an individuals ability to gain the favour of the Popular Assembly, who can appoint generals through popular demand, and whose support allows a politician to enforce amendments that might be unpopular among the Punic senate. Often there is more than one man who stands at the height of power in the city, and if they oppose each other in politics, it can be devastating for the city.
 
 <details>
-<summary>How it is gained — 1 trigger, on becoming faction heir</summary>
+<summary>How it is gained — on becoming faction heir</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on becoming faction heir | +1 | 100% | `FactionType carthage` |
+| on becoming faction heir | +1 | 100% | belongs to Carthage |
 
 </details>
 
@@ -988,7 +988,7 @@ Appears on family members — generals, governors, leaders · pulls against [Lea
 
 ### Outstanding Speaker
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Tedious Speaker](/Tarnholm/ris-wiki/wiki/traits-t#tedious-speaker) · cannot fall back below level 2.
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Tedious Speaker](/Tarnholm/ris-wiki/wiki/traits-t#tedious-speaker). Once it reaches **Famous Orator** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1009,17 +1009,17 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 7 triggers, on coming of age, after a battle, lesser general offered for adoption, at the end of the character's turn</summary>
+<summary>How it is gained — on coming of age, after a battle, when offered for adoption as a man of the hour, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 20% | `FatherTrait RhetoricSkill >= 1` |
-| on coming of age | +1 | 20% | `FatherTrait SmoothTalker >= 1` |
-| on coming of age | +1 | 10% | `Trait NaturalCharisma >= 3` |
-| after a battle | +1 | 4% | `IsGeneral and WonBattle and CultureType roman` |
-| after a battle | +1 | 4% | `IsGeneral and WonBattle and not CultureType roman` |
-| lesser general offered for adoption | +1 | 9% | always |
-| at the end of the character's turn | +1 | 3% | `IsGeneral and Trait PublicAtheism < 1 and Trait VictorOthersVirtue > 1 and Trait HarshJustice < 1 and Trait HarshRuler < 1 and Trait Unjust < 1 and Trait BadAdministrator < 1 and Trait NaturalCharisma > 4` |
+| on coming of age | +1 | 20% | his father has [Fluent Speaker](/Tarnholm/ris-wiki/wiki/traits-f#fluent-speaker) |
+| on coming of age | +1 | 20% | his father has [Plausible](/Tarnholm/ris-wiki/wiki/traits-agents#plausible) |
+| on coming of age | +1 | 10% | hidden conditions only |
+| after a battle | +1 | 4% | is a general · won the battle · of Roman culture |
+| after a battle | +1 | 4% | is a general · won the battle · not of Roman culture |
+| when offered for adoption as a man of the hour | +1 | 9% | always |
+| at the end of the character's turn | +1 | 3% | is a general · does not have [Faithless](/Tarnholm/ris-wiki/wiki/traits-f#faithless) · has [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renowned) at level 2 or higher · does not have [Punisher Judge](/Tarnholm/ris-wiki/wiki/traits-p#punisher-judge) · does not have [Insensitive Ruler](/Tarnholm/ris-wiki/wiki/traits-i#insensitive-ruler) · does not have [Judgemental](/Tarnholm/ris-wiki/wiki/traits-j#judgemental) · does not have [Bad Administrator](/Tarnholm/ris-wiki/wiki/traits-b#bad-administrator) (plus hidden conditions) |
 
 </details>
 
@@ -1055,12 +1055,12 @@ Appears on family members — generals, governors, leaders · **3** levels · ne
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement, character selected</summary>
+<summary>How it is gained — ending a turn in a settlement, when selected</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 100% | `SettlementName Rome and Trait Granted_Ovation = 1 and Trait Ovation < 3` |
-| character selected | +1 | 100% | `Trait Granted_Ovation = 1 and DistanceCapital < 3 and Trait Ovation < 3` |
+| ending a turn in a settlement | +1 | 100% | in Rome · has [Granted Ovation](/Tarnholm/ris-wiki/wiki/traits-g#granted-ovation) · has less than level 3 of [Ovation](/Tarnholm/ris-wiki/wiki/traits-o#ovation) |
+| when selected | +1 | 100% | has [Granted Ovation](/Tarnholm/ris-wiki/wiki/traits-g#granted-ovation) · distance to the capital below 3 · has less than level 3 of [Ovation](/Tarnholm/ris-wiki/wiki/traits-o#ovation) |
 
 </details>
 
@@ -1075,11 +1075,11 @@ Appears on family members — generals, governors, leaders · pulls against [Ner
 > This general charges into battle with the enthusiasm of a man who thinks he's invincible. Like a certain Seleucid Basileus who thought it wise to personally charge the Roman lines at Magnesia, he has a habit of leading from the front... and occasionally failing to support his troops in the process. His soldiers admire his courage, but secretly wish he would think things through, just once.
 
 <details>
-<summary>How it is gained — 1 trigger, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 15% | `Trait Temperament > 2 and WonBattle and Trait AnxiousGeneral < 1 and Trait Over_Enthusiastic < 1 and Trait Over_Confidence < 3 and Trait Coward < 1 and Trait Pompous > 0 and Trait GeneralExperience > 1 and Attribute Comm…` |
+| after a battle | +1 | 15% | won the battle · does not have [Nervous General](/Tarnholm/ris-wiki/wiki/traits-n#nervous-general) · does not have [Over-Enthusiastic Charger](/Tarnholm/ris-wiki/wiki/traits-o#over-enthusiastic-charger) · has less than level 3 of [Confident of Victory](/Tarnholm/ris-wiki/wiki/traits-c#confident-of-victory) · does not have [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) · has [Arrogant](/Tarnholm/ris-wiki/wiki/traits-a#arrogant) · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 2 or higher · Command 2 or more (plus hidden conditions) |
 
 </details>
 
@@ -1094,14 +1094,14 @@ Appears on family members — generals, governors, leaders · pulls against [Ted
 > This man can’t give a speech without turning it into an over-the-top performance, complete with great gestures and exaggerated emotions.
 
 <details>
-<summary>How it is gained — 4 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalCharisma > 3 and Trait InspiringSpeaker > 1 and Trait Temperament > 3 and Trait Overdramatic_Speaker < 1 and Trait Reclusive < 2 and Trait Aloof < 1 and Trait BoringSpeaker < 1 and Attribute Influence >= 5` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalCharisma > 3 and Trait RhetoricSkill > 1 and Trait Temperament > 3 and Trait Overdramatic_Speaker < 1 and Trait Reclusive < 2 and Trait Aloof < 1 and Trait BoringSpeaker < 1 and Attribute Influence >= 5` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalCharisma > 3 and Trait PoeticSkill > 1 and Trait Temperament > 3 and Trait Overdramatic_Speaker < 1 and Trait Reclusive < 2 and Trait Aloof < 1 and Trait BoringSpeaker < 1 and Attribute Influence >= 5` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalCharisma > 3 and Trait InspiringSpeaker > 1 and Trait Temperament > 3 and Trait Endless_Talker < 1 and Trait Reclusive < 2 and Trait Aloof < 1 and Trait BoringSpeaker < 1 and Attribute Influence >= 5` |
+| ending a turn in a settlement | +1 | 1% | has [Outstanding Speaker](/Tarnholm/ris-wiki/wiki/traits-o#outstanding-speaker) at level 2 or higher · does not have [Overdramatic Orator](/Tarnholm/ris-wiki/wiki/traits-o#overdramatic-orator) · has less than level 2 of [Reserved](/Tarnholm/ris-wiki/wiki/traits-r#reserved) · does not have [Socially Awkward](/Tarnholm/ris-wiki/wiki/traits-s#socially-awkward) · does not have [Tedious Speaker](/Tarnholm/ris-wiki/wiki/traits-t#tedious-speaker) · Influence 5 or more (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | has [Fluent Speaker](/Tarnholm/ris-wiki/wiki/traits-f#fluent-speaker) at level 2 or higher · does not have [Overdramatic Orator](/Tarnholm/ris-wiki/wiki/traits-o#overdramatic-orator) · has less than level 2 of [Reserved](/Tarnholm/ris-wiki/wiki/traits-r#reserved) · does not have [Socially Awkward](/Tarnholm/ris-wiki/wiki/traits-s#socially-awkward) · does not have [Tedious Speaker](/Tarnholm/ris-wiki/wiki/traits-t#tedious-speaker) · Influence 5 or more (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | has [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) at level 2 or higher · does not have [Overdramatic Orator](/Tarnholm/ris-wiki/wiki/traits-o#overdramatic-orator) · has less than level 2 of [Reserved](/Tarnholm/ris-wiki/wiki/traits-r#reserved) · does not have [Socially Awkward](/Tarnholm/ris-wiki/wiki/traits-s#socially-awkward) · does not have [Tedious Speaker](/Tarnholm/ris-wiki/wiki/traits-t#tedious-speaker) · Influence 5 or more (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | has [Outstanding Speaker](/Tarnholm/ris-wiki/wiki/traits-o#outstanding-speaker) at level 2 or higher · does not have [Endless Speaker](/Tarnholm/ris-wiki/wiki/traits-e#endless-speaker) · has less than level 2 of [Reserved](/Tarnholm/ris-wiki/wiki/traits-r#reserved) · does not have [Socially Awkward](/Tarnholm/ris-wiki/wiki/traits-s#socially-awkward) · does not have [Tedious Speaker](/Tarnholm/ris-wiki/wiki/traits-t#tedious-speaker) · Influence 5 or more (plus hidden conditions) |
 
 </details>
 
@@ -1116,12 +1116,12 @@ Appears on family members — generals, governors, leaders.
 > Spartan shields are now hanging in the halls of Knossos, and the march of disciplined men can be heard from the hills of Gortyna. Where once the Cretan bow was master of the island, now the Dorian spear sets the order. This Spartan has brought order to Crete under Lakonian law, a feat worthy of the strongest kings.
 
 <details>
-<summary>How it is gained — 2 triggers, at the start of the character's turn, on becoming faction leader</summary>
+<summary>How it is gained — at the start of the character's turn, on becoming faction leader</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +2 | 100% | `FactionType sparta and Trait Overseer_Crete < 1 and IsFactionLeader and I_SettlementOwner Kydonia = sparta and I_SettlementOwner Knosos = sparta and I_SettlementOwner Gortyna = sparta` |
-| on becoming faction leader | +1 | 100% | `FactionType sparta and Trait Overseer_Crete < 1 and I_SettlementOwner Kydonia = sparta and I_SettlementOwner Knosos = sparta and I_SettlementOwner Gortyna = sparta` |
+| at the start of the character's turn | +2 | 100% | belongs to Sparta · does not have [Overseer of Crete](/Tarnholm/ris-wiki/wiki/traits-o#overseer-of-crete) · is the faction leader · Kydonia is held by Sparta · Knosos is held by Sparta · Gortyna is held by Sparta |
+| on becoming faction leader | +1 | 100% | belongs to Sparta · does not have [Overseer of Crete](/Tarnholm/ris-wiki/wiki/traits-o#overseer-of-crete) · Kydonia is held by Sparta · Knosos is held by Sparta · Gortyna is held by Sparta |
 
 </details>
 
@@ -1129,7 +1129,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Overworked Barracks
 
-Appears on family members — generals, governors, leaders · **2** levels · pulls against [Close ties to the Garrison](/Tarnholm/ris-wiki/wiki/traits-c#close-ties-to-the-garrison), [Dissatisfied Garrison](/Tarnholm/ris-wiki/wiki/traits-d#dissatisfied-garrison) · at most **4** characters may hold it · cannot fall back below level 3 · never on 10 of the cultures.
+Appears on family members — generals, governors, leaders · **2** levels · pulls against [Close ties to the Garrison](/Tarnholm/ris-wiki/wiki/traits-c#close-ties-to-the-garrison), [Dissatisfied Garrison](/Tarnholm/ris-wiki/wiki/traits-d#dissatisfied-garrison) · at most **4** characters may hold it · never on 10 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1154,15 +1154,15 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 5 triggers, ending a turn in a settlement, at the end of the character's turn (3 remove points)</summary>
+<summary>How it is gained and lost — ending a turn in a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | `SettlementOrderLevel garrison > 10 and Trait Overworked_Barracks < 2 and SettlementBuildingExists < governors_palace and Trait AttunedGovernor > 0 and not IsUnderSiege and RandomPercent < 10 and CharacterIsLocal` |
-| ending a turn in a settlement | +1 | 1% | `SettlementOrderLevel garrison > 14 and Trait Overworked_Barracks < 2 and SettlementBuildingExists = governors_palace and DistanceCapital > 80 and not IsUnderSiege and Trait AttunedGovernor > 0 and RandomPercent < 10 and …` |
-| ending a turn in a settlement | loses1 | 100% | `SettlementOrderLevel garrison < 11 and Trait Overworked_Barracks > 0` |
-| at the end of the character's turn | loses1 | 100% | `not EndedInSettlement and Trait Overworked_Barracks = 1` |
-| at the end of the character's turn | loses2 | 100% | `not EndedInSettlement and Trait Overworked_Barracks = 2` |
+| ending a turn in a settlement | +1 | 1% | public order from garrison above 10 · has less than level 2 of [Overworked Barracks](/Tarnholm/ris-wiki/wiki/traits-o#overworked-barracks) · the settlement has less than Governor's Palace · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · not under siege · 10% chance · in his own faction's lands |
+| ending a turn in a settlement | +1 | 1% | public order from garrison above 14 · has less than level 2 of [Overworked Barracks](/Tarnholm/ris-wiki/wiki/traits-o#overworked-barracks) · the settlement has Governor's Palace · distance to the capital above 80 · not under siege · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · 10% chance · in his own faction's lands |
+| ending a turn in a settlement | loses 1 | 100% | public order from garrison below 11 · has [Overworked Barracks](/Tarnholm/ris-wiki/wiki/traits-o#overworked-barracks) |
+| at the end of the character's turn | loses 1 | 100% | ended the turn outside a settlement · has [Overworked Barracks](/Tarnholm/ris-wiki/wiki/traits-o#overworked-barracks) at level 1 |
+| at the end of the character's turn | loses 2 | 100% | ended the turn outside a settlement · has [Overworked Barracks](/Tarnholm/ris-wiki/wiki/traits-o#overworked-barracks) at level 2 |
 
 </details>
 
@@ -1170,7 +1170,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 
 ### Ozolian Lokrian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Ozolian Lokrian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Ozolian Lokrian_
 
@@ -1183,6 +1183,6 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

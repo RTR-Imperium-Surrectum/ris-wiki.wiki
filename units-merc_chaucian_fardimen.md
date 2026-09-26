@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** light · **Category:** infantry
+**Class:** light · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -16,6 +16,7 @@ Sources reveals little about Chaucian methods of warfare, but states that they w
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 32 | `█████·····` 51% |
@@ -23,11 +24,9 @@ Sources reveals little about Chaucian methods of warfare, but states that they w
 |   · defence skill | 26 | `████████··` 78% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 2,446 dn | `███████···` 68% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 597 dn | `████······` 40% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -40,8 +39,7 @@ Sources reveals little about Chaucian methods of warfare, but states that they w
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 4 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -51,30 +49,32 @@ Sources reveals little about Chaucian methods of warfare, but states that they w
 | Armour | 1 | — |
 | Defence skill | 26 | — |
 | Shield | 5 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 0.8 x 1 / 1.6 x 2 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 1.1 |
+| Spacing between men: close / loose | 0.8 × 1 m / 1.6 × 2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -91,8 +91,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Ampsivaria](/Tarnholm/ris-wiki/wiki/regions-Ampsivaria) · [Anglia](/Tarnholm/ris-wiki/wiki/regions-Anglia) · [Angrivaria](/Tarnholm/ris-wiki/wiki/regions-Angrivaria) · [Avionia](/Tarnholm/ris-wiki/wiki/regions-Avionia) · [Caulcia-Campsiania](/Tarnholm/ris-wiki/wiki/regions-Caulcia-Campsiania) · [Chamavia](/Tarnholm/ris-wiki/wiki/regions-Chamavia) · [Chasuaria-Dulgubnia](/Tarnholm/ris-wiki/wiki/regions-Chasuaria-Dulgubnia) · [Chattuaria](/Tarnholm/ris-wiki/wiki/regions-Chattuaria) · [Chaucia Maior](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Maior) · [Chaucia Minor](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Minor) · [Cimbria](/Tarnholm/ris-wiki/wiki/regions-Cimbria) · [Eudosia](/Tarnholm/ris-wiki/wiki/regions-Eudosia) · [Harudia](/Tarnholm/ris-wiki/wiki/regions-Harudia) · [Langobardia](/Tarnholm/ris-wiki/wiki/regions-Langobardia) · [Nuithonia](/Tarnholm/ris-wiki/wiki/regions-Nuithonia) · [Reudignia](/Tarnholm/ris-wiki/wiki/regions-Reudignia) · [Suardonia](/Tarnholm/ris-wiki/wiki/regions-Suardonia) · [Teutonia](/Tarnholm/ris-wiki/wiki/regions-Teutonia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

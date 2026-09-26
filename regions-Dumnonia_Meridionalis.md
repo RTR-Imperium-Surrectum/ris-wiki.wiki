@@ -35,21 +35,19 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**5** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-5) |
 | Terrain | [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills) |
 | Climate | [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic) |
-| Irrigation | [Irrigation springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-springs) |
-| Port | [Port level 2](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-2) |
+| Water source | [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs) |
+| Port | [Natural harbour up to Shipwright](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright) |
+| Mine deposits | Lead (quantity 2), Tin (quantity 3) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (3)</summary>
+<summary>Which recruitment zones and homelands this region counts as (2)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Brittonic](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#brittonic), [Paterna early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#paterna-early) |
 | Cultural homeland | [Dumnonian](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#dumnonian) |
-| Geography and gating | Has mine deposits, Qty lead 2, Qty tin 3 |
 
 </details>
 

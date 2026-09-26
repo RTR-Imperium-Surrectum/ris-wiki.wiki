@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roxolanian_nobles_info.png" alt="Sarmatian Cataphracts info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roxolanian_nobles.png" alt="Sarmatian Cataphracts unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 32
 
 ## Description
 
@@ -14,6 +14,7 @@ Roxolani name comes from "Rauksa" and "Alana" which means "Royal Alans" much as 
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `██········` 23% |
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 40 | `██████████` 99% |
 | Defence | 36 | `██████····` 62% |
@@ -21,8 +22,8 @@ Roxolani name comes from "Rauksa" and "Alana" which means "Royal Alans" much as 
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 3,410 dn | `█████████·` 89% |
 | Upkeep per turn | 1,373 dn | `██████████` 98% |
 | Turns to recruit | 4 |  |
@@ -37,8 +38,6 @@ Roxolani name comes from "Rauksa" and "Alana" which means "Royal Alans" much as 
 | Charge bonus | 40 | 30 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -48,31 +47,32 @@ Roxolani name comes from "Rauksa" and "Alana" which means "Royal Alans" much as 
 | Armour | 20 | — |
 | Defence skill | 16 | — |
 | Shield | 0 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 9 |
+| Hit points | 1 |
 | Mount | horse cataphract |
 | Ground: scrub / sand / forest / snow | -7 / -1 / -8 / -1 |
-| Heat penalty | 5 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 5 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina · Powerful charge
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `very_hardy`, `power_charge`
-
-</details>
 
 ## Who can recruit it
 

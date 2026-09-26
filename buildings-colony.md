@@ -33,8 +33,6 @@ Strategy
 
 This level enables factional recruitment outside the unit's homeland up to tier 3 and grants a minor trade bonus, but also causes a minor public order penalty. It increases the spread of the factional culture in 50% (unless Homeland is built).
 
-_Wording varies by culture: 3 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 6,000 denarii |
@@ -44,17 +42,8 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Indirect Rule
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Not Homeland region
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and gov_tier_2 and nobuilding and not_homeland`
-
-</details>
+- [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb)
+- [Not Homeland region](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
@@ -62,10 +51,10 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - +5 taxable income
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in some circumstances</summary>
 
-- This colony can never be upgraded as the terrain or climate is not suitable for a large colony \n(desert, mountains, subarctic, alpine, arid without water access) — only when `hidden_resource desert or hidden_resource mountains or hidden_resource alpine or hidden_resource sub_artic`
-- This colony can never be upgraded as the terrain or climate is not suitable for a large colony \n(desert, mountains, subarctic, alpine, arid without water access) — only when `hidden_resource arid and not not_water and not hidden_resource desert and not hidden_resource mountains`
+- This colony can never be upgraded as the terrain or climate is not suitable for a large colony (desert, mountains, subarctic, alpine, arid without water access) — only when the region's terrain is [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains), or the region's climate is [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) or [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic)
+- This colony can never be upgraded as the terrain or climate is not suitable for a large colony (desert, mountains, subarctic, alpine, arid without water access) — only when the region's climate is [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid), the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake), [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis) or [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer) and the region's terrain is not [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
 
 </details>
 
@@ -74,47 +63,47 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 <details>
 <summary>Show the 41 beliefs</summary>
 
-- Aeolian +2 to +8
-- Arab +2 to +8
-- Arcadian +2 to +8
-- Armenian +2 to +8
-- Baltic +2 to +8
-- Bithynian +2 to +8
-- Bosporan +2 to +8
-- Cappadocian +2 to +8
-- Carian +2 to +8
-- Caucasian +2 to +8
-- Celtic +2 to +8
-- Cilician +2 to +8
-- Dardanian +2 to +8
-- delmato_pannonian (no name in the text files) +2 to +8
-- Dorian +2 to +8
-- Egyptian +2 to +8
-- Epirote +2 to +8
-- Ethiopian +2 to +8
-- Germanic +2 to +8
-- Greco-Bactrian +2 to +8
-- Iberian +2 to +8
-- Illyrian +2 to +8
-- Indian +2 to +8
-- Ionian +2 to +8
-- Iranian +2 to +8
-- Italic +2 to +8
-- Judaean +2 to +8
-- Liburnian +2 to +8
-- Libyan +2 to +8
-- Lycian +2 to +8
-- Macedonian +2 to +8
-- Mesopotamian +2 to +8
-- Northwest Greek +2 to +8
-- Paeonian +2 to +8
-- Paphlagonian +2 to +8
-- Phoenician +2 to +8
-- Pisidian +2 to +8
-- Scythian +2 to +8
-- Thracian +2 to +8
-- Triballian +2 to +8
-- Venetic +2 to +8
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +2 to +8
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +2 to +8
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +2 to +8
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +2 to +8
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +2 to +8
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +2 to +8
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +2 to +8
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +2 to +8
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +2 to +8
+- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +2 to +8
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +2 to +8
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +2 to +8
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +2 to +8
+- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +2 to +8
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +2 to +8
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +2 to +8
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +2 to +8
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +2 to +8
+- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +2 to +8
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +2 to +8
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +2 to +8
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +2 to +8
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +2 to +8
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +2 to +8
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +2 to +8
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +2 to +8
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +2 to +8
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +2 to +8
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +2 to +8
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +2 to +8
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +2 to +8
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +2 to +8
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +2 to +8
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +2 to +8
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +2 to +8
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +2 to +8
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +2 to +8
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +2 to +8
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +2 to +8
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +2 to +8
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +2 to +8
 
 </details>
 
@@ -134,8 +123,6 @@ In the first century BC, almost all Roman soldiers were Roman citizens and natur
 
 During the 1st century BC, large numbers of coloniae were also founded in Spain (26), Africa (23), Asia Minor (14), Gaul (13), and Mauretania (12).
 
-_Wording varies by culture: 4 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 12,000 denarii |
@@ -144,21 +131,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Direct Rule
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Not Homeland region
-- the region does not have the hidden resource `desert` (`not_desert`)
-- the region does not have the hidden resource `mountains` (`not_mountains`)
-- the region does not have the hidden resource `sub_artic` and the region does not have the hidden resource `alpine` (`not_extreme_cold`)
-- the region does not have the hidden resource `arid` (`not_arid`) — or — the region has the hidden resource `irrigation_river` — or — the region has the hidden resource `irrigation_springs` — or — the region has the hidden resource `irrigation_lake` — or — the region has the hidden resource `irrigation_oasis` (`water`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and gov_tier_3 and nobuilding and not_homeland and not_desert and not_mountains and not_extreme_cold and not_arid or water`
-
-</details>
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Not Homeland region](/Tarnholm/ris-wiki/wiki/buildings-governmentd), the region's terrain is not [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains) and the region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic), [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) or [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid) — or — the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
 
 **What it does**
 
@@ -170,70 +143,50 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 <details>
 <summary>Show the 41 beliefs</summary>
 
-- Aeolian +4 to +16
-- Arab +4 to +16
-- Arcadian +4 to +16
-- Armenian +4 to +16
-- Baltic +4 to +16
-- Bithynian +4 to +16
-- Bosporan +4 to +16
-- Cappadocian +4 to +16
-- Carian +4 to +16
-- Caucasian +4 to +16
-- Celtic +4 to +16
-- Cilician +4 to +16
-- Dardanian +4 to +16
-- delmato_pannonian (no name in the text files) +4 to +16
-- Dorian +4 to +16
-- Egyptian +4 to +16
-- Epirote +4 to +16
-- Ethiopian +4 to +16
-- Germanic +4 to +16
-- Greco-Bactrian +4 to +16
-- Iberian +4 to +16
-- Illyrian +4 to +16
-- Indian +4 to +16
-- Ionian +4 to +16
-- Iranian +4 to +16
-- Italic +4 to +16
-- Judaean +4 to +16
-- Liburnian +4 to +16
-- Libyan +4 to +16
-- Lycian +4 to +16
-- Macedonian +4 to +16
-- Mesopotamian +10 to +16
-- Northwest Greek +4 to +16
-- Paeonian +4 to +16
-- Paphlagonian +4 to +16
-- Phoenician +4 to +16
-- Pisidian +4 to +16
-- Scythian +4 to +16
-- Thracian +4 to +16
-- Triballian +4 to +16
-- Venetic +4 to +16
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +4 to +16
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +4 to +16
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +4 to +16
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +4 to +16
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +4 to +16
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +4 to +16
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +4 to +16
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +4 to +16
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +4 to +16
+- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +4 to +16
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +4 to +16
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +4 to +16
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +4 to +16
+- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +4 to +16
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +4 to +16
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +4 to +16
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +4 to +16
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +4 to +16
+- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +4 to +16
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +4 to +16
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +4 to +16
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +4 to +16
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +4 to +16
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +4 to +16
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +4 to +16
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +4 to +16
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +4 to +16
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +4 to +16
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +4 to +16
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +4 to +16
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +4 to +16
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +10 to +16
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +4 to +16
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +4 to +16
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +4 to +16
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +4 to +16
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +4 to +16
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +4 to +16
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +4 to +16
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +4 to +16
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +4 to +16
 
 </details>
 
 > **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately — this is not reversible by demolition in every case.
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (11)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `gov_tier_2` | `building_present_min_level governmentB gov2 or building_present_min_level governmentC gov3` |
-| `gov_tier_3` | `building_present_min_level governmentC gov3` |
-| `homeland` | any one of 221 alternatives — too long to quote here |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_arid` | `not hidden_resource arid` |
-| `not_desert` | `not hidden_resource desert` |
-| `not_extreme_cold` | `not hidden_resource sub_artic and not hidden_resource alpine` |
-| `not_homeland` | `not homeland and not building_present_min_level governmentD gov4` |
-| `not_mountains` | `not hidden_resource mountains` |
-| `not_water` | `not hidden_resource irrigation_river and not hidden_resource irrigation_springs and not hidden_resource irrigation_lake and not hidden_resource irrigation_oasis and not hidden_resource irrigation_aquifer` |
-| `water` | `hidden_resource irrigation_river or hidden_resource irrigation_springs or hidden_resource irrigation_lake or hidden_resource irrigation_oasis` |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

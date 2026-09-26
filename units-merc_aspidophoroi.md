@@ -38,11 +38,9 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 13 | `███████···` 71% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 3,711 dn | `█████████·` 91% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 996 dn | `█████████·` 88% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -54,8 +52,6 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 | Charge bonus | 30 | 26 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -65,32 +61,32 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 | Armour | 10 | — |
 | Defence skill | 16 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | medium horse |
 | Ground: scrub / sand / forest / snow | -2 / -1 / -6 / -1 |
-| Heat penalty | 2 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 3.11 |
-| Formation: close / loose | 2.2 x 5.2 / 3.3 x 7.8 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.3 × 7.8 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 > **The mod gives this unit more than one set of numbers.** The figures above are one of
 > them, so check in-game if the exact values matter.
@@ -112,8 +108,5 @@ Every pool offering it is restricted. Only these factions can hire it:
 [Lakonikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Lakonikos_Kolpos)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

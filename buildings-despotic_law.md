@@ -33,26 +33,14 @@ removed
 | Minimum settlement | city |
 | Upgrades to | Secret Police HQ |
 
-**Requirements** — all of these must hold before this level can be built.
-
-- your faction is one of `dummies`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `civic` is built or queued here (`no_other_civic`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { dummies, } and nobuilding and requires_gov and no_other_civic`
-
-</details>
+**Requirements** — _no faction you can play is able to build this level._
 
 **What it does**
 
 <details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
+<summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +2 public order (law) — only when `factions { eastern, iranian, carthaginian, egyptian, libyan, arab, ethiopian, indian, }`
+- +2 public order (law) — only when you play a [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
 
 </details>
 
@@ -71,26 +59,14 @@ removed
 | Minimum settlement | large city |
 | Upgrades to | Secret Police Network |
 
-**Requirements** — all of these must hold before this level can be built.
-
-- your faction is one of `dummies`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `civic` is built or queued here (`no_other_civic`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { dummies, } and nobuilding and requires_gov and no_other_civic`
-
-</details>
+**Requirements** — _no faction you can play is able to build this level._
 
 **What it does**
 
 <details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
+<summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +3 public order (law) — only when `factions { eastern, iranian, carthaginian, egyptian, libyan, arab, ethiopian, indian, }`
+- +3 public order (law) — only when you play a [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
 
 </details>
 
@@ -108,38 +84,14 @@ removed
 | Build time | 8 turns |
 | Minimum settlement | huge city |
 
-**Requirements** — all of these must hold before this level can be built.
-
-- your faction is one of `dummies`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `civic` is built or queued here (`no_other_civic`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { dummies, } and nobuilding and requires_gov and no_other_civic`
-
-</details>
+**Requirements** — _no faction you can play is able to build this level._
 
 **What it does**
 
 <details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
+<summary>Show 1 effect that apply only in some circumstances</summary>
 
-- +4 public order (law) — only when `factions { eastern, iranian, carthaginian, egyptian, libyan, arab, ethiopian, indian, }`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (3)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `no_other_civic` | `no_building_tagged civic queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
+- +4 public order (law) — only when you play a [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
 
 </details>
 

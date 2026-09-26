@@ -4,31 +4,26 @@
 
 | | Vanilla | RIS | Change | |
 |---|---:|---:|---:|---:|
-| Unit types in the roster | 261 | 1,742 | +1,481 | 6.7x |
+| Units in the roster | 261 | 1,193 | +932 | 4.6x |
 | Cultures they are drawn from | 6 | 22 | +16 | 3.7x |
 
 ## What this means to play
 
-**The roster is 6.7x the size of vanilla's** — 261 unit
-types become 1,742.
+**The roster is 4.6x the size of vanilla's** — 261 units
+become 1,193.
 
 What that buys is regional distinctiveness. Vanilla gives each culture a fairly short
-list, so two barbarian factions field broadly similar armies. With 1,742 types
+list, so two barbarian factions field broadly similar armies. With 1,193 units
 across 22 cultures, RIS can give neighbouring peoples genuinely different
 troops — which makes recruitment a local decision rather than a faction-wide one, and
 makes knowing your enemy worth the effort.
 
-> **A note on this number:** it counts the unit types the game *defines* — the roster you
-> can potentially recruit from. It is not the number of units on a map. A campaign in
-> progress typically has a few thousand individual units alive, which is a different
-> quantity entirely.
+> **A note on this number:** it counts the distinct units you can recruit from — a unit
+> raised in several regional versions counts once. It is not the number of units alive on
+> the map in a campaign.
 
 Every unit has its own page with its card, stats, description and which factions can
 recruit it — see [all units](/Tarnholm/ris-wiki/wiki/units). Recruitment requirements are on each
 [faction's page](/Tarnholm/ris-wiki/wiki/factions).
-
-> **Not determined:** stat comparisons against the individual vanilla units a RIS unit
-> replaces. The rosters do not line up one to one, so there is nothing to compare against
-> unit by unit.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

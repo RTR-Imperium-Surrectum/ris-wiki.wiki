@@ -26,7 +26,7 @@ Aside from the stelae of Saettas and Dioskourides, the soldier list from Ras Hab
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 27 | `████······` 35% |
@@ -34,11 +34,9 @@ Aside from the stelae of Saettas and Dioskourides, the soldier list from Ras Hab
 |   · defence skill | 19 | `█████·····` 45% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 2,408 dn | `███████···` 66% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 587 dn | `████······` 37% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -51,8 +49,7 @@ Aside from the stelae of Saettas and Dioskourides, the soldier list from Ras Hab
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | — |
 
 ### Defence
 
@@ -62,31 +59,32 @@ Aside from the stelae of Saettas and Dioskourides, the soldier list from Ras Hab
 | Armour | 3 | — |
 | Defence skill | 19 | — |
 | Shield | 5 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.95 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.95 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -105,8 +103,5 @@ Some pools additionally restrict it to [Athens](/Tarnholm/ris-wiki/wiki/factions
 [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike) · [Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boiotia) · [Etennia-Kotennia](/Tarnholm/ris-wiki/wiki/regions-Etennia-Kotennia) · [Eurymedoneia](/Tarnholm/ris-wiki/wiki/regions-Eurymedoneia) · [Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Hesperos Pisidia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Pisidia) · [Kibyratis](/Tarnholm/ris-wiki/wiki/regions-Kibyratis) · [Milyas](/Tarnholm/ris-wiki/wiki/regions-Milyas) · [Paroreia Pisidia](/Tarnholm/ris-wiki/wiki/regions-Paroreia_Pisidia) · [Petnelissos](/Tarnholm/ris-wiki/wiki/regions-Petnelissos) · [Pisidia](/Tarnholm/ris-wiki/wiki/regions-Pisidia) · [Poimandris](/Tarnholm/ris-wiki/wiki/regions-Poimandris) · [Thebai](/Tarnholm/ris-wiki/wiki/regions-Thebai)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

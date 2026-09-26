@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_vanguard_info.png" alt="Freemen Vanguard info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_vanguard.png" alt="Freemen Vanguard unit card" width="164" height="224" align="right">
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
 ## Description
 
@@ -14,6 +14,7 @@ The freemen vanguard stands in the first line of the Germanic battle array. Cove
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 25 | `██████████` 100% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 14 | `█·········` 6% |
@@ -21,8 +22,8 @@ The freemen vanguard stands in the first line of the Germanic battle array. Cove
 |   · defence skill | 3 | `█·········` 0% |
 |   · shield | 8 | `██████████` 100% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 1,935 dn | `█████·····` 47% |
 | Upkeep per turn | 708 dn | `███████···` 67% |
 | Turns to recruit | 2 |  |
@@ -35,8 +36,7 @@ The freemen vanguard stands in the first line of the Germanic battle array. Cove
 | Charge bonus | 0 | 0 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | piercing |
-| Attributes | light_spear · spear_bonus_8 | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry | — |
 
 ### Defence
 
@@ -46,30 +46,32 @@ The freemen vanguard stands in the first line of the Germanic battle array. Cove
 | Armour | 3 | — |
 | Defence skill | 3 | — |
 | Shield | 8 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -2 / 0 / -5 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 0 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 0.8 x 1 / 1.7 x 2.1 · 2 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Phalanx |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 1.16 |
+| Spacing between men: close / loose | 0.8 × 1 m / 1.7 × 2.1 m |
+| Default ranks | 2 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

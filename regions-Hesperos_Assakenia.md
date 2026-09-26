@@ -35,18 +35,16 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**4** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-4) |
 | Terrain | [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) |
 | Climate | [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) |
+| Mine deposits | Copper (quantity 1) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (2)</summary>
+<summary>Which recruitment zones and homelands this region counts as (1)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Persian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#persian), [Asian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#asian), [Asascenian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#asascenian) |
-| Geography and gating | Has mine deposits, Qty copper 1 |
 
 </details>
 

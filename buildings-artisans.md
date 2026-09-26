@@ -39,19 +39,7 @@ The workers here have even developed the unique skill of looking extremely busy 
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Barter or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
-- Government Building
-- the region has the iron resource — or — anywhere in your empire has the hidden resource `iron_supply_built` (`iron_building_supply`) — or — the region has the tin resource — or — the region has the copper resource — or — the region has the lead resource
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market trader and nobuilding and no_other_heavy_ind and requires_gov and iron_building_supply or resource tin or resource copper or resource lead`
-
-</details>
+- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, and only one heavy industry building per settlement: no other may already be built or being built here, and Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), and either the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire — or — the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin), [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Lead](/Tarnholm/ris-wiki/wiki/goods-lead)
 
 **What it does**
 
@@ -59,17 +47,17 @@ The workers here have even developed the unique skill of looking extremely busy 
 - -1 public order (happiness)
 
 <details>
-<summary>Show 9 effects that apply only in the circumstances shown</summary>
+<summary>Show 9 effects that apply only in some circumstances</summary>
 
-- +8 taxable income — only when `not iron_building_supply and not lead_building_supply`
-- +10 taxable income — only when `iron_building_supply or lead_building_supply`
-- +1 trade income — only when `tin_building_supply and not copper_building_supply`
-- +1 trade income — only when `not tin_building_supply and copper_building_supply`
-- +2 trade income — only when `tin_building_supply and copper_building_supply`
-- Additional tax bonus due to resources: lead or iron (both can be supplied factionwide) — only when `iron_building_supply or lead_building_supply`
-- Additional trade bonus due to resources: tin or copper (Having both tin and copper stacks)(both can be supplied factionwide) — only when `tin_building_supply and not copper_building_supply`
-- Additional trade bonus due to resources: tin or copper (Having both tin and copper stacks)(both can be supplied factionwide) — only when `not tin_building_supply and copper_building_supply`
-- Maximum trade bonus due to both resources required for bronze: tin and copper — only when `tin_building_supply and copper_building_supply`
+- +8 taxable income — only when the region has neither [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) nor [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) and neither [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) nor [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built anywhere in your empire
+- +10 taxable income — only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Lead](/Tarnholm/ris-wiki/wiki/goods-lead), or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
+- +1 trade income — only when either the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) or [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built somewhere in your empire, and the region has no [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), and no [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built anywhere in your empire
+- +1 trade income — only when the region has no [Tin](/Tarnholm/ris-wiki/wiki/goods-tin), and no [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built anywhere in your empire, and either the region has [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built somewhere in your empire
+- +2 trade income — only when either the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) or [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built somewhere in your empire, and either the region has [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built somewhere in your empire
+- Additional tax bonus due to resources: lead or iron (both can be supplied factionwide) — only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Lead](/Tarnholm/ris-wiki/wiki/goods-lead), or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
+- Additional trade bonus due to resources: tin or copper (Having both tin and copper stacks)(both can be supplied factionwide) — only when either the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) or [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built somewhere in your empire, and the region has no [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), and no [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built anywhere in your empire
+- Additional trade bonus due to resources: tin or copper (Having both tin and copper stacks)(both can be supplied factionwide) — only when the region has no [Tin](/Tarnholm/ris-wiki/wiki/goods-tin), and no [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built anywhere in your empire, and either the region has [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built somewhere in your empire
+- Maximum trade bonus due to both resources required for bronze: tin and copper — only when either the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) or [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built somewhere in your empire, and either the region has [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built somewhere in your empire
 
 </details>
 
@@ -96,19 +84,7 @@ Our master craftsmen can transform a lump of imported copper into objects so bea
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Market or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
-- Government Building
-- the region has the iron resource — or — the region has the tin resource — or — the region has the copper resource — or — the region has the lead resource
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market market and nobuilding and no_other_heavy_ind and requires_gov and resource iron or resource tin or resource copper or resource lead`
-
-</details>
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, only one heavy industry building per settlement: no other may already be built or being built here, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) — or — the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin), [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Lead](/Tarnholm/ris-wiki/wiki/goods-lead)
 
 **What it does**
 
@@ -116,18 +92,18 @@ Our master craftsmen can transform a lump of imported copper into objects so bea
 - -2 public order (happiness)
 
 <details>
-<summary>Show 10 effects that apply only in the circumstances shown</summary>
+<summary>Show 10 effects that apply only in some circumstances</summary>
 
-- +12 taxable income — only when `not iron_building_supply and not lead_building_supply`
-- +16 taxable income — only when `iron_building_supply or lead_building_supply`
-- +1 trade income — only when `not tin_building_supply and not copper_building_supply`
-- +2 trade income — only when `tin_building_supply and not copper_building_supply`
-- +2 trade income — only when `not tin_building_supply and copper_building_supply`
-- +3 trade income — only when `tin_building_supply and copper_building_supply`
-- Additional tax bonus due to resources: lead or iron (both can be supplied factionwide) — only when `iron_building_supply or lead_building_supply`
-- Additional trade bonus due to resources: tin or copper (Having both tin and copper stacks)(both can be supplied factionwide) — only when `tin_building_supply and not copper_building_supply`
-- Additional trade bonus due to resources: tin or copper (Having both tin and copper stacks)(both can be supplied factionwide) — only when `not tin_building_supply and copper_building_supply`
-- Maximum trade bonus due to both resources required for bronze: tin and copper — only when `tin_building_supply and copper_building_supply`
+- +12 taxable income — only when the region has neither [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) nor [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) and neither [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) nor [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built anywhere in your empire
+- +16 taxable income — only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Lead](/Tarnholm/ris-wiki/wiki/goods-lead), or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
+- +1 trade income — only when the region has neither [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) nor [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) and neither [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) nor [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built anywhere in your empire
+- +2 trade income — only when either the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) or [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built somewhere in your empire, and the region has no [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), and no [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built anywhere in your empire
+- +2 trade income — only when the region has no [Tin](/Tarnholm/ris-wiki/wiki/goods-tin), and no [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built anywhere in your empire, and either the region has [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built somewhere in your empire
+- +3 trade income — only when either the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) or [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built somewhere in your empire, and either the region has [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built somewhere in your empire
+- Additional tax bonus due to resources: lead or iron (both can be supplied factionwide) — only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Lead](/Tarnholm/ris-wiki/wiki/goods-lead), or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
+- Additional trade bonus due to resources: tin or copper (Having both tin and copper stacks)(both can be supplied factionwide) — only when either the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) or [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built somewhere in your empire, and the region has no [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), and no [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built anywhere in your empire
+- Additional trade bonus due to resources: tin or copper (Having both tin and copper stacks)(both can be supplied factionwide) — only when the region has no [Tin](/Tarnholm/ris-wiki/wiki/goods-tin), and no [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built anywhere in your empire, and either the region has [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built somewhere in your empire
+- Maximum trade bonus due to both resources required for bronze: tin and copper — only when either the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) or [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built somewhere in your empire, and either the region has [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built somewhere in your empire
 
 </details>
 
@@ -153,19 +129,7 @@ The regional governor recently attempted to tax our profits at a higher rate but
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
-- Government Building
-- the region has the iron resource — or — the region has the tin resource — or — the region has the copper resource — or — the region has the lead resource
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market forum and nobuilding and no_other_heavy_ind and requires_gov and resource iron or resource tin or resource copper or resource lead`
-
-</details>
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, only one heavy industry building per settlement: no other may already be built or being built here, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) — or — the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin), [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Lead](/Tarnholm/ris-wiki/wiki/goods-lead)
 
 **What it does**
 
@@ -173,34 +137,18 @@ The regional governor recently attempted to tax our profits at a higher rate but
 - -4 public order (happiness)
 
 <details>
-<summary>Show 10 effects that apply only in the circumstances shown</summary>
+<summary>Show 10 effects that apply only in some circumstances</summary>
 
-- +18 taxable income — only when `not iron_building_supply and not lead_building_supply`
-- +24 taxable income — only when `iron_building_supply or lead_building_supply`
-- +2 trade income — only when `not tin_building_supply and not copper_building_supply`
-- +3 trade income — only when `tin_building_supply and not copper_building_supply`
-- +3 trade income — only when `not tin_building_supply and copper_building_supply`
-- +4 trade income — only when `tin_building_supply and copper_building_supply`
-- Additional tax bonus due to resources: lead or iron (both can be supplied factionwide) — only when `iron_building_supply or lead_building_supply`
-- Additional trade bonus due to resources: tin or copper (Having both tin and copper stacks)(both can be supplied factionwide) — only when `tin_building_supply and not copper_building_supply`
-- Additional trade bonus due to resources: tin or copper (Having both tin and copper stacks)(both can be supplied factionwide) — only when `not tin_building_supply and copper_building_supply`
-- Maximum trade bonus due to both resources required for bronze: tin and copper — only when `tin_building_supply and copper_building_supply`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (7)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `copper_building_supply` | `resource copper or hidden_resource copper_supply_built factionwide` |
-| `iron_building_supply` | `resource iron or hidden_resource iron_supply_built factionwide` |
-| `lead_building_supply` | `resource lead or hidden_resource lead_supply_built factionwide` |
-| `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-| `tin_building_supply` | `resource tin or hidden_resource tin_supply_built factionwide` |
+- +18 taxable income — only when the region has neither [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) nor [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) and neither [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) nor [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built anywhere in your empire
+- +24 taxable income — only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Lead](/Tarnholm/ris-wiki/wiki/goods-lead), or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
+- +2 trade income — only when the region has neither [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) nor [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) and neither [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) nor [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built anywhere in your empire
+- +3 trade income — only when either the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) or [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built somewhere in your empire, and the region has no [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), and no [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built anywhere in your empire
+- +3 trade income — only when the region has no [Tin](/Tarnholm/ris-wiki/wiki/goods-tin), and no [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built anywhere in your empire, and either the region has [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built somewhere in your empire
+- +4 trade income — only when either the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) or [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built somewhere in your empire, and either the region has [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built somewhere in your empire
+- Additional tax bonus due to resources: lead or iron (both can be supplied factionwide) — only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Lead](/Tarnholm/ris-wiki/wiki/goods-lead), or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) or [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built somewhere in your empire
+- Additional trade bonus due to resources: tin or copper (Having both tin and copper stacks)(both can be supplied factionwide) — only when either the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) or [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built somewhere in your empire, and the region has no [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), and no [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built anywhere in your empire
+- Additional trade bonus due to resources: tin or copper (Having both tin and copper stacks)(both can be supplied factionwide) — only when the region has no [Tin](/Tarnholm/ris-wiki/wiki/goods-tin), and no [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built anywhere in your empire, and either the region has [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built somewhere in your empire
+- Maximum trade bonus due to both resources required for bronze: tin and copper — only when either the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) or [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built somewhere in your empire, and either the region has [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built somewhere in your empire
 
 </details>
 

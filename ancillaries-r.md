@@ -23,14 +23,14 @@ Acquisition is tied to traits: [Pillager](/Tarnholm/ris-wiki/wiki/traits-p#pilla
 </details>
 
 <details>
-<summary>How it is gained — 4 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and Trait Disciplinarian >= 2 and FactionType trinovantes and IsGeneral` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and Trait Disciplinarian >= 2 and FactionType trinovantes` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and Trait Despoiler >= 1` |
-| ending a turn in a settlement | 2% | `Trait Despoiler >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= stadium` |
+| ending a turn in a settlement | 2% | over 90% of his movement left · has [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer) at level 2 or higher · belongs to Trinovantes · is a general |
+| ending a turn in a settlement | 2% | over 90% of his movement left · has [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer) at level 2 or higher · belongs to Trinovantes |
+| ending a turn in a settlement | 2% | over 90% of his movement left · has [Pillager](/Tarnholm/ris-wiki/wiki/traits-p#pillager) |
+| ending a turn in a settlement | 2% | has [Pillager](/Tarnholm/ris-wiki/wiki/traits-p#pillager) · over 90% of his movement left · the settlement has Stadion (Leisure) or better |
 
 </details>
 
@@ -54,13 +54,13 @@ Acquisition is tied to the trait: [Casual Adulterer](/Tarnholm/ris-wiki/wiki/tra
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 4% | `Trait Girls >= 2 and SettlementBuildingExists >= proconsuls_palace and SettlementBuildingExists >= baths and RemainingMPPercentage > 90` |
-| ending a turn in a settlement | 4% | `Trait Girls >= 1 and SettlementBuildingExists >= proconsuls_palace and RemainingMPPercentage > 90 and I_TurnNumber >=  750 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| ending a turn in a settlement | 4% | `Trait Girls >= 1 and SettlementBuildingExists >= proconsuls_palace and RemainingMPPercentage > 90 and I_TurnNumber >=  750 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| ending a turn in a settlement | 4% | has [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) at level 2 or higher · the settlement has Pro-Consul's Palace or better · the settlement has Public Baths (Sanitation) or better · over 90% of his movement left |
+| ending a turn in a settlement | 4% | has [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) · the settlement has Pro-Consul's Palace or better · over 90% of his movement left · from turn 750 on · belongs to Rome or Roman Rebels |
+| ending a turn in a settlement | 4% | has [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) · the settlement has Pro-Consul's Palace or better · over 90% of his movement left · from turn 750 on · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -77,15 +77,15 @@ Acquisition is tied to the trait: [Casual Adulterer](/Tarnholm/ris-wiki/wiki/tra
 Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — 5 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `not FactionType carthage and SettlementName Tyre and Attribute Management > 3 and Trait KindRuler >= 1 and Trait Wealthy >= 1 and SettlementBuildingExists >= forum` |
-| ending a turn in a settlement | 1% | `not FactionType carthage and SettlementName Philadelpheia and Attribute Management > 3 and Trait KindRuler >= 1 and Trait Wealthy >= 1 and SettlementBuildingExists >= forum` |
-| ending a turn in a settlement | 1% | `not FactionType carthage and SettlementName Jerusalem and Attribute Management > 3 and Trait KindRuler >= 1 and Trait Wealthy >= 1 and SettlementBuildingExists >= forum` |
-| ending a turn in a settlement | 1% | `not FactionType carthage and SettlementName Antioch and Attribute Management > 3 and Trait KindRuler >= 1 and Trait Wealthy >= 1 and SettlementBuildingExists >= forum` |
-| ending a turn in a settlement | 1% | `not FactionType carthage and SettlementName Sidon and Attribute Management > 3 and Trait KindRuler >= 1 and Trait Wealthy >= 1 and SettlementBuildingExists >= forum` |
+| ending a turn in a settlement | 1% | does not belong to Carthage · in Tyre · Management above 3 · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Carthage · in Philadelpheia · Management above 3 · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Carthage · in Jerusalem · Management above 3 · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Carthage · in Antioch · Management above 3 · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Carthage · in Sidon · Management above 3 · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
 
 </details>
 
@@ -102,15 +102,15 @@ Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits
 Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — 5 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `not FactionType carthage and SettlementName Tyre and Attribute Management > 3 and Trait KindRuler >= 1 and Trait Wealthy >= 1 and SettlementBuildingExists >= forum` |
-| ending a turn in a settlement | 1% | `not FactionType carthage and SettlementName Philadelpheia and Attribute Management > 3 and Trait KindRuler >= 1 and Trait Wealthy >= 1 and SettlementBuildingExists >= forum` |
-| ending a turn in a settlement | 1% | `not FactionType carthage and SettlementName Jerusalem and Attribute Management > 3 and Trait KindRuler >= 1 and Trait Wealthy >= 1 and SettlementBuildingExists >= forum` |
-| ending a turn in a settlement | 1% | `not FactionType carthage and SettlementName Antioch and Attribute Management > 3 and Trait KindRuler >= 1 and Trait Wealthy >= 1 and SettlementBuildingExists >= forum` |
-| ending a turn in a settlement | 1% | `not FactionType carthage and SettlementName Sidon and Attribute Management > 3 and Trait KindRuler >= 1 and Trait Wealthy >= 1 and SettlementBuildingExists >= forum` |
+| ending a turn in a settlement | 1% | does not belong to Carthage · in Tyre · Management above 3 · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Carthage · in Philadelpheia · Management above 3 · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Carthage · in Jerusalem · Management above 3 · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Carthage · in Antioch · Management above 3 · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Carthage · in Sidon · Management above 3 · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
 
 </details>
 
@@ -127,15 +127,15 @@ Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits
 Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler), [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — 5 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `not FactionType carthage and SettlementName Tyre and Attribute Management > 3 and Trait KindRuler >= 1 and Trait Wealthy >= 1 and SettlementBuildingExists >= forum` |
-| ending a turn in a settlement | 1% | `not FactionType carthage and SettlementName Philadelpheia and Attribute Management > 3 and Trait KindRuler >= 1 and Trait Wealthy >= 1 and SettlementBuildingExists >= forum` |
-| ending a turn in a settlement | 1% | `not FactionType carthage and SettlementName Jerusalem and Attribute Management > 3 and Trait KindRuler >= 1 and Trait Wealthy >= 1 and SettlementBuildingExists >= forum` |
-| ending a turn in a settlement | 1% | `not FactionType carthage and SettlementName Antioch and Attribute Management > 3 and Trait KindRuler >= 1 and Trait Wealthy >= 1 and SettlementBuildingExists >= forum` |
-| ending a turn in a settlement | 1% | `not FactionType carthage and SettlementName Sidon and Attribute Management > 3 and Trait KindRuler >= 1 and Trait Wealthy >= 1 and SettlementBuildingExists >= forum` |
+| ending a turn in a settlement | 1% | does not belong to Carthage · in Tyre · Management above 3 · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Carthage · in Philadelpheia · Management above 3 · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Carthage · in Jerusalem · Management above 3 · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Carthage · in Antioch · Management above 3 · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
+| ending a turn in a settlement | 1% | does not belong to Carthage · in Sidon · Management above 3 · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · the settlement has Forum or better |
 
 </details>
 
@@ -157,11 +157,11 @@ Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| after a battle | 40% | `WonBattle and I_ConflictType SallyBesieger and FactionType arevaci and IsGeneral and I_TurnNumber >=  280 and I_TurnNumber <=  330` |
+| after a battle | 40% | won the battle · a battle against a sally from a besieged town · belongs to Arevaci · is a general · from turn 280 on · up to turn 330 |
 
 </details>
 
@@ -183,12 +183,12 @@ Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 4% | `AgentType = diplomat and RemainingMPPercentage > 90 and SettlementBuildingExists >= ludus_magnus` |
-| ending a turn in a settlement | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and AgentType = diplomat` |
+| ending a turn in a settlement | 4% | is a diplomat · over 90% of his movement left · the settlement has Great Academy (Civic) or better |
+| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Small School (Civic) or better · is a diplomat |
 
 </details>
 
@@ -205,12 +205,12 @@ Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits
 Acquisition is tied to the trait: [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral).
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn, new admiral created</summary>
+<summary>How it is gained — at the end of the character's turn, when the admiral is appointed</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 2% | `AgentType = admiral and Trait AdmiralExperience > 2 and ( CultureType greek or CultureType w_hellenistic ) and EndedInEnemyZOC` |
-| new admiral created | 2% | `SettlementBuildingExists >= shipwright and ( CultureType greek or CultureType w_hellenistic )` |
+| at the end of the character's turn | 2% | is an admiral · has [Junior Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#junior-admiral) at level 3 or higher · of Greek or Western Hellenistic culture · ended the turn in an enemy's zone of control |
+| when the admiral is appointed | 2% | the settlement has Shipwright or better · of Greek or Western Hellenistic culture |
 
 </details>
 
@@ -234,11 +234,11 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and HasResource thracian and Trait Wealthy >= 1 and RemainingMPPercentage > 90` |
+| ending a turn in a settlement | 1% | is a general · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · over 90% of his movement left (plus hidden conditions) |
 
 </details>
 
@@ -262,11 +262,11 @@ Acquisition is tied to traits: [Untouched By Fear](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| after a battle | 5% | `WonBattle and Trait Girls >= 1 and Trait Brave >= 1 and IsGeneral` |
+| after a battle | 5% | won the battle · has [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) · has [Untouched By Fear](/Tarnholm/ris-wiki/wiki/traits-u#untouched-by-fear) · is a general |
 
 </details>
 
@@ -288,11 +288,11 @@ Acquisition is tied to traits: [Untouched By Fear](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, enslave population</summary>
+<summary>How it is gained — on enslaving a captured city</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| enslave population | 10% | `TargetFactionCultureType roman and not TargetFactionType slave and not CultureType roman` |
+| on enslaving a captured city | 10% | the target faction is of Roman culture · the target faction is not Free Peoples · not of Roman culture |
 
 </details>
 
@@ -314,11 +314,11 @@ Acquisition is tied to traits: [Untouched By Fear](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| after a battle | 5% | `WonBattle and PercentageEnemyKilled >= 60 and GeneralFoughtCulture roman and Attribute Influence >= 4 and IsGeneral` |
+| after a battle | 5% | won the battle · killed at least 60% of the enemy · fought a faction of Roman culture · Influence 4 or more · is a general |
 
 </details>
 
@@ -342,11 +342,11 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and HasResource thracian and CultureType thracian and RemainingMPPercentage > 90 and IsFactionLeader and Attribute Influence > 2 and Trait Wealthy >= 2` |
+| ending a turn in a settlement | 1% | is a general · of Thracian culture · over 90% of his movement left · is the faction leader · Influence above 2 · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher (plus hidden conditions) |
 
 </details>
 
@@ -370,11 +370,11 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `IsGeneral and CultureType thracian and RemainingMPPercentage > 90 and IsFactionLeader and Attribute Influence > 5 and Trait Wealthy >= 1` |
+| ending a turn in a settlement | 1% | is a general · of Thracian culture · over 90% of his movement left · is the faction leader · Influence above 5 · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) |
 
 </details>
 
@@ -398,11 +398,11 @@ Acquisition is tied to traits: [Rational Concerns](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and SettlementBuildingExists >= smiths_workshop and not FactionType sparta and not FactionType pergamon and not FactionType greeks and not Faction…` |
+| ending a turn in a settlement | 1% | over 90% of his movement left · the settlement has Awesome Temple or better · the settlement has Armourer (Industry) or better · does not belong to Sparta · does not belong to Pergamon · does not belong to Greek City States · does not belong to Seleucid Empire · does not belong to Antigonid Kingdom · has [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renowned) · has [Rational Concerns](/Tarnholm/ris-wiki/wiki/traits-r#rational-concerns) at level 2 or higher |
 
 </details>
 
@@ -424,13 +424,13 @@ Acquisition is tied to traits: [Rational Concerns](/Tarnholm/ris-wiki/wiki/trait
 </details>
 
 <details>
-<summary>How it is gained — 3 triggers, after a battle, at the end of the character's turn, ending a turn in a settlement</summary>
+<summary>How it is gained — after a battle, at the end of the character's turn, ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| after a battle | 3% | `not Routs and WonBattle and IsGeneral` |
-| at the end of the character's turn | 2% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= awesome_temple and SettlementBuildingExists >= baths and RandomPercent < 10 and IsGeneral` |
-| ending a turn in a settlement | 2% | `IsGeneral and RemainingMPPercentage > 90 and SettlementBuildingExists >= stadium and RandomPercent < 10` |
+| after a battle | 3% | did not rout · won the battle · is a general |
+| at the end of the character's turn | 2% | ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · the settlement has Public Baths (Sanitation) or better · 10% chance · is a general |
+| ending a turn in a settlement | 2% | is a general · over 90% of his movement left · the settlement has Stadion (Leisure) or better · 10% chance |
 
 </details>
 

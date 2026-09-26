@@ -4,13 +4,11 @@
 
 **Class:** missile · **Category:** infantry · **Men per unit:** 40
 
-> This unit has no written description in the mod yet.
-
 ## Stats
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 8 | `███·······` 31% |
 | Defence | 27 | `████······` 35% |
@@ -18,8 +16,8 @@
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | impetuous | |
-| Training | highly_trained | |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Highly trained | |
 | Recruitment cost | 1,113 dn | `█·········` 7% |
 | Upkeep per turn | 407 dn | `██········` 15% |
 | Turns to recruit | 4 |  |
@@ -35,8 +33,7 @@
 | Projectile | velite_javelin | — |
 | Range | 50 | — |
 | Ammunition | 7 | — |
-| Attributes | ap · thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Armour-piercing (counts only half the target's armour) · thrown | — |
 
 ### Defence
 
@@ -46,34 +43,35 @@
 | Armour | 3 | — |
 | Defence skill | 21 | — |
 | Shield | 3 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 7 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.87 |
-| Formation: close / loose | 1.1 x 2.6 / 1.98 x 4.68 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.87 |
+| Spacing between men: close / loose | 1.1 × 2.6 m / 1.98 × 4.68 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
-_No recruitment route for this unit was found in the building files._
+This unit cannot be recruited from any building.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

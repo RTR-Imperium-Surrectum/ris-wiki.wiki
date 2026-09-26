@@ -1,22 +1,20 @@
-# Irrigation
+# Water sources
 
 [← reference tables](/Tarnholm/ris-wiki/wiki/tags) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-A region's water source. Four of the five satisfy the mod's `water` condition, which is what
-the irrigated farming chain and the larger colony need; the aquifer is the exception and feeds
-the qanat chain instead. Having any of them also rules the rainfed farming chain out.
-
-**5** values. 5 have an effect established in the files; 0 do not.
+A region's water source. A river, lake, springs or oasis lets you build irrigated farming and
+the Large Colony; an aquifer feeds the qanat chain instead. Having any of them rules the
+rainfed farming chain out.
 
 | Water source | Regions | Builds | Blocks | Effects | Units |
 |---|---:|---:|---:|---:|---:|
-| [Irrigation aquifer](#irrigation-aquifer) | 35 | 8 | 5 | — | — |
-| [Irrigation lake](#irrigation-lake) | 76 | 14 | 5 | — | — |
-| [Irrigation oasis](#irrigation-oasis) | 32 | 11 | 5 | 4 | — |
-| [Irrigation river](#irrigation-river) | 816 | 14 | 5 | 6 | — |
-| [Irrigation springs](#irrigation-springs) | 115 | 14 | 5 | — | — |
+| [Aquifer](#aquifer) | 35 | 8 | 5 | — | — |
+| [Lake](#lake) | 76 | 14 | 5 | — | — |
+| [Oasis](#oasis) | 32 | 11 | 5 | 4 | — |
+| [River](#river) | 816 | 14 | 5 | 6 | — |
+| [Springs](#springs) | 115 | 14 | 5 | — | — |
 
-## Irrigation aquifer
+## Aquifer
 
 On **35** regions.
 
@@ -30,7 +28,7 @@ On **35** regions.
 
 </details>
 
-## Irrigation lake
+## Lake
 
 On **76** regions.
 
@@ -44,7 +42,7 @@ On **76** regions.
 
 </details>
 
-## Irrigation oasis
+## Oasis
 
 On **32** regions.
 
@@ -60,7 +58,7 @@ On **32** regions.
 
 </details>
 
-## Irrigation river
+## River
 
 On **816** regions.
 
@@ -76,7 +74,7 @@ On **816** regions.
 
 </details>
 
-## Irrigation springs
+## Springs
 
 On **115** regions.
 

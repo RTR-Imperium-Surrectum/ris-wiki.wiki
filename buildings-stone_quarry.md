@@ -43,18 +43,9 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the stone resource
-- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and resource stone and no_other_heavy_ind and requires_gov`
-
-</details>
+- The region has [Stone](/Tarnholm/ris-wiki/wiki/goods-stone)
+- Only one heavy industry building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -64,13 +55,13 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 - -1 public order (happiness)
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in some circumstances</summary>
 
-- construction time bonus defensive +15 — only when `building_present_min_level defenses wooden_pallisade`
-- construction cost bonus defensive +10 — only when `building_present_min_level defenses wooden_pallisade`
-- +2 taxable income — only when `not slave_trade_building_supply`
-- +4 taxable income — only when `slave_trade_building_supply`
-- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
+- construction time bonus defensive +15 — only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is built here
+- construction cost bonus defensive +10 — only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is built here
+- +2 taxable income — only when the region has no [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
+- +4 taxable income — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
@@ -101,17 +92,8 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the stone resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and resource stone and requires_gov`
-
-</details>
+- The region has [Stone](/Tarnholm/ris-wiki/wiki/goods-stone)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -121,13 +103,13 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 - -2 public order (happiness)
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in some circumstances</summary>
 
-- construction time bonus defensive +25 — only when `building_present_min_level defenses wooden_pallisade`
-- construction cost bonus defensive +15 — only when `building_present_min_level defenses wooden_pallisade`
-- +4 taxable income — only when `not slave_trade_building_supply`
-- +8 taxable income — only when `slave_trade_building_supply`
-- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
+- construction time bonus defensive +25 — only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is built here
+- construction cost bonus defensive +15 — only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is built here
+- +4 taxable income — only when the region has no [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
+- +8 taxable income — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 
@@ -157,20 +139,11 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Market or above is built here
-- Trading Port or River Port or above
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the stone resource
-- anywhere in your empire does not have the hidden resource `stone_supply_built` (`not_stone_supply_built`)
-- Direct Rule or Homeland
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market market and water_transport and nobuilding and resource stone and not_stone_supply_built and direct_govs`
-
-</details>
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Trading Port ([River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port) or [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/Tarnholm/ris-wiki/wiki/buildings-river_port) or above
+- The region has [Stone](/Tarnholm/ris-wiki/wiki/goods-stone)
+- No [Stone Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) is built anywhere in your empire
+- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
@@ -182,29 +155,13 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 - (Capital) +1 construction point (faster construction) at the cost of a 10% tax penalty
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in some circumstances</summary>
 
-- construction time bonus defensive +35 — only when `building_present_min_level defenses wooden_pallisade`
-- construction cost bonus defensive +20 — only when `building_present_min_level defenses wooden_pallisade`
-- +5 taxable income — only when `not slave_trade_building_supply`
-- +10 taxable income — only when `slave_trade_building_supply`
-- Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (7)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `direct_govs` | `building_present governmentC or building_present governmentD` |
-| `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_stone_supply_built` | `not hidden_resource stone_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-| `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
-| `water_transport` | `building_present_min_level river_port river_port1 or building_present_min_level port_buildings port` |
+- construction time bonus defensive +35 — only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is built here
+- construction cost bonus defensive +20 — only when [Wooden Palisade](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is built here
+- +5 taxable income — only when the region has no [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) and no [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
+- +10 taxable income — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
+- Tax bonus is due to local slave trade or factionwide supply — only when the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 
 </details>
 

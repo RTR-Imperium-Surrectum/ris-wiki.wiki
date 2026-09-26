@@ -14,13 +14,13 @@ Appears on family members — generals, governors, leaders · at most **3** char
 > After a bit too much time spent resting in the camp and intertaining themselves with some promiscuous but quite beautiful local woman, the troops are now hungry for battle and the spoils it promises.
 
 <details>
-<summary>How it is gained — 3 triggers, character selected, ending a turn in a settlement, after a battle (1 remove points)</summary>
+<summary>How it is gained and lost — when selected, ending a turn in a settlement, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| character selected | +1 | 100% | `Trait Eager_For_Action > 0 and InEnemyLands and CharacterIsLocal` |
-| ending a turn in a settlement | +1 | 20% | `Trait ArmyCohesion < 3 and Trait Eager_For_Action < 1 and Trait AttunedGovernor < 1 and Trait CombatCasualties < 1 and Trait BadGeneral < 1 and Trait GeneralExperience > 2` |
-| after a battle | loses1 | 100% | `Trait Eager_For_Action > 0` |
+| when selected | +1 | 100% | has [Eager for Action](/Tarnholm/ris-wiki/wiki/traits-e#eager-for-action) · in enemy lands · in his own faction's lands |
+| ending a turn in a settlement | +1 | 20% | has less than level 3 of [Army Morale: Very High](/Tarnholm/ris-wiki/wiki/traits-a#army-morale-very-high) · does not have [Eager for Action](/Tarnholm/ris-wiki/wiki/traits-e#eager-for-action) · does not have [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · does not have [Bad Army Connections](/Tarnholm/ris-wiki/wiki/traits-b#bad-army-connections) · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher |
+| after a battle | loses 1 | 100% | has [Eager for Action](/Tarnholm/ris-wiki/wiki/traits-e#eager-for-action) |
 
 </details>
 
@@ -49,11 +49,11 @@ Appears on family members — generals, governors, leaders · **3** levels.
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, captured legionary eagle</summary>
+<summary>How it is gained — on capturing a legionary eagle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| captured legionary eagle | +1 | 100% | always |
+| on capturing a legionary eagle | +1 | 100% | always |
 
 </details>
 
@@ -75,12 +75,12 @@ Appears on every character, agents included · never on 14 of the cultures.
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn, agent created</summary>
+<summary>How it is gained — at the end of the character's turn, when the agent is trained</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 100% | `IsGeneral and FactionType sparta and not IsFactionLeader and not IsFactionHeir and Trait Spartiates = 1` |
-| agent created | +1 | 100% | `AgentType = diplomat and FactionType sparta` |
+| at the end of the character's turn | +1 | 100% | is a general · belongs to Sparta · is not the faction leader · is not the faction heir · has [Spartiates](/Tarnholm/ris-wiki/wiki/traits-s#spartiates) |
+| when the agent is trained | +1 | 100% | is a diplomat · belongs to Sparta |
 
 </details>
 
@@ -102,11 +102,11 @@ Appears on family members — generals, governors, leaders · never on 16 of the
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 100% | `FactionType athens and Trait City_Officials = 1 and Trait Wealthy > 1 and Trait NaturalCharisma > 2 and Trait Greek_Government_Ecclesia = 0 and SettlementBuildingExists = imperial_palace` |
+| ending a turn in a settlement | +1 | 100% | belongs to Athens · has [City Officials](/Tarnholm/ris-wiki/wiki/traits-c#city-officials) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher · does not have [Ecclesia](/Tarnholm/ris-wiki/wiki/traits-e#ecclesia-greek-government-ecclesia) · the settlement has Imperial Palace (plus hidden conditions) |
 
 </details>
 
@@ -114,7 +114,7 @@ Appears on family members — generals, governors, leaders · never on 16 of the
 
 ### Edonian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures. Once it reaches **Edonian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Edonian_
 
@@ -127,7 +127,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
@@ -140,11 +140,11 @@ Appears on family members — generals, governors, leaders.
 > This man was sent to Alexandria by his father during his youth to become an erudite person and to reinforce his relations with other powerful families. During his time in the city, he has had the opportunity to learn the Egyptian language together with the Philosophy and traditions of his own people.
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 10% | `Trait NaturalIntelligence > 3 and Trait Ignorance < 1 and Trait AlexandriaEducation < 1 and Trait SyracuseEducation < 1 and Trait AthenianEducation < 1 and Trait Unschooled < 1 and SettlementName Alexandria and Trait Tur…` |
+| ending a turn in a settlement | +1 | 10% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Educated in Alexandria](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-alexandria) · does not have [Educated in Syracuse](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-syracuse) · does not have [Educated in Athens](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-athens) · does not have [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) · in Alexandria · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
 
 </details>
 
@@ -159,11 +159,11 @@ Appears on family members — generals, governors, leaders.
 > During his youth, this man was sent to Athens, by his father, to become an erudite person and reinforce his relations with other families. During his time in the city, he has had the opportunity to learn the Greek language together with the Philosophy, History and Mathematics.
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 10% | `Trait NaturalIntelligence > 3 and Trait Ignorance < 1 and Trait AthenianEducation < 1 and Trait Unschooled < 1 and SettlementName Athens and Trait TurnsAlive < 3` |
+| ending a turn in a settlement | +1 | 10% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Educated in Athens](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-athens) · does not have [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) · in Athens · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
 
 </details>
 
@@ -191,13 +191,13 @@ Appears on family members — generals, governors, leaders · **2** levels.
 Retinue whose arrival is tied to this trait: [Agricultural Expert](/Tarnholm/ris-wiki/wiki/ancillaries-a#agricultural-expert), [Astrologer](/Tarnholm/ris-wiki/wiki/ancillaries-a#astrologer), [Foreign Affairs Scholar](/Tarnholm/ris-wiki/wiki/ancillaries-f#foreign-affairs-scholar), [Grain Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-g#grain-merchant), [Master of Assassins](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-of-assassins), [Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-m#merchant), [Numismatist](/Tarnholm/ris-wiki/wiki/ancillaries-n#numismatist), [Silver Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-s#silver-merchant), [Strategist](/Tarnholm/ris-wiki/wiki/ancillaries-s#strategist), [Wise Mentor](/Tarnholm/ris-wiki/wiki/ancillaries-w#wise-mentor).
 
 <details>
-<summary>How it is gained — 3 triggers, on coming of age, ending a turn in a settlement</summary>
+<summary>How it is gained — on coming of age, ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +3 | 20% | `CultureType carthaginian and Trait Ignorance < 1 and Trait Scholarly < 1 and Trait Unschooled < 1 and Trait NaturalIntelligence > 3` |
-| ending a turn in a settlement | +1 | 10% | `Trait NaturalIntelligence > 3 and Trait Ignorance < 1 and Trait CarthageEducation < 2 and Trait SyracuseEducation < 1 and Trait Unschooled < 1 and SettlementName Carthage and Trait TurnsAlive < 3` |
-| on coming of age | +3 | 20% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
+| on coming of age | +3 | 20% | of Phoenician culture · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · does not have [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 10% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has less than level 2 of [Educated in Carthage](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-carthage) · does not have [Educated in Syracuse](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-syracuse) · does not have [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) · in Carthage · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| on coming of age | +3 | 20% | belongs to Carthage · his father has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
 
 </details>
 
@@ -212,13 +212,13 @@ Appears on family members — generals, governors, leaders.
 > This man was sent to Carthage by his father during his youth in order to become an erudite person and to reinforce his familiar relations with other allied Carthaginian families. He has had the opportunity to learn the Punic language and even the Greek language together with the Philosophy and the Carthaginian traditions.
 
 <details>
-<summary>How it is gained — 3 triggers, on coming of age, when offered for adoption, when offered for marriage</summary>
+<summary>How it is gained — on coming of age, when offered for adoption, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 20% | `Trait NaturalIntelligence > 2 and ( FactionType massylii or FactionType masaesyli )` |
-| when offered for adoption | +1 | 20% | `Trait NaturalIntelligence > 2 and ( FactionType massylii or FactionType masaesyli )` |
-| when offered for marriage | +1 | 20% | `Trait NaturalIntelligence > 2 and ( FactionType massylii or FactionType masaesyli )` |
+| on coming of age | +1 | 20% | belongs to Massylii or Masaesyli (plus hidden conditions) |
+| when offered for adoption | +1 | 20% | belongs to Massylii or Masaesyli (plus hidden conditions) |
+| when offered for marriage | +1 | 20% | belongs to Massylii or Masaesyli (plus hidden conditions) |
 
 </details>
 
@@ -233,11 +233,11 @@ Appears on family members — generals, governors, leaders.
 > During his youth, this man was sent to Syracuse, by his father, to become an erudite person and reinforce his relations with other allied Syracusan families. In Syracuse, he has had the opportunity to learn not just how to defend a city but how to bring one to its knees. He also learned about Philosophy and traditions.
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 10% | `Trait NaturalIntelligence > 3 and Trait Ignorance < 1 and Trait CarthageEducation < 1 and Trait SyracuseEducation < 1 and Trait AthenianEducation < 1 and Trait Unschooled < 1 and SettlementName Syracuse and Trait TurnsAl…` |
+| ending a turn in a settlement | +1 | 10% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Educated in Carthage](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-carthage) · does not have [Educated in Syracuse](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-syracuse) · does not have [Educated in Athens](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-athens) · does not have [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) · in Syracuse · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
 
 </details>
 
@@ -252,17 +252,17 @@ Appears on family members — generals, governors, leaders · pulls against [Wea
 > DefMove On - This trait should not appear at all!!!
 
 <details>
-<summary>How it is gained — 7 triggers, at the end of the character's turn, at the start of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 100% | `IsGeneral and Trait Bad_Omens > 0` |
-| at the end of the character's turn | +1 | 100% | `IsGeneral and Trait Desertion > 0` |
-| at the end of the character's turn | +1 | 100% | `IsGeneral and Trait Desertion_Major > 0` |
-| at the end of the character's turn | +1 | 100% | `IsGeneral and Trait SkirmishLoser > 0` |
-| at the end of the character's turn | +1 | 25% | `Trait Fake_Omens > 0` |
-| at the end of the character's turn | +1 | 100% | `IsGeneral and Trait Supplies_Raid > 0` |
-| at the start of the character's turn | +1 | 100% | `IsGeneral and Trait Betrayal_Attempt > 0` |
+| at the end of the character's turn | +1 | 100% | is a general · has [Bad Omen](/Tarnholm/ris-wiki/wiki/traits-b#bad-omen) |
+| at the end of the character's turn | +1 | 100% | is a general · has [Affected by Desertion](/Tarnholm/ris-wiki/wiki/traits-a#affected-by-desertion) |
+| at the end of the character's turn | +1 | 100% | is a general · has [Largely Affected by Desertion](/Tarnholm/ris-wiki/wiki/traits-l#largely-affected-by-desertion) |
+| at the end of the character's turn | +1 | 100% | is a general · has [Skirmish Loser](/Tarnholm/ris-wiki/wiki/traits-s#skirmish-loser) |
+| at the end of the character's turn | +1 | 25% | has [Fake Omens](/Tarnholm/ris-wiki/wiki/traits-f#fake-omens) |
+| at the end of the character's turn | +1 | 100% | is a general · has [Supplies Raided](/Tarnholm/ris-wiki/wiki/traits-s#supplies-raided) |
+| at the start of the character's turn | +1 | 100% | is a general · has [Betrayal Attempt](/Tarnholm/ris-wiki/wiki/traits-b#betrayal-attempt) |
 
 </details>
 
@@ -277,11 +277,11 @@ Appears on family members — generals, governors, leaders · pulls against [Inj
 > DefMove On - This trait should not appear at all!!!
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 100% | `IsGeneral and Trait Injured > 0` |
+| at the end of the character's turn | +1 | 100% | is a general · has [Injured by Assassins](/Tarnholm/ris-wiki/wiki/traits-i#injured-by-assassins) |
 
 </details>
 
@@ -296,12 +296,12 @@ Appears on family members — generals, governors, leaders · pulls against [Fee
 > DefMove On - This trait should not appear at all!!!
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 100% | `Trait Thirsty = 1 and Trait Supplies > 4` |
-| at the end of the character's turn | +2 | 100% | `Trait Thirsty = 2 and Trait Supplies > 4` |
+| at the end of the character's turn | +1 | 100% | has [Feeling Thirsty](/Tarnholm/ris-wiki/wiki/traits-f#feeling-thirsty) at level 1 · has [Starving to Death](/Tarnholm/ris-wiki/wiki/traits-s#starving-to-death) at level 5 or higher |
+| at the end of the character's turn | +2 | 100% | has [Feeling Thirsty](/Tarnholm/ris-wiki/wiki/traits-f#feeling-thirsty) at level 2 · has [Starving to Death](/Tarnholm/ris-wiki/wiki/traits-s#starving-to-death) at level 5 or higher |
 
 </details>
 
@@ -309,7 +309,7 @@ Appears on family members — generals, governors, leaders · pulls against [Fee
 
 ### Egyptian Culture
 
-Appears on every character, agents included · **3** levels · pulls against [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture), Greek Culture, [Anatolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#anatolian-culture), [Mesopotamian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mesopotamian-culture), [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture), [Celtic Culture](/Tarnholm/ris-wiki/wiki/traits-c#celtic-culture), [Iberian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iberian-culture), [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture), [Thracian Culture](/Tarnholm/ris-wiki/wiki/traits-t#thracian-culture), [Illyrian Culture](/Tarnholm/ris-wiki/wiki/traits-i#illyrian-culture), [Phoenician Culture](/Tarnholm/ris-wiki/wiki/traits-p#phoenician-culture), [Libyan Culture](/Tarnholm/ris-wiki/wiki/traits-l#libyan-culture), [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian), [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture), [Armenian Roots](/Tarnholm/ris-wiki/wiki/traits-a#armenian-roots), [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots), [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots), [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots), [Baltic Roots](/Tarnholm/ris-wiki/wiki/traits-b#baltic-roots), [Assyrian Roots](/Tarnholm/ris-wiki/wiki/traits-a#assyrian-roots), [Caucasian Roots](/Tarnholm/ris-wiki/wiki/traits-c#caucasian-roots), [Mysian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mysian-culture), [Lydian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lydian-culture), [Carian Culture](/Tarnholm/ris-wiki/wiki/traits-c#carian-culture), [Lycian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycian-culture), [Pamphylian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pamphylian-culture), [Pisidian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pisidian-culture), [Phrygian Culture](/Tarnholm/ris-wiki/wiki/traits-p#phrygian-culture), [Paphlagonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paphlagonian-culture), [Lycaonian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycaonian-culture), [Isaurian Culture](/Tarnholm/ris-wiki/wiki/traits-i#isaurian-culture), [Cilician](/Tarnholm/ris-wiki/wiki/traits-c#cilician), [Cappadocian Culture](/Tarnholm/ris-wiki/wiki/traits-c#cappadocian-culture), [Bithynian Culture](/Tarnholm/ris-wiki/wiki/traits-b#bithynian-culture), [Paeonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paeonian-culture), [Triballian Culture](/Tarnholm/ris-wiki/wiki/traits-t#triballian-culture), [Venetic Roots](/Tarnholm/ris-wiki/wiki/traits-v#venetic-roots), [Delmato-Pannonian Roots](/Tarnholm/ris-wiki/wiki/traits-d#delmato-pannonian-roots), [Dardanian Roots](/Tarnholm/ris-wiki/wiki/traits-d#dardanian-roots), [Liburnian Roots](/Tarnholm/ris-wiki/wiki/traits-l#liburnian-roots), [Cypriot Greek Culture](/Tarnholm/ris-wiki/wiki/traits-c#cypriot-greek-culture), [Epirote Culture](/Tarnholm/ris-wiki/wiki/traits-e#epirote-culture), [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · sons inherit it 1% of the time · cannot fall back below level 2.
+Appears on every character, agents included · **3** levels · pulls against [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture), [Anatolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#anatolian-culture), [Mesopotamian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mesopotamian-culture), [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture), [Celtic Culture](/Tarnholm/ris-wiki/wiki/traits-c#celtic-culture), [Iberian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iberian-culture), [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture), [Thracian Culture](/Tarnholm/ris-wiki/wiki/traits-t#thracian-culture), [Illyrian Culture](/Tarnholm/ris-wiki/wiki/traits-i#illyrian-culture), [Phoenician Culture](/Tarnholm/ris-wiki/wiki/traits-p#phoenician-culture), [Libyan Culture](/Tarnholm/ris-wiki/wiki/traits-l#libyan-culture), [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian), [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture), [Armenian Roots](/Tarnholm/ris-wiki/wiki/traits-a#armenian-roots), [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots), [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots), [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots), [Baltic Roots](/Tarnholm/ris-wiki/wiki/traits-b#baltic-roots), [Assyrian Roots](/Tarnholm/ris-wiki/wiki/traits-a#assyrian-roots), [Caucasian Roots](/Tarnholm/ris-wiki/wiki/traits-c#caucasian-roots), [Mysian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mysian-culture), [Lydian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lydian-culture), [Carian Culture](/Tarnholm/ris-wiki/wiki/traits-c#carian-culture), [Lycian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycian-culture), [Pamphylian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pamphylian-culture), [Pisidian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pisidian-culture), [Phrygian Culture](/Tarnholm/ris-wiki/wiki/traits-p#phrygian-culture), [Paphlagonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paphlagonian-culture), [Lycaonian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycaonian-culture), [Isaurian Culture](/Tarnholm/ris-wiki/wiki/traits-i#isaurian-culture), [Cilician](/Tarnholm/ris-wiki/wiki/traits-c#cilician), [Cappadocian Culture](/Tarnholm/ris-wiki/wiki/traits-c#cappadocian-culture), [Bithynian Culture](/Tarnholm/ris-wiki/wiki/traits-b#bithynian-culture), [Paeonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paeonian-culture), [Triballian Culture](/Tarnholm/ris-wiki/wiki/traits-t#triballian-culture), [Venetic Roots](/Tarnholm/ris-wiki/wiki/traits-v#venetic-roots), [Delmato-Pannonian Roots](/Tarnholm/ris-wiki/wiki/traits-d#delmato-pannonian-roots), [Dardanian Roots](/Tarnholm/ris-wiki/wiki/traits-d#dardanian-roots), [Liburnian Roots](/Tarnholm/ris-wiki/wiki/traits-l#liburnian-roots), [Cypriot Greek Culture](/Tarnholm/ris-wiki/wiki/traits-c#cypriot-greek-culture), [Epirote Culture](/Tarnholm/ris-wiki/wiki/traits-e#epirote-culture), [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · sons inherit it 1% of the time. Once it reaches **True Egyptian** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -332,60 +332,60 @@ Appears on every character, agents included · **3** levels · pulls against [It
 Retinue whose arrival is tied to this trait: [Harkhebi](/Tarnholm/ris-wiki/wiki/ancillaries-h#harkhebi), [Manetho](/Tarnholm/ris-wiki/wiki/ancillaries-m#manetho).
 
 <details>
-<summary>How it is gained — 50 triggers, on coming of age, when offered for adoption, agent created, lesser general offered for adoption</summary>
+<summary>How it is gained — on coming of age, when offered for adoption, when the agent is trained, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 100% | `FatherTrait BeingEgyptian > 0` |
-| on coming of age | +2 | 17% | `FatherTrait BeingEgyptian > 0` |
-| when offered for adoption | +1 | 5% | `FactionLeaderTrait BeingMacedonian > 0 and FactionType ptolemaic` |
-| when offered for adoption | +1 | 92% | `FactionLeaderTrait BeingEgyptian > 0 and FactionType ptolemaic` |
-| when offered for adoption | +2 | 17% | `FactionLeaderTrait BeingEgyptian > 0 and FactionType ptolemaic` |
-| when offered for adoption | +1 | 45% | `FactionLeaderTrait BeingEthiopian > 0 and FactionType ptolemaic` |
-| when offered for adoption | +1 | 45% | `FactionLeaderTrait BeingJudaean > 0 and FactionType ptolemaic` |
-| agent created | +1 | 100% | `AgentType = diplomat and Trait ReligionAssigned < 1 and FactionType egypt` |
-| agent created | +1 | 100% | `AgentType = assassin and Trait ReligionAssigned < 1 and FactionType egypt` |
-| agent created | +1 | 100% | `AgentType = spy and Trait ReligionAssigned < 1 and FactionType egypt` |
-| when offered for adoption | +1 | 100% | `FactionLeaderTrait BeingMacedonian < 1 and FactionLeaderTrait BeingEthiopian < 1 and FactionLeaderTrait BeingEgyptian < 1 and FactionLeaderTrait BeingJudaean < 1 and FactionType ptolemaic` |
-| when offered for adoption | +2 | 17% | `FactionLeaderTrait BeingMacedonian < 1 and FactionLeaderTrait BeingEthiopian < 1 and FactionLeaderTrait BeingEgyptian < 1 and FactionLeaderTrait BeingJudaean < 1 and FactionType ptolemaic` |
-| when offered for adoption | +1 | 100% | `FactionLeaderTrait BeingMacedonian < 1 and FactionLeaderTrait BeingEthiopian < 1 and FactionLeaderTrait BeingEgyptian < 1 and FactionLeaderTrait BeingJudaean < 1 and FactionType egypt` |
-| when offered for adoption | +2 | 17% | `FactionLeaderTrait BeingMacedonian < 1 and FactionLeaderTrait BeingEthiopian < 1 and FactionLeaderTrait BeingEgyptian < 1 and FactionLeaderTrait BeingJudaean < 1 and FactionType egypt` |
-| when offered for adoption | +1 | 100% | `FactionLeaderTrait BeingEgyptian > 0 and Trait BeingMacedonian < 1 and Trait BeingEgyptian < 1 and Trait BeingEthiopian < 1 and Trait BeingJudaean < 1 and FactionType ptolemaic` |
-| lesser general offered for adoption | +1 | 5% | `FactionLeaderTrait BeingMacedonian > 0 and FactionType ptolemaic` |
-| lesser general offered for adoption | +1 | 80% | `FactionLeaderTrait BeingEgyptian > 0 and FactionType ptolemaic` |
-| lesser general offered for adoption | +2 | 17% | `FactionLeaderTrait BeingEgyptian > 0 and FactionType ptolemaic` |
-| lesser general offered for adoption | +1 | 30% | `FactionLeaderTrait BeingEthiopian > 0 and FactionType ptolemaic` |
-| lesser general offered for adoption | +1 | 30% | `FactionLeaderTrait BeingJudaean > 0 and FactionType ptolemaic` |
-| lesser general offered for adoption | +1 | 100% | `FactionLeaderTrait BeingEgyptian > 0 and Trait BeingMacedonian < 1 and Trait BeingEgyptian < 1 and Trait BeingEthiopian < 1 and Trait BeingJudaean < 1 and FactionType ptolemaic` |
-| when offered for marriage | +1 | 90% | `FactionLeaderTrait BeingEgyptian > 0 and FactionType ptolemaic` |
-| when offered for marriage | +2 | 17% | `FactionLeaderTrait BeingEgyptian > 0 and FactionType ptolemaic` |
-| when offered for marriage | +1 | 30% | `FactionLeaderTrait BeingEthiopian > 0 and FactionType ptolemaic` |
-| when offered for marriage | +1 | 30% | `FactionLeaderTrait BeingJudaean > 0 and FactionType ptolemaic` |
-| when offered for marriage | +1 | 100% | `FactionLeaderTrait BeingEgyptian > 0 and FactionType ptolemaic` |
-| when offered for marriage | +1 | 100% | `FactionLeaderTrait BeingMacedonian < 1 and FactionLeaderTrait BeingEthiopian < 1 and FactionLeaderTrait BeingEgyptian < 1 and FactionLeaderTrait BeingJudaean < 1 and FactionType ptolemaic` |
-| when offered for marriage | +2 | 17% | `FactionLeaderTrait BeingMacedonian < 1 and FactionLeaderTrait BeingEthiopian < 1 and FactionLeaderTrait BeingEgyptian < 1 and FactionLeaderTrait BeingJudaean < 1 and FactionType ptolemaic` |
-| when offered for marriage | +1 | 100% | `FactionLeaderTrait BeingEgyptian > 0 and Trait BeingMacedonian < 1 and Trait BeingEgyptian < 1 and Trait BeingEthiopian < 1 and Trait BeingJudaean < 1 and FactionType ptolemaic` |
-| accept bribe | +1 | 100% | `FactionType ptolemaic and Trait ReligionAssigned < 1` |
-| leader ordered bribery | +2 | 25% | `FactionType egypt and Trait BeingEgyptian > 0` |
-| refuse bribe | +3 | 50% | `FactionType egypt and Trait BeingEgyptian > 0` |
-| after a battle | +1 | 10% | `IsGeneral and WonBattle and FactionType egypt and Trait BeingEgyptian > 0` |
-| on capturing a settlement | +1 | 20% | `FactionType egypt and Trait BeingEgyptian > 0` |
-| leader destroyed faction | +1 | 100% | `FactionType egypt and Trait BeingEgyptian > 0` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEgyptian > 0 and Trait Pious > 1` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEgyptian > 0 and Trait MathematicsSkill > 7` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEgyptian > 0 and Trait PoeticSkill > 1` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEgyptian > 0 and Trait ArchitectSkill > 1` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEgyptian > 0 and Trait PhilosophySkill > 1` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEgyptian > 0 and Trait GoodFarmer > 1` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEgyptian > 0 and Trait GoodAdministrator > 1` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEgyptian > 0 and Trait StrategicSkill > 1` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEgyptian > 0 and Trait Prim > 1` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEgyptian > 0 and Trait Superstitious > 1` |
-| at the end of the character's turn | +2 | 3% | `FactionType egypt and Trait BeingEgyptian > 0 and Trait PublicFaith > 1` |
-| at the end of the character's turn | +2 | 3% | `FactionType egypt and Trait BeingEgyptian > 0 and Trait GoodBuilder > 1` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEgyptian > 0 and Trait Aesthetic > 1` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEgyptian > 0 and Trait KindRuler > 1` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEgyptian > 0 and Trait Generous > 1` |
+| on coming of age | +1 | 100% | his father has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) |
+| on coming of age | +2 | 17% | his father has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) |
+| when offered for adoption | +1 | 5% | the faction leader has [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · belongs to Ptolemaic Empire |
+| when offered for adoption | +1 | 92% | the faction leader has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · belongs to Ptolemaic Empire |
+| when offered for adoption | +2 | 17% | the faction leader has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · belongs to Ptolemaic Empire |
+| when offered for adoption | +1 | 45% | the faction leader has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption | +1 | 45% | the faction leader has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when the agent is trained | +1 | 100% | is a diplomat · belongs to Egyptians (plus hidden conditions) |
+| when the agent is trained | +1 | 100% | is an assassin · belongs to Egyptians (plus hidden conditions) |
+| when the agent is trained | +1 | 100% | is a spy · belongs to Egyptians (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | the faction leader does not have [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · the faction leader does not have [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · the faction leader does not have [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · the faction leader does not have [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption | +2 | 17% | the faction leader does not have [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · the faction leader does not have [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · the faction leader does not have [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · the faction leader does not have [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption | +1 | 100% | the faction leader does not have [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · the faction leader does not have [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · the faction leader does not have [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · the faction leader does not have [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Egyptians |
+| when offered for adoption | +2 | 17% | the faction leader does not have [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · the faction leader does not have [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · the faction leader does not have [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · the faction leader does not have [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Egyptians |
+| when offered for adoption | +1 | 100% | the faction leader has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · does not have [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · does not have [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · does not have [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · does not have [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption as a man of the hour | +1 | 5% | the faction leader has [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · belongs to Ptolemaic Empire |
+| when offered for adoption as a man of the hour | +1 | 80% | the faction leader has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · belongs to Ptolemaic Empire |
+| when offered for adoption as a man of the hour | +2 | 17% | the faction leader has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · belongs to Ptolemaic Empire |
+| when offered for adoption as a man of the hour | +1 | 30% | the faction leader has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption as a man of the hour | +1 | 30% | the faction leader has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption as a man of the hour | +1 | 100% | the faction leader has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · does not have [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · does not have [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · does not have [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · does not have [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for marriage | +1 | 90% | the faction leader has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · belongs to Ptolemaic Empire |
+| when offered for marriage | +2 | 17% | the faction leader has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · belongs to Ptolemaic Empire |
+| when offered for marriage | +1 | 30% | the faction leader has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · belongs to Ptolemaic Empire |
+| when offered for marriage | +1 | 30% | the faction leader has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for marriage | +1 | 100% | the faction leader has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · belongs to Ptolemaic Empire |
+| when offered for marriage | +1 | 100% | the faction leader does not have [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · the faction leader does not have [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · the faction leader does not have [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · the faction leader does not have [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for marriage | +2 | 17% | the faction leader does not have [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · the faction leader does not have [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · the faction leader does not have [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · the faction leader does not have [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for marriage | +1 | 100% | the faction leader has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · does not have [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · does not have [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · does not have [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · does not have [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| on accepting a bribe | +1 | 100% | belongs to Ptolemaic Empire (plus hidden conditions) |
+| when ordered to bribe | +2 | 25% | belongs to Egyptians · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) |
+| on refusing a bribe | +3 | 50% | belongs to Egyptians · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) |
+| after a battle | +1 | 10% | is a general · won the battle · belongs to Egyptians · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) |
+| on capturing a settlement | +1 | 20% | belongs to Egyptians · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) |
+| when his faction destroys another | +1 | 100% | belongs to Egyptians · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · has [Understands Mathematics](/Tarnholm/ris-wiki/wiki/traits-u#understands-mathematics) at level 8 or higher |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · has [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · has [Draughtsman](/Tarnholm/ris-wiki/wiki/traits-d#draughtsman) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · has [Philosophically Inclined](/Tarnholm/ris-wiki/wiki/traits-p#philosophically-inclined) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · has [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · has [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · has [Understanding of Strategy](/Tarnholm/ris-wiki/wiki/traits-u#understanding-of-strategy) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · has [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · has [Rational Concerns](/Tarnholm/ris-wiki/wiki/traits-r#rational-concerns) at level 2 or higher |
+| at the end of the character's turn | +2 | 3% | belongs to Egyptians · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · has [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devout) at level 2 or higher |
+| at the end of the character's turn | +2 | 3% | belongs to Egyptians · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · has [Superior Builder](/Tarnholm/ris-wiki/wiki/traits-s#superior-builder) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · has [Lover of Beauty](/Tarnholm/ris-wiki/wiki/traits-l#lover-of-beauty) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher |
 
 </details>
 
@@ -393,7 +393,7 @@ Retinue whose arrival is tied to this trait: [Harkhebi](/Tarnholm/ris-wiki/wiki/
 
 ### Elaiousan
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Elaiousan** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Elaious_
 
@@ -407,19 +407,19 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 9 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Elaious = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Elaious = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Elaious = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Elaious = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Elaious = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Elaious = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Elaious = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Elaious = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Elaious = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Elaious is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Elaious is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Elaious is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Elaious is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Elaious is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Elaious is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Elaious is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Elaious is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Elaious is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -427,7 +427,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Elder
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [The People's Assembly](/Tarnholm/ris-wiki/wiki/traits-t#the-people-s-assembly) · at most **80** characters may hold it · cannot fall back below level 1 · never on 17 of the cultures.
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [The People's Assembly](/Tarnholm/ris-wiki/wiki/traits-t#the-people-s-assembly) · at most **80** characters may hold it · never on 17 of the cultures. Once it reaches **Elder** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -455,12 +455,12 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 2% | `FactionType carthage and Trait Carthaginian_Aristocrat = 1 and Trait PoliticalSupport >= 3 and Trait NoPoliticsSkill < 1 and Trait EstatesC > 1` |
-| at the end of the character's turn | +1 | 2% | `FactionType carthage and Trait Carthaginian_Aristocrat = 1 and Trait PoliticalSupport >= 3 and Trait NoPoliticsSkill < 1 and Trait Duty > 1 and Trait Wealthy > 1` |
+| at the end of the character's turn | +1 | 2% | belongs to Carthage · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) · has [No Support in Carthage](/Tarnholm/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · does not have [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) at level 2 or higher |
+| at the end of the character's turn | +1 | 2% | belongs to Carthage · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) · has [No Support in Carthage](/Tarnholm/ris-wiki/wiki/traits-n#no-support-in-carthage) at level 3 or higher · does not have [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) · has [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) at level 2 or higher · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher |
 
 </details>
 
@@ -474,13 +474,13 @@ Appears on family members — generals, governors, leaders.
 
 > Age has granted this man the respect of his peers. He has seen more campaigns than most and earned his place as a senior figure. His words carry weight, even if his body has begun to slow down.
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Elean
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Elean** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Elean_
 
@@ -493,7 +493,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
@@ -519,13 +519,13 @@ Appears on family members — generals, governors, leaders · **2** levels · at
 Retinue whose arrival is tied to this trait: [Elephant Trainer](/Tarnholm/ris-wiki/wiki/ancillaries-e#elephant-trainer).
 
 <details>
-<summary>How it is gained — 3 triggers, at the end of the character's turn, ending a turn in a settlement, after a battle</summary>
+<summary>How it is gained — at the end of the character's turn, ending a turn in a settlement, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | `FactionType carthage and Trait Elephant_Fan < 1 and Trait GeneralExperience > 1 and Trait NaturalIntelligence > 3 and Trait NaturalEnergy > 3 and Attribute Command > 2` |
-| ending a turn in a settlement | +1 | 1% | `FactionType carthage and Trait Elephant_Fan < 2 and Trait GeneralExperience > 2 and Trait NaturalIntelligence > 3 and Trait NaturalEnergy > 3 and Trait GoodCavalryGeneral > 0 and HasResource elephants` |
-| after a battle | +1 | 10% | `WasAttacker and IsGeneral and WonBattle and FactionType carthage and Trait Elephant_Fan < 2 and Trait GeneralExperience > 2 and Trait NaturalIntelligence > 3 and Trait NaturalEnergy > 3 and Attribute Command > 3` |
+| at the end of the character's turn | +1 | 1% | belongs to Carthage · does not have [Elephant Enthusiast](/Tarnholm/ris-wiki/wiki/traits-e#elephant-enthusiast) · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 2 or higher · Command above 2 (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | belongs to Carthage · has less than level 2 of [Elephant Enthusiast](/Tarnholm/ris-wiki/wiki/traits-e#elephant-enthusiast) · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · has [Skilled Cavalry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-cavalry-commander) (plus hidden conditions) |
+| after a battle | +1 | 10% | was the attacker · is a general · won the battle · belongs to Carthage · has less than level 2 of [Elephant Enthusiast](/Tarnholm/ris-wiki/wiki/traits-e#elephant-enthusiast) · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · Command above 3 (plus hidden conditions) |
 
 </details>
 
@@ -547,11 +547,11 @@ Appears on family members — generals, governors, leaders · pulls against [Str
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 2% | `IsGeneral and FactionType seleucid and Trait GeneralExperience >= 2 and Trait Strategos_Autokrator = 0 and Trait Archistrategos = 0 and Trait Elephantarkhos = 0 and Attribute Influence >= 3 and not IsFactionLeader` |
+| at the end of the character's turn | +1 | 2% | is a general · belongs to Seleucid Empire · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 2 or higher · does not have [Strategos Autokrator](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits) · does not have [Archistrategos](/Tarnholm/ris-wiki/wiki/traits-a#archistrategos) · does not have [Elephantarkhos](/Tarnholm/ris-wiki/wiki/traits-e#elephantarkhos) · Influence 3 or more · is not the faction leader |
 
 </details>
 
@@ -566,11 +566,11 @@ Appears on family members — generals, governors, leaders · at most **8** char
 > This man has been initiated into the most holy and oldest of all mysteries in the Hellenic world, the Eleusinian Mysteries. Each year thousands of new initiates take part in the sacred rites held at Eleusis in honor of Demeter and Persephone. Initiated willingly, this ceremony involves rituals of purification, fasting, and the symbolic journey into the underworld, promising a better afterlife.
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | `IsGeneral and SettlementName Athens and not IsUnderSiege and Trait Pious > 1 and Trait Oracle_Blessed < 1 and Trait PublicAtheism < 1 and Trait Pragmatic < 1 and Trait Sacrilegious < 1 and RandomPercent < 10` |
+| ending a turn in a settlement | +1 | 1% | is a general · in Athens · not under siege · has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) at level 2 or higher · does not have [Blessed by the Oracle](/Tarnholm/ris-wiki/wiki/traits-b#blessed-by-the-oracle) · does not have [Faithless](/Tarnholm/ris-wiki/wiki/traits-f#faithless) · does not have [Rational Beliefs](/Tarnholm/ris-wiki/wiki/traits-r#rational-beliefs) · does not have [Irreverent](/Tarnholm/ris-wiki/wiki/traits-i#irreverent) · 10% chance |
 
 </details>
 
@@ -614,38 +614,38 @@ Appears on family members — generals, governors, leaders · **5** levels · ne
 Retinue whose arrival is tied to this trait: [Fable Weaver](/Tarnholm/ris-wiki/wiki/ancillaries-f#fable-weaver), [Lore Keeper](/Tarnholm/ris-wiki/wiki/ancillaries-l#lore-keeper), [Vates](/Tarnholm/ris-wiki/wiki/ancillaries-v#vates).
 
 <details>
-<summary>How it is gained — 28 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption, at the end of the character's turn (2 remove points)</summary>
+<summary>How it is gained and lost — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +15 | 100% | `Trait CelticFeast < 1 and ( CultureType barbarian or CultureType dacian or CultureType brittonic or CultureType germanic )` |
-| when offered for adoption | +15 | 100% | `Trait CelticFeast < 1 and ( CultureType barbarian or CultureType dacian or CultureType brittonic or CultureType germanic )` |
-| lesser general offered for adoption | +15 | 100% | `Trait CelticFeast < 1 and ( CultureType barbarian or CultureType dacian or CultureType brittonic or CultureType germanic )` |
-| at the end of the character's turn | +1 | 100% | `Trait CelticFeast < 1 and ( CultureType barbarian or CultureType dacian or CultureType brittonic or CultureType germanic ) and Trait TurnsAlive > 1` |
-| ending a turn in a settlement | +30 | 100% | `Trait Temperament > 2 and RemainingMPPercentage > 85 and IsFactionLeader and Trait CelticFeast < 4 and Trait Unknown < 1 and Trait Reclusive < 1 and Trait NaturalCharisma > 2 and ( CultureType barbarian or CultureType da…` |
-| ending a turn in a settlement | +5 | 20% | `Trait NaturalCharisma > 2 and RemainingMPPercentage > 85 and Trait TurnsAlive < 5 and IsFactionHeir and Trait CelticFeast < 5 and Trait Reclusive < 1 and ( CultureType barbarian or CultureType dacian or CultureType britt…` |
-| ending a turn in a settlement | +5 | 20% | `IsFactionHeir and RemainingMPPercentage > 85 and Trait TurnsAlive < 5 and Trait CelticFeast < 5 and Trait Unknown < 1 and Trait Reclusive < 1 and ( CultureType barbarian or CultureType dacian or CultureType brittonic or …` |
-| ending a turn in a settlement | +2 | 20% | `Trait CelticFeast = 1 and RemainingMPPercentage > 85 and Trait TurnsAlive > 1 and Trait TurnsAlive < 5 and Attribute Influence < 4 and Trait Followers < 4` |
-| ending a turn in a settlement | +2 | 20% | `Trait CelticFeast = 1 and RemainingMPPercentage > 85 and Trait TurnsAlive > 1 and Trait TurnsAlive < 5 and Attribute Influence < 4 and Trait Reclusive > 0` |
-| ending a turn in a settlement | +4 | 20% | `Trait CelticFeast = 1 and RemainingMPPercentage > 85 and Trait TurnsAlive > 1 and Trait TurnsAlive < 5 and Attribute Influence < 4 and Trait NaturalCharisma < 3` |
-| at the end of the character's turn | +4 | 20% | `Trait CelticFeast = 1 and Trait TurnsAlive > 1 and Trait TurnsAlive < 5 and not CharacterIsLocal and Attribute Influence < 4 and Trait NaturalCharisma < 3` |
-| ending a turn in a settlement | +14 | 5% | `Trait Selflessness > 2 and RemainingMPPercentage > 85 and Trait TurnsAlive > 1 and Trait TurnsAlive < 5 and Attribute Influence > 3 and Trait CelticFeast = 1 and Trait NaturalCharisma > 2` |
-| at the end of the character's turn | +4 | 100% | `Trait CelticFeast = 1 and Trait TurnsAlive > 4 and not IsFactionLeader and I_TurnNumber >=  6` |
-| ending a turn in a settlement | +14 | 15% | `Trait CelticFeast = 1 and RemainingMPPercentage > 85 and Trait TurnsAlive > 1 and Trait TurnsAlive < 5 and Attribute Influence < 5 and Trait GeneralExperience > 2` |
-| ending a turn in a settlement | +29 | 20% | `Trait CelticFeast = 1 and RemainingMPPercentage > 85 and Trait TurnsAlive > 1 and Trait TurnsAlive < 5 and Trait GeneralExperience > 2 and Trait NaturalCharisma > 2 and Trait Selflessness > 2` |
-| ending a turn in a settlement | +4 | 30% | `Trait CelticFeast = 1 and RemainingMPPercentage > 85 and Trait TurnsAlive > 1 and Trait TurnsAlive < 5 and Trait GeneralExperience > 2 and Trait Selflessness < 3 and Trait NaturalCharisma < 3` |
-| ending a turn in a settlement | +29 | 15% | `Trait GeneralExperience > 2 and RemainingMPPercentage > 85 and Trait TurnsAlive > 1 and Trait TurnsAlive < 5 and Attribute Influence > 4 and Trait CelticFeast = 1 and Trait NaturalCharisma > 2` |
-| ending a turn in a settlement | +29 | 30% | `Trait GeneralExperience > 2 and RemainingMPPercentage > 85 and Trait TurnsAlive > 1 and Trait TurnsAlive < 5 and Attribute Influence > 4 and Trait Brave > 1 and Trait CelticFeast = 1` |
-| ending a turn in a settlement | +14 | 10% | `Trait GeneralExperience > 1 and RemainingMPPercentage > 85 and Trait TurnsAlive > 1 and Trait TurnsAlive < 5 and Attribute Influence < 4 and Trait Selflessness < 3 and Trait NaturalCharisma < 3 and Trait CelticFeast = 1` |
-| ending a turn in a settlement | +59 | 25% | `Trait GeneralExperience > 3 and RemainingMPPercentage > 85 and Trait TurnsAlive > 1 and Trait TurnsAlive < 5 and Attribute Influence > 4 and Trait CelticFeast = 1 and Trait NaturalCharisma > 2` |
-| ending a turn in a settlement | +1 | 75% | `Trait CelticFeast = 2 and RemainingMPPercentage > 85 and Trait TurnsAlive > 1 and Trait TurnsAlive < 5 and Attribute Influence > 3 and Trait GeneralExperience > 2` |
-| ending a turn in a settlement | +1 | 80% | `Trait GeneralExperience > 2 and RemainingMPPercentage > 85 and Trait TurnsAlive > 1 and Trait TurnsAlive < 5 and Attribute Influence > 4 and Trait NaturalCharisma > 2 and Trait Temperament > 2 and Trait CelticFeast = 3` |
-| ending a turn in a settlement | +2 | 80% | `Trait GeneralExperience > 4 and RemainingMPPercentage > 85 and Trait TurnsAlive < 5 and Attribute Influence > 5 and Trait CelticFeast = 3` |
-| ending a turn in a settlement | +3 | 80% | `Trait GeneralExperience > 4 and RemainingMPPercentage > 85 and Trait TurnsAlive < 5 and Attribute Influence > 6 and Trait NaturalCharisma > 2 and Trait Temperament > 2 and Trait CelticFeast = 4` |
-| ending a turn in a settlement | +3 | 80% | `Trait CelticFeast = 4 and RemainingMPPercentage > 85 and Trait TurnsAlive < 5 and Attribute Influence > 7 and Trait Temperament > 2 and Trait NaturalCharisma > 2` |
-| ending a turn in a settlement | +1 | 20% | `Trait Wealthy_Barbarian > 1 and Trait CelticFeast < 4 and ( CultureType barbarian or CultureType dacian or CultureType brittonic or CultureType germanic )` |
-| ending a turn in a settlement | loses15 | 25% | `Trait Indebted_Barbarian > 0 and Trait CelticFeast = 4 and ( CultureType barbarian or CultureType dacian or CultureType brittonic or CultureType germanic )` |
-| ending a turn in a settlement | loses15 | 100% | `Trait Indebted_Barbarian > 0 and Trait CelticFeast = 5` |
+| when offered for marriage | +15 | 100% | does not have [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) · of Gallic, Dacian, Brittonic or Germanic culture |
+| when offered for adoption | +15 | 100% | does not have [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) · of Gallic, Dacian, Brittonic or Germanic culture |
+| when offered for adoption as a man of the hour | +15 | 100% | does not have [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) · of Gallic, Dacian, Brittonic or Germanic culture |
+| at the end of the character's turn | +1 | 100% | does not have [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) · of Gallic, Dacian, Brittonic or Germanic culture · has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 2 or higher |
+| ending a turn in a settlement | +30 | 100% | over 85% of his movement left · is the faction leader · has less than level 4 of [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) · does not have [Ignored by the People](/Tarnholm/ris-wiki/wiki/traits-i#ignored-by-the-people) · does not have [Reserved](/Tarnholm/ris-wiki/wiki/traits-r#reserved) · of Gallic, Dacian, Brittonic or Germanic culture (plus hidden conditions) |
+| ending a turn in a settlement | +5 | 20% | over 85% of his movement left · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · is the faction heir · has less than level 5 of [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) · does not have [Reserved](/Tarnholm/ris-wiki/wiki/traits-r#reserved) · of Gallic, Dacian, Brittonic or Germanic culture (plus hidden conditions) |
+| ending a turn in a settlement | +5 | 20% | is the faction heir · over 85% of his movement left · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · has less than level 5 of [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) · does not have [Ignored by the People](/Tarnholm/ris-wiki/wiki/traits-i#ignored-by-the-people) · does not have [Reserved](/Tarnholm/ris-wiki/wiki/traits-r#reserved) · of Gallic, Dacian, Brittonic or Germanic culture |
+| ending a turn in a settlement | +2 | 20% | has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 1 · over 85% of his movement left · has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 2 or higher · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · Influence below 4 · has less than level 4 of [Lone Wolf](/Tarnholm/ris-wiki/wiki/traits-l#lone-wolf) |
+| ending a turn in a settlement | +2 | 20% | has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 1 · over 85% of his movement left · has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 2 or higher · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · Influence below 4 · has [Reserved](/Tarnholm/ris-wiki/wiki/traits-r#reserved) |
+| ending a turn in a settlement | +4 | 20% | has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 1 · over 85% of his movement left · has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 2 or higher · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · Influence below 4 (plus hidden conditions) |
+| at the end of the character's turn | +4 | 20% | has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 1 · has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 2 or higher · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · outside his own faction's lands · Influence below 4 (plus hidden conditions) |
+| ending a turn in a settlement | +14 | 5% | over 85% of his movement left · has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 2 or higher · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · Influence above 3 · has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 1 (plus hidden conditions) |
+| at the end of the character's turn | +4 | 100% | has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 1 · has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 5 or higher · is not the faction leader · from turn 6 on |
+| ending a turn in a settlement | +14 | 15% | has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 1 · over 85% of his movement left · has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 2 or higher · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · Influence below 5 · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher |
+| ending a turn in a settlement | +29 | 20% | has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 1 · over 85% of his movement left · has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 2 or higher · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher (plus hidden conditions) |
+| ending a turn in a settlement | +4 | 30% | has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 1 · over 85% of his movement left · has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 2 or higher · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher (plus hidden conditions) |
+| ending a turn in a settlement | +29 | 15% | has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · over 85% of his movement left · has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 2 or higher · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · Influence above 4 · has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 1 (plus hidden conditions) |
+| ending a turn in a settlement | +29 | 30% | has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · over 85% of his movement left · has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 2 or higher · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · Influence above 4 · has [Untouched By Fear](/Tarnholm/ris-wiki/wiki/traits-u#untouched-by-fear) at level 2 or higher · has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 1 |
+| ending a turn in a settlement | +14 | 10% | has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 2 or higher · over 85% of his movement left · has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 2 or higher · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · Influence below 4 · has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 1 (plus hidden conditions) |
+| ending a turn in a settlement | +59 | 25% | has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 4 or higher · over 85% of his movement left · has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 2 or higher · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · Influence above 4 · has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 1 (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 75% | has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 2 · over 85% of his movement left · has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 2 or higher · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · Influence above 3 · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher |
+| ending a turn in a settlement | +1 | 80% | has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · over 85% of his movement left · has [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) at level 2 or higher · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · Influence above 4 · has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 3 (plus hidden conditions) |
+| ending a turn in a settlement | +2 | 80% | has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 5 or higher · over 85% of his movement left · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · Influence above 5 · has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 3 |
+| ending a turn in a settlement | +3 | 80% | has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 5 or higher · over 85% of his movement left · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · Influence above 6 · has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 4 (plus hidden conditions) |
+| ending a turn in a settlement | +3 | 80% | has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 4 · over 85% of his movement left · has less than level 5 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) · Influence above 7 (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 20% | has [Wealthy Chieftain](/Tarnholm/ris-wiki/wiki/traits-w#wealthy-chieftain) at level 2 or higher · has less than level 4 of [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) · of Gallic, Dacian, Brittonic or Germanic culture |
+| ending a turn in a settlement | loses 15 | 25% | has [Broke](/Tarnholm/ris-wiki/wiki/traits-b#broke) · has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 4 · of Gallic, Dacian, Brittonic or Germanic culture |
+| ending a turn in a settlement | loses 15 | 100% | has [Broke](/Tarnholm/ris-wiki/wiki/traits-b#broke) · has [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/traits-e#eligible-for-feasting) at level 5 |
 
 </details>
 
@@ -653,7 +653,7 @@ Retinue whose arrival is tied to this trait: [Fable Weaver](/Tarnholm/ris-wiki/w
 
 ### Elimiotes
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures. Once it reaches **Elimiotes** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Elimiote_
 
@@ -666,7 +666,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
@@ -686,24 +686,24 @@ Appears on family members — generals, governors, leaders · pulls against [Res
 </details>
 
 <details>
-<summary>How it is gained — 14 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +2 | 30% | `Trait High_Hellenic_Hybridization < 1 and Trait Migrating_Barbarian > 0 and Trait Low_Hellenic_Hybridization < 1 and Trait Selflessness > 1 and HasResource greece` |
-| ending a turn in a settlement | +2 | 30% | `Trait High_Hellenic_Hybridization < 1 and Trait Migrating_Barbarian > 0 and Trait Low_Hellenic_Hybridization < 1 and Trait Selflessness > 1 and HasResource aor_cretan` |
-| ending a turn in a settlement | +2 | 30% | `Trait High_Hellenic_Hybridization < 1 and Trait Migrating_Barbarian > 0 and Trait Low_Hellenic_Hybridization < 1 and Trait Selflessness > 1 and HasResource aor_greek` |
-| ending a turn in a settlement | +2 | 30% | `Trait High_Hellenic_Hybridization < 1 and Trait Migrating_Barbarian > 0 and Trait Low_Hellenic_Hybridization < 1 and Trait Selflessness > 1 and HasResource aor_libyan` |
-| ending a turn in a settlement | +2 | 30% | `Trait High_Hellenic_Hybridization < 1 and Trait Migrating_Barbarian > 0 and Trait Low_Hellenic_Hybridization < 1 and Trait Selflessness > 1 and HasResource aor_macedonian` |
-| ending a turn in a settlement | +2 | 30% | `Trait High_Hellenic_Hybridization < 1 and Trait Migrating_Barbarian > 0 and Trait Low_Hellenic_Hybridization < 1 and Trait Selflessness > 1 and HasResource ptolemaic` |
-| ending a turn in a settlement | +2 | 30% | `Trait High_Hellenic_Hybridization < 1 and Trait Migrating_Barbarian > 0 and Trait Low_Hellenic_Hybridization < 1 and Trait Selflessness > 1 and HasResource homeland_epirote` |
-| ending a turn in a settlement | +2 | 20% | `Trait High_Hellenic_Hybridization < 1 and Trait Migrating_Barbarian > 0 and Trait Low_Hellenic_Hybridization < 1 and HasResource greece` |
-| ending a turn in a settlement | +2 | 20% | `Trait High_Hellenic_Hybridization < 1 and Trait Migrating_Barbarian > 0 and Trait Low_Hellenic_Hybridization < 1 and HasResource aor_cretan` |
-| ending a turn in a settlement | +2 | 20% | `Trait High_Hellenic_Hybridization < 1 and Trait Migrating_Barbarian > 0 and Trait Low_Hellenic_Hybridization < 1 and HasResource aor_greek` |
-| ending a turn in a settlement | +2 | 20% | `Trait High_Hellenic_Hybridization < 1 and Trait Migrating_Barbarian > 0 and Trait Low_Hellenic_Hybridization < 1 and HasResource aor_libyan` |
-| ending a turn in a settlement | +2 | 20% | `Trait High_Hellenic_Hybridization < 1 and Trait Migrating_Barbarian > 0 and Trait Low_Hellenic_Hybridization < 1 and HasResource aor_macedonian` |
-| ending a turn in a settlement | +2 | 20% | `Trait High_Hellenic_Hybridization < 1 and Trait Migrating_Barbarian > 0 and Trait Low_Hellenic_Hybridization < 1 and HasResource ptolemaic` |
-| ending a turn in a settlement | +2 | 20% | `Trait High_Hellenic_Hybridization < 1 and Trait Migrating_Barbarian > 0 and Trait Low_Hellenic_Hybridization < 1 and HasResource homeland_epirote` |
+| ending a turn in a settlement | +2 | 30% | does not have [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture) · has [Migrated to New Lands](/Tarnholm/ris-wiki/wiki/traits-m#migrated-to-new-lands) · does not have [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture) (plus hidden conditions) |
+| ending a turn in a settlement | +2 | 30% | does not have [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture) · has [Migrated to New Lands](/Tarnholm/ris-wiki/wiki/traits-m#migrated-to-new-lands) · does not have [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture) · in the [Cretan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cretan) (plus hidden conditions) |
+| ending a turn in a settlement | +2 | 30% | does not have [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture) · has [Migrated to New Lands](/Tarnholm/ris-wiki/wiki/traits-m#migrated-to-new-lands) · does not have [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture) · in the [Greek area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) (plus hidden conditions) |
+| ending a turn in a settlement | +2 | 30% | does not have [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture) · has [Migrated to New Lands](/Tarnholm/ris-wiki/wiki/traits-m#migrated-to-new-lands) · does not have [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture) · in the [Libyan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) (plus hidden conditions) |
+| ending a turn in a settlement | +2 | 30% | does not have [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture) · has [Migrated to New Lands](/Tarnholm/ris-wiki/wiki/traits-m#migrated-to-new-lands) · does not have [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture) · in the [Macedonian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#macedonian) (plus hidden conditions) |
+| ending a turn in a settlement | +2 | 30% | does not have [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture) · has [Migrated to New Lands](/Tarnholm/ris-wiki/wiki/traits-m#migrated-to-new-lands) · does not have [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture) · in a [Ptolemaic](/Tarnholm/ris-wiki/wiki/tags-recruitment-other#ptolemaic) region (plus hidden conditions) |
+| ending a turn in a settlement | +2 | 30% | does not have [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture) · has [Migrated to New Lands](/Tarnholm/ris-wiki/wiki/traits-m#migrated-to-new-lands) · does not have [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture) · in a [Epirote](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#epirote) region (plus hidden conditions) |
+| ending a turn in a settlement | +2 | 20% | does not have [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture) · has [Migrated to New Lands](/Tarnholm/ris-wiki/wiki/traits-m#migrated-to-new-lands) · does not have [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture) (plus hidden conditions) |
+| ending a turn in a settlement | +2 | 20% | does not have [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture) · has [Migrated to New Lands](/Tarnholm/ris-wiki/wiki/traits-m#migrated-to-new-lands) · does not have [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture) · in the [Cretan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cretan) |
+| ending a turn in a settlement | +2 | 20% | does not have [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture) · has [Migrated to New Lands](/Tarnholm/ris-wiki/wiki/traits-m#migrated-to-new-lands) · does not have [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture) · in the [Greek area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) |
+| ending a turn in a settlement | +2 | 20% | does not have [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture) · has [Migrated to New Lands](/Tarnholm/ris-wiki/wiki/traits-m#migrated-to-new-lands) · does not have [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture) · in the [Libyan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#libyan) |
+| ending a turn in a settlement | +2 | 20% | does not have [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture) · has [Migrated to New Lands](/Tarnholm/ris-wiki/wiki/traits-m#migrated-to-new-lands) · does not have [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture) · in the [Macedonian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#macedonian) |
+| ending a turn in a settlement | +2 | 20% | does not have [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture) · has [Migrated to New Lands](/Tarnholm/ris-wiki/wiki/traits-m#migrated-to-new-lands) · does not have [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture) · in a [Ptolemaic](/Tarnholm/ris-wiki/wiki/tags-recruitment-other#ptolemaic) region |
+| ending a turn in a settlement | +2 | 20% | does not have [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture) · has [Migrated to New Lands](/Tarnholm/ris-wiki/wiki/traits-m#migrated-to-new-lands) · does not have [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture) · in a [Epirote](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#epirote) region |
 
 </details>
 
@@ -725,12 +725,12 @@ Appears on family members — generals, governors, leaders · pulls against [Res
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +2 | 20% | `Trait High_Roman_Hybridization < 1 and Trait Migrating_Barbarian > 0 and Trait Low_Roman_Hybridization < 1 and Trait Selflessness > 1 and HasResource italy` |
-| ending a turn in a settlement | +2 | 20% | `Trait High_Roman_Hybridization < 1 and Trait Migrating_Barbarian > 0 and Trait Low_Roman_Hybridization < 1 and HasResource italy` |
+| ending a turn in a settlement | +2 | 20% | does not have [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture-high-roman-hybridization) · has [Migrated to New Lands](/Tarnholm/ris-wiki/wiki/traits-m#migrated-to-new-lands) · does not have [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture-low-roman-hybridization) (plus hidden conditions) |
+| ending a turn in a settlement | +2 | 20% | does not have [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture-high-roman-hybridization) · has [Migrated to New Lands](/Tarnholm/ris-wiki/wiki/traits-m#migrated-to-new-lands) · does not have [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture-low-roman-hybridization) (plus hidden conditions) |
 
 </details>
 
@@ -745,12 +745,12 @@ Appears on family members — generals, governors, leaders.
 > Unlike his predecessors who ruled from Alexandria as foreign kings, this man has embraced the ancient traditions of the Nile. By learning native Egyptian, taking part in Egyptian religious ceremonies and styling himself as a living god, he has bridged the gap between the Macedonian court and the Egyptian people.
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 10% | `Trait NaturalIntelligence > 3 and FactionType ptolemaic and Trait PublicFaith > 0 and Trait Embraced_Egyptian_Culture < 1 and Trait NaturalCharisma > 2 and IsFactionLeader and SettlementName Alexandria` |
-| ending a turn in a settlement | +1 | 10% | `Trait NaturalIntelligence > 3 and FactionType ptolemaic and Trait Pious > 1 and Trait Embraced_Egyptian_Culture < 1 and Trait NaturalCharisma > 2 and IsFactionLeader and SettlementName Alexandria` |
+| ending a turn in a settlement | +1 | 10% | belongs to Ptolemaic Empire · has [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devout) · does not have [Embraces Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraces-egyptian-culture) · is the faction leader · in Alexandria (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 10% | belongs to Ptolemaic Empire · has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) at level 2 or higher · does not have [Embraces Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraces-egyptian-culture) · is the faction leader · in Alexandria (plus hidden conditions) |
 
 </details>
 
@@ -758,7 +758,7 @@ Appears on family members — generals, governors, leaders.
 
 ### Emporionian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Emporionian** it cannot drop back.
 
 **Effects:** +5 Trading · grants the epithet _of Emporion_
 
@@ -771,13 +771,13 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Emporionite
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Emporionite** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Emporion_
 
@@ -791,28 +791,28 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 18 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Emporion = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Emporion = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Emporion = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Emporion = syracuse and RandomPercent < 4` |
-| when offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Emporion = syracuse and RandomPercent < 4` |
-| lesser general offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Emporion = syracuse and RandomPercent < 4` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Emporion = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Emporion = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Emporion = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Emporion = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Emporion = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Emporion = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Emporion = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Emporion = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Emporion = antigonid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType emporion and Trait GreekCityAssigned < 1 and RandomPercent < 40` |
-| when offered for adoption | +1 | 100% | `FactionType emporion and Trait GreekCityAssigned < 1 and RandomPercent < 40` |
-| lesser general offered for adoption | +1 | 100% | `FactionType emporion and Trait GreekCityAssigned < 1 and RandomPercent < 40` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Emporion is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Emporion is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Emporion is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Syracuse · Emporion is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Syracuse · Emporion is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Syracuse · Emporion is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Emporion is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Emporion is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Emporion is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Emporion is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Emporion is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Emporion is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Emporion is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Emporion is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Emporion is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Emporion · 40% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Emporion · 40% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Emporion · 40% chance (plus hidden conditions) |
 
 </details>
 
@@ -820,7 +820,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Encheleians
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures. Once it reaches **Encheleians** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Encheleian_
 
@@ -833,13 +833,13 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Encourages Local Culture
 
-Appears on family members — generals, governors, leaders · **2** levels · pulls against [Tolerates Local Culture](/Tarnholm/ris-wiki/wiki/traits-t#tolerates-local-culture) · cannot fall back below level 3 · never on 10 of the cultures.
+Appears on family members — generals, governors, leaders · **2** levels · pulls against [Tolerates Local Culture](/Tarnholm/ris-wiki/wiki/traits-t#tolerates-local-culture) · never on 10 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -864,21 +864,21 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 11 triggers, ending a turn in a settlement, on holding games (2 remove points)</summary>
+<summary>How it is gained and lost — ending a turn in a settlement, on holding games</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 2% | `not FactionType seleucid and Trait AttunedGovernor > 0 and Trait LikesLocalCulture < 2 and Trait Xenophobia < 1 and Trait Pompous < 1 and Trait Temperament > 2 and Trait Selflessness > 2 and DistanceCapital > 150 and not…` |
-| ending a turn in a settlement | +1 | 2% | `not FactionType seleucid and Trait AttunedGovernor > 0 and Trait LikesLocalCulture < 2 and Trait Xenophilia > 1 and Trait Temperament > 2 and Trait Selflessness > 2 and Trait Pompous < 1 and DistanceCapital > 150 and not…` |
-| ending a turn in a settlement | +1 | 5% | `not FactionType seleucid and Trait AttunedGovernor > 0 and DistanceCapital > 150 and Trait Pompous < 1 and Trait LikesLocalCulture < 2 and Trait Temperament > 3 and Trait Interested_Languages > 1 and not SettlementBuildi…` |
-| ending a turn in a settlement | +1 | 5% | `not FactionType seleucid and Trait AttunedGovernor > 0 and DistanceCapital > 150 and Trait Pompous < 1 and Trait LikesLocalCulture < 2 and Trait Pragmatic > 0 and Trait Xenophobia < 1 and not SettlementBuildingExists = g…` |
-| ending a turn in a settlement | loses4 | 100% | `not FactionType seleucid and Trait LikesLocalCulture = 1 and SettlementBuildingExists = gov4` |
-| ending a turn in a settlement | loses9 | 100% | `not FactionType seleucid and Trait LikesLocalCulture = 2 and SettlementBuildingExists = gov4` |
-| on holding games | +1 | 10% | `Trait AttunedGovernor > 0 and DistanceCapital > 150 and Trait Pompous < 1 and Trait LikesLocalCulture < 2 and Trait Xenophobia < 1` |
-| ending a turn in a settlement | +1 | 2% | `FactionType seleucid and Trait Strategos_Autokrator > 0 and Trait DislikesLocalCulture < 1 and Trait LikesLocalCulture < 2 and Trait Temperament > 3 and Trait Selflessness > 2 and HasResource aor_asian` |
-| ending a turn in a settlement | +1 | 5% | `FactionType seleucid and Trait Strategos_Autokrator > 0 and HasResource aor_asian and Trait DislikesLocalCulture < 1 and Trait LikesLocalCulture < 2 and Trait Temperament > 3 and Trait Selflessness > 2` |
-| ending a turn in a settlement | +1 | 5% | `FactionType seleucid and Trait Strategos_Autokrator > 0 and HasResource aor_asian and Trait DislikesLocalCulture < 1 and Trait LikesLocalCulture < 2 and Trait Temperament > 3 and Trait Xenophilia > 0` |
-| ending a turn in a settlement | +1 | 5% | `FactionType seleucid and Trait Strategos_Autokrator > 0 and HasResource aor_asian and Trait DislikesLocalCulture < 1 and Trait LikesLocalCulture < 2 and Trait NaturalIntelligence > 1 and Trait Pragmatic > 0` |
+| ending a turn in a settlement | +1 | 2% | does not belong to Seleucid Empire · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · has less than level 2 of [Encourages Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#encourages-local-culture) · does not have [Distrusts Outsiders](/Tarnholm/ris-wiki/wiki/traits-d#distrusts-outsiders) · does not have [Arrogant](/Tarnholm/ris-wiki/wiki/traits-a#arrogant) · distance to the capital above 150 · the settlement does not have Homeland (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | does not belong to Seleucid Empire · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · has less than level 2 of [Encourages Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#encourages-local-culture) · has [Welcoming To Foreigners](/Tarnholm/ris-wiki/wiki/traits-w#welcoming-to-foreigners) at level 2 or higher · does not have [Arrogant](/Tarnholm/ris-wiki/wiki/traits-a#arrogant) · distance to the capital above 150 · the settlement does not have Homeland (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 5% | does not belong to Seleucid Empire · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · distance to the capital above 150 · does not have [Arrogant](/Tarnholm/ris-wiki/wiki/traits-a#arrogant) · has less than level 2 of [Encourages Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#encourages-local-culture) · has [Fond of Linguistics](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-linguistics) at level 2 or higher · the settlement does not have Homeland (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 5% | does not belong to Seleucid Empire · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · distance to the capital above 150 · does not have [Arrogant](/Tarnholm/ris-wiki/wiki/traits-a#arrogant) · has less than level 2 of [Encourages Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#encourages-local-culture) · has [Rational Beliefs](/Tarnholm/ris-wiki/wiki/traits-r#rational-beliefs) · does not have [Distrusts Outsiders](/Tarnholm/ris-wiki/wiki/traits-d#distrusts-outsiders) · the settlement does not have Homeland |
+| ending a turn in a settlement | loses 4 | 100% | does not belong to Seleucid Empire · has [Encourages Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#encourages-local-culture) at level 1 · the settlement has Homeland |
+| ending a turn in a settlement | loses 9 | 100% | does not belong to Seleucid Empire · has [Encourages Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#encourages-local-culture) at level 2 · the settlement has Homeland |
+| on holding games | +1 | 10% | has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) · distance to the capital above 150 · does not have [Arrogant](/Tarnholm/ris-wiki/wiki/traits-a#arrogant) · has less than level 2 of [Encourages Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#encourages-local-culture) · does not have [Distrusts Outsiders](/Tarnholm/ris-wiki/wiki/traits-d#distrusts-outsiders) |
+| ending a turn in a settlement | +1 | 2% | belongs to Seleucid Empire · has [Strategos Autokrator](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits) · does not have [Tolerates Local Culture](/Tarnholm/ris-wiki/wiki/traits-t#tolerates-local-culture) · has less than level 2 of [Encourages Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#encourages-local-culture) · in the [Asian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#asian) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 5% | belongs to Seleucid Empire · has [Strategos Autokrator](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits) · in the [Asian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#asian) · does not have [Tolerates Local Culture](/Tarnholm/ris-wiki/wiki/traits-t#tolerates-local-culture) · has less than level 2 of [Encourages Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#encourages-local-culture) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 5% | belongs to Seleucid Empire · has [Strategos Autokrator](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits) · in the [Asian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#asian) · does not have [Tolerates Local Culture](/Tarnholm/ris-wiki/wiki/traits-t#tolerates-local-culture) · has less than level 2 of [Encourages Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#encourages-local-culture) · has [Welcoming To Foreigners](/Tarnholm/ris-wiki/wiki/traits-w#welcoming-to-foreigners) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 5% | belongs to Seleucid Empire · has [Strategos Autokrator](/Tarnholm/ris-wiki/wiki/traits-governorships#the-traits) · in the [Asian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#asian) · does not have [Tolerates Local Culture](/Tarnholm/ris-wiki/wiki/traits-t#tolerates-local-culture) · has less than level 2 of [Encourages Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#encourages-local-culture) · has [Rational Beliefs](/Tarnholm/ris-wiki/wiki/traits-r#rational-beliefs) (plus hidden conditions) |
 
 </details>
 
@@ -886,7 +886,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 
 ### Endirudini
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures. Once it reaches **Endirudini** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Endirudinian_
 
@@ -899,7 +899,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
@@ -912,12 +912,12 @@ Appears on family members — generals, governors, leaders · pulls against [Ted
 > This general is infamous for his long-winded speeches. Whether addressing troops or guests at a banquet, he never knows when to stop.
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalCharisma > 3 and Trait RhetoricSkill > 1 and Trait Temperament > 3 and Trait Endless_Talker < 1 and Trait Reclusive < 2 and Trait Aloof < 1 and Trait BoringSpeaker < 1 and Attribute Influence >= 5` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalCharisma > 3 and Trait PoeticSkill > 1 and Trait Temperament > 3 and Trait Endless_Talker < 1 and Trait Reclusive < 2 and Trait Aloof < 1 and Trait BoringSpeaker < 1 and Attribute Influence >= 5` |
+| ending a turn in a settlement | +1 | 1% | has [Fluent Speaker](/Tarnholm/ris-wiki/wiki/traits-f#fluent-speaker) at level 2 or higher · does not have [Endless Speaker](/Tarnholm/ris-wiki/wiki/traits-e#endless-speaker) · has less than level 2 of [Reserved](/Tarnholm/ris-wiki/wiki/traits-r#reserved) · does not have [Socially Awkward](/Tarnholm/ris-wiki/wiki/traits-s#socially-awkward) · does not have [Tedious Speaker](/Tarnholm/ris-wiki/wiki/traits-t#tedious-speaker) · Influence 5 or more (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | has [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) at level 2 or higher · does not have [Endless Speaker](/Tarnholm/ris-wiki/wiki/traits-e#endless-speaker) · has less than level 2 of [Reserved](/Tarnholm/ris-wiki/wiki/traits-r#reserved) · does not have [Socially Awkward](/Tarnholm/ris-wiki/wiki/traits-s#socially-awkward) · does not have [Tedious Speaker](/Tarnholm/ris-wiki/wiki/traits-t#tedious-speaker) · Influence 5 or more (plus hidden conditions) |
 
 </details>
 
@@ -925,7 +925,7 @@ Appears on family members — generals, governors, leaders · pulls against [Ted
 
 ### Enemy Camp Captured
 
-Appears on family members — generals, governors, leaders · **2** levels · pulls against Move On · cannot fall back below level 3.
+Appears on family members — generals, governors, leaders · **2** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -943,12 +943,12 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | `IsGeneral and not WasAttacker and WonBattle and PercentageEnemyKilled > 40` |
-| after a battle | +1 | 45% | `IsGeneral and not WasAttacker and WonBattle and PercentageEnemyKilled > 40` |
+| after a battle | +1 | 100% | is a general · was the defender · won the battle · killed over 40% of the enemy |
+| after a battle | +1 | 45% | is a general · was the defender · won the battle · killed over 40% of the enemy |
 
 </details>
 
@@ -956,7 +956,7 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 
 ### Enemy Camp Captured (EnemyCampCaptured)
 
-Appears on family members — generals, governors, leaders · **2** levels · pulls against Move On · cannot fall back below level 3.
+Appears on family members — generals, governors, leaders · **2** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -974,12 +974,12 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, after a battle</summary>
+<summary>How it is gained — after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | `IsGeneral and WasAttacker and WonBattle and PercentageEnemyKilled > 40` |
-| after a battle | +1 | 45% | `IsGeneral and WasAttacker and WonBattle and PercentageEnemyKilled > 40` |
+| after a battle | +1 | 100% | is a general · was the attacker · won the battle · killed over 40% of the enemy |
+| after a battle | +1 | 45% | is a general · was the attacker · won the battle · killed over 40% of the enemy |
 
 </details>
 
@@ -1001,14 +1001,14 @@ Appears on family members — generals, governors, leaders · at most **8** char
 </details>
 
 <details>
-<summary>How it is gained — 4 triggers, after a battle, on capturing a settlement</summary>
+<summary>How it is gained — after a battle, on capturing a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +2 | 5% | `WonBattle and BattleSuccess > clear and PercentageEnemyKilled > 35 and GeneralFoughtInCombat and BattleOdds > 0.9 and FactionType edeta and Trait IberianHand < 1 and Trait LenientJustice < 2` |
-| after a battle | +2 | 5% | `WonBattle and BattleSuccess > clear and PercentageEnemyKilled > 35 and GeneralFoughtInCombat and BattleOdds > 0.9 and FactionType arevaci and Trait IberianHand < 1 and Trait LenientJustice < 2` |
-| on capturing a settlement | +2 | 2% | `WonBattle and FactionType edeta and Trait IberianHand < 1` |
-| on capturing a settlement | +2 | 2% | `WonBattle and FactionType arevaci and Trait IberianHand < 1` |
+| after a battle | +2 | 5% | won the battle · the outcome was more decisive than clear · killed over 35% of the enemy · fought in person · battle odds above 0.9 (his strength against the enemy's) · belongs to Edeta · does not have [Enemy Right Hand](/Tarnholm/ris-wiki/wiki/traits-e#enemy-right-hand) · has less than level 2 of [Lenient Judge](/Tarnholm/ris-wiki/wiki/traits-l#lenient-judge) |
+| after a battle | +2 | 5% | won the battle · the outcome was more decisive than clear · killed over 35% of the enemy · fought in person · battle odds above 0.9 (his strength against the enemy's) · belongs to Arevaci · does not have [Enemy Right Hand](/Tarnholm/ris-wiki/wiki/traits-e#enemy-right-hand) · has less than level 2 of [Lenient Judge](/Tarnholm/ris-wiki/wiki/traits-l#lenient-judge) |
+| on capturing a settlement | +2 | 2% | won the battle · belongs to Edeta · does not have [Enemy Right Hand](/Tarnholm/ris-wiki/wiki/traits-e#enemy-right-hand) |
+| on capturing a settlement | +2 | 2% | won the battle · belongs to Arevaci · does not have [Enemy Right Hand](/Tarnholm/ris-wiki/wiki/traits-e#enemy-right-hand) |
 
 </details>
 
@@ -1016,7 +1016,7 @@ Appears on family members — generals, governors, leaders · at most **8** char
 
 ### Engineer
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Inferior Engineer](/Tarnholm/ris-wiki/wiki/traits-i#inferior-engineer) · cannot fall back below level 2 · never on 1 of the cultures.
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Inferior Engineer](/Tarnholm/ris-wiki/wiki/traits-i#inferior-engineer) · never on 1 of the cultures. Once it reaches **Superior Engineer** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1046,19 +1046,19 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Ctesibius](/Tarnholm/ris-wiki/wiki/ancillaries-c#ctesibius), [Hydraulic Engineer](/Tarnholm/ris-wiki/wiki/ancillaries-h#hydraulic-engineer), [Inventor](/Tarnholm/ris-wiki/wiki/ancillaries-i#inventor), [Lucius Cornelius Balbus](/Tarnholm/ris-wiki/wiki/ancillaries-l#lucius-cornelius-balbus), [Philo Mechanicus](/Tarnholm/ris-wiki/wiki/ancillaries-p#philo-mechanicus), [Priest of Kothar](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Thot](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Vulcan](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods).
 
 <details>
-<summary>How it is gained — 9 triggers, ending a turn in a settlement, on coming of age, at the end of the character's turn</summary>
+<summary>How it is gained — ending a turn in a settlement, on coming of age, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 3% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= mines and RandomPercent < 40` |
-| on coming of age | +1 | 10% | `Trait NaturalIntelligence > 3` |
+| ending a turn in a settlement | +1 | 3% | over 90% of his movement left · the settlement has Mines (Industry) or better · 40% chance |
+| on coming of age | +1 | 10% | hidden conditions only |
 | on coming of age | +1 | 6% | always |
-| ending a turn in a settlement | +1 | 3% | `Trait NaturalIntelligence > 3 and Trait Ignorance < 1 and Trait CarthageEducation < 1 and Trait SyracuseEducation < 1 and Trait AthenianEducation < 1 and Trait Unschooled < 1 and SettlementName Syracuse and Trait TurnsAl…` |
-| ending a turn in a settlement | +1 | 1% | `Trait NaturalIntelligence > 3 and RandomPercent < 10 and SettlementBuildingExists >= academy and Trait Ignorance < 1 and Trait Insane <= 1 and not RemasteredEducation and Trait TurnsAlive < 4` |
-| ending a turn in a settlement | +1 | 2% | `Trait NaturalIntelligence > 3 and RandomPercent < 40 and SettlementBuildingExists >= academy and Trait Ignorance < 1 and Trait Insane <= 1 and RemasteredEducation and Trait TurnsAlive < 4` |
-| at the end of the character's turn | +1 | 1% | `Trait Interested_Military > 1 and Trait NaturalEnergy > 3 and Attribute Command > 2 and Trait GeneralExperience > 2 and Trait Duty > 0` |
-| at the end of the character's turn | +1 | 1% | `Trait GoodCommander > 1 and Trait NaturalEnergy > 3 and Attribute Command > 3 and Trait GeneralExperience > 2 and Trait Interested_Military < 3` |
-| at the end of the character's turn | +1 | 1% | `Trait StrategicSkill > 1 and Trait NaturalEnergy > 3 and Attribute Command > 3 and Trait GeneralExperience > 2 and Trait Interested_Military < 3` |
+| ending a turn in a settlement | +1 | 3% | does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Educated in Carthage](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-carthage) · does not have [Educated in Syracuse](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-syracuse) · does not have [Educated in Athens](/Tarnholm/ris-wiki/wiki/traits-e#educated-in-athens) · does not have [Unwilling to Learn](/Tarnholm/ris-wiki/wiki/traits-u#unwilling-to-learn) · in Syracuse · has less than level 3 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | 10% chance · the settlement has Small School (Civic) or better · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · with the Remastered education setting off · has less than level 4 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 2% | 40% chance · the settlement has Small School (Civic) or better · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · has at most level 1 of [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) · with the Remastered education setting on · has less than level 4 of [Youthful](/Tarnholm/ris-wiki/wiki/traits-y#youthful) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | has [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) at level 2 or higher · Command above 2 · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · has [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | has [Promising Commander](/Tarnholm/ris-wiki/wiki/traits-p#promising-commander) at level 2 or higher · Command above 3 · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · has less than level 3 of [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | has [Understanding of Strategy](/Tarnholm/ris-wiki/wiki/traits-u#understanding-of-strategy) at level 2 or higher · Command above 3 · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · has less than level 3 of [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) (plus hidden conditions) |
 
 </details>
 
@@ -1091,15 +1091,15 @@ Appears on family members — generals, governors, leaders · **2** levels · at
 </details>
 
 <details>
-<summary>How it is gained — 5 triggers, ending a turn in a settlement, on coming of age</summary>
+<summary>How it is gained — ending a turn in a settlement, on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 25% | `CultureType greek and not FactionType greeks and not Trait Ignorance > 0 and not Trait Administrative_Career > 0 and not Trait Financial_Career > 0 and not Trait Record_Keeping_Career > 0 and not Trait Archimedes_School_…` |
-| ending a turn in a settlement | +1 | 6% | `CultureType greek and not Trait Ignorance > 0 and not Trait Archimedes_School_Engineering > 0 and SettlementBuildingExists >= academy and Trait NaturalIntelligence > 3` |
-| on coming of age | +1 | 6% | `CultureType greek and not Trait Ignorance > 0 and SettlementBuildingExists >= academy and Trait NaturalIntelligence > 2` |
-| on coming of age | +1 | 6% | `FactionType ptolemaic and SettlementBuildingExists >= academy and Trait NaturalIntelligence > 3` |
-| ending a turn in a settlement | +1 | 100% | `Trait Archimedes_School_Engineering > 0 and SettlementBuildingExists >= academy and Trait NaturalIntelligence > 3` |
+| ending a turn in a settlement | +1 | 25% | of Greek culture · does not belong to Greek City States · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Epistates Komes](/Tarnholm/ris-wiki/wiki/traits-e#epistates-komes) · does not have [Ioeutes](/Tarnholm/ris-wiki/wiki/traits-i#ioeutes) · does not have [Komogrammateus](/Tarnholm/ris-wiki/wiki/traits-k#komogrammateus) · does not have [Engineering Schools](/Tarnholm/ris-wiki/wiki/traits-e#engineering-schools) · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 6% | of Greek culture · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Engineering Schools](/Tarnholm/ris-wiki/wiki/traits-e#engineering-schools) · the settlement has Small School (Civic) or better (plus hidden conditions) |
+| on coming of age | +1 | 6% | of Greek culture · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · the settlement has Small School (Civic) or better (plus hidden conditions) |
+| on coming of age | +1 | 6% | belongs to Ptolemaic Empire · the settlement has Small School (Civic) or better (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 100% | has [Engineering Schools](/Tarnholm/ris-wiki/wiki/traits-e#engineering-schools) · the settlement has Small School (Civic) or better (plus hidden conditions) |
 
 </details>
 
@@ -1121,11 +1121,11 @@ Appears on family members — generals, governors, leaders · never on 21 of the
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, when a building completes in the governed city</summary>
+<summary>How it is gained — when a building completes in the governed city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when a building completes in the governed city | +1 | 40% | `SettlementBuildingFinished = marble_supply and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| when a building completes in the governed city | +1 | 40% | the building completed is Marble Exports (Industry) · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -1147,11 +1147,11 @@ Appears on family members — generals, governors, leaders · pulls against [Pre
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 5% | `IsGeneral and ( Trait Low_Hellenic_Hybridization > 0 or Trait High_Hellenic_Hybridization > 0 or Trait Low_Roman_Hybridization > 0 or Trait High_Roman_Hybridization > 0 or Trait Low_Cultural_Hybridization > 0 or Trait Hi…` |
+| ending a turn in a settlement | +1 | 5% | is a general · either has [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture) or has [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture) or has [Resists Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#resists-local-culture-low-roman-hybridization) or has [Embraced Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#embraced-local-culture-high-roman-hybridization) or has [Refuses Local Culture](/Tarnholm/ris-wiki/wiki/traits-r#refuses-local-culture) or has [Adopted Local Culture](/Tarnholm/ris-wiki/wiki/traits-a#adopted-local-culture) · the settlement has Governor's Palace or better · does not have [Local Raider](/Tarnholm/ris-wiki/wiki/traits-l#local-raider) · does not have [Mints New Coins](/Tarnholm/ris-wiki/wiki/traits-m#mints-new-coins) · does not have [Mocked by the Locals](/Tarnholm/ris-wiki/wiki/traits-m#mocked-by-the-locals) · does not have [Enjoys Urban Life](/Tarnholm/ris-wiki/wiki/traits-e#enjoys-urban-life) · does not have [Prefers the Countryside](/Tarnholm/ris-wiki/wiki/traits-p#prefers-the-countryside) |
 
 </details>
 
@@ -1166,15 +1166,15 @@ Appears on family members — generals, governors, leaders · pulls against [Ext
 > Through the repeated enslavement of his own kin, living freely in foreign lands, this man has brought great shame and dishonor upon his name.
 
 <details>
-<summary>How it is gained — 5 triggers, enslave population</summary>
+<summary>How it is gained — on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| enslave population | +1 | 100% | `TargetFactionCultureType greek and Trait EnslavedAllies < 1 and CultureType greek` |
-| enslave population | +1 | 100% | `TargetFactionCultureType w_hellenistic and Trait EnslavedAllies < 1 and CultureType w_hellenistic` |
-| enslave population | +1 | 100% | `TargetFactionCultureType e_hellenistic and Trait EnslavedAllies < 1 and CultureType e_hellenistic` |
-| enslave population | +1 | 100% | `TargetFactionCultureType carthaginian and Trait EnslavedAllies < 1 and CultureType carthaginian` |
-| enslave population | +1 | 100% | `TargetFactionCultureType roman and Trait EnslavedAllies < 1 and CultureType roman` |
+| on enslaving a captured city | +1 | 100% | the target faction is of Greek culture · does not have [Enslaved Own Kin](/Tarnholm/ris-wiki/wiki/traits-e#enslaved-own-kin) · of Greek culture |
+| on enslaving a captured city | +1 | 100% | the target faction is of Western Hellenistic culture · does not have [Enslaved Own Kin](/Tarnholm/ris-wiki/wiki/traits-e#enslaved-own-kin) · of Western Hellenistic culture |
+| on enslaving a captured city | +1 | 100% | the target faction is of Eastern Hellenistic culture · does not have [Enslaved Own Kin](/Tarnholm/ris-wiki/wiki/traits-e#enslaved-own-kin) · of Eastern Hellenistic culture |
+| on enslaving a captured city | +1 | 100% | the target faction is of Phoenician culture · does not have [Enslaved Own Kin](/Tarnholm/ris-wiki/wiki/traits-e#enslaved-own-kin) · of Phoenician culture |
+| on enslaving a captured city | +1 | 100% | the target faction is of Roman culture · does not have [Enslaved Own Kin](/Tarnholm/ris-wiki/wiki/traits-e#enslaved-own-kin) · of Roman culture |
 
 </details>
 
@@ -1182,7 +1182,7 @@ Appears on family members — generals, governors, leaders · pulls against [Ext
 
 ### Eordaians
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 12 of the cultures. Once it reaches **Eordaians** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _the Eordaian_
 
@@ -1195,13 +1195,13 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Epeiros Apollonian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Epeiros Apollonian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Apollonia Epeiros_
 
@@ -1215,25 +1215,25 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 15 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Epeiros = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Epeiros = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Epeiros = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Epeiros = syracuse and RandomPercent < 4` |
-| when offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Epeiros = syracuse and RandomPercent < 4` |
-| lesser general offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Epeiros = syracuse and RandomPercent < 4` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Epeiros = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Epeiros = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Epeiros = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Epeiros = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Epeiros = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Epeiros = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Epeiros = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Epeiros = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Apollonia-Epeiros = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Apollonia-Epeiros is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Apollonia-Epeiros is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Apollonia-Epeiros is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Syracuse · Apollonia-Epeiros is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Syracuse · Apollonia-Epeiros is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Syracuse · Apollonia-Epeiros is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Apollonia-Epeiros is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Apollonia-Epeiros is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Apollonia-Epeiros is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Apollonia-Epeiros is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Apollonia-Epeiros is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Apollonia-Epeiros is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Apollonia-Epeiros is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Apollonia-Epeiros is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Apollonia-Epeiros is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -1265,13 +1265,13 @@ Appears on family members — generals, governors, leaders · **2** levels · ne
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Ephesian
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Ephesian** it cannot drop back.
 
 **Effects:** +1 Influence · grants the epithet _of Ephesus_
 
@@ -1284,13 +1284,13 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Ephesian (Ephesos)
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Ephesian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Ephesos_
 
@@ -1304,22 +1304,22 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 12 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Ephesos = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Ephesos = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Ephesos = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Ephesos = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Ephesos = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Ephesos = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Ephesos = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Ephesos = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Ephesos = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Ephesos = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Ephesos = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Ephesos = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Ephesos is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Ephesos is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Ephesos is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Ephesos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Ephesos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Ephesos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Ephesos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Ephesos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Ephesos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Ephesos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Ephesos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Ephesos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -1327,7 +1327,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Ephor
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Former Ephors](/Tarnholm/ris-wiki/wiki/traits-f#former-ephors) · at most **5** characters may hold it · cannot fall back below level 4 · never on 14 of the cultures.
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Former Ephors](/Tarnholm/ris-wiki/wiki/traits-f#former-ephors) · at most **5** characters may hold it · never on 14 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1355,12 +1355,12 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 2 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 5% | `IsGeneral and not IsFactionLeader and not IsFactionHeir and Trait Spartiates = 1 and Trait Krypteia = 1 and Trait Ephors = 0 and Trait Former_Ephors = 0` |
-| at the end of the character's turn | +1 | 100% | `IsGeneral and FactionType sparta and Trait Ephors > 0` |
+| at the end of the character's turn | +1 | 5% | is a general · is not the faction leader · is not the faction heir · has [Spartiates](/Tarnholm/ris-wiki/wiki/traits-s#spartiates) · has [Krypteia](/Tarnholm/ris-wiki/wiki/traits-k#krypteia) · does not have [Ephor](/Tarnholm/ris-wiki/wiki/traits-e#ephor) · does not have [Former Ephors](/Tarnholm/ris-wiki/wiki/traits-f#former-ephors) |
+| at the end of the character's turn | +1 | 100% | is a general · belongs to Sparta · has [Ephor](/Tarnholm/ris-wiki/wiki/traits-e#ephor) |
 
 </details>
 
@@ -1368,7 +1368,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 
 ### Epidamnian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Epidamnian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Epidamnos_
 
@@ -1382,25 +1382,25 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 15 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = syracuse and RandomPercent < 4` |
-| when offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = syracuse and RandomPercent < 4` |
-| lesser general offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = syracuse and RandomPercent < 4` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Epidamnos is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Epidamnos is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Epidamnos is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Syracuse · Epidamnos is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Syracuse · Epidamnos is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Syracuse · Epidamnos is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Epidamnos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Epidamnos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Epidamnos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Epidamnos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Epidamnos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Epidamnos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Epidamnos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Epidamnos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Epidamnos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -1408,7 +1408,7 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Epidaurian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Epidaurian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Epidauros_
 
@@ -1422,25 +1422,25 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 15 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = syracuse and RandomPercent < 4` |
-| when offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = syracuse and RandomPercent < 4` |
-| lesser general offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = syracuse and RandomPercent < 4` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Epidamnos = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Epidamnos is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Epidamnos is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Epidamnos is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Syracuse · Epidamnos is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Syracuse · Epidamnos is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Syracuse · Epidamnos is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Epidamnos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Epidamnos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Epidamnos is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Epidamnos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Epidamnos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Epidamnos is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Epidamnos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Epidamnos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Epidamnos is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -1448,19 +1448,19 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 
 ### Epidemic of Cholera
 
-Appears on family members — generals, governors, leaders · pulls against Removing Traits.
+Appears on family members — generals, governors, leaders.
 
 **Effects:** -3 Troop Morale, -4 Movement Points, -3 Attack, -3 Defence, -3 Siege Attack, -3 Siege Defence, -2 Personal Security
 
 > The Gods must have cursed us! The contamination of food by human faeces has caused an epidemic of cholera among this army. Dehydrated by their incessant diarrhoea and emesis, and prey to severe muscle cramps, some soldiers have succumbed to illness after only a few hours. The survivors can only pray for the strength to stand up again, let alone fight.
 
 <details>
-<summary>How it is gained — 2 triggers, at the start of the character's turn (1 remove points)</summary>
+<summary>How it is gained and lost — at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | loses1 | 100% | `Trait Cholera = 1` |
-| at the start of the character's turn | +1 | 100% | `Trait Epidemics = 1 and Trait Cholera < 1 and Trait Typhus < 1 and Trait SwampFever < 1 and Trait Dysentery < 1 and RandomPercent < 21` |
+| at the start of the character's turn | loses 1 | 100% | has [Epidemic of Cholera](/Tarnholm/ris-wiki/wiki/traits-e#epidemic-of-cholera) |
+| at the start of the character's turn | +1 | 100% | does not have [Epidemic of Cholera](/Tarnholm/ris-wiki/wiki/traits-e#epidemic-of-cholera) · does not have [Epidemic of Typhus](/Tarnholm/ris-wiki/wiki/traits-e#epidemic-of-typhus) · does not have [Epidemic of Swamp Fever](/Tarnholm/ris-wiki/wiki/traits-e#epidemic-of-swamp-fever) · does not have [Epidemic of Dysentery](/Tarnholm/ris-wiki/wiki/traits-e#epidemic-of-dysentery) · 21% chance (plus hidden conditions) |
 
 </details>
 
@@ -1468,19 +1468,19 @@ Appears on family members — generals, governors, leaders · pulls against Remo
 
 ### Epidemic of Dysentery
 
-Appears on family members — generals, governors, leaders · pulls against Removing Traits.
+Appears on family members — generals, governors, leaders.
 
 **Effects:** -3 Troop Morale, -4 Movement Points, -2 Attack, -2 Defence, -2 Siege Attack, -2 Siege Defence, -2 Personal Security
 
 > Cursed by the Gods, the poor hygiene conditions within this army have led to the onset of dysentery. Fever, stomach cramps, and the smell, oh, the smell! Now, a significant number of soldiers are unable to fight and will need some time to rest before being afresh operational.
 
 <details>
-<summary>How it is gained — 2 triggers, at the start of the character's turn (1 remove points)</summary>
+<summary>How it is gained and lost — at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | loses1 | 100% | `Trait Dysentery = 1` |
-| at the start of the character's turn | +1 | 100% | `Trait Epidemics = 1 and Trait Cholera < 1 and Trait Typhus < 1 and Trait SwampFever < 1 and Trait Dysentery < 1` |
+| at the start of the character's turn | loses 1 | 100% | has [Epidemic of Dysentery](/Tarnholm/ris-wiki/wiki/traits-e#epidemic-of-dysentery) |
+| at the start of the character's turn | +1 | 100% | does not have [Epidemic of Cholera](/Tarnholm/ris-wiki/wiki/traits-e#epidemic-of-cholera) · does not have [Epidemic of Typhus](/Tarnholm/ris-wiki/wiki/traits-e#epidemic-of-typhus) · does not have [Epidemic of Swamp Fever](/Tarnholm/ris-wiki/wiki/traits-e#epidemic-of-swamp-fever) · does not have [Epidemic of Dysentery](/Tarnholm/ris-wiki/wiki/traits-e#epidemic-of-dysentery) (plus hidden conditions) |
 
 </details>
 
@@ -1488,19 +1488,19 @@ Appears on family members — generals, governors, leaders · pulls against Remo
 
 ### Epidemic of Swamp Fever
 
-Appears on family members — generals, governors, leaders · pulls against Removing Traits.
+Appears on family members — generals, governors, leaders.
 
 **Effects:** -3 Troop Morale, -4 Movement Points, -3 Attack, -3 Defence, -3 Siege Attack, -3 Siege Defence, -2 Personal Security
 
 > The Gods must have cursed us! With the arrival of strong heats, wetlands have dried up around this settlement, thus leading to the formation of stagnant waters infested with insects, which have finally brought swamp fever among this army. Affected soldiers are exhausted and suffer from fever and headaches so that they will be of no assistance on the battlefield for a while.
 
 <details>
-<summary>How it is gained — 2 triggers, at the start of the character's turn (1 remove points)</summary>
+<summary>How it is gained and lost — at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | loses1 | 100% | `Trait SwampFever = 1` |
-| at the start of the character's turn | +1 | 100% | `Trait Epidemics = 1 and Trait Cholera < 1 and Trait Typhus < 1 and Trait SwampFever < 1 and Trait Dysentery < 1 and RandomPercent < 25` |
+| at the start of the character's turn | loses 1 | 100% | has [Epidemic of Swamp Fever](/Tarnholm/ris-wiki/wiki/traits-e#epidemic-of-swamp-fever) |
+| at the start of the character's turn | +1 | 100% | does not have [Epidemic of Cholera](/Tarnholm/ris-wiki/wiki/traits-e#epidemic-of-cholera) · does not have [Epidemic of Typhus](/Tarnholm/ris-wiki/wiki/traits-e#epidemic-of-typhus) · does not have [Epidemic of Swamp Fever](/Tarnholm/ris-wiki/wiki/traits-e#epidemic-of-swamp-fever) · does not have [Epidemic of Dysentery](/Tarnholm/ris-wiki/wiki/traits-e#epidemic-of-dysentery) · 25% chance (plus hidden conditions) |
 
 </details>
 
@@ -1508,19 +1508,19 @@ Appears on family members — generals, governors, leaders · pulls against Remo
 
 ### Epidemic of Typhus
 
-Appears on family members — generals, governors, leaders · pulls against Removing Traits.
+Appears on family members — generals, governors, leaders.
 
 **Effects:** -3 Troop Morale, -4 Movement Points, -3 Attack, -3 Defence, -3 Siege Attack, -3 Siege Defence, -2 Personal Security
 
 > The Gods must have cursed us! Infected with lice, this army is currently facing a typhus epidemic. Soldiers are suffering from strong fever and headaches, while skin rashes are appearing here and there on their bodies. Coughing and vomiting amidst their chills, they will not have a long time to wait to know whether they will survive or not.
 
 <details>
-<summary>How it is gained — 2 triggers, at the start of the character's turn (1 remove points)</summary>
+<summary>How it is gained and lost — at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | loses1 | 100% | `Trait Typhus = 1` |
-| at the start of the character's turn | +1 | 100% | `Trait Epidemics = 1 and Trait Cholera < 1 and Trait Typhus < 1 and Trait SwampFever < 1 and Trait Dysentery < 1 and RandomPercent < 21` |
+| at the start of the character's turn | loses 1 | 100% | has [Epidemic of Typhus](/Tarnholm/ris-wiki/wiki/traits-e#epidemic-of-typhus) |
+| at the start of the character's turn | +1 | 100% | does not have [Epidemic of Cholera](/Tarnholm/ris-wiki/wiki/traits-e#epidemic-of-cholera) · does not have [Epidemic of Typhus](/Tarnholm/ris-wiki/wiki/traits-e#epidemic-of-typhus) · does not have [Epidemic of Swamp Fever](/Tarnholm/ris-wiki/wiki/traits-e#epidemic-of-swamp-fever) · does not have [Epidemic of Dysentery](/Tarnholm/ris-wiki/wiki/traits-e#epidemic-of-dysentery) · 21% chance (plus hidden conditions) |
 
 </details>
 
@@ -1542,11 +1542,11 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 5% | `IsGeneral and CultureType greek and Trait Insane > 1 and Trait Philometor < 1 and Trait Philadelphos < 1 and Trait Philopator < 1 and Trait Epimanes < 1 and Trait Tryphon < 1 and Trait Eusebes < 1 and Trait Dikaios < 1 a…` |
+| at the end of the character's turn | +1 | 5% | is a general · of Greek culture · has [Troubled Mind](/Tarnholm/ris-wiki/wiki/traits-t#troubled-mind) at level 2 or higher · does not have [Philometor](/Tarnholm/ris-wiki/wiki/traits-p#philometor) · does not have [Philadelphos](/Tarnholm/ris-wiki/wiki/traits-p#philadelphos) · does not have [Philopator](/Tarnholm/ris-wiki/wiki/traits-p#philopator) · does not have [Epimanes](/Tarnholm/ris-wiki/wiki/traits-e#epimanes) · does not have [Tryphon](/Tarnholm/ris-wiki/wiki/traits-t#tryphon) · does not have [Eusebes](/Tarnholm/ris-wiki/wiki/traits-e#eusebes) · does not have [Dikaios](/Tarnholm/ris-wiki/wiki/traits-d#dikaios) · does not have [Agathos](/Tarnholm/ris-wiki/wiki/traits-a#agathos) |
 
 </details>
 
@@ -1568,11 +1568,11 @@ Appears on family members — generals, governors, leaders · at most **3** char
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | `IsFactionLeader and Trait PublicFaith >= 3 and Attribute Command >= 6 and Attribute Influence >= 6 and ( CultureType e_hellenistic or CultureType w_hellenistic or CultureType greek ) and Trait Aniketos < 1 and Trait Mono…` |
+| at the end of the character's turn | +1 | 1% | is the faction leader · has [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devout) at level 3 or higher · Command 6 or more · Influence 6 or more · of Eastern Hellenistic, Western Hellenistic or Greek culture · does not have [Aniketos](/Tarnholm/ris-wiki/wiki/traits-a#aniketos) · does not have [Monophtalmos](/Tarnholm/ris-wiki/wiki/traits-m#monophtalmos) · does not have [Kalos](/Tarnholm/ris-wiki/wiki/traits-k#kalos) · does not have [Poliorketes](/Tarnholm/ris-wiki/wiki/traits-p#poliorketes) · does not have [Pogon](/Tarnholm/ris-wiki/wiki/traits-p#pogon) · does not have [Keraunos](/Tarnholm/ris-wiki/wiki/traits-k#keraunos) · does not have [Epiphanes](/Tarnholm/ris-wiki/wiki/traits-e#epiphanes) |
 
 </details>
 
@@ -1580,7 +1580,7 @@ Appears on family members — generals, governors, leaders · at most **3** char
 
 ### Epirote
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Epirote** it cannot drop back.
 
 **Effects:** +1 Command · grants the epithet _of Epirus_
 
@@ -1593,7 +1593,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
@@ -1606,18 +1606,18 @@ Appears on every character, agents included · pulls against [Dorian Culture](/T
 > This man is a proud Epirote, from the land known for producing kings like Pyrrhus, whose idea of winning involved a few too many losses, and where elephants are a valid battle tactic. The men here are as tough as their mountain homes.
 
 <details>
-<summary>How it is gained — 8 triggers, agent created, when offered for adoption, lesser general offered for adoption, when offered for marriage</summary>
+<summary>How it is gained — when the agent is trained, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| agent created | +1 | 100% | `AgentType = diplomat and Trait ReligionAssigned < 1 and FactionType epirus` |
-| agent created | +1 | 100% | `AgentType = assassin and Trait ReligionAssigned < 1 and FactionType epirus` |
-| agent created | +1 | 100% | `AgentType = spy and Trait ReligionAssigned < 1 and FactionType epirus` |
-| when offered for adoption | +1 | 100% | `FactionType epirus and Trait BeingEpirote < 1 and Trait BeingMacedonian < 1 and Trait BeingDorian < 1 and Trait BeingIonian < 1 and Trait BeingAeolian < 1 and Trait BeingNorthwestGreek < 1` |
-| lesser general offered for adoption | +1 | 100% | `FactionType epirus and Trait BeingEpirote < 1 and Trait BeingMacedonian < 1 and Trait BeingDorian < 1 and Trait BeingIonian < 1 and Trait BeingAeolian < 1 and Trait BeingNorthwestGreek < 1` |
-| when offered for marriage | +1 | 100% | `FactionType epirus and Trait BeingEpirote < 1 and Trait BeingMacedonian < 1 and Trait BeingDorian < 1 and Trait BeingIonian < 1 and Trait BeingAeolian < 1 and Trait BeingNorthwestGreek < 1` |
-| on coming of age | +1 | 100% | `FactionType epirus and Trait BeingEpirote < 1 and Trait BeingMacedonian < 1 and Trait BeingDorian < 1 and Trait BeingIonian < 1 and Trait BeingAeolian < 1 and Trait BeingNorthwestGreek < 1` |
-| at the start of the character's turn | +1 | 100% | `FactionType epirus and Trait BeingEpirote < 1 and Trait BeingMacedonian < 1 and Trait BeingDorian < 1 and Trait BeingIonian < 1 and Trait BeingAeolian < 1 and Trait BeingNorthwestGreek < 1` |
+| when the agent is trained | +1 | 100% | is a diplomat · belongs to Epirus (plus hidden conditions) |
+| when the agent is trained | +1 | 100% | is an assassin · belongs to Epirus (plus hidden conditions) |
+| when the agent is trained | +1 | 100% | is a spy · belongs to Epirus (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Epirus · does not have [Epirote Culture](/Tarnholm/ris-wiki/wiki/traits-e#epirote-culture) · does not have [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · does not have [Dorian Culture](/Tarnholm/ris-wiki/wiki/traits-d#dorian-culture) · does not have [Ionian Culture](/Tarnholm/ris-wiki/wiki/traits-i#ionian-culture) · does not have [Aeolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#aeolian-culture) · does not have [Northwest Greek Culture](/Tarnholm/ris-wiki/wiki/traits-n#northwest-greek-culture) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Epirus · does not have [Epirote Culture](/Tarnholm/ris-wiki/wiki/traits-e#epirote-culture) · does not have [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · does not have [Dorian Culture](/Tarnholm/ris-wiki/wiki/traits-d#dorian-culture) · does not have [Ionian Culture](/Tarnholm/ris-wiki/wiki/traits-i#ionian-culture) · does not have [Aeolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#aeolian-culture) · does not have [Northwest Greek Culture](/Tarnholm/ris-wiki/wiki/traits-n#northwest-greek-culture) |
+| when offered for marriage | +1 | 100% | belongs to Epirus · does not have [Epirote Culture](/Tarnholm/ris-wiki/wiki/traits-e#epirote-culture) · does not have [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · does not have [Dorian Culture](/Tarnholm/ris-wiki/wiki/traits-d#dorian-culture) · does not have [Ionian Culture](/Tarnholm/ris-wiki/wiki/traits-i#ionian-culture) · does not have [Aeolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#aeolian-culture) · does not have [Northwest Greek Culture](/Tarnholm/ris-wiki/wiki/traits-n#northwest-greek-culture) |
+| on coming of age | +1 | 100% | belongs to Epirus · does not have [Epirote Culture](/Tarnholm/ris-wiki/wiki/traits-e#epirote-culture) · does not have [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · does not have [Dorian Culture](/Tarnholm/ris-wiki/wiki/traits-d#dorian-culture) · does not have [Ionian Culture](/Tarnholm/ris-wiki/wiki/traits-i#ionian-culture) · does not have [Aeolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#aeolian-culture) · does not have [Northwest Greek Culture](/Tarnholm/ris-wiki/wiki/traits-n#northwest-greek-culture) |
+| at the start of the character's turn | +1 | 100% | belongs to Epirus · does not have [Epirote Culture](/Tarnholm/ris-wiki/wiki/traits-e#epirote-culture) · does not have [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · does not have [Dorian Culture](/Tarnholm/ris-wiki/wiki/traits-d#dorian-culture) · does not have [Ionian Culture](/Tarnholm/ris-wiki/wiki/traits-i#ionian-culture) · does not have [Aeolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#aeolian-culture) · does not have [Northwest Greek Culture](/Tarnholm/ris-wiki/wiki/traits-n#northwest-greek-culture) |
 
 </details>
 
@@ -1639,11 +1639,11 @@ Appears on family members — generals, governors, leaders · never on 16 of the
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +2 | 12% | `CultureType greek and not IsFactionLeader and not IsFactionHeir and Trait City_Officials = 1 and not Trait GoodTrader > 1 and Trait Greek_Engineering_Career_2 = 0 and Trait Episemos_Elegktes_Nomismaton = 0 and Settlement…` |
+| ending a turn in a settlement | +2 | 12% | of Greek culture · is not the faction leader · is not the faction heir · has [City Officials](/Tarnholm/ris-wiki/wiki/traits-c#city-officials) · has at most level 1 of [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) · does not have [Thaumatopoios](/Tarnholm/ris-wiki/wiki/traits-t#thaumatopoios) · does not have [Episemos Elegktes Nomismaton](/Tarnholm/ris-wiki/wiki/traits-e#episemos-elegktes-nomismaton) · the settlement has Imperial Palace |
 
 </details>
 
@@ -1651,18 +1651,18 @@ Appears on family members — generals, governors, leaders · never on 16 of the
 
 ### Episkopos Alexandrou
 
-Appears on family members — generals, governors, leaders · pulls against [Returning Megas Alexandros](/Tarnholm/ris-wiki/wiki/traits-r#returning-megas-alexandros) · at most **1** character may hold it.
+Appears on family members — generals, governors, leaders · pulls against [Returning Megas Alexandros](/Tarnholm/ris-wiki/wiki/traits-r#returning-megas-alexandros) · at most **1** character may hold it. Once it reaches **Episkopos Alexandrou** it cannot drop back.
 
 **Effects:** +2 Influence, -1 Unrest · grants the epithet _Episkopos Alexandrou_
 
 > Strategos, in a ceremony never seen before, Alexandros has been returned and buried beside his ancestors. You now have been proclaimed Episkopos Alexandrou, "Guardian of Alexandros!"
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +2 | 100% | `Trait MakedonianAlexanderTombMission = 1 and SettlementName Pella` |
+| ending a turn in a settlement | +2 | 100% | has [Returning Megas Alexandros](/Tarnholm/ris-wiki/wiki/traits-r#returning-megas-alexandros) · in Pella |
 
 </details>
 
@@ -1670,19 +1670,19 @@ Appears on family members — generals, governors, leaders · pulls against [Ret
 
 ### Episkopos Alexandrou (SeleukidAlexandrosReturned)
 
-Appears on family members — generals, governors, leaders · pulls against [Returning Megas Alexandros](/Tarnholm/ris-wiki/wiki/traits-r#returning-megas-alexandros-seleukidalexandertombmission) · at most **1** character may hold it.
+Appears on family members — generals, governors, leaders · pulls against [Returning Megas Alexandros](/Tarnholm/ris-wiki/wiki/traits-r#returning-megas-alexandros-seleukidalexandertombmission) · at most **1** character may hold it. Once it reaches **Episkopos Alexandrou** it cannot drop back.
 
 **Effects:** +2 Influence, -1 Unrest · grants the epithet _Episkopos Alexandrou_
 
 > Strategos, in a ceremony never seen before, Alexandros has been returned and buried beside his ancestors. You now have been proclaimed Episkopos Alexandrou, "Guardian of Alexandros!"
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +2 | 100% | `Trait SeleukidAlexanderTombMission = 1 and SettlementName Pella` |
-| ending a turn in a settlement | +2 | 100% | `Trait SeleukidAlexanderTombMission = 1 and DiplomaticStanceFromCharacter antigonid = Allied` |
+| ending a turn in a settlement | +2 | 100% | has [Returning Megas Alexandros](/Tarnholm/ris-wiki/wiki/traits-r#returning-megas-alexandros-seleukidalexandertombmission) · in Pella |
+| ending a turn in a settlement | +2 | 100% | has [Returning Megas Alexandros](/Tarnholm/ris-wiki/wiki/traits-r#returning-megas-alexandros-seleukidalexandertombmission) · his faction is allied with Antigonid Kingdom |
 
 </details>
 
@@ -1690,7 +1690,7 @@ Appears on family members — generals, governors, leaders · pulls against [Ret
 
 ### Epistates Komes
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against [Ioeutes](/Tarnholm/ris-wiki/wiki/traits-i#ioeutes), [Komogrammateus](/Tarnholm/ris-wiki/wiki/traits-k#komogrammateus) · cannot fall back below level 5 · never on 16 of the cultures.
+Appears on family members — generals, governors, leaders · **4** levels · pulls against [Ioeutes](/Tarnholm/ris-wiki/wiki/traits-i#ioeutes), [Komogrammateus](/Tarnholm/ris-wiki/wiki/traits-k#komogrammateus) · never on 16 of the cultures.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1721,15 +1721,15 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 </details>
 
 <details>
-<summary>How it is gained — 5 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 20% | `Trait Scholarly > 0 and CultureType greek and not FactionType greeks and not Trait Ignorance > 0 and not Trait Administrative_Career > 0 and not Trait Financial_Career > 0 and not Trait Record_Keeping_Career > 0 and not …` |
-| ending a turn in a settlement | +1 | 2% | `Trait Administrative_Career > 0 and SettlementBuildingExists = academy and RandomPercent < 45` |
-| ending a turn in a settlement | +1 | 2% | `Trait Financial_Career > 0 and SettlementBuildingExists = centralized_mint and RandomPercent < 45` |
-| ending a turn in a settlement | +1 | 5% | `Trait Administrative_Career > 0 and SettlementBuildingExists >= scriptorium and RandomPercent < 45` |
-| ending a turn in a settlement | +1 | 3% | `Trait Administrative_Career > 0 and Trait Duty > 0 and SettlementBuildingExists = academy and RandomPercent < 45` |
+| ending a turn in a settlement | +1 | 20% | has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · of Greek culture · does not belong to Greek City States · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Epistates Komes](/Tarnholm/ris-wiki/wiki/traits-e#epistates-komes) · does not have [Ioeutes](/Tarnholm/ris-wiki/wiki/traits-i#ioeutes) · does not have [Komogrammateus](/Tarnholm/ris-wiki/wiki/traits-k#komogrammateus) · does not have [Engineering Schools](/Tarnholm/ris-wiki/wiki/traits-e#engineering-schools) |
+| ending a turn in a settlement | +1 | 2% | has [Epistates Komes](/Tarnholm/ris-wiki/wiki/traits-e#epistates-komes) · the settlement has Small School (Civic) · 45% chance |
+| ending a turn in a settlement | +1 | 2% | has [Ioeutes](/Tarnholm/ris-wiki/wiki/traits-i#ioeutes) · the settlement has State Mint (Civic) · 45% chance |
+| ending a turn in a settlement | +1 | 5% | has [Epistates Komes](/Tarnholm/ris-wiki/wiki/traits-e#epistates-komes) · the settlement has Academy (Civic) or better · 45% chance |
+| ending a turn in a settlement | +1 | 3% | has [Epistates Komes](/Tarnholm/ris-wiki/wiki/traits-e#epistates-komes) · has [Determined](/Tarnholm/ris-wiki/wiki/traits-d#determined) · the settlement has Small School (Civic) · 45% chance |
 
 </details>
 
@@ -1751,11 +1751,11 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 20% | `IsGeneral and FactionType ptolemaic and Attribute Influence >= 2 and Trait GeneralExperience > 3 and Trait Epistrategos = 0` |
+| at the end of the character's turn | +1 | 20% | is a general · belongs to Ptolemaic Empire · Influence 2 or more · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 4 or higher · does not have [Epistrategos](/Tarnholm/ris-wiki/wiki/traits-e#epistrategos) |
 
 </details>
 
@@ -1763,7 +1763,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 ### Epizephyrian Lokrian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Epizephyrian Lokrian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Locris_
 
@@ -1777,25 +1777,25 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 15 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Epizephyrian_Locri = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Epizephyrian_Locri = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Epizephyrian_Locri = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Epizephyrian_Locri = syracuse and RandomPercent < 4` |
-| when offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Epizephyrian_Locri = syracuse and RandomPercent < 4` |
-| lesser general offered for adoption | +1 | 100% | `FactionType syracuse and Trait GreekCityAssigned < 1 and I_SettlementOwner Epizephyrian_Locri = syracuse and RandomPercent < 4` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Epizephyrian_Locri = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Epizephyrian_Locri = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Epizephyrian_Locri = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Epizephyrian_Locri = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Epizephyrian_Locri = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Epizephyrian_Locri = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Epizephyrian_Locri = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Epizephyrian_Locri = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Epizephyrian_Locri = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Epizephyrian Locri is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Epizephyrian Locri is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Epizephyrian Locri is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Syracuse · Epizephyrian Locri is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Syracuse · Epizephyrian Locri is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Syracuse · Epizephyrian Locri is held by Syracuse · 4% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Epizephyrian Locri is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Epizephyrian Locri is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Epizephyrian Locri is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Epizephyrian Locri is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Epizephyrian Locri is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Epizephyrian Locri is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Epizephyrian Locri is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Epizephyrian Locri is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Epizephyrian Locri is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -1817,23 +1817,23 @@ Appears on family members — generals, governors, leaders · pulls against [Pat
 </details>
 
 <details>
-<summary>How it is gained — 13 triggers, at the start of the character's turn, on coming of age, when offered for adoption, when offered for marriage</summary>
+<summary>How it is gained — at the start of the character's turn, on coming of age, when offered for adoption, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +2 | 25% | `IsGeneral and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 0 and Trait Equestrian = 0 and Trait Patrician = 0` |
-| at the start of the character's turn | +2 | 33% | `IsGeneral and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 0 and Trait Equestrian = 0 and Trait Patrician = 0` |
-| at the start of the character's turn | +2 | 45% | `IsGeneral and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 0 and Trait Equestrian = 0 and Trait Patrician = 0` |
-| at the start of the character's turn | +2 | 20% | `IsGeneral and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 0 and Trait Equestrian = 0 and Trait Patrician = 0` |
-| at the start of the character's turn | +2 | 70% | `IsGeneral and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 0 and Trait Equestrian = 0 and Trait Patrician = 0` |
-| on coming of age | +2 | 100% | `FatherTrait Patrician = 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| when offered for adoption | +2 | 100% | `FatherTrait Equestrian = 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 1 and not Trait Patrician = 1` |
-| when offered for marriage | +2 | 100% | `FatherTrait Equestrian = 1 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 1 and not Trait Patrician = 1` |
-| at the end of the character's turn | +2 | 75% | `IsGeneral and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 ) and Trait Plebeian = 0 and Trait Equestrian = 0 and Trait Patrician = 0` |
-| at the end of the character's turn | +3 | 100% | `CultureType roman and Trait Mercatores = 3 and Trait Civil_Career_Restriction > 1 and Trait Tribune_Plebs = 0 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| at the end of the character's turn | +3 | 100% | `CultureType roman and Trait Negotiatores = 3 and Trait Civil_Career_Restriction > 1 and Trait Tribune_Plebs = 0 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| at the end of the character's turn | +3 | 100% | `Trait Plebeian = 1 and Trait Equestrian = 0 and Trait Patrician = 0 and Trait Dona > 0 and Trait Plebeian_Military_Tree > 4 and Trait EquoPublicoExornatus = 0` |
-| at the end of the character's turn | +3 | 100% | `Trait Plebeian = 1 and Trait Equestrian = 0 and Trait Patrician = 0 and Trait Dona > 1 and Trait Plebeian_Military_Tree > 3 and Trait EquoPublicoExornatus = 0` |
+| at the start of the character's turn | +2 | 25% | is a general · belongs to Rome or Roman Rebels · does not have [Plebeian](/Tarnholm/ris-wiki/wiki/traits-p#plebeian) · does not have [Equestrian](/Tarnholm/ris-wiki/wiki/traits-e#equestrian) · does not have [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) |
+| at the start of the character's turn | +2 | 33% | is a general · belongs to Rome or Roman Rebels · does not have [Plebeian](/Tarnholm/ris-wiki/wiki/traits-p#plebeian) · does not have [Equestrian](/Tarnholm/ris-wiki/wiki/traits-e#equestrian) · does not have [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) |
+| at the start of the character's turn | +2 | 45% | is a general · belongs to Rome or Roman Rebels · does not have [Plebeian](/Tarnholm/ris-wiki/wiki/traits-p#plebeian) · does not have [Equestrian](/Tarnholm/ris-wiki/wiki/traits-e#equestrian) · does not have [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) |
+| at the start of the character's turn | +2 | 20% | is a general · belongs to Rome or Roman Rebels · does not have [Plebeian](/Tarnholm/ris-wiki/wiki/traits-p#plebeian) · does not have [Equestrian](/Tarnholm/ris-wiki/wiki/traits-e#equestrian) · does not have [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) |
+| at the start of the character's turn | +2 | 70% | is a general · belongs to Rome or Roman Rebels · does not have [Plebeian](/Tarnholm/ris-wiki/wiki/traits-p#plebeian) · does not have [Equestrian](/Tarnholm/ris-wiki/wiki/traits-e#equestrian) · does not have [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) |
+| on coming of age | +2 | 100% | his father has [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) · belongs to Rome or Roman Rebels |
+| when offered for adoption | +2 | 100% | his father has [Equestrian](/Tarnholm/ris-wiki/wiki/traits-e#equestrian) · belongs to Rome or Roman Rebels · has [Plebeian](/Tarnholm/ris-wiki/wiki/traits-p#plebeian) · does not have [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) |
+| when offered for marriage | +2 | 100% | his father has [Equestrian](/Tarnholm/ris-wiki/wiki/traits-e#equestrian) · belongs to Rome or Roman Rebels · has [Plebeian](/Tarnholm/ris-wiki/wiki/traits-p#plebeian) · does not have [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) |
+| at the end of the character's turn | +2 | 75% | is a general · belongs to Rome or Roman Rebels · does not have [Plebeian](/Tarnholm/ris-wiki/wiki/traits-p#plebeian) · does not have [Equestrian](/Tarnholm/ris-wiki/wiki/traits-e#equestrian) · does not have [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) |
+| at the end of the character's turn | +3 | 100% | of Roman culture · has [Mercatores - Local Merchant](/Tarnholm/ris-wiki/wiki/traits-m#mercatores-local-merchant) at level 3 · does not have [Tribune of the Plebs](/Tarnholm/ris-wiki/wiki/traits-t#tribune-of-the-plebs) · belongs to Rome or Roman Rebels (plus hidden conditions) |
+| at the end of the character's turn | +3 | 100% | of Roman culture · has [Negotiatores - Local Lender](/Tarnholm/ris-wiki/wiki/traits-n#negotiatores-local-lender) at level 3 · does not have [Tribune of the Plebs](/Tarnholm/ris-wiki/wiki/traits-t#tribune-of-the-plebs) · belongs to Rome or Roman Rebels (plus hidden conditions) |
+| at the end of the character's turn | +3 | 100% | has [Plebeian](/Tarnholm/ris-wiki/wiki/traits-p#plebeian) · does not have [Equestrian](/Tarnholm/ris-wiki/wiki/traits-e#equestrian) · does not have [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) · does not have [Equo Publico Exornatus](/Tarnholm/ris-wiki/wiki/traits-e#equo-publico-exornatus) (plus hidden conditions) |
+| at the end of the character's turn | +3 | 100% | has [Plebeian](/Tarnholm/ris-wiki/wiki/traits-p#plebeian) · does not have [Equestrian](/Tarnholm/ris-wiki/wiki/traits-e#equestrian) · does not have [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) · does not have [Equo Publico Exornatus](/Tarnholm/ris-wiki/wiki/traits-e#equo-publico-exornatus) (plus hidden conditions) |
 
 </details>
 
@@ -1855,14 +1855,14 @@ Appears on family members — generals, governors, leaders · never on 21 of the
 </details>
 
 <details>
-<summary>How it is gained — 4 triggers, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 100% | `CultureType roman and Trait Mercatores = 3 and Trait Civil_Career_Restriction > 1 and Trait Tribune_Plebs = 0 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| at the end of the character's turn | +1 | 100% | `CultureType roman and Trait Negotiatores = 3 and Trait Civil_Career_Restriction > 1 and Trait Tribune_Plebs = 0 and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
-| at the end of the character's turn | +1 | 100% | `Trait Plebeian = 1 and Trait Equestrian = 0 and Trait Patrician = 0 and Trait Dona > 0 and Trait Plebeian_Military_Tree > 4 and Trait EquoPublicoExornatus = 0` |
-| at the end of the character's turn | +1 | 100% | `Trait Plebeian = 1 and Trait Equestrian = 0 and Trait Patrician = 0 and Trait Dona > 1 and Trait Plebeian_Military_Tree > 3 and Trait EquoPublicoExornatus = 0` |
+| at the end of the character's turn | +1 | 100% | of Roman culture · has [Mercatores - Local Merchant](/Tarnholm/ris-wiki/wiki/traits-m#mercatores-local-merchant) at level 3 · does not have [Tribune of the Plebs](/Tarnholm/ris-wiki/wiki/traits-t#tribune-of-the-plebs) · belongs to Rome or Roman Rebels (plus hidden conditions) |
+| at the end of the character's turn | +1 | 100% | of Roman culture · has [Negotiatores - Local Lender](/Tarnholm/ris-wiki/wiki/traits-n#negotiatores-local-lender) at level 3 · does not have [Tribune of the Plebs](/Tarnholm/ris-wiki/wiki/traits-t#tribune-of-the-plebs) · belongs to Rome or Roman Rebels (plus hidden conditions) |
+| at the end of the character's turn | +1 | 100% | has [Plebeian](/Tarnholm/ris-wiki/wiki/traits-p#plebeian) · does not have [Equestrian](/Tarnholm/ris-wiki/wiki/traits-e#equestrian) · does not have [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) · does not have [Equo Publico Exornatus](/Tarnholm/ris-wiki/wiki/traits-e#equo-publico-exornatus) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 100% | has [Plebeian](/Tarnholm/ris-wiki/wiki/traits-p#plebeian) · does not have [Equestrian](/Tarnholm/ris-wiki/wiki/traits-e#equestrian) · does not have [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) · does not have [Equo Publico Exornatus](/Tarnholm/ris-wiki/wiki/traits-e#equo-publico-exornatus) (plus hidden conditions) |
 
 </details>
 
@@ -1870,7 +1870,7 @@ Appears on family members — generals, governors, leaders · never on 21 of the
 
 ### Erythraian
 
-Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on every character, agents included · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Erythraian** it cannot drop back.
 
 **Effects:** no stat effects · grants the epithet _of Erythrai_
 
@@ -1884,22 +1884,22 @@ Appears on every character, agents included · sons inherit it 1% of the time ·
 </details>
 
 <details>
-<summary>How it is gained — 12 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = athens and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = athens and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType athens and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = athens and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = seleucid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = seleucid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType seleucid and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = seleucid and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = ptolemaic and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = ptolemaic and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType ptolemaic and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = ptolemaic and RandomPercent < 3` |
-| when offered for marriage | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = antigonid and RandomPercent < 3` |
-| when offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = antigonid and RandomPercent < 3` |
-| lesser general offered for adoption | +1 | 100% | `FactionType antigonid and Trait GreekCityAssigned < 1 and I_SettlementOwner Erythrai = antigonid and RandomPercent < 3` |
+| when offered for marriage | +1 | 100% | belongs to Athens · Erythrai is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Athens · Erythrai is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Athens · Erythrai is held by Athens · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Seleucid Empire · Erythrai is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Seleucid Empire · Erythrai is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Seleucid Empire · Erythrai is held by Seleucid Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Ptolemaic Empire · Erythrai is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Ptolemaic Empire · Erythrai is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Ptolemaic Empire · Erythrai is held by Ptolemaic Empire · 3% chance (plus hidden conditions) |
+| when offered for marriage | +1 | 100% | belongs to Antigonid Kingdom · Erythrai is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption | +1 | 100% | belongs to Antigonid Kingdom · Erythrai is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 100% | belongs to Antigonid Kingdom · Erythrai is held by Antigonid Kingdom · 3% chance (plus hidden conditions) |
 
 </details>
 
@@ -1930,7 +1930,7 @@ Appears on family members — generals, governors, leaders · **3** levels.
 Retinue whose arrival is tied to this trait: [Spymaster](/Tarnholm/ris-wiki/wiki/ancillaries-s#spymaster).
 
 <details>
-<summary>How it is gained — 1 trigger, when ordered on a spying mission</summary>
+<summary>How it is gained — when ordered on a spying mission</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1942,7 +1942,7 @@ Retinue whose arrival is tied to this trait: [Spymaster](/Tarnholm/ris-wiki/wiki
 
 ### Estate Owner
 
-Appears on family members — generals, governors, leaders · **4** levels · pulls against Removing Traits, [Burdened with Debt](/Tarnholm/ris-wiki/wiki/traits-b#burdened-with-debt) · cannot fall back below level 1 · never on 17 of the cultures.
+Appears on family members — generals, governors, leaders · **4** levels · pulls against [Burdened with Debt](/Tarnholm/ris-wiki/wiki/traits-b#burdened-with-debt) · never on 17 of the cultures. Once it reaches **Estate Owner** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -1975,63 +1975,63 @@ Appears on family members — generals, governors, leaders · **4** levels · pu
 Retinue whose arrival is tied to this trait: [Aristocrat Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristocrat-merchant), [Aristocrat Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristocrat-merchant-aristocrat-merchant2), [Aristocrat Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-a#aristocrat-merchant-aristocrat-merchant3), [Chief of Estimated Costs](/Tarnholm/ris-wiki/wiki/ancillaries-c#chief-of-estimated-costs), [Chief of the Trade Agents](/Tarnholm/ris-wiki/wiki/ancillaries-c#chief-of-the-trade-agents), [Estate Manager](/Tarnholm/ris-wiki/wiki/ancillaries-e#estate-manager), [Garrison Commander](/Tarnholm/ris-wiki/wiki/ancillaries-g#garrison-commander), [Man of Sidon](/Tarnholm/ris-wiki/wiki/ancillaries-m#man-of-sidon), [Man of Sidon](/Tarnholm/ris-wiki/wiki/ancillaries-m#man-of-sidon-sidon-man2), [Man of Sidon](/Tarnholm/ris-wiki/wiki/ancillaries-m#man-of-sidon-sidon-man3), [Market Inspector](/Tarnholm/ris-wiki/wiki/ancillaries-m#market-inspector).
 
 <details>
-<summary>How it is gained — 53 triggers, when offered for adoption, on coming of age, lesser general offered for adoption, when offered for marriage</summary>
+<summary>How it is gained — when offered for adoption, on coming of age, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for adoption | +1 | 70% | `FactionType carthage and Trait Punic_Citizen = 0 and Trait Numidian_Nobleman = 0` |
-| when offered for adoption | +10 | 35% | `FactionType carthage and Trait Punic_Citizen = 0 and Trait Numidian_Nobleman = 0` |
-| when offered for adoption | +10 | 30% | `FactionType carthage and Trait Punic_Citizen = 0 and Trait Numidian_Nobleman = 0` |
-| on coming of age | +1 | 80% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
-| on coming of age | +10 | 45% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
-| on coming of age | +10 | 30% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
-| when offered for adoption | +1 | 80% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
-| when offered for adoption | +10 | 35% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
-| when offered for adoption | +10 | 20% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
-| lesser general offered for adoption | +1 | 80% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
-| lesser general offered for adoption | +10 | 25% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
-| lesser general offered for adoption | +10 | 20% | `FactionType carthage and FatherTrait Carthaginian_Aristocrat = 1` |
-| when offered for marriage | +1 | 60% | `FactionType carthage and Trait Carthaginian_Aristocrat = 0` |
-| when offered for marriage | +10 | 35% | `FactionType carthage and Trait Carthaginian_Aristocrat = 0` |
-| when offered for marriage | +10 | 20% | `FactionType carthage and Trait Carthaginian_Aristocrat = 0` |
-| ending a turn in a settlement | +1 | 1% | `FactionType carthage and Trait EstatesC = 0 and Trait Wealthy > 0 and Trait Carthaginian_Aristocrat > 0 and Trait Carthage_Disgrace < 1` |
-| ending a turn in a settlement | +1 | 15% | `FactionType carthage and Trait EstatesC > 0 and Trait Carthaginian_Aristocrat > 0 and Trait Carthage_Disgrace < 1 and Trait NoPoliticsSkill < 1 and Trait AttunedGovernor > 0` |
-| when a building completes in the governed city | +2 | 80% | `SettlementBuildingFinished >= land_clearance and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +2 | 30% | `SettlementBuildingFinished >= land_clearance and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +2 | 10% | `SettlementBuildingFinished >= land_clearance and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +2 | 10% | `SettlementBuildingFinished >= land_clearance and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +2 | 15% | `SettlementBuildingFinished >= land_clearance and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +2 | 10% | `SettlementBuildingFinished >= land_clearance and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +2 | 5% | `SettlementBuildingFinished >= land_clearance and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +2 | 80% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Aristocrat > 0 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +3 | 50% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Aristocrat > 0 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +3 | 50% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Aristocrat > 0 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +3 | 40% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Aristocrat > 0 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +3 | 30% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Aristocrat > 0 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +3 | 30% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Aristocrat > 0 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| when a building completes in the governed city | +3 | 20% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Aristocrat > 0 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
-| ending a turn in a settlement | +1 | 15% | `FactionType carthage and Trait EstatesC > 0 and Trait ICERating >= 4 and Trait GoodAdministrator > 0 and Trait Carthaginian_Citizens > 0 and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1` |
-| ending a turn in a settlement | +1 | 25% | `FactionType carthage and Trait EstatesC > 0 and Trait GoodFarmer > 0 and Trait GoodAdministrator > 0 and Trait Carthaginian_Aristocrat > 0 and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1` |
-| ending a turn in a settlement | +1 | 15% | `FactionType carthage and Trait EstatesC > 0 and Trait GoodFarmer > 0 and Trait GoodAdministrator > 0 and Trait Carthaginian_Aristocrat > 0 and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1` |
-| ending a turn in a settlement | +1 | 8% | `FactionType carthage and Trait WifeFamilyWealth = 5 and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1` |
-| ending a turn in a settlement | +1 | 10% | `FactionType carthage and Trait WifeFamilyWealth = 6 and Trait Carthage_Disgrace < 1` |
-| ending a turn in a settlement | +1 | 15% | `FactionType carthage and Trait EstatesC > 0 and Trait GoodFarmer > 1 and Trait Wealthy > 1 and Trait Carthaginian_Aristocrat > 0 and Treasury > 80000 and Trait Ignorance < 1 and Trait Carthage_Disgrace < 1` |
-| ending a turn in a settlement | +1 | 15% | `FactionType carthage and Trait GoodAdministrator > 0 and Trait Carthaginian_Citizens > 0 and Trait Ignorance < 1 and Trait NaturalIntelligence > 2 and Trait Carthage_Disgrace < 1` |
-| ending a turn in a settlement | +1 | 20% | `FactionType carthage and Trait GoodAdministrator > 0 and Trait Carthaginian_Aristocrat > 0 and Trait Ignorance < 1 and Trait NaturalIntelligence > 2 and Trait Carthage_Disgrace < 1 and Trait Wealthy > 1` |
-| on marriage | +5 | 20% | `FactionType carthage and Trait WifeFamilyWealth > 3 and Trait EstatesC > 0 and Trait Carthaginian_Aristocrat > 0` |
-| on marriage | +5 | 10% | `FactionType carthage and Trait WifeFamilyWealth > 3 and Trait EstatesC > 0 and Trait Carthaginian_Aristocrat > 0` |
-| on marriage | +5 | 20% | `FactionType carthage and Trait WifeFamilyWealth > 3 and Trait EstatesC > 0 and Trait Carthaginian_Aristocrat > 0` |
-| on marriage | +5 | 10% | `FactionType carthage and Trait WifeFamilyWealth > 3 and Trait EstatesC > 0 and Trait Carthaginian_Aristocrat > 0` |
-| on marriage | +4 | 10% | `FactionType carthage and Trait WifeFamilyWealth > 3 and Trait EstatesC > 0 and Trait Carthaginian_Aristocrat > 0` |
-| on marriage | +3 | 10% | `FactionType carthage and Trait WifeFamilyWealth > 3 and Trait EstatesC > 0 and Trait Carthaginian_Aristocrat > 0` |
-| on marriage | +3 | 10% | `FactionType carthage and Trait WifeFamilyWealth > 3 and Trait EstatesC > 0 and Trait Carthaginian_Aristocrat > 0` |
-| on marriage | +3 | 10% | `FactionType carthage and Trait WifeFamilyWealth > 3 and Trait EstatesC > 0 and Trait Carthaginian_Aristocrat > 0` |
-| on marriage | +1 | 25% | `Trait WifeFamilyWealth > 3 and Trait EstatesC < 1 and FactionType carthage` |
-| on marriage | +5 | 10% | `Trait WifeFamilyWealth > 3 and Trait EstatesC < 1 and FactionType carthage` |
-| on marriage | +5 | 25% | `Trait WifeFamilyWealth > 3 and Trait EstatesC < 1 and FactionType carthage` |
-| on marriage | +5 | 15% | `Trait WifeFamilyWealth > 3 and Trait EstatesC < 1 and FactionType carthage` |
-| on marriage | +3 | 15% | `Trait WifeFamilyWealth > 3 and Trait EstatesC < 1 and FactionType carthage` |
-| on marriage | +3 | 10% | `Trait WifeFamilyWealth > 3 and Trait EstatesC < 1 and FactionType carthage` |
+| when offered for adoption | +1 | 70% | belongs to Carthage · does not have [Cannanite](/Tarnholm/ris-wiki/wiki/traits-c#cannanite) · does not have [Puno-Numidian](/Tarnholm/ris-wiki/wiki/traits-p#puno-numidian) |
+| when offered for adoption | +10 | 35% | belongs to Carthage · does not have [Cannanite](/Tarnholm/ris-wiki/wiki/traits-c#cannanite) · does not have [Puno-Numidian](/Tarnholm/ris-wiki/wiki/traits-p#puno-numidian) |
+| when offered for adoption | +10 | 30% | belongs to Carthage · does not have [Cannanite](/Tarnholm/ris-wiki/wiki/traits-c#cannanite) · does not have [Puno-Numidian](/Tarnholm/ris-wiki/wiki/traits-p#puno-numidian) |
+| on coming of age | +1 | 80% | belongs to Carthage · his father has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
+| on coming of age | +10 | 45% | belongs to Carthage · his father has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
+| on coming of age | +10 | 30% | belongs to Carthage · his father has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
+| when offered for adoption | +1 | 80% | belongs to Carthage · his father has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
+| when offered for adoption | +10 | 35% | belongs to Carthage · his father has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
+| when offered for adoption | +10 | 20% | belongs to Carthage · his father has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
+| when offered for adoption as a man of the hour | +1 | 80% | belongs to Carthage · his father has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
+| when offered for adoption as a man of the hour | +10 | 25% | belongs to Carthage · his father has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
+| when offered for adoption as a man of the hour | +10 | 20% | belongs to Carthage · his father has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
+| when offered for marriage | +1 | 60% | belongs to Carthage · does not have [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
+| when offered for marriage | +10 | 35% | belongs to Carthage · does not have [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
+| when offered for marriage | +10 | 20% | belongs to Carthage · does not have [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
+| ending a turn in a settlement | +1 | 1% | belongs to Carthage · does not have [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) |
+| ending a turn in a settlement | +1 | 15% | belongs to Carthage · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · does not have [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) · has [Attuned Governor](/Tarnholm/ris-wiki/wiki/traits-a#attuned-governor) |
+| when a building completes in the governed city | +2 | 80% | the building completed is Land Clearance (Crops) or a higher level · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · belongs to Carthage |
+| when a building completes in the governed city | +2 | 30% | the building completed is Land Clearance (Crops) or a higher level · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · belongs to Carthage |
+| when a building completes in the governed city | +2 | 10% | the building completed is Land Clearance (Crops) or a higher level · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · belongs to Carthage |
+| when a building completes in the governed city | +2 | 10% | the building completed is Land Clearance (Crops) or a higher level · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · belongs to Carthage |
+| when a building completes in the governed city | +2 | 15% | the building completed is Land Clearance (Crops) or a higher level · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · belongs to Carthage |
+| when a building completes in the governed city | +2 | 10% | the building completed is Land Clearance (Crops) or a higher level · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · belongs to Carthage |
+| when a building completes in the governed city | +2 | 5% | the building completed is Land Clearance (Crops) or a higher level · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · belongs to Carthage |
+| when a building completes in the governed city | +2 | 80% | the building completed is Irrigation Ditches (Crops) or a higher level · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · belongs to Carthage |
+| when a building completes in the governed city | +3 | 50% | the building completed is Irrigation Ditches (Crops) or a higher level · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · belongs to Carthage |
+| when a building completes in the governed city | +3 | 50% | the building completed is Irrigation Ditches (Crops) or a higher level · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · belongs to Carthage |
+| when a building completes in the governed city | +3 | 40% | the building completed is Irrigation Ditches (Crops) or a higher level · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · belongs to Carthage |
+| when a building completes in the governed city | +3 | 30% | the building completed is Irrigation Ditches (Crops) or a higher level · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · belongs to Carthage |
+| when a building completes in the governed city | +3 | 30% | the building completed is Irrigation Ditches (Crops) or a higher level · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · belongs to Carthage |
+| when a building completes in the governed city | +3 | 20% | the building completed is Irrigation Ditches (Crops) or a higher level · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · belongs to Carthage |
+| ending a turn in a settlement | +1 | 15% | belongs to Carthage · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · has [Dull/Uncharismatic/Languorous](/Tarnholm/ris-wiki/wiki/traits-d#dull-uncharismatic-languorous) at level 4 or higher · has [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) · has [Carthaginian Citizen](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-citizen) · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) |
+| ending a turn in a settlement | +1 | 25% | belongs to Carthage · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · has [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) · has [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) |
+| ending a turn in a settlement | +1 | 15% | belongs to Carthage · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · has [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) · has [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) |
+| ending a turn in a settlement | +1 | 8% | belongs to Carthage · has [Disgraced Family](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-family) at level 5 · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) |
+| ending a turn in a settlement | +1 | 10% | belongs to Carthage · has [Disgraced Family](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-family) at level 6 · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) |
+| ending a turn in a settlement | +1 | 15% | belongs to Carthage · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · has [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) at level 2 or higher · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) · treasury above 80,000 · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) |
+| ending a turn in a settlement | +1 | 15% | belongs to Carthage · has [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) · has [Carthaginian Citizen](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-citizen) · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 20% | belongs to Carthage · has [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) · does not have [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) · does not have [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher (plus hidden conditions) |
+| on marriage | +5 | 20% | belongs to Carthage · has [Disgraced Family](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-family) at level 4 or higher · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
+| on marriage | +5 | 10% | belongs to Carthage · has [Disgraced Family](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-family) at level 4 or higher · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
+| on marriage | +5 | 20% | belongs to Carthage · has [Disgraced Family](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-family) at level 4 or higher · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
+| on marriage | +5 | 10% | belongs to Carthage · has [Disgraced Family](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-family) at level 4 or higher · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
+| on marriage | +4 | 10% | belongs to Carthage · has [Disgraced Family](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-family) at level 4 or higher · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
+| on marriage | +3 | 10% | belongs to Carthage · has [Disgraced Family](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-family) at level 4 or higher · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
+| on marriage | +3 | 10% | belongs to Carthage · has [Disgraced Family](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-family) at level 4 or higher · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
+| on marriage | +3 | 10% | belongs to Carthage · has [Disgraced Family](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-family) at level 4 or higher · has [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · has [Carthaginian Aristocrat](/Tarnholm/ris-wiki/wiki/traits-c#carthaginian-aristocrat) |
+| on marriage | +1 | 25% | has [Disgraced Family](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-family) at level 4 or higher · does not have [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · belongs to Carthage |
+| on marriage | +5 | 10% | has [Disgraced Family](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-family) at level 4 or higher · does not have [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · belongs to Carthage |
+| on marriage | +5 | 25% | has [Disgraced Family](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-family) at level 4 or higher · does not have [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · belongs to Carthage |
+| on marriage | +5 | 15% | has [Disgraced Family](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-family) at level 4 or higher · does not have [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · belongs to Carthage |
+| on marriage | +3 | 15% | has [Disgraced Family](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-family) at level 4 or higher · does not have [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · belongs to Carthage |
+| on marriage | +3 | 10% | has [Disgraced Family](/Tarnholm/ris-wiki/wiki/traits-d#disgraced-family) at level 4 or higher · does not have [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) · belongs to Carthage |
 
 </details>
 
@@ -2039,7 +2039,7 @@ Retinue whose arrival is tied to this trait: [Aristocrat Merchant](/Tarnholm/ris
 
 ### Ethiopian Roots
 
-Appears on every character, agents included · **3** levels · pulls against [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture), Greek Culture, [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture), [Anatolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#anatolian-culture), [Mesopotamian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mesopotamian-culture), [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture), [Celtic Culture](/Tarnholm/ris-wiki/wiki/traits-c#celtic-culture), [Iberian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iberian-culture), [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture), [Thracian Culture](/Tarnholm/ris-wiki/wiki/traits-t#thracian-culture), [Illyrian Culture](/Tarnholm/ris-wiki/wiki/traits-i#illyrian-culture), [Phoenician Culture](/Tarnholm/ris-wiki/wiki/traits-p#phoenician-culture), [Libyan Culture](/Tarnholm/ris-wiki/wiki/traits-l#libyan-culture), [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian), [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture), [Armenian Roots](/Tarnholm/ris-wiki/wiki/traits-a#armenian-roots), [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots), [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots), [Baltic Roots](/Tarnholm/ris-wiki/wiki/traits-b#baltic-roots), [Assyrian Roots](/Tarnholm/ris-wiki/wiki/traits-a#assyrian-roots), [Caucasian Roots](/Tarnholm/ris-wiki/wiki/traits-c#caucasian-roots), [Mysian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mysian-culture), [Lydian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lydian-culture), [Carian Culture](/Tarnholm/ris-wiki/wiki/traits-c#carian-culture), [Lycian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycian-culture), [Pamphylian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pamphylian-culture), [Pisidian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pisidian-culture), [Phrygian Culture](/Tarnholm/ris-wiki/wiki/traits-p#phrygian-culture), [Paphlagonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paphlagonian-culture), [Lycaonian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycaonian-culture), [Isaurian Culture](/Tarnholm/ris-wiki/wiki/traits-i#isaurian-culture), [Cilician](/Tarnholm/ris-wiki/wiki/traits-c#cilician), [Cappadocian Culture](/Tarnholm/ris-wiki/wiki/traits-c#cappadocian-culture), [Bithynian Culture](/Tarnholm/ris-wiki/wiki/traits-b#bithynian-culture), [Paeonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paeonian-culture), [Triballian Culture](/Tarnholm/ris-wiki/wiki/traits-t#triballian-culture), [Venetic Roots](/Tarnholm/ris-wiki/wiki/traits-v#venetic-roots), [Delmato-Pannonian Roots](/Tarnholm/ris-wiki/wiki/traits-d#delmato-pannonian-roots), [Dardanian Roots](/Tarnholm/ris-wiki/wiki/traits-d#dardanian-roots), [Liburnian Roots](/Tarnholm/ris-wiki/wiki/traits-l#liburnian-roots), [Cypriot Greek Culture](/Tarnholm/ris-wiki/wiki/traits-c#cypriot-greek-culture), [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · sons inherit it 1% of the time · cannot fall back below level 2.
+Appears on every character, agents included · **3** levels · pulls against [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture), [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture), [Anatolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#anatolian-culture), [Mesopotamian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mesopotamian-culture), [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture), [Celtic Culture](/Tarnholm/ris-wiki/wiki/traits-c#celtic-culture), [Iberian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iberian-culture), [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture), [Thracian Culture](/Tarnholm/ris-wiki/wiki/traits-t#thracian-culture), [Illyrian Culture](/Tarnholm/ris-wiki/wiki/traits-i#illyrian-culture), [Phoenician Culture](/Tarnholm/ris-wiki/wiki/traits-p#phoenician-culture), [Libyan Culture](/Tarnholm/ris-wiki/wiki/traits-l#libyan-culture), [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian), [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture), [Armenian Roots](/Tarnholm/ris-wiki/wiki/traits-a#armenian-roots), [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots), [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots), [Baltic Roots](/Tarnholm/ris-wiki/wiki/traits-b#baltic-roots), [Assyrian Roots](/Tarnholm/ris-wiki/wiki/traits-a#assyrian-roots), [Caucasian Roots](/Tarnholm/ris-wiki/wiki/traits-c#caucasian-roots), [Mysian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mysian-culture), [Lydian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lydian-culture), [Carian Culture](/Tarnholm/ris-wiki/wiki/traits-c#carian-culture), [Lycian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycian-culture), [Pamphylian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pamphylian-culture), [Pisidian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pisidian-culture), [Phrygian Culture](/Tarnholm/ris-wiki/wiki/traits-p#phrygian-culture), [Paphlagonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paphlagonian-culture), [Lycaonian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycaonian-culture), [Isaurian Culture](/Tarnholm/ris-wiki/wiki/traits-i#isaurian-culture), [Cilician](/Tarnholm/ris-wiki/wiki/traits-c#cilician), [Cappadocian Culture](/Tarnholm/ris-wiki/wiki/traits-c#cappadocian-culture), [Bithynian Culture](/Tarnholm/ris-wiki/wiki/traits-b#bithynian-culture), [Paeonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paeonian-culture), [Triballian Culture](/Tarnholm/ris-wiki/wiki/traits-t#triballian-culture), [Venetic Roots](/Tarnholm/ris-wiki/wiki/traits-v#venetic-roots), [Delmato-Pannonian Roots](/Tarnholm/ris-wiki/wiki/traits-d#delmato-pannonian-roots), [Dardanian Roots](/Tarnholm/ris-wiki/wiki/traits-d#dardanian-roots), [Liburnian Roots](/Tarnholm/ris-wiki/wiki/traits-l#liburnian-roots), [Cypriot Greek Culture](/Tarnholm/ris-wiki/wiki/traits-c#cypriot-greek-culture), [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · sons inherit it 1% of the time. Once it reaches **True Ethiopian** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2060,50 +2060,50 @@ Appears on every character, agents included · **3** levels · pulls against [It
 </details>
 
 <details>
-<summary>How it is gained — 40 triggers, on coming of age, when offered for adoption, lesser general offered for adoption, when offered for marriage</summary>
+<summary>How it is gained — on coming of age, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 100% | `FatherTrait BeingEthiopian > 0` |
-| on coming of age | +2 | 17% | `FatherTrait BeingEthiopian > 0` |
-| when offered for adoption | +1 | 50% | `FactionLeaderTrait BeingEthiopian > 0 and FactionType ptolemaic` |
-| when offered for adoption | +2 | 17% | `FactionLeaderTrait BeingEthiopian > 0 and FactionType ptolemaic` |
-| when offered for adoption | +1 | 10% | `FactionLeaderTrait BeingJudaean > 0 and FactionType ptolemaic` |
-| when offered for adoption | +2 | 17% | `FactionLeaderTrait BeingJudaean > 0 and FactionType ptolemaic` |
-| when offered for adoption | +1 | 100% | `FactionLeaderTrait BeingEthiopian > 0 and Trait BeingMacedonian < 1 and Trait BeingEgyptian < 1 and Trait BeingEthiopian < 1 and Trait BeingJudaean < 1 and FactionType ptolemaic` |
-| lesser general offered for adoption | +1 | 60% | `FactionLeaderTrait BeingEthiopian > 0 and FactionType ptolemaic` |
-| lesser general offered for adoption | +2 | 17% | `FactionLeaderTrait BeingEthiopian > 0 and FactionType ptolemaic` |
-| lesser general offered for adoption | +1 | 100% | `FactionLeaderTrait BeingEthiopian > 0 and Trait BeingMacedonian < 1 and Trait BeingEgyptian < 1 and Trait BeingEthiopian < 1 and Trait BeingJudaean < 1 and FactionType ptolemaic` |
-| when offered for marriage | +1 | 15% | `FactionLeaderTrait BeingMacedonian > 0 and FactionType ptolemaic` |
-| when offered for marriage | +1 | 30% | `FactionLeaderTrait BeingEthiopian > 0 and FactionType ptolemaic` |
-| when offered for marriage | +2 | 17% | `FactionLeaderTrait BeingEthiopian > 0 and FactionType ptolemaic` |
-| when offered for marriage | +1 | 10% | `FactionLeaderTrait BeingJudaean > 0 and FactionType ptolemaic` |
-| when offered for marriage | +1 | 100% | `FactionLeaderTrait BeingEthiopian > 0 and Trait BeingMacedonian < 1 and Trait BeingEgyptian < 1 and Trait BeingEthiopian < 1 and Trait BeingJudaean < 1 and FactionType ptolemaic` |
-| agent created | +1 | 100% | `AgentType = diplomat and Trait ReligionAssigned < 1 and FactionType kush` |
-| agent created | +1 | 100% | `AgentType = assassin and Trait ReligionAssigned < 1 and FactionType kush` |
-| agent created | +1 | 100% | `AgentType = spy and Trait ReligionAssigned < 1 and FactionType kush` |
-| on coming of age | +1 | 100% | `FatherTrait BeingEthiopian > 0` |
-| on coming of age | +2 | 17% | `FatherTrait BeingEthiopian > 0` |
-| when offered for adoption | +1 | 10% | `FactionType saba and FactionLeaderTrait BeingArab > 0` |
-| when offered for adoption | +1 | 70% | `FactionType saba and FactionLeaderTrait BeingEthiopian > 0` |
-| when offered for adoption | +2 | 17% | `FactionType saba and FactionLeaderTrait BeingEthiopian > 0` |
-| lesser general offered for adoption | +1 | 20% | `FactionType saba and FactionLeaderTrait BeingArab > 0` |
-| when offered for marriage | +1 | 25% | `FactionType saba and FactionLeaderTrait BeingArab > 0` |
-| leader ordered bribery | +2 | 25% | `FactionType egypt and Trait BeingEthiopian > 0` |
-| refuse bribe | +3 | 50% | `FactionType egypt and Trait BeingEthiopian > 0` |
-| after a battle | +1 | 15% | `IsGeneral and WonBattle and FactionType egypt and Trait BeingEthiopian > 0` |
-| on capturing a settlement | +1 | 25% | `FactionType egypt and Trait BeingEthiopian > 0` |
-| leader destroyed faction | +3 | 100% | `FactionType egypt and Trait BeingEthiopian > 0` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEthiopian > 0 and Trait Brave > 2` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEthiopian > 0 and Trait PoliticsSkill > 1` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEthiopian > 0` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEthiopian > 0 and Trait GoodMiner > 1` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEthiopian > 0 and Trait CapturedEagle > 1` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEthiopian > 0 and Trait KindRuler > 1` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEthiopian > 0 and Trait Generous > 1` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEthiopian > 0 and Trait GoodInfantryGeneral > 1` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEthiopian > 0 and Trait GoodCommander > 2` |
-| at the end of the character's turn | +1 | 3% | `FactionType egypt and Trait BeingEthiopian > 0 and Trait GoodAmbusher > 1` |
+| on coming of age | +1 | 100% | his father has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) |
+| on coming of age | +2 | 17% | his father has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) |
+| when offered for adoption | +1 | 50% | the faction leader has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption | +2 | 17% | the faction leader has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption | +1 | 10% | the faction leader has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption | +2 | 17% | the faction leader has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption | +1 | 100% | the faction leader has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · does not have [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · does not have [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · does not have [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · does not have [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption as a man of the hour | +1 | 60% | the faction leader has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption as a man of the hour | +2 | 17% | the faction leader has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption as a man of the hour | +1 | 100% | the faction leader has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · does not have [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · does not have [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · does not have [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · does not have [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for marriage | +1 | 15% | the faction leader has [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · belongs to Ptolemaic Empire |
+| when offered for marriage | +1 | 30% | the faction leader has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · belongs to Ptolemaic Empire |
+| when offered for marriage | +2 | 17% | the faction leader has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · belongs to Ptolemaic Empire |
+| when offered for marriage | +1 | 10% | the faction leader has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for marriage | +1 | 100% | the faction leader has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · does not have [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · does not have [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · does not have [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · does not have [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when the agent is trained | +1 | 100% | is a diplomat · belongs to Kush (plus hidden conditions) |
+| when the agent is trained | +1 | 100% | is an assassin · belongs to Kush (plus hidden conditions) |
+| when the agent is trained | +1 | 100% | is a spy · belongs to Kush (plus hidden conditions) |
+| on coming of age | +1 | 100% | his father has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) |
+| on coming of age | +2 | 17% | his father has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) |
+| when offered for adoption | +1 | 10% | belongs to Saba · the faction leader has [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots) |
+| when offered for adoption | +1 | 70% | belongs to Saba · the faction leader has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) |
+| when offered for adoption | +2 | 17% | belongs to Saba · the faction leader has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) |
+| when offered for adoption as a man of the hour | +1 | 20% | belongs to Saba · the faction leader has [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots) |
+| when offered for marriage | +1 | 25% | belongs to Saba · the faction leader has [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots) |
+| when ordered to bribe | +2 | 25% | belongs to Egyptians · has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) |
+| on refusing a bribe | +3 | 50% | belongs to Egyptians · has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) |
+| after a battle | +1 | 15% | is a general · won the battle · belongs to Egyptians · has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) |
+| on capturing a settlement | +1 | 25% | belongs to Egyptians · has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) |
+| when his faction destroys another | +3 | 100% | belongs to Egyptians · has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · has [Untouched By Fear](/Tarnholm/ris-wiki/wiki/traits-u#untouched-by-fear) at level 3 or higher |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · has [Aspiring Politician](/Tarnholm/ris-wiki/wiki/traits-a#aspiring-politician) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · has [Miner](/Tarnholm/ris-wiki/wiki/traits-m#miner) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · has [Eagle Taker](/Tarnholm/ris-wiki/wiki/traits-e#eagle-taker) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · has [Skilled Infantry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-infantry-commander) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · has [Promising Commander](/Tarnholm/ris-wiki/wiki/traits-p#promising-commander) at level 3 or higher |
+| at the end of the character's turn | +1 | 3% | belongs to Egyptians · has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · has [Good Ambusher](/Tarnholm/ris-wiki/wiki/traits-g#good-ambusher) at level 2 or higher |
 
 </details>
 
@@ -2111,7 +2111,7 @@ Appears on every character, agents included · **3** levels · pulls against [It
 
 ### Euboean
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures.
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 17 of the cultures. Once it reaches **Euboean** it cannot drop back.
 
 **Effects:** +1 Farming · grants the epithet _of Euboea_
 
@@ -2124,13 +2124,13 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
 ### Eucratid
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 9 of the cultures.
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 9 of the cultures. Once it reaches **Eucratid** it cannot drop back.
 
 **Effects:** +1 Influence, +1 Fertility
 
@@ -2143,7 +2143,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
@@ -2163,11 +2163,11 @@ Appears on family members — generals, governors, leaders · at most **3** char
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 5% | `IsGeneral and CultureType greek and Trait NaturalEnergy > 3 and Trait GoodCommander > 0 and Trait NaturalIntelligence > 3 and ( Trait Hierax = 0 or Trait Aniketos < 1 or Trait Monophthalmus < 1 or Trait Kalos < 1 or Trai…` |
+| at the end of the character's turn | +1 | 5% | is a general · of Greek culture · has [Promising Commander](/Tarnholm/ris-wiki/wiki/traits-p#promising-commander) · either does not have [Hierax](/Tarnholm/ris-wiki/wiki/traits-h#hierax) or does not have [Aniketos](/Tarnholm/ris-wiki/wiki/traits-a#aniketos) or does not have [Monophtalmos](/Tarnholm/ris-wiki/wiki/traits-m#monophtalmos) or does not have [Kalos](/Tarnholm/ris-wiki/wiki/traits-k#kalos) or does not have [Poliorketes](/Tarnholm/ris-wiki/wiki/traits-p#poliorketes) or does not have [Pogon](/Tarnholm/ris-wiki/wiki/traits-p#pogon) or does not have [Keraunos](/Tarnholm/ris-wiki/wiki/traits-k#keraunos) or does not have [Epiphanes](/Tarnholm/ris-wiki/wiki/traits-e#epiphanes) or does not have [Nikephoros](/Tarnholm/ris-wiki/wiki/traits-n#nikephoros) or does not have [Nikator](/Tarnholm/ris-wiki/wiki/traits-n#nikator) or does not have [Soter](/Tarnholm/ris-wiki/wiki/traits-s#soter) or does not have [Kallinikos](/Tarnholm/ris-wiki/wiki/traits-k#kallinikos) or does not have [Poietes](/Tarnholm/ris-wiki/wiki/traits-p#poietes) or does not have [Auletes](/Tarnholm/ris-wiki/wiki/traits-a#auletes) or does not have [Sophos](/Tarnholm/ris-wiki/wiki/traits-s#sophos) or does not have [Aphobos](/Tarnholm/ris-wiki/wiki/traits-a#aphobos) or does not have [Agathos](/Tarnholm/ris-wiki/wiki/traits-a#agathos) or does not have [Dikaios](/Tarnholm/ris-wiki/wiki/traits-d#dikaios) or does not have [Eusebes](/Tarnholm/ris-wiki/wiki/traits-e#eusebes) or does not have [Doson](/Tarnholm/ris-wiki/wiki/traits-d#doson) or does not have [Baryphron](/Tarnholm/ris-wiki/wiki/traits-b#baryphron) or does not have [Tryphon](/Tarnholm/ris-wiki/wiki/traits-t#tryphon) or does not have [Epimanes](/Tarnholm/ris-wiki/wiki/traits-e#epimanes) or does not have [Physkon](/Tarnholm/ris-wiki/wiki/traits-p#physkon) or does not have [Eukairos](/Tarnholm/ris-wiki/wiki/traits-e#eukairos) or does not have [Philopator](/Tarnholm/ris-wiki/wiki/traits-p#philopator) or does not have [Philadelphos](/Tarnholm/ris-wiki/wiki/traits-p#philadelphos) or does not have [Philometor](/Tarnholm/ris-wiki/wiki/traits-p#philometor) (plus hidden conditions) |
 
 </details>
 
@@ -2189,14 +2189,14 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — 4 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | `Trait Selflessness > 4 and CultureType greek and Trait GoodAdministrator > 1 and Trait Generous >= 2 and Trait Eurgetes = 0 and IsFactionLeader and Trait Euergetism < 1 and Trait DislikesLocalCulture < 1` |
-| ending a turn in a settlement | +1 | 1% | `Trait Selflessness > 4 and CultureType greek and Trait GoodAdministrator > 1 and Trait Generous >= 2 and Trait Eurgetes = 0 and IsFactionHeir and Trait Euergetism < 1 and Trait DislikesLocalCulture < 1` |
-| ending a turn in a settlement | +1 | 1% | `Trait Selflessness > 4 and CultureType w_hellenistic and Trait GoodAdministrator > 1 and Trait Generous >= 2 and Trait Eurgetes = 0 and IsFactionLeader and Trait Euergetism < 1 and Trait DislikesLocalCulture < 1` |
-| ending a turn in a settlement | +1 | 1% | `Trait Selflessness > 4 and CultureType w_hellenistic and Trait GoodAdministrator > 1 and Trait Generous >= 2 and Trait Eurgetes = 0 and IsFactionHeir and Trait Euergetism < 1 and Trait DislikesLocalCulture < 1` |
+| ending a turn in a settlement | +1 | 1% | of Greek culture · has [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) at level 2 or higher · has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher · does not have [Eurgetes](/Tarnholm/ris-wiki/wiki/traits-e#eurgetes) · is the faction leader · does not have [Benefactor](/Tarnholm/ris-wiki/wiki/traits-b#benefactor) · does not have [Tolerates Local Culture](/Tarnholm/ris-wiki/wiki/traits-t#tolerates-local-culture) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | of Greek culture · has [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) at level 2 or higher · has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher · does not have [Eurgetes](/Tarnholm/ris-wiki/wiki/traits-e#eurgetes) · is the faction heir · does not have [Benefactor](/Tarnholm/ris-wiki/wiki/traits-b#benefactor) · does not have [Tolerates Local Culture](/Tarnholm/ris-wiki/wiki/traits-t#tolerates-local-culture) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | of Western Hellenistic culture · has [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) at level 2 or higher · has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher · does not have [Eurgetes](/Tarnholm/ris-wiki/wiki/traits-e#eurgetes) · is the faction leader · does not have [Benefactor](/Tarnholm/ris-wiki/wiki/traits-b#benefactor) · does not have [Tolerates Local Culture](/Tarnholm/ris-wiki/wiki/traits-t#tolerates-local-culture) (plus hidden conditions) |
+| ending a turn in a settlement | +1 | 1% | of Western Hellenistic culture · has [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) at level 2 or higher · has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher · does not have [Eurgetes](/Tarnholm/ris-wiki/wiki/traits-e#eurgetes) · is the faction heir · does not have [Benefactor](/Tarnholm/ris-wiki/wiki/traits-b#benefactor) · does not have [Tolerates Local Culture](/Tarnholm/ris-wiki/wiki/traits-t#tolerates-local-culture) (plus hidden conditions) |
 
 </details>
 
@@ -2218,11 +2218,11 @@ Appears on family members — generals, governors, leaders · pulls against [Agi
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, on coming of age</summary>
+<summary>How it is gained — on coming of age</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +4 | 100% | `FactionType sparta and Trait Spartiates > 0 and FatherTrait Eurypontids > 0` |
+| on coming of age | +4 | 100% | belongs to Sparta · has [Spartiates](/Tarnholm/ris-wiki/wiki/traits-s#spartiates) · his father has [Eurypontid Dynasty](/Tarnholm/ris-wiki/wiki/traits-e#eurypontid-dynasty) |
 
 </details>
 
@@ -2244,11 +2244,11 @@ Appears on family members — generals, governors, leaders · at most **2** char
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | `Trait Pious > 2 and CultureType greek and Attribute Influence > 5 and ( Trait Hierax = 0 or Trait Aniketos < 1 or Trait Monophthalmus < 1 or Trait Kalos < 1 or Trait Poliorketes < 1 or Trait Pogon < 1 or Trait Keraunos <…` |
+| at the end of the character's turn | +1 | 1% | has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) at level 3 or higher · of Greek culture · Influence above 5 · either does not have [Hierax](/Tarnholm/ris-wiki/wiki/traits-h#hierax) or does not have [Aniketos](/Tarnholm/ris-wiki/wiki/traits-a#aniketos) or does not have [Monophtalmos](/Tarnholm/ris-wiki/wiki/traits-m#monophtalmos) or does not have [Kalos](/Tarnholm/ris-wiki/wiki/traits-k#kalos) or does not have [Poliorketes](/Tarnholm/ris-wiki/wiki/traits-p#poliorketes) or does not have [Pogon](/Tarnholm/ris-wiki/wiki/traits-p#pogon) or does not have [Keraunos](/Tarnholm/ris-wiki/wiki/traits-k#keraunos) or does not have [Epiphanes](/Tarnholm/ris-wiki/wiki/traits-e#epiphanes) or does not have [Nikephoros](/Tarnholm/ris-wiki/wiki/traits-n#nikephoros) or does not have [Nikator](/Tarnholm/ris-wiki/wiki/traits-n#nikator) or does not have [Soter](/Tarnholm/ris-wiki/wiki/traits-s#soter) or does not have [Kallinikos](/Tarnholm/ris-wiki/wiki/traits-k#kallinikos) or does not have [Poietes](/Tarnholm/ris-wiki/wiki/traits-p#poietes) or does not have [Auletes](/Tarnholm/ris-wiki/wiki/traits-a#auletes) or does not have [Sophos](/Tarnholm/ris-wiki/wiki/traits-s#sophos) or does not have [Aphobos](/Tarnholm/ris-wiki/wiki/traits-a#aphobos) or does not have [Agathos](/Tarnholm/ris-wiki/wiki/traits-a#agathos) or does not have [Dikaios](/Tarnholm/ris-wiki/wiki/traits-d#dikaios) or does not have [Eusebes](/Tarnholm/ris-wiki/wiki/traits-e#eusebes) or does not have [Doson](/Tarnholm/ris-wiki/wiki/traits-d#doson) or does not have [Baryphron](/Tarnholm/ris-wiki/wiki/traits-b#baryphron) or does not have [Tryphon](/Tarnholm/ris-wiki/wiki/traits-t#tryphon) or does not have [Epimanes](/Tarnholm/ris-wiki/wiki/traits-e#epimanes) or does not have [Physkon](/Tarnholm/ris-wiki/wiki/traits-p#physkon) or does not have [Eukairos](/Tarnholm/ris-wiki/wiki/traits-e#eukairos) or does not have [Philopator](/Tarnholm/ris-wiki/wiki/traits-p#philopator) or does not have [Philadelphos](/Tarnholm/ris-wiki/wiki/traits-p#philadelphos) or does not have [Philometor](/Tarnholm/ris-wiki/wiki/traits-p#philometor) |
 
 </details>
 
@@ -2270,11 +2270,11 @@ Appears on family members — generals, governors, leaders · pulls against [Pez
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 60% | `Trait Gymnasiarches = 1 and Trait Pezon_Taksies = 0 and Trait Eutaksian = 0 and SettlementBuildingExists = academy and SettlementBuildingExists = stone_amphitheatre` |
+| ending a turn in a settlement | +1 | 60% | has [Gymnasiarches](/Tarnholm/ris-wiki/wiki/traits-g#gymnasiarches) · does not have [Pezon Taksies](/Tarnholm/ris-wiki/wiki/traits-p#pezon-taksies) · does not have [Eutaksian](/Tarnholm/ris-wiki/wiki/traits-e#eutaksian) · the settlement has Small School (Civic) · the settlement has Arena (Leisure) |
 
 </details>
 
@@ -2282,7 +2282,7 @@ Appears on family members — generals, governors, leaders · pulls against [Pez
 
 ### Euthydemid
 
-Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 9 of the cultures.
+Appears on family members — generals, governors, leaders · sons inherit it 1% of the time · never on 9 of the cultures. Once it reaches **Euthydemid** it cannot drop back.
 
 **Effects:** +1 Influence, +1 Fertility
 
@@ -2295,7 +2295,7 @@ Appears on family members — generals, governors, leaders · sons inherit it 1%
 
 </details>
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
@@ -2307,7 +2307,7 @@ Appears on family members — generals, governors, leaders · pulls against [Aed
 
 > This man used to hold the office of aedile.
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
@@ -2320,11 +2320,11 @@ Appears on family members — generals, governors, leaders · pulls against [Cen
 > This man used to hold the office of censor.
 
 <details>
-<summary>How it is gained — 1 trigger, on leaving office</summary>
+<summary>How it is gained — on leaving office</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on leaving office | +2 | 100% | `HasOffice Censor` |
+| on leaving office | +2 | 100% | holds the office of Censor |
 
 </details>
 
@@ -2339,11 +2339,11 @@ Appears on family members — generals, governors, leaders · pulls against [Con
 > This man used to hold the office of consul.
 
 <details>
-<summary>How it is gained — 1 trigger, on leaving office</summary>
+<summary>How it is gained — on leaving office</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on leaving office | +2 | 100% | `HasOffice Consul` |
+| on leaving office | +2 | 100% | holds the office of Consul |
 
 </details>
 
@@ -2357,7 +2357,7 @@ Appears on family members — generals, governors, leaders · pulls against [Off
 
 > This man used to hold the office of pontifex maximus.
 
-_No trigger grants this trait. It comes from the campaign script, from birth, or from inheritance._
+_Granted by events, at birth or by inheritance._
 
 ---
 
@@ -2370,11 +2370,11 @@ Appears on family members — generals, governors, leaders · pulls against [Pra
 > This man used to hold the office of praetor.
 
 <details>
-<summary>How it is gained — 1 trigger, on leaving office</summary>
+<summary>How it is gained — on leaving office</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on leaving office | +2 | 100% | `HasOffice Praetor` |
+| on leaving office | +2 | 100% | holds the office of Praetor |
 
 </details>
 
@@ -2389,11 +2389,11 @@ Appears on family members — generals, governors, leaders · pulls against [Qua
 > This man used to hold the office of quaestor.
 
 <details>
-<summary>How it is gained — 1 trigger, on leaving office</summary>
+<summary>How it is gained — on leaving office</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on leaving office | +2 | 100% | `HasOffice Quaestor` |
+| on leaving office | +2 | 100% | holds the office of Quaestor |
 
 </details>
 
@@ -2415,22 +2415,22 @@ Appears on family members — generals, governors, leaders · pulls against [Dem
 </details>
 
 <details>
-<summary>How it is gained — 12 triggers, when offered for marriage, when offered for adoption, lesser general offered for adoption, after a battle</summary>
+<summary>How it is gained — when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| when offered for marriage | +1 | 100% | `CultureType celtiberian and Trait Adequate_Warrior_Values < 1 and Trait Demonstrated_Warrior_Values < 1` |
-| when offered for adoption | +1 | 100% | `CultureType celtiberian and Trait Adequate_Warrior_Values < 1 and Trait Demonstrated_Warrior_Values < 1` |
-| lesser general offered for adoption | +1 | 100% | `CultureType celtiberian and Trait Adequate_Warrior_Values < 1 and Trait Demonstrated_Warrior_Values < 1` |
-| after a battle | +2 | 100% | `WonBattle and BattleSuccess > average and GeneralFoughtInCombat and Trait CeltiberianValues = 1` |
-| general devastates tile | +2 | 20% | `Trait CeltiberianValues = 1 and InEnemyLands and Trait NaturalEnergy > 2` |
-| at the end of the character's turn | +2 | 10% | `Trait CeltiberianValues = 1 and Trait NaturalEnergy > 2 and RemainingMPPercentage < 35` |
-| at the end of the character's turn | +2 | 30% | `Trait CeltiberianValues = 1 and Trait NaturalEnergy > 4 and RemainingMPPercentage < 35` |
-| on capturing a settlement | +2 | 100% | `Trait CeltiberianValues = 1 and Trait NaturalEnergy > 2 and RemainingMPPercentage < 35` |
-| after a battle | +2 | 100% | `WonBattle and BattleSuccess > average and GeneralFoughtInCombat and GeneralHPLostRatioinBattle > 0.3 and Trait CeltiberianValues = 1` |
-| enslave population | +2 | 100% | `Trait CeltiberianValues = 1` |
-| exterminate population | +2 | 100% | `Trait CeltiberianValues = 1` |
-| at the end of the character's turn | +2 | 10% | `Trait CeltiberianValues = 1 and Trait Brave > 1` |
+| when offered for marriage | +1 | 100% | of Celtiberian culture · does not have [Demonstrated Warrior Values](/Tarnholm/ris-wiki/wiki/traits-d#demonstrated-warrior-values) · does not have [Excellent Warrior Values](/Tarnholm/ris-wiki/wiki/traits-e#excellent-warrior-values) |
+| when offered for adoption | +1 | 100% | of Celtiberian culture · does not have [Demonstrated Warrior Values](/Tarnholm/ris-wiki/wiki/traits-d#demonstrated-warrior-values) · does not have [Excellent Warrior Values](/Tarnholm/ris-wiki/wiki/traits-e#excellent-warrior-values) |
+| when offered for adoption as a man of the hour | +1 | 100% | of Celtiberian culture · does not have [Demonstrated Warrior Values](/Tarnholm/ris-wiki/wiki/traits-d#demonstrated-warrior-values) · does not have [Excellent Warrior Values](/Tarnholm/ris-wiki/wiki/traits-e#excellent-warrior-values) |
+| after a battle | +2 | 100% | won the battle · the outcome was more decisive than average · fought in person · has [Rites of Passage](/Tarnholm/ris-wiki/wiki/traits-r#rites-of-passage) |
+| on devastating land | +2 | 20% | has [Rites of Passage](/Tarnholm/ris-wiki/wiki/traits-r#rites-of-passage) · in enemy lands (plus hidden conditions) |
+| at the end of the character's turn | +2 | 10% | has [Rites of Passage](/Tarnholm/ris-wiki/wiki/traits-r#rites-of-passage) · under 35% of his movement left (plus hidden conditions) |
+| at the end of the character's turn | +2 | 30% | has [Rites of Passage](/Tarnholm/ris-wiki/wiki/traits-r#rites-of-passage) · under 35% of his movement left (plus hidden conditions) |
+| on capturing a settlement | +2 | 100% | has [Rites of Passage](/Tarnholm/ris-wiki/wiki/traits-r#rites-of-passage) · under 35% of his movement left (plus hidden conditions) |
+| after a battle | +2 | 100% | won the battle · the outcome was more decisive than average · fought in person · the general's hit-point loss ratio above 0.3 · has [Rites of Passage](/Tarnholm/ris-wiki/wiki/traits-r#rites-of-passage) |
+| on enslaving a captured city | +2 | 100% | has [Rites of Passage](/Tarnholm/ris-wiki/wiki/traits-r#rites-of-passage) |
+| on exterminating a captured city | +2 | 100% | has [Rites of Passage](/Tarnholm/ris-wiki/wiki/traits-r#rites-of-passage) |
+| at the end of the character's turn | +2 | 10% | has [Rites of Passage](/Tarnholm/ris-wiki/wiki/traits-r#rites-of-passage) · has [Untouched By Fear](/Tarnholm/ris-wiki/wiki/traits-u#untouched-by-fear) at level 2 or higher |
 
 </details>
 
@@ -2452,11 +2452,11 @@ Appears on family members — generals, governors, leaders · pulls against [Ibe
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, at the end of the character's turn</summary>
+<summary>How it is gained — at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +2 | 30% | `CultureType iberian and Trait IberianRite > 0 and Trait Iberian_Rite_Passed < 1 and Trait Iberian_Rite_Success < 1 and Trait NaturalEnergy > 2` |
+| at the end of the character's turn | +2 | 30% | of Iberian culture · has [Rite of Passage](/Tarnholm/ris-wiki/wiki/traits-r#rite-of-passage) · does not have [Iberian Adult](/Tarnholm/ris-wiki/wiki/traits-i#iberian-adult) · does not have [Exceptional Iberian Adult](/Tarnholm/ris-wiki/wiki/traits-e#exceptional-iberian-adult) (plus hidden conditions) |
 
 </details>
 
@@ -2471,15 +2471,15 @@ Appears on family members — generals, governors, leaders · pulls against [Ens
 > It takes a certain kind of man to see his own people, or worse, his own cousins, and decide that putting them to the sword is the best course of action. This act of infamy has left this man feared, and marked him as a villain among his own kin.
 
 <details>
-<summary>How it is gained — 5 triggers, exterminate population</summary>
+<summary>How it is gained — on exterminating a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| exterminate population | +1 | 100% | `TargetFactionCultureType greek and Trait ExterminatedAllies < 1 and CultureType greek` |
-| exterminate population | +1 | 100% | `TargetFactionCultureType w_hellenistic and Trait ExterminatedAllies < 1 and CultureType w_hellenistic` |
-| exterminate population | +1 | 100% | `TargetFactionCultureType e_hellenistic and Trait ExterminatedAllies < 1 and CultureType e_hellenistic` |
-| exterminate population | +1 | 100% | `TargetFactionCultureType carthaginian and Trait ExterminatedAllies < 1 and CultureType carthaginian` |
-| exterminate population | +1 | 100% | `TargetFactionCultureType roman and Trait ExterminatedAllies < 1 and CultureType roman` |
+| on exterminating a captured city | +1 | 100% | the target faction is of Greek culture · does not have [Exterminated Own Kin](/Tarnholm/ris-wiki/wiki/traits-e#exterminated-own-kin) · of Greek culture |
+| on exterminating a captured city | +1 | 100% | the target faction is of Western Hellenistic culture · does not have [Exterminated Own Kin](/Tarnholm/ris-wiki/wiki/traits-e#exterminated-own-kin) · of Western Hellenistic culture |
+| on exterminating a captured city | +1 | 100% | the target faction is of Eastern Hellenistic culture · does not have [Exterminated Own Kin](/Tarnholm/ris-wiki/wiki/traits-e#exterminated-own-kin) · of Eastern Hellenistic culture |
+| on exterminating a captured city | +1 | 100% | the target faction is of Phoenician culture · does not have [Exterminated Own Kin](/Tarnholm/ris-wiki/wiki/traits-e#exterminated-own-kin) · of Phoenician culture |
+| on exterminating a captured city | +1 | 100% | the target faction is of Roman culture · does not have [Exterminated Own Kin](/Tarnholm/ris-wiki/wiki/traits-e#exterminated-own-kin) · of Roman culture |
 
 </details>
 
@@ -2487,7 +2487,7 @@ Appears on family members — generals, governors, leaders · pulls against [Ens
 
 ### Extroverted
 
-Appears on every character, agents included · **2** levels · pulls against [Socially Awkward](/Tarnholm/ris-wiki/wiki/traits-s#socially-awkward), [Reserved](/Tarnholm/ris-wiki/wiki/traits-r#reserved), [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy), [Distrusts Outsiders](/Tarnholm/ris-wiki/wiki/traits-d#distrusts-outsiders) · at most **80** characters may hold it · cannot fall back below level 3.
+Appears on every character, agents included · **2** levels · pulls against [Socially Awkward](/Tarnholm/ris-wiki/wiki/traits-s#socially-awkward), [Reserved](/Tarnholm/ris-wiki/wiki/traits-r#reserved), [Gloomy](/Tarnholm/ris-wiki/wiki/traits-g#gloomy), [Distrusts Outsiders](/Tarnholm/ris-wiki/wiki/traits-d#distrusts-outsiders) · at most **80** characters may hold it.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -2507,38 +2507,38 @@ Appears on every character, agents included · **2** levels · pulls against [So
 Retinue whose arrival is tied to this trait: [Dyshomilos](/Tarnholm/ris-wiki/wiki/ancillaries-d#dyshomilos), [Lakonian Hounds](/Tarnholm/ris-wiki/wiki/ancillaries-l#lakonian-hounds).
 
 <details>
-<summary>How it is gained — 28 triggers, on coming of age, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 20% | `FatherTrait NaturalCharisma > 3 and Trait NaturalCharisma < 5` |
-| on coming of age | +1 | 10% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy < 3` |
-| on coming of age | +1 | 10% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy > 2` |
-| when offered for marriage | +1 | 20% | `Trait NaturalIntelligence < 3 and Trait NaturalCharisma > 2 and Trait NaturalEnergy < 3` |
-| when offered for marriage | +1 | 10% | `Trait NaturalIntelligence < 3 and Trait NaturalCharisma > 2 and Trait NaturalEnergy > 2` |
-| when offered for marriage | +1 | 5% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy < 3` |
-| when offered for marriage | +1 | 5% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy > 2` |
-| when offered for adoption | +1 | 5% | `Trait NaturalIntelligence < 3 and Trait NaturalCharisma < 3 and Trait NaturalEnergy > 2` |
-| when offered for adoption | +1 | 5% | `Trait NaturalIntelligence < 3 and Trait NaturalCharisma > 2 and Trait NaturalEnergy > 2` |
-| when offered for adoption | +1 | 5% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy < 3` |
-| when offered for adoption | +1 | 5% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy > 2` |
-| lesser general offered for adoption | +1 | 25% | `Trait NaturalIntelligence < 3 and Trait NaturalCharisma > 2 and Trait NaturalEnergy > 2` |
-| lesser general offered for adoption | +1 | 5% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy < 3` |
-| lesser general offered for adoption | +1 | 5% | `Trait NaturalIntelligence > 2 and Trait NaturalCharisma > 2 and Trait NaturalEnergy > 2` |
-| on coming of age | +1 | 5% | `Trait STRating < 1 and Trait Selflessness = 4 and Trait Temperament = 5` |
-| on coming of age | +1 | 5% | `Trait STRating < 1 and Trait Selflessness = 4 and Trait Temperament = 4` |
-| on coming of age | +1 | 5% | `Trait STRating < 1 and Trait Selflessness = 5 and Trait Temperament = 4` |
-| on coming of age | +2 | 30% | `Trait STRating < 1 and Trait Selflessness = 5 and Trait Temperament = 5` |
-| when offered for marriage | +1 | 5% | `Trait STRating < 1 and Trait Selflessness = 4 and Trait Temperament = 4` |
-| when offered for marriage | +1 | 20% | `Trait STRating < 1 and Trait Selflessness = 5 and Trait Temperament = 5` |
-| when offered for adoption | +1 | 5% | `Trait STRating < 1 and Trait Selflessness = 4 and Trait Temperament = 4` |
-| when offered for adoption | +1 | 5% | `Trait STRating < 1 and Trait Selflessness = 5 and Trait Temperament = 4` |
-| when offered for adoption | +1 | 30% | `Trait STRating < 1 and Trait Selflessness = 5 and Trait Temperament = 5` |
-| at the end of the character's turn | +1 | 1% | `Trait Talkative >= 1 and Trait Talkative < 3` |
-| at the end of the character's turn | +1 | 1% | `Trait NaturalCharisma >= 4 and Trait NaturalIntelligence < 4 and Trait Talkative < 3 and RandomPercent < 10` |
-| at the end of the character's turn | +1 | 1% | `Trait Trusting >= 1` |
-| at the end of the character's turn | +1 | 1% | `Trait NonAuthoritarian >= 1` |
-| ending a turn in a settlement | +1 | 1% | `Trait Gregarious < 2 and RemainingMPPercentage > 80 and Trait NaturalCharisma > 3 and Trait Selflessness > 2 and Trait Temperament > 2` |
+| on coming of age | +1 | 20% | hidden conditions only |
+| on coming of age | +1 | 10% | hidden conditions only |
+| on coming of age | +1 | 10% | hidden conditions only |
+| when offered for marriage | +1 | 20% | hidden conditions only |
+| when offered for marriage | +1 | 10% | hidden conditions only |
+| when offered for marriage | +1 | 5% | hidden conditions only |
+| when offered for marriage | +1 | 5% | hidden conditions only |
+| when offered for adoption | +1 | 5% | hidden conditions only |
+| when offered for adoption | +1 | 5% | hidden conditions only |
+| when offered for adoption | +1 | 5% | hidden conditions only |
+| when offered for adoption | +1 | 5% | hidden conditions only |
+| when offered for adoption as a man of the hour | +1 | 25% | hidden conditions only |
+| when offered for adoption as a man of the hour | +1 | 5% | hidden conditions only |
+| when offered for adoption as a man of the hour | +1 | 5% | hidden conditions only |
+| on coming of age | +1 | 5% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| on coming of age | +1 | 5% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| on coming of age | +1 | 5% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| on coming of age | +2 | 30% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for marriage | +1 | 5% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for marriage | +1 | 20% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for adoption | +1 | 5% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for adoption | +1 | 5% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for adoption | +1 | 30% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | has [Loose-lipped](/Tarnholm/ris-wiki/wiki/traits-l#loose-lipped) · has less than level 3 of [Loose-lipped](/Tarnholm/ris-wiki/wiki/traits-l#loose-lipped) |
+| at the end of the character's turn | +1 | 1% | has less than level 3 of [Loose-lipped](/Tarnholm/ris-wiki/wiki/traits-l#loose-lipped) · 10% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 1% | has [No Enemies](/Tarnholm/ris-wiki/wiki/traits-n#no-enemies) |
+| at the end of the character's turn | +1 | 1% | has [Considerate Governor](/Tarnholm/ris-wiki/wiki/traits-c#considerate-governor) |
+| ending a turn in a settlement | +1 | 1% | has less than level 2 of [Extroverted](/Tarnholm/ris-wiki/wiki/traits-e#extroverted) · over 80% of his movement left (plus hidden conditions) |
 
 </details>
 
@@ -2553,12 +2553,12 @@ Appears on family members — generals, governors, leaders.
 > Believing it to be the future royal seat of the Pontic Kingdom, this man looks toward the wealthy port of Sinope with an insatiable ambition, directing all state resources toward its conquest.
 
 <details>
-<summary>How it is gained — 2 triggers, on capturing a settlement, at the end of the character's turn</summary>
+<summary>How it is gained — on capturing a settlement, at the end of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on capturing a settlement | +1 | 100% | `SettlementName Sinope and Trait Ambition_Sinope = 1` |
-| at the end of the character's turn | +1 | 100% | `FactionType pontus and Trait Ambition_Sinope = 0 and IsFactionLeader and not I_SettlementOwner Sinope = pontus` |
+| on capturing a settlement | +1 | 100% | in Sinope · has [Eye On Sinope](/Tarnholm/ris-wiki/wiki/traits-e#eye-on-sinope) |
+| at the end of the character's turn | +1 | 100% | belongs to Pontus · does not have [Eye On Sinope](/Tarnholm/ris-wiki/wiki/traits-e#eye-on-sinope) · is the faction leader · Sinope is not held by Pontus |
 
 </details>
 

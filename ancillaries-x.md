@@ -21,11 +21,11 @@
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, hire mercenaries</summary>
+<summary>How it is gained — on hiring mercenaries</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| hire mercenaries | 40% | `not InBarbarianLands and FactionType carthage and IsGeneral and I_TurnNumber >=  1 and I_TurnNumber <=  80` |
+| on hiring mercenaries | 40% | not in barbarian lands · belongs to Carthage · is a general · from turn 1 on · up to turn 80 |
 
 </details>
 
@@ -42,12 +42,12 @@
 Acquisition is tied to traits: [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts), [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured).
 
 <details>
-<summary>How it is gained — 2 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Military > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and Attribute Command >= 2 and Trait Scholarly >= 2 and not FactionwideAncillaryExists Anabasis` |
-| ending a turn in a settlement | 1% | `Trait Scholarly > 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and Attribute Command >= 2 and not FactionwideAncillaryExists Anabasis` |
+| ending a turn in a settlement | 1% | has [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) · over 90% of his movement left · the settlement has Small School (Civic) or better · Command 2 or more · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · no one in his faction has [Xenophon - Anabasis](/Tarnholm/ris-wiki/wiki/ancillaries-x#xenophon-anabasis) |
+| ending a turn in a settlement | 1% | has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · over 90% of his movement left · the settlement has Small School (Civic) or better · Command 2 or more · no one in his faction has [Xenophon - Anabasis](/Tarnholm/ris-wiki/wiki/ancillaries-x#xenophon-anabasis) |
 
 </details>
 
@@ -64,11 +64,11 @@ Acquisition is tied to traits: [Interested in Military Arts](/Tarnholm/ris-wiki/
 Acquisition is tied to the trait: [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences).
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Sciences > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= academy and not FactionwideAncillaryExists Oikonomikos` |
+| ending a turn in a settlement | 1% | has [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences) · over 90% of his movement left · the settlement has Small School (Civic) or better · no one in his faction has [Xenophon - Oikonomikos](/Tarnholm/ris-wiki/wiki/ancillaries-x#xenophon-oikonomikos) |
 
 </details>
 
@@ -85,11 +85,11 @@ Acquisition is tied to the trait: [Likes Sciences](/Tarnholm/ris-wiki/wiki/trait
 Acquisition is tied to the trait: [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts).
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | `Trait Interested_Military > 0 and RemainingMPPercentage > 90 and SettlementBuildingExists >= scriptorium and not FactionwideAncillaryExists Hippikes` |
+| ending a turn in a settlement | 1% | has [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) · over 90% of his movement left · the settlement has Academy (Civic) or better · no one in his faction has [Xenophon - Peri Hippikes](/Tarnholm/ris-wiki/wiki/ancillaries-x#xenophon-peri-hippikes) |
 
 </details>
 

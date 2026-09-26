@@ -32,11 +32,9 @@ We hear even less about Phrygian cavalry, but there is no doubt that they existe
 |   · defence skill | 17 | `████······` 36% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | impetuous | |
-| Training | highly_trained | |
-| Recruitment cost | 2,373 dn | `██████····` 64% |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Highly trained | |
 | Upkeep per turn | 637 dn | `█████·····` 50% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -46,8 +44,6 @@ We hear even less about Phrygian cavalry, but there is no doubt that they existe
 | Charge bonus | 26 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | — |
 
 ### Defence
 
@@ -57,32 +53,32 @@ We hear even less about Phrygian cavalry, but there is no doubt that they existe
 | Armour | 2 | — |
 | Defence skill | 17 | — |
 | Shield | 2 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | -1 / 0 / -7 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.84 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -99,8 +95,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Aizanitis](/Tarnholm/ris-wiki/wiki/regions-Aizanitis) · [Anatolike Phrygia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Phrygia) · [Charonia](/Tarnholm/ris-wiki/wiki/regions-Charonia) · [Dorylaia](/Tarnholm/ris-wiki/wiki/regions-Dorylaia) · [Korbeous](/Tarnholm/ris-wiki/wiki/regions-Korbeous) · [Megale Phrygia](/Tarnholm/ris-wiki/wiki/regions-Megale_Phrygia) · [Mlaundos](/Tarnholm/ris-wiki/wiki/regions-Mlaundos) · [Orgasia](/Tarnholm/ris-wiki/wiki/regions-Orgasia) · [Paroreia Phrygia](/Tarnholm/ris-wiki/wiki/regions-Paroreia_Phrygia) · [Pessinountis](/Tarnholm/ris-wiki/wiki/regions-Pessinountis) · [Synnadia](/Tarnholm/ris-wiki/wiki/regions-Synnadia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

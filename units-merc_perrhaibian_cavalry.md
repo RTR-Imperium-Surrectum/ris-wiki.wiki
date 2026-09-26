@@ -32,11 +32,9 @@ On the other side of the Eastern Mediterranean, in Sidon in Phoenicia, a city mu
 |   · defence skill | 13 | `█·········` 14% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | normal | |
-| Training | untrained | |
-| Recruitment cost | 2,367 dn | `██████····` 64% |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Upkeep per turn | 635 dn | `█████·····` 50% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -49,8 +47,7 @@ On the other side of the Eastern Mediterranean, in Sidon in Phoenicia, a city mu
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -60,32 +57,32 @@ On the other side of the Eastern Mediterranean, in Sidon in Phoenicia, a city mu
 | Armour | 3 | — |
 | Defence skill | 13 | — |
 | Shield | 2 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | light horse |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -4 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 2.87 |
-| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
-| Men per unit | 30 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -104,8 +101,5 @@ Some pools additionally restrict it to [Ptolemaic Empire](/Tarnholm/ris-wiki/wik
 [Achaia Phthiotis](/Tarnholm/ris-wiki/wiki/regions-Achaia_Phthiotis) · [Arka](/Tarnholm/ris-wiki/wiki/regions-Arka) · [Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat) · [Beruta](/Tarnholm/ris-wiki/wiki/regions-Beruta) · [Dolopia-Oitaia](/Tarnholm/ris-wiki/wiki/regions-Dolopia-Oitaia) · [Gebal](/Tarnholm/ris-wiki/wiki/regions-Gebal) · [Halikarnassia](/Tarnholm/ris-wiki/wiki/regions-Halikarnassia) · [Histiaiotis](/Tarnholm/ris-wiki/wiki/regions-Histiaiotis) · [Kitiy](/Tarnholm/ris-wiki/wiki/regions-Kitiy) · [Magnesia](/Tarnholm/ris-wiki/wiki/regions-Magnesia) · [Malis-Ainis](/Tarnholm/ris-wiki/wiki/regions-Malis-Ainis) · [Opountia Lokris](/Tarnholm/ris-wiki/wiki/regions-Opountia_Lokris) · [Pelasgiotis](/Tarnholm/ris-wiki/wiki/regions-Pelasgiotis) · [Perrhaibia](/Tarnholm/ris-wiki/wiki/regions-Perrhaibia) · [Phokis-Doris](/Tarnholm/ris-wiki/wiki/regions-Phokis-Doris) · [Pytho](/Tarnholm/ris-wiki/wiki/regions-Pytho) · [Thessalia](/Tarnholm/ris-wiki/wiki/regions-Thessalia) · [Thessaliotis](/Tarnholm/ris-wiki/wiki/regions-Thessaliotis) · [Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun) · [Zur](/Tarnholm/ris-wiki/wiki/regions-Zur)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

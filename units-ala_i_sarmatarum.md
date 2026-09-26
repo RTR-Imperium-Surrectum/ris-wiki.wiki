@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ala_i_sarmatarum_info.png" alt="Ala I Sarmatarum info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ala_i_sarmatarum.png" alt="Ala I Sarmatarum unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
 ## Description
 
@@ -14,6 +14,7 @@ Cassius Dio (Historiarum Romanorum quae Supersunt LXXI.xvi.2) records that 5,500
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 38 | `██████████` 98% |
 | Defence | 36 | `██████····` 62% |
@@ -21,8 +22,8 @@ Cassius Dio (Historiarum Romanorum quae Supersunt LXXI.xvi.2) records that 5,500
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 3,870 dn | `█████████·` 91% |
 | Upkeep per turn | 1,558 dn | `██████████` 99% |
 | Turns to recruit | 16 |  |
@@ -37,8 +38,6 @@ Cassius Dio (Historiarum Romanorum quae Supersunt LXXI.xvi.2) records that 5,500
 | Charge bonus | 38 | 28 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -48,34 +47,35 @@ Cassius Dio (Historiarum Romanorum quae Supersunt LXXI.xvi.2) records that 5,500
 | Armour | 20 | — |
 | Defence skill | 16 | — |
 | Shield | 0 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 9 |
+| Hit points | 1 |
 | Mount | horse cataphract |
 | Ground: scrub / sand / forest / snow | -7 / -1 / -8 / -1 |
-| Heat penalty | 5 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 5 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina · Powerful charge
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `no_custom`, `very_hardy`, `power_charge`
-
-</details>
 
 ## Who can recruit it
 
-_No recruitment route for this unit was found in the building files._
+This unit cannot be recruited from any building.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

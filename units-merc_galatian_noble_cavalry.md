@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
 ## Description
 
@@ -16,6 +16,7 @@ These wealthy noblemen form a heavily armoured and expensive cavalry unit that i
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 29 | `█████████·` 88% |
 | Defence | 44 | `█████████·` 85% |
@@ -23,11 +24,9 @@ These wealthy noblemen form a heavily armoured and expensive cavalry unit that i
 |   · defence skill | 26 | `████████··` 78% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 14 | `████████··` 79% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 4,550 dn | `█████████·` 94% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 1,221 dn | `██████████` 96% |
-| Turns to recruit | 4 |  |
 
 ### Weapons
 
@@ -40,8 +39,7 @@ These wealthy noblemen form a heavily armoured and expensive cavalry unit that i
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | — |
 
 ### Defence
 
@@ -51,31 +49,32 @@ These wealthy noblemen form a heavily armoured and expensive cavalry unit that i
 | Armour | 15 | — |
 | Defence skill | 26 | — |
 | Shield | 3 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 8 |
+| Hit points | 1 |
 | Mount | medium horse |
 | Ground: scrub / sand / forest / snow | -1 / -1 / -5 / -1 |
-| Heat penalty | 5 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2 x 4.8 / 3 x 7.2 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Wedge |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 5 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina · Powerful charge
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`, `power_charge`
-
-</details>
 
 ## Where to hire it
 
@@ -86,7 +85,7 @@ offered by **5 pools** covering **9 regions**, at **6,744–7,506 dn** to hire a
 
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
-Some pools additionally restrict it to [Asti](/Tarnholm/ris-wiki/wiki/factions-asti) · [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) · [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Asti](/Tarnholm/ris-wiki/wiki/factions-asti) · [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) · [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 9 regions where this unit appears in a mercenary pool</summary>
@@ -94,8 +93,5 @@ Some pools additionally restrict it to [Asti](/Tarnholm/ris-wiki/wiki/factions-a
 [Anatolike Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Tolistobogia) · [Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia) · [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) · [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) · [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) · [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria) · [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia) · [Tolistobogia](/Tarnholm/ris-wiki/wiki/regions-Tolistobogia) · [Trokmia](/Tarnholm/ris-wiki/wiki/regions-Trokmia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

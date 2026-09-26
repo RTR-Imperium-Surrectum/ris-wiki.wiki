@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** heavy · **Category:** infantry
+**Class:** heavy · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -16,6 +16,7 @@ These formidable warriors are recruited from the Salluvii, a powerful tribe lead
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 20 | `███████···` 74% |
 | Defence | 41 | `████████··` 77% |
@@ -23,11 +24,9 @@ These formidable warriors are recruited from the Salluvii, a powerful tribe lead
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | untrained | |
-| Recruitment cost | 2,961 dn | `████████··` 83% |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Upkeep per turn | 722 dn | `███████···` 69% |
-| Turns to recruit | 4 |  |
 
 ### Weapons
 
@@ -42,8 +41,7 @@ These formidable warriors are recruited from the Salluvii, a powerful tribe lead
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | — |
 
 ### Defence
 
@@ -53,30 +51,32 @@ These formidable warriors are recruited from the Salluvii, a powerful tribe lead
 | Armour | 14 | — |
 | Defence skill | 22 | — |
 | Shield | 5 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -2 / 0 / -2 |
-| Heat penalty | 4 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 4 |
+| Collision mass per man (1.0 is normal) | 1.33 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -93,8 +93,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Avaticia](/Tarnholm/ris-wiki/wiki/regions-Avaticia) · [Deciatia](/Tarnholm/ris-wiki/wiki/regions-Deciatia) · [Hellenike Arekomikia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Arekomikia) · [Hellenike Dekiataia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Dekiataia) · [Oxybia](/Tarnholm/ris-wiki/wiki/regions-Oxybia) · [Salluvia](/Tarnholm/ris-wiki/wiki/regions-Salluvia) · [Segobrigia](/Tarnholm/ris-wiki/wiki/regions-Segobrigia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

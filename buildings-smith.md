@@ -32,8 +32,6 @@ Blacksmiths in RIS do not confer weapon or armour bonuses without access to spec
 
 Note that you just need the resource in the region, you don't need to build up that resource's specific exploitation chain, just the blacksmith. This building also provides income, increased further when coal or iron are present, or an iron supply has been built. Special attack bonuses (for slingers and ships) come from the port buildings instead (with timber or hemp). The top tier is also where you recruit artillery from, if your faction has access to them.
 
-_Wording varies by culture: 2 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 2,500 denarii |
@@ -43,19 +41,10 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Barter or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
-- Government Building
-- the region has the iron resource — or — anywhere in your empire has the hidden resource `iron_supply_built` — or — the region has the copper resource — or — the region has the coal resource — or — the region has the flax resource — or — the region has the livestock resource (`blacksmith_requirements`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market trader and nobuilding and no_other_heavy_ind and requires_gov and blacksmith_requirements`
-
-</details>
+- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Only one heavy industry building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron), [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), [Coal](/Tarnholm/ris-wiki/wiki/goods-coal), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax) or [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire
 
 **What it does**
 
@@ -63,14 +52,14 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - -2 public order (happiness)
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in some circumstances</summary>
 
-- improves simple weapons (1) — only when `iron_building_supply or resource coal`
-- improves bladed weapons (1) — only when `iron_building_supply or resource coal`
-- improves missile weapons (1) — only when `iron_building_supply or resource coal`
-- improves armour (1) — only when `resource flax or resource livestock or copper_building_supply`
-- Weapon bonusses due to resources: coal, iron — only when `iron_building_supply or resource coal`
-- Armour bonus due to resources: livestock (leather), flax (linothorax), copper — only when `resource flax or resource livestock or copper_building_supply`
+- improves simple weapons (1) — only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Coal](/Tarnholm/ris-wiki/wiki/goods-coal), or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire
+- improves bladed weapons (1) — only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Coal](/Tarnholm/ris-wiki/wiki/goods-coal), or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire
+- improves missile weapons (1) — only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Coal](/Tarnholm/ris-wiki/wiki/goods-coal), or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire
+- improves armour (1) — only when the region has [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), or [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built somewhere in your empire
+- Weapon bonusses due to resources: coal, iron — only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Coal](/Tarnholm/ris-wiki/wiki/goods-coal), or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire
+- Armour bonus due to resources: livestock (leather), flax (linothorax), copper — only when the region has [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) or [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), or [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built somewhere in your empire
 
 </details>
 
@@ -92,8 +81,6 @@ Special attack bonuses (for slingers and ships) do not come from the blacksmith 
 
 The top tier of the blacksmith line is also where you recruit artillery from, if your faction has access to it.
 
-_Wording varies by culture: 8 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 4,500 denarii |
@@ -103,19 +90,10 @@ _Wording varies by culture: 8 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Market or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
-- Government Building
-- the region has the iron resource — or — anywhere in your empire has the hidden resource `iron_supply_built` — or — the region has the copper resource — or — the region has the coal resource — or — the region has the flax resource — or — the region has the livestock resource (`blacksmith_requirements`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market market and nobuilding and no_other_heavy_ind and requires_gov and blacksmith_requirements`
-
-</details>
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Only one heavy industry building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron), [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), [Coal](/Tarnholm/ris-wiki/wiki/goods-coal), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax) or [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire
 
 **What it does**
 
@@ -123,18 +101,18 @@ _Wording varies by culture: 8 versions of this description exist in the game fil
 - -3 public order (happiness)
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in some circumstances</summary>
 
-- improves simple weapons (1) — only when `iron_building_supply or resource coal`
-- improves bladed weapons (1) — only when `iron_building_supply or resource coal`
-- improves missile weapons (1) — only when `iron_building_supply or resource coal`
-- improves armour (1) — only when `resource flax or resource livestock or copper_building_supply or iron_building_supply`
-- Weapon bonusses due to resources: coal, iron — only when `iron_building_supply or resource coal`
-- Armour bonus due to resources: livestock (leather), flax (linothorax), iron, copper — only when `resource flax or resource livestock or copper_building_supply or iron_building_supply`
+- improves simple weapons (1) — only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Coal](/Tarnholm/ris-wiki/wiki/goods-coal), or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire
+- improves bladed weapons (1) — only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Coal](/Tarnholm/ris-wiki/wiki/goods-coal), or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire
+- improves missile weapons (1) — only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Coal](/Tarnholm/ris-wiki/wiki/goods-coal), or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire
+- improves armour (1) — only when the region has [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Iron](/Tarnholm/ris-wiki/wiki/goods-iron), or [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire
+- Weapon bonusses due to resources: coal, iron — only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Coal](/Tarnholm/ris-wiki/wiki/goods-coal), or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire
+- Armour bonus due to resources: livestock (leather), flax (linothorax), iron, copper — only when the region has [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Iron](/Tarnholm/ris-wiki/wiki/goods-iron), or [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire
 
 </details>
 
-**Recruitment** — unlocks 2 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 2 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 - Ballistas (3 experience)
 - Lithoboloi (3 experience)
@@ -153,8 +131,6 @@ Blacksmiths in RIS do not confer weapon or armour bonuses without access to spec
 
 Note that you just need the resource in the region, you don't need to build up that resource's exploitation chain, just the blacksmith. This building also provides income, increased when coal or iron are present, or an iron supply has been built. Special attack bonuses (for slingers and ships) come from the port buildings instead (with timber or hemp). The top tier is also where you recruit artillery from, if your faction has access to them.
 
-_Wording varies by culture: 3 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 9,000 denarii |
@@ -163,19 +139,10 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- no building tagged `heavy_ind` is built or queued here (`no_other_heavy_ind`)
-- Government Building
-- the region has the iron resource — or — anywhere in your empire has the hidden resource `iron_supply_built` — or — the region has the copper resource — or — the region has the coal resource — or — the region has the flax resource — or — the region has the livestock resource (`blacksmith_requirements`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market forum and nobuilding and no_other_heavy_ind and requires_gov and blacksmith_requirements`
-
-</details>
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Only one heavy industry building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron), [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), [Coal](/Tarnholm/ris-wiki/wiki/goods-coal), [Flax](/Tarnholm/ris-wiki/wiki/goods-flax) or [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire
 
 **What it does**
 
@@ -184,42 +151,27 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - -4 public order (happiness)
 
 <details>
-<summary>Show 12 effects that apply only in the circumstances shown</summary>
+<summary>Show 12 effects that apply only in some circumstances</summary>
 
-- improves simple weapons (1) — only when `iron_building_supply and not resource coal`
-- improves simple weapons (1) — only when `not iron_building_supply and resource coal`
-- improves simple weapons (2) — only when `iron_building_supply and resource coal`
-- improves bladed weapons (1) — only when `iron_building_supply and not resource coal`
-- improves bladed weapons (1) — only when `not iron_building_supply and resource coal`
-- improves bladed weapons (2) — only when `iron_building_supply and resource coal`
-- improves missile weapons (1) — only when `iron_building_supply or resource coal`
-- improves armour (1) — only when `resource flax or resource livestock or copper_building_supply or iron_building_supply`
-- Weapon bonusses due to resources: coal, iron — only when `iron_building_supply and not resource coal`
-- Weapon bonusses due to resources: coal, iron — only when `not iron_building_supply and resource coal`
-- Weapon bonusses due to both resources: coal and iron (having both gives melee weapon attacks +2) — only when `iron_building_supply and resource coal`
-- Armour bonus due to resources: livestock (leather), flax (linothorax), iron, copper — only when `resource flax or resource livestock or copper_building_supply or iron_building_supply`
+- improves simple weapons (1) — only when either the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire, and the region has no [Coal](/Tarnholm/ris-wiki/wiki/goods-coal)
+- improves simple weapons (1) — only when the region has no [Iron](/Tarnholm/ris-wiki/wiki/goods-iron), no [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built anywhere in your empire and the region has [Coal](/Tarnholm/ris-wiki/wiki/goods-coal)
+- improves simple weapons (2) — only when either the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire, and the region has [Coal](/Tarnholm/ris-wiki/wiki/goods-coal)
+- improves bladed weapons (1) — only when either the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire, and the region has no [Coal](/Tarnholm/ris-wiki/wiki/goods-coal)
+- improves bladed weapons (1) — only when the region has no [Iron](/Tarnholm/ris-wiki/wiki/goods-iron), no [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built anywhere in your empire and the region has [Coal](/Tarnholm/ris-wiki/wiki/goods-coal)
+- improves bladed weapons (2) — only when either the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire, and the region has [Coal](/Tarnholm/ris-wiki/wiki/goods-coal)
+- improves missile weapons (1) — only when the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Coal](/Tarnholm/ris-wiki/wiki/goods-coal), or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire
+- improves armour (1) — only when the region has [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Iron](/Tarnholm/ris-wiki/wiki/goods-iron), or [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire
+- Weapon bonusses due to resources: coal, iron — only when either the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire, and the region has no [Coal](/Tarnholm/ris-wiki/wiki/goods-coal)
+- Weapon bonusses due to resources: coal, iron — only when the region has no [Iron](/Tarnholm/ris-wiki/wiki/goods-iron), no [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built anywhere in your empire and the region has [Coal](/Tarnholm/ris-wiki/wiki/goods-coal)
+- Weapon bonusses due to both resources: coal and iron (having both gives melee weapon attacks +2) — only when either the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire, and the region has [Coal](/Tarnholm/ris-wiki/wiki/goods-coal)
+- Armour bonus due to resources: livestock (leather), flax (linothorax), iron, copper — only when the region has [Flax](/Tarnholm/ris-wiki/wiki/goods-flax), [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock), [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Iron](/Tarnholm/ris-wiki/wiki/goods-iron), or [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire
 
 </details>
 
-**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 - Ballistas (3 experience)
 - Large Lithoboloi (3 experience)
 - Lithoboloi (3 experience)
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (6)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `blacksmith_requirements` | `resource iron or hidden_resource iron_supply_built factionwide or resource copper or resource coal or resource flax or resource livestock` |
-| `copper_building_supply` | `resource copper or hidden_resource copper_supply_built factionwide` |
-| `iron_building_supply` | `resource iron or hidden_resource iron_supply_built factionwide` |
-| `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

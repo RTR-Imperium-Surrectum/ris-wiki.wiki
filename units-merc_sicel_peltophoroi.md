@@ -24,7 +24,7 @@ This Sicel element is especially present on the selected shield designs, which h
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 16 | `█·········` 10% |
@@ -32,11 +32,9 @@ This Sicel element is especially present on the selected shield designs, which h
 |   · defence skill | 12 | `█·········` 10% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 6 | `█·········` 6% |
-| Discipline | low | |
-| Training | untrained | |
-| Recruitment cost | 1,406 dn | `█·········` 14% |
+| Discipline | Low | |
+| Training | Untrained | |
 | Upkeep per turn | 343 dn | `█·········` 12% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -49,8 +47,7 @@ This Sicel element is especially present on the selected shield designs, which h
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -60,31 +57,32 @@ This Sicel element is especially present on the selected shield designs, which h
 | Armour | 1 | — |
 | Defence skill | 12 | — |
 | Shield | 3 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 8 / 0 / 8 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.87 |
-| Formation: close / loose | 1 x 2.4 / 1.8 x 4.32 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.87 |
+| Spacing between men: close / loose | 1 × 2.4 m / 1.8 × 4.32 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -101,8 +99,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas) · [Anatolike Sikelia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Sikelia) · [Arik](/Tarnholm/ris-wiki/wiki/regions-Arik) · [Dirphysia](/Tarnholm/ris-wiki/wiki/regions-Dirphysia) · [Dytike Sikania](/Tarnholm/ris-wiki/wiki/regions-Dytike_Sikania) · [Elymia](/Tarnholm/ris-wiki/wiki/regions-Elymia) · [Epikrateia](/Tarnholm/ris-wiki/wiki/regions-Epikrateia) · [Euboia](/Tarnholm/ris-wiki/wiki/regions-Euboia) · [Hipparia](/Tarnholm/ris-wiki/wiki/regions-Hipparia) · [Histiaia](/Tarnholm/ris-wiki/wiki/regions-Histiaia) · [Katania](/Tarnholm/ris-wiki/wiki/regions-Katania) · [Maleth](/Tarnholm/ris-wiki/wiki/regions-Maleth) · [Mamertina](/Tarnholm/ris-wiki/wiki/regions-Mamertina) · [Notia Sikania](/Tarnholm/ris-wiki/wiki/regions-Notia_Sikania) · [Sikania](/Tarnholm/ris-wiki/wiki/regions-Sikania) · [Sikelia](/Tarnholm/ris-wiki/wiki/regions-Sikelia) · [Trinakria](/Tarnholm/ris-wiki/wiki/regions-Trinakria) · [Tyndaritis](/Tarnholm/ris-wiki/wiki/regions-Tyndaritis) · [Xouthia](/Tarnholm/ris-wiki/wiki/regions-Xouthia) · [Ziz](/Tarnholm/ris-wiki/wiki/regions-Ziz)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

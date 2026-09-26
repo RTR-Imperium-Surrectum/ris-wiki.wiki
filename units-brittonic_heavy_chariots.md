@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_chariots_info.png" alt="Brittonic Heavy Chariots info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_heavy_chariots.png" alt="Brittonic Heavy Chariots unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 12
 
 ## Description
 
@@ -14,6 +14,7 @@ The heavy chariot crew does not hesitate to engage in melee if so commanded, as 
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 12 | `█·········` 6% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 25 | `███·······` 29% |
@@ -21,8 +22,8 @@ The heavy chariot crew does not hesitate to engage in melee if so commanded, as 
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 7,226 dn | `██████████` 99% |
 | Upkeep per turn | 793 dn | `████████··` 77% |
 | Turns to recruit | 4 |  |
@@ -40,8 +41,7 @@ The heavy chariot crew does not hesitate to engage in melee if so commanded, as 
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | launching |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | May throw men into the air |
 
 ### Defence
 
@@ -51,32 +51,33 @@ The heavy chariot crew does not hesitate to engage in melee if so commanded, as 
 | Armour | 5 | 14 |
 | Defence skill | 15 | 2 |
 | Shield | 5 | — |
-| Material | leather | flesh |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 4 |
+| Hit points | 1 · barbarian heavy chariot 4 |
 | Mount | barbarian heavy chariot |
-| Bonus against mounts | horse -35, chariot -35 |
+| Modifier against mounts | horse -35 · chariot -35 |
 | Ground: scrub / sand / forest / snow | -7 / -3 / -8 / -3 |
-| Heat penalty | 2 |
 | Charge distance | 60 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 10 x 12 / 15 x 18 · 2 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Spacing between men: close / loose | 10 × 12 m / 15 × 18 m |
+| Default ranks | 2 |
+
+</details>
 
 
 **In battle:** Frighten nearby enemy infantry
 
-<details>
-<summary>The full attribute list (2)</summary>
-
-`sea_faring`, `frighten_foot`
-
-</details>
 
 ## Who can recruit it
 

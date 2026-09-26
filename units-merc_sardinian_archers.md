@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** missile · **Category:** infantry
+**Class:** missile · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -16,6 +16,7 @@ The Sardi tribes were the fiercely independent, indigenous inhabitants of Sardin
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 6 | `███·······` 29% |
 | Defence | 34 | `██████····` 56% |
@@ -23,11 +24,9 @@ The Sardi tribes were the fiercely independent, indigenous inhabitants of Sardin
 |   · defence skill | 26 | `████████··` 78% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 9 | `███·······` 27% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 2,196 dn | `██████····` 56% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 536 dn | `██········` 24% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -42,8 +41,6 @@ The Sardi tribes were the fiercely independent, indigenous inhabitants of Sardin
 | Projectile | arrow | — |
 | Range | 120 | — |
 | Ammunition | 25 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -53,31 +50,33 @@ The Sardi tribes were the fiercely independent, indigenous inhabitants of Sardin
 | Armour | 5 | — |
 | Defence skill | 26 | — |
 | Shield | 3 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
-| Bonus against mounts | elephant -1 |
+| Hit points | 1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.98 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -88,7 +87,7 @@ offered by **3 pools** covering **11 regions**, at **3,148–3,511 dn** to hire 
 
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
-Some pools additionally restrict it to [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable).
+Some pools additionally restrict it to [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable).
 
 <details>
 <summary>The 11 regions where this unit appears in a mercenary pool</summary>
@@ -96,8 +95,5 @@ Some pools additionally restrict it to [Seleucid Empire](/Tarnholm/ris-wiki/wiki
 [Balaria](/Tarnholm/ris-wiki/wiki/regions-Balaria) · [Corsica](/Tarnholm/ris-wiki/wiki/regions-Corsica) · [Corsicosardinia](/Tarnholm/ris-wiki/wiki/regions-Corsicosardinia) · [Iliensia](/Tarnholm/ris-wiki/wiki/regions-Iliensia) · [Karaly](/Tarnholm/ris-wiki/wiki/regions-Karaly) · [Kyrnos](/Tarnholm/ris-wiki/wiki/regions-Kyrnos) · [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) · [Olbiana-Sardinia](/Tarnholm/ris-wiki/wiki/regions-Olbiana-Sardinia) · [Qart-Khadasht biShardana](/Tarnholm/ris-wiki/wiki/regions-Qart-Khadasht_biShardana) · [Sulky](/Tarnholm/ris-wiki/wiki/regions-Sulky) · [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

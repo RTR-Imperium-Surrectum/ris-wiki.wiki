@@ -8,28 +8,27 @@
 
 | | |
 |---|---|
-| Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
+| Kind | **Traded good** |
 | Tier | **3** |
 | Trade value | **1** |
-| Groups | _none declared_ |
 
 ## What it does
 
 
 - **Lets you build** — 3 building levels: [Sulphur Mine (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry), [Extensive Sulphur Mine (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry), [Sulphur Fumigant Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-sulphur_industry)
-- **Numeric effects where it is present** — farming level +2 (Farms); farming level +3 (Farms+1); farming level +4 (Farms+2); farming level +5 (Farms+3); farming level +6 (Farms+4); population health +3 (Physician's Clinics (Healing)); population health +4 to +5 (Healing Sanctuary (Healing))
-- **Numeric effects it withholds** — these are granted only where it is absent: farming level +1 (Farms); farming level +2 (Farms+1); farming level +3 (Farms+2); farming level +4 (Farms+3); farming level +5 (Farms+4); population health +2 (Physician's Clinics (Healing)); population health +3 to +4 (Healing Sanctuary (Healing))
+- **Bonuses where it is present** — farming level +2 (Farms); farming level +3 (Farms+1); farming level +4 (Farms+2); farming level +5 (Farms+3); farming level +6 (Farms+4); population health +3 (Physician's Clinics (Healing)); population health +4 to +5 (Healing Sanctuary (Healing))
+- **Bonuses only where it is absent** — farming level +1 (Farms); farming level +2 (Farms+1); farming level +3 (Farms+2); farming level +4 (Farms+3); farming level +5 (Farms+4); population health +2 (Physician's Clinics (Healing)); population health +3 to +4 (Healing Sanctuary (Healing))
 
 ## Where it is found
 
-**35** markers on the map, 58 in total quantity, across **35** regions.
+**35** sites on the map, 58 in total quantity, across **35** regions.
 
 <details>
 <summary>Who holds those regions at the campaign start (13 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
-| Rebels | 12 |
+| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 12 |
 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 6 |
 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 5 |
 | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 2 |
@@ -53,26 +52,26 @@
 | [Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas) | 4 | [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) |
 | [Tyndaritis](/Tarnholm/ris-wiki/wiki/regions-Tyndaritis) | 4 | [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) |
 | [Dytike Kyklades](/Tarnholm/ris-wiki/wiki/regions-Dytike_Kyklades) | 3 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
-| [Onuba](/Tarnholm/ris-wiki/wiki/regions-Onuba) | 3 | Rebels |
+| [Onuba](/Tarnholm/ris-wiki/wiki/regions-Onuba) | 3 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Arbelitis](/Tarnholm/ris-wiki/wiki/regions-Arbelitis) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
-| [Boreia Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Paphlagonia) | 2 | Rebels |
-| [Condrusia-Segnia](/Tarnholm/ris-wiki/wiki/regions-Condrusia-Segnia) | 2 | Rebels |
-| [Contestania Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Contestania_Occidentalis) | 2 | Rebels |
+| [Boreia Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Paphlagonia) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Condrusia-Segnia](/Tarnholm/ris-wiki/wiki/regions-Condrusia-Segnia) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Contestania Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Contestania_Occidentalis) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Erythra Thalassa](/Tarnholm/ris-wiki/wiki/regions-Erythra_Thalassa) | 2 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Idoumaia](/Tarnholm/ris-wiki/wiki/regions-Idoumaia) | 2 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
-| [Massylia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Massylia_Meridionalis) | 2 | Rebels |
-| [Musulamia](/Tarnholm/ris-wiki/wiki/regions-Musulamia) | 2 | Rebels |
+| [Massylia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Massylia_Meridionalis) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Musulamia](/Tarnholm/ris-wiki/wiki/regions-Musulamia) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Pandoouia](/Tarnholm/ris-wiki/wiki/regions-Pandoouia) | 2 | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) |
 | [Parthenope](/Tarnholm/ris-wiki/wiki/regions-Parthenope) | 2 | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) |
-| [Sikelia](/Tarnholm/ris-wiki/wiki/regions-Sikelia) | 2 | Rebels |
+| [Sikelia](/Tarnholm/ris-wiki/wiki/regions-Sikelia) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Sipylos](/Tarnholm/ris-wiki/wiki/regions-Sipylos) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Sogdiane) | 2 | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) |
 | [Ager Gallicus](/Tarnholm/ris-wiki/wiki/regions-Ager_Gallicus) | 1 | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) |
-| [Ano Aithiopia](/Tarnholm/ris-wiki/wiki/regions-Ano_Aithiopia) | 1 | Rebels |
+| [Ano Aithiopia](/Tarnholm/ris-wiki/wiki/regions-Ano_Aithiopia) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Aspasia](/Tarnholm/ris-wiki/wiki/regions-Aspasia) | 1 | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) |
-| [Chorzene](/Tarnholm/ris-wiki/wiki/regions-Chorzene) | 1 | Rebels |
+| [Chorzene](/Tarnholm/ris-wiki/wiki/regions-Chorzene) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Drangiane](/Tarnholm/ris-wiki/wiki/regions-Drangiane) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
-| [Ergavicia](/Tarnholm/ris-wiki/wiki/regions-Ergavicia) | 1 | Rebels |
+| [Ergavicia](/Tarnholm/ris-wiki/wiki/regions-Ergavicia) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Gadaris](/Tarnholm/ris-wiki/wiki/regions-Gadaris) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Homeritis](/Tarnholm/ris-wiki/wiki/regions-Homeritis) | 1 | [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) |
 | [Kos](/Tarnholm/ris-wiki/wiki/regions-Kos) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
@@ -80,11 +79,11 @@
 | [Megale Armenia](/Tarnholm/ris-wiki/wiki/regions-Megale_Armenia) | 1 | [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) |
 | [Methymnia](/Tarnholm/ris-wiki/wiki/regions-Methymnia) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Notia Karmania](/Tarnholm/ris-wiki/wiki/regions-Notia_Karmania) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
-| [Rhatacensia](/Tarnholm/ris-wiki/wiki/regions-Rhatacensia) | 1 | Rebels |
+| [Rhatacensia](/Tarnholm/ris-wiki/wiki/regions-Rhatacensia) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Sequania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Orientalis) | 1 | [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani) |
 | [Sousiane](/Tarnholm/ris-wiki/wiki/regions-Sousiane) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Vellavia-Eleutetia](/Tarnholm/ris-wiki/wiki/regions-Vellavia-Eleutetia) | 1 | [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni) |
-| [Veragria](/Tarnholm/ris-wiki/wiki/regions-Veragria) | 1 | Rebels |
+| [Veragria](/Tarnholm/ris-wiki/wiki/regions-Veragria) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 
 </details>
 

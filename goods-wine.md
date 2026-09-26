@@ -8,7 +8,7 @@
 
 | | |
 |---|---|
-| Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
+| Kind | **Traded good** |
 | Tier | **3** |
 | Trade value | **2** |
 | Groups | [agricultural goods](/Tarnholm/ris-wiki/wiki/trade-goods#groups), [fun](/Tarnholm/ris-wiki/wiki/trade-goods#groups) |
@@ -17,18 +17,18 @@
 
 
 - **Lets you build** — 4 building levels: [Grape Orchards (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry), [Vineyard (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry), [Winery (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry), [Wine Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry)
-- **Numeric effects where it is present** — trade income +1 (Farms); trade income +1 (Farms+1); trade income +1 (Farms+2); trade income +1 (Farms+3); trade income +1 (Farms+4); trade income +1 (Irrigation Ditches (Crops)); trade income +1 (Basin Irrigation (Crops)); trade income +1 (Canal Network (Crops)); trade income +1 (Irrigation Aqueducts (Crops)); trade income +2 (Irrigated Great Estates (Crops)); trade income +1 (Land Clearance (Crops)); trade income +1 (Contour Furrows (Crops)); trade income +1 (Runoff Water Collection (Crops)); trade income +1 (Crop Rotation (Crops)); trade income +2 (Great Estates (Crops)); trade income +1 (Lowland Deforestation (Crops)); trade income +2 (Reclaimed Woodland Estates (Crops)); trade income +1 (Marsh Drainage Channels (Crops)); trade income +1 (Reclamation Embankments (Crops)); trade income +1 (Drainage Pumps (Crops)); trade income +1 (River Diversion Dyke (Crops)); trade income +2 (Reclaimed land Estates (Crops))
+- **Bonuses where it is present** — trade income +1 (Farms); trade income +1 (Farms+1); trade income +1 (Farms+2); trade income +1 (Farms+3); trade income +1 (Farms+4); trade income +1 (Irrigation Ditches (Crops)); trade income +1 (Basin Irrigation (Crops)); trade income +1 (Canal Network (Crops)); trade income +1 (Irrigation Aqueducts (Crops)); trade income +2 (Irrigated Great Estates (Crops)); trade income +1 (Land Clearance (Crops)); trade income +1 (Contour Furrows (Crops)); trade income +1 (Runoff Water Collection (Crops)); trade income +1 (Crop Rotation (Crops)); trade income +2 (Great Estates (Crops)); trade income +1 (Lowland Deforestation (Crops)); trade income +2 (Reclaimed Woodland Estates (Crops)); trade income +1 (Marsh Drainage Channels (Crops)); trade income +1 (Reclamation Embankments (Crops)); trade income +1 (Drainage Pumps (Crops)); trade income +1 (River Diversion Dyke (Crops)); trade income +2 (Reclaimed land Estates (Crops))
 
 ## Where it is found
 
-**173** markers on the map, 314 in total quantity, across **173** regions.
+**173** sites on the map, 314 in total quantity, across **173** regions.
 
 <details>
 <summary>Who holds those regions at the campaign start (67 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
-| Rebels | 32 |
+| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 32 |
 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 23 |
 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 20 |
 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 10 |
@@ -85,7 +85,7 @@
 | [Picentes](/Tarnholm/ris-wiki/wiki/factions-picentes) | 1 |
 | [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) | 1 |
 | [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) | 1 |
-| Seleucid Rebels | 1 |
+| [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1 |
 | [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) | 1 |
 | [Sidon](/Tarnholm/ris-wiki/wiki/factions-sidon) | 1 |
 | [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) | 1 |
@@ -103,13 +103,13 @@
 
 | Region | Amount | Held at the campaign start by |
 |---|---:|---|
-| [Briantike-Korpilike](/Tarnholm/ris-wiki/wiki/regions-Briantike-Korpilike) | 4 | Seleucid Rebels |
+| [Briantike-Korpilike](/Tarnholm/ris-wiki/wiki/regions-Briantike-Korpilike) | 4 | [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Campania](/Tarnholm/ris-wiki/wiki/regions-Campania) | 4 | [Capua](/Tarnholm/ris-wiki/wiki/factions-capua) |
 | [Chios](/Tarnholm/ris-wiki/wiki/regions-Chios) | 4 | [Chios](/Tarnholm/ris-wiki/wiki/factions-chios) |
 | [Gazaia](/Tarnholm/ris-wiki/wiki/regions-Gazaia) | 4 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Methymnia](/Tarnholm/ris-wiki/wiki/regions-Methymnia) | 4 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Notios Rhodos](/Tarnholm/ris-wiki/wiki/regions-Notios_Rhodos) | 4 | [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) |
-| [Thasos](/Tarnholm/ris-wiki/wiki/regions-Thasos) | 4 | Rebels |
+| [Thasos](/Tarnholm/ris-wiki/wiki/regions-Thasos) | 4 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Ariane](/Tarnholm/ris-wiki/wiki/regions-Ariane) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Ay-Bushim](/Tarnholm/ris-wiki/wiki/regions-Ay-Bushim) | 3 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
 | [Damashq](/Tarnholm/ris-wiki/wiki/regions-Damashq) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
@@ -119,7 +119,7 @@
 | [Hellenike Mariandynia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mariandynia) | 3 | [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) |
 | [Issa](/Tarnholm/ris-wiki/wiki/regions-Issa) | 3 | [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) |
 | [Kos](/Tarnholm/ris-wiki/wiki/regions-Kos) | 3 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
-| [Lazia](/Tarnholm/ris-wiki/wiki/regions-Lazia) | 3 | Rebels |
+| [Lazia](/Tarnholm/ris-wiki/wiki/regions-Lazia) | 3 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Leuke Akte](/Tarnholm/ris-wiki/wiki/regions-Leuke_Akte) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Mamertina](/Tarnholm/ris-wiki/wiki/regions-Mamertina) | 3 | [Mamertines](/Tarnholm/ris-wiki/wiki/factions-mamertines) |
 | [Margiane](/Tarnholm/ris-wiki/wiki/regions-Margiane) | 3 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
@@ -143,17 +143,17 @@
 | [Ay-Khol](/Tarnholm/ris-wiki/wiki/regions-Ay-Khol) | 2 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
 | [Baktriane](/Tarnholm/ris-wiki/wiki/regions-Baktriane) | 2 | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) |
 | [Bellia](/Tarnholm/ris-wiki/wiki/regions-Bellia) | 2 | [Belli](/Tarnholm/ris-wiki/wiki/factions-belli) |
-| [Beronia](/Tarnholm/ris-wiki/wiki/regions-Beronia) | 2 | Rebels |
+| [Beronia](/Tarnholm/ris-wiki/wiki/regions-Beronia) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Bithynia](/Tarnholm/ris-wiki/wiki/regions-Bithynia) | 2 | [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) |
 | [Boreia Hyrkania](/Tarnholm/ris-wiki/wiki/regions-Boreia_Hyrkania) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Cadurcia](/Tarnholm/ris-wiki/wiki/regions-Cadurcia) | 2 | [Cadurci](/Tarnholm/ris-wiki/wiki/factions-cadurci) |
-| [Cavaria](/Tarnholm/ris-wiki/wiki/regions-Cavaria) | 2 | Rebels |
-| [Cessetania](/Tarnholm/ris-wiki/wiki/regions-Cessetania) | 2 | Rebels |
+| [Cavaria](/Tarnholm/ris-wiki/wiki/regions-Cavaria) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Cessetania](/Tarnholm/ris-wiki/wiki/regions-Cessetania) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Chalkidike](/Tarnholm/ris-wiki/wiki/regions-Chalkidike) | 2 | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) |
 | [Contestania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Contestania_Meridionalis) | 2 | [Ilici](/Tarnholm/ris-wiki/wiki/factions-ilici) |
-| [Daorsia](/Tarnholm/ris-wiki/wiki/regions-Daorsia) | 2 | Rebels |
+| [Daorsia](/Tarnholm/ris-wiki/wiki/regions-Daorsia) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Daunia](/Tarnholm/ris-wiki/wiki/regions-Daunia) | 2 | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) |
-| [Dytike Sikania](/Tarnholm/ris-wiki/wiki/regions-Dytike_Sikania) | 2 | Rebels |
+| [Dytike Sikania](/Tarnholm/ris-wiki/wiki/regions-Dytike_Sikania) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Emporitia](/Tarnholm/ris-wiki/wiki/regions-Emporitia) | 2 | [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) |
 | [Eraviscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Occidentalis) | 2 | [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) |
 | [Etruria](/Tarnholm/ris-wiki/wiki/regions-Etruria) | 2 | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) |
@@ -164,8 +164,8 @@
 | [Hesperos Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chersonesos) | 2 | [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) |
 | [Hesperos Iberia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Iberia) | 2 | [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) |
 | [Hieratikos Pontos](/Tarnholm/ris-wiki/wiki/regions-Hieratikos_Pontos) | 2 | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) |
-| [Histiaia](/Tarnholm/ris-wiki/wiki/regions-Histiaia) | 2 | Rebels |
-| [Homonadia-Oroandia](/Tarnholm/ris-wiki/wiki/regions-Homonadia-Oroandia) | 2 | Rebels |
+| [Histiaia](/Tarnholm/ris-wiki/wiki/regions-Histiaia) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Homonadia-Oroandia](/Tarnholm/ris-wiki/wiki/regions-Homonadia-Oroandia) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Iaxartes](/Tarnholm/ris-wiki/wiki/regions-Iaxartes) | 2 | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) |
 | [Idoumaia](/Tarnholm/ris-wiki/wiki/regions-Idoumaia) | 2 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Kapisene](/Tarnholm/ris-wiki/wiki/regions-Kapisene) | 2 | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) |
@@ -174,14 +174,14 @@
 | [Kaystros](/Tarnholm/ris-wiki/wiki/regions-Kaystros) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Kerkyra](/Tarnholm/ris-wiki/wiki/regions-Kerkyra) | 2 | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) |
 | [Khalab](/Tarnholm/ris-wiki/wiki/regions-Khalab) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
-| [Kibyratis](/Tarnholm/ris-wiki/wiki/regions-Kibyratis) | 2 | Rebels |
+| [Kibyratis](/Tarnholm/ris-wiki/wiki/regions-Kibyratis) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis) | 2 | [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia) |
 | [Kyrenaike](/Tarnholm/ris-wiki/wiki/regions-Kyrenaike) | 2 | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) |
 | [Lakonia](/Tarnholm/ris-wiki/wiki/regions-Lakonia) | 2 | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) |
 | [Latium](/Tarnholm/ris-wiki/wiki/regions-Latium) | 2 | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) |
 | [Lemnos](/Tarnholm/ris-wiki/wiki/regions-Lemnos) | 2 | [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) |
 | [Leukas](/Tarnholm/ris-wiki/wiki/regions-Leukas) | 2 | [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) |
-| [Liburnonesoi](/Tarnholm/ris-wiki/wiki/regions-Liburnonesoi) | 2 | Rebels |
+| [Liburnonesoi](/Tarnholm/ris-wiki/wiki/regions-Liburnonesoi) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Magnesia](/Tarnholm/ris-wiki/wiki/regions-Magnesia) | 2 | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) |
 | [Maiandros](/Tarnholm/ris-wiki/wiki/regions-Maiandros) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Massyas Pedion](/Tarnholm/ris-wiki/wiki/regions-Massyas_Pedion) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
@@ -190,7 +190,7 @@
 | [Mikra Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Mikra_Chersonesos) | 2 | [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) |
 | [Ninawa](/Tarnholm/ris-wiki/wiki/regions-Ninawa) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Olbiana-Sardinia](/Tarnholm/ris-wiki/wiki/regions-Olbiana-Sardinia) | 2 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
-| [Orobia](/Tarnholm/ris-wiki/wiki/regions-Orobia) | 2 | Rebels |
+| [Orobia](/Tarnholm/ris-wiki/wiki/regions-Orobia) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Pedias Atropatene](/Tarnholm/ris-wiki/wiki/regions-Pedias_Atropatene) | 2 | [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) |
 | [Persia](/Tarnholm/ris-wiki/wiki/regions-Persia) | 2 | [Persis](/Tarnholm/ris-wiki/wiki/factions-persis) |
 | [Phanagoreion](/Tarnholm/ris-wiki/wiki/regions-Phanagoreion) | 2 | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) |
@@ -202,7 +202,7 @@
 | [Rush Adir](/Tarnholm/ris-wiki/wiki/regions-Rush_Adir) | 2 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
 | [Salentinia](/Tarnholm/ris-wiki/wiki/regions-Salentinia) | 2 | [Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) |
 | [Sebennytes-Bousirites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Sebennytes-Bousirites_Nomoi) | 2 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
-| [Segusiavia-Ambivaretia](/Tarnholm/ris-wiki/wiki/regions-Segusiavia-Ambivaretia) | 2 | Rebels |
+| [Segusiavia-Ambivaretia](/Tarnholm/ris-wiki/wiki/regions-Segusiavia-Ambivaretia) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Taucheira](/Tarnholm/ris-wiki/wiki/regions-Taucheira) | 2 | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) |
 | [Tectosagia](/Tarnholm/ris-wiki/wiki/regions-Tectosagia) | 2 | [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia) |
@@ -210,25 +210,25 @@
 | [Thourioi](/Tarnholm/ris-wiki/wiki/regions-Thourioi) | 2 | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) |
 | [Velzna](/Tarnholm/ris-wiki/wiki/regions-Velzna) | 2 | [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii) |
 | [Xouthia](/Tarnholm/ris-wiki/wiki/regions-Xouthia) | 2 | [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) |
-| [Aestuarium Baeticum](/Tarnholm/ris-wiki/wiki/regions-Aestuarium_Baeticum) | 1 | Rebels |
+| [Aestuarium Baeticum](/Tarnholm/ris-wiki/wiki/regions-Aestuarium_Baeticum) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Agni](/Tarnholm/ris-wiki/wiki/regions-Agni) | 1 | [Arshi](/Tarnholm/ris-wiki/wiki/factions-arshi) |
 | [Aizanitis](/Tarnholm/ris-wiki/wiki/regions-Aizanitis) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
-| [Amastris](/Tarnholm/ris-wiki/wiki/regions-Amastris) | 1 | Rebels |
+| [Amastris](/Tarnholm/ris-wiki/wiki/regions-Amastris) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Anatolike Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Sogdiane) | 1 | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) |
 | [Ano Araxes](/Tarnholm/ris-wiki/wiki/regions-Ano_Araxes) | 1 | [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) |
 | [Arrhapachitis](/Tarnholm/ris-wiki/wiki/regions-Arrhapachitis) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
-| [Auscia-Gatia](/Tarnholm/ris-wiki/wiki/regions-Auscia-Gatia) | 1 | Rebels |
+| [Auscia-Gatia](/Tarnholm/ris-wiki/wiki/regions-Auscia-Gatia) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Bastetania Maritima](/Tarnholm/ris-wiki/wiki/regions-Bastetania_Maritima) | 1 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
-| [Bastetania Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Bastetania_Septentrionalis) | 1 | Rebels |
+| [Bastetania Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Bastetania_Septentrionalis) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Brannovicia](/Tarnholm/ris-wiki/wiki/regions-Brannovicia) | 1 | [Aulerci](/Tarnholm/ris-wiki/wiki/factions-aulerci) |
 | [Bruttium](/Tarnholm/ris-wiki/wiki/regions-Bruttium) | 1 | [Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians) |
-| [Celticia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Meridionalis) | 1 | Rebels |
-| [Contestania Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Contestania_Occidentalis) | 1 | Rebels |
-| [Contestania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Contestania_Orientalis) | 1 | Rebels |
+| [Celticia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Meridionalis) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Contestania Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Contestania_Occidentalis) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Contestania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Contestania_Orientalis) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Datos](/Tarnholm/ris-wiki/wiki/regions-Datos) | 1 | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) |
 | [Edetania](/Tarnholm/ris-wiki/wiki/regions-Edetania) | 1 | [Edeta](/Tarnholm/ris-wiki/wiki/factions-edeta) |
 | [Epidamnia](/Tarnholm/ris-wiki/wiki/regions-Epidamnia) | 1 | [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) |
-| [Eumolpia](/Tarnholm/ris-wiki/wiki/regions-Eumolpia) | 1 | Rebels |
+| [Eumolpia](/Tarnholm/ris-wiki/wiki/regions-Eumolpia) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Gaulanitis](/Tarnholm/ris-wiki/wiki/regions-Gaulanitis) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Gouraia](/Tarnholm/ris-wiki/wiki/regions-Gouraia) | 1 | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) |
 | [Halikarnassia](/Tarnholm/ris-wiki/wiki/regions-Halikarnassia) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
@@ -236,42 +236,42 @@
 | [Hesperos Tracheiotis](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Tracheiotis) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Histria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Histria_Septentrionalis) | 1 | [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) |
 | [Homeritis](/Tarnholm/ris-wiki/wiki/regions-Homeritis) | 1 | [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) |
-| [Ilercavonia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Ilercavonia_Septentrionalis) | 1 | Rebels |
+| [Ilercavonia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Ilercavonia_Septentrionalis) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos) | 1 | [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) |
 | [Kroton](/Tarnholm/ris-wiki/wiki/regions-Kroton) | 1 | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) |
-| [Laietania](/Tarnholm/ris-wiki/wiki/regions-Laietania) | 1 | Rebels |
+| [Laietania](/Tarnholm/ris-wiki/wiki/regions-Laietania) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Lelegia](/Tarnholm/ris-wiki/wiki/regions-Lelegia) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Lucania](/Tarnholm/ris-wiki/wiki/regions-Lucania) | 1 | [Lucanians](/Tarnholm/ris-wiki/wiki/factions-lucanians) |
-| [Lusitania Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Lusitania_Occidentalis) | 1 | Rebels |
+| [Lusitania Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Lusitania_Occidentalis) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Malaka](/Tarnholm/ris-wiki/wiki/regions-Malaka) | 1 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
 | [Marrucinia-Vestinia](/Tarnholm/ris-wiki/wiki/regions-Marrucinia-Vestinia) | 1 | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) |
 | [Morimene-Chammanene](/Tarnholm/ris-wiki/wiki/regions-Morimene-Chammanene) | 1 | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) |
-| [Napocaea](/Tarnholm/ris-wiki/wiki/regions-Napocaea) | 1 | Rebels |
+| [Napocaea](/Tarnholm/ris-wiki/wiki/regions-Napocaea) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Nisaia](/Tarnholm/ris-wiki/wiki/regions-Nisaia) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
-| [Nitiobrogia](/Tarnholm/ris-wiki/wiki/regions-Nitiobrogia) | 1 | Rebels |
+| [Nitiobrogia](/Tarnholm/ris-wiki/wiki/regions-Nitiobrogia) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Notia Kolchis](/Tarnholm/ris-wiki/wiki/regions-Notia_Kolchis) | 1 | [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) |
 | [Notia Sikania](/Tarnholm/ris-wiki/wiki/regions-Notia_Sikania) | 1 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
 | [Odessia](/Tarnholm/ris-wiki/wiki/regions-Odessia) | 1 | [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) |
 | [Basilike Brenaia](/Tarnholm/ris-wiki/wiki/regions-Odrysia) | 1 | [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) |
-| [Onuba](/Tarnholm/ris-wiki/wiki/regions-Onuba) | 1 | Rebels |
+| [Onuba](/Tarnholm/ris-wiki/wiki/regions-Onuba) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Orgasia](/Tarnholm/ris-wiki/wiki/regions-Orgasia) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Oxos](/Tarnholm/ris-wiki/wiki/regions-Oxos) | 1 | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) |
 | [Paphia](/Tarnholm/ris-wiki/wiki/regions-Paphia) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Parthinia](/Tarnholm/ris-wiki/wiki/regions-Parthinia) | 1 | [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) |
 | [Peucetia](/Tarnholm/ris-wiki/wiki/regions-Peucetia) | 1 | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) |
 | [Rabat Xaman](/Tarnholm/ris-wiki/wiki/regions-Rabat_Xaman) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
-| [Rhegion](/Tarnholm/ris-wiki/wiki/regions-Rhegion) | 1 | Rebels |
-| [Sedetania](/Tarnholm/ris-wiki/wiki/regions-Sedetania) | 1 | Rebels |
+| [Rhegion](/Tarnholm/ris-wiki/wiki/regions-Rhegion) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Sedetania](/Tarnholm/ris-wiki/wiki/regions-Sedetania) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Seniensia](/Tarnholm/ris-wiki/wiki/regions-Seniensia) | 1 | [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) |
 | [Sittakene](/Tarnholm/ris-wiki/wiki/regions-Sittakene) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Skordiskia) | 1 | [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) |
-| [Taurinia](/Tarnholm/ris-wiki/wiki/regions-Taurinia) | 1 | Rebels |
+| [Taurinia](/Tarnholm/ris-wiki/wiki/regions-Taurinia) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Tauriscia](/Tarnholm/ris-wiki/wiki/regions-Tauriscia) | 1 | [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) |
 | [Thinites-Diospolites Mikros Nomoi](/Tarnholm/ris-wiki/wiki/regions-Thinites-Diospolites_Mikros_Nomoi) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Tlawa](/Tarnholm/ris-wiki/wiki/regions-Tlawa) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Treveria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Treveria_Orientalis) | 1 | [Treveri](/Tarnholm/ris-wiki/wiki/factions-treveri) |
-| [Trogodytaia](/Tarnholm/ris-wiki/wiki/regions-Trogodytaia) | 1 | Rebels |
-| [Vaccaea Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Vaccaea_Meridionalis) | 1 | Rebels |
+| [Trogodytaia](/Tarnholm/ris-wiki/wiki/regions-Trogodytaia) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Vaccaea Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Vaccaea_Meridionalis) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Vasconia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Vasconia_Meridionalis) | 1 | [Vascones](/Tarnholm/ris-wiki/wiki/factions-vascones) |
 | [Xupon](/Tarnholm/ris-wiki/wiki/regions-Xupon) | 1 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
 | [Zeugma-Euphrates](/Tarnholm/ris-wiki/wiki/regions-Zeugma-Euphrates) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |

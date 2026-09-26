@@ -24,7 +24,7 @@ The Isaurians also demonstrated resilience in sieges, notably in 323 BCE when th
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 9 | `███·······` 33% |
 | Defence | 25 | `███·······` 29% |
@@ -32,11 +32,9 @@ The Isaurians also demonstrated resilience in sieges, notably in 323 BCE when th
 |   · defence skill | 20 | `█████·····` 49% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 11 | `████······` 40% |
-| Discipline | impetuous | |
-| Training | trained | |
-| Recruitment cost | 2,390 dn | `███████···` 65% |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Trained | |
 | Upkeep per turn | 583 dn | `████······` 36% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -49,8 +47,7 @@ The Isaurians also demonstrated resilience in sieges, notably in 323 BCE when th
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 4 | — |
-| Attributes | prec · thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat · thrown | — |
 
 ### Defence
 
@@ -60,31 +57,32 @@ The Isaurians also demonstrated resilience in sieges, notably in 323 BCE when th
 | Armour | 2 | — |
 | Defence skill | 20 | — |
 | Shield | 3 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.84 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.84 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -101,8 +99,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Anatolike Isauria](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Isauria) · [Homonadia-Oroandia](/Tarnholm/ris-wiki/wiki/regions-Homonadia-Oroandia) · [Isauria](/Tarnholm/ris-wiki/wiki/regions-Isauria) · [Katakekaumene Lykaonia](/Tarnholm/ris-wiki/wiki/regions-Katakekaumene_Lykaonia) · [Lykaonia](/Tarnholm/ris-wiki/wiki/regions-Lykaonia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

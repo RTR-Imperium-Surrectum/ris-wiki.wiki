@@ -14,26 +14,26 @@ Appears on family members — generals, governors, leaders · pulls against [Tru
 > This man is an insecure and jealous sort, whether it regards his marriage or his peers, his lack of satisfaction and sometimes outright spiteful behavior makes him an unlikeable person.
 
 <details>
-<summary>How it is gained — 16 triggers, on coming of age, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 10% | `Trait STRating < 1 and Trait Selflessness = 1 and Trait Temperament = 1` |
-| when offered for marriage | +1 | 10% | `Trait STRating < 1 and Trait Temperament = 2 and Trait Selflessness = 2` |
-| when offered for marriage | +1 | 10% | `Trait STRating < 1 and Trait Selflessness < 3 and Trait Temperament > 2` |
-| when offered for marriage | +1 | 10% | `Trait STRating < 1 and Trait Selflessness = 1 and Trait Temperament = 1` |
-| when offered for adoption | +1 | 10% | `Trait STRating < 1 and Trait Temperament = 2 and Trait Selflessness = 1` |
-| when offered for adoption | +1 | 10% | `Trait STRating < 1 and Trait Temperament = 2 and Trait Selflessness = 2` |
-| when offered for adoption | +1 | 10% | `Trait STRating < 1 and Trait Selflessness = 1 and Trait Temperament = 1` |
-| lesser general offered for adoption | +1 | 10% | `Trait STRating < 1 and Trait Temperament = 2 and Trait Selflessness = 1` |
-| lesser general offered for adoption | +1 | 10% | `Trait STRating < 1 and Trait Temperament = 2 and Trait Selflessness = 2` |
-| lesser general offered for adoption | +1 | 10% | `Trait STRating < 1 and Trait Selflessness < 3 and Trait Temperament > 2` |
-| lesser general offered for adoption | +1 | 10% | `Trait STRating < 1 and Trait Selflessness = 1 and Trait Temperament = 1` |
-| at the start of the character's turn | +1 | 10% | `Trait STRating < 1 and Trait Temperament = 2 and Trait Selflessness = 2 and AgentType = family` |
-| at the start of the character's turn | +1 | 10% | `Trait STRating < 1 and Trait Selflessness = 1 and Trait Temperament = 1 and AgentType = family` |
-| on coming of age | +1 | 10% | `Trait Selflessness < 4` |
-| ending a turn in a settlement | +1 | 1% | `Trait Xenophobia < 3 and DistanceCapital > 160 and not IsFactionLeader and not IsFactionHeir and Trait Upright < 1 and Trait Selflessness < 4 and RandomPercent < 10` |
-| on coming of age | +1 | 25% | `FatherTrait Envy > 0` |
+| on coming of age | +1 | 10% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for marriage | +1 | 10% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for marriage | +1 | 10% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for marriage | +1 | 10% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for adoption | +1 | 10% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for adoption | +1 | 10% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for adoption | +1 | 10% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 10% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 10% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 10% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| when offered for adoption as a man of the hour | +1 | 10% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
+| at the start of the character's turn | +1 | 10% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) · is a family member (plus hidden conditions) |
+| at the start of the character's turn | +1 | 10% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) · is a family member (plus hidden conditions) |
+| on coming of age | +1 | 10% | hidden conditions only |
+| ending a turn in a settlement | +1 | 1% | has less than level 3 of [Distrusts Outsiders](/Tarnholm/ris-wiki/wiki/traits-d#distrusts-outsiders) · distance to the capital above 160 · is not the faction leader · is not the faction heir · does not have [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) · 10% chance (plus hidden conditions) |
+| on coming of age | +1 | 25% | his father has [Jealous](/Tarnholm/ris-wiki/wiki/traits-j#jealous) |
 
 </details>
 
@@ -41,7 +41,7 @@ Appears on family members — generals, governors, leaders · pulls against [Tru
 
 ### Judaean Roots
 
-Appears on every character, agents included · **3** levels · pulls against [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture), Greek Culture, [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture), [Anatolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#anatolian-culture), [Mesopotamian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mesopotamian-culture), [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture), [Celtic Culture](/Tarnholm/ris-wiki/wiki/traits-c#celtic-culture), [Iberian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iberian-culture), [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture), [Thracian Culture](/Tarnholm/ris-wiki/wiki/traits-t#thracian-culture), [Illyrian Culture](/Tarnholm/ris-wiki/wiki/traits-i#illyrian-culture), [Phoenician Culture](/Tarnholm/ris-wiki/wiki/traits-p#phoenician-culture), [Libyan Culture](/Tarnholm/ris-wiki/wiki/traits-l#libyan-culture), [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian), [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture), [Armenian Roots](/Tarnholm/ris-wiki/wiki/traits-a#armenian-roots), [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots), [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots), [Baltic Roots](/Tarnholm/ris-wiki/wiki/traits-b#baltic-roots), [Assyrian Roots](/Tarnholm/ris-wiki/wiki/traits-a#assyrian-roots), [Caucasian Roots](/Tarnholm/ris-wiki/wiki/traits-c#caucasian-roots), [Mysian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mysian-culture), [Lydian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lydian-culture), [Carian Culture](/Tarnholm/ris-wiki/wiki/traits-c#carian-culture), [Lycian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycian-culture), [Pamphylian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pamphylian-culture), [Pisidian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pisidian-culture), [Phrygian Culture](/Tarnholm/ris-wiki/wiki/traits-p#phrygian-culture), [Paphlagonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paphlagonian-culture), [Lycaonian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycaonian-culture), [Isaurian Culture](/Tarnholm/ris-wiki/wiki/traits-i#isaurian-culture), [Cilician](/Tarnholm/ris-wiki/wiki/traits-c#cilician), [Cappadocian Culture](/Tarnholm/ris-wiki/wiki/traits-c#cappadocian-culture), [Bithynian Culture](/Tarnholm/ris-wiki/wiki/traits-b#bithynian-culture), [Paeonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paeonian-culture), [Triballian Culture](/Tarnholm/ris-wiki/wiki/traits-t#triballian-culture), [Venetic Roots](/Tarnholm/ris-wiki/wiki/traits-v#venetic-roots), [Delmato-Pannonian Roots](/Tarnholm/ris-wiki/wiki/traits-d#delmato-pannonian-roots), [Dardanian Roots](/Tarnholm/ris-wiki/wiki/traits-d#dardanian-roots), [Liburnian Roots](/Tarnholm/ris-wiki/wiki/traits-l#liburnian-roots), [Cypriot Greek Culture](/Tarnholm/ris-wiki/wiki/traits-c#cypriot-greek-culture), [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · sons inherit it 1% of the time · cannot fall back below level 2.
+Appears on every character, agents included · **3** levels · pulls against [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture), [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture), [Anatolian Culture](/Tarnholm/ris-wiki/wiki/traits-a#anatolian-culture), [Mesopotamian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mesopotamian-culture), [Germanic Culture](/Tarnholm/ris-wiki/wiki/traits-g#germanic-culture), [Celtic Culture](/Tarnholm/ris-wiki/wiki/traits-c#celtic-culture), [Iberian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iberian-culture), [Scythian Culture](/Tarnholm/ris-wiki/wiki/traits-s#scythian-culture), [Thracian Culture](/Tarnholm/ris-wiki/wiki/traits-t#thracian-culture), [Illyrian Culture](/Tarnholm/ris-wiki/wiki/traits-i#illyrian-culture), [Phoenician Culture](/Tarnholm/ris-wiki/wiki/traits-p#phoenician-culture), [Libyan Culture](/Tarnholm/ris-wiki/wiki/traits-l#libyan-culture), [Indian](/Tarnholm/ris-wiki/wiki/traits-i#indian), [Iranian Culture](/Tarnholm/ris-wiki/wiki/traits-i#iranian-culture), [Armenian Roots](/Tarnholm/ris-wiki/wiki/traits-a#armenian-roots), [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots), [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots), [Baltic Roots](/Tarnholm/ris-wiki/wiki/traits-b#baltic-roots), [Assyrian Roots](/Tarnholm/ris-wiki/wiki/traits-a#assyrian-roots), [Caucasian Roots](/Tarnholm/ris-wiki/wiki/traits-c#caucasian-roots), [Mysian Culture](/Tarnholm/ris-wiki/wiki/traits-m#mysian-culture), [Lydian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lydian-culture), [Carian Culture](/Tarnholm/ris-wiki/wiki/traits-c#carian-culture), [Lycian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycian-culture), [Pamphylian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pamphylian-culture), [Pisidian Culture](/Tarnholm/ris-wiki/wiki/traits-p#pisidian-culture), [Phrygian Culture](/Tarnholm/ris-wiki/wiki/traits-p#phrygian-culture), [Paphlagonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paphlagonian-culture), [Lycaonian Culture](/Tarnholm/ris-wiki/wiki/traits-l#lycaonian-culture), [Isaurian Culture](/Tarnholm/ris-wiki/wiki/traits-i#isaurian-culture), [Cilician](/Tarnholm/ris-wiki/wiki/traits-c#cilician), [Cappadocian Culture](/Tarnholm/ris-wiki/wiki/traits-c#cappadocian-culture), [Bithynian Culture](/Tarnholm/ris-wiki/wiki/traits-b#bithynian-culture), [Paeonian Culture](/Tarnholm/ris-wiki/wiki/traits-p#paeonian-culture), [Triballian Culture](/Tarnholm/ris-wiki/wiki/traits-t#triballian-culture), [Venetic Roots](/Tarnholm/ris-wiki/wiki/traits-v#venetic-roots), [Delmato-Pannonian Roots](/Tarnholm/ris-wiki/wiki/traits-d#delmato-pannonian-roots), [Dardanian Roots](/Tarnholm/ris-wiki/wiki/traits-d#dardanian-roots), [Liburnian Roots](/Tarnholm/ris-wiki/wiki/traits-l#liburnian-roots), [Cypriot Greek Culture](/Tarnholm/ris-wiki/wiki/traits-c#cypriot-greek-culture), [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · sons inherit it 1% of the time. Once it reaches **True Judaean** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -64,52 +64,52 @@ Appears on every character, agents included · **3** levels · pulls against [It
 Retinue whose arrival is tied to this trait: [Antigonus of Sokho](/Tarnholm/ris-wiki/wiki/ancillaries-a#antigonus-of-sokho), [Artapanus of Alexandria](/Tarnholm/ris-wiki/wiki/ancillaries-a#artapanus-of-alexandria), [Hillel the Elder](/Tarnholm/ris-wiki/wiki/ancillaries-h#hillel-the-elder).
 
 <details>
-<summary>How it is gained — 42 triggers, on coming of age, when offered for adoption, lesser general offered for adoption, when offered for marriage</summary>
+<summary>How it is gained — on coming of age, when offered for adoption, when offered for adoption as a man of the hour, when offered for marriage</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on coming of age | +1 | 100% | `FatherTrait BeingJudaean > 0` |
-| on coming of age | +2 | 17% | `FatherTrait BeingJudaean > 0` |
-| when offered for adoption | +1 | 3% | `FactionLeaderTrait BeingMacedonian > 0 and FactionType ptolemaic` |
-| when offered for adoption | +1 | 5% | `FactionLeaderTrait BeingEgyptian > 0 and FactionType ptolemaic` |
-| when offered for adoption | +1 | 5% | `FactionLeaderTrait BeingEthiopian > 0 and FactionType ptolemaic` |
-| when offered for adoption | +1 | 25% | `FactionLeaderTrait BeingJudaean > 0 and FactionType ptolemaic` |
-| when offered for adoption | +2 | 17% | `FactionLeaderTrait BeingJudaean > 0 and FactionType ptolemaic` |
-| when offered for adoption | +1 | 100% | `FactionLeaderTrait BeingJudaean > 0 and Trait BeingMacedonian < 1 and Trait BeingEgyptian < 1 and Trait BeingEthiopian < 1 and Trait BeingJudaean < 1 and FactionType ptolemaic` |
-| lesser general offered for adoption | +1 | 10% | `FactionLeaderTrait BeingEgyptian > 0 and FactionType ptolemaic` |
-| lesser general offered for adoption | +2 | 10% | `FactionLeaderTrait BeingEthiopian > 0 and FactionType ptolemaic` |
-| lesser general offered for adoption | +1 | 70% | `FactionLeaderTrait BeingJudaean > 0 and FactionType ptolemaic` |
-| lesser general offered for adoption | +2 | 17% | `FactionLeaderTrait BeingJudaean > 0 and FactionType ptolemaic` |
-| lesser general offered for adoption | +1 | 100% | `FactionLeaderTrait BeingJudaean > 0 and Trait BeingMacedonian < 1 and Trait BeingEgyptian < 1 and Trait BeingEthiopian < 1 and Trait BeingJudaean < 1 and FactionType ptolemaic` |
-| when offered for marriage | +1 | 20% | `FactionLeaderTrait BeingJudaean > 0 and FactionType ptolemaic` |
-| when offered for marriage | +2 | 17% | `FactionLeaderTrait BeingJudaean > 0 and FactionType ptolemaic` |
-| when offered for marriage | +1 | 100% | `FactionLeaderTrait BeingJudaean > 0 and Trait BeingMacedonian < 1 and Trait BeingEgyptian < 1 and Trait BeingEthiopian < 1 and Trait BeingJudaean < 1 and FactionType ptolemaic` |
-| when offered for adoption | +1 | 10% | `FactionType saba and FactionLeaderTrait BeingArab > 0` |
-| when offered for adoption | +1 | 10% | `FactionType saba and FactionLeaderTrait BeingEthiopian > 0` |
-| lesser general offered for adoption | +1 | 10% | `FactionType saba and FactionLeaderTrait BeingArab > 0` |
-| when offered for marriage | +1 | 15% | `FactionType saba and FactionLeaderTrait BeingArab > 0` |
-| leader ordered bribery | +2 | 3% | `Trait BeingJudaean > 0 and IsGeneral` |
-| refuse bribe | +3 | 5% | `Trait BeingJudaean > 0 and IsGeneral` |
-| after a battle | +1 | 20% | `IsGeneral and WonBattle and Trait BeingJudaean > 0` |
-| on capturing a settlement | +1 | 30% | `Trait BeingJudaean > 0` |
-| leader destroyed faction | +2 | 100% | `Trait BeingJudaean > 0` |
-| at the end of the character's turn | +1 | 3% | `Trait BeingJudaean > 0 and Trait GoodCommander > 2` |
-| at the end of the character's turn | +1 | 3% | `Trait BeingJudaean > 0 and Trait GoodAmbusher > 1` |
-| at the end of the character's turn | +1 | 3% | `Trait BeingJudaean > 0 and Trait Xenophobia > 1` |
-| at the end of the character's turn | +1 | 3% | `Trait BeingJudaean > 0 and Trait PublicFaith > 1` |
-| at the end of the character's turn | +1 | 3% | `Trait BeingJudaean > 0 and Trait VictorOthersVirtue > 1` |
-| at the end of the character's turn | +1 | 3% | `Trait BeingJudaean > 0 and Trait AssassinMaster > 1` |
-| at the end of the character's turn | +1 | 3% | `Trait BeingJudaean > 0 and Trait CounterSpy > 1` |
-| at the end of the character's turn | +1 | 3% | `Trait BeingJudaean > 0 and Trait GoodFarmer > 1` |
-| at the end of the character's turn | +1 | 3% | `Trait BeingJudaean > 0 and Trait GoodTrader > 1` |
-| at the end of the character's turn | +1 | 3% | `Trait BeingJudaean > 0 and Trait Generous > 1` |
-| at the end of the character's turn | +1 | 3% | `Trait BeingJudaean > 0 and Trait Scout > 1` |
-| at the end of the character's turn | +1 | 3% | `Trait BeingJudaean > 0 and Trait GoodInfantryGeneral > 1` |
-| at the end of the character's turn | +1 | 3% | `Trait BeingJudaean > 0 and Trait Fertile > 1` |
-| at the end of the character's turn | +1 | 3% | `Trait BeingJudaean > 0 and Trait Cheapskate > 1` |
-| at the end of the character's turn | +1 | 1% | `Trait BeingJudaean > 0 and Trait ReligiousMania > 0 and Trait ReligiousMania < 3` |
-| at the end of the character's turn | +1 | 3% | `Trait BeingJudaean > 0 and Trait Pious > 1` |
-| at the end of the character's turn | +1 | 3% | `Trait BeingJudaean > 0 and Trait CapturedEagle > 1` |
+| on coming of age | +1 | 100% | his father has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) |
+| on coming of age | +2 | 17% | his father has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) |
+| when offered for adoption | +1 | 3% | the faction leader has [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · belongs to Ptolemaic Empire |
+| when offered for adoption | +1 | 5% | the faction leader has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · belongs to Ptolemaic Empire |
+| when offered for adoption | +1 | 5% | the faction leader has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption | +1 | 25% | the faction leader has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption | +2 | 17% | the faction leader has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption | +1 | 100% | the faction leader has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · does not have [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · does not have [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · does not have [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · does not have [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption as a man of the hour | +1 | 10% | the faction leader has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · belongs to Ptolemaic Empire |
+| when offered for adoption as a man of the hour | +2 | 10% | the faction leader has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption as a man of the hour | +1 | 70% | the faction leader has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption as a man of the hour | +2 | 17% | the faction leader has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption as a man of the hour | +1 | 100% | the faction leader has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · does not have [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · does not have [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · does not have [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · does not have [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for marriage | +1 | 20% | the faction leader has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for marriage | +2 | 17% | the faction leader has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for marriage | +1 | 100% | the faction leader has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · does not have [Makedonian Culture](/Tarnholm/ris-wiki/wiki/traits-m#makedonian-culture) · does not have [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · does not have [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) · does not have [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · belongs to Ptolemaic Empire |
+| when offered for adoption | +1 | 10% | belongs to Saba · the faction leader has [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots) |
+| when offered for adoption | +1 | 10% | belongs to Saba · the faction leader has [Ethiopian Roots](/Tarnholm/ris-wiki/wiki/traits-e#ethiopian-roots) |
+| when offered for adoption as a man of the hour | +1 | 10% | belongs to Saba · the faction leader has [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots) |
+| when offered for marriage | +1 | 15% | belongs to Saba · the faction leader has [Arab Roots](/Tarnholm/ris-wiki/wiki/traits-a#arab-roots) |
+| when ordered to bribe | +2 | 3% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · is a general |
+| on refusing a bribe | +3 | 5% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · is a general |
+| after a battle | +1 | 20% | is a general · won the battle · has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) |
+| on capturing a settlement | +1 | 30% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) |
+| when his faction destroys another | +2 | 100% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) |
+| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · has [Promising Commander](/Tarnholm/ris-wiki/wiki/traits-p#promising-commander) at level 3 or higher |
+| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · has [Good Ambusher](/Tarnholm/ris-wiki/wiki/traits-g#good-ambusher) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · has [Distrusts Outsiders](/Tarnholm/ris-wiki/wiki/traits-d#distrusts-outsiders) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · has [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devout) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · has [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renowned) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · has [Clean Hands](/Tarnholm/ris-wiki/wiki/traits-c#clean-hands) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · has [Counter-Spy](/Tarnholm/ris-wiki/wiki/traits-c#counter-spy) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · has [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · has [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · has [Good Scout](/Tarnholm/ris-wiki/wiki/traits-g#good-scout) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · has [Skilled Infantry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-infantry-commander) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · has [Fruitful](/Tarnholm/ris-wiki/wiki/traits-f#fruitful) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · has [Frugal](/Tarnholm/ris-wiki/wiki/traits-f#frugal) at level 2 or higher |
+| at the end of the character's turn | +1 | 1% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · has [Favour of the Gods](/Tarnholm/ris-wiki/wiki/traits-f#favour-of-the-gods) · has less than level 3 of [Favour of the Gods](/Tarnholm/ris-wiki/wiki/traits-f#favour-of-the-gods) |
+| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · has [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) at level 2 or higher |
+| at the end of the character's turn | +1 | 3% | has [Judaean Roots](/Tarnholm/ris-wiki/wiki/traits-j#judaean-roots) · has [Eagle Taker](/Tarnholm/ris-wiki/wiki/traits-e#eagle-taker) at level 2 or higher |
 
 </details>
 
@@ -117,7 +117,7 @@ Retinue whose arrival is tied to this trait: [Antigonus of Sokho](/Tarnholm/ris-
 
 ### Judgemental
 
-Appears on family members — generals, governors, leaders · **3** levels · pulls against [Impartial Judge](/Tarnholm/ris-wiki/wiki/traits-i#impartial-judge), [Lenient Judge](/Tarnholm/ris-wiki/wiki/traits-l#lenient-judge) · cannot fall back below level 2.
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Impartial Judge](/Tarnholm/ris-wiki/wiki/traits-i#impartial-judge), [Lenient Judge](/Tarnholm/ris-wiki/wiki/traits-l#lenient-judge). Once it reaches **Misguided** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
@@ -140,21 +140,21 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Artapanus of Alexandria](/Tarnholm/ris-wiki/wiki/ancillaries-a#artapanus-of-alexandria).
 
 <details>
-<summary>How it is gained — 11 triggers, ending a turn in a settlement, on coming of age, brother adopted, enslave population</summary>
+<summary>How it is gained — ending a turn in a settlement, on coming of age, when a brother is adopted, on enslaving a captured city</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 2% | `RemainingMPPercentage > 90 and SettlementBuildingExists >= magistrate_court and Trait Selflessness < 3 and Trait Temperament < 3` |
+| ending a turn in a settlement | +1 | 2% | over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better (plus hidden conditions) |
 | on coming of age | +1 | 10% | always |
-| brother adopted | +1 | 2% | always |
-| ending a turn in a settlement | +1 | 1% | `CharacterIsLocal and SettlementOrderLevel law <= 4 and RandomPercent < 11` |
-| enslave population | +1 | 5% | always |
-| exterminate population | +1 | 5% | always |
-| at the end of the character's turn | +1 | 1% | `Trait Unjust >= 1` |
-| at the end of the character's turn | +1 | 1% | `Trait Unjust >= 1 and Trait Selflessness < 3 and Trait Unjust < 3 and RandomPercent < 10` |
-| at the end of the character's turn | +1 | 2% | `Trait Selflessness < 4 and RandomPercent < 10` |
-| at the end of the character's turn | +1 | 10% | `Trait SpoilsScrooge > 0` |
-| at the end of the character's turn | +1 | 5% | `Trait SpoilsCorrupt > 0` |
+| when a brother is adopted | +1 | 2% | always |
+| ending a turn in a settlement | +1 | 1% | in his own faction's lands · public order from law 4 or less · 11% chance |
+| on enslaving a captured city | +1 | 5% | always |
+| on exterminating a captured city | +1 | 5% | always |
+| at the end of the character's turn | +1 | 1% | has [Judgemental](/Tarnholm/ris-wiki/wiki/traits-j#judgemental) |
+| at the end of the character's turn | +1 | 1% | has [Judgemental](/Tarnholm/ris-wiki/wiki/traits-j#judgemental) · has less than level 3 of [Judgemental](/Tarnholm/ris-wiki/wiki/traits-j#judgemental) · 10% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 2% | 10% chance (plus hidden conditions) |
+| at the end of the character's turn | +1 | 10% | has [Shameless Despoiler](/Tarnholm/ris-wiki/wiki/traits-s#shameless-despoiler) |
+| at the end of the character's turn | +1 | 5% | has [Corrupt Despoiler](/Tarnholm/ris-wiki/wiki/traits-c#corrupt-despoiler) |
 
 </details>
 
@@ -176,11 +176,11 @@ Appears on family members — generals, governors, leaders · at most **10** cha
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 1% | `FactionType athens and not IsFactionLeader and not IsFactionHeir and Trait City_Officials = 1 and Trait NaturalIntelligence > 2 and Trait Interested_Humanities > 1 and Trait Greek_Government_Jurist2 = 0 and SettlementBui…` |
+| ending a turn in a settlement | +1 | 1% | belongs to Athens · is not the faction leader · is not the faction heir · has [City Officials](/Tarnholm/ris-wiki/wiki/traits-c#city-officials) · has [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities) at level 2 or higher · does not have [Jurist](/Tarnholm/ris-wiki/wiki/traits-j#jurist) · the settlement has Imperial Palace (plus hidden conditions) |
 
 </details>
 
@@ -195,13 +195,13 @@ Appears on family members — generals, governors, leaders.
 > This man is known for generously distributing the spoils of war among his soldiers, and justly rewarding both the officers and soldiers who most distinguished themselves in battle. It makes him popular among the army and men are eager to serve under his command.
 
 <details>
-<summary>How it is gained — 3 triggers, at the end of the character's turn, after a battle (1 remove points)</summary>
+<summary>How it is gained and lost — at the end of the character's turn, after a battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | loses1 | 100% | `Trait SpoilsPopular > 0` |
-| after a battle | +1 | 100% | `WonBattle and Trait SpoilsManager < 1 and Trait SpoilsScrooge < 1 and Trait SpoilsPopular < 1 and Trait SpoilsPopulist < 1 and Trait SpoilsChampion < 1 and Trait SpoilsPatriot < 1 and Trait SpoilsIncompetent < 1 and Trai…` |
-| after a battle | +1 | 100% | `WonBattle and Trait SpoilsManager < 1 and Trait SpoilsScrooge < 1 and Trait SpoilsPopular < 1 and Trait SpoilsPopulist < 1 and Trait SpoilsChampion < 1 and Trait SpoilsPatriot < 1 and Trait SpoilsIncompetent < 1 and Trai…` |
+| at the end of the character's turn | loses 1 | 100% | has [Just Despoiler](/Tarnholm/ris-wiki/wiki/traits-j#just-despoiler) |
+| after a battle | +1 | 100% | won the battle · does not have [Prudent Despoiler](/Tarnholm/ris-wiki/wiki/traits-p#prudent-despoiler) · does not have [Shameless Despoiler](/Tarnholm/ris-wiki/wiki/traits-s#shameless-despoiler) · does not have [Just Despoiler](/Tarnholm/ris-wiki/wiki/traits-j#just-despoiler) · does not have [Populist Despoiler](/Tarnholm/ris-wiki/wiki/traits-p#populist-despoiler) · does not have [Generous Despoiler](/Tarnholm/ris-wiki/wiki/traits-g#generous-despoiler) · does not have [Patriot Despoiler](/Tarnholm/ris-wiki/wiki/traits-p#patriot-despoiler) · does not have [Incompetent Despoiler](/Tarnholm/ris-wiki/wiki/traits-i#incompetent-despoiler) · does not have [Careless Despoiler](/Tarnholm/ris-wiki/wiki/traits-c#careless-despoiler) · does not have [Corrupt Despoiler](/Tarnholm/ris-wiki/wiki/traits-c#corrupt-despoiler) · does not have [Incorruptible Despoiler](/Tarnholm/ris-wiki/wiki/traits-i#incorruptible-despoiler) · 6% chance (plus hidden conditions) |
+| after a battle | +1 | 100% | won the battle · does not have [Prudent Despoiler](/Tarnholm/ris-wiki/wiki/traits-p#prudent-despoiler) · does not have [Shameless Despoiler](/Tarnholm/ris-wiki/wiki/traits-s#shameless-despoiler) · does not have [Just Despoiler](/Tarnholm/ris-wiki/wiki/traits-j#just-despoiler) · does not have [Populist Despoiler](/Tarnholm/ris-wiki/wiki/traits-p#populist-despoiler) · does not have [Generous Despoiler](/Tarnholm/ris-wiki/wiki/traits-g#generous-despoiler) · does not have [Patriot Despoiler](/Tarnholm/ris-wiki/wiki/traits-p#patriot-despoiler) · does not have [Incompetent Despoiler](/Tarnholm/ris-wiki/wiki/traits-i#incompetent-despoiler) · does not have [Careless Despoiler](/Tarnholm/ris-wiki/wiki/traits-c#careless-despoiler) · does not have [Corrupt Despoiler](/Tarnholm/ris-wiki/wiki/traits-c#corrupt-despoiler) · does not have [Incorruptible Despoiler](/Tarnholm/ris-wiki/wiki/traits-i#incorruptible-despoiler) · 8% chance (plus hidden conditions) |
 
 </details>
 

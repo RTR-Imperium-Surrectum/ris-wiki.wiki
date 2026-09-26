@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** missile · **Category:** cavalry
+**Class:** missile · **Category:** cavalry · **Men per unit:** 32
 
 ## Description
 
@@ -16,6 +16,7 @@ Sarmatians are superb horse archers, well able to inflict losses as they harass 
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `██········` 23% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 16 | `█·········` 10% |
@@ -23,11 +24,9 @@ Sarmatians are superb horse archers, well able to inflict losses as they harass 
 |   · defence skill | 13 | `█·········` 14% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 27% |
-| Discipline | impetuous | |
-| Training | trained | |
-| Recruitment cost | 2,632 dn | `███████···` 74% |
+| Discipline | Impetuous (may charge without orders) | |
+| Training | Trained | |
 | Upkeep per turn | 707 dn | `███████···` 67% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -40,8 +39,6 @@ Sarmatians are superb horse archers, well able to inflict losses as they harass 
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 30 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -51,32 +48,33 @@ Sarmatians are superb horse archers, well able to inflict losses as they harass 
 | Armour | 3 | — |
 | Defence skill | 13 | — |
 | Shield | 0 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 10 |
+| Hit points | 1 |
 | Mount | light horse |
-| Bonus against mounts | elephant -1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / -3 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -95,8 +93,5 @@ Some pools additionally restrict it to [Bosporans](/Tarnholm/ris-wiki/wiki/facti
 [Anatolike Skythia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Skythia) · [Ano Aorsia](/Tarnholm/ris-wiki/wiki/regions-Ano_Aorsia) · [Aorsia](/Tarnholm/ris-wiki/wiki/regions-Aorsia) · [Basilike Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Sauromataia) · [Iaxamataia](/Tarnholm/ris-wiki/wiki/regions-Iaxamataia) · [Iazygia](/Tarnholm/ris-wiki/wiki/regions-Iazygia) · [Isondaia-Olondaia](/Tarnholm/ris-wiki/wiki/regions-Isondaia-Olondaia) · [Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/regions-Kimmerikos_Bosporos) · [Oudia-Orgasia](/Tarnholm/ris-wiki/wiki/regions-Oudia-Orgasia) · [Pandaia](/Tarnholm/ris-wiki/wiki/regions-Pandaia) · [Perierbidia](/Tarnholm/ris-wiki/wiki/regions-Perierbidia) · [Rhoxolania](/Tarnholm/ris-wiki/wiki/regions-Rhoxolania) · [Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Sauromataia) · [Sirakene](/Tarnholm/ris-wiki/wiki/regions-Sirakene) · [Thyssagetaia-Iyrkaia](/Tarnholm/ris-wiki/wiki/regions-Thyssagetaia-Iyrkaia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

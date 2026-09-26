@@ -20,7 +20,7 @@
 
 </details>
 
-_No trigger grants this — it comes from the campaign script or an event._
+_Granted by events._
 
 ---
 
@@ -42,11 +42,11 @@ Acquisition is tied to the trait: [Careful With Money](/Tarnholm/ris-wiki/wiki/t
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, ending a turn in a settlement</summary>
+<summary>How it is gained — ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | `Trait Miserly >= 1 and RemainingMPPercentage > 90 and SettlementBuildingExists >= curia` |
+| ending a turn in a settlement | 2% | has [Careful With Money](/Tarnholm/ris-wiki/wiki/traits-c#careful-with-money) · over 90% of his movement left · the settlement has Great Forum or better |
 
 </details>
 
@@ -70,11 +70,11 @@ Acquisition is tied to the trait: [Impartial Judge](/Tarnholm/ris-wiki/wiki/trai
 </details>
 
 <details>
-<summary>How it is gained — 1 trigger, governor city riots</summary>
+<summary>How it is gained — when the governed city riots</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
-| governor city riots | 3% | `EndedInSettlement and RemainingMPPercentage > 90 and SettlementBuildingExists >= proconsuls_palace and SettlementBuildingExists >= law_court and Trait Just >= 1 and IsGeneral` |
+| when the governed city riots | 3% | ended the turn in a settlement · over 90% of his movement left · the settlement has Pro-Consul's Palace or better · the settlement has Court of Law (Civic) or better · has [Impartial Judge](/Tarnholm/ris-wiki/wiki/traits-i#impartial-judge) · is a general |
 
 </details>
 

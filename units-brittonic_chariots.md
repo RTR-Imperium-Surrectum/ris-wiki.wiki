@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_chariots_info.png" alt="Brittonic Chariots info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/brittonic_chariots.png" alt="Brittonic Chariots unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 12
 
 ## Description
 
@@ -14,6 +14,7 @@ Celtic chariots were a form of warfare that the Romans had serious problems with
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 12 | `█·········` 6% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 8 | `███·······` 31% |
 | Defence | 22 | `██········` 24% |
@@ -21,8 +22,8 @@ Celtic chariots were a form of warfare that the Romans had serious problems with
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 15 | `█████████·` 90% |
-| Discipline | normal | |
-| Training | untrained | |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Recruitment cost | 2,406 dn | `███████···` 66% |
 | Upkeep per turn | 881 dn | `████████··` 84% |
 | Turns to recruit | 3 |  |
@@ -40,8 +41,7 @@ Celtic chariots were a form of warfare that the Romans had serious problems with
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | launching |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | May throw men into the air |
 
 ### Defence
 
@@ -51,32 +51,33 @@ Celtic chariots were a form of warfare that the Romans had serious problems with
 | Armour | 2 | 14 |
 | Defence skill | 16 | 2 |
 | Shield | 4 | — |
-| Material | flesh | flesh |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 4 |
+| Hit points | 1 · celtic light chariot 4 |
 | Mount | celtic light chariot |
-| Bonus against mounts | horse -35, chariot -35 |
+| Modifier against mounts | horse -35 · chariot -35 |
 | Ground: scrub / sand / forest / snow | -7 / -2 / -8 / -2 |
-| Heat penalty | 2 |
 | Charge distance | 60 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 10 x 12 / 15 x 18 · 2 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Spacing between men: close / loose | 10 × 12 m / 15 × 18 m |
+| Default ranks | 2 |
+
+</details>
 
 
 **In battle:** Frighten nearby enemy infantry
 
-<details>
-<summary>The full attribute list (2)</summary>
-
-`sea_faring`, `frighten_foot`
-
-</details>
 
 ## Who can recruit it
 

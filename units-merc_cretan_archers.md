@@ -16,7 +16,7 @@ By far the most famous of Greek archers, the Cretan Archers are renowned as spec
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 25 | `███·······` 29% |
@@ -24,11 +24,9 @@ By far the most famous of Greek archers, the Cretan Archers are renowned as spec
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 2,712 dn | `████████··` 76% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 662 dn | `██████····` 56% |
-| Turns to recruit | 4 |  |
 
 ### Weapons
 
@@ -41,8 +39,6 @@ By far the most famous of Greek archers, the Cretan Archers are renowned as spec
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 25 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -52,32 +48,33 @@ By far the most famous of Greek archers, the Cretan Archers are renowned as spec
 | Armour | 7 | — |
 | Defence skill | 16 | — |
 | Shield | 2 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
-| Bonus against mounts | elephant -1 |
+| Hit points | 1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.96 |
-| Formation: close / loose | 1.1 x 2.6 / 1.98 x 4.68 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.96 |
+| Spacing between men: close / loose | 1.1 × 2.6 m / 1.98 × 4.68 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -88,7 +85,7 @@ offered by **19 pools** covering **193 regions**, at **5,097–5,683 dn** to hir
 
 At least one of those pools sells to **any faction** that has an army in range — no faction restriction.
 
-Some pools additionally restrict it to [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) · [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) · [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria) · [Cilician Pirates](/Tarnholm/ris-wiki/wiki/factions-cilicians) · [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) · [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse).
+Some pools additionally restrict it to [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) · [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) · [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria) · [Cilician Pirates](/Tarnholm/ris-wiki/wiki/factions-cilicians) · [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) · [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) · [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) · [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) · [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) · [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse).
 
 <details>
 <summary>The 193 regions where this unit appears in a mercenary pool</summary>
@@ -98,8 +95,5 @@ Some pools additionally restrict it to [Achaean League](/Tarnholm/ris-wiki/wiki/
 _…and 153 more._
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

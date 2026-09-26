@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** light · **Category:** infantry
+**Class:** light · **Category:** infantry · **Men per unit:** 40
 
 ## Description
 
@@ -16,6 +16,7 @@ In the temperate hills and cold mountains of the north of Britannia, the woods h
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 27 | `████······` 35% |
@@ -23,11 +24,9 @@ In the temperate hills and cold mountains of the north of Britannia, the woods h
 |   · defence skill | 20 | `█████·····` 49% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | normal | |
-| Training | untrained | |
-| Recruitment cost | 2,346 dn | `██████····` 63% |
+| Discipline | Normal | |
+| Training | Untrained | |
 | Upkeep per turn | 572 dn | `███·······` 34% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -42,8 +41,7 @@ In the temperate hills and cold mountains of the north of Britannia, the woods h
 | Projectile | javelin | — |
 | Range | 60 | — |
 | Ammunition | 5 | — |
-| Attributes | prec · thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat · thrown | — |
 
 ### Defence
 
@@ -53,30 +51,32 @@ In the temperate hills and cold mountains of the north of Britannia, the woods h
 | Armour | 3 | — |
 | Defence skill | 20 | — |
 | Shield | 4 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1.1 x 1.3 / 2.2 x 2.6 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.93 |
+| Spacing between men: close / loose | 1.1 × 1.3 m / 2.2 × 2.6 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Can sap · Good stamina
 
-<details>
-<summary>The full attribute list (6)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `can_sap`, `mercenary_unit`, `hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -93,8 +93,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Caledonia](/Tarnholm/ris-wiki/wiki/regions-Caledonia) · [Carnonacaea-Ceronia](/Tarnholm/ris-wiki/wiki/regions-Carnonacaea-Ceronia) · [Cornavia](/Tarnholm/ris-wiki/wiki/regions-Cornavia) · [Damnonia](/Tarnholm/ris-wiki/wiki/regions-Damnonia) · [Epidia](/Tarnholm/ris-wiki/wiki/regions-Epidia) · [Haemodae](/Tarnholm/ris-wiki/wiki/regions-Haemodae) · [Hebudes](/Tarnholm/ris-wiki/wiki/regions-Hebudes) · [Lugia-Decantaea](/Tarnholm/ris-wiki/wiki/regions-Lugia-Decantaea) · [Novantaea-Selgovaea](/Tarnholm/ris-wiki/wiki/regions-Novantaea-Selgovaea) · [Orcades](/Tarnholm/ris-wiki/wiki/regions-Orcades) · [Smertaea-Caerenia](/Tarnholm/ris-wiki/wiki/regions-Smertaea-Caerenia) · [Taexalia](/Tarnholm/ris-wiki/wiki/regions-Taexalia) · [Vacomagia](/Tarnholm/ris-wiki/wiki/regions-Vacomagia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

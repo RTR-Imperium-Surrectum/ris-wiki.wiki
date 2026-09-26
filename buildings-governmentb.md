@@ -21,8 +21,6 @@ You will also be limited in your building options, though less so than with the 
 
 The advantages are the balance between low cost and income, and access to both some factional troops and most AoR units of the region (See Region Information Building for more details).
 
-_Wording varies by culture: 4 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 1,000 denarii |
@@ -31,18 +29,9 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Building this item requires the destruction of an existing government building
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region does not have the hidden resource `capital` (`not_capital`)
-- Not Homeland region
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and no_other_government and nobuilding and not_capital and not_homeland`
-
-</details>
+- Only one government building per settlement: no other may already be built or being built here
+- This settlement is not your capital
+- [Not Homeland region](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
@@ -55,61 +44,61 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 <details>
 <summary>Show the 51 beliefs</summary>
 
-- Aeolian +3 to +12
-- Arab +3 to +12
-- Arcadian +3 to +12
-- Armenian +3 to +12
-- Assyrian +3 to +12
-- Baltic +3 to +12
-- Bithynian +3 to +12
-- Bosporan +3 to +12
-- Cappadocian +3 to +12
-- Carian +3 to +12
-- Caucasian +3 to +12
-- Celtic +3 to +12
-- Cilician +3 to +12
-- Cypriot Greek +3 to +12
-- Dardanian +3 to +12
-- delmato_pannonian (no name in the text files) +3 to +12
-- Dorian +3 to +12
-- Egyptian +3 to +12
-- Epirote +3 to +12
-- Ethiopian +3 to +12
-- Germanic +3 to +12
-- Greco-Bactrian +3 to +12
-- Iberian +3 to +12
-- Illyrian +3 to +12
-- Indian +3 to +12
-- Indo-Greek +3 to +12
-- Ionian +3 to +12
-- Iranian +3 to +12
-- Isaurian +3 to +12
-- Italic +3 to +12
-- Judaean +3 to +12
-- Liburnian +3 to +12
-- Libyan +3 to +12
-- Lycaonian +3 to +12
-- Lycian +3 to +12
-- Lydian +3 to +12
-- Macedonian +3 to +12
-- Mesopotamian +3 to +12
-- Mysian +3 to +12
-- Northwest Greek +3 to +12
-- Paeonian +3 to +12
-- Pamphylian +3 to +12
-- Pamphylian Greek +3 to +12
-- Paphlagonian +3 to +12
-- Phoenician +3 to +12
-- Phrygian +3 to +12
-- Pisidian +3 to +12
-- Scythian +3 to +12
-- Thracian +3 to +12
-- Triballian +3 to +12
-- Venetic +3 to +12
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +3 to +12
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +3 to +12
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +3 to +12
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +3 to +12
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +3 to +12
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +3 to +12
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +3 to +12
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +3 to +12
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +3 to +12
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +3 to +12
+- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +3 to +12
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +3 to +12
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +3 to +12
+- [Cypriot Greek](/Tarnholm/ris-wiki/wiki/religions-cypriot_greek) +3 to +12
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +3 to +12
+- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +3 to +12
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +3 to +12
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +3 to +12
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +3 to +12
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +3 to +12
+- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +3 to +12
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +3 to +12
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +3 to +12
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +3 to +12
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +3 to +12
+- [Indo-Greek](/Tarnholm/ris-wiki/wiki/religions-indo_greek) +3 to +12
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +3 to +12
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +3 to +12
+- [Isaurian](/Tarnholm/ris-wiki/wiki/religions-isaurian) +3 to +12
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +3 to +12
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +3 to +12
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +3 to +12
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +3 to +12
+- [Lycaonian](/Tarnholm/ris-wiki/wiki/religions-lycaonian) +3 to +12
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +3 to +12
+- [Lydian](/Tarnholm/ris-wiki/wiki/religions-lydian) +3 to +12
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +3 to +12
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +3 to +12
+- [Mysian](/Tarnholm/ris-wiki/wiki/religions-mysian) +3 to +12
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +3 to +12
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +3 to +12
+- [Pamphylian](/Tarnholm/ris-wiki/wiki/religions-pamphylian) +3 to +12
+- [Pamphylian Greek](/Tarnholm/ris-wiki/wiki/religions-pamphylian_greek) +3 to +12
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +3 to +12
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +3 to +12
+- [Phrygian](/Tarnholm/ris-wiki/wiki/religions-phrygian) +3 to +12
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +3 to +12
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +3 to +12
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +3 to +12
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +3 to +12
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +3 to +12
 
 </details>
 
-**Recruitment** — unlocks 422 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 422 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 <details>
 <summary>Show the 422 units</summary>
@@ -540,19 +529,5 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 </details>
 
 > **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately — this is not reversible by demolition in every case.
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (5)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `homeland` | any one of 221 alternatives — too long to quote here |
-| `no_other_government` | `no_building_tagged government queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_capital` | `not hidden_resource capital` |
-| `not_homeland` | `not homeland and not building_present_min_level governmentD gov4` |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

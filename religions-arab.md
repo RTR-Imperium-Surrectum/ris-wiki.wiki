@@ -2,12 +2,12 @@
 
 [← all beliefs](/Tarnholm/ris-wiki/wiki/religions) · [all cultures](/Tarnholm/ris-wiki/wiki/cultures) · [all regions](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Internal token `arab`, in the Arab group. **83** of 1,312 regions · named as a people in **83** · **10** factions default to it
+Part of the Arab group. Held in **83** of 1,305 regions · its people live in **83** · the state belief of **10** factions
 
 
 ## Where it is on the map
 
-**83** of the 1,312 regions carry a `rel_arab_…` tag — **6.3%** of the map. What matters is whether it is the **majority** belief in the settlement or a **minority** one. The file records a finer number behind that, and it is not a percentage — the one place it shows is how much `religious_belief` a building generates, which is the table further down.
+**83** of the 1,305 regions hold this belief — **6.4%** of the map. In some it is the **majority** belief; in the rest it is a **minority** held alongside a larger one.
 
 | Strength | Regions | Share of its regions |
 |---|---:|---:|
@@ -30,7 +30,7 @@ Internal token `arab`, in the Arab group. **83** of 1,312 regions · named as a 
 
 ## The people it belongs to
 
-**Arab** is named as a people living in **83** regions, 67 of them as the majority. Those shares sum to 100 and are a different measurement from the strength tier above; the two are not comparable.
+**Arab** people live in **83** regions, and are the majority in 67 of them. The share is of each region's population.
 
 <details>
 <summary>Where its people live (83)</summary>
@@ -123,11 +123,11 @@ Internal token `arab`, in the Arab group. **83** of 1,312 regions · named as a 
 
 </details>
 
-Every region that names this people also carries its belief tag, and every region that carries the tag names the people.
+
 
 ## Who follows it
 
-**10** of the 239 factions hold this as their state belief. Between them they hold **31** of the 1,306 settlements the campaign file places.
+**10** of the 239 factions hold this as their state belief. Between them they hold **31** settlements at the campaign start.
 
 | Faction | Culture | Provinces |
 |---|---|---:|
@@ -142,13 +142,9 @@ Every region that names this people also carries its belief tag, and every regio
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/palmyra.png" alt="" width="24" height="24" style="vertical-align:middle"> [Palmyra](/Tarnholm/ris-wiki/wiki/factions-palmyra) | [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) | 1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/thamud.png" alt="" width="24" height="24" style="vertical-align:middle"> [Thamud](/Tarnholm/ris-wiki/wiki/factions-thamud) | [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) | 1 |
 
-The temples and government levels test a separate list, `faction_religion_arab`. It names **10** entries.
-
-
-
 ## What builds it
 
-These building levels generate the belief in a region that already carries its tag, and the amount is what the tier decides. This is what the 1-4 tier is *for*.
+These buildings strengthen the belief where it is already held. How much they add depends on how strong it already is there: the columns run from a weak minority (**1**) to where it is the **majority**.
 
 | Where | 1 | 2 | 3 | majority |
 |---|---:|---:|---:|---:|
@@ -160,48 +156,34 @@ These building levels generate the belief in a region that already carries its t
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +6 | +6 | +6 | +6 |
 
 
-2 further grants are made only where the belief is **not** already present — that is the conversion path, and it stops once the belief is there.
+These buildings add the belief only where it is **not** held yet — that is how it spreads to new regions:
 
 | Where | What |
 |---|---|
 | [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | Arab belief +16 |
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | Arab belief +8 |
 
-### Spread by conversion — 31 lines
+### Other buildings that spread it
 
-Beyond the tier table, **31** further `religious_belief arab` lines grant it on conditions that are not about the tier — who owns the settlement, what government it has, whether the belief is present at all. These are the conversion and temple rules.
+These also add the belief, depending on who owns the settlement, what government it has, or whether the belief is already there.
 
-| Where | Lines | Amounts |
-|---|---:|---|
-| [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | 11 | +1, +2, +4, +6, +8, +10 |
-| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony), [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | 6 | +2, +4, +6, +8, +10, +16 |
-| [**Racing Course (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | 4 | +1, +2 |
-| [**Town Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | 4 | +2, +5 |
-| [**Small School (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Great Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | 3 | +1, +2, +3 |
-| [**Amber Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) | 1 | +2 |
-| [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1 | +16 |
-| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1 | +16 |
-
-## What it gates
-
-_**Nothing.** No building level and no recruitment line in the mod is conditioned on a belief. A
-belief is a number a settlement carries, not a key that opens anything._
-
-## Unrest and identity
-
-| | |
+| Where | Amounts |
 |---|---|
-| Group | Arab (`arab`) |
-| Character trait | `BeingArab` |
-| Unrest against its own group | **0** |
-| Unrest against other groups | **0** |
-| Hidden at zero presence | yes |
-| Unrest message | “Arab culture is causing unrest in this settlement” |
+| [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | +1, +2, +4, +6, +8, +10 |
+| [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony), [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +2, +4, +6, +8, +10, +16 |
+| [**Racing Course (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | +1, +2 |
+| [**Town Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | +2, +5 |
+| [**Small School (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Great Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic) | +1, +2, +3 |
+| [**Amber Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) | +2 |
+| [**Homeland**](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | +16 |
+| [**Region Information Scroll**](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | +16 |
 
-Every one of the 51 beliefs RIS declares sets both multipliers to **0**. No belief in this mod creates unrest against another, whether they share a group or not — the religious tension of the base game is switched off across the board, and what the belief system is used for instead is the numbers above.
+## What it unlocks
+
+_**Nothing.** No building and no unit depends on a belief. Nor does any belief cause unrest against another in RIS, whether they share a group or not._
 
 ## Its group
 
-The **Arab** group (`arab`) holds this belief alone — no other belief names it.
+The **Arab** group holds this belief alone.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

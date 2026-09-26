@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** missile · **Category:** cavalry
+**Class:** missile · **Category:** cavalry · **Men per unit:** 30
 
 ## Description
 
@@ -16,6 +16,7 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 24 | `████████··` 81% |
 | Defence | 31 | `█████·····` 47% |
@@ -23,11 +24,9 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 |   · defence skill | 17 | `████······` 36% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 3,111 dn | `█████████·` 87% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 835 dn | `████████··` 80% |
-| Turns to recruit | 3 |  |
 
 ### Weapons
 
@@ -40,8 +39,7 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -51,32 +49,33 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 | Armour | 9 | — |
 | Defence skill | 17 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 9 |
+| Hit points | 1 |
 | Mount | generals horse |
-| Bonus against mounts | horse +7, chariot +7, camel +7 |
+| Modifier against mounts | horse +7 · chariot +7 · camel +7 |
 | Ground: scrub / sand / forest / snow | -2 / -1 / -6 / -1 |
-| Heat penalty | 2 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2.2 x 5.2 / 3.96 x 7.28 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle
 
-<details>
-<summary>The full attribute list (6)</summary>
-
-`sea_faring`, `hide_forest`, `frighten_mounted`, `cantabrian_circle`, `mercenary_unit`, `extremely_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -95,8 +94,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 _…and 21 more._
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

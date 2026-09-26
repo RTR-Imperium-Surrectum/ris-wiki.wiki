@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
 ## Description
 
@@ -16,6 +16,7 @@ Tacitus wrote that the Aestii lacked iron weaponry; making do with wooden clubs 
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 31 | `█████·····` 47% |
@@ -23,11 +24,9 @@ Tacitus wrote that the Aestii lacked iron weaponry; making do with wooden clubs 
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 7 | `█·········` 11% |
-| Discipline | low | |
-| Training | untrained | |
-| Recruitment cost | 2,292 dn | `██████····` 60% |
+| Discipline | Low | |
+| Training | Untrained | |
 | Upkeep per turn | 559 dn | `███·······` 30% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -37,8 +36,7 @@ Tacitus wrote that the Aestii lacked iron weaponry; making do with wooden clubs 
 | Charge bonus | 4 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | light_spear · spear_bonus_8 | — |
-| Min delay between blows | 25 | — |
+| Properties | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry | — |
 
 ### Defence
 
@@ -48,30 +46,32 @@ Tacitus wrote that the Aestii lacked iron weaponry; making do with wooden clubs 
 | Armour | 3 | — |
 | Defence skill | 23 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -1 / 0 / -2 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1.1 x 1.3 / 2.2 x 2.6 · 5 ranks · horde |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Horde |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 0.94 |
+| Spacing between men: close / loose | 1.1 × 1.3 m / 2.2 × 2.6 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can hide in long grass · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `hide_long_grass`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -88,8 +88,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Aestia](/Tarnholm/ris-wiki/wiki/regions-Aestia) · [Akibia-Sauaria](/Tarnholm/ris-wiki/wiki/regions-Akibia-Sauaria) · [Asaia](/Tarnholm/ris-wiki/wiki/regions-Asaia) · [Borouskia-Pagyritaia](/Tarnholm/ris-wiki/wiki/regions-Borouskia-Pagyritaia) · [Carbonia-Salia](/Tarnholm/ris-wiki/wiki/regions-Carbonia-Salia) · [Careotaea-Stavania](/Tarnholm/ris-wiki/wiki/regions-Careotaea-Stavania) · [Finnia](/Tarnholm/ris-wiki/wiki/regions-Finnia) · [Galindia](/Tarnholm/ris-wiki/wiki/regions-Galindia) · [Igyllionia](/Tarnholm/ris-wiki/wiki/regions-Igyllionia) · [Insula Osiorum](/Tarnholm/ris-wiki/wiki/regions-Insula_Osiorum) · [Melanchlainia](/Tarnholm/ris-wiki/wiki/regions-Melanchlainia) · [Naskia](/Tarnholm/ris-wiki/wiki/regions-Naskia) · [Neuria](/Tarnholm/ris-wiki/wiki/regions-Neuria) · [Sudenia](/Tarnholm/ris-wiki/wiki/regions-Sudenia) · [Veltaea](/Tarnholm/ris-wiki/wiki/regions-Veltaea) · [Venedia](/Tarnholm/ris-wiki/wiki/regions-Venedia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

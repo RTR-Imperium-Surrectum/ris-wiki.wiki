@@ -14,7 +14,7 @@ The Peltasts were an elite regiment, recruited from the wealthy and well-educate
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 89% |
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 22 | `██████████` 99% |
 | Charge bonus | 6 | `███·······` 29% |
 | Defence | 31 | `█████·····` 47% |
@@ -22,8 +22,8 @@ The Peltasts were an elite regiment, recruited from the wealthy and well-educate
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 13 | `███████···` 71% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 2,486 dn | `███████···` 70% |
 | Upkeep per turn | 1,001 dn | `█████████·` 88% |
 | Turns to recruit | 4 |  |
@@ -36,8 +36,7 @@ The Peltasts were an elite regiment, recruited from the wealthy and well-educate
 | Charge bonus | 6 | 6 |
 | Type | melee · blade | melee · simple |
 | Damage | piercing | piercing |
-| Attributes | spear · spear_bonus_8 · long_pike | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Long spear (bonus against cavalry, penalty against infantry) · +8 attack against cavalry · very long pike (phalanx) | — |
 
 ### Defence
 
@@ -47,31 +46,32 @@ The Peltasts were an elite regiment, recruited from the wealthy and well-educate
 | Armour | 12 | — |
 | Defence skill | 16 | — |
 | Shield | 3 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -4 / -1 / -6 / -1 |
-| Heat penalty | 2 |
 | Charge distance | 0 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.23 |
-| Formation: close / loose | 1 x 1 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 60 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Phalanx |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Collision mass per man (1.0 is normal) | 1.23 |
+| Spacing between men: close / loose | 1 × 1 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `frighten_mounted`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 

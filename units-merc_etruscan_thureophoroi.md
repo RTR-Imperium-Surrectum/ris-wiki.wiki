@@ -34,7 +34,7 @@ Similarly, terracotta votive statuettes from Caere housed in the Phoebe Hearst M
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 8 | `███·······` 31% |
 | Defence | 40 | `████████··` 75% |
@@ -42,11 +42,9 @@ Similarly, terracotta votive statuettes from Caere housed in the Phoebe Hearst M
 |   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | highly_trained | |
-| Recruitment cost | 2,576 dn | `███████···` 73% |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Upkeep per turn | 628 dn | `█████·····` 49% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -59,8 +57,7 @@ Similarly, terracotta votive statuettes from Caere housed in the Phoebe Hearst M
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 2 | — |
-| Attributes | prec | light_spear · spear_bonus_8 |
-| Min delay between blows | 25 | 25 |
+| Properties | Used just before charging into combat | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry |
 
 ### Defence
 
@@ -70,31 +67,32 @@ Similarly, terracotta votive statuettes from Caere housed in the Phoebe Hearst M
 | Armour | 7 | — |
 | Defence skill | 28 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 6 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / -1 / -1 |
-| Heat penalty | 1 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.08 |
-| Formation: close / loose | 1 x 1.2 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 1 |
+| Collision mass per man (1.0 is normal) | 1.08 |
+| Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -111,8 +109,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Ager Gallicus](/Tarnholm/ris-wiki/wiki/regions-Ager_Gallicus) · [Camertia-Nahartia](/Tarnholm/ris-wiki/wiki/regions-Camertia-Nahartia) · [Etruria](/Tarnholm/ris-wiki/wiki/regions-Etruria) · [Etruria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Etruria_Meridionalis) · [Etruria Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Etruria_Occidentalis) · [Etruria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Etruria_Orientalis) · [Etruria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Etruria_Septentrionalis) · [Faliscia](/Tarnholm/ris-wiki/wiki/regions-Faliscia) · [Sassinia](/Tarnholm/ris-wiki/wiki/regions-Sassinia) · [Umbria](/Tarnholm/ris-wiki/wiki/regions-Umbria) · [Velzna](/Tarnholm/ris-wiki/wiki/regions-Velzna)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

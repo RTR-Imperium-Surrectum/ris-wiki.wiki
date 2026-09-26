@@ -2,13 +2,12 @@
 
 [← wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-82 building chains, 273 levels between them.
-Each page shows the game's own picture and description for every level, what it does, what it
-costs, how long it takes, the minimum settlement size, and its upgrade path.
+82 building chains, 274 levels in all. Each page follows a chain level by
+level: what it looks like, what it does, what it costs and needs, and what it upgrades into.
 
-**24 levels exclude another building** — building one forecloses
-the other. Those are marked on the pages, because a commitment that quietly locks out an
-alternative is worth knowing about first.
+**Some buildings rule others out** — once one is built, the other cannot be built in
+that settlement. The *Excl.* column counts the levels in a chain that do this, and each page
+marks them.
 
 ## Core
 
@@ -83,7 +82,7 @@ alternative is worth knowing about first.
 | | Chain | Levels | Excl. | What it is |
 |---|---|---:|---:|---|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__granary.png" alt="" width="48"> | [Granary](/Tarnholm/ris-wiki/wiki/buildings-food_storage) | 4 | 4 | Roman life cannot flourish without access to its staple. |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__grain.png" alt="" width="48"> | [Grain Imports](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) | 3 | 3 | Grain imports boost population growth, though the extra mouths don’t do trade any favors. |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__grain.png" alt="" width="48"> | [Grain Imports](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) | 4 | 4 | Grain imports boost population growth, though the extra mouths don’t do trade any favors. |
 
 </div>
 

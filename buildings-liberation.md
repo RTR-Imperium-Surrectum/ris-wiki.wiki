@@ -21,8 +21,6 @@ Strategy
 
 By constructing this building, your garrison will withdraw from this settlement at the end of the turn. The population will rise against what remains of your authority, and any troops left behind will be expelled. Should this settlement lie within the historical heartland of another faction that still survives, it has a strong chance of falling back under that faction's rule.
 
-_Wording varies by culture: 7 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 100 denarii |
@@ -31,35 +29,12 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Building this item requires the destruction of an existing government building
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region does not have the hidden resource `capital` (`not_capital`)
-- Not Homeland region
+- Only one government building per settlement: no other may already be built or being built here
+- This settlement is not your capital
+- [Not Homeland region](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and no_other_government and nobuilding and not_capital and not_homeland`
-
-</details>
-
-_No effects are declared for this level._
+No direct effects.
 
 > **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately — this is not reversible by demolition in every case.
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (5)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `homeland` | any one of 221 alternatives — too long to quote here |
-| `no_other_government` | `no_building_tagged government queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_capital` | `not hidden_resource capital` |
-| `not_homeland` | `not homeland and not building_present_min_level governmentD gov4` |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -27,8 +27,6 @@ Costs in denarii, build time in turns.
 
 This racing course is not much more than a leveled field with a length of several hundred meters, prepared for occasional chariot races. Often such courses are laid out at the ground of narrow valleys, so that the surrounding hillsides can be used as provisional stands. Real races on these courses are rare but very entertaining events, that bring some diversion to the daily life. When not used for races ordinary people can use it for informal sporting competitions.
 
-_Wording varies by culture: 10 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 3,500 denarii |
@@ -38,34 +36,23 @@ _Wording varies by culture: 10 versions of this description exist in the game fi
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
-- Local Market at Local Market or above is built here — or — Any Temple
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and nobuilding and requires_gov and no_other_entertainment and building_present_min_level market market or temple`
-
-</details>
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), only one entertainment building per settlement: no other may already be built or being built here and [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here — or — [Any Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
 - +1 public order (happiness)
 - recruits gain 1 experience
-- taxable income -8 to -2, scaling with settlement size
+- taxable income -8 to -2, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in some circumstances</summary>
 
-- can stage races — only when `equestrian_factions and not horse_supply and camel_supply`
-- can stage races — only when `equestrian_factions and horse_supply and not camel_supply`
-- can stage races — only when `equestrian_factions and horse_supply and camel_supply`
-- Races enabled due to racing resource: horses, camels (local or supplied) — only when `equestrian_factions and horse_supply and not camel_supply`
-- Races enabled due to racing resource: horses, camels (local or supplied) — only when `equestrian_factions and not horse_supply and camel_supply`
-- Races enabled due to racing resource: horses, camels (local or supplied) — only when `equestrian_factions and horse_supply and camel_supply`
+- can stage races — only when you play an [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) or [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction, and the region has no [Horses](/Tarnholm/ris-wiki/wiki/goods-horses), and no [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built anywhere in your empire, and either the region has [Camels](/Tarnholm/ris-wiki/wiki/goods-camels) or [Camels Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) is built somewhere in your empire
+- can stage races — only when you play an [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) or [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction, and either the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire, and the region has no [Camels](/Tarnholm/ris-wiki/wiki/goods-camels), and no [Camels Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) is built anywhere in your empire
+- can stage races — only when you play an [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) or [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction, and either the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire, and either the region has [Camels](/Tarnholm/ris-wiki/wiki/goods-camels) or [Camels Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) is built somewhere in your empire
+- Races enabled due to racing resource: horses, camels (local or supplied) — only when you play an [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) or [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction, and either the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire, and the region has no [Camels](/Tarnholm/ris-wiki/wiki/goods-camels), and no [Camels Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) is built anywhere in your empire
+- Races enabled due to racing resource: horses, camels (local or supplied) — only when you play an [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) or [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction, and the region has no [Horses](/Tarnholm/ris-wiki/wiki/goods-horses), and no [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built anywhere in your empire, and either the region has [Camels](/Tarnholm/ris-wiki/wiki/goods-camels) or [Camels Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) is built somewhere in your empire
+- Races enabled due to racing resource: horses, camels (local or supplied) — only when you play an [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) or [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction, and either the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire, and either the region has [Camels](/Tarnholm/ris-wiki/wiki/goods-camels) or [Camels Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) is built somewhere in your empire
 
 </details>
 
@@ -74,48 +61,48 @@ _Wording varies by culture: 10 versions of this description exist in the game fi
 <details>
 <summary>Show the 42 beliefs</summary>
 
-- Aeolian +2
-- Arab +1
-- Arcadian +2
-- Armenian +1
-- Assyrian +1
-- Baltic +1
-- Bithynian +1
-- Bosporan +2
-- Cappadocian +1
-- Carian +1
-- Caucasian +1
-- Celtic +1
-- Cilician +1
-- Dardanian +1
-- delmato_pannonian (no name in the text files) +1
-- Dorian +2
-- Egyptian +1
-- Epirote +2
-- Ethiopian +1
-- Germanic +1
-- Greco-Bactrian +2
-- Iberian +1
-- Illyrian +1
-- Indian +1
-- Ionian +2
-- Iranian +1
-- Italic +1
-- Judaean +1
-- Liburnian +1
-- Libyan +1
-- Lycian +1
-- Macedonian +2
-- Mesopotamian +1
-- Northwest Greek +2
-- Paeonian +1
-- Paphlagonian +1
-- Phoenician +1
-- Pisidian +1
-- Scythian +1
-- Thracian +1
-- Triballian +1
-- Venetic +1
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +2
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +1
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +2
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +1
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +1
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +1
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +1
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +2
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +1
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +1
+- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +1
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +1
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +1
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +1
+- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +1
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +2
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +1
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +2
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +1
+- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +1
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +2
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +1
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +1
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +1
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +2
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +1
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +1
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +1
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +1
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +1
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +1
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +2
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +1
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +2
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +1
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +1
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +1
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +1
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +1
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +1
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +1
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +1
 
 </details>
 
@@ -127,8 +114,6 @@ _Wording varies by culture: 10 versions of this description exist in the game fi
 
 With the growing popularity of races, it has become necessary to build a permanent Stadium to satisfy the masses. They have the standard length of 600 feet, a length called the Stadion by the Greeks. The largest part is the stands, which can hold several thousands spectators. These grounds serve a dual purpose, preparing soldiers for the rigours of campaign while offering the populace some great entertainment. The most common events are foot races and other displays of athletics, but small horse and chariot races may also be held here.
 
-_Wording varies by culture: 11 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 7,000 denarii |
@@ -138,34 +123,26 @@ _Wording varies by culture: 11 versions of this description exist in the game fi
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is not one of `germanic`
-- Local Market at Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `not factions { germanic, } and building_present_min_level market forum and nobuilding and requires_gov and no_other_entertainment`
-
-</details>
+- You do not play a [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) faction
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one entertainment building per settlement: no other may already be built or being built here
 
 **What it does**
 
 - +3 public order (happiness)
 - recruits gain 1 experience
-- taxable income -9 to -5, scaling with settlement size
+- taxable income -9 to -5, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in some circumstances</summary>
 
-- can stage races — only when `not horse_supply and camel_supply`
-- can stage races — only when `horse_supply and not camel_supply`
-- can stage races — only when `horse_supply and camel_supply`
-- Races enabled due to racing resource: horses, camels (local or supplied) — only when `horse_supply and not camel_supply`
-- Races enabled due to racing resource: horses, camels (local or supplied) — only when `not horse_supply and camel_supply`
-- Races enabled due to racing resource: horses, camels (local or supplied) — only when `horse_supply and camel_supply`
+- can stage races — only when the region has no [Horses](/Tarnholm/ris-wiki/wiki/goods-horses), and no [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built anywhere in your empire, and either the region has [Camels](/Tarnholm/ris-wiki/wiki/goods-camels) or [Camels Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) is built somewhere in your empire
+- can stage races — only when either the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire, and the region has no [Camels](/Tarnholm/ris-wiki/wiki/goods-camels), and no [Camels Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) is built anywhere in your empire
+- can stage races — only when either the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire, and either the region has [Camels](/Tarnholm/ris-wiki/wiki/goods-camels) or [Camels Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) is built somewhere in your empire
+- Races enabled due to racing resource: horses, camels (local or supplied) — only when either the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire, and the region has no [Camels](/Tarnholm/ris-wiki/wiki/goods-camels), and no [Camels Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) is built anywhere in your empire
+- Races enabled due to racing resource: horses, camels (local or supplied) — only when the region has no [Horses](/Tarnholm/ris-wiki/wiki/goods-horses), and no [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built anywhere in your empire, and either the region has [Camels](/Tarnholm/ris-wiki/wiki/goods-camels) or [Camels Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) is built somewhere in your empire
+- Races enabled due to racing resource: horses, camels (local or supplied) — only when either the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire, and either the region has [Camels](/Tarnholm/ris-wiki/wiki/goods-camels) or [Camels Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-camels_trade) is built somewhere in your empire
 
 </details>
 
@@ -174,47 +151,47 @@ _Wording varies by culture: 11 versions of this description exist in the game fi
 <details>
 <summary>Show the 41 beliefs</summary>
 
-- Aeolian +3
-- Arab +2
-- Arcadian +3
-- Armenian +2
-- Assyrian +2
-- Baltic +2
-- Bithynian +2
-- Bosporan +3
-- Cappadocian +2
-- Carian +2
-- Caucasian +2
-- Celtic +2
-- Cilician +2
-- Dardanian +2
-- delmato_pannonian (no name in the text files) +2
-- Dorian +3
-- Egyptian +2
-- Epirote +3
-- Ethiopian +2
-- Greco-Bactrian +3
-- Iberian +2
-- Illyrian +2
-- Indian +2
-- Ionian +3
-- Iranian +2
-- Italic +2
-- Judaean +2
-- Liburnian +2
-- Libyan +2
-- Lycian +2
-- Macedonian +3
-- Mesopotamian +2
-- Northwest Greek +3
-- Paeonian +2
-- Paphlagonian +2
-- Phoenician +2
-- Pisidian +2
-- Scythian +2
-- Thracian +2
-- Triballian +2
-- Venetic +2
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +3
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +2
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +3
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +2
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +2
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +2
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +2
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +3
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +2
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +2
+- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +2
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +2
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +2
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +2
+- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +2
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +3
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +2
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +3
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +2
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +3
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +2
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +2
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +2
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +3
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +2
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +2
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +2
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +2
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +2
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +2
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +3
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +2
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +3
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +2
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +2
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +2
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +2
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +2
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +2
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +2
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +2
 
 </details>
 
@@ -226,8 +203,6 @@ _Wording varies by culture: 11 versions of this description exist in the game fi
 
 The Circus is similar in construction and function to the ordinary hippodrome, except that everything is bigger, better and more magnificent, worthy of the greatest metropolises of Rome. These buildings have lengths of over 500 meters and the capacity of their stands is high enough for nearly 100,000 spectators. In the vaults beyond the stands, near the entrances are located small shops and taverns that profit from countless visitors and make the Circus an even more attracting place. However, maintaining these buildings and holding great races is expensive and thus reserved for the rich and powerful. No Emperor or Governor can, however, afford to disregard the possibly more volatile effects of so many fanatic people concentrated in one place. A race can quickly turn into brawl which in turn can spark a revolt...
 
-_Wording varies by culture: 3 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 10,500 denarii |
@@ -237,31 +212,23 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of `anatolian, e_hellenistic, w_hellenistic, egyptian, greek, carthaginian, roman`
-- Local Market at Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
-- Requires horses resource, if not available locally you can build Fine Horse Exports to supply it
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { anatolian, e_hellenistic, w_hellenistic, egyptian, greek, carthaginian, roman, } and building_present_min_level market forum and nobuilding and requires_gov and no_other_entertainment and horse_supply`
-
-</details>
+- You play an [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one entertainment building per settlement: no other may already be built or being built here
+- Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it
 
 **What it does**
 
 - +5 public order (happiness)
 - recruits gain 1 experience
-- taxable income -12 to -8, scaling with settlement size
+- taxable income -12 to -8, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in some circumstances</summary>
 
-- can stage races — only when `horse_supply`
-- Races enabled due to racing resource: horses (local or supplied) — only when `horse_supply`
+- can stage races — only when the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire
+- Races enabled due to racing resource: horses (local or supplied) — only when the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire
 
 </details>
 
@@ -270,48 +237,48 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 <details>
 <summary>Show the 42 beliefs</summary>
 
-- Aeolian +3
-- Arab +2
-- Arcadian +3
-- Armenian +2
-- Assyrian +2
-- Baltic +2
-- Bithynian +2
-- Bosporan +3
-- Cappadocian +2
-- Carian +2
-- Caucasian +2
-- Celtic +2
-- Cilician +2
-- Dardanian +2
-- delmato_pannonian (no name in the text files) +2
-- Dorian +3
-- Egyptian +2
-- Epirote +3
-- Ethiopian +2
-- Germanic +2
-- Greco-Bactrian +3
-- Iberian +2
-- Illyrian +2
-- Indian +2
-- Ionian +3
-- Iranian +2
-- Italic +2
-- Judaean +2
-- Liburnian +2
-- Libyan +2
-- Lycian +2
-- Macedonian +3
-- Mesopotamian +2
-- Northwest Greek +3
-- Paeonian +2
-- Paphlagonian +2
-- Phoenician +2
-- Pisidian +2
-- Scythian +2
-- Thracian +2
-- Triballian +2
-- Venetic +2
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +3
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +2
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +3
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +2
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +2
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +2
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +2
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +3
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +2
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +2
+- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +2
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +2
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +2
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +2
+- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +2
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +3
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +2
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +3
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +2
+- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +2
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +3
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +2
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +2
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +2
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +3
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +2
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +2
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +2
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +2
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +2
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +2
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +3
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +2
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +3
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +2
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +2
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +2
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +2
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +2
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +2
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +2
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +2
 
 </details>
 
@@ -323,8 +290,6 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 The Circus Maximus is a prestige building, used to stage highly popular races. These are fast, dramatic and dangerous. Situated in the valley between the Aventine and Palatine hills, it's the first and largest stadium of Rome, and can accommodate over 150.000 spectators. Individual teams attract fanatical followings, and race days can provoke powerful loyalties in the plebian mob. Deaths among the crowd are not unknown as rival supporters fight after particularly exciting or close-run events - not to mention those where there has been a lot of cheating! Victorious teams and athletes can also earn huge amounts of money, turning this event something extremely popular in Rome!
 
-_Wording varies by culture: 3 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 17,500 denarii |
@@ -333,30 +298,22 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of `e_hellenistic, w_hellenistic, greek, roman`
-- Local Market at Large Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { e_hellenistic, w_hellenistic, greek, roman, } and building_present_min_level market great_forum and nobuilding and requires_gov and no_other_entertainment`
-
-</details>
+- You play an [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
+- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Only one entertainment building per settlement: no other may already be built or being built here
 
 **What it does**
 
 - +8 public order (happiness)
 - recruits gain 1 experience
-- taxable income -16 to -12, scaling with settlement size
+- taxable income -16 to -12, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in some circumstances</summary>
 
-- can stage races — only when `horse_supply`
-- Races enabled due to racing resource: horses (local or supplied) — only when `horse_supply`
+- can stage races — only when the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire
+- Races enabled due to racing resource: horses (local or supplied) — only when the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire
 
 </details>
 
@@ -365,64 +322,48 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 <details>
 <summary>Show the 42 beliefs</summary>
 
-- Aeolian +4
-- Arab +2
-- Arcadian +4
-- Armenian +2
-- Assyrian +2
-- Baltic +2
-- Bithynian +2
-- Bosporan +4
-- Cappadocian +2
-- Carian +2
-- Caucasian +2
-- Celtic +2
-- Cilician +2
-- Dardanian +2
-- delmato_pannonian (no name in the text files) +2
-- Dorian +4
-- Egyptian +2
-- Epirote +4
-- Ethiopian +2
-- Germanic +2
-- Greco-Bactrian +4
-- Iberian +2
-- Illyrian +2
-- Indian +2
-- Ionian +4
-- Iranian +2
-- Italic +3
-- Judaean +2
-- Liburnian +2
-- Libyan +2
-- Lycian +2
-- Macedonian +4
-- Mesopotamian +2
-- Northwest Greek +4
-- Paeonian +2
-- Paphlagonian +2
-- Phoenician +2
-- Pisidian +2
-- Scythian +2
-- Thracian +2
-- Triballian +2
-- Venetic +2
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (7)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `camel_supply` | `resource camels or hidden_resource camel_supply_built factionwide` |
-| `equestrian_factions` | `factions { arab, iranian, libyan, eastern, scythian, }` |
-| `horse_supply` | `resource horses or hidden_resource horse_supply_built factionwide` |
-| `no_other_entertainment` | `no_building_tagged entertainment queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-| `temple` | `building_present_min_level temples_standard temple` |
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +4
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +2
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +4
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +2
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +2
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +2
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +2
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +4
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +2
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +2
+- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +2
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +2
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +2
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +2
+- [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +2
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +4
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +2
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +4
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +2
+- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +2
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +4
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +2
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +2
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +2
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +4
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +2
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +3
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +2
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +2
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +2
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +2
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +4
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +2
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +4
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +2
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +2
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +2
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +2
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +2
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +2
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +2
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +2
 
 </details>
 

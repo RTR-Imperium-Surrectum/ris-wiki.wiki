@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** missile · **Category:** cavalry
+**Class:** missile · **Category:** cavalry · **Men per unit:** 32
 
 ## Description
 
@@ -16,6 +16,7 @@ These men are the descendants of the Great Kings, the rulers of the immense Acha
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 26 | `████████··` 84% |
 | Defence | 29 | `████······` 41% |
@@ -23,11 +24,9 @@ These men are the descendants of the Great Kings, the rulers of the immense Acha
 |   · defence skill | 16 | `███·······` 28% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | trained | |
-| Recruitment cost | 4,160 dn | `█████████·` 93% |
+| Discipline | Normal | |
+| Training | Trained | |
 | Upkeep per turn | 1,116 dn | `█████████·` 94% |
-| Turns to recruit | 4 |  |
 
 ### Weapons
 
@@ -40,8 +39,6 @@ These men are the descendants of the Great Kings, the rulers of the immense Acha
 | Projectile | arrow | — |
 | Range | 170 | — |
 | Ammunition | 25 | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | 25 |
 
 ### Defence
 
@@ -51,32 +48,33 @@ These men are the descendants of the Great Kings, the rulers of the immense Acha
 | Armour | 13 | — |
 | Defence skill | 16 | — |
 | Shield | 0 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 11 |
+| Hit points | 1 |
 | Mount | half armoured horse |
-| Bonus against mounts | elephant -1 |
+| Modifier against mounts | elephant -1 |
 | Ground: scrub / sand / forest / snow | -4 / -1 / -7 / -1 |
-| Heat penalty | 2 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2 x 4.8 / 3.6 x 6.72 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 2 |
+| Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can form Cantabrian circle · Very good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `cantabrian_circle`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -93,8 +91,5 @@ At least one of those pools sells to **any faction** that has an army in range �
 [Anaouon](/Tarnholm/ris-wiki/wiki/regions-Anaouon) · [Anatolike Baktriane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Baktriane) · [Anatolike Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Sogdiane) · [Ano Baktriane](/Tarnholm/ris-wiki/wiki/regions-Ano_Baktriane) · [Ano Persia](/Tarnholm/ris-wiki/wiki/regions-Ano_Persia) · [Arachosia](/Tarnholm/ris-wiki/wiki/regions-Arachosia) · [Ariane](/Tarnholm/ris-wiki/wiki/regions-Ariane) · [Baktriane](/Tarnholm/ris-wiki/wiki/regions-Baktriane) · [Boreia Baktriane](/Tarnholm/ris-wiki/wiki/regions-Boreia_Baktriane) · [Darapsia](/Tarnholm/ris-wiki/wiki/regions-Darapsia) · [Drangiane](/Tarnholm/ris-wiki/wiki/regions-Drangiane) · [Elymais](/Tarnholm/ris-wiki/wiki/regions-Elymais) · [Eoritia](/Tarnholm/ris-wiki/wiki/regions-Eoritia) · [Gedrosia](/Tarnholm/ris-wiki/wiki/regions-Gedrosia) · [Hesperos Ariane](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Ariane) · [Iaxartes](/Tarnholm/ris-wiki/wiki/regions-Iaxartes) · [Karmania](/Tarnholm/ris-wiki/wiki/regions-Karmania) · [Kossaia-Mardia](/Tarnholm/ris-wiki/wiki/regions-Kossaia-Mardia) · [Kyreschata](/Tarnholm/ris-wiki/wiki/regions-Kyreschata) · [Mardyenia](/Tarnholm/ris-wiki/wiki/regions-Mardyenia) · [Mese Ariane](/Tarnholm/ris-wiki/wiki/regions-Mese_Ariane) · [Notia Karmania](/Tarnholm/ris-wiki/wiki/regions-Notia_Karmania) · [Notia Margiane](/Tarnholm/ris-wiki/wiki/regions-Notia_Margiane) · [Ouxia-Paraitakene](/Tarnholm/ris-wiki/wiki/regions-Ouxia-Paraitakene) · [Oxeiane](/Tarnholm/ris-wiki/wiki/regions-Oxeiane) · [Oxos](/Tarnholm/ris-wiki/wiki/regions-Oxos) · [Pasargadaia-Kyrtia](/Tarnholm/ris-wiki/wiki/regions-Pasargadaia-Kyrtia) · [Persia](/Tarnholm/ris-wiki/wiki/regions-Persia) · [Sogdiane](/Tarnholm/ris-wiki/wiki/regions-Sogdiane) · [Sousiane](/Tarnholm/ris-wiki/wiki/regions-Sousiane) · [Taokene](/Tarnholm/ris-wiki/wiki/regions-Taokene)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

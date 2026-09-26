@@ -8,7 +8,7 @@
 
 | | |
 |---|---|
-| Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
+| Kind | **Traded good** |
 | Tier | **3** |
 | Trade value | **2** |
 | Groups | [homewares](/Tarnholm/ris-wiki/wiki/trade-goods#groups) |
@@ -17,19 +17,19 @@
 
 
 - **Lets you build** — 4 building levels: [Small Glass Reworking Shop (Urban)](/Tarnholm/ris-wiki/wiki/buildings-glass_production), [Large Glass Reworking Shop (Urban)](/Tarnholm/ris-wiki/wiki/buildings-glass_production), [Glassware Workshop (Urban)](/Tarnholm/ris-wiki/wiki/buildings-glass_production), [Fine Glassware Artisans (Urban)](/Tarnholm/ris-wiki/wiki/buildings-glass_production)
-- **Numeric effects where it is present** — trade income +1 to +2 (Jewellery Crafter (Industry)); trade income +3 to +4 (Artisan Jeweller (Industry)); trade income +4 to +5 (Jewellers Quarter (Industry)); trade income +5 to +7 (Jewellery Exports (Industry))
-- **Numeric effects it withholds** — these are granted only where it is absent: trade income +1 (Jewellery Crafter (Industry)); trade income +3 (Artisan Jeweller (Industry)); trade income +4 (Jewellers Quarter (Industry)); trade income +5 (Jewellery Exports (Industry))
+- **Bonuses where it is present** — trade income +1 to +2 (Jewellery Crafter (Industry)); trade income +3 to +4 (Artisan Jeweller (Industry)); trade income +4 to +5 (Jewellers Quarter (Industry)); trade income +5 to +7 (Jewellery Exports (Industry))
+- **Bonuses only where it is absent** — trade income +1 (Jewellery Crafter (Industry)); trade income +3 (Artisan Jeweller (Industry)); trade income +4 (Jewellers Quarter (Industry)); trade income +5 (Jewellery Exports (Industry))
 
 ## Where it is found
 
-**50** markers on the map, 82 in total quantity, across **50** regions.
+**50** sites on the map, 82 in total quantity, across **50** regions.
 
 <details>
 <summary>Who holds those regions at the campaign start (26 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
-| Rebels | 12 |
+| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 12 |
 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 7 |
 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 4 |
 | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 2 |
@@ -69,12 +69,12 @@
 | [Ake](/Tarnholm/ris-wiki/wiki/regions-Ake) | 3 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Parthenope](/Tarnholm/ris-wiki/wiki/regions-Parthenope) | 3 | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) |
 | [The Road to Palibothra](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Palibothra) | 3 | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) |
-| [Albocensia](/Tarnholm/ris-wiki/wiki/regions-Albocensia) | 2 | Rebels |
+| [Albocensia](/Tarnholm/ris-wiki/wiki/regions-Albocensia) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Allobrogia](/Tarnholm/ris-wiki/wiki/regions-Allobrogia) | 2 | [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) |
 | [Anatolike Chalybonitis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chalybonitis) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
-| [Arsa](/Tarnholm/ris-wiki/wiki/regions-Arsa) | 2 | Rebels |
+| [Arsa](/Tarnholm/ris-wiki/wiki/regions-Arsa) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Eburonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eburonia_Orientalis) | 2 | [Eburones](/Tarnholm/ris-wiki/wiki/factions-eburones) |
-| [Ergavicia](/Tarnholm/ris-wiki/wiki/regions-Ergavicia) | 2 | Rebels |
+| [Ergavicia](/Tarnholm/ris-wiki/wiki/regions-Ergavicia) | 2 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Memphites-Letopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Memphites-Letopolites_Nomoi) | 2 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) | 2 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Mygdonia](/Tarnholm/ris-wiki/wiki/regions-Mygdonia) | 2 | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) |
@@ -88,13 +88,13 @@
 | [Adraistaia](/Tarnholm/ris-wiki/wiki/regions-Adraistaia) | 1 | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) |
 | [Anatolike Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chorasmene) | 1 | [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) |
 | [Apteraia](/Tarnholm/ris-wiki/wiki/regions-Apteraia) | 1 | [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) |
-| [Azania](/Tarnholm/ris-wiki/wiki/regions-Azania) | 1 | Rebels |
+| [Azania](/Tarnholm/ris-wiki/wiki/regions-Azania) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Boreia Trogodytike](/Tarnholm/ris-wiki/wiki/regions-Boreia_Trogodytike) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Brigantia Centralis](/Tarnholm/ris-wiki/wiki/regions-Brigantia_Centralis) | 1 | [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) |
-| [Chorzene](/Tarnholm/ris-wiki/wiki/regions-Chorzene) | 1 | Rebels |
-| [Dacia](/Tarnholm/ris-wiki/wiki/regions-Dacia) | 1 | Rebels |
-| [Elisycia](/Tarnholm/ris-wiki/wiki/regions-Elisycia) | 1 | Rebels |
-| [Gabalia-Rutenia](/Tarnholm/ris-wiki/wiki/regions-Gabalia-Rutenia) | 1 | Rebels |
+| [Chorzene](/Tarnholm/ris-wiki/wiki/regions-Chorzene) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Dacia](/Tarnholm/ris-wiki/wiki/regions-Dacia) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Elisycia](/Tarnholm/ris-wiki/wiki/regions-Elisycia) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Gabalia-Rutenia](/Tarnholm/ris-wiki/wiki/regions-Gabalia-Rutenia) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Garamantia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Occidentalis) | 1 | [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes) |
 | [Gaulanitis](/Tarnholm/ris-wiki/wiki/regions-Gaulanitis) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Insubria](/Tarnholm/ris-wiki/wiki/regions-Insubria) | 1 | [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) |
@@ -104,13 +104,13 @@
 | [Media](/Tarnholm/ris-wiki/wiki/regions-Media) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Morimene-Chammanene](/Tarnholm/ris-wiki/wiki/regions-Morimene-Chammanene) | 1 | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) |
 | [Nigiria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Septentrionalis) | 1 | [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu) |
-| [Olcadia](/Tarnholm/ris-wiki/wiki/regions-Olcadia) | 1 | Rebels |
-| [Pictonia](/Tarnholm/ris-wiki/wiki/regions-Pictonia) | 1 | Rebels |
-| [Potulatensia](/Tarnholm/ris-wiki/wiki/regions-Potulatensia) | 1 | Rebels |
+| [Olcadia](/Tarnholm/ris-wiki/wiki/regions-Olcadia) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Pictonia](/Tarnholm/ris-wiki/wiki/regions-Pictonia) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Potulatensia](/Tarnholm/ris-wiki/wiki/regions-Potulatensia) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Roma](/Tarnholm/ris-wiki/wiki/regions-Roma) | 1 | [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) |
 | [Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Skordiskia) | 1 | [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) |
 | [Sousiane](/Tarnholm/ris-wiki/wiki/regions-Sousiane) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
-| [Treria-Tilataia](/Tarnholm/ris-wiki/wiki/regions-Treria-Tilataia) | 1 | Rebels |
+| [Treria-Tilataia](/Tarnholm/ris-wiki/wiki/regions-Treria-Tilataia) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Treveria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Treveria_Orientalis) | 1 | [Treveri](/Tarnholm/ris-wiki/wiki/factions-treveri) |
 | [Trinobantia](/Tarnholm/ris-wiki/wiki/regions-Trinobantia) | 1 | [Trinovantes](/Tarnholm/ris-wiki/wiki/factions-trinovantes) |
 

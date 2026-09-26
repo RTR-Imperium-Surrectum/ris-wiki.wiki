@@ -8,7 +8,7 @@
 
 | | |
 |---|---|
-| Subtype | **Ordinary trade good** — no special engine handling; it works through trade and through what the mod conditions on it. |
+| Kind | **Traded good** |
 | Tier | **5** |
 | Trade value | **3** |
 | Groups | [fabrics dyes](/Tarnholm/ris-wiki/wiki/trade-goods#groups), [fun](/Tarnholm/ris-wiki/wiki/trade-goods#groups), [rarities](/Tarnholm/ris-wiki/wiki/trade-goods#groups) |
@@ -17,19 +17,19 @@
 
 
 - **Lets you build** — 4 building levels: [Murex Snail Collectors (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Purple Dye Works (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Purple Dye Factory (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production), [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production)
-- **Numeric effects where it is present** — trade income +3 to +4 (The Cothon of Carthage); trade income +3 (Textile Factory (Urban)); trade income +3 to +4 (Luxury Clothiers Quarter(Urban))
-- **Numeric effects it withholds** — these are granted only where it is absent: trade income +2 to +3 (The Cothon of Carthage); trade income +2 (Textile Factory (Urban)); trade income +2 to +3 (Luxury Clothiers Quarter(Urban))
+- **Bonuses where it is present** — trade income +3 to +4 (The Cothon of Carthage); trade income +3 (Textile Factory (Urban)); trade income +3 to +4 (Luxury Clothiers Quarter(Urban))
+- **Bonuses only where it is absent** — trade income +2 to +3 (The Cothon of Carthage); trade income +2 (Textile Factory (Urban)); trade income +2 to +3 (Luxury Clothiers Quarter(Urban))
 
 ## Where it is found
 
-**34** markers on the map, 50 in total quantity, across **34** regions.
+**34** sites on the map, 50 in total quantity, across **34** regions.
 
 <details>
 <summary>Who holds those regions at the campaign start (16 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
-| Rebels | 7 |
+| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 7 |
 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 6 |
 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 5 |
 | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 2 |
@@ -54,7 +54,7 @@
 | Region | Amount | Held at the campaign start by |
 |---|---:|---|
 | [Zur](/Tarnholm/ris-wiki/wiki/regions-Zur) | 5 | [Tyre](/Tarnholm/ris-wiki/wiki/factions-tyre) |
-| [Autololia](/Tarnholm/ris-wiki/wiki/regions-Autololia) | 3 | Rebels |
+| [Autololia](/Tarnholm/ris-wiki/wiki/regions-Autololia) | 3 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Bracheion](/Tarnholm/ris-wiki/wiki/regions-Bracheion) | 3 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
 | [Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun) | 3 | [Sidon](/Tarnholm/ris-wiki/wiki/factions-sidon) |
 | [Agadir](/Tarnholm/ris-wiki/wiki/regions-Agadir) | 2 | [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) |
@@ -63,7 +63,7 @@
 | [Boreia Palaistine](/Tarnholm/ris-wiki/wiki/regions-Boreia_Palaistine) | 2 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
 | [Lakonikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Lakonikos_Kolpos) | 2 | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) |
 | [Taras](/Tarnholm/ris-wiki/wiki/regions-Taras) | 2 | [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) |
-| [Ankon Petra](/Tarnholm/ris-wiki/wiki/regions-Ankon_Petra) | 1 | Rebels |
+| [Ankon Petra](/Tarnholm/ris-wiki/wiki/regions-Ankon_Petra) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Arik](/Tarnholm/ris-wiki/wiki/regions-Arik) | 1 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
 | [Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat) | 1 | [Arados](/Tarnholm/ris-wiki/wiki/factions-arados) |
 | [Beruta](/Tarnholm/ris-wiki/wiki/regions-Beruta) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
@@ -72,18 +72,18 @@
 | [Euesperidai](/Tarnholm/ris-wiki/wiki/regions-Euesperidai) | 1 | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) |
 | [Hellenike Mariandynia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mariandynia) | 1 | [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) |
 | [Itania](/Tarnholm/ris-wiki/wiki/regions-Itania) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
-| [Katharrheia](/Tarnholm/ris-wiki/wiki/regions-Katharrheia) | 1 | Rebels |
+| [Katharrheia](/Tarnholm/ris-wiki/wiki/regions-Katharrheia) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Kythera](/Tarnholm/ris-wiki/wiki/regions-Kythera) | 1 | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) |
 | [Leukas](/Tarnholm/ris-wiki/wiki/regions-Leukas) | 1 | [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) |
-| [Liksho](/Tarnholm/ris-wiki/wiki/regions-Liksho) | 1 | Rebels |
+| [Liksho](/Tarnholm/ris-wiki/wiki/regions-Liksho) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Magnesia](/Tarnholm/ris-wiki/wiki/regions-Magnesia) | 1 | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) |
 | [Mallotis](/Tarnholm/ris-wiki/wiki/regions-Mallotis) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Myros](/Tarnholm/ris-wiki/wiki/regions-Myros) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
-| [Omanitis](/Tarnholm/ris-wiki/wiki/regions-Omanitis) | 1 | Rebels |
-| [Onuba](/Tarnholm/ris-wiki/wiki/regions-Onuba) | 1 | Rebels |
+| [Omanitis](/Tarnholm/ris-wiki/wiki/regions-Omanitis) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Onuba](/Tarnholm/ris-wiki/wiki/regions-Onuba) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Pamphylia](/Tarnholm/ris-wiki/wiki/regions-Pamphylia) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Paphia](/Tarnholm/ris-wiki/wiki/regions-Paphia) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |
-| [Septem Maria](/Tarnholm/ris-wiki/wiki/regions-Septem_Maria) | 1 | Rebels |
+| [Septem Maria](/Tarnholm/ris-wiki/wiki/regions-Septem_Maria) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Troizen](/Tarnholm/ris-wiki/wiki/regions-Troizen) | 1 | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) |
 | [Zabrutuxun](/Tarnholm/ris-wiki/wiki/regions-Zabrutuxun) | 1 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |
 | [Zekzi](/Tarnholm/ris-wiki/wiki/regions-Zekzi) | 1 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) |

@@ -16,7 +16,7 @@ Equipped after the Macedonian role model, the Achaian phalangites are well-armou
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 60 | `█████████·` 89% |
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 19 | `██████████` 97% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 27 | `████······` 35% |
@@ -24,8 +24,8 @@ Equipped after the Macedonian role model, the Achaian phalangites are well-armou
 |   · defence skill | 12 | `█·········` 10% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 1,876 dn | `████······` 43% |
 | Upkeep per turn | 687 dn | `██████····` 63% |
 | Turns to recruit | 3 |  |
@@ -38,8 +38,7 @@ Equipped after the Macedonian role model, the Achaian phalangites are well-armou
 | Charge bonus | 1 | 1 |
 | Type | melee · blade | melee · simple |
 | Damage | piercing | piercing |
-| Attributes | spear · spear_bonus_8 · long_pike | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Long spear (bonus against cavalry, penalty against infantry) · +8 attack against cavalry · very long pike (phalanx) | — |
 
 ### Defence
 
@@ -49,31 +48,32 @@ Equipped after the Macedonian role model, the Achaian phalangites are well-armou
 | Armour | 12 | — |
 | Defence skill | 12 | — |
 | Shield | 3 | — |
-| Material | metal | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -4 / -1 / -6 / -1 |
-| Heat penalty | 3 |
 | Charge distance | 0 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.25 |
-| Formation: close / loose | 1 x 1 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 60 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square · Phalanx |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 3 |
+| Collision mass per man (1.0 is normal) | 1.25 |
+| Spacing between men: close / loose | 1 × 1 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Good stamina
 
-<details>
-<summary>The full attribute list (5)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `frighten_mounted`, `hardy`
-
-</details>
 
 ## Who can recruit it
 

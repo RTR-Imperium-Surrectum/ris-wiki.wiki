@@ -27,8 +27,6 @@ A port brings trade and wealth to a settlement, and allows the construction of s
 
 Militarily, ports are important because they have the men and equipment needed to build a fleet.
 
-_Wording varies by culture: 3 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 2,500 denarii |
@@ -38,46 +36,36 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- `port`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- no building tagged `port` is built or queued here (`no_other_port`)
-- Government Building
-- the region has the hidden resource `base_port_level_1` — or — the region has the hidden resource `base_port_level_2` — or — the region has the hidden resource `base_port_level_3` — or — the region has the hidden resource `harbour_constructed` — or — the settlement is the AI's (`port_level_tradingport`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and port and nobuilding and no_other_port and requires_gov and port_level_tradingport`
-
-</details>
+- The settlement is coastal
+- Only one port building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [natural harbour up to Trade Port](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port), [natural harbour up to Shipwright](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright) or [natural harbour up to Dockyard](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-dockyard), or a [Harbour Improvement](/Tarnholm/ris-wiki/wiki/buildings-harbour) has been completed here
 
 **What it does**
 
 <details>
-<summary>Show 17 effects that apply only in the circumstances shown</summary>
+<summary>Show 16 effects that apply only in some circumstances</summary>
 
-- trade fleet of 1 — only when `disabling_in_winter`
-- -1 trade income — only when `disabling_in_winter and hidden_resource rhodes factionwide`
-- -8 taxable income — only when `disabling_in_winter and not resource timber and not resource pitch and not resource hemp`
-- -4 taxable income — only when `disabling_in_winter and not resource timber and resource pitch and not resource hemp`
-- -4 taxable income — only when `disabling_in_winter and not resource timber and not resource pitch and resource hemp`
-- -4 taxable income — only when `disabling_in_winter and resource timber and not resource pitch and not resource hemp`
-- -4 taxable income — only when `disabling_in_winter and not resource timber and resource pitch and resource hemp`
-- -4 taxable income — only when `disabling_in_winter and resource timber and resource pitch and not resource hemp`
-- -4 taxable income — only when `disabling_in_winter and resource timber and not resource pitch and resource hemp`
-- -4 taxable income — only when `disabling_in_winter and resource timber and resource pitch and resource hemp`
-- improves other weapons (1) — only when `timber_building_supply or hemp_building_supply or pitch_building_supply`
-- +1 population growth — only when `disabling_in_winter and resource fish`
-- Bardaxema is the western terminus of the wootz steel trade and can build iron exports without local iron or mines — only when `hidden_resource iron_trade_centre`
-- Due to extreme climate this building's effects are disabled during winter — only when `not disabling_in_winter`
-- Growth bonus is due to resource: fish — only when `disabling_in_winter and resource fish`
-- Special attack bonus +1 from at least 1 of: timber, hemp, pitch — only when `timber_building_supply or hemp_building_supply or pitch_building_supply`
-- Tax penalty due to maintenance costs reduced due to local: timber, hemp, pitch — only when `resource timber or resource pitch or resource hemp`
+- trade fleet of 1 — except when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -8 taxable income — only when the region has none of [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -4 taxable income — only when the region has neither [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) nor [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) and the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -4 taxable income — only when the region has neither [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) nor [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) and the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -4 taxable income — only when the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) and the region has neither [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) nor [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -4 taxable income — only when the region has no [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) and the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -4 taxable income — only when the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) and the region has no [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -4 taxable income — only when the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), the region has no [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) and the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -4 taxable income — only when the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) and the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- improves other weapons (1) — only when the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry), [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire
+- +1 population growth — only when the region has [Fish](/Tarnholm/ris-wiki/wiki/goods-fish), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- Bardaxema is the western terminus of the wootz steel trade and can build iron exports without local iron or mines — only when the region is an iron trade centre
+- Due to extreme climate this building's effects are disabled during winter — only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- Growth bonus is due to resource: fish — only when the region has [Fish](/Tarnholm/ris-wiki/wiki/goods-fish), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- Special attack bonus +1 from at least 1 of: timber, hemp, pitch — only when the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry), [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire
+- Tax penalty due to maintenance costs reduced due to local: timber, hemp, pitch — only when the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp)
 
 </details>
 
-**Recruitment** — unlocks 4 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 4 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 - Biremes (3 experience)
 - Boats (3 experience)
@@ -94,8 +82,6 @@ As a port grows wealth flows into the town, and all manner of goods become avail
 
 Militarily, the improvements in ship-building usually lead to better ship-handling and tactics.
 
-_Wording varies by culture: 3 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 6,000 denarii |
@@ -105,59 +91,49 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- `port`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- no building tagged `port` is built or queued here (`no_other_port`)
-- Government Building
-- the region has the hidden resource `base_port_level_2` — or — the region has the hidden resource `base_port_level_3` — or — the region has the hidden resource `harbour_constructed` and the region has the hidden resource `base_port_level_1` — or — the region has the hidden resource `base_port_level_1` and the settlement is the AI's (`port_level_shipwright`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and port and nobuilding and no_other_port and requires_gov and port_level_shipwright`
-
-</details>
+- The settlement is coastal
+- Only one port building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [natural harbour up to Shipwright](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright) or [natural harbour up to Dockyard](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-dockyard) — or — a [Harbour Improvement](/Tarnholm/ris-wiki/wiki/buildings-harbour) has been completed here and the region has [natural harbour up to Trade Port](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port)
 
 **What it does**
 
 <details>
-<summary>Show 30 effects that apply only in the circumstances shown</summary>
+<summary>Show 29 effects that apply only in some circumstances</summary>
 
-- trade fleet of 2 — only when `disabling_in_winter or homeland or hidden_resource capital`
-- -2 trade income — only when `disabling_in_winter and hidden_resource rhodes factionwide`
-- -14 taxable income — only when `disabling_in_winter and not resource timber and not resource pitch and not resource hemp`
-- -7 taxable income — only when `disabling_in_winter and not resource timber and resource pitch and not resource hemp`
-- -7 taxable income — only when `disabling_in_winter and not resource timber and not resource pitch and resource hemp`
-- -7 taxable income — only when `disabling_in_winter and resource timber and not resource pitch and not resource hemp`
-- -7 taxable income — only when `disabling_in_winter and not resource timber and resource pitch and resource hemp`
-- -7 taxable income — only when `disabling_in_winter and resource timber and resource pitch and not resource hemp`
-- -7 taxable income — only when `disabling_in_winter and resource timber and not resource pitch and resource hemp`
-- -7 taxable income — only when `disabling_in_winter and resource timber and resource pitch and resource hemp`
-- improves other weapons (1) — only when `timber_building_supply and not hemp_building_supply and not pitch_building_supply`
-- improves other weapons (1) — only when `not timber_building_supply and not hemp_building_supply and pitch_building_supply`
-- improves other weapons (1) — only when `not timber_building_supply and hemp_building_supply and not pitch_building_supply`
-- improves other weapons (2) — only when `timber_building_supply and hemp_building_supply and not pitch_building_supply`
-- improves other weapons (2) — only when `timber_building_supply and pitch_building_supply and not hemp_building_supply`
-- improves other weapons (2) — only when `hemp_building_supply and pitch_building_supply and not timber_building_supply`
-- improves other weapons (2) — only when `hemp_building_supply and pitch_building_supply and timber_building_supply`
-- +1 population growth — only when `disabling_in_winter and resource fish`
-- Massalia and Gades are the great transit ports of the western tin trade and can build tin exports without local tin or mines — only when `hidden_resource tin_trade_centre`
-- Bardaxema is the western terminus of the wootz steel trade and can build iron exports without local iron or mines — only when `hidden_resource iron_trade_centre`
-- Due to extreme climate this building's effects are disabled during winter — only when `not disabling_in_winter`
-- Growth bonus is due to resource: fish — only when `disabling_in_winter and resource fish`
-- Special attack bonus +1 from at least 1 of: timber, hemp, pitch — only when `timber_building_supply and not hemp_building_supply and not pitch_building_supply`
-- Special attack bonus +1 from at least 1 of: timber, hemp, pitch — only when `not timber_building_supply and not hemp_building_supply and pitch_building_supply`
-- Special attack bonus +1 from at least 1 of: timber, hemp, pitch — only when `not timber_building_supply and hemp_building_supply and not pitch_building_supply`
-- Special attack bonus +2 from at least 2 of: timber, hemp, pitch — only when `timber_building_supply and hemp_building_supply and not pitch_building_supply`
-- Special attack bonus +2 from at least 2 of: timber, hemp, pitch — only when `timber_building_supply and pitch_building_supply and not hemp_building_supply`
-- Special attack bonus +2 from at least 2 of: timber, hemp, pitch — only when `hemp_building_supply and pitch_building_supply and not timber_building_supply`
-- Special attack bonus +2 from at least 2 of: timber, hemp, pitch — only when `hemp_building_supply and pitch_building_supply and timber_building_supply`
-- Tax penalty due to maintenance costs reduced due to local: timber, hemp, pitch — only when `disabling_in_winter and resource timber or resource pitch or resource hemp`
+- trade fleet of 2 — only when the region's climate is not [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine), or it is not winter, or the region is your faction's own [homeland](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland), or this settlement is your capital
+- -14 taxable income — only when the region has none of [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -7 taxable income — only when the region has neither [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) nor [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) and the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -7 taxable income — only when the region has neither [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) nor [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) and the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -7 taxable income — only when the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) and the region has neither [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) nor [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -7 taxable income — only when the region has no [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) and the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -7 taxable income — only when the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) and the region has no [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -7 taxable income — only when the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), the region has no [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) and the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -7 taxable income — only when the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) and the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- improves other weapons (1) — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and the region has neither [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) nor [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), and neither [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) nor [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire
+- improves other weapons (1) — only when the region has neither [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) nor [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), and neither [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) nor [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built anywhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire
+- improves other weapons (1) — only when the region has neither [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) nor [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), and neither [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) nor [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire, and either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire
+- improves other weapons (2) — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire, and the region has no [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), and no [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire
+- improves other weapons (2) — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire, and the region has no [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), and no [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built anywhere in your empire
+- improves other weapons (2) — only when either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire, and the region has no [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), and no [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built anywhere in your empire
+- improves other weapons (2) — only when either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire, and either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire
+- +1 population growth — only when the region has [Fish](/Tarnholm/ris-wiki/wiki/goods-fish), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- Massalia and Gades are the great transit ports of the western tin trade and can build tin exports without local tin or mines — only when the region is a tin trade centre
+- Bardaxema is the western terminus of the wootz steel trade and can build iron exports without local iron or mines — only when the region is an iron trade centre
+- Due to extreme climate this building's effects are disabled during winter — only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- Growth bonus is due to resource: fish — only when the region has [Fish](/Tarnholm/ris-wiki/wiki/goods-fish), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- Special attack bonus +1 from at least 1 of: timber, hemp, pitch — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and the region has neither [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) nor [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), and neither [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) nor [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire
+- Special attack bonus +1 from at least 1 of: timber, hemp, pitch — only when the region has neither [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) nor [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), and neither [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) nor [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built anywhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire
+- Special attack bonus +1 from at least 1 of: timber, hemp, pitch — only when the region has neither [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) nor [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), and neither [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) nor [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire, and either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire
+- Special attack bonus +2 from at least 2 of: timber, hemp, pitch — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire, and the region has no [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), and no [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire
+- Special attack bonus +2 from at least 2 of: timber, hemp, pitch — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire, and the region has no [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), and no [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built anywhere in your empire
+- Special attack bonus +2 from at least 2 of: timber, hemp, pitch — only when either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire, and the region has no [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), and no [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built anywhere in your empire
+- Special attack bonus +2 from at least 2 of: timber, hemp, pitch — only when either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire, and either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire
+- Tax penalty due to maintenance costs reduced due to local: timber, hemp, pitch — only when the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter — or — the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp)
 
 </details>
 
-**Recruitment** — unlocks 5 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 5 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 - Biremes (3 experience)
 - Boats (3 experience)
@@ -175,8 +151,6 @@ The city's merchants can easily send their cargoes to any port in the world, add
 
 The Dockyard can produce any warship required by the fleet, and even provide the crews of slave rowers required by these large and powerful ships.
 
-_Wording varies by culture: 3 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 12,500 denarii |
@@ -185,60 +159,51 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- your faction is one of 15 factions, listed in the condition below
-- `port`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- no building tagged `port` is built or queued here (`no_other_port`)
-- Government Building
-- the region has the hidden resource `base_port_level_3` — or — the region has the hidden resource `harbour_constructed` and the region has the hidden resource `base_port_level_2` — or — the region has the hidden resource `base_port_level_2` and the settlement is the AI's (`port_level_dockyard`)
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { carthaginian, iberian, libyan, eastern, arab, ethiopian, indian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, illyrian, egyptian, } and port and nobuilding and no_other_port and requires_gov and port_level_dockyard`
-
-</details>
+- You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) or [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) faction
+- The settlement is coastal
+- Only one port building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- The region has [natural harbour up to Dockyard](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-dockyard) — or — a [Harbour Improvement](/Tarnholm/ris-wiki/wiki/buildings-harbour) has been completed here and the region has [natural harbour up to Shipwright](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright)
 
 **What it does**
 
 - trade fleet of 3
 
 <details>
-<summary>Show 29 effects that apply only in the circumstances shown</summary>
+<summary>Show 28 effects that apply only in some circumstances</summary>
 
-- -2 trade income — only when `disabling_in_winter and hidden_resource rhodes factionwide`
-- -18 taxable income — only when `disabling_in_winter and not resource timber and not resource pitch and not resource hemp`
-- -9 taxable income — only when `disabling_in_winter and not resource timber and resource pitch and not resource hemp`
-- -9 taxable income — only when `disabling_in_winter and not resource timber and not resource pitch and resource hemp`
-- -9 taxable income — only when `disabling_in_winter and resource timber and not resource pitch and not resource hemp`
-- -9 taxable income — only when `disabling_in_winter and not resource timber and resource pitch and resource hemp`
-- -9 taxable income — only when `disabling_in_winter and resource timber and resource pitch and not resource hemp`
-- -9 taxable income — only when `disabling_in_winter and resource timber and not resource pitch and resource hemp`
-- -9 taxable income — only when `disabling_in_winter and resource timber and resource pitch and resource hemp`
-- improves other weapons (1) — only when `timber_building_supply and not hemp_building_supply and not pitch_building_supply`
-- improves other weapons (1) — only when `not timber_building_supply and not hemp_building_supply and pitch_building_supply`
-- improves other weapons (1) — only when `not timber_building_supply and hemp_building_supply and not pitch_building_supply`
-- improves other weapons (2) — only when `timber_building_supply and hemp_building_supply and not pitch_building_supply`
-- improves other weapons (2) — only when `timber_building_supply and pitch_building_supply and not hemp_building_supply`
-- improves other weapons (2) — only when `hemp_building_supply and pitch_building_supply and not timber_building_supply`
-- improves other weapons (3) — only when `timber_building_supply and hemp_building_supply and pitch_building_supply`
-- +1 population growth — only when `disabling_in_winter and resource fish`
-- Massalia and Gades are the great transit ports of the western tin trade and can build tin exports without local tin or mines — only when `hidden_resource tin_trade_centre`
-- Bardaxema is the western terminus of the wootz steel trade and can build iron exports without local iron or mines — only when `hidden_resource iron_trade_centre`
-- Due to extreme climate this building's effects are disabled during winter — only when `not disabling_in_winter`
-- Growth bonus is due to resource: fish — only when `disabling_in_winter and resource fish`
-- Special attack bonus +1 from at least 1 of: timber, hemp, pitch — only when `timber_building_supply and not hemp_building_supply and not pitch_building_supply`
-- Special attack bonus +1 from at least 1 of: timber, hemp, pitch — only when `not timber_building_supply and not hemp_building_supply and pitch_building_supply`
-- Special attack bonus +1 from at least 1 of: timber, hemp, pitch — only when `not timber_building_supply and hemp_building_supply and not pitch_building_supply`
-- Special attack bonus +2 from at least 2 of: timber, hemp, pitch — only when `timber_building_supply and hemp_building_supply and not pitch_building_supply`
-- Special attack bonus +2 from at least 2 of: timber, hemp, pitch — only when `timber_building_supply and pitch_building_supply and not hemp_building_supply`
-- Special attack bonus +2 from at least 2 of: timber, hemp, pitch — only when `hemp_building_supply and pitch_building_supply and not timber_building_supply`
-- Special attack bonus +3 from all 3: timber and hemp and pitch — only when `timber_building_supply and hemp_building_supply and pitch_building_supply`
-- Tax penalty due to maintenance costs reduced due to local: timber, hemp, pitch — only when `disabling_in_winter and resource timber or resource pitch or resource hemp`
+- -18 taxable income — only when the region has none of [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -9 taxable income — only when the region has neither [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) nor [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) and the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -9 taxable income — only when the region has neither [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) nor [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) and the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -9 taxable income — only when the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) and the region has neither [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) nor [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -9 taxable income — only when the region has no [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) and the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -9 taxable income — only when the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) and the region has no [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -9 taxable income — only when the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), the region has no [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) and the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- -9 taxable income — only when the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) and the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- improves other weapons (1) — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and the region has neither [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) nor [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), and neither [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) nor [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire
+- improves other weapons (1) — only when the region has neither [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) nor [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), and neither [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) nor [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built anywhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire
+- improves other weapons (1) — only when the region has neither [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) nor [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), and neither [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) nor [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire, and either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire
+- improves other weapons (2) — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire, and the region has no [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), and no [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire
+- improves other weapons (2) — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire, and the region has no [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), and no [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built anywhere in your empire
+- improves other weapons (2) — only when either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire, and the region has no [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), and no [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built anywhere in your empire
+- improves other weapons (3) — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire
+- +1 population growth — only when the region has [Fish](/Tarnholm/ris-wiki/wiki/goods-fish), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- Massalia and Gades are the great transit ports of the western tin trade and can build tin exports without local tin or mines — only when the region is a tin trade centre
+- Bardaxema is the western terminus of the wootz steel trade and can build iron exports without local iron or mines — only when the region is an iron trade centre
+- Due to extreme climate this building's effects are disabled during winter — only when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- Growth bonus is due to resource: fish — only when the region has [Fish](/Tarnholm/ris-wiki/wiki/goods-fish), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter
+- Special attack bonus +1 from at least 1 of: timber, hemp, pitch — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and the region has neither [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) nor [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), and neither [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) nor [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire
+- Special attack bonus +1 from at least 1 of: timber, hemp, pitch — only when the region has neither [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) nor [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), and neither [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) nor [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built anywhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire
+- Special attack bonus +1 from at least 1 of: timber, hemp, pitch — only when the region has neither [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) nor [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), and neither [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) nor [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire, and either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire
+- Special attack bonus +2 from at least 2 of: timber, hemp, pitch — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire, and the region has no [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), and no [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire
+- Special attack bonus +2 from at least 2 of: timber, hemp, pitch — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire, and the region has no [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), and no [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built anywhere in your empire
+- Special attack bonus +2 from at least 2 of: timber, hemp, pitch — only when either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire, and the region has no [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), and no [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built anywhere in your empire
+- Special attack bonus +3 from all 3: timber and hemp and pitch — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire
+- Tax penalty due to maintenance costs reduced due to local: timber, hemp, pitch — only when the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter — or — the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp)
 
 </details>
 
-**Recruitment** — unlocks 5 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 5 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 - Biremes (3 experience)
 - Boats (3 experience)
@@ -262,22 +227,7 @@ The circular inner harbour used for Carthage's navy is even more impressive, onl
 | Build time | 12 turns |
 | Minimum settlement | large city |
 
-**Requirements** — all of these must hold before this level can be built.
-
-- your faction is one of `carthaginian`
-- `port`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- no building tagged `port` is built or queued here (`no_other_port`)
-- Government Building
-- the region has the hidden resource `base_port_level_3` — or — the region has the hidden resource `harbour_constructed` and the region has the hidden resource `base_port_level_2` — or — the region has the hidden resource `base_port_level_2` and the settlement is the AI's (`port_level_dockyard`)
-- the region has the hidden resource `unbuildable`
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { carthaginian, } and port and nobuilding and no_other_port and requires_gov and port_level_dockyard and hidden_resource unbuildable`
-
-</details>
+**Requirements** — _no faction you can play is able to build this level._
 
 **What it does**
 
@@ -285,64 +235,40 @@ The circular inner harbour used for Carthage's navy is even more impressive, onl
 - -12 taxable income
 
 <details>
-<summary>Show 24 effects that apply only in the circumstances shown</summary>
+<summary>Show 23 effects that apply only in some circumstances</summary>
 
-- +2 trade income — only when `factions  { carthaginian, } and not tin_building_supply and not purple_dye_building_supply`
-- +3 trade income — only when `factions  { carthaginian, } and tin_building_supply and not purple_dye_building_supply`
-- +3 trade income — only when `factions  { carthaginian, } and not tin_building_supply and purple_dye_building_supply`
-- +4 trade income — only when `factions  { carthaginian, } and tin_building_supply and purple_dye_building_supply`
-- -2 trade income — only when `disabling_in_winter and hidden_resource rhodes factionwide`
-- improves other weapons (1) — only when `timber_building_supply and not hemp_building_supply and not pitch_building_supply`
-- improves other weapons (1) — only when `not timber_building_supply and not hemp_building_supply and pitch_building_supply`
-- improves other weapons (1) — only when `not timber_building_supply and hemp_building_supply and not pitch_building_supply`
-- improves other weapons (2) — only when `timber_building_supply and hemp_building_supply and not pitch_building_supply`
-- improves other weapons (2) — only when `timber_building_supply and pitch_building_supply and not hemp_building_supply`
-- improves other weapons (2) — only when `hemp_building_supply and pitch_building_supply and not timber_building_supply`
-- improves other weapons (3) — only when `timber_building_supply and hemp_building_supply and pitch_building_supply`
-- No additional trade bonus due to lack of supplied tin and purple dye — only when `factions  { carthaginian, } and not tin_building_supply and not purple_dye_building_supply`
-- Additional trade bonus due to resource supplied: tin or purple dye (gain the other one for a stacking bonus) — only when `factions  { carthaginian, } and tin_building_supply and not purple_dye_building_supply`
-- Additional trade bonus due to resource supplied: tin or purple dye (gain the other one for a stacking bonus) — only when `factions  { carthaginian, } and not tin_building_supply and purple_dye_building_supply`
-- Additional trade bonus due to both resource supplied: tin and purple dye — only when `factions  { carthaginian, } and tin_building_supply and purple_dye_building_supply`
-- Special attack bonus +1 from at least 1 of: timber, hemp, pitch — only when `timber_building_supply and not hemp_building_supply and not pitch_building_supply`
-- Special attack bonus +1 from at least 1 of: timber, hemp, pitch — only when `not timber_building_supply and not hemp_building_supply and pitch_building_supply`
-- Special attack bonus +1 from at least 1 of: timber, hemp, pitch — only when `not timber_building_supply and hemp_building_supply and not pitch_building_supply`
-- Special attack bonus +2 from at least 2 of: timber, hemp, pitch — only when `timber_building_supply and hemp_building_supply and not pitch_building_supply`
-- Special attack bonus +2 from at least 2 of: timber, hemp, pitch — only when `timber_building_supply and pitch_building_supply and not hemp_building_supply`
-- Special attack bonus +2 from at least 2 of: timber, hemp, pitch — only when `hemp_building_supply and pitch_building_supply and not timber_building_supply`
-- Special attack bonus +3 from all 3: timber and hemp and pitch — only when `timber_building_supply and hemp_building_supply and pitch_building_supply`
-- Tax penalty due to maintenance costs reduced due to local: timber, hemp, pitch — only when `disabling_in_winter and resource timber or resource pitch or resource hemp`
+- +2 trade income — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction, the region has neither [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) nor [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) and neither [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) nor [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built anywhere in your empire
+- +3 trade income — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction, and either the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) or [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built somewhere in your empire, and the region has no [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye), and no [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built anywhere in your empire
+- +3 trade income — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction, and the region has no [Tin](/Tarnholm/ris-wiki/wiki/goods-tin), and no [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built anywhere in your empire, and either the region has [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) or [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built somewhere in your empire
+- +4 trade income — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction, and either the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) or [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built somewhere in your empire, and either the region has [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) or [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built somewhere in your empire
+- improves other weapons (1) — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and the region has neither [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) nor [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), and neither [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) nor [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire
+- improves other weapons (1) — only when the region has neither [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) nor [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), and neither [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) nor [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built anywhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire
+- improves other weapons (1) — only when the region has neither [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) nor [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), and neither [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) nor [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire, and either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire
+- improves other weapons (2) — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire, and the region has no [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), and no [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire
+- improves other weapons (2) — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire, and the region has no [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), and no [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built anywhere in your empire
+- improves other weapons (2) — only when either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire, and the region has no [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), and no [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built anywhere in your empire
+- improves other weapons (3) — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire
+- No additional trade bonus due to lack of supplied tin and purple dye — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction, the region has neither [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) nor [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) and neither [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) nor [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built anywhere in your empire
+- Additional trade bonus due to resource supplied: tin or purple dye (gain the other one for a stacking bonus) — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction, and either the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) or [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built somewhere in your empire, and the region has no [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye), and no [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built anywhere in your empire
+- Additional trade bonus due to resource supplied: tin or purple dye (gain the other one for a stacking bonus) — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction, and the region has no [Tin](/Tarnholm/ris-wiki/wiki/goods-tin), and no [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built anywhere in your empire, and either the region has [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) or [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built somewhere in your empire
+- Additional trade bonus due to both resource supplied: tin and purple dye — only when you play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction, and either the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) or [Tin Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-tin_industry) is built somewhere in your empire, and either the region has [Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye) or [Purple Dye Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-purple_dye_production) is built somewhere in your empire
+- Special attack bonus +1 from at least 1 of: timber, hemp, pitch — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and the region has neither [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) nor [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), and neither [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) nor [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire
+- Special attack bonus +1 from at least 1 of: timber, hemp, pitch — only when the region has neither [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) nor [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), and neither [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) nor [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built anywhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire
+- Special attack bonus +1 from at least 1 of: timber, hemp, pitch — only when the region has neither [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) nor [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), and neither [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) nor [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire, and either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire
+- Special attack bonus +2 from at least 2 of: timber, hemp, pitch — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire, and the region has no [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch), and no [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire
+- Special attack bonus +2 from at least 2 of: timber, hemp, pitch — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire, and the region has no [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp), and no [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built anywhere in your empire
+- Special attack bonus +2 from at least 2 of: timber, hemp, pitch — only when either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire, and the region has no [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), and no [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built anywhere in your empire
+- Special attack bonus +3 from all 3: timber and hemp and pitch — only when either the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) or [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built somewhere in your empire, and either the region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) or [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built somewhere in your empire, and either the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built somewhere in your empire
+- Tax penalty due to maintenance costs reduced due to local: timber, hemp, pitch — only when the region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber), but not when the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine) and it is winter — or — the region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch) or [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp)
 
 </details>
 
-**Recruitment** — unlocks 5 units. Which of them you can actually raise depends on your faction, your government and the region, exactly as the game files state it.
+**Recruitment** — unlocks 5 units. Which of them you can actually raise depends on your faction, your government and the region.
 
 - Biremes (3 experience)
 - Boats (3 experience)
 - Large Boats (3 experience)
 - Quinquiremes (3 experience)
 - Triremes (3 experience)
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (14)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `disabling_in_winter` | `not_extreme_cold or not major_event "winter"` |
-| `hemp_building_supply` | `resource hemp or hidden_resource hemp_supply_built factionwide` |
-| `homeland` | any one of 221 alternatives — too long to quote here |
-| `no_other_port` | `no_building_tagged port queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_extreme_cold` | `not hidden_resource sub_artic and not hidden_resource alpine` |
-| `pitch_building_supply` | `resource pitch or hidden_resource pitch_supply_built factionwide` |
-| `port_level_dockyard` | `hidden_resource base_port_level_3 or hidden_resource harbour_constructed and hidden_resource base_port_level_2` |
-| `port_level_shipwright` | `hidden_resource base_port_level_2 or hidden_resource base_port_level_3 or hidden_resource harbour_constructed and hidden_resource base_port_level_1` |
-| `port_level_tradingport` | `hidden_resource base_port_level_1 or hidden_resource base_port_level_2 or hidden_resource base_port_level_3 or hidden_resource harbour_constructed` |
-| `purple_dye_building_supply` | `resource purple_dye or hidden_resource purple_dye_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-| `timber_building_supply` | `resource timber or hidden_resource timber_supply_built factionwide` |
-| `tin_building_supply` | `resource tin or hidden_resource tin_supply_built factionwide` |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

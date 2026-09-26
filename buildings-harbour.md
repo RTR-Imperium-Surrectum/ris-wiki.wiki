@@ -25,52 +25,40 @@ This building allows constructing one level above the max natural port level. Se
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- `port`
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- Government Building
-- River Ports at River Ports or above is not built here (`not_river_port`)
-- the region does not have the hidden resource `harbour_constructed` (`not_harbour`)
-- not: the region has the hidden resource `base_port_level_0` and Trade Port at Trade Port or above is built here and not: the region has the hidden resource `base_port_level_1` and Trade Port at Shipwright or above is built here and not: the region has the hidden resource `base_port_level_2` and Trade Port at Dockyard or above is built here (`not_harbour_aibuilt`)
-- the region has the hidden resource `base_port_level_0` — or — the region has the hidden resource `base_port_level_1` and Trade Port is built here and Governor's House at Governor's Palace or above is built here (`harbour_1`) — or — the region has the hidden resource `base_port_level_2` and Trade Port at Shipwright or above is built here and Governor's House at Pro-Consul's Palace or above is built here (`harbour_2`)
+- Depends on the region's harbour and what is built here — see the full conditions below
 
 <details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
+<summary>Show the full conditions</summary>
 
-- `factions { all, } and port and nobuilding and requires_gov and not_river_port and not_harbour and not_harbour_aibuilt and hidden_resource base_port_level_0 or harbour_1 or harbour_2`
+- Any one of these:
+  - All of these:
+    - The settlement is coastal
+    - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+    - [River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port) or a higher level is not built here
+    - No [Harbour Improvement](/Tarnholm/ris-wiki/wiki/buildings-harbour) has been completed here
+    - Not when:
+      - The region has [no natural harbour](/Tarnholm/ris-wiki/wiki/tags-ports#no-natural-harbour) and [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) or a higher level is built here
+    - Not when:
+      - The region has [natural harbour up to Trade Port](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port) and [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) or a higher level is built here
+    - Not when:
+      - The region has [natural harbour up to Shipwright](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright) and [Dockyard](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) or a higher level is built here
+    - The region has [no natural harbour](/Tarnholm/ris-wiki/wiki/tags-ports#no-natural-harbour)
+  - The region has [natural harbour up to Trade Port](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port), any level of [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) is built here and [Governor's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
+  - The region has [natural harbour up to Shipwright](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright), [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) or a higher level is built here and [Pro-Consul's Palace](/Tarnholm/ris-wiki/wiki/buildings-core_building) or a higher level is built here
 
 </details>
 
 **What it does**
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in some circumstances</summary>
 
-- Enables building a Trade Port (tier 1) in this region which would otherwise not be able to build a seaport — only when `hidden_resource base_port_level_0`
-- Enables building a Shipwright (tier 2) in this region which would otherwise be limited to tier 1 — only when `hidden_resource base_port_level_1`
-- Enables building a Dockyard (tier 3) in this region which would otherwise be limited to tier 2 — only when `hidden_resource base_port_level_2`
+- Enables building a Trade Port (tier 1) in this region which would otherwise not be able to build a seaport — only when the region has [no natural harbour](/Tarnholm/ris-wiki/wiki/tags-ports#no-natural-harbour)
+- Enables building a Shipwright (tier 2) in this region which would otherwise be limited to tier 1 — only when the region has [natural harbour up to Trade Port](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port)
+- Enables building a Dockyard (tier 3) in this region which would otherwise be limited to tier 2 — only when the region has [natural harbour up to Shipwright](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright)
 
 </details>
 
 > **Excludes:** building this rules out River Ports at River Ports or above. Choose deliberately — this is not reversible by demolition in every case.
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (10)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `harbour_1` | `hidden_resource base_port_level_1 and building_present port_buildings and building_present_min_level core_building governors_palace` |
-| `harbour_2` | `hidden_resource base_port_level_2 and building_present_min_level port_buildings shipwright and building_present_min_level core_building proconsuls_palace` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `not_harbour` | `not hidden_resource harbour_constructed` |
-| `not_harbour_aibuilt` | `not not_harbour_aiportbuilt and not not_harbour_aishipwrightbuilt and not not_harbour_aidockyardbuilt` |
-| `not_harbour_aidockyardbuilt` | `hidden_resource base_port_level_2 and building_present_min_level port_buildings dockyard` |
-| `not_harbour_aiportbuilt` | `hidden_resource base_port_level_0 and building_present_min_level port_buildings port` |
-| `not_harbour_aishipwrightbuilt` | `hidden_resource base_port_level_1 and building_present_min_level port_buildings shipwright` |
-| `not_river_port` | `not building_present_min_level river_port river_port1` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

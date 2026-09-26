@@ -20,7 +20,7 @@ Making up the main body of any Greek army, hoplites needed light infantry and ca
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 40 | `███·······` 28% |
+| Men per unit | 40 | `███·······` 31% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 41 | `████████··` 77% |
@@ -28,8 +28,8 @@ Making up the main body of any Greek army, hoplites needed light infantry and ca
 |   · defence skill | 26 | `████████··` 78% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | low | |
-| Training | highly_trained | |
+| Discipline | Low | |
+| Training | Highly trained | |
 | Recruitment cost | 1,647 dn | `███·······` 27% |
 | Upkeep per turn | 603 dn | `████······` 41% |
 | Turns to recruit | 2 |  |
@@ -42,8 +42,7 @@ Making up the main body of any Greek army, hoplites needed light infantry and ca
 | Charge bonus | 13 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | light_spear · spear_bonus_8 | — |
-| Min delay between blows | 25 | — |
+| Properties | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry | — |
 
 ### Defence
 
@@ -53,37 +52,38 @@ Making up the main body of any Greek army, hoplites needed light infantry and ca
 | Armour | 10 | — |
 | Defence skill | 26 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -1 / -1 / -4 / -1 |
-| Heat penalty | 1 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 1.12 |
-| Formation: close / loose | 1 x 1.05 / 2 x 2.4 · 5 ranks · square |
-| Men per unit | 40 as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 1 |
+| Collision mass per man (1.0 is normal) | 1.12 |
+| Spacing between men: close / loose | 1 × 1.05 m / 2 × 2.4 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Can sap · Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `can_sap`, `very_hardy`
-
-</details>
 
 ## Who can recruit it
 
 A core roster unit for 16 factions, each able to raise it anywhere they hold the right building:
 
-[Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) · [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) · [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) · [Chios](/Tarnholm/ris-wiki/wiki/factions-chios) · [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) · [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) · [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) · [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) · [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) · [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels `seleucid_rebels`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels `seleucid_rebels2`](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) · [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly) · [Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus)
+[Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) · [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) · [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) · [Chios](/Tarnholm/ris-wiki/wiki/factions-chios) · [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) · [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) · [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) · [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) · [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) · [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) · [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) · [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable) · [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) · [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly) · [Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus)
 
 Any faction holding one of the provinces below can field it.
 
@@ -92,7 +92,7 @@ Any faction holding one of the provinces below can field it.
 
 | Building | Also requires |
 |---|---|
-| [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Greek area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) · not [Prienian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#prienian) · not in a [Olbian region](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#olbian) · not [Milesian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#milesian) · not [Kyzikan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#kyzikan) · not [Knossian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#knossian) · not [Issaian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#issaian) · not [Herakleiote area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#herakleiote) · not [Gortynian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gortynian) · not [Elean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#elean) · not [Akarnanian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#akarnanian) · not [Emporitan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#emporitan) · not [Sicel area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#sicel) · not [Rhodian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#rhodian) · not [Massaliote area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#massaliote) · not [Boiotian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#boiotian) · not [Athenian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#athenian) · not [Aitolian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#aitolian) · not [Achaian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#achaian) · not [Italiote area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#italiote) · not [Ankonitan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ankonitan) · not [Cretan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cretan) · not [Bosporan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#bosporan) · not [Chersonesian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#chersonesian) · not [Macedonian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#macedonian) · not [Greco Bactrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greco-bactrian) · not [Kyrenaean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#kyrenaean) · not [Pergamene area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#pergamene) · not [Lycian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#lycian) · not [Phrygian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#phrygian) · not [Bithynian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#bithynian) · not [Syracusan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#syracusan) · not [Pamphylian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#pamphylian) · not [Messenian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#messenian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) \| [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Greek area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek) · not [Prienian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#prienian) · not in a [Olbian region](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#olbian) · not [Milesian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#milesian) · not [Kyzikan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#kyzikan) · not [Knossian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#knossian) · not [Issaian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#issaian) · not [Herakleiote area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#herakleiote) · not [Gortynian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#gortynian) · not [Elean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#elean) · not [Akarnanian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#akarnanian) · not [Emporitan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#emporitan) · not [Sicel area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#sicel) · not [Rhodian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#rhodian) · not [Massaliote area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#massaliote) · not [Boiotian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#boiotian) · not [Athenian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#athenian) · not [Aitolian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#aitolian) · not [Achaian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#achaian) · not [Italiote area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#italiote) · not [Ankonitan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#ankonitan) · not [Cretan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#cretan) · not [Bosporan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#bosporan) · not [Chersonesian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#chersonesian) · not [Macedonian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#macedonian) · not [Greco Bactrian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greco-bactrian) · not [Kyrenaean area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#kyrenaean) · not [Pergamene area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#pergamene) · not [Lycian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#lycian) · not [Phrygian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#phrygian) · not [Bithynian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#bithynian) · not [Syracusan area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#syracusan) · not [Pamphylian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#pamphylian) · not [Messenian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#messenian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [Phrygian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#phrygian) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [Egyptian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#egyptian) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |

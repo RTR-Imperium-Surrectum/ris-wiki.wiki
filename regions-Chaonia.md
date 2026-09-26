@@ -35,22 +35,19 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**5** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-5) |
 | Terrain | [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) |
 | Climate | [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) |
-| Irrigation | [Irrigation river](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-river) |
-| Port | [Port level 1](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-1) |
+| Water source | [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) |
+| Port | [Natural harbour up to Trade Port](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port) |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (4)</summary>
+<summary>Which recruitment zones and homelands this region counts as (3)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Greek](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek), [Equestris early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#equestris-early) |
 | Specialty recruitment | [Deuteroi](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#deuteroi), [Euzonoi](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#euzonoi) |
 | Cultural homeland | [Epirote](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#epirote) |
-| Geography and gating | `greece` |
 
 </details>
 

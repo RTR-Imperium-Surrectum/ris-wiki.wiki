@@ -34,22 +34,20 @@ See the [trade goods reference](/Tarnholm/ris-wiki/wiki/trade-goods) for what ea
 | Fertility | [**5** / 14](/Tarnholm/ris-wiki/wiki/tags-fertility#farm-level-5) |
 | Terrain | [Small islands and rocky coast](/Tarnholm/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast) |
 | Climate | [Mediterranean](/Tarnholm/ris-wiki/wiki/tags-climate#mediterranean) |
-| Irrigation | [Irrigation springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#irrigation-springs) |
-| Port | [Port level 3](/Tarnholm/ris-wiki/wiki/tags-ports#port-level-3) |
+| Water source | [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs) |
+| Port | [Natural harbour up to Dockyard](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-dockyard) |
+| Location | Island settlement |
 
 <details>
-<summary>Which recruitment zones and homelands this region counts as (4)</summary>
+<summary>Which recruitment zones and homelands this region counts as (3)</summary>
 
-These are the tags the building and recruitment files test on this region. Each one is a
-condition somewhere else — a unit that can only be raised in these provinces, a building level
-a homeland unlocks, a mineral the mines chain needs.
+What this region counts as for recruitment, homelands and building.
 
 | | |
 |---|---|
 | Recruitment zones | [Issaian](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#issaian), [Greek](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek), [Paterna early](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#paterna-early) |
 | Specialty recruitment | [Euzonoi](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#euzonoi) |
 | Cultural homeland | [Issaian](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland#issaian) |
-| Geography and gating | `greece`, Island settlement |
 
 </details>
 

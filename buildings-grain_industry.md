@@ -37,30 +37,21 @@ In a world fueled by grain, the mill is a quiet hero, ensuring every crumb is sa
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Barter or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the grain resource
-- no building tagged `urban_exploits` is built or queued here (`no_other_urban_exploits`)
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market trader and nobuilding and resource grain and no_other_urban_exploits and requires_gov`
-
-</details>
+- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- Only one urban industry building per settlement: no other may already be built or being built here
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - +1 population growth
 
 <details>
-<summary>Show 3 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in some circumstances</summary>
 
-- +3 taxable income — only when `not hidden_resource irrigation_river`
-- +6 taxable income — only when `hidden_resource irrigation_river`
-- Additional tax bonus due to a river allowing for a watermill — only when `hidden_resource irrigation_river`
+- +3 taxable income — only when the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river)
+- +6 taxable income — only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river)
+- Additional tax bonus due to a river allowing for a watermill — only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river)
 
 </details>
 
@@ -74,8 +65,6 @@ Here, all the flour from many mills comes together. No longer just a collection 
 
 It's the step between the fields and the bread people eat every day.
 
-_Wording varies by culture: 2 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 3,000 denarii |
@@ -85,34 +74,25 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Local Market or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the grain resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market market and nobuilding and resource grain and requires_gov`
-
-</details>
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 <details>
-<summary>Show 10 effects that apply only in the circumstances shown</summary>
+<summary>Show 10 effects that apply only in some circumstances</summary>
 
-- +1 population growth — only when `beer_factions`
-- +2 population growth — only when `not beer_factions`
-- +6 taxable income — only when `not hidden_resource irrigation_river and not beer_factions`
-- +6 taxable income — only when `not hidden_resource irrigation_river and beer_factions`
-- +6 taxable income — only when `hidden_resource irrigation_river and beer_factions`
-- +10 taxable income — only when `hidden_resource irrigation_river and not beer_factions`
-- +2 public order (happiness) — only when `beer_factions`
-- +1 trade income — only when `beer_factions`
-- Additional tax bonus due to a river allowing for a watermill — only when `hidden_resource irrigation_river and not beer_factions`
-- Additional happiness and trade bonus, as people of your culture enjoy beer. But no watermilling tax bonus — only when `beer_factions`
+- +1 population growth — only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +2 population growth — only when you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +6 taxable income — only when the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) and you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +6 taxable income — only when the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) and you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +6 taxable income — only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) and you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +10 taxable income — only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) and you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +2 public order (happiness) — only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +1 trade income — only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
+- Additional tax bonus due to a river allowing for a watermill — only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) and you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
+- Additional happiness and trade bonus, as people of your culture enjoy beer. But no watermilling tax bonus — only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
 
 </details>
 
@@ -130,8 +110,6 @@ In 171 BC, during the Third Macedonian War, the arrival of Greek bakers establis
 
 Archaeological research conducted in Britain identified five different kinds of Roman baking, including baking in the ashes, baking surrounding hot ashes, the sub testu method, and baking in earthenware vessels. The most basic method of baking was cooking in ashes. The hot ashes and tiles were used to heat the bread. The sub testu method involved baking bread underneath a hot cover or hot coals. These baking covers are typically ceramics with pie-shaped lids and foot-long sides. Although none of the examples have handles or holes at the top, some have flanges on the sides. Bread could also be cooked in earthenware vessels. Pastry cooks were known as pastillarium and bakers of sweetmeats and cakes were termed dulciarius or crustularius. These were respected professions in ancient Rome. By the end of the Republic, private bakers known as pistores used mills to mass produce bread. Trajan is said to have established a collegium pistorum to help ensure the continuous supply of bread.
 
-_Wording varies by culture: 3 versions of this description exist in the game files._
-
 | | |
 |---|---|
 | Cost | 6,000 denarii |
@@ -140,47 +118,25 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 **Requirements** — all of these must hold before this level can be built.
 
-- any faction
-- Local Market at Forum or above is built here
-- the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the region has the grain resource
-- Government Building
-
-<details>
-<summary>Show the condition as the game files write it (the player's part)</summary>
-
-- `factions { all, } and building_present_min_level market forum and nobuilding and resource grain and requires_gov`
-
-</details>
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- The region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - +2 population growth
 
 <details>
-<summary>Show 8 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in some circumstances</summary>
 
-- +10 taxable income — only when `not hidden_resource irrigation_river and not beer_factions`
-- +10 taxable income — only when `not hidden_resource irrigation_river and beer_factions`
-- +10 taxable income — only when `hidden_resource irrigation_river and beer_factions`
-- +15 taxable income — only when `hidden_resource irrigation_river and not beer_factions`
-- +2 public order (happiness) — only when `beer_factions`
-- +1 trade income — only when `beer_factions`
-- Additional tax bonus due to a river allowing for a watermill — only when `hidden_resource irrigation_river and not beer_factions`
-- Additional happiness and trade bonus, as people of your culture enjoy beer. But no watermilling tax bonus — only when `beer_factions`
-
-</details>
-
-
-<details>
-<summary>What the shorthands in those conditions stand for (4)</summary>
-
-| Shorthand | Stands for |
-|---|---|
-| `beer_factions` | `not factions { greek, roman, w_hellenistic, }` |
-| `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
-| `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
+- +10 taxable income — only when the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) and you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +10 taxable income — only when the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) and you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +10 taxable income — only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) and you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +15 taxable income — only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) and you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +2 public order (happiness) — only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
+- +1 trade income — only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
+- Additional tax bonus due to a river allowing for a watermill — only when the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river) and you play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
+- Additional happiness and trade bonus, as people of your culture enjoy beer. But no watermilling tax bonus — only when you do not play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction
 
 </details>
 

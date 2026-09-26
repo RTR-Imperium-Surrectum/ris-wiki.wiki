@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/mounted_warband_frameae_info.png" alt="Mounted Warband (Frameae) info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/mounted_warband_frameae.png" alt="Mounted Warband (Frameae) unit card" width="164" height="224" align="right">
 
-**Class:** heavy · **Category:** cavalry
+**Class:** heavy · **Category:** cavalry · **Men per unit:** 30
 
 **Reforms:** Unlocked by [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1)
 
@@ -16,6 +16,7 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 30 | `█·········` 8% |
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 27 | `█████████·` 85% |
 | Defence | 37 | `███████···` 66% |
@@ -23,8 +24,8 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 2,428 dn | `███████···` 67% |
 | Upkeep per turn | 978 dn | `█████████·` 88% |
 | Turns to recruit | 4 |  |
@@ -40,8 +41,7 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 | Projectile | javelin | — |
 | Range | 50 | — |
 | Ammunition | 7 | — |
-| Attributes | thrown | — |
-| Min delay between blows | 25 | 25 |
+| Properties | Thrown | — |
 
 ### Defence
 
@@ -51,30 +51,30 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 | Armour | 9 | — |
 | Defence skill | 23 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 7 |
+| Hit points | 1 |
 | Mount | generals horse |
-| Bonus against mounts | horse +5, chariot +5, camel +5 |
+| Modifier against mounts | horse +5 · chariot +5 · camel +5 |
 | Ground: scrub / sand / forest / snow | -2 / -1 / -6 / -1 |
-| Heat penalty | 3 |
 | Charge distance | 40 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 2.2 x 5.2 / 3.3 x 7.8 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
-
+| Formations | Square · Wedge |
 
 <details>
-<summary>The full attribute list (4)</summary>
+<summary>Technical stats</summary>
 
-`sea_faring`, `hide_forest`, `frighten_mounted`, `extremely_hardy`
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 3 |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.3 × 7.8 m |
+| Default ranks | 5 |
 
 </details>
+
 
 ## Who can recruit it
 

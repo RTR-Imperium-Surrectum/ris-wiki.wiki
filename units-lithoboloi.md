@@ -14,7 +14,7 @@ In the ancient world, artillery was a weapon of the Greek and later on, the Roma
 
 | | | Rank in roster |
 |---|---:|---|
-| Men per unit | 16 | `█·········` 6% |
+| Men per unit | 16 | `█·········` 7% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 16 | `█·········` 10% |
@@ -22,8 +22,8 @@ In the ancient world, artillery was a weapon of the Greek and later on, the Roma
 |   · defence skill | 7 | `█·········` 1% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 30% |
-| Discipline | normal | |
-| Training | trained | |
+| Discipline | Normal | |
+| Training | Trained | |
 | Recruitment cost | 2,592 dn | `███████···` 73% |
 | Upkeep per turn | 949 dn | `█████████·` 86% |
 | Turns to recruit | 2 |  |
@@ -41,8 +41,7 @@ In the ancient world, artillery was a weapon of the Greek and later on, the Roma
 | Projectile | — | boulder |
 | Range | — | 280 |
 | Ammunition | — | 40 |
-| Attributes | — | ap · bp · launching · area |
-| Min delay between blows | 25 | 25 |
+| Properties | — | Armour-piercing (counts only half the target's armour) · passes through men to hit those behind · may throw men into the air · hits an area, not just one man |
 
 ### Defence
 
@@ -52,29 +51,28 @@ In the ancient world, artillery was a weapon of the Greek and later on, the Roma
 | Armour | 9 | — |
 | Defence skill | 7 | — |
 | Shield | 0 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / -1 / 0 / -1 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Mass per man | 0.97 |
-| Formation: close / loose | 1.5 x 1.8 / 3 x 3.6 · 3 ranks · square |
-| Men per unit | 16 as the unit file states — the game multiplies this by your unit size |
-
+| Formations | Square |
 
 <details>
-<summary>The full attribute list (1)</summary>
+<summary>Technical stats</summary>
 
-`sea_faring`
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / 2.5 s |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 1.5 × 1.8 m / 3 × 3.6 m |
+| Default ranks | 3 |
 
 </details>
+
 
 ## Who can recruit it
 

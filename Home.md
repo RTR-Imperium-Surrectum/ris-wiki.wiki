@@ -11,25 +11,24 @@ War Remastered*.
 |---|---:|---:|---:|---:|
 | Playable factions | 19 | 230 | +211 | 12.1x |
 | Factions in the game | 21 | 239 | +218 | 11.4x |
-| Regions on the map | 103 | 1,312 | +1,209 | 12.7x |
-| Settlements at campaign start | 96 | 1,306 | +1,210 | 13.6x |
-| Unit types in the roster | 261 | 1,742 | +1,481 | 6.7x |
+| Regions on the map | 103 | 1,305 | +1,202 | 12.7x |
+| Settlements at campaign start | 96 | 1,305 | +1,209 | 13.6x |
+| Units in the roster | 261 | 1,193 | +932 | 4.6x |
 | Cultures | 6 | 22 | +16 | 3.7x |
 | Building chains | 39 | 82 | +43 | 2.1x |
-| Building levels (total) | 157 | 155 | -2 | 0.99x |
+| Building levels (total) | 165 | 274 | +109 | 1.7x |
 
-The short version: **RIS is roughly an order of magnitude larger than vanilla in almost
-every direction a player notices — but not uniformly.** The map and the unit roster grow
-enormously. The building tree does not: it grows *sideways* rather than deeper. Those two
-facts shape most of what plays differently.
+The short version: **RIS is far larger than vanilla in almost every direction a player
+notices — but not uniformly.** The map and the unit roster grow enormously. The building
+tree grows least: 2.1x the chains but 1.7x the levels, so a chain is shorter on average — 3.3 levels against vanilla's 4.2.
 
 
 ## Sortable tables
 
 For anything you want to sort or search rather than read:
 
-- [Unit roster](/Tarnholm/ris-wiki/wiki/units) — all 1,172 units, sortable by any stat
-- [Regions](/Tarnholm/ris-wiki/wiki/regions) — all 1,311, sortable and searchable
+- [Unit roster](/Tarnholm/ris-wiki/wiki/units) — all 1,193 units, sortable by any stat
+- [Regions](/Tarnholm/ris-wiki/wiki/regions) — all 1,305, sortable and searchable
 - [Factions](/Tarnholm/ris-wiki/wiki/factions) — sortable by what each starts with
 
 ### The world
@@ -38,7 +37,7 @@ For anything you want to sort or search rather than read:
 |---|---:|---|
 | [**All regions and settlements**](/Tarnholm/ris-wiki/wiki/regions) | 1,305 | Every region with its town in one sortable table. A region page is the land: terrain, climate, fertility, water, port, trade goods. A settlement page is the town: size, population, who holds it, what is built, what can be raised |
 | [**Settlement sizes**](/Tarnholm/ris-wiki/wiki/sizes) | 6 | Each rung of the ladder: the population it takes, what it first lets you build, how many start there |
-| [**Trade goods**](/Tarnholm/ris-wiki/wiki/trade-goods) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/marble.png" alt="" width="24"> | 46 | What each good is worth, where on the map it is, who holds it, what it unlocks |
+| [**Trade goods**](/Tarnholm/ris-wiki/wiki/trade-goods) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="24"> | 42 | What each good is worth, where on the map it is, who holds it, what it unlocks |
 | [**Region tag reference**](/Tarnholm/ris-wiki/wiki/tags) | 10 | What a region's terrain, climate, water, port, recruitment zone, homeland and fertility each decide |
 | [The map](/Tarnholm/ris-wiki/wiki/map-and-regions) | — | How the density compares with vanilla |
 

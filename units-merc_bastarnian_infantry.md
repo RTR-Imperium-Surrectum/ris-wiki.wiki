@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** spearmen · **Category:** infantry
+**Class:** spearmen · **Category:** infantry · **Men per unit:** 60
 
 ## Description
 
@@ -16,6 +16,7 @@ Tacitus wrote that the Bastarnae had debased themselves through intermarriage wi
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 60 | `█████████·` 88% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 4 | `██········` 21% |
 | Defence | 31 | `█████·····` 47% |
@@ -23,11 +24,9 @@ Tacitus wrote that the Bastarnae had debased themselves through intermarriage wi
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 7 | `█·········` 11% |
-| Discipline | low | |
-| Training | trained | |
-| Recruitment cost | 2,292 dn | `██████····` 60% |
+| Discipline | Low | |
+| Training | Trained | |
 | Upkeep per turn | 559 dn | `███·······` 30% |
-| Turns to recruit | 2 |  |
 
 ### Weapons
 
@@ -37,8 +36,7 @@ Tacitus wrote that the Bastarnae had debased themselves through intermarriage wi
 | Charge bonus | 4 | — |
 | Type | melee · blade | — |
 | Damage | piercing | — |
-| Attributes | light_spear · spear_bonus_8 | — |
-| Min delay between blows | 25 | — |
+| Properties | Light spear (braced against cavalry charges from the front) · +8 attack against cavalry | — |
 
 ### Defence
 
@@ -48,30 +46,32 @@ Tacitus wrote that the Bastarnae had debased themselves through intermarriage wi
 | Armour | 3 | — |
 | Defence skill | 23 | — |
 | Shield | 5 | — |
-| Material | leather | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
-| Hit points | 1 · mount 5 |
+| Hit points | 1 |
 | Ground: scrub / sand / forest / snow | -1 / 0 / -2 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 0.8 x 1 / 1.6 x 2 · 5 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
+| Formations | Square |
+
+<details>
+<summary>Technical stats</summary>
+
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 0 |
+| Collision mass per man (1.0 is normal) | 1.12 |
+| Spacing between men: close / loose | 0.8 × 1 m / 1.6 × 2 m |
+| Default ranks | 5 |
+
+</details>
 
 
 **In battle:** Very good stamina
 
-<details>
-<summary>The full attribute list (4)</summary>
-
-`sea_faring`, `hide_forest`, `mercenary_unit`, `very_hardy`
-
-</details>
 
 ## Where to hire it
 
@@ -90,8 +90,5 @@ Some pools additionally restrict it to [Antigonid Kingdom](/Tarnholm/ris-wiki/wi
 [Albocensia](/Tarnholm/ris-wiki/wiki/regions-Albocensia) · [Albocensia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Albocensia_Orientalis) · [Ansamenia](/Tarnholm/ris-wiki/wiki/regions-Ansamenia) · [Apula](/Tarnholm/ris-wiki/wiki/regions-Apula) · [Arpia](/Tarnholm/ris-wiki/wiki/regions-Arpia) · [Biephia](/Tarnholm/ris-wiki/wiki/regions-Biephia) · [Biessia](/Tarnholm/ris-wiki/wiki/regions-Biessia) · [Buridavensia](/Tarnholm/ris-wiki/wiki/regions-Buridavensia) · [Buridavensia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Buridavensia_Meridionalis) · [Carpiania](/Tarnholm/ris-wiki/wiki/regions-Carpiania) · [Caucoensia](/Tarnholm/ris-wiki/wiki/regions-Caucoensia) · [Ceiagisia](/Tarnholm/ris-wiki/wiki/regions-Ceiagisia) · [Coisstobocia](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia) · [Coisstobocia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Meridionalis) · [Coisstobocia Transmontana](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Transmontana) · [Cotensia](/Tarnholm/ris-wiki/wiki/regions-Cotensia) · [Dacia](/Tarnholm/ris-wiki/wiki/regions-Dacia) · [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) · [Getaia](/Tarnholm/ris-wiki/wiki/regions-Getaia) · [Hesperos Getaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Getaia) · [Krobyzia](/Tarnholm/ris-wiki/wiki/regions-Krobyzia) · [Napocaea](/Tarnholm/ris-wiki/wiki/regions-Napocaea) · [Piephigia](/Tarnholm/ris-wiki/wiki/regions-Piephigia) · [Potulatensia](/Tarnholm/ris-wiki/wiki/regions-Potulatensia) · [Predavensia](/Tarnholm/ris-wiki/wiki/regions-Predavensia) · [Ratiariai](/Tarnholm/ris-wiki/wiki/regions-Ratiariai) · [Rhatacensia](/Tarnholm/ris-wiki/wiki/regions-Rhatacensia) · [Saldensia](/Tarnholm/ris-wiki/wiki/regions-Saldensia) · [Sensia](/Tarnholm/ris-wiki/wiki/regions-Sensia) · [Skaia](/Tarnholm/ris-wiki/wiki/regions-Skaia) · [Triballia](/Tarnholm/ris-wiki/wiki/regions-Triballia) · [Trogodytaia](/Tarnholm/ris-wiki/wiki/regions-Trogodytaia) · [Tyragetia](/Tarnholm/ris-wiki/wiki/regions-Tyragetia) · [Tyrasia](/Tarnholm/ris-wiki/wiki/regions-Tyrasia)
 
 </details>
-
-> The **Recruitment cost** in the stats table above is the EDU figure the engine uses for
-> building-recruited units. What you actually pay for this unit is the pool price above.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

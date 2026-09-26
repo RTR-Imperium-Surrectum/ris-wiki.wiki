@@ -6,11 +6,9 @@ A recruitment zone is a region tag that unlocks local troops. Hold a region insi
 build the military building the unit needs, and you may raise it — whoever you are. This is how
 RIS lets an empire field the men of the places it has taken rather than only its own.
 
-Zones overlap, and the broader one steps aside: a unit gated on `Greek` is usually also gated
-on the region *not* being in a more specific Greek zone, so the generic hoplite appears where
-there is no local speciality and the local speciality appears where there is.
-
-**172** zones, covering **439** distinct units. 156 unlock at least one unit; 170 cover at least one region. **16** unlock nothing: Alaudae early, Brigantian, Cyrenaica early, Equestris early, Ferrata early, Gallica early, Gemina early, Germanica early, Hispana early, Kaunian, Mesembrian, Olbian, Parthica early, Paterna early, Praetorian, Tomian. **2** are on no region at all: Brigantian, Chian. 1 is both.
+Zones overlap, and the broader one steps aside: a unit raised through the Greek zone is usually
+barred from regions that are also in a more specific Greek zone, so the generic hoplite appears
+where there is no local speciality and the local speciality appears where there is.
 
 | Zone | Units | Regions |
 |---|---:|---:|
@@ -334,7 +332,7 @@ there is no local speciality and the local speciality appears where there is.
 
 ![Regions carrying Alaudae early](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-d4303e00eef1.webp)
 
-**No unit is gated on this zone.** 30 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
+**No unit is recruited through this zone** in the current version.
 
 <details>
 <summary>Regions in this zone (30)</summary>
@@ -805,7 +803,7 @@ there is no local speciality and the local speciality appears where there is.
 
 **0** regions · **0** units
 
-**No effect established in the mod files.** Nothing in the mod requires it, excludes it, or keys a number off it. No region carries it either, so it is dead data in the mod.
+Has no effect in the current version.
 
 ## Brittonic
 
@@ -1033,13 +1031,11 @@ there is no local speciality and the local speciality appears where there is.
 
 **0** regions · **1** unit
 
-**No region carries this zone**, so the 1 unit below cannot be raised anywhere on the map as it ships.
+**No region is in this zone at the start of the campaign**, so the unit below is not raisable anywhere then.
 
 | Unit | Raised at |
 |---|---|
 | [**Chian Horophylakes**](/Tarnholm/ris-wiki/wiki/units-chian_horophylakes) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
-
-- Carrying this zone **withholds 2** units that a broader zone would otherwise give — that is how the generic rosters step aside for a local one.
 
 ## Cilician
 
@@ -1130,7 +1126,7 @@ there is no local speciality and the local speciality appears where there is.
 
 ![Regions carrying Cyrenaica early](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-85251092e481.webp)
 
-**No unit is gated on this zone.** 97 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
+**No unit is recruited through this zone** in the current version.
 
 <details>
 <summary>Regions in this zone (97)</summary>
@@ -1303,7 +1299,7 @@ there is no local speciality and the local speciality appears where there is.
 
 ![Regions carrying Equestris early](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-60f141c3fd90.webp)
 
-**No unit is gated on this zone.** 47 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
+**No unit is recruited through this zone** in the current version.
 
 <details>
 <summary>Regions in this zone (47)</summary>
@@ -1403,7 +1399,7 @@ there is no local speciality and the local speciality appears where there is.
 
 ![Regions carrying Ferrata early](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-2aa9f47e2e53.webp)
 
-**No unit is gated on this zone.** 205 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
+**No unit is recruited through this zone** in the current version.
 
 <details>
 <summary>Regions in this zone (205)</summary>
@@ -1509,7 +1505,7 @@ there is no local speciality and the local speciality appears where there is.
 
 ![Regions carrying Gallica early](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-b35da4e6b16b.webp)
 
-**No unit is gated on this zone.** 34 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
+**No unit is recruited through this zone** in the current version.
 
 <details>
 <summary>Regions in this zone (34)</summary>
@@ -1524,7 +1520,7 @@ there is no local speciality and the local speciality appears where there is.
 
 ![Regions carrying Gemina early](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-77d3ba41397b.webp)
 
-**No unit is gated on this zone.** 97 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
+**No unit is recruited through this zone** in the current version.
 
 <details>
 <summary>Regions in this zone (97)</summary>
@@ -1559,7 +1555,7 @@ there is no local speciality and the local speciality appears where there is.
 
 ![Regions carrying Germanica early](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-d1b22254a9e8.webp)
 
-**No unit is gated on this zone.** 42 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
+**No unit is recruited through this zone** in the current version.
 
 <details>
 <summary>Regions in this zone (42)</summary>
@@ -1725,7 +1721,7 @@ there is no local speciality and the local speciality appears where there is.
 
 ![Regions carrying Hispana early](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-b61cca579d99.webp)
 
-**No unit is gated on this zone.** 113 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
+**No unit is recruited through this zone** in the current version.
 
 <details>
 <summary>Regions in this zone (113)</summary>
@@ -2040,7 +2036,7 @@ there is no local speciality and the local speciality appears where there is.
 
 ![Regions carrying Kaunian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-53e11c4d72d7.webp)
 
-**No unit is gated on this zone.** 1 region carries it, but nothing in the mod conditions a recruitment line on it, nothing else that could read it — the campaign script, the mercenary pools, the rebel-faction blocks, the spawn scripts — mentions it either. So as the mod ships it unlocks nothing.
+**No unit is recruited through this zone** in the current version.
 
 - Carrying this zone **withholds 1** unit that a broader zone would otherwise give — that is how the generic rosters step aside for a local one.
 
@@ -2491,7 +2487,7 @@ there is no local speciality and the local speciality appears where there is.
 
 ![Regions carrying Mesembrian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-7068925129fa.webp)
 
-**No unit is gated on this zone.** 1 region carries it, but nothing in the mod conditions a recruitment line on it, nothing else that could read it — the campaign script, the mercenary pools, the rebel-faction blocks, the spawn scripts — mentions it either. So as the mod ships it unlocks nothing.
+**No unit is recruited through this zone** in the current version.
 
 <details>
 <summary>Regions in this zone (1)</summary>
@@ -2638,7 +2634,7 @@ there is no local speciality and the local speciality appears where there is.
 
 ![Regions carrying Olbian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-43dfd6d80773.webp)
 
-**No unit is gated on this zone.** 1 region carries it, but nothing in the mod conditions a recruitment line on it, nothing else that could read it — the campaign script, the mercenary pools, the rebel-faction blocks, the spawn scripts — mentions it either. So as the mod ships it unlocks nothing.
+**No unit is recruited through this zone** in the current version.
 
 <details>
 <summary>Regions in this zone (1)</summary>
@@ -2780,7 +2776,7 @@ there is no local speciality and the local speciality appears where there is.
 
 ![Regions carrying Parthica early](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-f1b894971e28.webp)
 
-**No unit is gated on this zone.** 159 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
+**No unit is recruited through this zone** in the current version.
 
 <details>
 <summary>Regions in this zone (159)</summary>
@@ -2795,7 +2791,7 @@ there is no local speciality and the local speciality appears where there is.
 
 ![Regions carrying Paterna early](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-991b8e9cc419.webp)
 
-**No unit is gated on this zone.** 98 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
+**No unit is recruited through this zone** in the current version.
 
 <details>
 <summary>Regions in this zone (98)</summary>
@@ -2951,7 +2947,7 @@ there is no local speciality and the local speciality appears where there is.
 
 ![Regions carrying Praetorian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-de5429d6f4fa.webp)
 
-**No unit is gated on this zone.** 1 region carries it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
+**No unit is recruited through this zone** in the current version.
 
 <details>
 <summary>Regions in this zone (1)</summary>
@@ -3463,7 +3459,7 @@ there is no local speciality and the local speciality appears where there is.
 
 ![Regions carrying Tomian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-0d1e8757e5d2.webp)
 
-**No unit is gated on this zone.** 1 region carries it, but nothing in the mod conditions a recruitment line on it, nothing else that could read it — the campaign script, the mercenary pools, the rebel-faction blocks, the spawn scripts — mentions it either. So as the mod ships it unlocks nothing.
+**No unit is recruited through this zone** in the current version.
 
 <details>
 <summary>Regions in this zone (1)</summary>

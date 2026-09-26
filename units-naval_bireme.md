@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_bireme_info.png" alt="Biremes info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/naval_bireme.png" alt="Biremes unit card" width="164" height="224" align="right">
 
-**Class:** light · **Category:** ship
+**Class:** light · **Category:** ship · **Men per unit:** 6
 
 ## Description
 
@@ -14,6 +14,7 @@ A bireme is a small galley with a ram at the prow. It is powered by sail and two
 
 | | | Rank in roster |
 |---|---:|---|
+| Men per unit | 6 | `█·········` 0% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 0 | `█·········` 0% |
 | Defence | 7 | `█·········` 0% |
@@ -21,8 +22,8 @@ A bireme is a small galley with a ram at the prow. It is powered by sail and two
 |   · defence skill | 5 | `█·········` 1% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 8 | `██········` 19% |
-| Discipline | normal | |
-| Training | highly_trained | |
+| Discipline | Normal | |
+| Training | Highly trained | |
 | Recruitment cost | 540 dn | `█·········` 0% |
 | Upkeep per turn | 134 dn | `█·········` 6% |
 | Turns to recruit | 2 |  |
@@ -35,8 +36,6 @@ A bireme is a small galley with a ram at the prow. It is powered by sail and two
 | Charge bonus | 0 | — |
 | Type | melee · other | — |
 | Damage | piercing | — |
-| Attributes | — | — |
-| Min delay between blows | 25 | — |
 
 ### Defence
 
@@ -46,44 +45,48 @@ A bireme is a small galley with a ram at the prow. It is powered by sail and two
 | Armour | 2 | — |
 | Defence skill | 5 | — |
 | Shield | 0 | — |
-| Material | flesh | — |
 
-### Condition, terrain and upkeep
+### Condition and terrain
 
 | | |
 |---|---|
 | Hit points | 1 |
 | Ground: scrub / sand / forest / snow | 0 / 0 / 0 / 0 |
-| Heat penalty | 0 |
 | Charge distance | 30 |
-| Fire delay | 0 |
-| Food consumed (low / high) | 60 / 300 |
-| Formation: close / loose | 1.2 x 2.16 / 2.4 x 2.88 · 3 ranks · square |
-| Men per unit | — as the unit file states — the game multiplies this by your unit size |
-
+| Formations | Square |
 
 <details>
-<summary>The full attribute list (1)</summary>
+<summary>Technical stats</summary>
 
-`sea_faring`
+| | |
+|---|---|
+| Time between blows (primary / secondary) | 2.5 s / — |
+| Extra fatigue in hot climates | 0 |
+| Spacing between men: close / loose | 1.2 × 2.16 m / 2.4 × 2.88 m |
+| Default ranks | 3 |
 
 </details>
+
 
 > **The mod gives this unit more than one set of numbers.** The figures above are one of
 > them, so check in-game if the exact values matter.
 
 ## Who can recruit it
 
-_No recruitment route for this unit was found in the building files._
+A core roster unit for 122 factions, each able to raise it anywhere they hold the right building:
+
+[Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) · [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) · [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) · [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) · [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) · [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) · [Arados](/Tarnholm/ris-wiki/wiki/factions-arados) · [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) · [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) · [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) · [Asti](/Tarnholm/ris-wiki/wiki/factions-asti) · [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) · [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) · [Axum](/Tarnholm/ris-wiki/wiki/factions-axum) · [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) · [Bessi](/Tarnholm/ris-wiki/wiki/factions-bessi) · [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) · [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) · [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) · [Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians) · [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) · [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) · [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) · [Capua](/Tarnholm/ris-wiki/wiki/factions-capua) · [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) · [Characene](/Tarnholm/ris-wiki/wiki/factions-characene) · [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) · [Chios](/Tarnholm/ris-wiki/wiki/factions-chios) · [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria) · [Cilician Pirates](/Tarnholm/ris-wiki/wiki/factions-cilicians) · [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) · [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) · [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene) · [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) · [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus) · [Dentheletae](/Tarnholm/ris-wiki/wiki/factions-dentheletae) · [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) · [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) · [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) · [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable)
+
+_…and 82 more._
 
 <details>
 <summary>Exactly what a settlement must have, route by route (4)</summary>
 
 | Building | Also requires |
 |---|---|
-| [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) · `disabling_in_winter` · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) · `disabling_in_winter` · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| [Dockyard](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) · `disabling_in_winter` · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) · not in winter in a sub-arctic or alpine region · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) · not in winter in a sub-arctic or alpine region · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
+| [Dockyard](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) · not in winter in a sub-arctic or alpine region · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 | [The Cothon of Carthage](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) | Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
 
 </details>
