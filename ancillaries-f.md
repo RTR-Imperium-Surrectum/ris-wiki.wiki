@@ -63,24 +63,25 @@ Acquisition is tied to traits: [Eligible For Feasting](/Tarnholm/ris-wiki/wiki/t
 
 ---
 
-### Falernian Winemaker
+### Falernian Wine Merchant
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/freedman_servant_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
 **Effects:** +1 Influence, -1 Unrest, -1 Command
 
-> Grown on the volcanic slopes of northern Campania, Falernian wine is the most prestigious, expensive, and intoxicating vintage in the known world, so strong that it can catch fire. This man oversees the general's personal supply, ensuring every amphora is aged to perfection. A glass of white Falernian makes every meal more enjoyable, though it gives the general a terrible headache the morning after a party.
+> Grown on the volcanic slopes of northern Campania, Falernian wine is the most prestigious, expensive, and intoxicating vintage in the known world, so strong that it can catch fire. This man oversees the general's personal supply, ensuring every amphora is in perfect condition. A glass of white Falernian makes every meal more enjoyable, though it gives you a terrible headache the morning after a party.
 
-Acquisition is tied to traits: [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker), NaturalCharisma, [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
+Acquisition is tied to traits: [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker), [Green](/Tarnholm/ris-wiki/wiki/traits-g#green), NaturalCharisma, [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy).
 
 <details>
-<summary>How it is gained — 3 triggers, ending a turn in a settlement</summary>
+<summary>How it is gained — 4 triggers, ending a turn in a settlement</summary>
 
 | When | Chance | Conditions |
 |---|---:|---|
 | ending a turn in a settlement | 1% | `Trait Wealthy >= 1 and HasResource c_italy and RandomPercent < 40` |
 | ending a turn in a settlement | 2% | `Trait NaturalCharisma >= 2 and SettlementName Capua` |
 | ending a turn in a settlement | 5% | `Trait Drink >= 1 and SettlementName Capua` |
+| ending a turn in a settlement | 2% | `Trait NaturalCharisma >= 2 and Trait GeneralExperience >= 3 and HasResource c_italy` |
 
 </details>
 

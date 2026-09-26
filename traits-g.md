@@ -1210,7 +1210,7 @@ Appears on family members — generals, governors, leaders · **3** levels · pu
 Retinue whose arrival is tied to this trait: [Agricultural Expert](/Tarnholm/ris-wiki/wiki/ancillaries-a#agricultural-expert), [Agriculture Treatise](/Tarnholm/ris-wiki/wiki/ancillaries-a#agriculture-treatise), [Cassius Dionysius of Utica](/Tarnholm/ris-wiki/wiki/ancillaries-c#cassius-dionysius-of-utica), [Diophanes of Nicaea](/Tarnholm/ris-wiki/wiki/ancillaries-d#diophanes-of-nicaea), [Mago, The Father of Agriculture](/Tarnholm/ris-wiki/wiki/ancillaries-m#mago-the-father-of-agriculture), [Mago's Agricultural Treatise](/Tarnholm/ris-wiki/wiki/ancillaries-m#mago-s-agricultural-treatise), [Olive Grower](/Tarnholm/ris-wiki/wiki/ancillaries-o#olive-grower), [Priest of Ameretat](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Ara Geghetsik](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Argimpasa](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Cybele](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Rosmerta](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), and 7 more.
 
 <details>
-<summary>How it is gained — 21 triggers, on coming of age, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
+<summary>How it is gained — 22 triggers, on coming of age, when offered for marriage, when offered for adoption, lesser general offered for adoption</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
@@ -1235,6 +1235,7 @@ Retinue whose arrival is tied to this trait: [Agricultural Expert](/Tarnholm/ris
 | when a building completes in the governed city | +1 | 50% | `SettlementBuildingFinished >= olive_1` |
 | when a building completes in the governed city | +1 | 50% | `SettlementBuildingFinished >= dates_1` |
 | ending a turn in a settlement | +1 | 1% | `Trait BeingPhoenician > 0 and Trait GoodFarmer > 0 and Trait Carthaginian_Citizens > 0 and Trait NaturalIntelligence > 3` |
+| ending a turn in a settlement | +1 | 5% | `FactionType carthage and Trait Countryside_House > 0 and Trait Carthage_Disgrace < 1` |
 
 </details>
 

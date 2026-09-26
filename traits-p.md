@@ -5741,11 +5741,12 @@ Appears on every character, agents included · pulls against [Carthaginian Arist
 > In the ancient days of Carthaginian ascendancy, one of their closest allies and trading partners was the Italian Kingdom of Etruria, settled just North of their off and on Roman rivals. While the days of their kingdom are far in the past, a cultural memory of the relationship does exist, and wealthy members of Etrurian society are acceptable spouses for members of the new Carthaginian aristocracy arising on the peninsula.
 
 <details>
-<summary>How it is gained — 1 trigger, agent created</summary>
+<summary>How it is gained — 2 triggers, agent created</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | agent created | +1 | 100% | `AgentType = diplomat and FactionType carthage and Trait Puno_Rasenna < 1 and SettlementName Arretium` |
+| agent created | +1 | 100% | `AgentType = diplomat and FactionType carthage and Trait Puno_Rasenna < 1 and SettlementName Volsinii` |
 
 </details>
 

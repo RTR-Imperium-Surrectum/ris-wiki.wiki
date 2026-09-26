@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**54** traits whose display name begins with **I**.
+**55** traits whose display name begins with **I**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · **I** · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · [V](/Tarnholm/ris-wiki/wiki/traits-v) · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Iapodes
@@ -1635,6 +1635,48 @@ Appears on family members — generals, governors, leaders · **2** levels · pu
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | at the end of the character's turn | +1 | 1% | `Trait AttunedGovernor > 0 and CultureType greek and Trait GoodAdministrator < 1 and Trait NaturalIntelligence < 3 and Trait Temperament < 3 and Trait PublicAtheism < 1 and Trait Pragmatic < 1 and ( FactionType seleucid o…` |
+
+</details>
+
+---
+
+### Investing in the Countryside
+
+Appears on family members — generals, governors, leaders · **3** levels · pulls against [Burdened with Debt](/Tarnholm/ris-wiki/wiki/traits-b#burdened-with-debt) · cannot fall back below level 4 · never on 17 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Investing in the Countryside** | 3 | +1 Farming, -1 Influence |
+| **Great Plantation Owner** | 6 | +2 Farming, -2 Influence |
+| **Fortified Castle (Turris)** | 12 | +3 Farming, -3 Influence |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Investing in the Countryside** — Following the agricultural advice of the Carthaginian writer Mago, who urged the Carthaginian elite to sell their house in the city and relocate to the countryside, this governor divests from urban real estate to invest his capital directly into rural land.
+
+**Great Plantation Owner** — This man has constructed an expansive rural plantation (ktēsis), adorned with luxury, orchards, and extensive slave labour. It's the envy of many and provides for all his people needs, but his time away from the main centres of political power are starting to affect his public standing.
+
+**Fortified Castle (Turris)** — To guard against foreign invasions, mercenary raids, or rural revolts, this man has fortified his luxurious country estate with heavy towers (turris), creating a private castle stronghold. Looming over the African countryside, these fortified towers at once signal his potential vulnerability to invaders, but also his strong determination to hold the land by force.
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (17)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)
+
+</details>
+
+<details>
+<summary>How it is gained — 3 triggers, when a building completes in the governed city, ending a turn in a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished >= land_clearance and Trait Carthaginian_Aristocrat > 0 and Trait Wealthy > 0 and Trait EstatesC > 0 and Trait Countryside_House < 3 and Trait Carthage_Disgrace < 1 and FactionType carthage` |
+| when a building completes in the governed city | +1 | 100% | `SettlementBuildingFinished >= irrigation_ditches and Trait Carthaginian_Aristocrat > 0 and Trait Wealthy > 0 and Trait EstatesC > 0 and Trait Carthage_Disgrace < 1 and Trait Countryside_House < 3 and FactionType carthage` |
+| ending a turn in a settlement | +1 | 15% | `FactionType carthage and Trait EstatesC > 0 and Trait GoodFarmer > 0 and Trait GoodAdministrator > 0 and Trait Carthaginian_Aristocrat > 0 and Trait Wealthy < 1 and Trait Carthage_Disgrace < 1` |
 
 </details>
 

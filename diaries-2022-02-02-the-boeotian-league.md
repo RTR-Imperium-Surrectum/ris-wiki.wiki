@@ -26,6 +26,10 @@ Hello everyone! We are doing DD's by committee due to illness and RL making many
 
 In todays Dev Diary, we will preview the Boiotian League. The history of the Boiotian League in our time is not as famous as that in the classical period, but they remained an independent power and a respectable military force no one in Greece could ignore. Enjoy!
 
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/938532466032009256-boeotia.webp)
+
+![Developer diary image](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/diary-images/938539561078890506-standard-boeotia-tga.webp)
+
 The Boiotians might be the toughest, if not one of the toughest factions to play as in RIS. The odds are stacked against you:
 1. You have a weak army
 2. You are vulnerable from all sides

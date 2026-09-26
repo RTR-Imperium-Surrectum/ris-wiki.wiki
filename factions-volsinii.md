@@ -16,6 +16,18 @@
 
 </div>
 
+## The campaign brief
+
+> We are the last remnants of the once great and wealthy Etruscan people, though not much of that greatness remains now!
+>
+> We, the Etrusci, or ‘Rasenna’, as we call ourselves, were once one of the most powerful and richest peoples on the Italian peninsula. We initially established ourselves in the fertile valleys south of the Northern Apennines and beyond and eventually, our southern cities, entered contacts with the Greeks on the coast or in Campania, which both partly colonized, or in Corsica, where we met our good friends, the Phoenicians, leading to the import of new goods, riches and technologies.
+>
+> During this period, our powerful kings ruled over wealthy cities and commanded vast hoplite-like armies clad in bronze. One of our most significant kings was Lars Porsenna, the king of Clusium. He responded to the supplication of Tarquinius Superbus, the exiled king of Rome who had been evicted from his city during a revolution. Porsenna, seeking to either help Tarquinius or expand his own power conquered Rome itself, but after that his expansion was stopped by the Latins under the leadership of the city Aricia and he had to abandon his gains. This young Roman Republic, now freed but with her grip over Latium weakened, had to subsequently regain her hegemony over the Latins in the following years, but always with her eyes set upon us since then.
+>
+> Our league was mostly composed of twelve important poleis with some of the most significant being Arretium, Caere, Clusium, Cortona, Perusia, Tarquinii, Veii, Volaterrae, Vulci and of course Volsinii. The expansion of the Samnites into Etruscan Campania and their capture of Capua, Nola, Neapolis and other Campanian cities, as well as the invasion of the Celts into Etruria slowly weakened our political and economic strength. Because of that, and despite our brave struggle, in a number of greatly disputed engagements, Rome submitted our cities bit by bit until even our combined efforts couldn’t stop the Roman armies anymore. After the retreat of Pyrrhos of Epeiros from Italy, Rome became the only hegemon of Italy and is now cleaning up the remaining Italic tribes that have not yet been included in her unequal alliance system.
+>
+> We are part of the Roman ’socii’, but what guarantees do we have that we will we remain allies forever? Some say Rome cannot be trusted to hold their treaties and will use any excuse to march their armies to capture our lands. Some brave or foolish voices say that it’s time for the armies of the Etruscan League to march against them and reclaim the glory that was once ours! Only time will tell, but only victory shall claim our freedom!
+
 ## Starting settlements
 
 Volsinii begins with **1 settlement** and **5,200** people.

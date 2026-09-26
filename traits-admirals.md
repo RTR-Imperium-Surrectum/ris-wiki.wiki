@@ -57,8 +57,8 @@ Appears on admirals.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 3% | `AgentType = admiral and CharacterIsLocal and Trait Captured_Flagship < 1 and Trait Captured_Ships < 1 and Trait Captured_Many_Ships < 1 and WonBattle and ( CultureType roman or CultureType greek or CultureType w_hellenis…` |
-| after a battle | +1 | 2% | `AgentType = admiral and CharacterIsLocal and Trait Captured_Flagship < 1 and Trait Captured_Ships < 1 and Trait Captured_Many_Ships < 1 and Trait AdmiralExperience > 3 and WonBattle and ( CultureType roman or CultureType…` |
+| after a battle | +1 | 5% | `AgentType = admiral and CharacterIsLocal and Trait Captured_Flagship < 1 and Trait Captured_Ships < 1 and Trait Captured_Many_Ships < 1 and WonBattle and ( CultureType roman or CultureType greek or CultureType w_hellenis…` |
+| after a battle | +1 | 3% | `AgentType = admiral and CharacterIsLocal and Trait Captured_Flagship < 1 and Trait Captured_Ships < 1 and Trait Captured_Many_Ships < 1 and Trait AdmiralExperience > 3 and WonBattle and ( CultureType roman or CultureType…` |
 | at the end of the character's turn | loses1 | 100% | `AgentType = admiral and Trait Captured_Many_Ships > 0` |
 | character selected | loses1 | 100% | `Trait Captured_Many_Ships > 0` |
 
@@ -79,7 +79,7 @@ Appears on admirals.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 10% | `AgentType = admiral and CharacterIsLocal and Trait Captured_Flagship < 1 and Trait Captured_Ships < 1 and Trait Captured_Many_Ships < 1 and WonBattle and ( CultureType roman or CultureType greek or CultureType w_hellenis…` |
+| after a battle | +1 | 15% | `AgentType = admiral and CharacterIsLocal and Trait Captured_Flagship < 1 and Trait Captured_Ships < 1 and Trait Captured_Many_Ships < 1 and WonBattle and ( CultureType roman or CultureType greek or CultureType w_hellenis…` |
 | after a battle | +1 | 5% | `AgentType = admiral and CharacterIsLocal and Trait Captured_Flagship < 1 and Trait Captured_Ships < 1 and Trait Captured_Many_Ships < 1 and Trait AdmiralExperience > 3 and WonBattle and ( CultureType roman or CultureType…` |
 | at the end of the character's turn | loses1 | 100% | `AgentType = admiral and Trait Captured_Ships > 0` |
 | character selected | loses1 | 100% | `Trait Captured_Ships > 0` |
@@ -104,7 +104,7 @@ Appears on admirals.
 | at the end of the character's turn | loses1 | 100% | `AgentType = admiral and Trait Captured_Flagship > 0` |
 | character selected | loses1 | 100% | `Trait Captured_Flagship > 0` |
 | after a battle | +1 | 3% | `AgentType = admiral and CharacterIsLocal and Trait Captured_Flagship < 1 and Trait Captured_Ships < 1 and Trait Captured_Many_Ships < 1 and WonBattle and ( CultureType roman or CultureType greek or CultureType w_hellenis…` |
-| after a battle | +1 | 2% | `AgentType = admiral and CharacterIsLocal and Trait Captured_Flagship < 1 and Trait Captured_Ships < 1 and Trait Captured_Many_Ships < 1 and Trait AdmiralExperience > 3 and WonBattle and ( CultureType roman or CultureType…` |
+| after a battle | +1 | 7% | `AgentType = admiral and CharacterIsLocal and Trait Captured_Flagship < 1 and Trait Captured_Ships < 1 and Trait Captured_Many_Ships < 1 and Trait AdmiralExperience > 3 and WonBattle and ( CultureType roman or CultureType…` |
 
 </details>
 

@@ -1387,11 +1387,11 @@ Appears on family members — generals, governors, leaders.
 
 ### House in Baiae
 
-Appears on family members — generals, governors, leaders · at most **2** characters may hold it · never on 21 of the cultures.
+Appears on family members — generals, governors, leaders · at most **4** characters may hold it · never on 21 of the cultures.
 
 **Effects:** +1 Influence
 
-> The coastal resort of Baiae on the Bay of Napoli is the most luxurious vacation spot throughout the Republic, moreso even than Pompei or Naples. It is famous for scandalous and hedonistic behaviours. This man has made himself a fine villa on the coastal hills, a retreat where he can get away in the winter months or when not on campaign with the legions. While the pleasure villa brings him considerable prestige, it can also lead to rumors of decadence and other Hellenic tastes...
+> The coastal resort of Baiae on the Bay of Napoli is the most luxurious vacation spot throughout Italy, moreso even than Pompei or Naples. It is famous for scandalous and hedonistic behaviours. This man has made himself a fine villa on the coastal hills, a retreat where he can get away in the winter months or when not on campaign. While the pleasure villa brings him considerable prestige, it can also lead to rumors of decadence and other Hellenic tastes...
 
 <details>
 <summary>Cultures that never receive it (21)</summary>
@@ -1405,7 +1405,7 @@ Appears on family members — generals, governors, leaders · at most **2** char
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| ending a turn in a settlement | +1 | 5% | `Trait Wealthy > 2 and Trait Baiae_House < 1 and SettlementName Neapolis and ( FactionType romans_julii or FactionType roman_rebels_1 or FactionType roman_rebels_2 )` |
+| ending a turn in a settlement | +1 | 5% | `Trait Wealthy > 2 and Trait Baiae_House < 1 and SettlementName Neapolis` |
 
 </details>
 
