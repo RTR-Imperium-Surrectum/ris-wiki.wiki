@@ -42,7 +42,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and requires_gov`
 
@@ -52,14 +52,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 
 - walls at level 0
 - towers at level 1
-- -3 taxable income _(player only)_
-
-<details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
-
-- -3 taxable income — only when `building_present_min_level defenses wooden_pallisade and not is_player`
-
-</details>
+- -3 taxable income
 
 ## Small Stone Wall
 
@@ -87,7 +80,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and requires_gov`
 
@@ -98,13 +91,12 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - walls at level 1
 - gate strength 1
 - towers at level 1
-- -6 taxable income _(player only)_
+- -6 taxable income
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 1 effect that apply only in the circumstances shown</summary>
 
 - +1 public order (law) — only when `is_toggled "settlement condition"`
-- -6 taxable income — only when `building_present_min_level defenses wooden_wall and not is_player`
 
 </details>
 
@@ -134,7 +126,7 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and requires_gov`
 
@@ -146,13 +138,12 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 - towers at level 1
 - gate defences 1
 - gate strength 1
-- -9 taxable income _(player only)_
+- -9 taxable income
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 1 effect that apply only in the circumstances shown</summary>
 
 - +1 public order (law) — only when `is_toggled "settlement condition"`
-- -9 taxable income — only when `building_present_min_level defenses stone_wall and not is_player`
 
 </details>
 
@@ -180,7 +171,7 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, parni, egyptian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and requires_gov`
 
@@ -192,13 +183,12 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 - towers at level 1
 - gate defences 2
 - gate strength 2
-- -13 taxable income _(player only)_
+- -13 taxable income
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 1 effect that apply only in the circumstances shown</summary>
 
 - +2 public order (law) — only when `is_toggled "settlement condition"`
-- -13 taxable income — only when `building_present_min_level defenses large_stone_wall and not is_player`
 
 </details>
 
@@ -225,7 +215,7 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, parni, egyptian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and requires_gov`
 
@@ -237,13 +227,12 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 - towers at level 2
 - gate defences 2
 - gate strength 2
-- -18 taxable income _(player only)_
+- -18 taxable income
 
 <details>
-<summary>Show 2 effects that apply only in the circumstances shown</summary>
+<summary>Show 1 effect that apply only in the circumstances shown</summary>
 
 - +2 public order (law) — only when `is_toggled "settlement condition"`
-- -18 taxable income — only when `building_present_min_level defenses epic_stone_wall and not is_player`
 
 </details>
 
@@ -254,7 +243,7 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 | Shorthand | Stands for |
 |---|---|
 | `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

@@ -20,8 +20,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Liburnian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-liburnian_thureophoroi) | [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) | |
+| Unit | Who can raise it |
+|---|---|
+| [Liburnian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-liburnian_thureophoroi) | [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

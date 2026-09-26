@@ -20,8 +20,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Syracusan Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-syracusan_aspidophoroi) | [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) | |
+| Unit | Who can raise it |
+|---|---|
+| [Syracusan Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-syracusan_aspidophoroi) | [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

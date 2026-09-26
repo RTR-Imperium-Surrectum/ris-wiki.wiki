@@ -20,15 +20,15 @@ The game checks this at the end of every round.
 
 **2 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | |
-| [Mercenary Trallian Infantry](/Tarnholm/ris-wiki/wiki/units-merc_trallian_infantry) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | |
+| Unit | Who can raise it |
+|---|---|
+| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) |
+| [Mercenary Trallian Infantry](/Tarnholm/ris-wiki/wiki/units-merc_trallian_infantry) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) |
 
 **1 unit can no longer be recruited:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | |
+| Unit | Who can raise it |
+|---|---|
+| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -49,7 +49,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - `nomadic_pastoralism_chain`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and nomadic_pastoralism_chain`
 
@@ -57,10 +57,10 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **What it does**
 
-- -1 population growth _(player only)_
+- -1 population growth
 
 <details>
-<summary>Show 20 effects that apply only in the circumstances shown</summary>
+<summary>Show 19 effects that apply only in the circumstances shown</summary>
 
 - +2 farming level — only when `faction_nomad_farming and not resource horses and not resource livestock and not resource camels`
 - +2 farming level — only when `not faction_nomad_farming`
@@ -71,7 +71,6 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - +3 farming level — only when `faction_nomad_farming and not resource horses and resource livestock and resource camels`
 - +3 farming level — only when `faction_nomad_farming and resource horses and not resource livestock and resource camels`
 - +3 farming level — only when `faction_nomad_farming and resource horses and resource livestock and resource camels`
-- -1 population growth — only when `not is_player and building_present_min_level nomadic_pastoralism nomadic_herding`
 - +1 trade income — only when `nomad_trade_animals`
 - Additional +1 farming due to resources: livestock, horses, camels — only when `faction_nomad_farming and resource horses and not resource livestock and not resource camels`
 - Additional +1 farming due to resources: livestock, horses, camels — only when `faction_nomad_farming and not resource horses and resource livestock and not resource camels`
@@ -116,7 +115,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - `nomadic_pastoralism_chain`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and nomadic_pastoralism_chain`
 
@@ -124,10 +123,10 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **What it does**
 
-- -2 population growth _(player only)_
+- -2 population growth
 
 <details>
-<summary>Show 22 effects that apply only in the circumstances shown</summary>
+<summary>Show 21 effects that apply only in the circumstances shown</summary>
 
 - +3 farming level — only when `not faction_nomad_farming and not resource horses and not resource livestock and not resource camels`
 - +4 farming level — only when `not faction_nomad_farming and resource horses and not resource livestock and not resource camels`
@@ -144,7 +143,6 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - +5 farming level — only when `faction_nomad_farming and not resource horses and resource livestock and resource camels`
 - +5 farming level — only when `faction_nomad_farming and resource horses and not resource livestock and resource camels`
 - +5 farming level — only when `faction_nomad_farming and resource horses and resource livestock and resource camels`
-- -2 population growth — only when `not is_player and building_present_min_level nomadic_pastoralism nomadic_herding`
 - +1 trade income — only when `salt_building_supply and not nomad_trade_animals`
 - +1 trade income — only when `not salt_building_supply and nomad_trade_animals`
 - +2 trade income — only when `salt_building_supply and nomad_trade_animals`
@@ -185,7 +183,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - `faction_nomad_farming`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and nomadic_pastoralism_chain and faction_nomad_farming`
 
@@ -193,10 +191,10 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **What it does**
 
-- -3 population growth _(player only)_
+- -3 population growth
 
 <details>
-<summary>Show 22 effects that apply only in the circumstances shown</summary>
+<summary>Show 21 effects that apply only in the circumstances shown</summary>
 
 - +5 farming level — only when `not faction_nomad_farming and not resource horses and not resource livestock and not resource camels`
 - +6 farming level — only when `not faction_nomad_farming and resource horses and not resource livestock and not resource camels`
@@ -213,7 +211,6 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - +7 farming level — only when `faction_nomad_farming and not resource horses and resource livestock and resource camels`
 - +7 farming level — only when `faction_nomad_farming and resource horses and not resource livestock and resource camels`
 - +7 farming level — only when `faction_nomad_farming and resource horses and resource livestock and resource camels`
-- -3 population growth — only when `not is_player and building_present_min_level nomadic_pastoralism nomadic_herding`
 - +1 trade income — only when `salt_building_supply and not nomad_trade_animals`
 - +2 trade income — only when `not salt_building_supply and nomad_trade_animals`
 - +3 trade income — only when `salt_building_supply and nomad_trade_animals`
@@ -234,7 +231,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | `nobuilding` | `not hidden_resource nobuild` |
 | `nomad_trade_animals` | `resource camels or resource livestock or resource horses or resource sheep or resource wild_animals` |
 | `nomadic_pastoralism_chain` | any one of 3 alternatives — too long to quote here |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `salt_building_supply` | `resource salt or hidden_resource salt_supply_built factionwide` |
 
 </details>

@@ -34,11 +34,11 @@ The game checks this at the end of every round.
 
 **3 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Knossian Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-knossian_aspidophoroi) | [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) | |
-| [Knossian General's Bodyguard (Late)](/Tarnholm/ris-wiki/wiki/units-knossian_general_late) | [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) | player only |
-| [Knossian Hippeis (Late)](/Tarnholm/ris-wiki/wiki/units-knossian_hippeis_late) | [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) | |
+| Unit | Who can raise it |
+|---|---|
+| [Knossian Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-knossian_aspidophoroi) | [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) |
+| [Knossian General's Bodyguard (Late)](/Tarnholm/ris-wiki/wiki/units-knossian_general_late) | [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) |
+| [Knossian Hippeis (Late)](/Tarnholm/ris-wiki/wiki/units-knossian_hippeis_late) | [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) |
 
 **Units already in your armies are converted:**
 
@@ -49,9 +49,9 @@ The game checks this at the end of every round.
 
 **2 units can no longer be recruited:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Knossian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-knossian_general) | [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) | player only |
-| [Knossian Hippeis](/Tarnholm/ris-wiki/wiki/units-knossian_hippeis) | [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) | |
+| Unit | Who can raise it |
+|---|---|
+| [Knossian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-knossian_general) | [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) |
+| [Knossian Hippeis](/Tarnholm/ris-wiki/wiki/units-knossian_hippeis) | [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

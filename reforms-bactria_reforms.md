@@ -20,15 +20,15 @@ The game checks this at the end of every round.
 
 **8 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Bactrian Cataphracts](/Tarnholm/ris-wiki/wiki/units-bactrian_cataphracts) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | |
-| [Bactrian Epigonoi Hypaspists](/Tarnholm/ris-wiki/wiki/units-epigonoi_hypaspists) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | |
-| [Bactrian Epigonoi Phalangites](/Tarnholm/ris-wiki/wiki/units-epigonoi_phalangites) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | |
-| [Bactrian General's Bodyguard (Late)](/Tarnholm/ris-wiki/wiki/units-baktrian_late_general) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | player only |
-| [Bactrian Hetairoi](/Tarnholm/ris-wiki/wiki/units-baktrian_hetairoi) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | |
-| [Bactrian Thorakitai](/Tarnholm/ris-wiki/wiki/units-baktrian_thorakitai) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | |
-| [Bactrian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-baktrian_thureophoroi) | any faction in its recruitment area | |
+| Unit | Who can raise it |
+|---|---|
+| [Bactrian Cataphracts](/Tarnholm/ris-wiki/wiki/units-bactrian_cataphracts) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) |
+| [Bactrian Epigonoi Hypaspists](/Tarnholm/ris-wiki/wiki/units-epigonoi_hypaspists) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) |
+| [Bactrian Epigonoi Phalangites](/Tarnholm/ris-wiki/wiki/units-epigonoi_phalangites) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) |
+| [Bactrian General's Bodyguard (Late)](/Tarnholm/ris-wiki/wiki/units-baktrian_late_general) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) |
+| [Bactrian Hetairoi](/Tarnholm/ris-wiki/wiki/units-baktrian_hetairoi) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) |
+| [Bactrian Thorakitai](/Tarnholm/ris-wiki/wiki/units-baktrian_thorakitai) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) |
+| [Bactrian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-baktrian_thureophoroi) | any faction in its recruitment area |
 
 **Units already in your armies are converted:**
 
@@ -40,9 +40,9 @@ The game checks this at the end of every round.
 
 **2 units can no longer be recruited:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Bactrian Chalkaspides](/Tarnholm/ris-wiki/wiki/units-baktrian_chalkaspides) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | |
-| [Bactrian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-baktrian_general) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | player only |
+| Unit | Who can raise it |
+|---|---|
+| [Bactrian Chalkaspides](/Tarnholm/ris-wiki/wiki/units-baktrian_chalkaspides) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) |
+| [Bactrian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-baktrian_general) | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

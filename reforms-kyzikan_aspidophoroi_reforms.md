@@ -20,8 +20,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Kyzikan Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-kyzikan_aspidophoroi) | [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus) | |
+| Unit | Who can raise it |
+|---|---|
+| [Kyzikan Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-kyzikan_aspidophoroi) | [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

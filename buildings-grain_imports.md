@@ -42,7 +42,6 @@ For a few extra coins, even the most rebellious citizen is content to wait in li
 **Requirements** — all of these must hold before this level can be built.
 
 - the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the settlement is yours
 - Direct Rule or Homeland
 - anywhere in your empire has the hidden resource `can_build_grain_imports` (`can_import_grain`)
 - Small Granary (Food trade) is not built here and not `building_present food_storage queued` (`not_granary`)
@@ -50,9 +49,9 @@ For a few extra coins, even the most rebellious citizen is content to wait in li
 - Roads or Trading Port or River Port or above
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
-- `nobuilding and is_player and direct_govs and can_import_grain and not_granary and building_present_min_level market trader and any_transport`
+- `nobuilding and direct_govs and can_import_grain and not_granary and building_present_min_level market trader and any_transport`
 
 </details>
 
@@ -129,7 +128,6 @@ The people may not notice the rising costs, but the city’s leaders certainly d
 **Requirements** — all of these must hold before this level can be built.
 
 - the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the settlement is yours
 - Direct Rule or Homeland
 - anywhere in your empire has the hidden resource `can_build_grain_imports` (`can_import_grain`)
 - Small Granary (Food trade) is not built here and not `building_present food_storage queued` (`not_granary`)
@@ -137,9 +135,9 @@ The people may not notice the rising costs, but the city’s leaders certainly d
 - Paved Roads or Trading Port or River Port or above
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
-- `nobuilding and is_player and direct_govs and can_import_grain and not_granary and building_present_min_level market market and any_transport_2`
+- `nobuilding and direct_govs and can_import_grain and not_granary and building_present_min_level market market and any_transport_2`
 
 </details>
 
@@ -213,7 +211,6 @@ It’s almost enough to make one forget the astronomical costs. The coffers may 
 **Requirements** — all of these must hold before this level can be built.
 
 - the region does not have the hidden resource `nobuild` (`nobuilding`)
-- the settlement is yours
 - Direct Rule or Homeland
 - anywhere in your empire has the hidden resource `can_build_grain_imports` (`can_import_grain`)
 - Small Granary (Food trade) is not built here and not `building_present food_storage queued` (`not_granary`)
@@ -221,9 +218,9 @@ It’s almost enough to make one forget the astronomical costs. The coffers may 
 - Trading Port or River Port or above
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
-- `nobuilding and is_player and direct_govs and can_import_grain and not_granary and building_present_min_level market market and water_transport`
+- `nobuilding and direct_govs and can_import_grain and not_granary and building_present_min_level market market and water_transport`
 
 </details>
 

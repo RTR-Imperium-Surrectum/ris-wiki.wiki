@@ -20,9 +20,9 @@ The game checks this at the end of every round.
 
 **2 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Kyrenaian Agema](/Tarnholm/ris-wiki/wiki/units-kyrenaian_agema_phalangites) | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | |
-| [Kyrenaian Hypaspists](/Tarnholm/ris-wiki/wiki/units-kyrenaian_hypaspists) | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | |
+| Unit | Who can raise it |
+|---|---|
+| [Kyrenaian Agema](/Tarnholm/ris-wiki/wiki/units-kyrenaian_agema_phalangites) | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) |
+| [Kyrenaian Hypaspists](/Tarnholm/ris-wiki/wiki/units-kyrenaian_hypaspists) | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

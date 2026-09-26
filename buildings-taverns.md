@@ -40,7 +40,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, } and nobuilding and requires_gov and no_other_entertainment`
 
@@ -49,22 +49,12 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 **What it does**
 
 - +1 public order (happiness)
-- taxable income -10 to -5, scaling with settlement size _(player only)_
+- taxable income -10 to -5, scaling with settlement size
 
 <details>
-<summary>Show 11 effects that apply only in the circumstances shown</summary>
+<summary>Show 1 effect that apply only in the circumstances shown</summary>
 
 - +1 population health — only when `is_toggled "tavern changes"`
-- -5 taxable income — only when `size1 and building_present_min_level taverns tavern and not is_player`
-- -6 taxable income — only when `size2 and building_present_min_level taverns tavern and not is_player`
-- -6 taxable income — only when `size3 and building_present_min_level taverns tavern and not is_player`
-- -7 taxable income — only when `size4 and building_present_min_level taverns tavern and not is_player`
-- -7 taxable income — only when `size5 and building_present_min_level taverns tavern and not is_player`
-- -8 taxable income — only when `size6 and building_present_min_level taverns tavern and not is_player`
-- -8 taxable income — only when `size7 and building_present_min_level taverns tavern and not is_player`
-- -9 taxable income — only when `size8 and building_present_min_level taverns tavern and not is_player`
-- -9 taxable income — only when `size9 and building_present_min_level taverns tavern and not is_player`
-- -10 taxable income — only when `size10 and building_present_min_level taverns tavern and not is_player`
 
 </details>
 
@@ -111,7 +101,7 @@ A noble warlord should always be generous to his men and reward their loyal serv
 - no building tagged `entertainment` is built or queued here (`no_other_entertainment`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, } and nobuilding and requires_gov and no_other_entertainment`
 
@@ -120,23 +110,13 @@ A noble warlord should always be generous to his men and reward their loyal serv
 **What it does**
 
 - +2 public order (happiness)
-- taxable income -15 to -10, scaling with settlement size _(player only)_
+- taxable income -15 to -10, scaling with settlement size
 
 <details>
-<summary>Show 12 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in the circumstances shown</summary>
 
 - +1 population health — only when `is_toggled "tavern changes"`
 - +1 public order (law) — only when `is_toggled "tavern changes"`
-- -10 taxable income — only when `size1 and building_present_min_level taverns bardic_circle and not is_player`
-- -11 taxable income — only when `size2 and building_present_min_level taverns bardic_circle and not is_player`
-- -11 taxable income — only when `size3 and building_present_min_level taverns bardic_circle and not is_player`
-- -12 taxable income — only when `size4 and building_present_min_level taverns bardic_circle and not is_player`
-- -12 taxable income — only when `size5 and building_present_min_level taverns bardic_circle and not is_player`
-- -13 taxable income — only when `size6 and building_present_min_level taverns bardic_circle and not is_player`
-- -13 taxable income — only when `size7 and building_present_min_level taverns bardic_circle and not is_player`
-- -14 taxable income — only when `size8 and building_present_min_level taverns bardic_circle and not is_player`
-- -14 taxable income — only when `size9 and building_present_min_level taverns bardic_circle and not is_player`
-- -15 taxable income — only when `size10 and building_present_min_level taverns bardic_circle and not is_player`
 
 </details>
 
@@ -163,23 +143,13 @@ A noble warlord should always be generous to his men and reward their loyal serv
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (13)</summary>
+<summary>What the shorthands in those conditions stand for (3)</summary>
 
 | Shorthand | Stands for |
 |---|---|
 | `no_other_entertainment` | `no_building_tagged entertainment queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
-| `size1` | `major_event "empire_size1"` |
-| `size10` | `major_event "empire_size10"` |
-| `size2` | `major_event "empire_size2"` |
-| `size3` | `major_event "empire_size3"` |
-| `size4` | `major_event "empire_size4"` |
-| `size5` | `major_event "empire_size5"` |
-| `size6` | `major_event "empire_size6"` |
-| `size7` | `major_event "empire_size7"` |
-| `size8` | `major_event "empire_size8"` |
-| `size9` | `major_event "empire_size9"` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

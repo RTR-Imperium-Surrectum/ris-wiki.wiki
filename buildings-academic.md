@@ -57,7 +57,7 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 - no building tagged `civic` is built or queued here (`no_other_civic`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and building_present_min_level market forum and nobuilding and requires_gov and no_other_civic`
 
@@ -65,25 +65,15 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 
 **What it does**
 
-- taxable income -7 to -3, scaling with settlement size _(player only)_
+- taxable income -7 to -3, scaling with settlement size
 - Gives access to various traits and followers
 
 <details>
-<summary>Show 13 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
-- allows recruiting Diplomats — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and requires_gov and is_player`
-- up to 1 Diplomat can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and is_player and not hidden_resource capital`
-- up to 4 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and is_player and hidden_resource capital`
-- -3 taxable income — only when `size1 and building_present_min_level academic academy and not is_player`
-- -3 taxable income — only when `size2 and building_present_min_level academic academy and not is_player`
-- -4 taxable income — only when `size3 and building_present_min_level academic academy and not is_player`
-- -4 taxable income — only when `size4 and building_present_min_level academic academy and not is_player`
-- -5 taxable income — only when `size5 and building_present_min_level academic academy and not is_player`
-- -5 taxable income — only when `size6 and building_present_min_level academic academy and not is_player`
-- -6 taxable income — only when `size7 and building_present_min_level academic academy and not is_player`
-- -6 taxable income — only when `size8 and building_present_min_level academic academy and not is_player`
-- -7 taxable income — only when `size9 and building_present_min_level academic academy and not is_player`
-- -7 taxable income — only when `size10 and building_present_min_level academic academy and not is_player`
+- allows recruiting Diplomats — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and requires_gov`
+- up to 1 Diplomat can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and not hidden_resource capital`
+- up to 4 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource capital`
 
 </details>
 
@@ -155,7 +145,7 @@ _Wording varies by culture: 9 versions of this description exist in the game fil
 - no building tagged `civic` is built or queued here (`no_other_civic`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { carthaginian, indian, egyptian, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and building_present_min_level market great_forum and nobuilding and requires_gov and no_other_civic`
 
@@ -163,27 +153,17 @@ _Wording varies by culture: 9 versions of this description exist in the game fil
 
 **What it does**
 
-- taxable income -10 to -6, scaling with settlement size _(player only)_
+- taxable income -10 to -6, scaling with settlement size
 - Gives access to various traits and followers
 
 <details>
-<summary>Show 15 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in the circumstances shown</summary>
 
 - +1 public order (law) — only when `paper_resource`
-- allows recruiting Diplomats — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and requires_gov and is_player`
-- up to 1 Diplomat can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and is_player and not hidden_resource capital`
-- up to 4 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and is_player and hidden_resource capital`
+- allows recruiting Diplomats — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and requires_gov`
+- up to 1 Diplomat can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and not hidden_resource capital`
+- up to 4 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource capital`
 - Law bonus due to paper resource: papyrus or parchment (livestock) — only when `paper_resource`
-- -6 taxable income — only when `size1 and building_present_min_level academic scriptorium and not is_player`
-- -6 taxable income — only when `size2 and building_present_min_level academic scriptorium and not is_player`
-- -7 taxable income — only when `size3 and building_present_min_level academic scriptorium and not is_player`
-- -7 taxable income — only when `size4 and building_present_min_level academic scriptorium and not is_player`
-- -8 taxable income — only when `size5 and building_present_min_level academic scriptorium and not is_player`
-- -8 taxable income — only when `size6 and building_present_min_level academic scriptorium and not is_player`
-- -9 taxable income — only when `size7 and building_present_min_level academic scriptorium and not is_player`
-- -9 taxable income — only when `size8 and building_present_min_level academic scriptorium and not is_player`
-- -10 taxable income — only when `size9 and building_present_min_level academic scriptorium and not is_player`
-- -10 taxable income — only when `size10 and building_present_min_level academic scriptorium and not is_player`
 
 </details>
 
@@ -256,7 +236,7 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 - no building tagged `civic` is built or queued here (`no_other_civic`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { carthaginian, indian, egyptian, eastern, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and building_present_min_level market curia and nobuilding and requires_gov and no_other_civic`
 
@@ -264,27 +244,17 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 
 **What it does**
 
-- taxable income -14 to -10, scaling with settlement size _(player only)_
+- taxable income -14 to -10, scaling with settlement size
 - Gives access to various traits and followers
 
 <details>
-<summary>Show 15 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in the circumstances shown</summary>
 
 - +2 public order (law) — only when `paper_resource`
-- allows recruiting Diplomats — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and requires_gov and is_player`
-- up to 2 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and is_player and not hidden_resource capital`
-- up to 5 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and is_player and hidden_resource capital`
+- allows recruiting Diplomats — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and requires_gov`
+- up to 2 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and not hidden_resource capital`
+- up to 5 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource capital`
 - Law bonus due to paper resource: papyrus or parchment (livestock) — only when `paper_resource`
-- -10 taxable income — only when `size1 and building_present_min_level academic ludus_magnus and not is_player`
-- -10 taxable income — only when `size2 and building_present_min_level academic ludus_magnus and not is_player`
-- -11 taxable income — only when `size3 and building_present_min_level academic ludus_magnus and not is_player`
-- -11 taxable income — only when `size4 and building_present_min_level academic ludus_magnus and not is_player`
-- -12 taxable income — only when `size5 and building_present_min_level academic ludus_magnus and not is_player`
-- -12 taxable income — only when `size6 and building_present_min_level academic ludus_magnus and not is_player`
-- -13 taxable income — only when `size7 and building_present_min_level academic ludus_magnus and not is_player`
-- -13 taxable income — only when `size8 and building_present_min_level academic ludus_magnus and not is_player`
-- -14 taxable income — only when `size9 and building_present_min_level academic ludus_magnus and not is_player`
-- -14 taxable income — only when `size10 and building_present_min_level academic ludus_magnus and not is_player`
 
 </details>
 
@@ -347,7 +317,7 @@ This building complex can be improved as the settlement grows in size and import
 - no building tagged `civic` is built or queued here (`no_other_civic`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { dummies, } and hidden_resource unbuildable and nobuilding and requires_gov and no_other_civic`
 
@@ -358,16 +328,15 @@ This building complex can be improved as the settlement grows in size and import
 - +3 public order (law)
 - +1 trade income
 - +1 population health
-- -12 taxable income _(player only)_
+- -12 taxable income
 - Gives access to various traits and followers
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
-- allows recruiting Diplomats — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and requires_gov and is_player`
-- up to 1 Diplomat can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and is_player and not hidden_resource capital`
-- up to 4 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and is_player and hidden_resource capital`
-- -12 taxable income — only when `building_present_min_level academic ludus_magnus and not is_player`
+- allows recruiting Diplomats — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and requires_gov`
+- up to 1 Diplomat can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and not hidden_resource capital`
+- up to 4 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource capital`
 
 </details>
 
@@ -396,7 +365,7 @@ Pergamum was home to a library said to house approximately 200,000 volumes, acco
 - no building tagged `civic` is built or queued here (`no_other_civic`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { dummies, } and hidden_resource unbuildable and nobuilding and requires_gov and no_other_civic`
 
@@ -404,28 +373,18 @@ Pergamum was home to a library said to house approximately 200,000 volumes, acco
 
 **What it does**
 
-- taxable income -14 to -10, scaling with settlement size _(player only)_
+- taxable income -14 to -10, scaling with settlement size
 - Gives access to various traits and followers
 
 <details>
-<summary>Show 16 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
 
 - +3 public order (law) — only when `paper_resource`
 - +1 public order (law) — only when `not paper_resource`
-- allows recruiting Diplomats — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and requires_gov and is_player`
-- up to 1 Diplomat can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and is_player and not hidden_resource capital`
-- up to 4 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and is_player and hidden_resource capital`
+- allows recruiting Diplomats — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and requires_gov`
+- up to 1 Diplomat can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and not hidden_resource capital`
+- up to 4 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource capital`
 - Law bonus due to paper resource: papyrus or parchment (livestock) — only when `paper_resource`
-- -10 taxable income — only when `size1 and building_present_min_level academic ludus_magnus and not is_player`
-- -10 taxable income — only when `size2 and building_present_min_level academic ludus_magnus and not is_player`
-- -11 taxable income — only when `size3 and building_present_min_level academic ludus_magnus and not is_player`
-- -11 taxable income — only when `size4 and building_present_min_level academic ludus_magnus and not is_player`
-- -12 taxable income — only when `size5 and building_present_min_level academic ludus_magnus and not is_player`
-- -12 taxable income — only when `size6 and building_present_min_level academic ludus_magnus and not is_player`
-- -13 taxable income — only when `size7 and building_present_min_level academic ludus_magnus and not is_player`
-- -13 taxable income — only when `size8 and building_present_min_level academic ludus_magnus and not is_player`
-- -14 taxable income — only when `size9 and building_present_min_level academic ludus_magnus and not is_player`
-- -14 taxable income — only when `size10 and building_present_min_level academic ludus_magnus and not is_player`
 
 </details>
 
@@ -460,7 +419,7 @@ This building complex can be improved as the settlement grows in size and import
 - no building tagged `civic` is built or queued here (`no_other_civic`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { dummies, } and hidden_resource unbuildable and nobuilding and requires_gov and no_other_civic`
 
@@ -468,19 +427,18 @@ This building complex can be improved as the settlement grows in size and import
 
 **What it does**
 
-- -8 taxable income _(player only)_
+- -8 taxable income
 - Gives access to various traits and followers
 
 <details>
-<summary>Show 7 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
 
 - +3 public order (law) — only when `paper_resource`
 - +1 public order (law) — only when `not paper_resource`
-- allows recruiting Diplomats — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and requires_gov and is_player`
-- up to 1 Diplomat can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and is_player and not hidden_resource capital`
-- up to 4 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and is_player and hidden_resource capital`
+- allows recruiting Diplomats — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and requires_gov`
+- up to 1 Diplomat can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and not hidden_resource capital`
+- up to 4 Diplomats can be recruited in this settlement — only when `factions { carthaginian, indian, egyptian, iberian, libyan, eastern, arab, ethiopian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource capital`
 - Law bonus due to paper resource: papyrus or parchment (livestock) — only when `paper_resource`
-- -8 taxable income — only when `building_present_min_level academic ludus_magnus and not is_player`
 
 </details>
 
@@ -490,24 +448,14 @@ This building complex can be improved as the settlement grows in size and import
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (14)</summary>
+<summary>What the shorthands in those conditions stand for (4)</summary>
 
 | Shorthand | Stands for |
 |---|---|
 | `no_other_civic` | `no_building_tagged civic queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `paper_resource` | `resource papyrus or hidden_resource papyrus_supply_built factionwide or hidden_resource hides_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
-| `size1` | `major_event "empire_size1"` |
-| `size10` | `major_event "empire_size10"` |
-| `size2` | `major_event "empire_size2"` |
-| `size3` | `major_event "empire_size3"` |
-| `size4` | `major_event "empire_size4"` |
-| `size5` | `major_event "empire_size5"` |
-| `size6` | `major_event "empire_size6"` |
-| `size7` | `major_event "empire_size7"` |
-| `size8` | `major_event "empire_size8"` |
-| `size9` | `major_event "empire_size9"` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

@@ -46,7 +46,7 @@ Soon, every soldier and noble dreams of riding a horse bred here, galloping into
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource horses and no_other_rural_exploits and requires_gov`
 
@@ -84,7 +84,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource horses and requires_gov`
 
@@ -135,7 +135,7 @@ For with every hoofbeat, these horses bring prestige, power, and profit to the e
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and resource horses and not_horse_supply_built and direct_govs`
 
@@ -165,7 +165,7 @@ For with every hoofbeat, these horses bring prestige, power, and profit to the e
 | `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_horse_supply_built` | `not hidden_resource horse_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

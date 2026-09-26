@@ -32,13 +32,12 @@ Historically, the mint was a source of wealth and control. The Ptolemies, for ex
 - Local Market at Forum or above is built here
 - Not Centralized Mint or Treasury
 - no building tagged `civic` is built or queued here (`no_other_civic`)
-- Dependency or Indirect Rule — or — the settlement is the AI's
-- Not Homeland region
+- Dependency or Indirect Rule
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
-- `minting_factions and nobuilding and building_present_min_level market forum and not_centralized_mint and no_other_civic and indirect_govs or not is_player and not_homeland`
+- `minting_factions and nobuilding and building_present_min_level market forum and not_centralized_mint and no_other_civic and indirect_govs`
 
 </details>
 

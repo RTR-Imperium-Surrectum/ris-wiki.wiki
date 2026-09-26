@@ -50,7 +50,7 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource stone and no_other_heavy_ind and requires_gov`
 
@@ -61,16 +61,15 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 - construction cost bonus military +5
 - construction time bonus other +15
 - construction cost bonus other +5
-- -1 public order (happiness) _(player only)_
+- -1 public order (happiness)
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in the circumstances shown</summary>
 
 - construction time bonus defensive +15 — only when `building_present_min_level defenses wooden_pallisade`
 - construction cost bonus defensive +10 — only when `building_present_min_level defenses wooden_pallisade`
 - +2 taxable income — only when `not slave_trade_building_supply`
 - +4 taxable income — only when `slave_trade_building_supply`
-- -1 public order (happiness) — only when `not is_player and building_present_min_level stone_quarry stone_1`
 - Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
@@ -108,7 +107,7 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource stone and requires_gov`
 
@@ -119,16 +118,15 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 - construction cost bonus military +10
 - construction time bonus other +20
 - construction cost bonus other +15
-- -2 public order (happiness) _(player only)_
+- -2 public order (happiness)
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in the circumstances shown</summary>
 
 - construction time bonus defensive +25 — only when `building_present_min_level defenses wooden_pallisade`
 - construction cost bonus defensive +15 — only when `building_present_min_level defenses wooden_pallisade`
 - +4 taxable income — only when `not slave_trade_building_supply`
 - +8 taxable income — only when `slave_trade_building_supply`
-- -2 public order (happiness) — only when `not is_player and building_present_min_level stone_quarry stone_2`
 - Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
@@ -168,7 +166,7 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and water_transport and nobuilding and resource stone and not_stone_supply_built and direct_govs`
 
@@ -180,17 +178,16 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 - construction time bonus other +30
 - construction cost bonus other +15
 - +1 trade income
-- -3 public order (happiness) _(player only)_
+- -3 public order (happiness)
 - (Capital) +1 construction point (faster construction) at the cost of a 10% tax penalty
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in the circumstances shown</summary>
 
 - construction time bonus defensive +35 — only when `building_present_min_level defenses wooden_pallisade`
 - construction cost bonus defensive +20 — only when `building_present_min_level defenses wooden_pallisade`
 - +5 taxable income — only when `not slave_trade_building_supply`
 - +10 taxable income — only when `slave_trade_building_supply`
-- -3 public order (happiness) — only when `not is_player and building_present_min_level stone_quarry stone_supply`
 - Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
@@ -205,7 +202,7 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 | `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_stone_supply_built` | `not hidden_resource stone_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
 | `water_transport` | `building_present_min_level river_port river_port1 or building_present_min_level port_buildings port` |
 

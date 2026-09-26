@@ -20,12 +20,12 @@ The game checks this at the end of every round.
 
 **5 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | |
-| [Mysian Cavalry](/Tarnholm/ris-wiki/wiki/units-mysian_cavalry) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | |
-| [Mysian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-mysian_thureophoroi) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | |
-| [Pergamene Agema Phalangites](/Tarnholm/ris-wiki/wiki/units-pergamene_agema_phalangites) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | |
-| [Pergamene Thorakitai](/Tarnholm/ris-wiki/wiki/units-pergamene_thorakitai_hoplite_epikletoi) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | |
+| Unit | Who can raise it |
+|---|---|
+| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) |
+| [Mysian Cavalry](/Tarnholm/ris-wiki/wiki/units-mysian_cavalry) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) |
+| [Mysian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-mysian_thureophoroi) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) |
+| [Pergamene Agema Phalangites](/Tarnholm/ris-wiki/wiki/units-pergamene_agema_phalangites) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) |
+| [Pergamene Thorakitai](/Tarnholm/ris-wiki/wiki/units-pergamene_thorakitai_hoplite_epikletoi) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

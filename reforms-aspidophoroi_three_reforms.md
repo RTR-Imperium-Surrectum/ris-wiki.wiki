@@ -28,14 +28,14 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania), [Taras](/Tarnholm/ris-wiki/wiki/factions-taras), [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly) | |
+| Unit | Who can raise it |
+|---|---|
+| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania), [Taras](/Tarnholm/ris-wiki/wiki/factions-taras), [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly) |
 
 **1 unit can no longer be recruited:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania), [Taras](/Tarnholm/ris-wiki/wiki/factions-taras), [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly) | |
+| Unit | Who can raise it |
+|---|---|
+| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania), [Taras](/Tarnholm/ris-wiki/wiki/factions-taras), [Thessalian League](/Tarnholm/ris-wiki/wiki/factions-thessaly) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

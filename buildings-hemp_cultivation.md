@@ -44,7 +44,7 @@ In Iberia and northern Africa meanwhile the hemp plant has not yet appeared, how
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource hemp and no_other_rural_exploits and requires_gov`
 
@@ -79,7 +79,7 @@ In Iberia and northern Africa meanwhile the hemp plant has not yet appeared, how
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource hemp and requires_gov`
 
@@ -125,7 +125,7 @@ In Iberia and northern Africa meanwhile the hemp plant has not yet appeared, how
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and resource hemp and not_hemp_supply_built and direct_govs`
 
@@ -157,7 +157,7 @@ In Iberia and northern Africa meanwhile the hemp plant has not yet appeared, how
 | `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_hemp_supply_built` | `not hidden_resource hemp_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

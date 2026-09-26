@@ -53,7 +53,7 @@ The wine produced here may not win awards, but at least it won’t make you blin
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource wine and no_other_rural_exploits and requires_gov`
 
@@ -92,7 +92,7 @@ The vineyard may be humble, but the wine… it’s almost heroic.
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource wine and requires_gov`
 
@@ -133,7 +133,7 @@ This city’s fame for wine has grown faster than the vines themselves, drawing 
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource wine and requires_gov`
 
@@ -173,7 +173,7 @@ The wine may go, but the prosperity stays, and that’s a trade the locals are m
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market forum and nobuilding and resource wine and not_wine_supply_built and direct_govs`
 
@@ -195,7 +195,7 @@ The wine may go, but the prosperity stays, and that’s a trade the locals are m
 | `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_wine_supply_built` | `not hidden_resource wine_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

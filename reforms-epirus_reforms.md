@@ -20,14 +20,14 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | |
+| Unit | Who can raise it |
+|---|---|
+| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) |
 
 **1 unit can no longer be recruited:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | |
+| Unit | Who can raise it |
+|---|---|
+| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -32,15 +32,14 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 **Requirements** — all of these must hold before this level can be built.
 
 - any faction
-- the settlement is yours
 - the region does not have the hidden resource `nobuild` (`nobuilding`)
 - Building this item requires the destruction of an existing government building
 - Not Homeland region
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
-- `factions { all, } and is_player and nobuilding and no_other_government and not_homeland`
+- `factions { all, } and nobuilding and no_other_government and not_homeland`
 
 </details>
 

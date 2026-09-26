@@ -20,11 +20,11 @@ The game checks this at the end of every round.
 
 **3 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Cappadocian Cataphracts](/Tarnholm/ris-wiki/wiki/units-cappadocian_cataphracts) | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | |
-| [Cappadocian General's Bodyguard (Late)](/Tarnholm/ris-wiki/wiki/units-cappadocian_general_late) | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | player only |
-| [Cappadocian Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-cappadocian_noble_cavalry) | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | |
+| Unit | Who can raise it |
+|---|---|
+| [Cappadocian Cataphracts](/Tarnholm/ris-wiki/wiki/units-cappadocian_cataphracts) | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) |
+| [Cappadocian General's Bodyguard (Late)](/Tarnholm/ris-wiki/wiki/units-cappadocian_general_late) | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) |
+| [Cappadocian Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-cappadocian_noble_cavalry) | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) |
 
 **Units already in your armies are converted:**
 
@@ -34,8 +34,8 @@ The game checks this at the end of every round.
 
 **1 unit can no longer be recruited:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Cappadocian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-cappadocian_general) | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | player only |
+| Unit | Who can raise it |
+|---|---|
+| [Cappadocian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-cappadocian_general) | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

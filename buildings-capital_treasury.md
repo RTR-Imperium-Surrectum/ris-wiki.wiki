@@ -43,12 +43,12 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 - your faction is one of 13 factions, listed in the condition below
 - the region does not have the hidden resource `nobuild` (`nobuilding`)
 - the region has the hidden resource `capital`
-- Direct Rule or Homeland — or — the settlement is the AI's
+- Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
-- `factions { carthaginian, iberian, eastern, anatolian, illyrian, thracian, iranian, arab, indian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and hidden_resource capital and direct_govs or not is_player`
+- `factions { carthaginian, iberian, eastern, anatolian, illyrian, thracian, iranian, arab, indian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and hidden_resource capital and direct_govs`
 
 </details>
 
@@ -90,12 +90,12 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 - your faction is one of 13 factions, listed in the condition below
 - the region does not have the hidden resource `nobuild` (`nobuilding`)
 - the region has the hidden resource `capital`
-- Direct Rule or Homeland — or — the settlement is the AI's
+- Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
-- `factions { carthaginian, iberian, eastern, anatolian, illyrian, thracian, iranian, arab, indian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and hidden_resource capital and direct_govs or not is_player`
+- `factions { carthaginian, iberian, eastern, anatolian, illyrian, thracian, iranian, arab, indian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and hidden_resource capital and direct_govs`
 
 </details>
 
@@ -137,12 +137,12 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - your faction is one of 13 factions, listed in the condition below
 - the region does not have the hidden resource `nobuild` (`nobuilding`)
 - the region has the hidden resource `capital`
-- Direct Rule or Homeland — or — the settlement is the AI's
+- Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
-- `factions { carthaginian, iberian, eastern, anatolian, illyrian, thracian, iranian, arab, indian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and hidden_resource capital and direct_govs or not is_player`
+- `factions { carthaginian, iberian, eastern, anatolian, illyrian, thracian, iranian, arab, indian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and hidden_resource capital and direct_govs`
 
 </details>
 
@@ -181,12 +181,12 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - your faction is one of 13 factions, listed in the condition below
 - the region does not have the hidden resource `nobuild` (`nobuilding`)
 - the region has the hidden resource `capital`
-- Direct Rule or Homeland — or — the settlement is the AI's
+- Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
-- `factions { carthaginian, iberian, eastern, anatolian, illyrian, thracian, iranian, arab, indian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and hidden_resource capital and direct_govs or not is_player`
+- `factions { carthaginian, iberian, eastern, anatolian, illyrian, thracian, iranian, arab, indian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and hidden_resource capital and direct_govs`
 
 </details>
 

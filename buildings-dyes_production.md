@@ -49,7 +49,7 @@ Every hue tells a tale: madder red for the battle-tested, saffron yellow for the
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market trader and nobuilding and resource dyes and no_other_urban_exploits and requires_gov`
 
@@ -90,7 +90,7 @@ Even the gods might envy the colours created within these walls, a vivid testame
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and resource dyes and requires_gov`
 
@@ -127,7 +127,7 @@ In the extensive Dyeworks, skilled artisans practice their secrets of hue and sa
 - anywhere in your empire does not have the hidden resource `dyes_supply_built` (`not_dyes_supply_built`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market forum and nobuilding and resource dyes and direct_govs and not_dyes_supply_built`
 
@@ -149,7 +149,7 @@ In the extensive Dyeworks, skilled artisans practice their secrets of hue and sa
 | `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_dyes_supply_built` | `not hidden_resource dyes_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

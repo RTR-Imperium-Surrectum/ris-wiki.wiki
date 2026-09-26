@@ -20,12 +20,12 @@ The game checks this at the end of every round.
 
 **4 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Achaian General's Bodyguard (Reformed)](/Tarnholm/ris-wiki/wiki/units-late_achaian_general) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | player only |
-| [Achaian Thorakitai](/Tarnholm/ris-wiki/wiki/units-achaian_thorakitai) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | |
-| [Argive Epilektoi](/Tarnholm/ris-wiki/wiki/units-argive_epilektoi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | |
-| [Megalopolitan Chalkaspides](/Tarnholm/ris-wiki/wiki/units-megalopolitan_chalkaspides) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | |
+| Unit | Who can raise it |
+|---|---|
+| [Achaian General's Bodyguard (Reformed)](/Tarnholm/ris-wiki/wiki/units-late_achaian_general) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
+| [Achaian Thorakitai](/Tarnholm/ris-wiki/wiki/units-achaian_thorakitai) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
+| [Argive Epilektoi](/Tarnholm/ris-wiki/wiki/units-argive_epilektoi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
+| [Megalopolitan Chalkaspides](/Tarnholm/ris-wiki/wiki/units-megalopolitan_chalkaspides) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
 
 **Units already in your armies are converted:**
 
@@ -35,8 +35,8 @@ The game checks this at the end of every round.
 
 **1 unit can no longer be recruited:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Achaian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-achaian_general) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | player only |
+| Unit | Who can raise it |
+|---|---|
+| [Achaian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-achaian_general) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

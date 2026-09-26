@@ -48,7 +48,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Level 1 of any cropfarming building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and resource grain and factions { all, } and requires_gov and not_grain_imports and cropfarming_level_1`
 
@@ -99,7 +99,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Level 2 of any cropfarming building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and resource grain and factions { all, } and requires_gov and not_grain_imports and cropfarming_level_2`
 
@@ -188,7 +188,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Trading Port or River Port or above
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and resource grain and factions { all, } and requires_gov and not_grain_imports and cropfarming_level_3 and water_transport`
 
@@ -270,7 +270,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Shipwright or above or Inland Trade Centre
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and resource grain and factions { all, } and requires_gov and not_grain_imports and cropfarming_level_4 and water_transport_2`
 
@@ -335,7 +335,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | `cropfarming_level_4` | any one of 4 alternatives — too long to quote here |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_grain_imports` | `not building_present grain_imports and not building_present grain_imports queued` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `water_transport` | `building_present_min_level river_port river_port1 or building_present_min_level port_buildings port` |
 | `water_transport_2` | `building_present_min_level river_port river_port2 or building_present_min_level port_buildings shipwright` |
 

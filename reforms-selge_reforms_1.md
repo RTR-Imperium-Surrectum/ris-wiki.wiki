@@ -20,8 +20,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Pisidian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-pisidian_thureophoroi) | [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) | |
+| Unit | Who can raise it |
+|---|---|
+| [Pisidian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-pisidian_thureophoroi) | [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -20,8 +20,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Galato-Pontic Epibatai](/Tarnholm/ris-wiki/wiki/units-galato_pontic_epibatai) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | |
+| Unit | Who can raise it |
+|---|---|
+| [Galato-Pontic Epibatai](/Tarnholm/ris-wiki/wiki/units-galato_pontic_epibatai) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

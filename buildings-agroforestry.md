@@ -45,7 +45,7 @@ In good years, surplus fruit is sold, turning nature’s bounty into jingly coin
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource fruits and no_other_rural_exploits and requires_gov`
 
@@ -79,7 +79,7 @@ These dried fruits serve soldiers, travelers, and winter hoarders who find joy i
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource fruits and requires_gov`
 
@@ -99,7 +99,7 @@ These dried fruits serve soldiers, travelers, and winter hoarders who find joy i
 |---|---|
 | `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

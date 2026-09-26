@@ -45,7 +45,7 @@ The effects of this temple depend on your government and what faction built it. 
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and no_other_temple and nobuilding and requires_gov`
 
@@ -54,12 +54,12 @@ The effects of this temple depend on your government and what faction built it. 
 **What it does**
 
 - +1 public order (happiness)
-- taxable income -5 to -1, scaling with settlement size _(player only)_
+- taxable income -5 to -1, scaling with settlement size
 
 <details>
-<summary>Show 54 effects that apply only in the circumstances shown</summary>
+<summary>Show 44 effects that apply only in the circumstances shown</summary>
 
-- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when `is_player and direct_govs`
+- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when `direct_govs`
 - Additional happiness due to your culture being the majority culture — only when `own_religion_majority`
 - +1 public order (happiness) — only when `majority_religion italic and faction_religion_italic`
 - +1 public order (happiness) — only when `majority_religion germanic and faction_religion_germanic`
@@ -103,16 +103,6 @@ The effects of this temple depend on your government and what faction built it. 
 - +1 public order (happiness) — only when `majority_religion greco_bactrian and faction_religion_greco_bactrian`
 - +1 public order (happiness) — only when `majority_religion macedonian and faction_religion_macedonian`
 - +1 public order (happiness) — only when `majority_religion bosporan and faction_religion_bosporan`
-- -1 taxable income — only when `size1 and building_present_min_level temples_standard shrine and not is_player`
-- -1 taxable income — only when `size2 and building_present_min_level temples_standard shrine and not is_player`
-- -2 taxable income — only when `size3 and building_present_min_level temples_standard shrine and not is_player`
-- -2 taxable income — only when `size4 and building_present_min_level temples_standard shrine and not is_player`
-- -3 taxable income — only when `size5 and building_present_min_level temples_standard shrine and not is_player`
-- -3 taxable income — only when `size6 and building_present_min_level temples_standard shrine and not is_player`
-- -4 taxable income — only when `size7 and building_present_min_level temples_standard shrine and not is_player`
-- -4 taxable income — only when `size8 and building_present_min_level temples_standard shrine and not is_player`
-- -5 taxable income — only when `size9 and building_present_min_level temples_standard shrine and not is_player`
-- -5 taxable income — only when `size10 and building_present_min_level temples_standard shrine and not is_player`
 
 </details>
 
@@ -190,7 +180,7 @@ The effects of this temple depend on your government and what faction built it. 
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and requires_gov`
 
@@ -199,12 +189,12 @@ The effects of this temple depend on your government and what faction built it. 
 **What it does**
 
 - +3 public order (happiness)
-- taxable income -6 to -2, scaling with settlement size _(player only)_
+- taxable income -6 to -2, scaling with settlement size
 
 <details>
-<summary>Show 54 effects that apply only in the circumstances shown</summary>
+<summary>Show 44 effects that apply only in the circumstances shown</summary>
 
-- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when `is_player and direct_govs`
+- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when `direct_govs`
 - Additional happiness due to your culture being the majority culture — only when `own_religion_majority`
 - +1 public order (happiness) — only when `majority_religion italic and faction_religion_italic`
 - +1 public order (happiness) — only when `majority_religion germanic and faction_religion_germanic`
@@ -248,16 +238,6 @@ The effects of this temple depend on your government and what faction built it. 
 - +1 public order (happiness) — only when `majority_religion greco_bactrian and faction_religion_greco_bactrian`
 - +1 public order (happiness) — only when `majority_religion macedonian and faction_religion_macedonian`
 - +1 public order (happiness) — only when `majority_religion bosporan and faction_religion_bosporan`
-- -2 taxable income — only when `size1 and building_present_min_level temples_standard temple and not is_player`
-- -2 taxable income — only when `size2 and building_present_min_level temples_standard temple and not is_player`
-- -3 taxable income — only when `size3 and building_present_min_level temples_standard temple and not is_player`
-- -3 taxable income — only when `size4 and building_present_min_level temples_standard temple and not is_player`
-- -4 taxable income — only when `size5 and building_present_min_level temples_standard temple and not is_player`
-- -4 taxable income — only when `size6 and building_present_min_level temples_standard temple and not is_player`
-- -5 taxable income — only when `size7 and building_present_min_level temples_standard temple and not is_player`
-- -5 taxable income — only when `size8 and building_present_min_level temples_standard temple and not is_player`
-- -6 taxable income — only when `size9 and building_present_min_level temples_standard temple and not is_player`
-- -6 taxable income — only when `size10 and building_present_min_level temples_standard temple and not is_player`
 
 </details>
 
@@ -337,7 +317,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and requires_gov`
 
@@ -347,12 +327,12 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 - +5 public order (happiness)
 - can stage games
-- taxable income -7 to -3, scaling with settlement size _(player only)_
+- taxable income -7 to -3, scaling with settlement size
 
 <details>
-<summary>Show 54 effects that apply only in the circumstances shown</summary>
+<summary>Show 44 effects that apply only in the circumstances shown</summary>
 
-- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when `is_player and direct_govs`
+- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when `direct_govs`
 - Additional happiness due to your culture being the majority culture — only when `own_religion_majority`
 - +1 public order (happiness) — only when `majority_religion italic and faction_religion_italic`
 - +1 public order (happiness) — only when `majority_religion germanic and faction_religion_germanic`
@@ -396,16 +376,6 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - +1 public order (happiness) — only when `majority_religion greco_bactrian and faction_religion_greco_bactrian`
 - +1 public order (happiness) — only when `majority_religion macedonian and faction_religion_macedonian`
 - +1 public order (happiness) — only when `majority_religion bosporan and faction_religion_bosporan`
-- -3 taxable income — only when `size1 and building_present_min_level temples_standard large_temple and not is_player`
-- -3 taxable income — only when `size2 and building_present_min_level temples_standard large_temple and not is_player`
-- -4 taxable income — only when `size3 and building_present_min_level temples_standard large_temple and not is_player`
-- -4 taxable income — only when `size4 and building_present_min_level temples_standard large_temple and not is_player`
-- -5 taxable income — only when `size5 and building_present_min_level temples_standard large_temple and not is_player`
-- -5 taxable income — only when `size6 and building_present_min_level temples_standard large_temple and not is_player`
-- -6 taxable income — only when `size7 and building_present_min_level temples_standard large_temple and not is_player`
-- -6 taxable income — only when `size8 and building_present_min_level temples_standard large_temple and not is_player`
-- -7 taxable income — only when `size9 and building_present_min_level temples_standard large_temple and not is_player`
-- -7 taxable income — only when `size10 and building_present_min_level temples_standard large_temple and not is_player`
 
 </details>
 
@@ -483,7 +453,7 @@ The effects of this temple depend on your government and what faction built it. 
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and requires_gov`
 
@@ -493,12 +463,12 @@ The effects of this temple depend on your government and what faction built it. 
 
 - +6 public order (happiness)
 - can stage games
-- taxable income -8 to -4, scaling with settlement size _(player only)_
+- taxable income -8 to -4, scaling with settlement size
 
 <details>
-<summary>Show 54 effects that apply only in the circumstances shown</summary>
+<summary>Show 44 effects that apply only in the circumstances shown</summary>
 
-- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when `is_player and direct_govs`
+- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when `direct_govs`
 - Additional happiness due to your culture being the majority culture — only when `own_religion_majority`
 - +2 public order (happiness) — only when `majority_religion italic and faction_religion_italic`
 - +2 public order (happiness) — only when `majority_religion germanic and faction_religion_germanic`
@@ -542,16 +512,6 @@ The effects of this temple depend on your government and what faction built it. 
 - +2 public order (happiness) — only when `majority_religion greco_bactrian and faction_religion_greco_bactrian`
 - +2 public order (happiness) — only when `majority_religion macedonian and faction_religion_macedonian`
 - +2 public order (happiness) — only when `majority_religion bosporan and faction_religion_bosporan`
-- -4 taxable income — only when `size1 and building_present_min_level temples_standard awesome_temple and not is_player`
-- -4 taxable income — only when `size2 and building_present_min_level temples_standard awesome_temple and not is_player`
-- -5 taxable income — only when `size3 and building_present_min_level temples_standard awesome_temple and not is_player`
-- -5 taxable income — only when `size4 and building_present_min_level temples_standard awesome_temple and not is_player`
-- -6 taxable income — only when `size5 and building_present_min_level temples_standard awesome_temple and not is_player`
-- -6 taxable income — only when `size6 and building_present_min_level temples_standard awesome_temple and not is_player`
-- -7 taxable income — only when `size7 and building_present_min_level temples_standard awesome_temple and not is_player`
-- -7 taxable income — only when `size8 and building_present_min_level temples_standard awesome_temple and not is_player`
-- -8 taxable income — only when `size9 and building_present_min_level temples_standard awesome_temple and not is_player`
-- -8 taxable income — only when `size10 and building_present_min_level temples_standard awesome_temple and not is_player`
 
 </details>
 
@@ -628,7 +588,7 @@ The effects of this temple depend on your government and what faction built it. 
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and requires_gov`
 
@@ -638,12 +598,12 @@ The effects of this temple depend on your government and what faction built it. 
 
 - +8 public order (happiness)
 - can stage games
-- taxable income -10 to -5, scaling with settlement size _(player only)_
+- taxable income -10 to -5, scaling with settlement size
 
 <details>
-<summary>Show 54 effects that apply only in the circumstances shown</summary>
+<summary>Show 44 effects that apply only in the circumstances shown</summary>
 
-- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when `is_player and direct_govs`
+- State pantheon worship (homeland or direct rule): gives culture conversion to your own culture — only when `direct_govs`
 - Additional happiness due to your culture being the majority culture — only when `own_religion_majority`
 - +2 public order (happiness) — only when `majority_religion italic and faction_religion_italic`
 - +2 public order (happiness) — only when `majority_religion germanic and faction_religion_germanic`
@@ -687,16 +647,6 @@ The effects of this temple depend on your government and what faction built it. 
 - +2 public order (happiness) — only when `majority_religion greco_bactrian and faction_religion_greco_bactrian`
 - +2 public order (happiness) — only when `majority_religion macedonian and faction_religion_macedonian`
 - +2 public order (happiness) — only when `majority_religion bosporan and faction_religion_bosporan`
-- -5 taxable income — only when `size1 and building_present_min_level temples_standard pantheon and not is_player`
-- -6 taxable income — only when `size2 and building_present_min_level temples_standard pantheon and not is_player`
-- -6 taxable income — only when `size3 and building_present_min_level temples_standard pantheon and not is_player`
-- -7 taxable income — only when `size4 and building_present_min_level temples_standard pantheon and not is_player`
-- -7 taxable income — only when `size5 and building_present_min_level temples_standard pantheon and not is_player`
-- -8 taxable income — only when `size6 and building_present_min_level temples_standard pantheon and not is_player`
-- -8 taxable income — only when `size7 and building_present_min_level temples_standard pantheon and not is_player`
-- -9 taxable income — only when `size8 and building_present_min_level temples_standard pantheon and not is_player`
-- -9 taxable income — only when `size9 and building_present_min_level temples_standard pantheon and not is_player`
-- -10 taxable income — only when `size10 and building_present_min_level temples_standard pantheon and not is_player`
 
 </details>
 
@@ -752,7 +702,7 @@ The effects of this temple depend on your government and what faction built it. 
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (61)</summary>
+<summary>What the shorthands in those conditions stand for (49)</summary>
 
 | Shorthand | Stands for |
 |---|---|
@@ -800,22 +750,10 @@ The effects of this temple depend on your government and what faction built it. 
 | `faction_religion_triballian` | `factions { triballi, }` |
 | `faction_religion_venetic` | `factions { histri, veneti, }` |
 | `homeland` | any one of 221 alternatives — too long to quote here |
-| `large_temple` | `building_present_min_level temples_standard large_temple` |
 | `no_other_temple` | `no_building_tagged temple queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `own_religion_majority` | any one of 42 alternatives — too long to quote here |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
-| `shrine` | `building_present_min_level temples_standard shrine` |
-| `size1` | `major_event "empire_size1"` |
-| `size10` | `major_event "empire_size10"` |
-| `size2` | `major_event "empire_size2"` |
-| `size3` | `major_event "empire_size3"` |
-| `size4` | `major_event "empire_size4"` |
-| `size5` | `major_event "empire_size5"` |
-| `size6` | `major_event "empire_size6"` |
-| `size7` | `major_event "empire_size7"` |
-| `size8` | `major_event "empire_size8"` |
-| `size9` | `major_event "empire_size9"` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `temple` | `building_present_min_level temples_standard temple` |
 
 </details>

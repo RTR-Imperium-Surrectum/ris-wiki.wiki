@@ -26,8 +26,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Neocretan Archers](/Tarnholm/ris-wiki/wiki/units-neo_cretan_archers) | [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) | |
+| Unit | Who can raise it |
+|---|---|
+| [Neocretan Archers](/Tarnholm/ris-wiki/wiki/units-neo_cretan_archers) | [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

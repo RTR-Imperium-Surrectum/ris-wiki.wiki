@@ -30,9 +30,9 @@ The game checks this at the end of every round.
 
 **2 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | |
-| [Tarantine Cavalry](/Tarnholm/ris-wiki/wiki/units-tarentine_cavalry) | [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | |
+| Unit | Who can raise it |
+|---|---|
+| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) |
+| [Tarantine Cavalry](/Tarnholm/ris-wiki/wiki/units-tarentine_cavalry) | [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

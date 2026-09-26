@@ -65,7 +65,7 @@ Tier 1: mountains
 - `rainfed_farming_chain`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and rainfed_farming_chain`
 
@@ -132,7 +132,7 @@ Tier 1: mountains
 - the region does not have the hidden resource `mountains` (`not_mountains`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and rainfed_farming_chain and not_mountains`
 
@@ -201,7 +201,7 @@ Tier 1: mountains
 - the region does not have the hidden resource `mountains` and the region does not have the hidden resource `steppe` and the region does not have the hidden resource `karst_terrain` (`rainfed_tier_3`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and rainfed_farming_chain and rainfed_tier_3`
 
@@ -274,7 +274,7 @@ Tier 1: mountains
 - `faction_sed_estate_farming`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and rainfed_farming_chain and rainfed_tier_4 and faction_sed_estate_farming`
 
@@ -350,7 +350,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - `faction_sed_estate_farming`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and rainfed_farming_chain and rainfed_tier_5 and faction_sed_estate_farming`
 
@@ -358,10 +358,10 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **What it does**
 
-- -2 public order (happiness) _(player only)_
+- -2 public order (happiness)
 
 <details>
-<summary>Show 15 effects that apply only in the circumstances shown</summary>
+<summary>Show 14 effects that apply only in the circumstances shown</summary>
 
 - +6 farming level — only when `not wet_climate and not resource grain and not sulphur_building_supply`
 - +7 farming level — only when `wet_climate and not resource grain and not sulphur_building_supply`
@@ -373,7 +373,6 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - +8 farming level — only when `wet_climate and resource grain and sulphur_building_supply`
 - +2 trade income — only when `resource fruits or resource olive_oil or resource wine or resource flax`
 - +10 taxable income — only when `slave_trade_building_supply`
-- -2 public order (happiness) — only when `building_present_min_level rainfed_farming rainwater_cisterns and not is_player`
 - Additional +1 farming due to climate with sufficient rainfall — only when `wet_climate`
 - Additional +1 farming due to resources: grain, sulphur — only when `resource grain or sulphur_building_supply`
 - Trade bonus due to resources: fruits, olives, grapes, flax — only when `resource fruits or resource olive_oil or resource wine or resource flax`
@@ -398,7 +397,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | `rainfed_tier_3` | `not_mountains and not hidden_resource steppe and not_karst_terrain` |
 | `rainfed_tier_4` | `not_mountains and not hidden_resource steppe and not_karst_terrain and not_small_islands` |
 | `rainfed_tier_5` | `not_mountains and not hidden_resource steppe and not_karst_terrain and not_small_islands and not_hills` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
 | `sulphur_building_supply` | `hidden_resource sulphur_supply_built factionwide` |
 | `wet_climate` | `hidden_resource continental or hidden_resource temperate or hidden_resource oceanic or hidden_resource mediterranean or hidden_resource humid_sub_tropical` |

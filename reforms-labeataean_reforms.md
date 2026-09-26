@@ -20,8 +20,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Labeataean Thureophoroi](/Tarnholm/ris-wiki/wiki/units-labeataean_thureophoroi) | [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) | |
+| Unit | Who can raise it |
+|---|---|
+| [Labeataean Thureophoroi](/Tarnholm/ris-wiki/wiki/units-labeataean_thureophoroi) | [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -51,7 +51,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - `sedentary_animal_husbandry_chain`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and sedentary_animal_husbandry_chain`
 
@@ -59,14 +59,13 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **What it does**
 
-- -1 population growth _(player only)_
+- -1 population growth
 
 <details>
-<summary>Show 7 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
 
 - +2 farming level — only when `not resource livestock`
 - +3 farming level — only when `resource livestock`
-- -1 population growth — only when `not is_player and building_present_min_level sedentary_animal_husbandry open_grazing_fields`
 - +1 trade income — only when `sedentary_trade_animals`
 - Additional +1 farming due to resource: livestock — only when `resource livestock`
 - Trade bonus 10% due to resources: livestock, sheep, horses — only when `sedentary_trade_animals`
@@ -105,7 +104,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - `sedentary_animal_husbandry_chain`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and sedentary_animal_husbandry_chain`
 
@@ -113,14 +112,13 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **What it does**
 
-- -2 population growth _(player only)_
+- -2 population growth
 
 <details>
-<summary>Show 9 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in the circumstances shown</summary>
 
 - +4 farming level — only when `not resource livestock`
 - +5 farming level — only when `resource livestock`
-- -2 population growth — only when `not is_player and building_present_min_level sedentary_animal_husbandry enclosures`
 - +1 trade income — only when `salt_building_supply and not sedentary_trade_animals`
 - +1 trade income — only when `not salt_building_supply and sedentary_trade_animals`
 - +2 trade income — only when `salt_building_supply and sedentary_trade_animals`
@@ -161,7 +159,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - `sedentary_animal_husbandry_chain`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and sedentary_animal_husbandry_chain`
 
@@ -169,14 +167,13 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **What it does**
 
-- -3 population growth _(player only)_
+- -3 population growth
 
 <details>
-<summary>Show 9 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in the circumstances shown</summary>
 
 - +6 farming level — only when `not resource livestock`
 - +7 farming level — only when `resource livestock`
-- -3 population growth — only when `not is_player and building_present_min_level sedentary_animal_husbandry livestock_drive`
 - +1 trade income — only when `salt_building_supply and not sedentary_trade_animals`
 - +1 trade income — only when `not salt_building_supply and sedentary_trade_animals`
 - +2 trade income — only when `salt_building_supply and sedentary_trade_animals`
@@ -219,7 +216,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - `faction_sed_estate_farming`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and sedentary_animal_husbandry_chain and not_small_islands and faction_sed_estate_farming`
 
@@ -227,14 +224,13 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **What it does**
 
-- -5 population growth _(player only)_
+- -5 population growth
 
 <details>
-<summary>Show 9 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in the circumstances shown</summary>
 
 - +9 farming level — only when `not resource livestock`
 - +10 farming level — only when `resource livestock`
-- -5 population growth — only when `not is_player and building_present_min_level sedentary_animal_husbandry stockbreeding_estate`
 - +1 trade income — only when `salt_building_supply and not sedentary_trade_animals`
 - +2 trade income — only when `not salt_building_supply and sedentary_trade_animals`
 - +3 trade income — only when `salt_building_supply and sedentary_trade_animals`
@@ -278,7 +274,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - `faction_sed_estate_farming`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and sedentary_animal_husbandry_chain and sedentary_animal_husbandry_tier_5 and faction_sed_estate_farming`
 
@@ -286,22 +282,20 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **What it does**
 
-- -7 population growth _(player only)_
-- -1 public order (happiness) _(player only)_
+- -7 population growth
+- -1 public order (happiness)
 
 <details>
-<summary>Show 10 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in the circumstances shown</summary>
 
 - +11 farming level — only when `not resource livestock`
 - +12 farming level — only when `resource livestock`
-- -7 population growth — only when `not is_player and building_present_min_level sedentary_animal_husbandry highborn_ranches`
 - +1 trade income — only when `salt_building_supply and not sedentary_trade_animals`
 - +2 trade income — only when `not salt_building_supply and sedentary_trade_animals`
 - +3 trade income — only when `salt_building_supply and sedentary_trade_animals`
 - Additional +1 farming due to resource: livestock — only when `resource livestock`
 - Trade bonus 10% due to resources: livestock, sheep, horses — only when `sedentary_trade_animals`
 - Trade bonus 10% due to resource: salt — only when `salt_building_supply`
-- -1 public order (happiness) — only when `not is_player and building_present_min_level sedentary_animal_husbandry highborn_ranches`
 
 </details>
 
@@ -316,7 +310,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_floodplains` | `not hidden_resource floodplains_delta` |
 | `not_small_islands` | `not hidden_resource small_islands_and_rocky_coast` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `salt_building_supply` | `resource salt or hidden_resource salt_supply_built factionwide` |
 | `sedentary_animal_husbandry_chain` | any one of 4 alternatives — too long to quote here |
 | `sedentary_animal_husbandry_tier_5` | `not_small_islands and not_floodplains` |

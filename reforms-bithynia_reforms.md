@@ -20,11 +20,11 @@ The game checks this at the end of every round.
 
 **4 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Bithynian Epibatai](/Tarnholm/ris-wiki/wiki/units-bithynian_epibatai) | [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) | |
-| [Bithynian Royal Peltasts](/Tarnholm/ris-wiki/wiki/units-bithynian_royal_peltasts) | [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) | |
-| [Bithynian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-bithynian_thureophoroi) | [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) | |
-| [Bithynian Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-bithynian_thureophoroi_cavalry) | [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) | |
+| Unit | Who can raise it |
+|---|---|
+| [Bithynian Epibatai](/Tarnholm/ris-wiki/wiki/units-bithynian_epibatai) | [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) |
+| [Bithynian Royal Peltasts](/Tarnholm/ris-wiki/wiki/units-bithynian_royal_peltasts) | [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) |
+| [Bithynian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-bithynian_thureophoroi) | [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) |
+| [Bithynian Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-bithynian_thureophoroi_cavalry) | [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

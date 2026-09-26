@@ -34,8 +34,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) | |
+| Unit | Who can raise it |
+|---|---|
+| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

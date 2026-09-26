@@ -24,8 +24,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | |
+| Unit | Who can raise it |
+|---|---|
+| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

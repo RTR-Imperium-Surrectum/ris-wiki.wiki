@@ -44,7 +44,7 @@ _The game files carry no description for this level — every culture's entry is
 - the region has the grain resource
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and not disabling_farms and not factions { scythian, parni, libyan, germanic, } or nobuilding and no_other_farm and resource grain`
 
@@ -81,7 +81,7 @@ _The game files carry no description for this level — every culture's entry is
 - not: `irrigation_chain` — or — `rainfed_farming_chain` — or — `sedentary_animal_husbandry_chain` — or — the region has the hidden resource `forest` — or — the region has the hidden resource `wetlands` — or — the region has the hidden resource `mountains` — or — the region has the hidden resource `mountain_valley` — or — the region has the hidden resource `hills` — or — the region has the hidden resource `plateau` — or — the region has the hidden resource `karst_terrain` — or — the region has the hidden resource `irrigation_aquifer` — or — `nomadic_pastoralism_chain` (`disabling_farms`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and not disabling_farms`
 
@@ -118,7 +118,7 @@ _The game files carry no description for this level — every culture's entry is
 - not: `irrigation_chain` — or — `rainfed_farming_chain` — or — `sedentary_animal_husbandry_chain` — or — the region has the hidden resource `forest` — or — the region has the hidden resource `wetlands` — or — the region has the hidden resource `mountains` — or — the region has the hidden resource `mountain_valley` — or — the region has the hidden resource `hills` — or — the region has the hidden resource `plateau` — or — the region has the hidden resource `karst_terrain` — or — the region has the hidden resource `irrigation_aquifer` — or — `nomadic_pastoralism_chain` (`disabling_farms`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and not disabling_farms`
 
@@ -155,7 +155,7 @@ _The game files carry no description for this level — every culture's entry is
 - not: `irrigation_chain` — or — `rainfed_farming_chain` — or — `sedentary_animal_husbandry_chain` — or — the region has the hidden resource `forest` — or — the region has the hidden resource `wetlands` — or — the region has the hidden resource `mountains` — or — the region has the hidden resource `mountain_valley` — or — the region has the hidden resource `hills` — or — the region has the hidden resource `plateau` — or — the region has the hidden resource `karst_terrain` — or — the region has the hidden resource `irrigation_aquifer` — or — `nomadic_pastoralism_chain` (`disabling_farms`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and not disabling_farms`
 
@@ -191,7 +191,7 @@ _The game files carry no description for this level — every culture's entry is
 - not: `irrigation_chain` — or — `rainfed_farming_chain` — or — `sedentary_animal_husbandry_chain` — or — the region has the hidden resource `forest` — or — the region has the hidden resource `wetlands` — or — the region has the hidden resource `mountains` — or — the region has the hidden resource `mountain_valley` — or — the region has the hidden resource `hills` — or — the region has the hidden resource `plateau` — or — the region has the hidden resource `karst_terrain` — or — the region has the hidden resource `irrigation_aquifer` — or — `nomadic_pastoralism_chain` (`disabling_farms`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and not disabling_farms`
 
@@ -222,7 +222,7 @@ _The game files carry no description for this level — every culture's entry is
 | `nomadic_pastoralism_chain` | any one of 3 alternatives — too long to quote here |
 | `not_extreme_cold` | `not hidden_resource sub_artic and not hidden_resource alpine` |
 | `rainfed_farming_chain` | any one of 2 alternatives — too long to quote here |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `sedentary_animal_husbandry_chain` | any one of 4 alternatives — too long to quote here |
 | `water` | `hidden_resource irrigation_river or hidden_resource irrigation_springs or hidden_resource irrigation_lake or hidden_resource irrigation_oasis` |
 

@@ -20,12 +20,12 @@ The game checks this at the end of every round.
 
 **4 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Neocretan Archers](/Tarnholm/ris-wiki/wiki/units-neo_cretan_archers) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | |
-| [Ptolemaic General's Bodyguard (Late)](/Tarnholm/ris-wiki/wiki/units-late_therapeia_cavalry) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | player only |
-| [Ptolemaic Peltophoroi](/Tarnholm/ris-wiki/wiki/units-ptolemaic_peltasts) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | |
-| [Ptolemaic Thorakitai](/Tarnholm/ris-wiki/wiki/units-ptolemaic_thorakitai) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | |
+| Unit | Who can raise it |
+|---|---|
+| [Neocretan Archers](/Tarnholm/ris-wiki/wiki/units-neo_cretan_archers) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Ptolemaic General's Bodyguard (Late)](/Tarnholm/ris-wiki/wiki/units-late_therapeia_cavalry) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Ptolemaic Peltophoroi](/Tarnholm/ris-wiki/wiki/units-ptolemaic_peltasts) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Ptolemaic Thorakitai](/Tarnholm/ris-wiki/wiki/units-ptolemaic_thorakitai) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 
 **Units already in your armies are converted:**
 
@@ -35,8 +35,8 @@ The game checks this at the end of every round.
 
 **1 unit can no longer be recruited:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Ptolemaic General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-ptolemaic_cavalry_of_the_court) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | player only |
+| Unit | Who can raise it |
+|---|---|
+| [Ptolemaic General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-ptolemaic_cavalry_of_the_court) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

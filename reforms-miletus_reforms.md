@@ -22,8 +22,8 @@ Comes after: [The Revolt of Miletos](/Tarnholm/ris-wiki/wiki/revolts-miletus).
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Neocretan Archers (Miletos)](/Tarnholm/ris-wiki/wiki/units-milesian_neocretan_archers) | [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus) | |
+| Unit | Who can raise it |
+|---|---|
+| [Neocretan Archers (Miletos)](/Tarnholm/ris-wiki/wiki/units-milesian_neocretan_archers) | [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

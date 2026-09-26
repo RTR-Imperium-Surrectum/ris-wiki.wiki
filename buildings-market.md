@@ -48,7 +48,7 @@ _Wording varies by culture: 9 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and requires_gov`
 
@@ -97,7 +97,7 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and requires_gov`
 
@@ -148,7 +148,7 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and requires_gov`
 
@@ -199,7 +199,7 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { carthaginian, iberian, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, parni, egyptian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and requires_gov`
 
@@ -249,7 +249,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { carthaginian, iberian, libyan, eastern, arab, ethiopian, indian, anatolian, iranian, greek, w_hellenistic, e_hellenistic, roman, } and nobuilding and requires_gov`
 
@@ -283,7 +283,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 | Shorthand | Stands for |
 |---|---|
 | `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

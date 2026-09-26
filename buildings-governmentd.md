@@ -33,14 +33,13 @@ _Wording varies by culture: 11 versions of this description exist in the game fi
 
 - any faction
 - `homeland`
-- the settlement is yours
 - the region does not have the hidden resource `nobuild` (`nobuilding`)
 - Building this item requires the destruction of an existing government building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
-- `factions { all, } and homeland and is_player and nobuilding and no_other_government`
+- `factions { all, } and homeland and nobuilding and no_other_government`
 
 </details>
 

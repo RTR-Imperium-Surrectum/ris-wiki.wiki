@@ -38,13 +38,13 @@ The game checks this at the end of every round.
 
 **5 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Achaian Epilektoi Phalangites](/Tarnholm/ris-wiki/wiki/units-achaian_epilektoi_phalangites) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | |
-| [Achaian Peltophoroi](/Tarnholm/ris-wiki/wiki/units-achaian_peltophoroi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | |
-| [Achaian Thureophoroi (Late)](/Tarnholm/ris-wiki/wiki/units-achaian_thureophoroi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | |
-| [Achaian Xystophoroi (Reformed)](/Tarnholm/ris-wiki/wiki/units-late_achaian_xystophoroi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | |
-| [Neocretan Ephebes](/Tarnholm/ris-wiki/wiki/units-neocretan_ephebes) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | |
+| Unit | Who can raise it |
+|---|---|
+| [Achaian Epilektoi Phalangites](/Tarnholm/ris-wiki/wiki/units-achaian_epilektoi_phalangites) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
+| [Achaian Peltophoroi](/Tarnholm/ris-wiki/wiki/units-achaian_peltophoroi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
+| [Achaian Thureophoroi (Late)](/Tarnholm/ris-wiki/wiki/units-achaian_thureophoroi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
+| [Achaian Xystophoroi (Reformed)](/Tarnholm/ris-wiki/wiki/units-late_achaian_xystophoroi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
+| [Neocretan Ephebes](/Tarnholm/ris-wiki/wiki/units-neocretan_ephebes) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
 
 **Units already in your armies are converted:**
 
@@ -56,10 +56,10 @@ The game checks this at the end of every round.
 
 **3 units can no longer be recruited:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Achaian Epilektoi](/Tarnholm/ris-wiki/wiki/units-achaian_epilektoi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | |
-| [Achaian Xystophoroi](/Tarnholm/ris-wiki/wiki/units-achaian_xystophoroi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | |
-| [Foreign Thureophoroi](/Tarnholm/ris-wiki/wiki/units-foreign_thureophoroi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | |
+| Unit | Who can raise it |
+|---|---|
+| [Achaian Epilektoi](/Tarnholm/ris-wiki/wiki/units-achaian_epilektoi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
+| [Achaian Xystophoroi](/Tarnholm/ris-wiki/wiki/units-achaian_xystophoroi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
+| [Foreign Thureophoroi](/Tarnholm/ris-wiki/wiki/units-foreign_thureophoroi) | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

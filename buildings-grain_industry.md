@@ -45,7 +45,7 @@ In a world fueled by grain, the mill is a quiet hero, ensuring every crumb is sa
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market trader and nobuilding and resource grain and no_other_urban_exploits and requires_gov`
 
@@ -92,7 +92,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and resource grain and requires_gov`
 
@@ -147,7 +147,7 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market forum and nobuilding and resource grain and requires_gov`
 
@@ -180,7 +180,7 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 | `beer_factions` | `not factions { greek, roman, w_hellenistic, }` |
 | `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

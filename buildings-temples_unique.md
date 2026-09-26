@@ -57,7 +57,7 @@ The city of Athens was without doubt the most important cultural centre of the C
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
 
@@ -102,7 +102,7 @@ Temple of Jupiter Optimus Maximus was the great temple on the Capitoline Hill in
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
 
@@ -152,7 +152,7 @@ Although the British know very little about Stonehenge, it is the pride of Brito
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
 
@@ -186,7 +186,7 @@ Some megaliths, dolmen (stone passages) and tumuli (dolmen covered by large moun
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
 
@@ -216,7 +216,7 @@ Delphi was the site of the Delphic oracle, whose priestess was known as the Pyth
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
 
@@ -261,7 +261,7 @@ Dodona in Epirus, was a prehistoric oracle devoted to the Greek god Zeus and to 
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
 
@@ -312,7 +312,7 @@ Therapy was based on the belief that, since sickness had a psychosomatic origin,
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
 
@@ -344,7 +344,7 @@ The standing stones of Karahunj (also called Zorats Karer, the most likely trans
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
 
@@ -390,7 +390,7 @@ Anahita was an ancient Iranian cosmological figure venerated as the female guard
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
 
@@ -437,7 +437,7 @@ The mythical "secret place" of the Gods and of the High Priesthood, the sancto s
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
 
@@ -491,7 +491,7 @@ The city gradually declined over time, but the ruins remained as witness to its 
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
 
@@ -537,7 +537,7 @@ Over 6 kilometres west and beyond the suburb, Heraclea, lay the paradise of Daph
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
 
@@ -588,7 +588,7 @@ This building complex can be improved as the settlement grows in size and import
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
 
@@ -621,7 +621,7 @@ The Second Temple was the reconstructed Solomon's Temple in Jerusalem, and it wa
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
 
@@ -669,7 +669,7 @@ Punic children who died young possessed a special status. They were incinerated 
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
 
@@ -716,7 +716,7 @@ This building complex can be improved as the settlement grows in size and import
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
 
@@ -746,7 +746,7 @@ The Greeks and Romans insist on calling Lord Melqart ‘Herakles’ or ‘Tyrian
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { barbarian, germanic, dacian, celtiberian, brittonic, thracian, illyrian, scythian, carthaginian, iberian, libyan, eastern, anatolian, iranian, arab, ethiopian, indian, libyan, greek, w_hellenistic, e_hellenistic, roman, } and hidden_resource unbuildable and nobuilding and requires_gov`
 
@@ -786,7 +786,7 @@ The Greeks and Romans insist on calling Lord Melqart ‘Herakles’ or ‘Tyrian
 | `faction_religion_judaean` | `factions { hasmonean, }` |
 | `faction_religion_phoenician` | `factions { carthage, arados, tyre, gades, sidon, }` |
 | `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

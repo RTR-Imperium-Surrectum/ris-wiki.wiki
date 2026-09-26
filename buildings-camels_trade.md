@@ -44,7 +44,7 @@ The herd is a priceless resource to traders and travelers alike, while also prov
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource camels and no_other_rural_exploits and requires_gov`
 
@@ -81,7 +81,7 @@ A good camel from this farm means wealth and comfort for those who brave the dun
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource camels and requires_gov`
 
@@ -128,7 +128,7 @@ A good camel from this farm means wealth and comfort for those who brave the dun
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and resource camels and not_camel_supply_built and direct_govs`
 
@@ -158,7 +158,7 @@ A good camel from this farm means wealth and comfort for those who brave the dun
 | `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_camel_supply_built` | `not hidden_resource camel_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

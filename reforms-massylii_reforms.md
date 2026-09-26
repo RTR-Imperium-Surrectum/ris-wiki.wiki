@@ -20,8 +20,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Numidian Infantry](/Tarnholm/ris-wiki/wiki/units-numidian_infantry) | [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli), [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii), [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri), [Musulamii](/Tarnholm/ris-wiki/wiki/factions-musulamii), [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes), [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones), [Libyans](/Tarnholm/ris-wiki/wiki/factions-libyans) | |
+| Unit | Who can raise it |
+|---|---|
+| [Numidian Infantry](/Tarnholm/ris-wiki/wiki/units-numidian_infantry) | [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli), [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii), [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri), [Musulamii](/Tarnholm/ris-wiki/wiki/factions-musulamii), [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes), [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones), [Libyans](/Tarnholm/ris-wiki/wiki/factions-libyans) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

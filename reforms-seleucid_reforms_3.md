@@ -20,8 +20,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Seleucid Argyraspides (Reform Swordsmen)](/Tarnholm/ris-wiki/wiki/units-argyraspides_reformed) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (`seleucid_rebels`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels), [Seleucid Rebels (`seleucid_rebels2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels2) | |
+| Unit | Who can raise it |
+|---|---|
+| [Seleucid Argyraspides (Reform Swordsmen)](/Tarnholm/ris-wiki/wiki/units-argyraspides_reformed) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (`seleucid_rebels`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels), [Seleucid Rebels (`seleucid_rebels2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels2) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

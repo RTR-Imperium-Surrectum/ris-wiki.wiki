@@ -20,8 +20,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Cappadocian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-cappadocian_thureophoroi) | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) | |
+| Unit | Who can raise it |
+|---|---|
+| [Cappadocian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-cappadocian_thureophoroi) | [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

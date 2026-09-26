@@ -30,8 +30,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Greek Thorakitai](/Tarnholm/ris-wiki/wiki/units-greek_thorakitai) | [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica), [Histria](/Tarnholm/ris-wiki/wiki/factions-histria), [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia) | |
+| Unit | Who can raise it |
+|---|---|
+| [Greek Thorakitai](/Tarnholm/ris-wiki/wiki/units-greek_thorakitai) | [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica), [Histria](/Tarnholm/ris-wiki/wiki/factions-histria), [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

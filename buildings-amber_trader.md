@@ -49,7 +49,7 @@ The trader knows the worth of each dazzling piece, even if the gods might shed m
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market trader and nobuilding and resource amber and no_other_urban_exploits and requires_gov`
 
@@ -90,7 +90,7 @@ The gods may weep, but the traders certainly won't.
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and resource amber and requires_gov`
 
@@ -130,7 +130,7 @@ The amber trade has grown so lucrative that other regions now look on with envy,
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market forum and nobuilding and resource amber and not_amber_supply_built and direct_govs`
 
@@ -152,7 +152,7 @@ The amber trade has grown so lucrative that other regions now look on with envy,
 | `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_amber_supply_built` | `not hidden_resource amber_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

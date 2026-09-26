@@ -50,7 +50,7 @@ Incense not only perfumes the temples but also lines the pockets of those cunnin
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market trader and nobuilding and resource incense and no_other_urban_exploits and requires_gov`
 
@@ -91,7 +91,7 @@ The city smells sweeter, and the coin purse heavier, but with great aroma comes 
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and resource incense and requires_gov`
 
@@ -131,7 +131,7 @@ The sheer scale of this operation may turn heads, just try not to sneeze.
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market forum and nobuilding and resource incense and requires_gov`
 
@@ -173,7 +173,7 @@ This has become the land where incense travels far and wide, filling foreign lan
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market great_forum and nobuilding and resource incense and not_incense_supply_built and direct_govs`
 
@@ -195,7 +195,7 @@ This has become the land where incense travels far and wide, filling foreign lan
 | `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_incense_supply_built` | `not hidden_resource incense_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

@@ -49,7 +49,7 @@ Olive oil was common in ancient Greek, Punic and Roman cuisine. According to Her
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource olive_oil and no_other_rural_exploits and requires_gov`
 
@@ -84,7 +84,7 @@ Once the realm of lone craftsmen and their families, oil production here has swe
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource olive_oil and requires_gov`
 
@@ -124,7 +124,7 @@ Now, the demand from foreign lands, noble households, and the finest kitchens ke
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource olive_oil and requires_gov`
 
@@ -167,7 +167,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market forum and nobuilding and resource olive_oil and not_olive_supply_built and direct_govs`
 
@@ -190,7 +190,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_olive_supply_built` | `not hidden_resource olive_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

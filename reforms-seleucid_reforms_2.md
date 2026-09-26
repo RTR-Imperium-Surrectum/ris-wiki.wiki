@@ -20,9 +20,9 @@ The game checks this at the end of every round.
 
 **2 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Seleucid Cataphracts](/Tarnholm/ris-wiki/wiki/units-seleucid_cataphracts) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (`seleucid_rebels`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels), [Seleucid Rebels (`seleucid_rebels2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels2) | |
-| [Seleucid General's Bodyguard (Late)](/Tarnholm/ris-wiki/wiki/units-generals_bodyguard) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (`seleucid_rebels`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels), [Seleucid Rebels (`seleucid_rebels2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels2) | player only |
+| Unit | Who can raise it |
+|---|---|
+| [Seleucid Cataphracts](/Tarnholm/ris-wiki/wiki/units-seleucid_cataphracts) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (`seleucid_rebels`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels), [Seleucid Rebels (`seleucid_rebels2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels2) |
+| [Seleucid General's Bodyguard (Late)](/Tarnholm/ris-wiki/wiki/units-generals_bodyguard) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (`seleucid_rebels`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels), [Seleucid Rebels (`seleucid_rebels2`)](/Tarnholm/ris-wiki/wiki/factions-non-playable#seleucid-rebels-seleucid-rebels2) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

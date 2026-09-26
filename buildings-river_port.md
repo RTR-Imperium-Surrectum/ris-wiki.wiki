@@ -43,7 +43,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - no building tagged `port` is built or queued here (`no_other_port`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and hidden_resource rivertrade and nobuilding and requires_gov and no_other_port`
 
@@ -51,25 +51,15 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **What it does**
 
-- taxable income -10 to -2, scaling with settlement size _(player only)_
+- taxable income -10 to -2, scaling with settlement size
 
 <details>
-<summary>Show 14 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
 
 - trade level +1 — only when `disabling_in_winter`
 - +1 trade income — only when `disabling_in_winter and river_bulk_resource`
 - Additional trade bonus due to bulk resources: grain, timber, stone, marble — only when `river_bulk_resource`
-- Due to extreme climate this building's effects are disabled during winter — only when `not disabling_in_winter and is_player`
-- -2 taxable income — only when `size1 and building_present_min_level river_port river_port1 and not is_player`
-- -3 taxable income — only when `size2 and building_present_min_level river_port river_port1 and not is_player`
-- -4 taxable income — only when `size3 and building_present_min_level river_port river_port1 and not is_player`
-- -5 taxable income — only when `size4 and building_present_min_level river_port river_port1 and not is_player`
-- -6 taxable income — only when `size5 and building_present_min_level river_port river_port1 and not is_player`
-- -7 taxable income — only when `size6 and building_present_min_level river_port river_port1 and not is_player`
-- -8 taxable income — only when `size7 and building_present_min_level river_port river_port1 and not is_player`
-- -9 taxable income — only when `size8 and building_present_min_level river_port river_port1 and not is_player`
-- -10 taxable income — only when `size9 and building_present_min_level river_port river_port1 and not is_player`
-- -10 taxable income — only when `size10 and building_present_min_level river_port river_port1 and not is_player`
+- Due to extreme climate this building's effects are disabled during winter — only when `not disabling_in_winter`
 
 </details>
 
@@ -98,7 +88,7 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - no building tagged `port` is built or queued here (`no_other_port`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and hidden_resource rivertrade and nobuilding and requires_gov and no_other_port`
 
@@ -106,32 +96,22 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 
 **What it does**
 
-- taxable income -12 to -4, scaling with settlement size _(player only)_
+- taxable income -12 to -4, scaling with settlement size
 
 <details>
-<summary>Show 15 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in the circumstances shown</summary>
 
 - trade level +2 — only when `disabling_in_winter`
 - +1 trade income — only when `disabling_in_winter and river_bulk_resource`
 - +1 population growth — only when `disabling_in_winter`
 - Additional trade bonus due to bulk resources: grain, timber, stone, marble — only when `river_bulk_resource`
-- Due to extreme climate this building's effects are disabled during winter — only when `not disabling_in_winter and is_player`
-- -4 taxable income — only when `size1 and building_present_min_level river_port river_port2 and not is_player`
-- -5 taxable income — only when `size2 and building_present_min_level river_port river_port2 and not is_player`
-- -6 taxable income — only when `size3 and building_present_min_level river_port river_port2 and not is_player`
-- -7 taxable income — only when `size4 and building_present_min_level river_port river_port2 and not is_player`
-- -8 taxable income — only when `size5 and building_present_min_level river_port river_port2 and not is_player`
-- -9 taxable income — only when `size6 and building_present_min_level river_port river_port2 and not is_player`
-- -10 taxable income — only when `size7 and building_present_min_level river_port river_port2 and not is_player`
-- -11 taxable income — only when `size8 and building_present_min_level river_port river_port2 and not is_player`
-- -12 taxable income — only when `size9 and building_present_min_level river_port river_port2 and not is_player`
-- -12 taxable income — only when `size10 and building_present_min_level river_port river_port2 and not is_player`
+- Due to extreme climate this building's effects are disabled during winter — only when `not disabling_in_winter`
 
 </details>
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (16)</summary>
+<summary>What the shorthands in those conditions stand for (6)</summary>
 
 | Shorthand | Stands for |
 |---|---|
@@ -139,18 +119,8 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 | `no_other_port` | `no_building_tagged port queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_extreme_cold` | `not hidden_resource sub_artic and not hidden_resource alpine` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `river_bulk_resource` | `resource grain or resource timber or resource stone or resource marble` |
-| `size1` | `major_event "empire_size1"` |
-| `size10` | `major_event "empire_size10"` |
-| `size2` | `major_event "empire_size2"` |
-| `size3` | `major_event "empire_size3"` |
-| `size4` | `major_event "empire_size4"` |
-| `size5` | `major_event "empire_size5"` |
-| `size6` | `major_event "empire_size6"` |
-| `size7` | `major_event "empire_size7"` |
-| `size8` | `major_event "empire_size8"` |
-| `size9` | `major_event "empire_size9"` |
 
 </details>
 

@@ -20,8 +20,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Iapodian Swordsmen](/Tarnholm/ris-wiki/wiki/units-iapodian_swordsmen) | [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes) | |
+| Unit | Who can raise it |
+|---|---|
+| [Iapodian Swordsmen](/Tarnholm/ris-wiki/wiki/units-iapodian_swordsmen) | [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

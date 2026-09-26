@@ -36,9 +36,9 @@ The game checks this at the end of every round.
 
 **2 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) | |
-| [Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) | |
+| Unit | Who can raise it |
+|---|---|
+| [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) |
+| [Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

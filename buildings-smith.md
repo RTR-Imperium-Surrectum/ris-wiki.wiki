@@ -51,7 +51,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - the region has the iron resource — or — anywhere in your empire has the hidden resource `iron_supply_built` — or — the region has the copper resource — or — the region has the coal resource — or — the region has the flax resource — or — the region has the livestock resource (`blacksmith_requirements`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market trader and nobuilding and no_other_heavy_ind and requires_gov and blacksmith_requirements`
 
@@ -59,11 +59,11 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **What it does**
 
-- -1 population growth _(player only)_
-- -2 public order (happiness) _(player only)_
+- -1 population growth
+- -2 public order (happiness)
 
 <details>
-<summary>Show 8 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
 
 - improves simple weapons (1) — only when `iron_building_supply or resource coal`
 - improves bladed weapons (1) — only when `iron_building_supply or resource coal`
@@ -71,8 +71,6 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - improves armour (1) — only when `resource flax or resource livestock or copper_building_supply`
 - Weapon bonusses due to resources: coal, iron — only when `iron_building_supply or resource coal`
 - Armour bonus due to resources: livestock (leather), flax (linothorax), copper — only when `resource flax or resource livestock or copper_building_supply`
-- -1 population growth — only when `building_present_min_level smith blacksmith and not is_player`
-- -2 public order (happiness) — only when `building_present_min_level smith blacksmith and not is_player`
 
 </details>
 
@@ -113,7 +111,7 @@ _Wording varies by culture: 8 versions of this description exist in the game fil
 - the region has the iron resource — or — anywhere in your empire has the hidden resource `iron_supply_built` — or — the region has the copper resource — or — the region has the coal resource — or — the region has the flax resource — or — the region has the livestock resource (`blacksmith_requirements`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and no_other_heavy_ind and requires_gov and blacksmith_requirements`
 
@@ -121,11 +119,11 @@ _Wording varies by culture: 8 versions of this description exist in the game fil
 
 **What it does**
 
-- -1 population growth _(player only)_
-- -3 public order (happiness) _(player only)_
+- -1 population growth
+- -3 public order (happiness)
 
 <details>
-<summary>Show 8 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
 
 - improves simple weapons (1) — only when `iron_building_supply or resource coal`
 - improves bladed weapons (1) — only when `iron_building_supply or resource coal`
@@ -133,8 +131,6 @@ _Wording varies by culture: 8 versions of this description exist in the game fil
 - improves armour (1) — only when `resource flax or resource livestock or copper_building_supply or iron_building_supply`
 - Weapon bonusses due to resources: coal, iron — only when `iron_building_supply or resource coal`
 - Armour bonus due to resources: livestock (leather), flax (linothorax), iron, copper — only when `resource flax or resource livestock or copper_building_supply or iron_building_supply`
-- -1 population growth — only when `building_present_min_level smith smiths_workshop and not is_player`
-- -3 public order (happiness) — only when `building_present_min_level smith smiths_workshop and not is_player`
 
 </details>
 
@@ -175,7 +171,7 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - the region has the iron resource — or — anywhere in your empire has the hidden resource `iron_supply_built` — or — the region has the copper resource — or — the region has the coal resource — or — the region has the flax resource — or — the region has the livestock resource (`blacksmith_requirements`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market forum and nobuilding and no_other_heavy_ind and requires_gov and blacksmith_requirements`
 
@@ -184,11 +180,11 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 **What it does**
 
 - +2 trade income
-- -2 population growth _(player only)_
-- -4 public order (happiness) _(player only)_
+- -2 population growth
+- -4 public order (happiness)
 
 <details>
-<summary>Show 14 effects that apply only in the circumstances shown</summary>
+<summary>Show 12 effects that apply only in the circumstances shown</summary>
 
 - improves simple weapons (1) — only when `iron_building_supply and not resource coal`
 - improves simple weapons (1) — only when `not iron_building_supply and resource coal`
@@ -202,8 +198,6 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - Weapon bonusses due to resources: coal, iron — only when `not iron_building_supply and resource coal`
 - Weapon bonusses due to both resources: coal and iron (having both gives melee weapon attacks +2) — only when `iron_building_supply and resource coal`
 - Armour bonus due to resources: livestock (leather), flax (linothorax), iron, copper — only when `resource flax or resource livestock or copper_building_supply or iron_building_supply`
-- -2 population growth — only when `building_present_min_level smith foundry and not is_player`
-- -4 public order (happiness) — only when `building_present_min_level smith foundry and not is_player`
 
 </details>
 
@@ -224,7 +218,7 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 | `iron_building_supply` | `resource iron or hidden_resource iron_supply_built factionwide` |
 | `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

@@ -50,7 +50,7 @@ Though modest in size, it keeps both bellies and markets content, ensuring there
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource dates and no_other_rural_exploits and requires_gov`
 
@@ -87,7 +87,7 @@ With alcohol now in the offering, expect more caravans to stop by and perhaps li
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource dates and requires_gov`
 
@@ -137,7 +137,7 @@ The workers toil, the palms sway, and the wealth flows in. Just don’t let the 
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource dates and requires_gov`
 
@@ -165,7 +165,7 @@ The workers toil, the palms sway, and the wealth flows in. Just don’t let the 
 |---|---|
 | `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

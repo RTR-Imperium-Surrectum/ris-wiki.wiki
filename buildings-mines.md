@@ -51,7 +51,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - the region has the gold resource — or — the region has the silver resource — or — the region has the iron resource — or — the region has the copper resource — or — the region has the lead resource — or — the region has the tin resource — or — the region has the coal resource
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and requires_gov and no_other_heavy_ind and resource gold or resource silver or resource iron or resource copper or resource lead or resource tin or resource coal`
 
@@ -59,18 +59,18 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 
 **What it does**
 
-- -2 public order (happiness) _(player only)_
-- -1 population growth _(player only)_
+- -2 public order (happiness)
+- -1 population growth
 
 <details>
-<summary>Show 65 effects that apply only in the circumstances shown</summary>
+<summary>Show 63 effects that apply only in the circumstances shown</summary>
 
 - mining income 15 — only when `resource gold`
 - mining income 12 — only when `resource silver and not resource gold`
 - mining income 9 — only when `not resource silver and not resource gold`
-- mine resource -15 — only when `resource gold and no_other_government and is_player`
-- mine resource -12 — only when `resource silver and not resource gold and no_other_government and is_player`
-- mine resource -9 — only when `not resource silver and not resource gold and no_other_government and is_player`
+- mine resource -15 — only when `resource gold and no_other_government`
+- mine resource -12 — only when `resource silver and not resource gold and no_other_government`
+- mine resource -9 — only when `not resource silver and not resource gold and no_other_government`
 - +4 taxable income — only when `slave_trade_building_supply`
 - Mining income from coal: +75 per turn — only when `resource coal and hidden_resource qty_coal_1 and resource gold`
 - Mining income from copper: +150 per turn — only when `resource copper and hidden_resource qty_copper_1 and resource gold`
@@ -128,8 +128,6 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - Mining income from tin: +240 per turn — only when `resource tin and hidden_resource qty_tin_2 and resource silver and not resource gold`
 - Mining income from tin: +360 per turn — only when `resource tin and hidden_resource qty_tin_3 and resource silver and not resource gold`
 - Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
-- -2 public order (happiness) — only when `not is_player and building_present_min_level mines mines`
-- -1 population growth — only when `not is_player and building_present_min_level mines mines`
 
 </details>
 
@@ -166,7 +164,7 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - the region has the gold resource — or — the region has the silver resource — or — the region has the iron resource — or — the region has the copper resource — or — the region has the lead resource — or — the region has the tin resource — or — the region has the coal resource
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and requires_gov and no_other_heavy_ind and resource gold or resource silver or resource iron or resource copper or resource lead or resource tin or resource coal`
 
@@ -174,18 +172,18 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 **What it does**
 
-- -4 public order (happiness) _(player only)_
-- -2 population growth _(player only)_
+- -4 public order (happiness)
+- -2 population growth
 
 <details>
-<summary>Show 65 effects that apply only in the circumstances shown</summary>
+<summary>Show 63 effects that apply only in the circumstances shown</summary>
 
 - mining income 25 — only when `resource gold`
 - mining income 20 — only when `resource silver and not resource gold`
 - mining income 15 — only when `not resource silver and not resource gold`
-- mine resource -25 — only when `resource gold and no_other_government and is_player`
-- mine resource -20 — only when `resource silver and not resource gold and no_other_government and is_player`
-- mine resource -15 — only when `not resource silver and not resource gold and no_other_government and is_player`
+- mine resource -25 — only when `resource gold and no_other_government`
+- mine resource -20 — only when `resource silver and not resource gold and no_other_government`
+- mine resource -15 — only when `not resource silver and not resource gold and no_other_government`
 - +8 taxable income — only when `slave_trade_building_supply`
 - Mining income from coal: +125 per turn — only when `resource coal and hidden_resource qty_coal_1 and resource gold`
 - Mining income from copper: +250 per turn — only when `resource copper and hidden_resource qty_copper_1 and resource gold`
@@ -243,8 +241,6 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - Mining income from tin: +400 per turn — only when `resource tin and hidden_resource qty_tin_2 and resource silver and not resource gold`
 - Mining income from tin: +600 per turn — only when `resource tin and hidden_resource qty_tin_3 and resource silver and not resource gold`
 - Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
-- -4 public order (happiness) — only when `not is_player and building_present_min_level mines mines+1`
-- -2 population growth — only when `not is_player and building_present_min_level mines mines+1`
 
 </details>
 
@@ -257,7 +253,7 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 | `no_other_government` | `no_building_tagged government queued` |
 | `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
 
 </details>

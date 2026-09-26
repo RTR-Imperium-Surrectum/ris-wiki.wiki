@@ -56,7 +56,7 @@ Limited to: Tier 5: forest
 - the region does not have the hidden resource `sub_artic` and the region does not have the hidden resource `alpine` (`not_extreme_cold`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and hidden_resource forest and not_extreme_cold`
 
@@ -113,7 +113,7 @@ Limited to: Tier 5: forest
 - the region does not have the hidden resource `sub_artic` and the region does not have the hidden resource `alpine` (`not_extreme_cold`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and hidden_resource forest and not_extreme_cold`
 
@@ -170,7 +170,7 @@ Limited to: Tier 5: forest
 - `faction_forest_adaptanddeforest_farming`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and hidden_resource forest and not_extreme_cold and faction_forest_adaptanddeforest_farming`
 
@@ -178,14 +178,13 @@ Limited to: Tier 5: forest
 
 **What it does**
 
-- -1 population growth _(player only)_
+- -1 population growth
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in the circumstances shown</summary>
 
 - +3 farming level — only when `not resource grain and not sulphur_building_supply and not resource elephants`
 - +4 farming level — only when `resource grain or sulphur_building_supply or resource elephants`
-- -1 population growth — only when `building_present_min_level shifting_cultivation rotational_grove_fields and not is_player`
 - +1 trade income — only when `resource fruits or resource honey or resource hemp or resource perfumes`
 - Additional +1 farming due to resources: grain, elephants, sulphur — only when `resource grain or sulphur_building_supply or resource elephants`
 - Trade bonus due to resources: fruits, honey, hemp, medicinal herbs&perfumes — only when `resource fruits or resource honey or resource hemp or resource perfumes`
@@ -229,7 +228,7 @@ Limited to: Tier 5: forest
 - `faction_deforest_farming`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and hidden_resource forest and not_extreme_cold and faction_deforest_farming`
 
@@ -288,7 +287,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - `faction_deforest_farming`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and hidden_resource forest and not_extreme_cold and faction_deforest_farming`
 
@@ -296,18 +295,16 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **What it does**
 
-- -1 population growth _(player only)_
-- -2 public order (happiness) _(player only)_
+- -1 population growth
+- -2 public order (happiness)
 
 <details>
-<summary>Show 9 effects that apply only in the circumstances shown</summary>
+<summary>Show 7 effects that apply only in the circumstances shown</summary>
 
 - +7 farming level — only when `not resource grain and not sulphur_building_supply or resource elephants`
 - +8 farming level — only when `resource grain or sulphur_building_supply or resource elephants`
-- -1 population growth — only when `not is_player and building_present_min_level shifting_cultivation reclaimed_estates`
 - +2 trade income — only when `resource fruits or resource honey or resource wine or resource hemp or resource olive_oil or resource flax`
 - +10 taxable income — only when `slave_trade_building_supply`
-- -2 public order (happiness) — only when `not is_player and building_present_min_level shifting_cultivation reclaimed_estates`
 - Additional +1 farming due to resources: grain, elephants, sulphur — only when `resource grain or sulphur_building_supply or resource elephants`
 - Trade bonus due to resources: fruits, honey, hemp, grapes, olives, flax — only when `resource fruits or resource honey or resource wine or resource hemp or resource olive_oil or resource flax`
 - Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
@@ -325,7 +322,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | `no_other_farm` | `no_building_tagged food queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_extreme_cold` | `not hidden_resource sub_artic and not hidden_resource alpine` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
 | `sulphur_building_supply` | `hidden_resource sulphur_supply_built factionwide` |
 

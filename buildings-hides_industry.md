@@ -48,7 +48,7 @@ This is where hides lose their former life and gain new purpose.
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market trader and nobuilding and resource livestock and no_other_urban_exploits and requires_gov`
 
@@ -57,14 +57,7 @@ This is where hides lose their former life and gain new purpose.
 **What it does**
 
 - +8 taxable income
-- -1 public order (happiness) _(player only)_
-
-<details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
-
-- -1 public order (happiness) — only when `building_present_min_level hides_industry hides_1 and not is_player`
-
-</details>
+- -1 public order (happiness)
 
 ## Leatherworker (Urban)
 
@@ -94,7 +87,7 @@ Every suit of leather armour is a testament to craftsmanship and the notion that
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and resource livestock and requires_gov`
 
@@ -104,14 +97,7 @@ Every suit of leather armour is a testament to craftsmanship and the notion that
 
 - +12 taxable income
 - +1 trade income
-- -1 public order (happiness) _(player only)_
-
-<details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
-
-- -1 public order (happiness) — only when `building_present_min_level hides_industry hides_2 and not is_player`
-
-</details>
+- -1 public order (happiness)
 
 ## Parchment Maker (Urban)
 
@@ -142,7 +128,7 @@ The process may be laborious, but the results endure far beyond leather sandals 
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `advanced_crafts_factions and building_present_min_level market forum and nobuilding and resource livestock and building_present_min_level academic academy and requires_gov`
 
@@ -153,7 +139,7 @@ The process may be laborious, but the results endure far beyond leather sandals 
 - +18 taxable income
 - +2 trade income
 - +1 public order (law)
-- -1 public order (happiness) _(player only)_
+- -1 public order (happiness)
 
 ## Parchment Exports (Urban)
 
@@ -182,7 +168,7 @@ Scrolls crafted here hold the decrees of kings, the philosophies of sages, and s
 - anywhere in your empire does not have the hidden resource `hides_supply_built` (`not_hides_supply_built`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `advanced_crafts_factions and building_present_min_level market great_forum and nobuilding and resource livestock and building_present_min_level academic scriptorium and direct_govs and not_hides_supply_built`
 
@@ -193,7 +179,7 @@ Scrolls crafted here hold the decrees of kings, the philosophies of sages, and s
 - +20 taxable income
 - +3 trade income
 - +1 public order (law)
-- -1 public order (happiness) _(player only)_
+- -1 public order (happiness)
 - (Faction) Law courts (tier 2-3) and Academies (tier 2-3) gain bonus law (local livestock does not give this bonus) (does not stack with papyrus bonus)
 
 
@@ -207,7 +193,7 @@ Scrolls crafted here hold the decrees of kings, the philosophies of sages, and s
 | `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_hides_supply_built` | `not hidden_resource hides_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

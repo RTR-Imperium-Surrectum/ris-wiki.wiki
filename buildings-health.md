@@ -45,7 +45,7 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `building_present_min_level market trader and nobuilding and no_other_sanitation and requires_gov`
 
@@ -54,21 +54,11 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 **What it does**
 
 - +1 population health
-- taxable income -5 to -1, scaling with settlement size _(player only)_
+- taxable income -5 to -1, scaling with settlement size
 
 <details>
-<summary>Show 13 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
-- -1 taxable income — only when `size1 and building_present_min_level health sewers and not is_player`
-- -1 taxable income — only when `size2 and building_present_min_level health sewers and not is_player`
-- -2 taxable income — only when `size3 and building_present_min_level health sewers and not is_player`
-- -2 taxable income — only when `size4 and building_present_min_level health sewers and not is_player`
-- -3 taxable income — only when `size5 and building_present_min_level health sewers and not is_player`
-- -3 taxable income — only when `size6 and building_present_min_level health sewers and not is_player`
-- -4 taxable income — only when `size7 and building_present_min_level health sewers and not is_player`
-- -4 taxable income — only when `size8 and building_present_min_level health sewers and not is_player`
-- -5 taxable income — only when `size9 and building_present_min_level health sewers and not is_player`
-- -5 taxable income — only when `size10 and building_present_min_level health sewers and not is_player`
 - From tier 3 onwards this line will gain +1 health due to local lead or lead supply — only when `baths_sanitation_factions and sanitation_watersource and lead_building_supply`
 - This building cannot be upgraded past tier 2 as the region lacks a reliable water source — only when `not sanitation_watersource and baths_sanitation_factions`
 - This building can be fully upgraded due to a reliable water source present in the region — only when `sanitation_watersource and baths_sanitation_factions`
@@ -99,7 +89,7 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - your faction is not one of `libyan, scythian, parni, brittonic, germanic, arab` (`sewer_sanitation_factions`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `building_present_min_level market market and nobuilding and no_other_sanitation and requires_gov and sewer_sanitation_factions`
 
@@ -108,21 +98,11 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 **What it does**
 
 - +3 population health
-- taxable income -7 to -3, scaling with settlement size _(player only)_
+- taxable income -7 to -3, scaling with settlement size
 
 <details>
-<summary>Show 13 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
-- -3 taxable income — only when `size1 and building_present_min_level health sewers and not is_player`
-- -3 taxable income — only when `size2 and building_present_min_level health sewers and not is_player`
-- -4 taxable income — only when `size3 and building_present_min_level health sewers and not is_player`
-- -4 taxable income — only when `size4 and building_present_min_level health sewers and not is_player`
-- -5 taxable income — only when `size5 and building_present_min_level health sewers and not is_player`
-- -5 taxable income — only when `size6 and building_present_min_level health sewers and not is_player`
-- -6 taxable income — only when `size7 and building_present_min_level health sewers and not is_player`
-- -6 taxable income — only when `size8 and building_present_min_level health sewers and not is_player`
-- -7 taxable income — only when `size9 and building_present_min_level health sewers and not is_player`
-- -7 taxable income — only when `size10 and building_present_min_level health sewers and not is_player`
 - From tier 3 onwards this line will gain +1 health due to local lead or lead supply — only when `baths_sanitation_factions and sanitation_watersource and lead_building_supply`
 - This building cannot be upgraded past tier 2 as the region lacks a reliable water source — only when `not sanitation_watersource and baths_sanitation_factions`
 - This building can be fully upgraded due to a reliable water source present in the region — only when `sanitation_watersource and baths_sanitation_factions`
@@ -155,7 +135,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - your faction is not one of `libyan, scythian, parni, brittonic, germanic, arab, barbarian, iberian, thracian, illyrian, dacian` (`baths_sanitation_factions`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `building_present_min_level market forum and sanitation_watersource and nobuilding and requires_gov and baths_sanitation_factions`
 
@@ -163,23 +143,13 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 
 **What it does**
 
-- taxable income -8 to -4, scaling with settlement size _(player only)_
+- taxable income -8 to -4, scaling with settlement size
 
 <details>
-<summary>Show 14 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
 
 - +4 population health — only when `not lead_building_supply`
 - +5 population health — only when `lead_building_supply`
-- -4 taxable income — only when `size1 and building_present_min_level health baths and not is_player`
-- -4 taxable income — only when `size2 and building_present_min_level health baths and not is_player`
-- -5 taxable income — only when `size3 and building_present_min_level health baths and not is_player`
-- -5 taxable income — only when `size4 and building_present_min_level health baths and not is_player`
-- -6 taxable income — only when `size5 and building_present_min_level health baths and not is_player`
-- -6 taxable income — only when `size6 and building_present_min_level health baths and not is_player`
-- -7 taxable income — only when `size7 and building_present_min_level health baths and not is_player`
-- -7 taxable income — only when `size8 and building_present_min_level health baths and not is_player`
-- -8 taxable income — only when `size9 and building_present_min_level health baths and not is_player`
-- -8 taxable income — only when `size10 and building_present_min_level health baths and not is_player`
 - This includes +1 health (0.5 growth & 5 public order) due to lead — only when `lead_building_supply`
 - This building can be fully upgraded due to a reliable water source present in the region — only when `sanitation_watersource`
 
@@ -215,7 +185,7 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - your faction is not one of 13 factions, listed in the condition below (`aquaduct_sanitation_factions`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `sanitation_watersource and building_present_min_level market forum and nobuilding and requires_gov and aquaduct_sanitation_factions`
 
@@ -223,23 +193,13 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 **What it does**
 
-- taxable income -10 to -6, scaling with settlement size _(player only)_
+- taxable income -10 to -6, scaling with settlement size
 
 <details>
-<summary>Show 14 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
 
 - +6 population health — only when `not lead_building_supply`
 - +7 population health — only when `lead_building_supply`
-- -6 taxable income — only when `size1 and building_present_min_level health aqueduct and not is_player`
-- -6 taxable income — only when `size2 and building_present_min_level health aqueduct and not is_player`
-- -7 taxable income — only when `size3 and building_present_min_level health aqueduct and not is_player`
-- -7 taxable income — only when `size4 and building_present_min_level health aqueduct and not is_player`
-- -8 taxable income — only when `size5 and building_present_min_level health aqueduct and not is_player`
-- -8 taxable income — only when `size6 and building_present_min_level health aqueduct and not is_player`
-- -9 taxable income — only when `size7 and building_present_min_level health aqueduct and not is_player`
-- -9 taxable income — only when `size8 and building_present_min_level health aqueduct and not is_player`
-- -10 taxable income — only when `size9 and building_present_min_level health aqueduct and not is_player`
-- -10 taxable income — only when `size10 and building_present_min_level health aqueduct and not is_player`
 - This includes +1 health (0.5 growth & 5 public order) due to lead — only when `lead_building_supply`
 - This building can be fully upgraded due to a reliable water source present in the region — only when `sanitation_watersource`
 
@@ -275,7 +235,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - the region has the hidden resource `irrigation_river` — or — the region has the hidden resource `irrigation_lake` — or — the region has the hidden resource `irrigation_springs` (`sanitation_watersource`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { roman, } and sanitation_watersource and building_present_min_level market great_forum and nobuilding and requires_gov and sanitation_watersource`
 
@@ -283,23 +243,13 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **What it does**
 
-- taxable income -8 to -4, scaling with settlement size _(player only)_
+- taxable income -8 to -4, scaling with settlement size
 
 <details>
-<summary>Show 13 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
 - +7 population health — only when `not lead_building_supply`
 - +8 population health — only when `lead_building_supply`
-- -4 taxable income — only when `size1 and building_present_min_level health city_plumbing and not is_player`
-- -4 taxable income — only when `size2 and building_present_min_level health city_plumbing and not is_player`
-- -5 taxable income — only when `size3 and building_present_min_level health city_plumbing and not is_player`
-- -5 taxable income — only when `size4 and building_present_min_level health city_plumbing and not is_player`
-- -6 taxable income — only when `size5 and building_present_min_level health city_plumbing and not is_player`
-- -6 taxable income — only when `size6 and building_present_min_level health city_plumbing and not is_player`
-- -7 taxable income — only when `size7 and building_present_min_level health city_plumbing and not is_player`
-- -7 taxable income — only when `size8 and building_present_min_level health city_plumbing and not is_player`
-- -8 taxable income — only when `size9 and building_present_min_level health city_plumbing and not is_player`
-- -8 taxable income — only when `size10 and building_present_min_level health city_plumbing and not is_player`
 - This includes +1 health (0.5 growth & 5 public order) due to lead — only when `lead_building_supply`
 
 </details>
@@ -310,7 +260,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (19)</summary>
+<summary>What the shorthands in those conditions stand for (9)</summary>
 
 | Shorthand | Stands for |
 |---|---|
@@ -319,19 +269,9 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | `lead_building_supply` | `resource lead or hidden_resource lead_supply_built factionwide` |
 | `no_other_sanitation` | `no_building_tagged sanitation queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `sanitation_watersource` | `hidden_resource irrigation_river or hidden_resource irrigation_lake or hidden_resource irrigation_springs` |
 | `sewer_sanitation_factions` | `not factions { libyan, scythian, parni, brittonic, germanic, arab, }` |
-| `size1` | `major_event "empire_size1"` |
-| `size10` | `major_event "empire_size10"` |
-| `size2` | `major_event "empire_size2"` |
-| `size3` | `major_event "empire_size3"` |
-| `size4` | `major_event "empire_size4"` |
-| `size5` | `major_event "empire_size5"` |
-| `size6` | `major_event "empire_size6"` |
-| `size7` | `major_event "empire_size7"` |
-| `size8` | `major_event "empire_size8"` |
-| `size9` | `major_event "empire_size9"` |
 | `water` | `hidden_resource irrigation_river or hidden_resource irrigation_springs or hidden_resource irrigation_lake or hidden_resource irrigation_oasis` |
 
 </details>

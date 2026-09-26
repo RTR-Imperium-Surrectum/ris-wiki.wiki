@@ -51,7 +51,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - the region has the hidden resource `forest`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and hidden_resource forest`
 
@@ -59,14 +59,13 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **What it does**
 
-- -1 population growth _(player only)_
+- -1 population growth
 
 <details>
-<summary>Show 7 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
 
 - +2 farming level — only when `not resource livestock and not resource elephants`
 - +3 farming level — only when `resource livestock or resource elephants`
-- -1 population growth — only when `not is_player and building_present_min_level forest_pastoralism forest_grazing`
 - +1 trade income — only when `forest_trade_animals`
 - Additional +1 farming due to resources: livestock, elephants — only when `resource livestock or resource elephants`
 - Trade bonus 10% due to resources: livestock, sheep, honey, wild animals — only when `forest_trade_animals`
@@ -107,7 +106,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - the region has the hidden resource `forest`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and hidden_resource forest`
 
@@ -115,14 +114,13 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **What it does**
 
-- -1 population growth _(player only)_
+- -1 population growth
 
 <details>
-<summary>Show 9 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in the circumstances shown</summary>
 
 - +3 farming level — only when `not resource livestock and not resource elephants`
 - +4 farming level — only when `resource livestock or resource elephants`
-- -1 population growth — only when `not is_player and building_present_min_level forest_pastoralism managed_forest_pastures`
 - +1 trade income — only when `salt_building_supply and not forest_trade_animals`
 - +1 trade income — only when `not salt_building_supply and forest_trade_animals`
 - +2 trade income — only when `salt_building_supply and forest_trade_animals`
@@ -165,7 +163,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - `faction_forest_adapt_farming`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and hidden_resource forest and faction_forest_adapt_farming`
 
@@ -173,14 +171,13 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **What it does**
 
-- -4 population growth _(player only)_
+- -4 population growth
 
 <details>
-<summary>Show 9 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in the circumstances shown</summary>
 
 - +6 farming level — only when `not resource livestock and not resource elephants`
 - +7 farming level — only when `resource livestock or resource elephants`
-- -4 population growth — only when `not is_player and building_present_min_level forest_pastoralism expanded_forest_pastures`
 - +1 trade income — only when `salt_building_supply and not forest_trade_animals`
 - +1 trade income — only when `not salt_building_supply and forest_trade_animals`
 - +2 trade income — only when `salt_building_supply and forest_trade_animals`
@@ -200,7 +197,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | `forest_trade_animals` | `resource livestock or resource sheep or resource honey or resource wild_animals` |
 | `no_other_farm` | `no_building_tagged food queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `salt_building_supply` | `resource salt or hidden_resource salt_supply_built factionwide` |
 
 </details>

@@ -51,7 +51,7 @@ A small price to pay for such sweetness!
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource honey and no_other_rural_exploits and requires_gov`
 
@@ -90,7 +90,7 @@ So, as you sip your mead, remember: someone had to wrestle a few hundred bees fo
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource honey and requires_gov`
 
@@ -131,7 +131,7 @@ This has truly become a sweet empire of hives producing liquid gold that even th
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource honey and requires_gov`
 
@@ -176,7 +176,7 @@ The bees may be small, but their impact is mighty, they’ve made this region fa
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market forum and nobuilding and resource honey and not_honey_supply_built and direct_govs`
 
@@ -200,7 +200,7 @@ The bees may be small, but their impact is mighty, they’ve made this region fa
 | `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_honey_supply_built` | `not hidden_resource honey_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

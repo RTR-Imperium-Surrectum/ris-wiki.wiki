@@ -28,14 +28,14 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas), [Argos](/Tarnholm/ris-wiki/wiki/factions-argos), [Elis](/Tarnholm/ris-wiki/wiki/factions-elis), [Issa](/Tarnholm/ris-wiki/wiki/factions-issa), [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia), [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis), [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) | |
+| Unit | Who can raise it |
+|---|---|
+| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas), [Argos](/Tarnholm/ris-wiki/wiki/factions-argos), [Elis](/Tarnholm/ris-wiki/wiki/factions-elis), [Issa](/Tarnholm/ris-wiki/wiki/factions-issa), [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia), [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis), [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) |
 
 **1 unit can no longer be recruited:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas), [Argos](/Tarnholm/ris-wiki/wiki/factions-argos), [Elis](/Tarnholm/ris-wiki/wiki/factions-elis), [Issa](/Tarnholm/ris-wiki/wiki/factions-issa), [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia), [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis), [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) | |
+| Unit | Who can raise it |
+|---|---|
+| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas), [Argos](/Tarnholm/ris-wiki/wiki/factions-argos), [Elis](/Tarnholm/ris-wiki/wiki/factions-elis), [Issa](/Tarnholm/ris-wiki/wiki/factions-issa), [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia), [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis), [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

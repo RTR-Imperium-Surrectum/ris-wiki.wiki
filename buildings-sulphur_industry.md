@@ -45,7 +45,7 @@ Miners brave toxic fumes and volcanic lava (the worst job, really) to harvest th
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market trader and nobuilding and resource sulphur and no_other_heavy_ind and requires_gov`
 
@@ -55,16 +55,14 @@ Miners brave toxic fumes and volcanic lava (the worst job, really) to harvest th
 
 - +1 trade income
 - +1 farming level
-- -1 population growth _(player only)_
-- -1 public order (happiness) _(player only)_
+- -1 population growth
+- -1 public order (happiness)
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in the circumstances shown</summary>
 
 - +3 taxable income — only when `slave_trade_building_supply`
 - Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
-- -1 population growth — only when `not is_player and building_present_min_level sulphur_industry sulphur_1`
-- -1 public order (happiness) — only when `not is_player and building_present_min_level sulphur_industry sulphur_1`
 
 </details>
 
@@ -96,7 +94,7 @@ Scrapping the volcanic vents has long since exhausted all the surface deposits a
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `advanced_crafts_factions and building_present_min_level market market and nobuilding and resource sulphur and requires_gov`
 
@@ -106,16 +104,14 @@ Scrapping the volcanic vents has long since exhausted all the surface deposits a
 
 - +1 trade income
 - +2 farming level
-- -1 population growth _(player only)_
-- -1 public order (happiness) _(player only)_
+- -1 population growth
+- -1 public order (happiness)
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in the circumstances shown</summary>
 
 - +8 taxable income — only when `slave_trade_building_supply`
 - Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
-- -1 population growth — only when `not is_player and building_present_min_level sulphur_industry sulphur_1`
-- -1 public order (happiness) — only when `not is_player and building_present_min_level sulphur_industry sulphur_1`
 
 </details>
 
@@ -147,7 +143,7 @@ Meanwhile the miners here, many of them children and the enslaved, breathe poiso
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `advanced_crafts_factions and building_present_min_level market forum and nobuilding and resource sulphur and not_sulphur_supply_built and direct_govs`
 
@@ -157,17 +153,15 @@ Meanwhile the miners here, many of them children and the enslaved, breathe poiso
 
 - +2 trade income
 - +2 farming level
-- -2 population growth _(player only)_
-- -2 public order (happiness) _(player only)_
+- -2 population growth
+- -2 public order (happiness)
 - (Faction) Crop farms (tier 3-5) gain +1 farming (income & growth) (does not stack with local grain or sulphur)
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in the circumstances shown</summary>
 
 - +10 taxable income — only when `slave_trade_building_supply`
 - Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
-- -2 population growth — only when `not is_player and building_present_min_level sulphur_industry sulphur_1`
-- -1 public order (happiness) — only when `not is_player and building_present_min_level sulphur_industry sulphur_1`
 
 </details>
 
@@ -182,7 +176,7 @@ Meanwhile the miners here, many of them children and the enslaved, breathe poiso
 | `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_sulphur_supply_built` | `not hidden_resource sulphur_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
 
 </details>

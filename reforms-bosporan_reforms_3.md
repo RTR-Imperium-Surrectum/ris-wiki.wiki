@@ -20,9 +20,9 @@ The game checks this at the end of every round.
 
 **2 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Bosporan Heavy Spearmen](/Tarnholm/ris-wiki/wiki/units-bosporan_heavy_spearmen) | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | |
-| [Bosporan Heavy Swordsmen](/Tarnholm/ris-wiki/wiki/units-bosporan_heavy_swordsmen) | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | |
+| Unit | Who can raise it |
+|---|---|
+| [Bosporan Heavy Spearmen](/Tarnholm/ris-wiki/wiki/units-bosporan_heavy_spearmen) | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) |
+| [Bosporan Heavy Swordsmen](/Tarnholm/ris-wiki/wiki/units-bosporan_heavy_swordsmen) | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

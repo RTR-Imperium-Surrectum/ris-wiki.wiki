@@ -20,9 +20,9 @@ The game checks this at the end of every round.
 
 **2 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Thracian Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-thracian_noble_cavalry) | [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) | |
-| [Tomian Epilektoi](/Tarnholm/ris-wiki/wiki/units-tomian_epilektoi) | [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) | |
+| Unit | Who can raise it |
+|---|---|
+| [Thracian Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-thracian_noble_cavalry) | [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) |
+| [Tomian Epilektoi](/Tarnholm/ris-wiki/wiki/units-tomian_epilektoi) | [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

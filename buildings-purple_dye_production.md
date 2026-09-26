@@ -54,7 +54,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `advanced_crafts_factions and building_present_min_level market trader and nobuilding and resource purple_dye and no_other_heavy_ind and requires_gov`
 
@@ -63,14 +63,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 **What it does**
 
 - +2 trade income
-- -1 public order (happiness) _(player only)_
-
-<details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
-
-- -1 public order (happiness) — only when `not is_player and building_present_min_level purple_dye_production purple_dye_1`
-
-</details>
+- -1 public order (happiness)
 
 ## Purple Dye Works (Industry)
 
@@ -108,7 +101,7 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `advanced_crafts_factions and building_present_min_level market market and nobuilding and resource purple_dye and requires_gov`
 
@@ -118,14 +111,7 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 - +4 trade income
 - +1 public order (law)
-- -2 public order (happiness) _(player only)_
-
-<details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
-
-- -2 public order (happiness) — only when `not is_player and building_present_min_level purple_dye_production purple_dye_2`
-
-</details>
+- -2 public order (happiness)
 
 ## Purple Dye Factory (Industry)
 
@@ -165,7 +151,7 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `advanced_crafts_factions and building_present_min_level market forum and nobuilding and resource purple_dye and requires_gov`
 
@@ -175,14 +161,7 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 - +6 trade income
 - +1 public order (law)
-- -3 public order (happiness) _(player only)_
-
-<details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
-
-- -3 public order (happiness) — only when `not is_player and building_present_min_level purple_dye_production purple_dye_3`
-
-</details>
+- -3 public order (happiness)
 
 ## Purple Dye Exports (Industry)
 
@@ -222,7 +201,7 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `advanced_crafts_factions and building_present_min_level market great_forum and nobuilding and resource purple_dye and not_purple_dye_supply_built and direct_govs`
 
@@ -231,16 +210,9 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 **What it does**
 
 - +7 trade income
-- -4 public order (happiness) _(player only)_
+- -4 public order (happiness)
 - (Faction) Minor, large and huge cities gain +5% law
 - (Faction) Textile industries (tier 2-3) gain +10% trade, on tier 3 textiles purple dye can stack with 'regular' dyes
-
-<details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
-
-- -4 public order (happiness) — only when `not is_player and building_present_min_level purple_dye_production purple_dye_3`
-
-</details>
 
 
 <details>
@@ -253,7 +225,7 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 | `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_purple_dye_supply_built` | `not hidden_resource purple_dye_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

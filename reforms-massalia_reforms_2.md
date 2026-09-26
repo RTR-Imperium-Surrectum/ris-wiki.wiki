@@ -30,8 +30,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Massaliote Thorakitai](/Tarnholm/ris-wiki/wiki/units-massaliote_thorakitai) | [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) | |
+| Unit | Who can raise it |
+|---|---|
+| [Massaliote Thorakitai](/Tarnholm/ris-wiki/wiki/units-massaliote_thorakitai) | [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

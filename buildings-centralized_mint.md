@@ -52,7 +52,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `minting_factions and nobuilding and building_present_min_level market forum and no_other_civic and not_autonomous_mint and direct_govs`
 
@@ -117,7 +117,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - anywhere in your empire does not have the hidden resource `royal_mint_built` (`not_royal_mint_built`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `minting_factions and nobuilding and building_present_min_level market curia and no_other_civic and direct_govs and size+5 and not_royal_mint_built`
 

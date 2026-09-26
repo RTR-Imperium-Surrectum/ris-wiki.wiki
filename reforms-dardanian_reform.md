@@ -20,8 +20,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Dardanian Pikemen](/Tarnholm/ris-wiki/wiki/units-dardanian_pikemen) | [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) | |
+| Unit | Who can raise it |
+|---|---|
+| [Dardanian Pikemen](/Tarnholm/ris-wiki/wiki/units-dardanian_pikemen) | [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

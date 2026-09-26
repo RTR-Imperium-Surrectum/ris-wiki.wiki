@@ -38,9 +38,9 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) | |
+| Unit | Who can raise it |
+|---|---|
+| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) |
 
 **Units already in your armies are converted:**
 
@@ -50,8 +50,8 @@ The game checks this at the end of every round.
 
 **1 unit can no longer be recruited:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) | |
+| Unit | Who can raise it |
+|---|---|
+| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

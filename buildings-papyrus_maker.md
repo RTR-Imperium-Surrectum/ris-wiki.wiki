@@ -49,7 +49,7 @@ A humble place, yet essential for writing all those complaints and declarations.
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource papyrus and no_other_rural_exploits and requires_gov`
 
@@ -86,7 +86,7 @@ With so much papyrus flowing, knowledge, and bureaucracy, spread faster than eve
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource papyrus and requires_gov`
 
@@ -126,7 +126,7 @@ Civilization marches forward on rolls of papyrus! Surely, this is where papyrus 
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource papyrus and requires_gov`
 
@@ -165,7 +165,7 @@ In every scroll, there’s a bit of your empire, and with every shipment, wealth
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market forum and nobuilding and resource papyrus and not_papyrus_supply_built and direct_govs`
 
@@ -187,7 +187,7 @@ In every scroll, there’s a bit of your empire, and with every shipment, wealth
 | `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_papyrus_supply_built` | `not hidden_resource papyrus_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

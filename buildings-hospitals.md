@@ -48,7 +48,7 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Local Market at Local Barter or above is built here — or — Any Shrine
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and no_other_sanitation and requires_gov and nobuilding and no_other_sanitation and requires_gov and building_present_min_level market trader or shrine`
 
@@ -57,22 +57,12 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 **What it does**
 
 - +1 population health
-- taxable income -5 to -1, scaling with settlement size _(player only)_
+- taxable income -5 to -1, scaling with settlement size
 
 <details>
-<summary>Show 11 effects that apply only in the circumstances shown</summary>
+<summary>Show 1 effect that apply only in the circumstances shown</summary>
 
 - From tier 2 onwards this line will gain bonus health from medicinal herbs, fruits, honey, pitch, or sulphur — only when `perfumes_building_supply or hospital_secondary_resource`
-- -1 taxable income — only when `size1 and building_present_min_level health sewers and not is_player`
-- -1 taxable income — only when `size2 and building_present_min_level health sewers and not is_player`
-- -2 taxable income — only when `size3 and building_present_min_level health sewers and not is_player`
-- -2 taxable income — only when `size4 and building_present_min_level health sewers and not is_player`
-- -3 taxable income — only when `size5 and building_present_min_level health sewers and not is_player`
-- -3 taxable income — only when `size6 and building_present_min_level health sewers and not is_player`
-- -4 taxable income — only when `size7 and building_present_min_level health sewers and not is_player`
-- -4 taxable income — only when `size8 and building_present_min_level health sewers and not is_player`
-- -5 taxable income — only when `size9 and building_present_min_level health sewers and not is_player`
-- -5 taxable income — only when `size10 and building_present_min_level health sewers and not is_player`
 
 </details>
 
@@ -103,7 +93,7 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Local Market at Local Market or above is built here — or — Any Temple
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `tier2_healer_factions and nobuilding and requires_gov and building_present_min_level market market or temple`
 
@@ -111,24 +101,14 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 
 **What it does**
 
-- taxable income -5 to -1, scaling with settlement size _(player only)_
+- taxable income -5 to -1, scaling with settlement size
 
 <details>
-<summary>Show 13 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
 - +2 population health — only when `not perfumes_building_supply and not hospital_secondary_resource`
 - +3 population health — only when `perfumes_building_supply or hospital_secondary_resource`
 - Additional +1 health (0.5 growth & 5 public order) from medicinal herbs or local fruits, honey, pitch, or sulphur — only when `perfumes_building_supply or hospital_secondary_resource`
-- -1 taxable income — only when `size1 and building_present_min_level health sewers and not is_player`
-- -1 taxable income — only when `size2 and building_present_min_level health sewers and not is_player`
-- -2 taxable income — only when `size3 and building_present_min_level health sewers and not is_player`
-- -2 taxable income — only when `size4 and building_present_min_level health sewers and not is_player`
-- -3 taxable income — only when `size5 and building_present_min_level health sewers and not is_player`
-- -3 taxable income — only when `size6 and building_present_min_level health sewers and not is_player`
-- -4 taxable income — only when `size7 and building_present_min_level health sewers and not is_player`
-- -4 taxable income — only when `size8 and building_present_min_level health sewers and not is_player`
-- -5 taxable income — only when `size9 and building_present_min_level health sewers and not is_player`
-- -5 taxable income — only when `size10 and building_present_min_level health sewers and not is_player`
 
 </details>
 
@@ -159,7 +139,7 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 - Any Large Temple
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `tier3_healer_factions and building_present_min_level market market and nobuilding and requires_gov and large_temple`
 
@@ -167,10 +147,10 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 
 **What it does**
 
-- taxable income -6 to -2, scaling with settlement size _(player only)_
+- taxable income -6 to -2, scaling with settlement size
 
 <details>
-<summary>Show 17 effects that apply only in the circumstances shown</summary>
+<summary>Show 7 effects that apply only in the circumstances shown</summary>
 
 - +3 population health — only when `not perfumes_building_supply and not hospital_secondary_resource`
 - +4 population health — only when `perfumes_building_supply and not hospital_secondary_resource`
@@ -179,22 +159,12 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 - Additional +1 health (0.5 growth & 5 public order) from medicinal herbs or local fruits, honey, pitch, or sulphur — only when `perfumes_building_supply and not hospital_secondary_resource`
 - Additional +1 health (0.5 growth & 5 public order) from medicinal herbs or local fruits, honey, pitch, or sulphur — only when `not perfumes_building_supply and hospital_secondary_resource`
 - Additional +2 health (1 growth & 10 public order) from medicinal herbs and a secondary local resource, fruits, honey, pitch, or sulphur — only when `perfumes_building_supply and hospital_secondary_resource`
-- -2 taxable income — only when `size1 and building_present_min_level health sewers and not is_player`
-- -2 taxable income — only when `size2 and building_present_min_level health sewers and not is_player`
-- -3 taxable income — only when `size3 and building_present_min_level health sewers and not is_player`
-- -3 taxable income — only when `size4 and building_present_min_level health sewers and not is_player`
-- -4 taxable income — only when `size5 and building_present_min_level health sewers and not is_player`
-- -4 taxable income — only when `size6 and building_present_min_level health sewers and not is_player`
-- -5 taxable income — only when `size7 and building_present_min_level health sewers and not is_player`
-- -5 taxable income — only when `size8 and building_present_min_level health sewers and not is_player`
-- -6 taxable income — only when `size9 and building_present_min_level health sewers and not is_player`
-- -6 taxable income — only when `size10 and building_present_min_level health sewers and not is_player`
 
 </details>
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (20)</summary>
+<summary>What the shorthands in those conditions stand for (10)</summary>
 
 | Shorthand | Stands for |
 |---|---|
@@ -203,18 +173,8 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 | `no_other_sanitation` | `no_building_tagged sanitation queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `perfumes_building_supply` | `resource perfumes or hidden_resource perfumes_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `shrine` | `building_present_min_level temples_standard shrine` |
-| `size1` | `major_event "empire_size1"` |
-| `size10` | `major_event "empire_size10"` |
-| `size2` | `major_event "empire_size2"` |
-| `size3` | `major_event "empire_size3"` |
-| `size4` | `major_event "empire_size4"` |
-| `size5` | `major_event "empire_size5"` |
-| `size6` | `major_event "empire_size6"` |
-| `size7` | `major_event "empire_size7"` |
-| `size8` | `major_event "empire_size8"` |
-| `size9` | `major_event "empire_size9"` |
 | `temple` | `building_present_min_level temples_standard temple` |
 | `tier2_healer_factions` | `not factions { brittonic, germanic, libyan, scythian, arab, parni, }` |
 | `tier3_healer_factions` | `not factions { brittonic, germanic, libyan, scythian, arab, parni, barbarian, iberian, thracian, dacian, illyrian, }` |

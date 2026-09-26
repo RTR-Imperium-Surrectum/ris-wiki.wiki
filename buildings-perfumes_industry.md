@@ -49,7 +49,7 @@ Whether it's for a sore throat, a nasty fever, or just a “bad day” after bat
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market trader and nobuilding and resource perfumes and no_other_urban_exploits and requires_gov`
 
@@ -91,7 +91,7 @@ If you like smelling rich and fancy (or just want to mask the smell of city life
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and resource perfumes and requires_gov`
 
@@ -128,7 +128,7 @@ In this extensive workshop both medicines and perfumes are produced from the her
 - anywhere in your empire does not have the hidden resource `perfumes_supply_built` (`not_perfumes_supply_built`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market forum and nobuilding and resource perfumes and direct_govs and not_perfumes_supply_built`
 
@@ -150,7 +150,7 @@ In this extensive workshop both medicines and perfumes are produced from the her
 | `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_perfumes_supply_built` | `not hidden_resource perfumes_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

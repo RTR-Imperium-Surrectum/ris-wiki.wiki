@@ -48,7 +48,7 @@ This trader is not just selling fabric, he’s selling mystery, magic, and a hin
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market trader and nobuilding and resource silk and no_other_urban_exploits and requires_gov`
 
@@ -95,7 +95,7 @@ The caravan is a glimpse into the mystical East, with tales and treasures that e
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and resource silk and requires_gov`
 
@@ -140,7 +140,7 @@ Amid the barter and banter, the city’s economy flourishes, with the market’s
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market forum and nobuilding and resource silk and requires_gov`
 
@@ -186,7 +186,7 @@ Nobles strut in shimmering attire, commoners whisper of riches beyond reach, and
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market great_forum and nobuilding and resource silk and not_silk_supply_built and direct_govs`
 
@@ -216,7 +216,7 @@ Nobles strut in shimmering attire, commoners whisper of riches beyond reach, and
 | `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_silk_supply_built` | `not hidden_resource silk_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

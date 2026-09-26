@@ -22,12 +22,12 @@ The game checks this at the end of every round.
 
 **4 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Neodamodeis Phalangites](/Tarnholm/ris-wiki/wiki/units-neodamodeis_phalangites) | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) | |
-| [Perioikoi Phalangites](/Tarnholm/ris-wiki/wiki/units-perioikoi_phalangites) | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) | |
-| [Spartan Cavalry Bodyguard](/Tarnholm/ris-wiki/wiki/units-spartan_cavalry_bodyguard) | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) | player only |
-| [Spartan Euzonoi](/Tarnholm/ris-wiki/wiki/units-spartan_euzonoi) | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) | |
+| Unit | Who can raise it |
+|---|---|
+| [Neodamodeis Phalangites](/Tarnholm/ris-wiki/wiki/units-neodamodeis_phalangites) | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) |
+| [Perioikoi Phalangites](/Tarnholm/ris-wiki/wiki/units-perioikoi_phalangites) | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) |
+| [Spartan Cavalry Bodyguard](/Tarnholm/ris-wiki/wiki/units-spartan_cavalry_bodyguard) | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) |
+| [Spartan Euzonoi](/Tarnholm/ris-wiki/wiki/units-spartan_euzonoi) | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) |
 
 **Units already in your armies are converted:**
 
@@ -38,10 +38,10 @@ The game checks this at the end of every round.
 
 **3 units can no longer be recruited:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Perioikoi Hoplites](/Tarnholm/ris-wiki/wiki/units-perioikoi_hoplites) | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) | |
-| [Spartan General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-spartan_general) | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) | player only |
-| [Spartan Homoioi](/Tarnholm/ris-wiki/wiki/units-spartan_homoioi) | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) | |
+| Unit | Who can raise it |
+|---|---|
+| [Perioikoi Hoplites](/Tarnholm/ris-wiki/wiki/units-perioikoi_hoplites) | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) |
+| [Spartan General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-spartan_general) | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) |
+| [Spartan Homoioi](/Tarnholm/ris-wiki/wiki/units-spartan_homoioi) | [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

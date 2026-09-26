@@ -46,7 +46,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and resource fish and building_present_min_level market trader and no_other_urban_exploits and requires_gov`
 
@@ -93,7 +93,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and resource fish and building_present_min_level market market and requires_gov`
 
@@ -145,7 +145,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Trade Port is built here
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { roman, greek, carthaginian, pontus, anatolian, iberian, libyans, e_hellenistic, w_hellenistic, } and nobuilding and resource fish and salt_building_supply and building_present_min_level market forum and requires_gov and building_present port_buildings`
 
@@ -155,14 +155,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 - +4 trade income
 - +2 population health
-- -1 public order (happiness) _(player only)_
-
-<details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
-
-- -1 public order (happiness) — only when `not is_player and building_present_min_level slave_market slave_market`
-
-</details>
+- -1 public order (happiness)
 
 
 <details>
@@ -172,7 +165,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 |---|---|
 | `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `salt_building_supply` | `resource salt or hidden_resource salt_supply_built factionwide` |
 
 </details>

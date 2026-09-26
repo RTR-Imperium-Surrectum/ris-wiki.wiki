@@ -35,15 +35,13 @@ This building allows constructing one level above the max natural port level. Se
 - the region has the hidden resource `base_port_level_0` — or — the region has the hidden resource `base_port_level_1` and Trade Port is built here and Governor's House at Governor's Palace or above is built here (`harbour_1`) — or — the region has the hidden resource `base_port_level_2` and Trade Port at Shipwright or above is built here and Governor's House at Pro-Consul's Palace or above is built here (`harbour_2`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and port and nobuilding and requires_gov and not_river_port and not_harbour and not_harbour_aibuilt and hidden_resource base_port_level_0 or harbour_1 or harbour_2`
 
 </details>
 
 **What it does**
-
-- +1 population growth _(AI only — does not apply to you)_
 
 <details>
 <summary>Show 3 effects that apply only in the circumstances shown</summary>
@@ -71,7 +69,7 @@ This building allows constructing one level above the max natural port level. Se
 | `not_harbour_aiportbuilt` | `hidden_resource base_port_level_0 and building_present_min_level port_buildings port` |
 | `not_harbour_aishipwrightbuilt` | `hidden_resource base_port_level_1 and building_present_min_level port_buildings shipwright` |
 | `not_river_port` | `not building_present_min_level river_port river_port1` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

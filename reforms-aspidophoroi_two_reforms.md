@@ -28,15 +28,15 @@ The game checks this at the end of every round.
 
 **3 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Alabandian Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-alabandian_aspidophoroi) | any faction in its recruitment area | |
-| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium), [Chios](/Tarnholm/ris-wiki/wiki/factions-chios), [Cius](/Tarnholm/ris-wiki/wiki/factions-cius), [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica), [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia), [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus), [Priene](/Tarnholm/ris-wiki/wiki/factions-priene), [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) | |
+| Unit | Who can raise it |
+|---|---|
+| [Alabandian Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-alabandian_aspidophoroi) | any faction in its recruitment area |
+| [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi) | [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium), [Chios](/Tarnholm/ris-wiki/wiki/factions-chios), [Cius](/Tarnholm/ris-wiki/wiki/factions-cius), [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica), [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia), [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus), [Priene](/Tarnholm/ris-wiki/wiki/factions-priene), [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) |
 
 **1 unit can no longer be recruited:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium), [Chios](/Tarnholm/ris-wiki/wiki/factions-chios), [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria), [Cius](/Tarnholm/ris-wiki/wiki/factions-cius), [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica), [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia), [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus), [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) | |
+| Unit | Who can raise it |
+|---|---|
+| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium), [Chios](/Tarnholm/ris-wiki/wiki/factions-chios), [Chrysaorian League](/Tarnholm/ris-wiki/wiki/factions-chrysaoria), [Cius](/Tarnholm/ris-wiki/wiki/factions-cius), [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica), [Lycian League](/Tarnholm/ris-wiki/wiki/factions-lycia), [Miletus](/Tarnholm/ris-wiki/wiki/factions-miletus), [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

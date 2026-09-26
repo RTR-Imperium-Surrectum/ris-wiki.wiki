@@ -22,9 +22,9 @@ Comes after: [Mobilization of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptol
 
 **2 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Machimoi Cavalry](/Tarnholm/ris-wiki/wiki/units-machimoi_cavalry) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | |
-| [Machimoi Swordsmen](/Tarnholm/ris-wiki/wiki/units-machimoi_swordsmen) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | |
+| Unit | Who can raise it |
+|---|---|
+| [Machimoi Cavalry](/Tarnholm/ris-wiki/wiki/units-machimoi_cavalry) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Machimoi Swordsmen](/Tarnholm/ris-wiki/wiki/units-machimoi_swordsmen) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

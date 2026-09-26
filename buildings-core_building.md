@@ -46,7 +46,7 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 - any faction
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, }`
 
@@ -55,12 +55,10 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 **What it does**
 
 <details>
-<summary>Show 7 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in the circumstances shown</summary>
 
-- allows recruiting Diplomats — only when `factions { all, } and requires_gov and is_player and hidden_resource capital`
-- up to 3 Diplomats can be recruited in this settlement — only when `is_player and hidden_resource capital`
-- allows recruiting Diplomats — only when `factions { all, } and hidden_resource capital and not is_player`
-- up to 1 Diplomat can be recruited in this settlement — only when `hidden_resource capital and not is_player`
+- allows recruiting Diplomats — only when `factions { all, } and requires_gov and hidden_resource capital`
+- up to 3 Diplomats can be recruited in this settlement — only when `hidden_resource capital`
 - +199 public order (happiness) — only when `hidden_resource cg_antibonus`
 - -50 population growth — only when `hidden_resource cg_antibonus`
 - -50 taxable income — only when `hidden_resource cg_antibonus`
@@ -92,7 +90,7 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and requires_gov`
 
@@ -101,12 +99,10 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 **What it does**
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in the circumstances shown</summary>
 
-- allows recruiting Diplomats — only when `factions { all, } and requires_gov and is_player and hidden_resource capital`
-- up to 3 Diplomats can be recruited in this settlement — only when `is_player and hidden_resource capital`
-- allows recruiting Diplomats — only when `factions { all, } and hidden_resource capital and not is_player`
-- up to 1 Diplomat can be recruited in this settlement — only when `hidden_resource capital and not is_player`
+- allows recruiting Diplomats — only when `factions { all, } and requires_gov and hidden_resource capital`
+- up to 3 Diplomats can be recruited in this settlement — only when `hidden_resource capital`
 
 </details>
 
@@ -135,7 +131,7 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and requires_gov`
 
@@ -144,13 +140,11 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 **What it does**
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
-- allows recruiting Diplomats — only when `factions { all, } and requires_gov and is_player and hidden_resource capital`
-- up to 3 Diplomats can be recruited in this settlement — only when `is_player and hidden_resource capital`
+- allows recruiting Diplomats — only when `factions { all, } and requires_gov and hidden_resource capital`
+- up to 3 Diplomats can be recruited in this settlement — only when `hidden_resource capital`
 - +1 public order (law) — only when `purple_dye_building_supply_not_local`
-- allows recruiting Diplomats — only when `factions { all, } and hidden_resource capital and not is_player`
-- up to 1 Diplomat can be recruited in this settlement — only when `hidden_resource capital and not is_player`
 
 </details>
 
@@ -179,7 +173,7 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and requires_gov`
 
@@ -188,13 +182,11 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 **What it does**
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
-- allows recruiting Diplomats — only when `factions { all, } and requires_gov and is_player and hidden_resource capital`
-- up to 3 Diplomats can be recruited in this settlement — only when `is_player and hidden_resource capital`
+- allows recruiting Diplomats — only when `factions { all, } and requires_gov and hidden_resource capital`
+- up to 3 Diplomats can be recruited in this settlement — only when `hidden_resource capital`
 - +1 public order (law) — only when `purple_dye_building_supply_not_local`
-- allows recruiting Diplomats — only when `factions { all, } and hidden_resource capital and not is_player`
-- up to 1 Diplomat can be recruited in this settlement — only when `hidden_resource capital and not is_player`
 
 </details>
 
@@ -222,7 +214,7 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and requires_gov`
 
@@ -231,13 +223,11 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 **What it does**
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
-- allows recruiting Diplomats — only when `factions { all, } and requires_gov and is_player and hidden_resource capital`
-- up to 3 Diplomats can be recruited in this settlement — only when `is_player and hidden_resource capital`
+- allows recruiting Diplomats — only when `factions { all, } and requires_gov and hidden_resource capital`
+- up to 3 Diplomats can be recruited in this settlement — only when `hidden_resource capital`
 - +1 public order (law) — only when `purple_dye_building_supply_not_local`
-- allows recruiting Diplomats — only when `factions { all, } and hidden_resource capital and not is_player`
-- up to 1 Diplomat can be recruited in this settlement — only when `hidden_resource capital and not is_player`
 
 </details>
 
@@ -248,7 +238,7 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 | Shorthand | Stands for |
 |---|---|
 | `purple_dye_building_supply_not_local` | `hidden_resource purple_dye_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

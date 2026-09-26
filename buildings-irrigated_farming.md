@@ -65,7 +65,7 @@ Tier 1: mountains, karst terrain
 - `irrigation_chain`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and irrigation_chain`
 
@@ -74,13 +74,12 @@ Tier 1: mountains, karst terrain
 **What it does**
 
 - +2 farming level
-- -1 taxable income _(player only)_
+- -1 taxable income
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
 
 - +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
-- -1 taxable income — only when `building_present_min_level irrigated_farming irrigation_ditches and not is_player`
 - From tier 2 onwards this line will gain +1 farming due to resource: grain — only when `resource grain`
 - From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when `sulphur_building_supply and not resource grain`
 - Trade bonus due to resources: fruits, olives, grapes, papyrus, cotton, flax, dates — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
@@ -133,7 +132,7 @@ Tier 1: mountains, karst terrain
 - the region does not have the hidden resource `mountains` and the region does not have the hidden resource `karst_terrain` (`irrigation_tier_2`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and irrigation_chain and irrigation_tier_2`
 
@@ -141,15 +140,14 @@ Tier 1: mountains, karst terrain
 
 **What it does**
 
-- -2 taxable income _(player only)_
+- -2 taxable income
 
 <details>
-<summary>Show 7 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
 
 - +3 farming level — only when `not resource grain`
 - +4 farming level — only when `resource grain`
 - +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
-- -2 taxable income — only when `building_present_min_level irrigated_farming basin_irrigation and not is_player`
 - Additional +1 farming due to resource: grain — only when `resource grain`
 - From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when `sulphur_building_supply and not resource grain`
 - Trade bonus due to resources: fruits, olives, grapes, papyrus, cotton, flax, dates — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
@@ -202,7 +200,7 @@ Tier 1: mountains, karst terrain
 - `irrigation_tier_3`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and irrigation_chain and irrigation_tier_3`
 
@@ -210,15 +208,14 @@ Tier 1: mountains, karst terrain
 
 **What it does**
 
-- -3 taxable income _(player only)_
+- -3 taxable income
 
 <details>
-<summary>Show 6 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in the circumstances shown</summary>
 
 - +5 farming level — only when `not resource grain and not sulphur_building_supply`
 - +6 farming level — only when `resource grain or sulphur_building_supply`
 - +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
-- -3 taxable income — only when `building_present_min_level irrigated_farming canal_network and not is_player`
 - Additional +1 farming due to resources: grain, sulphur — only when `resource grain or sulphur_building_supply`
 - Trade bonus due to resources: fruits, olives, grapes, papyrus, cotton, flax, dates — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
 
@@ -271,7 +268,7 @@ Tier 1: mountains, karst terrain
 - `faction_sed_estate_farming`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and irrigation_chain and irrigation_tier_4 and faction_sed_estate_farming`
 
@@ -279,16 +276,15 @@ Tier 1: mountains, karst terrain
 
 **What it does**
 
-- -4 taxable income _(player only)_
+- -4 taxable income
 
 <details>
-<summary>Show 8 effects that apply only in the circumstances shown</summary>
+<summary>Show 7 effects that apply only in the circumstances shown</summary>
 
 - +7 farming level — only when `not resource grain and not sulphur_building_supply`
 - +8 farming level — only when `resource grain or sulphur_building_supply`
 - +1 trade income — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
 - +5 taxable income — only when `slave_trade_building_supply`
-- -4 taxable income — only when `building_present_min_level irrigated_farming irrigation_aquaducts and not is_player`
 - Additional +1 farming due to resources: grain, sulphur — only when `resource grain or sulphur_building_supply`
 - Trade bonus due to resources: fruits, olives, grapes, papyrus, cotton, flax, dates — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
 - Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
@@ -343,7 +339,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - `faction_sed_estate_farming`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and irrigation_chain and irrigation_tier_5 and faction_sed_estate_farming`
 
@@ -351,20 +347,17 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **What it does**
 
-- -1 population growth _(player only)_
-- -2 public order (happiness) _(player only)_
+- -1 population growth
+- -2 public order (happiness)
 
 <details>
-<summary>Show 11 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in the circumstances shown</summary>
 
 - +9 farming level — only when `not resource grain and not sulphur_building_supply`
 - +10 farming level — only when `resource grain or sulphur_building_supply`
 - +2 trade income — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
 - +10 taxable income — only when `slave_trade_building_supply`
-- -5 taxable income — only when `not slave_trade_building_supply and is_player`
-- -1 population growth — only when `building_present_min_level irrigated_farming great_estates and not is_player`
-- -5 taxable income — only when `not slave_trade_building_supply and building_present_min_level irrigated_farming great_estates and not is_player`
-- -2 public order (happiness) — only when `building_present_min_level irrigated_farming great_estates and not is_player`
+- -5 taxable income — only when `not slave_trade_building_supply`
 - Additional +1 farming due to resources: grain, sulphur — only when `resource grain or sulphur_building_supply`
 - Trade bonus due to resources: fruits, olives, grapes, papyrus, cotton, flax, dates — only when `resource fruits or resource olive_oil or resource wine or resource papyrus or resource cotton or resource flax or resource dates`
 - Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
@@ -391,7 +384,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | `not_karst_terrain` | `not hidden_resource karst_terrain` |
 | `not_mountains` | `not hidden_resource mountains` |
 | `not_small_islands` | `not hidden_resource small_islands_and_rocky_coast` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
 | `sulphur_building_supply` | `hidden_resource sulphur_supply_built factionwide` |
 | `water` | `hidden_resource irrigation_river or hidden_resource irrigation_springs or hidden_resource irrigation_lake or hidden_resource irrigation_oasis` |

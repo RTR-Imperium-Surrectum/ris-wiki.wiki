@@ -22,8 +22,8 @@ Comes after: [The Cilician Pirate Revolt](/Tarnholm/ris-wiki/wiki/revolts-cilici
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Cilician Thureophoroi](/Tarnholm/ris-wiki/wiki/units-cilician_thureophoroi) | [Cilician Pirates](/Tarnholm/ris-wiki/wiki/factions-cilicians) | |
+| Unit | Who can raise it |
+|---|---|
+| [Cilician Thureophoroi](/Tarnholm/ris-wiki/wiki/units-cilician_thureophoroi) | [Cilician Pirates](/Tarnholm/ris-wiki/wiki/factions-cilicians) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

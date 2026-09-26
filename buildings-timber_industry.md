@@ -52,7 +52,7 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource timber and no_other_rural_exploits and requires_gov`
 
@@ -105,7 +105,7 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource timber and requires_gov`
 
@@ -159,7 +159,7 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource timber and building_present_min_level market market and water_transport and not_timber_supply_built and direct_govs`
 
@@ -191,7 +191,7 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 | `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_timber_supply_built` | `not hidden_resource timber_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `water_transport` | `building_present_min_level river_port river_port1 or building_present_min_level port_buildings port` |
 
 </details>

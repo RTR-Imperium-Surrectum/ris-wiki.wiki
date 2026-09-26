@@ -47,7 +47,7 @@ While the supply may be modest, the impact on the local cuisine (and the trader�
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market trader and nobuilding and resource spices and no_other_urban_exploits and requires_gov`
 
@@ -88,7 +88,7 @@ The traders are all too happy to benefit from the ever-growing hunger for rare f
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and resource spices and requires_gov`
 
@@ -127,7 +127,7 @@ The merchants’ coffers grow heavier with each shipment sent abroad, and the re
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market forum and nobuilding and resource spices and not_spices_supply_built and direct_govs`
 
@@ -149,7 +149,7 @@ The merchants’ coffers grow heavier with each shipment sent abroad, and the re
 | `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_spices_supply_built` | `not hidden_resource spices_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

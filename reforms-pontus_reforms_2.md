@@ -20,15 +20,15 @@ The game checks this at the end of every round.
 
 **7 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Freedmen Phalangites](/Tarnholm/ris-wiki/wiki/units-freedmen_phalangites) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | |
-| [Pontic Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-pontic_aspidophoroi) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | |
-| [Pontic Chalkaspides](/Tarnholm/ris-wiki/wiki/units-pontic_chalkaspides) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | |
-| [Pontic General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-pontic_general) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | player only |
-| [Pontic Guards](/Tarnholm/ris-wiki/wiki/units-pontic_guards) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | |
-| [Pontic Hetairoi](/Tarnholm/ris-wiki/wiki/units-pontic_hetairoi) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | |
-| [Pontic Thorakitai](/Tarnholm/ris-wiki/wiki/units-pontic_thorakitai) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | |
+| Unit | Who can raise it |
+|---|---|
+| [Freedmen Phalangites](/Tarnholm/ris-wiki/wiki/units-freedmen_phalangites) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) |
+| [Pontic Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-pontic_aspidophoroi) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) |
+| [Pontic Chalkaspides](/Tarnholm/ris-wiki/wiki/units-pontic_chalkaspides) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) |
+| [Pontic General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-pontic_general) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) |
+| [Pontic Guards](/Tarnholm/ris-wiki/wiki/units-pontic_guards) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) |
+| [Pontic Hetairoi](/Tarnholm/ris-wiki/wiki/units-pontic_hetairoi) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) |
+| [Pontic Thorakitai](/Tarnholm/ris-wiki/wiki/units-pontic_thorakitai) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) |
 
 **Units already in your armies are converted:**
 
@@ -38,9 +38,9 @@ The game checks this at the end of every round.
 
 **2 units can no longer be recruited:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Cappadocian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-cappadocian_general) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | player only |
-| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | |
+| Unit | Who can raise it |
+|---|---|
+| [Cappadocian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-cappadocian_general) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) |
+| [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

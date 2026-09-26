@@ -45,7 +45,7 @@ This trader mostly catters to the farms, mines and quarries in the wider area bu
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market trader and nobuilding and resource slave_trade and no_other_urban_exploits and requires_gov`
 
@@ -54,14 +54,7 @@ This trader mostly catters to the farms, mines and quarries in the wider area bu
 **What it does**
 
 - +2 trade income
-- -2 public order (happiness) _(player only)_
-
-<details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
-
-- -2 public order (happiness) — only when `not is_player and building_present_min_level slave_market slave_market`
-
-</details>
+- -2 public order (happiness)
 
 ## Slave Auction (Urban)
 
@@ -98,7 +91,7 @@ Rowing required skill, not just a strong back. And only the most desperate of ma
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and resource slave_trade and no_other_urban_exploits and requires_gov`
 
@@ -107,14 +100,7 @@ Rowing required skill, not just a strong back. And only the most desperate of ma
 **What it does**
 
 - +4 trade income
-- -4 public order (happiness) _(player only)_
-
-<details>
-<summary>Show 1 effect that apply only in the circumstances shown</summary>
-
-- -4 public order (happiness) — only when `not is_player and building_present_min_level slave_market slave_market`
-
-</details>
+- -4 public order (happiness)
 
 ## Slave Trading Hub (Urban)
 
@@ -152,7 +138,7 @@ Slavery was a huge business and criminals, POWs and those simply abducted from t
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market forum and nobuilding and resource slave_trade and not_slave_supply_built and direct_govs`
 
@@ -183,7 +169,7 @@ Slavery was a huge business and criminals, POWs and those simply abducted from t
 | `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_slave_supply_built` | `not hidden_resource slave_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

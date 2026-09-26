@@ -50,7 +50,7 @@ _Wording varies by culture: 6 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource salt and no_other_heavy_ind and requires_gov`
 
@@ -103,7 +103,7 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market trader and nobuilding and resource salt and requires_gov`
 
@@ -113,14 +113,13 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 
 - +2 trade income
 - +1 population growth
-- -1 public order (happiness) _(player only)_
+- -1 public order (happiness)
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
 - +4 taxable income — only when `not slave_trade_building_supply`
 - +8 taxable income — only when `slave_trade_building_supply`
-- -1 public order (happiness) — only when `not is_player and building_present_min_level salt_production salt_2`
 - Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
@@ -155,7 +154,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and resource salt and not_salt_supply_built and direct_govs`
 
@@ -165,16 +164,15 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 
 - +3 trade income
 - +1 population growth
-- -2 public order (happiness) _(player only)_
+- -2 public order (happiness)
 - (Faction) Husbandry farms (tier 2-5) gain +10% trade bonus (does not stack with local salt)
 - (Faction) Fish salting industries gain +10% trade bonus (does not stack with local salt)
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 3 effects that apply only in the circumstances shown</summary>
 
 - +6 taxable income — only when `not slave_trade_building_supply`
 - +10 taxable income — only when `slave_trade_building_supply`
-- -2 public order (happiness) — only when `not is_player and building_present_min_level salt_production salt_supply`
 - Tax bonus is due to local slave trade or factionwide supply — only when `slave_trade_building_supply`
 
 </details>
@@ -189,7 +187,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 | `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_salt_supply_built` | `not hidden_resource salt_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
 
 </details>

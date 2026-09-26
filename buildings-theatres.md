@@ -45,7 +45,7 @@ _Wording varies by culture: 10 versions of this description exist in the game fi
 - Local Market at Local Market or above is built here — or — Any Temple
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and requires_gov and no_other_entertainment and building_present_min_level market market or temple`
 
@@ -54,23 +54,7 @@ _Wording varies by culture: 10 versions of this description exist in the game fi
 **What it does**
 
 - +2 public order (happiness)
-- taxable income -6 to -2, scaling with settlement size _(player only)_
-
-<details>
-<summary>Show 10 effects that apply only in the circumstances shown</summary>
-
-- -2 taxable income — only when `size1 and building_present_min_level theatres town_theatre and not is_player`
-- -2 taxable income — only when `size2 and building_present_min_level theatres town_theatre and not is_player`
-- -3 taxable income — only when `size3 and building_present_min_level theatres town_theatre and not is_player`
-- -3 taxable income — only when `size4 and building_present_min_level theatres town_theatre and not is_player`
-- -4 taxable income — only when `size5 and building_present_min_level theatres town_theatre and not is_player`
-- -4 taxable income — only when `size6 and building_present_min_level theatres town_theatre and not is_player`
-- -5 taxable income — only when `size7 and building_present_min_level theatres town_theatre and not is_player`
-- -5 taxable income — only when `size8 and building_present_min_level theatres town_theatre and not is_player`
-- -6 taxable income — only when `size9 and building_present_min_level theatres town_theatre and not is_player`
-- -6 taxable income — only when `size10 and building_present_min_level theatres town_theatre and not is_player`
-
-</details>
+- taxable income -6 to -2, scaling with settlement size
 
 **Religious belief** — spreads 42 beliefs, by how much depending on what the region already believes.
 
@@ -150,7 +134,7 @@ _Wording varies by culture: 11 versions of this description exist in the game fi
 - Local Market at Local Market or above is built here — or — Any Temple
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and requires_gov and no_other_entertainment and building_present_min_level market market or temple`
 
@@ -159,23 +143,7 @@ _Wording varies by culture: 11 versions of this description exist in the game fi
 **What it does**
 
 - +4 public order (happiness)
-- taxable income -8 to -4, scaling with settlement size _(player only)_
-
-<details>
-<summary>Show 10 effects that apply only in the circumstances shown</summary>
-
-- -4 taxable income — only when `size1 and building_present_min_level theatres lyceum and not is_player`
-- -4 taxable income — only when `size2 and building_present_min_level theatres lyceum and not is_player`
-- -5 taxable income — only when `size3 and building_present_min_level theatres lyceum and not is_player`
-- -5 taxable income — only when `size4 and building_present_min_level theatres lyceum and not is_player`
-- -6 taxable income — only when `size5 and building_present_min_level theatres lyceum and not is_player`
-- -6 taxable income — only when `size6 and building_present_min_level theatres lyceum and not is_player`
-- -7 taxable income — only when `size7 and building_present_min_level theatres lyceum and not is_player`
-- -7 taxable income — only when `size8 and building_present_min_level theatres lyceum and not is_player`
-- -8 taxable income — only when `size9 and building_present_min_level theatres lyceum and not is_player`
-- -8 taxable income — only when `size10 and building_present_min_level theatres lyceum and not is_player`
-
-</details>
+- taxable income -8 to -4, scaling with settlement size
 
 **Religious belief** — spreads 42 beliefs, by how much depending on what the region already believes.
 
@@ -253,7 +221,7 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 - Local Market at Forum or above is built here — or — Any Large Temple
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { greek, w_hellenistic, e_hellenistic, roman, indian, anatolian, eastern, iranian, carthaginian, } and nobuilding and requires_gov and no_other_entertainment and building_present_min_level market forum or large_temple`
 
@@ -261,23 +229,13 @@ _Wording varies by culture: 7 versions of this description exist in the game fil
 
 **What it does**
 
-- taxable income -12 to -8, scaling with settlement size _(player only)_
+- taxable income -12 to -8, scaling with settlement size
 
 <details>
-<summary>Show 12 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in the circumstances shown</summary>
 
 - +5 public order (happiness) — only when `not factions { greek, w_hellenistic, e_hellenistic, roman, indian, anatolian, eastern, carthaginian, }`
 - +6 public order (happiness) — only when `factions { greek, w_hellenistic, e_hellenistic, roman, indian, anatolian, eastern, carthaginian, }`
-- -8 taxable income — only when `size1 and building_present_min_level theatres theatre and not is_player`
-- -8 taxable income — only when `size2 and building_present_min_level theatres theatre and not is_player`
-- -9 taxable income — only when `size3 and building_present_min_level theatres theatre and not is_player`
-- -9 taxable income — only when `size4 and building_present_min_level theatres theatre and not is_player`
-- -10 taxable income — only when `size5 and building_present_min_level theatres theatre and not is_player`
-- -10 taxable income — only when `size6 and building_present_min_level theatres theatre and not is_player`
-- -11 taxable income — only when `size7 and building_present_min_level theatres theatre and not is_player`
-- -11 taxable income — only when `size8 and building_present_min_level theatres theatre and not is_player`
-- -12 taxable income — only when `size9 and building_present_min_level theatres theatre and not is_player`
-- -12 taxable income — only when `size10 and building_present_min_level theatres theatre and not is_player`
 
 </details>
 
@@ -357,7 +315,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - Any Large Temple
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { greek, w_hellenistic, e_hellenistic, roman, indian, } and nobuilding and requires_gov and no_other_entertainment and building_present_min_level market great_forum and large_temple`
 
@@ -365,23 +323,13 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 
 **What it does**
 
-- taxable income -13 to -9, scaling with settlement size _(player only)_
+- taxable income -13 to -9, scaling with settlement size
 
 <details>
-<summary>Show 12 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in the circumstances shown</summary>
 
 - +6 public order (happiness) — only when `not factions { greek, w_hellenistic, e_hellenistic, roman, indian, }`
 - +7 public order (happiness) — only when `factions { greek, w_hellenistic, e_hellenistic, roman, indian, }`
-- -9 taxable income — only when `size1 and building_present_min_level theatres theatre and not is_player`
-- -9 taxable income — only when `size2 and building_present_min_level theatres theatre and not is_player`
-- -10 taxable income — only when `size3 and building_present_min_level theatres theatre and not is_player`
-- -10 taxable income — only when `size4 and building_present_min_level theatres theatre and not is_player`
-- -11 taxable income — only when `size5 and building_present_min_level theatres theatre and not is_player`
-- -11 taxable income — only when `size6 and building_present_min_level theatres theatre and not is_player`
-- -12 taxable income — only when `size7 and building_present_min_level theatres theatre and not is_player`
-- -12 taxable income — only when `size8 and building_present_min_level theatres theatre and not is_player`
-- -13 taxable income — only when `size9 and building_present_min_level theatres theatre and not is_player`
-- -13 taxable income — only when `size10 and building_present_min_level theatres theatre and not is_player`
 
 </details>
 
@@ -437,24 +385,14 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (15)</summary>
+<summary>What the shorthands in those conditions stand for (5)</summary>
 
 | Shorthand | Stands for |
 |---|---|
 | `large_temple` | `building_present_min_level temples_standard large_temple` |
 | `no_other_entertainment` | `no_building_tagged entertainment queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
-| `size1` | `major_event "empire_size1"` |
-| `size10` | `major_event "empire_size10"` |
-| `size2` | `major_event "empire_size2"` |
-| `size3` | `major_event "empire_size3"` |
-| `size4` | `major_event "empire_size4"` |
-| `size5` | `major_event "empire_size5"` |
-| `size6` | `major_event "empire_size6"` |
-| `size7` | `major_event "empire_size7"` |
-| `size8` | `major_event "empire_size8"` |
-| `size9` | `major_event "empire_size9"` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `temple` | `building_present_min_level temples_standard temple` |
 
 </details>

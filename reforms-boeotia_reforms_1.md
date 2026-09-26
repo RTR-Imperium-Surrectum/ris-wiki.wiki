@@ -34,10 +34,10 @@ The game checks this at the end of every round.
 
 **3 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Boiotian Agema of the Peltophoroi](/Tarnholm/ris-wiki/wiki/units-agema_of_the_peltophoroi) | [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) | |
-| [Boiotian Epilektoi](/Tarnholm/ris-wiki/wiki/units-boiotian_epilektoi) | [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) | |
-| [Boiotian Peltophoroi](/Tarnholm/ris-wiki/wiki/units-boiotian_peltophoroi) | [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) | |
+| Unit | Who can raise it |
+|---|---|
+| [Boiotian Agema of the Peltophoroi](/Tarnholm/ris-wiki/wiki/units-agema_of_the_peltophoroi) | [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) |
+| [Boiotian Epilektoi](/Tarnholm/ris-wiki/wiki/units-boiotian_epilektoi) | [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) |
+| [Boiotian Peltophoroi](/Tarnholm/ris-wiki/wiki/units-boiotian_peltophoroi) | [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

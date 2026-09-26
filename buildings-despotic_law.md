@@ -41,7 +41,7 @@ removed
 - no building tagged `civic` is built or queued here (`no_other_civic`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { dummies, } and nobuilding and requires_gov and no_other_civic`
 
@@ -79,7 +79,7 @@ removed
 - no building tagged `civic` is built or queued here (`no_other_civic`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { dummies, } and nobuilding and requires_gov and no_other_civic`
 
@@ -116,7 +116,7 @@ removed
 - no building tagged `civic` is built or queued here (`no_other_civic`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { dummies, } and nobuilding and requires_gov and no_other_civic`
 
@@ -139,7 +139,7 @@ removed
 |---|---|
 | `no_other_civic` | `no_building_tagged civic queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

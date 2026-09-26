@@ -52,7 +52,7 @@ The religions of the barbarians were generally more nature-oriented, as they hun
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource wild_animals and no_other_rural_exploits and requires_gov`
 
@@ -95,7 +95,7 @@ From sleek fox pelts to shaggy wolf hides, and from warm cloaks to outrageous ha
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource wild_animals and requires_gov`
 
@@ -134,7 +134,7 @@ From sleek fox pelts to shaggy wolf hides and exotic panther skins, and from war
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and resource wild_animals and not_wild_animals_supply_built and direct_govs`
 
@@ -163,7 +163,7 @@ From sleek fox pelts to shaggy wolf hides and exotic panther skins, and from war
 | `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_wild_animals_supply_built` | `not hidden_resource wild_animals_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

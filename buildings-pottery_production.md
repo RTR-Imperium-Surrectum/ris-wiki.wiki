@@ -51,7 +51,7 @@ In this region, pottery is in its infancy. The small workshop bustles, producing
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market trader and nobuilding and resource pottery and no_other_urban_exploits and requires_gov`
 
@@ -91,7 +91,7 @@ Now, with expanded workshops and larger kilns, pottery production is booming. Th
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and resource pottery and requires_gov`
 
@@ -131,7 +131,7 @@ If it's clay, we certainly make it.
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market forum and nobuilding and resource pottery and requires_gov`
 
@@ -150,7 +150,7 @@ If it's clay, we certainly make it.
 |---|---|
 | `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

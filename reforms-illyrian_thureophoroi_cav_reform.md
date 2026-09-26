@@ -20,8 +20,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Illyrian Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-illyrian_thureophoroi_cavalry) | [Histri](/Tarnholm/ris-wiki/wiki/factions-histri), [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni), [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae), [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae), [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei), [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom), [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania), [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes), [Daesitiates](/Tarnholm/ris-wiki/wiki/factions-daesitiates) | |
+| Unit | Who can raise it |
+|---|---|
+| [Illyrian Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-illyrian_thureophoroi_cavalry) | [Histri](/Tarnholm/ris-wiki/wiki/factions-histri), [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni), [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae), [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae), [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei), [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom), [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania), [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes), [Daesitiates](/Tarnholm/ris-wiki/wiki/factions-daesitiates) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

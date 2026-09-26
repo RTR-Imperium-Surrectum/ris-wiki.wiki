@@ -20,9 +20,9 @@ The game checks this at the end of every round.
 
 **2 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Mysian Archers](/Tarnholm/ris-wiki/wiki/units-mysian_archers) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | |
-| [Mysian Javelinmen](/Tarnholm/ris-wiki/wiki/units-mysian_javelineers) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) | |
+| Unit | Who can raise it |
+|---|---|
+| [Mysian Archers](/Tarnholm/ris-wiki/wiki/units-mysian_archers) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) |
+| [Mysian Javelinmen](/Tarnholm/ris-wiki/wiki/units-mysian_javelineers) | [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

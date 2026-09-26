@@ -26,12 +26,12 @@ The game checks this at the end of every round.
 
 **4 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Gortynian Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-gortynian_aspidophoroi) | [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) | |
-| [Gortynian General's Bodyguard (Late)](/Tarnholm/ris-wiki/wiki/units-gortynian_general_late) | [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) | player only |
-| [Gortynian Hippeis (Late)](/Tarnholm/ris-wiki/wiki/units-gortynian_hippeis_late) | [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) | |
-| [Gortynian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-gortynian_thureophoroi) | [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) | |
+| Unit | Who can raise it |
+|---|---|
+| [Gortynian Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-gortynian_aspidophoroi) | [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) |
+| [Gortynian General's Bodyguard (Late)](/Tarnholm/ris-wiki/wiki/units-gortynian_general_late) | [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) |
+| [Gortynian Hippeis (Late)](/Tarnholm/ris-wiki/wiki/units-gortynian_hippeis_late) | [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) |
+| [Gortynian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-gortynian_thureophoroi) | [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) |
 
 **Units already in your armies are converted:**
 
@@ -42,9 +42,9 @@ The game checks this at the end of every round.
 
 **2 units can no longer be recruited:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Gortynian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-gortynian_general) | [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) | player only |
-| [Gortynian Hippeis](/Tarnholm/ris-wiki/wiki/units-gortynian_hippeis) | [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) | |
+| Unit | Who can raise it |
+|---|---|
+| [Gortynian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-gortynian_general) | [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) |
+| [Gortynian Hippeis](/Tarnholm/ris-wiki/wiki/units-gortynian_hippeis) | [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

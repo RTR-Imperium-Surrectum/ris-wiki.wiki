@@ -44,7 +44,7 @@ At this remote site workers gather the mysterious and usefull substances that ca
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and resource pitch and no_other_heavy_ind and requires_gov`
 
@@ -80,7 +80,7 @@ The pitch that is gathered here was previously directly brought to town, but now
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market trader and nobuilding and resource pitch and requires_gov`
 
@@ -90,15 +90,13 @@ The pitch that is gathered here was previously directly brought to town, but now
 
 - +10 taxable income
 - +1 trade income
-- -1 population growth _(player only)_
-- -1 public order (happiness) _(player only)_
+- -1 population growth
+- -1 public order (happiness)
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in the circumstances shown</summary>
 
 - construction cost bonus defensive +10 — only when `hidden_resource aor_babylonian or hidden_resource assyrian`
-- -1 population growth — only when `building_present_min_level pitch_gathering pitch_2 and not is_player`
-- -1 public order (happiness) — only when `building_present_min_level pitch_gathering pitch_2 and not is_player`
 - Additional cost reduction for walls in Mesopotamia as pitch is used as a mortar for their fortifications — only when `hidden_resource aor_babylonian or hidden_resource assyrian`
 
 </details>
@@ -129,7 +127,7 @@ All over the coasts great shipyards turn out and maintain numerous warships and 
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and resource pitch and not_pitch_supply_built and direct_govs`
 
@@ -139,16 +137,14 @@ All over the coasts great shipyards turn out and maintain numerous warships and 
 
 - +12 taxable income
 - +2 trade income
-- -1 population growth _(player only)_
-- -1 public order (happiness) _(player only)_
+- -1 population growth
+- -1 public order (happiness)
 - (Faction) Ports gain +1 special attack for ships and slingers (does not stack with local pitch, but can stack with hemp and timber on higher level ports)
 
 <details>
-<summary>Show 4 effects that apply only in the circumstances shown</summary>
+<summary>Show 2 effects that apply only in the circumstances shown</summary>
 
 - construction cost bonus defensive +15 — only when `hidden_resource aor_babylonian or hidden_resource assyrian`
-- -1 population growth — only when `building_present_min_level pitch_gathering pitch_supply and not is_player`
-- -1 public order (happiness) — only when `building_present_min_level pitch_gathering pitch_supply and not is_player`
 - Additional cost reduction for walls in Mesopotamia as pitch is used as a mortar for their fortifications — only when `hidden_resource aor_babylonian or hidden_resource assyrian`
 
 </details>
@@ -163,7 +159,7 @@ All over the coasts great shipyards turn out and maintain numerous warships and 
 | `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_pitch_supply_built` | `not hidden_resource pitch_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

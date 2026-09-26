@@ -51,7 +51,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - the region has the hidden resource `wetlands`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and hidden_resource wetlands`
 
@@ -104,7 +104,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - the region has the hidden resource `wetlands`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and hidden_resource wetlands`
 
@@ -112,14 +112,13 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **What it does**
 
-- -1 population growth _(player only)_
+- -1 population growth
 
 <details>
-<summary>Show 9 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in the circumstances shown</summary>
 
 - +3 farming level — only when `not resource livestock and not resource fish`
 - +4 farming level — only when `resource livestock or resource fish`
-- -1 population growth — only when `not is_player and building_present_min_level wetland_pastoralism seasonal_pastures`
 - +1 trade income — only when `salt_building_supply and not marsh_trade_animals`
 - +1 trade income — only when `not salt_building_supply and marsh_trade_animals`
 - +2 trade income — only when `salt_building_supply and marsh_trade_animals`
@@ -162,7 +161,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - `faction_marsh_adapt_farming`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and hidden_resource wetlands and faction_marsh_adapt_farming`
 
@@ -170,14 +169,13 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **What it does**
 
-- -2 population growth _(player only)_
+- -2 population growth
 
 <details>
-<summary>Show 9 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in the circumstances shown</summary>
 
 - +5 farming level — only when `not resource livestock and not resource fish`
 - +6 farming level — only when `resource livestock or resource fish`
-- -2 population growth — only when `not is_player and building_present_min_level wetland_pastoralism managed_marshlands`
 - +1 trade income — only when `salt_building_supply and not marsh_trade_animals`
 - +1 trade income — only when `not salt_building_supply and marsh_trade_animals`
 - +2 trade income — only when `salt_building_supply and marsh_trade_animals`
@@ -197,7 +195,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | `marsh_trade_animals` | `resource livestock or resource perfumes or resource papyrus or resource honey or resource wild_animals` |
 | `no_other_farm` | `no_building_tagged food queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `salt_building_supply` | `resource salt or hidden_resource salt_supply_built factionwide` |
 
 </details>

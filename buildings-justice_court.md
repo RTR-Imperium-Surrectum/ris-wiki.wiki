@@ -44,7 +44,7 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 - Local Market at Forum or above is built here
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and nobuilding and requires_gov and no_other_civic and building_present_min_level market forum`
 
@@ -52,26 +52,16 @@ _Wording varies by culture: 5 versions of this description exist in the game fil
 
 **What it does**
 
-- taxable income -8 to -4, scaling with settlement size _(player only)_
+- taxable income -8 to -4, scaling with settlement size
 
 <details>
-<summary>Show 15 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in the circumstances shown</summary>
 
 - +2 public order (law) — only when `indirect_govs`
 - +3 public order (law) — only when `direct_govs`
 - +1 public order (happiness) — only when `indirect_govs`
 - Local law (client state or indirect rule): gives a happiness bonus but a decreased law bonus — only when `indirect_govs`
 - State law (homeland or direct rule): gives increased law bonus and culture conversion — only when `direct_govs`
-- -4 taxable income — only when `size1 and building_present_min_level justice_court magistrate_court and not is_player`
-- -4 taxable income — only when `size2 and building_present_min_level justice_court magistrate_court and not is_player`
-- -5 taxable income — only when `size3 and building_present_min_level justice_court magistrate_court and not is_player`
-- -5 taxable income — only when `size4 and building_present_min_level justice_court magistrate_court and not is_player`
-- -6 taxable income — only when `size5 and building_present_min_level justice_court magistrate_court and not is_player`
-- -6 taxable income — only when `size6 and building_present_min_level justice_court magistrate_court and not is_player`
-- -7 taxable income — only when `size7 and building_present_min_level justice_court magistrate_court and not is_player`
-- -7 taxable income — only when `size8 and building_present_min_level justice_court magistrate_court and not is_player`
-- -8 taxable income — only when `size9 and building_present_min_level justice_court magistrate_court and not is_player`
-- -8 taxable income — only when `size10 and building_present_min_level justice_court magistrate_court and not is_player`
 
 </details>
 
@@ -102,7 +92,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Indirect Rule
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `written_law_factions and nobuilding and requires_gov and no_other_civic and building_present_min_level market forum and gov_tier_2`
 
@@ -110,10 +100,10 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **What it does**
 
-- taxable income -12 to -8, scaling with settlement size _(player only)_
+- taxable income -12 to -8, scaling with settlement size
 
 <details>
-<summary>Show 21 effects that apply only in the circumstances shown</summary>
+<summary>Show 11 effects that apply only in the circumstances shown</summary>
 
 - +3 public order (law) — only when `indirect_govs and not paper_resource and written_law_factions`
 - +4 public order (law) — only when `direct_govs and not paper_resource and written_law_factions`
@@ -126,16 +116,6 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - State law (homeland or direct rule): gives increased law bonus and culture conversion — only when `direct_govs`
 - Additional law bonus due to paper resources: papyrus or parchment(livestock) — only when `paper_resource and written_law_factions`
 - No additional law bonus due to lack of paper resources: papyrus or parchment(livestock) — only when `not paper_resource and written_law_factions`
-- -8 taxable income — only when `size1 and building_present_min_level justice_court law_court and not is_player`
-- -8 taxable income — only when `size2 and building_present_min_level justice_court law_court and not is_player`
-- -9 taxable income — only when `size3 and building_present_min_level justice_court law_court and not is_player`
-- -9 taxable income — only when `size4 and building_present_min_level justice_court law_court and not is_player`
-- -10 taxable income — only when `size5 and building_present_min_level justice_court law_court and not is_player`
-- -10 taxable income — only when `size6 and building_present_min_level justice_court law_court and not is_player`
-- -11 taxable income — only when `size7 and building_present_min_level justice_court law_court and not is_player`
-- -11 taxable income — only when `size8 and building_present_min_level justice_court law_court and not is_player`
-- -12 taxable income — only when `size9 and building_present_min_level justice_court law_court and not is_player`
-- -12 taxable income — only when `size10 and building_present_min_level justice_court law_court and not is_player`
 
 </details>
 
@@ -196,7 +176,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - Direct Rule or Homeland
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `written_law_factions and nobuilding and requires_gov and no_other_civic and building_present_min_level market great_forum and direct_govs`
 
@@ -204,10 +184,10 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 **What it does**
 
-- taxable income -16 to -12, scaling with settlement size _(player only)_
+- taxable income -16 to -12, scaling with settlement size
 
 <details>
-<summary>Show 21 effects that apply only in the circumstances shown</summary>
+<summary>Show 11 effects that apply only in the circumstances shown</summary>
 
 - +3 public order (law) — only when `indirect_govs and not paper_resource and written_law_factions`
 - +5 public order (law) — only when `direct_govs and not paper_resource and written_law_factions`
@@ -220,16 +200,6 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - State law (homeland or direct rule): gives increased law bonus and culture conversion — only when `direct_govs`
 - Additional law bonus due to paper resources: papyrus or parchment(livestock) — only when `paper_resource and written_law_factions`
 - No additional law bonus due to lack of paper resources: papyrus or parchment(livestock) — only when `not paper_resource and written_law_factions`
-- -12 taxable income — only when `size1 and building_present_min_level justice_court great_law_court and not is_player`
-- -12 taxable income — only when `size2 and building_present_min_level justice_court great_law_court and not is_player`
-- -13 taxable income — only when `size3 and building_present_min_level justice_court great_law_court and not is_player`
-- -13 taxable income — only when `size4 and building_present_min_level justice_court great_law_court and not is_player`
-- -14 taxable income — only when `size5 and building_present_min_level justice_court great_law_court and not is_player`
-- -14 taxable income — only when `size6 and building_present_min_level justice_court great_law_court and not is_player`
-- -15 taxable income — only when `size7 and building_present_min_level justice_court great_law_court and not is_player`
-- -15 taxable income — only when `size8 and building_present_min_level justice_court great_law_court and not is_player`
-- -16 taxable income — only when `size9 and building_present_min_level justice_court great_law_court and not is_player`
-- -16 taxable income — only when `size10 and building_present_min_level justice_court great_law_court and not is_player`
 
 </details>
 
@@ -266,7 +236,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 
 
 <details>
-<summary>What the shorthands in those conditions stand for (19)</summary>
+<summary>What the shorthands in those conditions stand for (9)</summary>
 
 | Shorthand | Stands for |
 |---|---|
@@ -277,17 +247,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | `no_other_civic` | `no_building_tagged civic queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `paper_resource` | `resource papyrus or hidden_resource papyrus_supply_built factionwide or hidden_resource hides_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
-| `size1` | `major_event "empire_size1"` |
-| `size10` | `major_event "empire_size10"` |
-| `size2` | `major_event "empire_size2"` |
-| `size3` | `major_event "empire_size3"` |
-| `size4` | `major_event "empire_size4"` |
-| `size5` | `major_event "empire_size5"` |
-| `size6` | `major_event "empire_size6"` |
-| `size7` | `major_event "empire_size7"` |
-| `size8` | `major_event "empire_size8"` |
-| `size9` | `major_event "empire_size9"` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `written_law_factions` | `factions { carthaginian, eastern, anatolian, egyptian, iranian, indian, greek, w_hellenistic, e_hellenistic, roman, iberian, }` |
 
 </details>

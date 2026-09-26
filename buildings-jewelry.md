@@ -54,7 +54,7 @@ The cameo, a method of carving a layered gem with a raised relief of contrasting
 - the region has the gemstones resource — or — the region has the gold resource — or — the region has the silver resource
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market trader and nobuilding and no_other_heavy_ind and requires_gov and resource gemstones or resource gold or resource silver`
 
@@ -107,7 +107,7 @@ Whether it's a crown for the Basileus or a ring for his favorite champion, each 
 - the region has the gemstones resource — or — the region has the gold resource — or — the region has the silver resource
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and no_other_heavy_ind and requires_gov and resource gemstones or resource gold or resource silver`
 
@@ -116,10 +116,10 @@ Whether it's a crown for the Basileus or a ring for his favorite champion, each 
 **What it does**
 
 - +1 public order (happiness)
-- -1 population growth _(player only)_
+- -1 population growth
 
 <details>
-<summary>Show 7 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
 
 - +3 trade income — only when `not jeweller_primary_resource and jeweller_secondary_resource`
 - +3 trade income — only when `jeweller_primary_resource and not jeweller_secondary_resource`
@@ -127,7 +127,6 @@ Whether it's a crown for the Basileus or a ring for his favorite champion, each 
 - No additional trade bonus due to only base jewellery resources: gold, silver, elephants (ivory). But no decoration jewellery resources: gemstones, amber, glass — only when `jeweller_primary_resource and not jeweller_secondary_resource`
 - No additional trade bonus due to only decoration jewellery resources: gemstones, amber, glass. But no base jewellery resources: gold, silver, elephants (ivory) — only when `not jeweller_primary_resource and jeweller_secondary_resource`
 - Additional trade bonus due to both base jewellery resources: gold, silver, elephants (ivory), and decoration jewellery resources: gemstones, amber, glass — only when `jeweller_primary_resource and jeweller_secondary_resource`
-- -1 population growth — only when `not is_player and building_present_min_level jewelry jewelry_2`
 
 </details>
 
@@ -164,7 +163,7 @@ The jeweller isn’t just making baubles; they’re making statements.
 - the region has the gemstones resource — or — the region has the gold resource — or — the region has the silver resource
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market forum and nobuilding and no_other_heavy_ind and requires_gov and resource gemstones or resource gold or resource silver`
 
@@ -173,10 +172,10 @@ The jeweller isn’t just making baubles; they’re making statements.
 **What it does**
 
 - +2 public order (happiness)
-- -2 population growth _(player only)_
+- -2 population growth
 
 <details>
-<summary>Show 7 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
 
 - +4 trade income — only when `not jeweller_primary_resource and jeweller_secondary_resource`
 - +4 trade income — only when `jeweller_primary_resource and not jeweller_secondary_resource`
@@ -184,7 +183,6 @@ The jeweller isn’t just making baubles; they’re making statements.
 - No additional trade bonus due to only base jewellery resources: gold, silver, elephants (ivory). But no decoration jewellery resources: gemstones, amber, glass — only when `jeweller_primary_resource and not jeweller_secondary_resource`
 - No additional trade bonus due to only decoration jewellery resources: gemstones, amber, glass. But no base jewellery resources: gold, silver, elephants (ivory) — only when `not jeweller_primary_resource and jeweller_secondary_resource`
 - Additional trade bonus due to both base jewellery resources: gold, silver, elephants (ivory), and decoration jewellery resources: gemstones, amber, glass — only when `jeweller_primary_resource and jeweller_secondary_resource`
-- -2 population growth — only when `not is_player and building_present_min_level jewelry jewelry_3`
 
 </details>
 
@@ -220,7 +218,7 @@ This region now supplies your capital with the most elaborated pieces of jewellr
 - the region has the gemstones resource — or — the region has the gold resource — or — the region has the silver resource
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market great_forum and nobuilding and not_jewelry_supply_built and direct_govs and resource gemstones or resource gold or resource silver`
 
@@ -229,11 +227,11 @@ This region now supplies your capital with the most elaborated pieces of jewellr
 **What it does**
 
 - +2 public order (happiness)
-- -2 population growth _(player only)_
+- -2 population growth
 - (Capital) Trade bonus: +20%
 
 <details>
-<summary>Show 7 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
 
 - +5 trade income — only when `not jeweller_primary_resource and jeweller_secondary_resource`
 - +5 trade income — only when `jeweller_primary_resource and not jeweller_secondary_resource`
@@ -241,7 +239,6 @@ This region now supplies your capital with the most elaborated pieces of jewellr
 - No additional trade bonus due to only base jewellery resources: gold, silver, elephants (ivory). But no decoration jewellery resources: gemstones, amber, glass — only when `jeweller_primary_resource and not jeweller_secondary_resource`
 - No additional trade bonus due to only decoration jewellery resources: gemstones, amber, glass. But no base jewellery resources: gold, silver, elephants (ivory) — only when `not jeweller_primary_resource and jeweller_secondary_resource`
 - Additional trade bonus due to both base jewellery resources: gold, silver, elephants (ivory), and decoration jewellery resources: gemstones, amber, glass — only when `jeweller_primary_resource and jeweller_secondary_resource`
-- -2 population growth — only when `not is_player and building_present_min_level jewelry jewelry_3`
 
 </details>
 
@@ -257,7 +254,7 @@ This region now supplies your capital with the most elaborated pieces of jewellr
 | `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_jewelry_supply_built` | `not hidden_resource jewelry_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

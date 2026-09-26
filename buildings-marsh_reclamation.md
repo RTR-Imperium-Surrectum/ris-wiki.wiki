@@ -53,7 +53,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - `faction_marsh_reclaim_farming`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and hidden_resource wetlands and not_extreme_cold and faction_marsh_reclaim_farming`
 
@@ -62,13 +62,12 @@ Tip: put any building in the building queue (and only that one) and look at the 
 **What it does**
 
 - +1 farming level
-- -2 taxable income _(player only)_
+- -2 taxable income
 
 <details>
-<summary>Show 5 effects that apply only in the circumstances shown</summary>
+<summary>Show 4 effects that apply only in the circumstances shown</summary>
 
 - +1 trade income — only when `resource fruits or resource hemp or resource flax or resource papyrus or resource wine or resource olive_oil or resource cotton`
-- -2 taxable income — only when `not is_player and building_present_min_level marsh_reclamation drainage_canals`
 - From tier 2 onwards this line will gain +1 farming due to resource: grain — only when `resource grain`
 - From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when `sulphur_building_supply and not resource grain`
 - Trade bonus due to resources: fruits, hemp, papyrus, flax, grapes, olives, cotton — only when `resource fruits or resource hemp or resource flax or resource papyrus or resource wine or resource olive_oil or resource cotton`
@@ -108,7 +107,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - `faction_marsh_reclaim_farming`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and hidden_resource wetlands and not_extreme_cold and faction_marsh_reclaim_farming`
 
@@ -116,17 +115,15 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **What it does**
 
-- -1 population growth _(player only)_
-- -4 taxable income _(player only)_
+- -1 population growth
+- -4 taxable income
 
 <details>
-<summary>Show 8 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
 
 - +3 farming level — only when `not resource grain`
 - +4 farming level — only when `resource grain`
-- -1 population growth — only when `not is_player and building_present_min_level marsh_reclamation reclamation_dike`
 - +1 trade income — only when `resource fruits or resource hemp or resource flax or resource papyrus or resource wine or resource olive_oil or resource cotton`
-- -4 taxable income — only when `not is_player and building_present_min_level marsh_reclamation reclamation_dike`
 - Additional +1 farming due to resource: grain — only when `resource grain`
 - From tier 3 onwards this line will gain +1 farming due to resource: sulphur — only when `sulphur_building_supply and not resource grain`
 - Trade bonus due to resources: fruits, hemp, papyrus, flax, grapes, olives, cotton — only when `resource fruits or resource hemp or resource flax or resource papyrus or resource wine or resource olive_oil or resource cotton`
@@ -166,7 +163,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - `faction_marsh_reclaim_farming`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and hidden_resource wetlands and not_extreme_cold and faction_marsh_reclaim_farming`
 
@@ -174,17 +171,15 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **What it does**
 
-- -1 population growth _(player only)_
-- -6 taxable income _(player only)_
+- -1 population growth
+- -6 taxable income
 
 <details>
-<summary>Show 7 effects that apply only in the circumstances shown</summary>
+<summary>Show 5 effects that apply only in the circumstances shown</summary>
 
 - +5 farming level — only when `not resource grain and not sulphur_building_supply`
 - +6 farming level — only when `resource grain or sulphur_building_supply`
-- -1 population growth — only when `not is_player and building_present_min_level marsh_reclamation polder_system`
 - +1 trade income — only when `resource fruits or resource hemp or resource flax or resource papyrus or resource wine or resource olive_oil or resource cotton`
-- -6 taxable income — only when `not is_player and building_present_min_level marsh_reclamation polder_system`
 - Additional +1 farming due to resources: grain, sulphur — only when `resource grain or sulphur_building_supply`
 - Trade bonus due to resources: fruits, hemp, papyrus, flax, grapes, olives, cotton — only when `resource fruits or resource hemp or resource flax or resource papyrus or resource wine or resource olive_oil or resource cotton`
 
@@ -223,7 +218,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - `faction_marsh_reclaim_farming`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and hidden_resource wetlands and not_extreme_cold and faction_marsh_reclaim_farming`
 
@@ -231,17 +226,16 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **What it does**
 
-- -2 population growth _(player only)_
-- -8 taxable income _(player only)_
+- -2 population growth
+- -8 taxable income
 
 <details>
-<summary>Show 9 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in the circumstances shown</summary>
 
 - +9 farming level — only when `not resource grain and not sulphur_building_supply`
 - +10 farming level — only when `resource grain or sulphur_building_supply`
-- -2 population growth — only when `is_player and building_present_min_level marsh_reclamation imperial_drainage`
+- -2 population growth — only when `building_present_min_level marsh_reclamation imperial_drainage`
 - +1 trade income — only when `resource fruits or resource hemp or resource flax or resource papyrus or resource wine or resource olive_oil or resource cotton`
-- -8 taxable income — only when `not is_player and building_present_min_level marsh_reclamation imperial_drainage`
 - +5 taxable income — only when `slave_trade_building_supply`
 - Additional +1 farming due to resources: grain, sulphur — only when `resource grain or sulphur_building_supply`
 - Trade bonus due to resources: fruits, hemp, papyrus, flax, grapes, olives, cotton — only when `resource fruits or resource hemp or resource flax or resource papyrus or resource wine or resource olive_oil or resource cotton`
@@ -283,7 +277,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 - `faction_marsh_reclaim_farming`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and hidden_resource wetlands and not_extreme_cold and faction_marsh_reclaim_farming`
 
@@ -292,20 +286,17 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 **What it does**
 
 - +1 population health
-- -5 population growth _(player only)_
-- -8 taxable income _(player only)_
-- -2 public order (happiness) _(player only)_
+- -5 population growth
+- -8 taxable income
+- -2 public order (happiness)
 - Wetlands penalty to health is now reduced due to advanced reclamation
 
 <details>
-<summary>Show 10 effects that apply only in the circumstances shown</summary>
+<summary>Show 7 effects that apply only in the circumstances shown</summary>
 
 - +12 farming level — only when `not resource grain and not sulphur_building_supply`
 - +13 farming level — only when `resource grain or sulphur_building_supply`
-- -5 population growth — only when `not is_player and building_present_min_level marsh_reclamation great_polders`
 - +2 trade income — only when `resource fruits or resource hemp or resource flax or resource papyrus or resource wine or resource olive_oil or resource cotton`
-- -8 taxable income — only when `not is_player and building_present_min_level marsh_reclamation imperial_drainage`
-- -2 public order (happiness) — only when `not is_player and building_present_min_level marsh_reclamation imperial_drainage`
 - +10 taxable income — only when `slave_trade_building_supply`
 - Additional +1 farming due to resources: grain, sulphur — only when `resource grain or sulphur_building_supply`
 - Trade bonus due to resources: fruits, hemp, papyrus, flax, grapes, olives, cotton — only when `resource fruits or resource hemp or resource flax or resource papyrus or resource wine or resource olive_oil or resource cotton`
@@ -323,7 +314,7 @@ _Wording varies by culture: 2 versions of this description exist in the game fil
 | `no_other_farm` | `no_building_tagged food queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_extreme_cold` | `not hidden_resource sub_artic and not hidden_resource alpine` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `slave_trade_building_supply` | `resource slave_trade or hidden_resource slave_supply_built factionwide` |
 | `sulphur_building_supply` | `hidden_resource sulphur_supply_built factionwide` |
 

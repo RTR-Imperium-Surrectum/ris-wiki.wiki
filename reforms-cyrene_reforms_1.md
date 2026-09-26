@@ -20,9 +20,9 @@ The game checks this at the end of every round.
 
 **2 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Libyan Phalangites](/Tarnholm/ris-wiki/wiki/units-libyan_phalangites) | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene), [Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt), [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) | |
-| [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | |
+| Unit | Who can raise it |
+|---|---|
+| [Libyan Phalangites](/Tarnholm/ris-wiki/wiki/units-libyan_phalangites) | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene), [Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt), [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

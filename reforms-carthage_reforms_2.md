@@ -51,9 +51,9 @@ The game checks this at the end of every round.
 
 **2 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [African Infantry](/Tarnholm/ris-wiki/wiki/units-african_infantry) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage), [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) | |
-| [Carthaginian Lonchophoroi](/Tarnholm/ris-wiki/wiki/units-carthaginian_lonchophoroi) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage), [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) | |
+| Unit | Who can raise it |
+|---|---|
+| [African Infantry](/Tarnholm/ris-wiki/wiki/units-african_infantry) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage), [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) |
+| [Carthaginian Lonchophoroi](/Tarnholm/ris-wiki/wiki/units-carthaginian_lonchophoroi) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage), [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -20,8 +20,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Carthaginian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-carthaginian_thureophoroi) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage), [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) | |
+| Unit | Who can raise it |
+|---|---|
+| [Carthaginian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-carthaginian_thureophoroi) | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage), [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

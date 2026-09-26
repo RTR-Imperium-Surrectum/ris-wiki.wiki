@@ -34,7 +34,7 @@ This place is where iron gets beaten into submission, shaped into anything from 
 - the region has the iron resource and Mines (Industry) at Deep Mining Complex (Industry) or above is built here (`iron_exports_mine`) — or — the region has the hidden resource `iron_trade_centre` and Trade Port at Trade Port or above is built here (`iron_exports_locations`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and direct_govs and no_other_metals and not_iron_supply_built and iron_exports_mine or iron_exports_locations`
 
@@ -53,29 +53,29 @@ This place is where iron gets beaten into submission, shaped into anything from 
 
 - -2 public order (happiness) — only when `not hidden_resource iron_trade_centre`
 - -1 population growth — only when `not hidden_resource iron_trade_centre`
-- mine resource +3 — only when `not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from coal: +15 per turn — only when `resource coal and hidden_resource qty_coal_1 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from coal: +30 per turn — only when `resource coal and hidden_resource qty_coal_2 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from copper: +30 per turn — only when `resource copper and hidden_resource qty_copper_1 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from copper: +60 per turn — only when `resource copper and hidden_resource qty_copper_2 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from copper: +90 per turn — only when `resource copper and hidden_resource qty_copper_3 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from copper: +120 per turn — only when `resource copper and hidden_resource qty_copper_4 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from gold: +45 per turn — only when `resource gold and hidden_resource qty_gold_1 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from gold: +90 per turn — only when `resource gold and hidden_resource qty_gold_2 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from gold: +135 per turn — only when `resource gold and hidden_resource qty_gold_3 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from iron: +15 per turn — only when `resource iron and hidden_resource qty_iron_1 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from iron: +30 per turn — only when `resource iron and hidden_resource qty_iron_2 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from iron: +45 per turn — only when `resource iron and hidden_resource qty_iron_3 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from iron: +60 per turn — only when `resource iron and hidden_resource qty_iron_4 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from iron: +75 per turn — only when `resource iron and hidden_resource qty_iron_5 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from lead: +15 per turn — only when `resource lead and hidden_resource qty_lead_1 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from lead: +30 per turn — only when `resource lead and hidden_resource qty_lead_2 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from lead: +45 per turn — only when `resource lead and hidden_resource qty_lead_3 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from silver: +45 per turn — only when `resource silver and hidden_resource qty_silver_1 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from silver: +90 per turn — only when `resource silver and hidden_resource qty_silver_2 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from silver: +135 per turn — only when `resource silver and hidden_resource qty_silver_3 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from tin: +30 per turn — only when `resource tin and hidden_resource qty_tin_1 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
-- Mining income from tin: +60 per turn — only when `resource tin and hidden_resource qty_tin_2 and not no_other_government and is_player and not hidden_resource iron_trade_centre`
+- mine resource +3 — only when `not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from coal: +15 per turn — only when `resource coal and hidden_resource qty_coal_1 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from coal: +30 per turn — only when `resource coal and hidden_resource qty_coal_2 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from copper: +30 per turn — only when `resource copper and hidden_resource qty_copper_1 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from copper: +60 per turn — only when `resource copper and hidden_resource qty_copper_2 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from copper: +90 per turn — only when `resource copper and hidden_resource qty_copper_3 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from copper: +120 per turn — only when `resource copper and hidden_resource qty_copper_4 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from gold: +45 per turn — only when `resource gold and hidden_resource qty_gold_1 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from gold: +90 per turn — only when `resource gold and hidden_resource qty_gold_2 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from gold: +135 per turn — only when `resource gold and hidden_resource qty_gold_3 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from iron: +15 per turn — only when `resource iron and hidden_resource qty_iron_1 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from iron: +30 per turn — only when `resource iron and hidden_resource qty_iron_2 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from iron: +45 per turn — only when `resource iron and hidden_resource qty_iron_3 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from iron: +60 per turn — only when `resource iron and hidden_resource qty_iron_4 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from iron: +75 per turn — only when `resource iron and hidden_resource qty_iron_5 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from lead: +15 per turn — only when `resource lead and hidden_resource qty_lead_1 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from lead: +30 per turn — only when `resource lead and hidden_resource qty_lead_2 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from lead: +45 per turn — only when `resource lead and hidden_resource qty_lead_3 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from silver: +45 per turn — only when `resource silver and hidden_resource qty_silver_1 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from silver: +90 per turn — only when `resource silver and hidden_resource qty_silver_2 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from silver: +135 per turn — only when `resource silver and hidden_resource qty_silver_3 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from tin: +30 per turn — only when `resource tin and hidden_resource qty_tin_1 and not no_other_government and not hidden_resource iron_trade_centre`
+- Mining income from tin: +60 per turn — only when `resource tin and hidden_resource qty_tin_2 and not no_other_government and not hidden_resource iron_trade_centre`
 
 </details>
 

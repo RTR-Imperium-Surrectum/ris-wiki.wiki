@@ -23,8 +23,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Illyrian Epilektoi](/Tarnholm/ris-wiki/wiki/units-illyrian_spearmen) | [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei), [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom), [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae), [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) | |
+| Unit | Who can raise it |
+|---|---|
+| [Illyrian Epilektoi](/Tarnholm/ris-wiki/wiki/units-illyrian_spearmen) | [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei), [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom), [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae), [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

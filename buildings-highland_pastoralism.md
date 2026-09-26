@@ -50,7 +50,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - the region has the hidden resource `mountains` — or — the region has the hidden resource `mountain_valley` — or — the region has the hidden resource `hills` — or — the region has the hidden resource `plateau` — or — the region has the hidden resource `karst_terrain` (`highland_pastoralism_chain`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and highland_pastoralism_chain`
 
@@ -58,14 +58,13 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **What it does**
 
-- -1 population growth _(player only)_
+- -1 population growth
 
 <details>
-<summary>Show 7 effects that apply only in the circumstances shown</summary>
+<summary>Show 6 effects that apply only in the circumstances shown</summary>
 
 - +2 farming level — only when `not resource sheep and not resource livestock`
 - +3 farming level — only when `resource sheep or resource livestock`
-- -1 population growth — only when `not is_player and building_present_min_level highland_pastoralism slope_herding`
 - +1 trade income — only when `highland_trade_animals`
 - Additional +1 farming due to resources: livestock, sheep — only when `resource sheep or resource livestock`
 - Trade bonus 10% due to resources: livestock, sheep, honey, medicinal herbs&perfumes — only when `highland_trade_animals`
@@ -104,7 +103,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - the region has the hidden resource `mountains` — or — the region has the hidden resource `mountain_valley` — or — the region has the hidden resource `hills` — or — the region has the hidden resource `plateau` — or — the region has the hidden resource `karst_terrain` (`highland_pastoralism_chain`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and highland_pastoralism_chain`
 
@@ -112,14 +111,13 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **What it does**
 
-- -1 population growth _(player only)_
+- -1 population growth
 
 <details>
-<summary>Show 9 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in the circumstances shown</summary>
 
 - +3 farming level — only when `not resource sheep and not resource livestock`
 - +4 farming level — only when `resource sheep or resource livestock`
-- -1 population growth — only when `not is_player and building_present_min_level highland_pastoralism highland_pasturing`
 - +1 trade income — only when `salt_building_supply and not highland_trade_animals`
 - +1 trade income — only when `not salt_building_supply and highland_trade_animals`
 - +2 trade income — only when `salt_building_supply and highland_trade_animals`
@@ -160,7 +158,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - the region has the hidden resource `mountains` — or — the region has the hidden resource `mountain_valley` — or — the region has the hidden resource `hills` — or — the region has the hidden resource `plateau` — or — the region has the hidden resource `karst_terrain` (`highland_pastoralism_chain`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and highland_pastoralism_chain`
 
@@ -168,14 +166,13 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **What it does**
 
-- -2 population growth _(player only)_
+- -2 population growth
 
 <details>
-<summary>Show 9 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in the circumstances shown</summary>
 
 - +5 farming level — only when `not resource sheep and not resource livestock`
 - +6 farming level — only when `resource sheep or resource livestock`
-- -2 population growth — only when `not is_player and building_present_min_level highland_pastoralism transhumance`
 - +1 trade income — only when `salt_building_supply and not highland_trade_animals`
 - +1 trade income — only when `not salt_building_supply and highland_trade_animals`
 - +2 trade income — only when `salt_building_supply and highland_trade_animals`
@@ -218,7 +215,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 - `faction_highland_farming`
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `nobuilding and requires_gov and no_other_farm and highland_pastoralism_chain and not_karst_terrain and not_plateau and faction_highland_farming`
 
@@ -226,14 +223,13 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 **What it does**
 
-- -4 population growth _(player only)_
+- -4 population growth
 
 <details>
-<summary>Show 9 effects that apply only in the circumstances shown</summary>
+<summary>Show 8 effects that apply only in the circumstances shown</summary>
 
 - +7 farming level — only when `not resource sheep and not resource livestock`
 - +8 farming level — only when `resource sheep or resource livestock`
-- -4 population growth — only when `not is_player and building_present_min_level highland_pastoralism great_droveways`
 - +1 trade income — only when `salt_building_supply and not highland_trade_animals`
 - +2 trade income — only when `not salt_building_supply and highland_trade_animals`
 - +3 trade income — only when `salt_building_supply and highland_trade_animals`
@@ -256,7 +252,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 | `nobuilding` | `not hidden_resource nobuild` |
 | `not_karst_terrain` | `not hidden_resource karst_terrain` |
 | `not_plateau` | `not hidden_resource plateau` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `salt_building_supply` | `resource salt or hidden_resource salt_supply_built factionwide` |
 
 </details>

@@ -50,7 +50,7 @@ _Wording varies by culture: 3 versions of this description exist in the game fil
 - Not Homeland region
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and gov_tier_2 and nobuilding and not_homeland`
 
@@ -154,7 +154,7 @@ _Wording varies by culture: 4 versions of this description exist in the game fil
 - the region does not have the hidden resource `arid` (`not_arid`) — or — the region has the hidden resource `irrigation_river` — or — the region has the hidden resource `irrigation_springs` — or — the region has the hidden resource `irrigation_lake` — or — the region has the hidden resource `irrigation_oasis` (`water`)
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and gov_tier_3 and nobuilding and not_homeland and not_desert and not_mountains and not_extreme_cold and not_arid or water`
 

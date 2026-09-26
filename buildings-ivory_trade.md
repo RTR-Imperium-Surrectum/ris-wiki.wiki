@@ -49,7 +49,7 @@ Ivory is the symbol of wealth and status; every gleaming tusk whispers of audaci
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market trader and nobuilding and resource elephants and no_other_rural_exploits and requires_gov`
 
@@ -87,7 +87,7 @@ Sculptures of mythic heroes, divine figures, and luxurious ornaments emerge from
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and resource elephants and requires_gov`
 
@@ -124,7 +124,7 @@ Ivory has a way of proclaiming status, and the more a patron spends, the more th
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market forum and nobuilding and resource elephants and requires_gov`
 
@@ -142,7 +142,7 @@ Ivory has a way of proclaiming status, and the more a patron spends, the more th
 |---|---|
 | `no_other_rural_exploits` | `no_building_tagged rural_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

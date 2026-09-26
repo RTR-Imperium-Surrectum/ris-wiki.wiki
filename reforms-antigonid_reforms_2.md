@@ -20,8 +20,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Kestros Slingers](/Tarnholm/ris-wiki/wiki/units-kestros_slingers) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | |
+| Unit | Who can raise it |
+|---|---|
+| [Kestros Slingers](/Tarnholm/ris-wiki/wiki/units-kestros_slingers) | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

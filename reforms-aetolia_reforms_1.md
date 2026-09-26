@@ -44,9 +44,9 @@ The game checks this at the end of every round.
 
 **2 units can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Aitolian Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aitolian_aspidophoroi) | [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) | |
-| [Aitolian Thorakitai](/Tarnholm/ris-wiki/wiki/units-aitolian_thorakitai) | [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) | |
+| Unit | Who can raise it |
+|---|---|
+| [Aitolian Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aitolian_aspidophoroi) | [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) |
+| [Aitolian Thorakitai](/Tarnholm/ris-wiki/wiki/units-aitolian_thorakitai) | [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

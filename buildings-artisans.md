@@ -47,7 +47,7 @@ The workers here have even developed the unique skill of looking extremely busy 
 - the region has the iron resource — or — anywhere in your empire has the hidden resource `iron_supply_built` (`iron_building_supply`) — or — the region has the tin resource — or — the region has the copper resource — or — the region has the lead resource
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market trader and nobuilding and no_other_heavy_ind and requires_gov and iron_building_supply or resource tin or resource copper or resource lead`
 
@@ -55,11 +55,11 @@ The workers here have even developed the unique skill of looking extremely busy 
 
 **What it does**
 
-- -1 population growth _(player only)_
-- -1 public order (happiness) _(player only)_
+- -1 population growth
+- -1 public order (happiness)
 
 <details>
-<summary>Show 11 effects that apply only in the circumstances shown</summary>
+<summary>Show 9 effects that apply only in the circumstances shown</summary>
 
 - +8 taxable income — only when `not iron_building_supply and not lead_building_supply`
 - +10 taxable income — only when `iron_building_supply or lead_building_supply`
@@ -70,8 +70,6 @@ The workers here have even developed the unique skill of looking extremely busy 
 - Additional trade bonus due to resources: tin or copper (Having both tin and copper stacks)(both can be supplied factionwide) — only when `tin_building_supply and not copper_building_supply`
 - Additional trade bonus due to resources: tin or copper (Having both tin and copper stacks)(both can be supplied factionwide) — only when `not tin_building_supply and copper_building_supply`
 - Maximum trade bonus due to both resources required for bronze: tin and copper — only when `tin_building_supply and copper_building_supply`
-- -1 population growth — only when `building_present_min_level artisans artisans and not is_player`
-- -1 public order (happiness) — only when `building_present_min_level artisans artisans and not is_player`
 
 </details>
 
@@ -106,7 +104,7 @@ Our master craftsmen can transform a lump of imported copper into objects so bea
 - the region has the iron resource — or — the region has the tin resource — or — the region has the copper resource — or — the region has the lead resource
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and no_other_heavy_ind and requires_gov and resource iron or resource tin or resource copper or resource lead`
 
@@ -114,11 +112,11 @@ Our master craftsmen can transform a lump of imported copper into objects so bea
 
 **What it does**
 
-- -1 population growth _(player only)_
-- -2 public order (happiness) _(player only)_
+- -1 population growth
+- -2 public order (happiness)
 
 <details>
-<summary>Show 12 effects that apply only in the circumstances shown</summary>
+<summary>Show 10 effects that apply only in the circumstances shown</summary>
 
 - +12 taxable income — only when `not iron_building_supply and not lead_building_supply`
 - +16 taxable income — only when `iron_building_supply or lead_building_supply`
@@ -130,8 +128,6 @@ Our master craftsmen can transform a lump of imported copper into objects so bea
 - Additional trade bonus due to resources: tin or copper (Having both tin and copper stacks)(both can be supplied factionwide) — only when `tin_building_supply and not copper_building_supply`
 - Additional trade bonus due to resources: tin or copper (Having both tin and copper stacks)(both can be supplied factionwide) — only when `not tin_building_supply and copper_building_supply`
 - Maximum trade bonus due to both resources required for bronze: tin and copper — only when `tin_building_supply and copper_building_supply`
-- -1 population growth — only when `building_present_min_level artisans artisans+1 and not is_player`
-- -2 public order (happiness) — only when `building_present_min_level artisans artisans+1 and not is_player`
 
 </details>
 
@@ -165,7 +161,7 @@ The regional governor recently attempted to tax our profits at a higher rate but
 - the region has the iron resource — or — the region has the tin resource — or — the region has the copper resource — or — the region has the lead resource
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market forum and nobuilding and no_other_heavy_ind and requires_gov and resource iron or resource tin or resource copper or resource lead`
 
@@ -173,11 +169,11 @@ The regional governor recently attempted to tax our profits at a higher rate but
 
 **What it does**
 
-- -2 population growth _(player only)_
-- -4 public order (happiness) _(player only)_
+- -2 population growth
+- -4 public order (happiness)
 
 <details>
-<summary>Show 12 effects that apply only in the circumstances shown</summary>
+<summary>Show 10 effects that apply only in the circumstances shown</summary>
 
 - +18 taxable income — only when `not iron_building_supply and not lead_building_supply`
 - +24 taxable income — only when `iron_building_supply or lead_building_supply`
@@ -189,8 +185,6 @@ The regional governor recently attempted to tax our profits at a higher rate but
 - Additional trade bonus due to resources: tin or copper (Having both tin and copper stacks)(both can be supplied factionwide) — only when `tin_building_supply and not copper_building_supply`
 - Additional trade bonus due to resources: tin or copper (Having both tin and copper stacks)(both can be supplied factionwide) — only when `not tin_building_supply and copper_building_supply`
 - Maximum trade bonus due to both resources required for bronze: tin and copper — only when `tin_building_supply and copper_building_supply`
-- -2 population growth — only when `building_present_min_level artisans artisans+2 and not is_player`
-- -4 public order (happiness) — only when `building_present_min_level artisans artisans+2 and not is_player`
 
 </details>
 
@@ -205,7 +199,7 @@ The regional governor recently attempted to tax our profits at a higher rate but
 | `lead_building_supply` | `resource lead or hidden_resource lead_supply_built factionwide` |
 | `no_other_heavy_ind` | `no_building_tagged heavy_ind queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 | `tin_building_supply` | `resource tin or hidden_resource tin_supply_built factionwide` |
 
 </details>

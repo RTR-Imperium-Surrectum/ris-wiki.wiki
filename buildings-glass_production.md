@@ -50,7 +50,7 @@ The work is risky, but for the artisan, each glass is a small victory against th
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market trader and nobuilding and resource glass and no_other_urban_exploits and requires_gov`
 
@@ -92,7 +92,7 @@ Soon, nobles and merchants alike will clamour to toast in glasses so fine, they 
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and resource glass and requires_gov`
 
@@ -136,7 +136,7 @@ This region is now famed for its glassware, known throughout the world for its c
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `advanced_crafts_factions and building_present_min_level market forum and nobuilding and resource glass and requires_gov`
 
@@ -177,7 +177,7 @@ This region may be humble, but its glass is priceless, attracting a price as mag
 - Government Building
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `advanced_crafts_factions and building_present_min_level market great_forum and nobuilding and resource glass and requires_gov`
 
@@ -196,7 +196,7 @@ This region may be humble, but its glass is priceless, attracting a price as mag
 | `advanced_crafts_factions` | `factions { carthaginian, eastern, anatolian, egyptian, iranian, indian, greek, w_hellenistic, e_hellenistic, roman, ethiopian, arab, libyan, iberian, }` |
 | `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 

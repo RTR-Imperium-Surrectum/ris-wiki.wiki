@@ -20,8 +20,8 @@ The game checks this at the end of every round.
 
 **1 unit can be recruited once it fires:**
 
-| Unit | Who can raise it | |
-|---|---|---|
-| [Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | |
+| Unit | Who can raise it |
+|---|---|
+| [Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

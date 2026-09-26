@@ -49,7 +49,7 @@ Who knows? Someday, these humble weavers may cloth kings!
 - the region has the sheep resource — or — the region has the flax resource — or — the region has the cotton resource
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market trader and nobuilding and no_other_urban_exploits and requires_gov and resource sheep or resource flax or resource cotton`
 
@@ -92,7 +92,7 @@ With each bolt of cloth, we gain not only warmth but reputation, and every threa
 - the region has the sheep resource — or — the region has the flax resource — or — the region has the cotton resource
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market market and nobuilding and requires_gov and resource sheep or resource flax or resource cotton`
 
@@ -142,7 +142,7 @@ As the many looms keep pace with demand, every fine thread spun adds to the allu
 - the region has the sheep resource — or — the region has the flax resource — or — the region has the cotton resource
 
 <details>
-<summary>Show the condition as the game files write it</summary>
+<summary>Show the condition as the game files write it (the player's part)</summary>
 
 - `factions { all, } and building_present_min_level market forum and nobuilding and requires_gov and resource sheep or resource flax or resource cotton`
 
@@ -175,7 +175,7 @@ As the many looms keep pace with demand, every fine thread spun adds to the allu
 | `no_other_urban_exploits` | `no_building_tagged urban_exploits queued` |
 | `nobuilding` | `not hidden_resource nobuild` |
 | `purple_dye_building_supply` | `resource purple_dye or hidden_resource purple_dye_supply_built factionwide` |
-| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD or not is_player` |
+| `requires_gov` | `building_present governmentA or building_present governmentB or building_present governmentC or building_present governmentD` |
 
 </details>
 
