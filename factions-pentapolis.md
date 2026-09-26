@@ -90,6 +90,18 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Nikeratos | General | 37 |
 | Harmodios | Admiral | 33 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Military reforms
+
+The Pentapolis has one reform.
+
+**Pentapolis reform requirements:** Recruit 50 units.
+
+**Unlocks:** Tomian Epilektoi and Thracian Noble Cavalry
+
 ## Reforms
 
 - [Pan-Hellenic Military Innovations](/Tarnholm/ris-wiki/wiki/reforms-greeks_reforms)

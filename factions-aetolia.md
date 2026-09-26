@@ -99,6 +99,26 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Peithagoras | General | 30 |
 | Pleiston | Admiral | 32 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Special Mechanics
+
+Aetolia has a mercenary centre in Naupaktos, check its Region Information Building for more details.
+
+### Military reforms
+
+Aetolia has two reforms.
+
+**Aitolian reforms 1 requirements:** Have at least 1 large city
+
+**Unlocks:** Aitolian Aspidophoroi, Aitolian Thorakitai
+
+**Aitolian reforms 2 requirements:** Conquer a city in Crete.
+
+**Unlocks:** Neo-Cretan Archers
+
 ## Reforms
 
 - [Aitolian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_1)

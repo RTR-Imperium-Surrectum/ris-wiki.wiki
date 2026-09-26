@@ -72,6 +72,20 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Panes | General | 30 |
 | Aetor | General | 28 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Military reforms
+
+Dalmatian Thureophoroi reforms requirements: Have at least 1 large city.
+
+**Unlocks:** Dalmatian Thureophoroi
+
+**Illyrian Epilektoi reforms requirements:** Control 15 cities.
+
+**Unlocks:** Illyrian Epilektoi
+
 ## Reforms
 
 - [Illyrian Thureophoroi Cavalry Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_thureophoroi_cav_reform)

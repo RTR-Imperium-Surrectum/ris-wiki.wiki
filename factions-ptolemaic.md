@@ -429,6 +429,32 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Pythes | General | 32 |
 | Kraisis | General | 27 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Special Mechanics
+
+The Ptolemaics have three mercenary centres in Alexandria, Sidon and Halikarnassos, check its Region Information Buildings for more details.
+
+### Military reforms
+
+Ptolemaic Egypt can recruit egyptian basic units instead of greeks in egyptian lands.
+
+**Ptolemaic reforms 1 requirements:** own a huge city in Egyptian native lands.
+
+**Unlocks:** Ptolemaic Epilektoi, Machimoi Pikemen
+
+**Ptolemaic reforms 2 requirements:** Defeat the Egyptian revolt.
+
+**Unlocks:** Machimoi Cavalry, Machimoi Swordsmen
+
+**Ptolemaic reforms 3 requirements:** Have three units of Ptolemaic Cavalry of the Court
+
+**Unlocks:** Late Therapeia Cavalry, Ptolemaic Peltasts, Ptolemaic Thorakitai, Neo-Cretan Archers
+
+**Thracian Sica Cavalry Reform requirements:** 75 Turns
+
 ## Reforms
 
 - [Mobilization of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_1)

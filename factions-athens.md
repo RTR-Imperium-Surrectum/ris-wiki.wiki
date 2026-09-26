@@ -99,6 +99,26 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Kallimedes | General | 40 |
 | Sosistratos | Admiral | 40 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Special Mechanics
+
+Athens has a mercenary centre in the capital, check its Region Information Building for more details.
+
+### Military reforms
+
+Athens has two reforms.
+
+**Athenian reforms 1 requirements:** Control 10 cities
+
+**Unlocks:** Thureophoroi
+
+**Athenian reforms 2 requirements:** Have at least 1 huge city.
+
+**Unlocks:** Athenian Tarentine Cavalry, Aspidophoroi
+
 ## Reforms
 
 - [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-athens_reforms_1)

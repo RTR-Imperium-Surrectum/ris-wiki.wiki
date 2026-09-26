@@ -224,6 +224,30 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Hikkotimos | General | 32 |
 | Alkaios | Admiral | 20 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Special Mechanics
+
+The Antigonids have two mercenary centres in Pella and Corinth. Please check its Region Information Buildings for more details.
+
+### Military reforms
+
+The Antigonid Kingdom has three reforms.
+
+**Antigonid reforms 1 requirements:** Have at least 1 huge city
+
+**Unlocks:** Leukaspides, Trallian Infantry, Macedonian Aspidophoroi
+
+**Antigonid reforms 2 requirements:** Turn 100.
+
+**Unlocks:** Kestros Slingers
+
+**Thracian Sica Cavalry Reform requirements:** 75 Turns
+
+**Unlocks:** Thracian Sica Cavalry
+
 ## Reforms
 
 - [Macedonian Mercenary & Guard Reforms](/Tarnholm/ris-wiki/wiki/reforms-antigonid_reforms_1)

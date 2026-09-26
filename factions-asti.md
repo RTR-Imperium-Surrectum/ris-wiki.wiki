@@ -71,6 +71,22 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 |---|---|---:|
 | Sadalas | General | 36 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Special Mechanics
+
+The Asti have a mercenary centre in Kabyle, check its Region Information Building for more details.
+
+### Military reforms
+
+The Asti have one reform.
+
+**Thracian Sica Cavalry Reform requirements:** 75 Turns
+
+**Unlocks:** Thracian Sica Cavalry
+
 ## Reforms
 
 - [Thracian Sica Cavalry Reforms](/Tarnholm/ris-wiki/wiki/reforms-thracian_sica_cavalry_reforms)

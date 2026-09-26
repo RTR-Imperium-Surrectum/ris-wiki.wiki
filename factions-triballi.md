@@ -77,6 +77,18 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Rhaskos | General | 27 |
 | Ebryzelmis | General | 44 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Military reforms
+
+The Thracians have one reform.
+
+**Thracian Sica Cavalry Reform requirements:** 75 Turns
+
+**Unlocks:** Thracian Sica Cavalry
+
 ## Reforms
 
 Open to every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).

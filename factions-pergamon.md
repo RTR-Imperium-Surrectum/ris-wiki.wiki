@@ -95,6 +95,30 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Attalos | General | 30 |
 | Theos | Admiral | 36 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Special Mechanics
+
+Pergamon has a mercenary centre in the capital, check its Region Information Building for more details.
+
+### Military reforms
+
+Pergamon has three reforms.
+
+**Attalid reforms 1 requirements:** Own 30 units and be at war with the Seleucid Empire
+
+**Unlocks:** Mysian Javelinmen, Mysian Archers
+
+**Attalid reforms 2 requirements:** Control 25 cities.
+
+**Unlocks:** Pergamene Agema Phalangites, Aspidophoroi, Mysian Cavalry, Pergamene Thorakitai, Mysian Thureophoroi
+
+**Thracian Sica Cavalry Reform requirements:** 75 Turns
+
+**Unlocks:** Thracian Sica Cavalry
+
 ## Reforms
 
 - [Integration of the Mysians](/Tarnholm/ris-wiki/wiki/reforms-pergamon_reforms_1)

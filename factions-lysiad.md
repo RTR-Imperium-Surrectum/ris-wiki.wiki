@@ -71,6 +71,14 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Kleumachos | General | 45 |
 | Theophilos | General | 48 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Special Mechanics
+
+The Lysiad Kingdom can recruit Phrygian basic units instead of Greeks in Phrygian regions.
+
 ## Reforms
 
 - [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1)

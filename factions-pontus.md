@@ -103,6 +103,30 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Lotoxes | General | 46 |
 | Rostam | General | 23 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Special Mechanics
+
+Pontus has a mercenary centre in Amaseia, check its Region Information Building for more details.
+
+### Military reforms
+
+Pontus can recruit Greek units instead of Cappadocian in Creek settlements.
+
+**Pontus reforms 1 requirements:** Own 10 ships.
+
+**Unlocks:** Galato-Pontic Epibatai
+
+**Pontus reforms 2 requirements:** Own 25 cities
+
+**Unlocks:** Pontic General, Pontic Hetairoi, Pontic Chalkaspides, Pontic Aspidophoroi, Pontic Thorakitai, Pontic Guards, Freedmen Phalangites and enables recruitment of AOR phalangites
+
+**Pontus reforms 3 requirements:** five battles against Rome
+
+**Unlocks:** Imitation Legionaries
+
 ## Reforms
 
 - [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_1)

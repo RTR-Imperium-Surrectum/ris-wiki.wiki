@@ -548,6 +548,32 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Euthydemos | Admiral | 20 |
 | Attalos | Admiral | 20 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Special Mechanics
+
+The Seleucids have four mercenary centres in Seleucia, Antioch, Ekbatana and Sardis, check its Region Information Buildings for more details.
+
+### Military reforms
+
+The Seleucid Empire has four reforms.
+
+**Seleucid reforms 1 requirements:** recruit 14 mercenaries
+
+**Unlocks:** Chrysaspides, Seleucid Thorakitai, Neo-Cretan Archers
+
+**Seleucid reforms 2 requirements:** 5 battles against Parni
+
+**Unlocks:** Seleucid Cataphracts, Seleucid Late General
+
+**Seleucid reforms 3 requirements:** 5 battles against Rome and Romans must own at least 5 cities in Greece.
+
+**Unlocks:** Seleucid Argyraspides (Reform Swordsmen)
+
+**Thracian Sica Cavalry Reform requirements:** 75 Turns
+
 ## Reforms
 
 - [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1)

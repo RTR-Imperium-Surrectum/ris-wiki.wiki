@@ -77,6 +77,20 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Bardylis | General | 45 |
 | Times | General | 22 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Special Mechanics
+
+Dardania has a mercenary centre in Damastion, check its Region Information Building for more details.
+
+### Military reforms
+
+**Dardanian Pikemen reforms requirements:** 10 battles against Antigonids and controlling Bylazora, Stoboi and Skoupi.
+
+**Unlocks:** Dardanian Pikemen
+
 ## Reforms
 
 - [Illyrian Thureophoroi Cavalry Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_thureophoroi_cav_reform)

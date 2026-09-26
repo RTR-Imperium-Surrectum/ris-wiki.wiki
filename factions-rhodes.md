@@ -113,6 +113,26 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Agathokles | General | 60 |
 | Tereus | Admiral | 25 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Special Mechanics
+
+Rhodes has a mercenary centre in the capital, check its Region Information Building for more details.
+
+### Military reforms
+
+Rhodes has two reforms.
+
+**Rhodian reforms 1 requirements:** Own 4 minor cities
+
+**Unlocks:** Thureophoroi
+
+**Rhodian reforms 2 requirements:** Have at least 1 huge city.
+
+**Unlocks:** Aspidophoroi
+
 ## Reforms
 
 - [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-rhodes_reforms_1)

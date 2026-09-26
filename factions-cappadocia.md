@@ -106,6 +106,28 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Isokrates | General | 30 |
 | Apollonios | General | 47 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Special Mechanics
+
+Cappadocia has a mercenary centre in Mazaka, check its Region Information Building for more details.
+
+### Military reforms
+
+**Cappadocia reforms 1 requirements:** Fight 10 battles against Hellenistic or Greek factions.
+
+**Unlocks:** Cappadocian Thureophoroi
+
+**Cappadocia reforms 2 requirements:** 50 turns pass + take at least 5 settlements
+
+**Unlocks:** Cappadocian Heavy Skirmisher Cavalry
+
+**Cappadocia reforms 3 requirements:** Fight 50 battles
+
+**Unlocks:** Cappadocian Cataphracts; Cappadocian Noble Cavalry; Cappadocian Bodyguards (late)
+
 ## Reforms
 
 - [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-cappadocia_reforms_1)

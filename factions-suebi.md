@@ -95,6 +95,22 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Gaiobomarus | General | 17 |
 | Ricburgis | General | 32 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Military reforms
+
+The Semnones have two reforms.
+
+**Semnonian reforms 1 requirements:** Fight 25 battles against civilized factions.
+
+**Unlocks:** Warband (Frameae), Outsider Slinger Rabble, Mounted Warband (Frameae)
+
+**Suebian reforms 2 requirements:** Fight 50 battles against civilized factions.
+
+**Unlocks:** Bodyguard (Angons and Swords), Dismounted Bodyguard (Swords and Angons), Mounted Warband (Angons and Swords), Flying Warband (Angons and Spears), Warband (Angons and Swords)
+
 ## Reforms
 
 - [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1)

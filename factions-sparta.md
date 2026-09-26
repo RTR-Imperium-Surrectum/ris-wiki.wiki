@@ -95,6 +95,22 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Leonidas | General | 25 |
 | Kallon | Admiral | 36 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Special Mechanics
+
+Sparta has a mercenary centre in Gytheion, check its Region Information Building for more details.
+
+### Military reforms
+
+Sparta has one reform.
+
+**Spartan reforms requirements:** 47 turns and 15 battles against the Antigonids.
+
+**Unlocks:** Spartan Cavalry Bodyguard, Neodamodeis Phalangites, Perioikoi Phalangites, Spartan Euzonoi
+
 ## Reforms
 
 - [The Kleomenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-sparta_reforms_1)

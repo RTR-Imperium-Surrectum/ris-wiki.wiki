@@ -88,6 +88,18 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Naravas | General | 17 |
 | Muttines | General | 30 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Military reforms
+
+The Massylii have one reform.
+
+**Requirements:** 100 turns.
+
+**Unlocks:** Numidian Infantry
+
 ## Reforms
 
 - [Numidian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-massylii_reforms)

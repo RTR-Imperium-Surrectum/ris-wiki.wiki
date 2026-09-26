@@ -193,6 +193,18 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Manius | Admiral | 33 |
 | Lucius | Admiral | 33 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Military reforms
+
+Rome has one reform.
+
+**Roman reforms requirements:** Own 1 huge city in Italy.
+
+**Unlocks:** The Legions!
+
 ## Reforms
 
 - [A New Man: Gaius Marius](/Tarnholm/ris-wiki/wiki/reforms-marian_reforms) _(switched off)_

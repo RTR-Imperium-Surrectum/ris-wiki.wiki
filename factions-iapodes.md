@@ -72,6 +72,16 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Tarnis | General | 24 |
 | Eiotinios | General | 23 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Military reforms
+
+**Iapodian Swordsmen reforms requirements:** Control 3 celtic settlements.
+
+**Unlocks:** Iapodian Swordsmen
+
 ## Reforms
 
 - [Illyrian Thureophoroi Cavalry Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_thureophoroi_cav_reform)

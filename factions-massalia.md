@@ -93,6 +93,22 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Phokaios | General | 27 |
 | Pytheas | Admiral | 43 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Military reforms
+
+Massalia has two reforms.
+
+**Massaliote reforms 1 requirements:** Fight 10 battles
+
+**Unlocks:** Thureophoroi, Thureophoroi Cavalry
+
+**Massaliote reforms 2 requirements:** Own 15 cities.
+
+**Unlocks:** Massaliote Thorakitai
+
 ## Reforms
 
 - [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-massalia_reforms_1)

@@ -76,6 +76,14 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Chilon | General | 45 |
 | Demokrates | Admiral | 31 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Special Mechanics
+
+Elis has a mercenary centre in the capital, check its Region Information Building for more details.
+
 ## Reforms
 
 - [Pan-Hellenic Military Innovations](/Tarnholm/ris-wiki/wiki/reforms-greeks_reforms)

@@ -100,6 +100,26 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Aischriondas | General | 57 |
 | Kratyllos | General | 70 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Special Mechanics
+
+Boeotia has a mercenary centre in Thebes, check its Region Information Building for more details.
+
+### Military reforms
+
+Boeotia has two reforms.
+
+**Boeotian reforms 1 requirements:** Fight 20 battles.
+
+**Unlocks:** Agema of the Peltophoroi, Boiotian Peltophoroi, Boiotian Epilektoi
+
+**Boeotian reforms 2 requirements:** Have at least 1 huge city
+
+**Unlocks:** Aspidophoroi
+
 ## Reforms
 
 - [Boiotian Macedonian Reform](/Tarnholm/ris-wiki/wiki/reforms-boeotia_reforms_1)

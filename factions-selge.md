@@ -68,6 +68,22 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Kalchas | General | 44 |
 | Logbasis | General | 16 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Military reforms
+
+Selge has two reforms.
+
+**Selge reforms 1 requirements:** turn 30
+
+**Unlocks:** Pisidian Thureophoroi
+
+**Selge reforms 2 requirements:** fight 20 battles
+
+**Unlocks:** Aspidophoroi
+
 ## Reforms
 
 - [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-selge_reforms_1)

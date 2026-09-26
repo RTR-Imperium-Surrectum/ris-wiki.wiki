@@ -48,6 +48,22 @@ At peace with every other faction.
 
 Like every faction, it is also at war with the [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable), who hold every settlement no faction does.
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Special Mechanics
+
+Miletus has a mercenary centre in the capital, check its Region Information Building for more details.
+
+### Military reforms
+
+Miletus has one reform.
+
+**Miletus reforms requirements:** Recruit 4 greek archers or 2 cretan archers
+
+**Unlocks:** Milesian NeoCretan Archers
+
 ## Reforms
 
 - [Pan-Hellenic Military Innovations](/Tarnholm/ris-wiki/wiki/reforms-greeks_reforms)

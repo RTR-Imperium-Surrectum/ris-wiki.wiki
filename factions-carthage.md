@@ -250,6 +250,22 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Sakarbaal | General | 29 |
 | Hasdrubal | General | 61 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Military reforms
+
+Carthage has two reforms.
+
+**Carthaginian First Reform requirements:** 30 Turns
+
+**Unlocks:** Carthaginian Thureophoroi
+
+**Carthaginian Reforms 2 Requirements:** Own all of Sicily, two cities in Italy, and 100 turns or more have passed.
+
+**Unlocks:** Carthaginian Lonchophoroi, African Infantry
+
 ## Reforms
 
 - [Xanthippos Reforms](/Tarnholm/ris-wiki/wiki/reforms-carthage_reforms_1)

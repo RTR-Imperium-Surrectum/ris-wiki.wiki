@@ -100,6 +100,30 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 | Dion | General | 55 |
 | Metron | Admiral | 52 |
 
+## Faction mechanics
+
+_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+
+### Special Mechanics
+
+Achaea has a mercenary centre in Aigion, check its Region Information Building for more details.
+
+### Military reforms
+
+Achaea has three reforms.
+
+**Achaian reforms 1 requirements:** Fight 25 battles.
+
+**Unlocks:** Megalopolitan Chalkaspides (Megalopolis only), Argive Epilektoi (Argos only) and Achaian Thorakitai.
+
+**Achaian reforms 2 requirements:** Control 14 cities and at least 65 turns.
+
+**Unlocks:** Achaian Epilektoi Phalangites, Late Achaian Xystophoroi, Achaian Peltophoroi, Neocretan Ephebes and Achaian Thureophoroi
+
+**Achaian reforms 3 requirements:** Own 1 huge city.
+
+**Unlocks:** Aspidophoroi
+
 ## Reforms
 
 - [The Decree of Aratos](/Tarnholm/ris-wiki/wiki/reforms-achaea_reforms_1)
