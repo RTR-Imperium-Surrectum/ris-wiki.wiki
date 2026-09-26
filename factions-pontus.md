@@ -100,15 +100,17 @@ For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/
 
 ### Faction units
 
+<div class="rtab nodeal">
+
 | | Unit | Requires |
-|:-:|---|---|
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+|---|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/cappadocian_general.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-cappadocian_general) | [Cappadocian General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-cappadocian_general) | Tier 2 Military Industrial Complex · not [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2) |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freedmen_phalangites.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-freedmen_phalangites) | [Freedmen Phalangites](/Tarnholm/ris-wiki/wiki/units-freedmen_phalangites) | Garrison Building or Tier 1 Military Industrial Complex · [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2) |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/galato_pontic_epibatai.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-galato_pontic_epibatai) | [Galato-Pontic Epibatai](/Tarnholm/ris-wiki/wiki/units-galato_pontic_epibatai) | Trade Port · Garrison Building or Tier 1 Military Industrial Complex · [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_1) |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/imitation_legionaries.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-imitation_legionaries) | [Pontic Imitation Legionaries](/Tarnholm/ris-wiki/wiki/units-imitation_legionaries) | Tier 2 Military Industrial Complex · [Mithridatic Romanized Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_3) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pontic_aspidophoroi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-pontic_aspidophoroi) | [Pontic Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-pontic_aspidophoroi) | Tier 2 Military Industrial Complex · [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2) |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pontic_chalkaspides.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-pontic_chalkaspides) | [Pontic Chalkaspides](/Tarnholm/ris-wiki/wiki/units-pontic_chalkaspides) | Tier 2 Military Industrial Complex · [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2) |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pontic_general.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-pontic_general) | [Pontic General's Bodyguard](/Tarnholm/ris-wiki/wiki/units-pontic_general) | Tier 2 Military Industrial Complex · [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2) |
@@ -117,13 +119,17 @@ For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pontic_scythed_chariots.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-pontic_scythed_chariots) | [Pontic Scythed Chariots](/Tarnholm/ris-wiki/wiki/units-pontic_scythed_chariots) | Tier 2 Military Industrial Complex |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pontic_thorakitai.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-pontic_thorakitai) | [Pontic Thorakitai](/Tarnholm/ris-wiki/wiki/units-pontic_thorakitai) | Tier 2 Military Industrial Complex · [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2) |
 
+</div>
+
 ### Regional units (AOR)
 
 <details>
 <summary><strong>Show all 446 regional units</strong></summary>
 
+<div class="rtab nodeal">
+
 | | Unit | Requires |
-|:-:|---|---|
+|---|---|---|
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_hoplites.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-achaian_hoplites) | [Achaian Hoplites](/Tarnholm/ris-wiki/wiki/units-achaian_hoplites) | Tier 2 Military Industrial Complex · Achaian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_peltast.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-achaian_peltast) | [Achaian Peltasts](/Tarnholm/ris-wiki/wiki/units-achaian_peltast) | Garrison Building or Tier 1 Military Industrial Complex · Achaian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_slingers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-achaian_slingers) | [Achaian Slingers](/Tarnholm/ris-wiki/wiki/units-achaian_slingers) | Garrison Building or Tier 1 Military Industrial Complex · Achaian area of recruitment · Any Government \| Tier 2 Colony not built |
@@ -570,6 +576,8 @@ For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · Greek area of recruitment |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | Garrison Building or Tier 1 Military Industrial Complex · [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms) · Greek area of recruitment |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | Tier 2 Military Industrial Complex · not [Pontic Hellenistic Reforms](/Tarnholm/ris-wiki/wiki/reforms-pontus_reforms_2) · Greek area of recruitment |
+
+</div>
 
 </details>
 

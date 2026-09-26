@@ -23,7 +23,7 @@
 - **277,800** people
 - **90** characters
 - **28** faction units
-- **439** regional units
+- **438** regional units
 
 </div>
 
@@ -429,20 +429,22 @@ For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/
 
 ## Units you can recruit
 
-467 unit types are available to Ptolemaic Empire: 28 faction units and 439 regional. The requirement column is what the mod states for the easiest route to that unit.
+466 unit types are available to Ptolemaic Empire: 28 faction units and 438 regional. The requirement column is what the mod states for the easiest route to that unit.
 
 ### Faction units
 
+<div class="rtab nodeal">
+
 | | Unit | Requires |
-|:-:|---|---|
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+|---|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_archers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-greek_archers) | [Greek Archers](/Tarnholm/ris-wiki/wiki/units-greek_archers) | Garrison Building or Tier 1 Military Industrial Complex |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_peltasts.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | [Greek Peltasts](/Tarnholm/ris-wiki/wiki/units-greek_peltasts) | Garrison Building or Tier 1 Military Industrial Complex |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_slingers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | [Greek Slingers](/Tarnholm/ris-wiki/wiki/units-greek_slingers) | Garrison Building or Tier 1 Military Industrial Complex |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/kasai_cataphracts.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-kasai_cataphracts) | [Kasai Cataphracts](/Tarnholm/ris-wiki/wiki/units-kasai_cataphracts) | Tier 2 Military Industrial Complex |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/late_therapeia_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-late_therapeia_cavalry) | [Ptolemaic General's Bodyguard (Late)](/Tarnholm/ris-wiki/wiki/units-late_therapeia_cavalry) | Tier 2 Military Industrial Complex · [Ptolemaic Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_3) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machairaphoroi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-machairaphoroi) | [Ptolemaic Machairophoroi](/Tarnholm/ris-wiki/wiki/units-machairaphoroi) | Garrison Building or Tier 1 Military Industrial Complex |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_archers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-machimoi_archers) | [Machimoi Archers](/Tarnholm/ris-wiki/wiki/units-machimoi_archers) | Garrison Building or Tier 1 Military Industrial Complex |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machimoi_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-machimoi_cavalry) | [Machimoi Cavalry](/Tarnholm/ris-wiki/wiki/units-machimoi_cavalry) | Garrison Building or Tier 1 Military Industrial Complex · [Amnesty & Restructuring of the Machimoi](/Tarnholm/ris-wiki/wiki/reforms-ptolemaic_reforms_2) |
@@ -464,13 +466,17 @@ For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ptolemaic_xystophoroi_katoikoi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-ptolemaic_xystophoroi_katoikoi) | [Ptolemaic Xystophoroi](/Tarnholm/ris-wiki/wiki/units-ptolemaic_xystophoroi_katoikoi) | Tier 2 Military Industrial Complex |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/therapeia_infantry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-therapeia_infantry) | [Therapeia Infantry](/Tarnholm/ris-wiki/wiki/units-therapeia_infantry) | Tier 2 Military Industrial Complex |
 
+</div>
+
 ### Regional units (AOR)
 
 <details>
-<summary><strong>Show all 439 regional units</strong></summary>
+<summary><strong>Show all 438 regional units</strong></summary>
+
+<div class="rtab nodeal">
 
 | | Unit | Requires |
-|:-:|---|---|
+|---|---|---|
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_hoplites.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-achaian_hoplites) | [Achaian Hoplites](/Tarnholm/ris-wiki/wiki/units-achaian_hoplites) | Tier 2 Military Industrial Complex · Achaian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_peltast.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-achaian_peltast) | [Achaian Peltasts](/Tarnholm/ris-wiki/wiki/units-achaian_peltast) | Garrison Building or Tier 1 Military Industrial Complex · Achaian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_slingers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-achaian_slingers) | [Achaian Slingers](/Tarnholm/ris-wiki/wiki/units-achaian_slingers) | Garrison Building or Tier 1 Military Industrial Complex · Achaian area of recruitment · Any Government \| Tier 2 Colony not built |
@@ -900,7 +906,6 @@ For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/venetic_skirmishers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-venetic_skirmishers) | [Scordisci Skirmishers](/Tarnholm/ris-wiki/wiki/units-venetic_skirmishers) | Garrison Building or Tier 1 Military Industrial Complex · Scordiscian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/vestini_axemen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-vestini_axemen) | [Vestini Axemen](/Tarnholm/ris-wiki/wiki/units-vestini_axemen) | Tier 2 Military Industrial Complex · Marrucinian area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/volcaean_axemen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-volcaean_axemen) | [Volcaean Axemen](/Tarnholm/ris-wiki/wiki/units-volcaean_axemen) | Tier 2 Military Industrial Complex · Volcaean area of recruitment · Dependency only \| Tier 1 Colony not built |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | Greek area of recruitment · not Achaian area of recruitment · not Athenian area of recruitment · not Cilician area of recruitment · `noisland` |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/egyptian_longspearmen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-egyptian_longspearmen) | [Egyptian Longspearmen](/Tarnholm/ris-wiki/wiki/units-egyptian_longspearmen) | Garrison Building or Tier 1 Military Industrial Complex · Egyptian area of recruitment |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/greek_hoplites.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-greek_hoplites) | [Greek Hoplites](/Tarnholm/ris-wiki/wiki/units-greek_hoplites) | Garrison Building or Tier 1 Military Industrial Complex · not Egyptian area of recruitment |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_phalangites.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-libyan_phalangites) | [Libyan Phalangites](/Tarnholm/ris-wiki/wiki/units-libyan_phalangites) | Tier 2 Military Industrial Complex · [Kyrenean Reforms](/Tarnholm/ris-wiki/wiki/reforms-cyrene_reforms_1) · Libyan area of recruitment |
@@ -910,6 +915,8 @@ For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | Garrison Building or Tier 1 Military Industrial Complex · not Egyptian area of recruitment |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | Garrison Building or Tier 1 Military Industrial Complex · not Egyptian area of recruitment |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/towered_forest_elephants.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-towered_forest_elephants) | [Towered Forest Elephants](/Tarnholm/ris-wiki/wiki/units-towered_forest_elephants) | Tier 2 Military Industrial Complex · Elephants · not Indian area of recruitment · not Greco bactrian area of recruitment · not Seleucid · not Babylonian area of recruitment · not Syrian area of recruitment · Any Government \| Tier 2 Colony not built |
+
+</div>
 
 </details>
 

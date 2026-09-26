@@ -23,7 +23,7 @@
 - **2,300** people
 - **2** characters
 - **17** faction units
-- **441** regional units
+- **440** regional units
 
 </div>
 
@@ -63,21 +63,23 @@ For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/
 
 ## Units you can recruit
 
-458 unit types are available to Langobardi: 17 faction units and 441 regional. The requirement column is what the mod states for the easiest route to that unit.
+457 unit types are available to Langobardi: 17 faction units and 440 regional. The requirement column is what the mod states for the easiest route to that unit.
 
 ### Faction units
 
+<div class="rtab nodeal">
+
 | | Unit | Requires |
-|:-:|---|---|
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+|---|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Ballistas](/Tarnholm/ris-wiki/wiki/units-ballistas) | Government Building |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bodyguard_angon_sword.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-bodyguard_angon_sword) | [Bodyguard (Angons and Swords)](/Tarnholm/ris-wiki/wiki/units-bodyguard_angon_sword) | Tier 2 Military Industrial Complex · [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2) |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dismounted_bodyguard_angon_sword.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-dismounted_bodyguard_angon_sword) | [Dismounted Bodyguard (Swords and Angons)](/Tarnholm/ris-wiki/wiki/units-dismounted_bodyguard_angon_sword) | Tier 2 Military Industrial Complex · [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2) |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/flying_warband_angon_spear.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-flying_warband_angon_spear) | [Flying Warband (Angons and Spears)](/Tarnholm/ris-wiki/wiki/units-flying_warband_angon_spear) | Tier 2 Military Industrial Complex · [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2) |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-freemen) | [Freemen](/Tarnholm/ris-wiki/wiki/units-freemen) | Garrison Building or Tier 1 Military Industrial Complex |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_hundred.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-freemen_hundred) | [Freemen Hundred](/Tarnholm/ris-wiki/wiki/units-freemen_hundred) | Garrison Building or Tier 1 Military Industrial Complex |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_vanguard.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-freemen_vanguard) | [Freemen Vanguard](/Tarnholm/ris-wiki/wiki/units-freemen_vanguard) | Garrison Building or Tier 1 Military Industrial Complex |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building · not [Academies](/Tarnholm/ris-wiki/wiki/buildings-academic) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Large Lithoboloi](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | Government Building |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Lithoboloi](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | Government Building |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/mounted_warband_frameae.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-mounted_warband_frameae) | [Mounted Warband (Frameae)](/Tarnholm/ris-wiki/wiki/units-mounted_warband_frameae) | Tier 2 Military Industrial Complex · [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1) |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/mounter_warband_angon_sword.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-mounter_warband_angon_sword) | [Mounted Warband (Angons and Swords)](/Tarnholm/ris-wiki/wiki/units-mounter_warband_angon_sword) | Tier 2 Military Industrial Complex · [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2) |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/outsider_skirmisher_rabble.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-outsider_skirmisher_rabble) | [Outsider Skirmish Rabble](/Tarnholm/ris-wiki/wiki/units-outsider_skirmisher_rabble) | Garrison Building or Tier 1 Military Industrial Complex |
@@ -87,13 +89,17 @@ For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/warband_angon_sword.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-warband_angon_sword) | [Warband (Angons and Swords)](/Tarnholm/ris-wiki/wiki/units-warband_angon_sword) | Tier 2 Military Industrial Complex · [Spoils of War](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_2) |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/warband_frameae.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-warband_frameae) | [Warband (Frameae)](/Tarnholm/ris-wiki/wiki/units-warband_frameae) | Tier 2 Military Industrial Complex · [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1) |
 
+</div>
+
 ### Regional units (AOR)
 
 <details>
-<summary><strong>Show all 441 regional units</strong></summary>
+<summary><strong>Show all 440 regional units</strong></summary>
+
+<div class="rtab nodeal">
 
 | | Unit | Requires |
-|:-:|---|---|
+|---|---|---|
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_hoplites.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-achaian_hoplites) | [Achaian Hoplites](/Tarnholm/ris-wiki/wiki/units-achaian_hoplites) | Tier 2 Military Industrial Complex · Achaian area of recruitment · Dependency or Indirect Rule \| Tier 1 Colony not built |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_peltast.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-achaian_peltast) | [Achaian Peltasts](/Tarnholm/ris-wiki/wiki/units-achaian_peltast) | Garrison Building or Tier 1 Military Industrial Complex · Achaian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/achaian_slingers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-achaian_slingers) | [Achaian Slingers](/Tarnholm/ris-wiki/wiki/units-achaian_slingers) | Garrison Building or Tier 1 Military Industrial Complex · Achaian area of recruitment · Any Government \| Tier 2 Colony not built |
@@ -534,7 +540,8 @@ For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/venetic_skirmishers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-venetic_skirmishers) | [Scordisci Skirmishers](/Tarnholm/ris-wiki/wiki/units-venetic_skirmishers) | Garrison Building or Tier 1 Military Industrial Complex · Scordiscian area of recruitment · Any Government \| Tier 2 Colony not built |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/vestini_axemen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-vestini_axemen) | [Vestini Axemen](/Tarnholm/ris-wiki/wiki/units-vestini_axemen) | Tier 2 Military Industrial Complex · Marrucinian area of recruitment · Dependency only \| Tier 1 Colony not built |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/volcaean_axemen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-volcaean_axemen) | [Volcaean Axemen](/Tarnholm/ris-wiki/wiki/units-volcaean_axemen) | Tier 2 Military Industrial Complex · Volcaean area of recruitment · Dependency only \| Tier 1 Colony not built |
-| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/xystophoroi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | [Xystophoroi](/Tarnholm/ris-wiki/wiki/units-xystophoroi) | Greek area of recruitment · not Achaian area of recruitment · not Athenian area of recruitment · not Cilician area of recruitment · `noisland` |
+
+</div>
 
 </details>
 
