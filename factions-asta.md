@@ -6,11 +6,26 @@
 
 ![Starting territory of Asta, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/asta.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/asta.png" alt="Asta" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) · **1** settlement · capital **Asta** · **6,000** people · **2** characters · **15** faction units · **434** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/asta.png" alt="Asta" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian)
+- **1** settlement
+- capital **Asta**
+- **6,000** people
+- **2** characters
+- **15** faction units
+- **434** regional units
+
+</div>
 
 </div>
 

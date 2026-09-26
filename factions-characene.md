@@ -6,11 +6,26 @@
 
 ![Starting territory of Characene, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/characene.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/characene.png" alt="Characene" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/mesopotamian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) · **4** settlements · capital **Alexandreia-Charax** · **9,900** people · **3** characters · **15** faction units · **432** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/characene.png" alt="Characene" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/mesopotamian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian)
+- **4** settlements
+- capital **Alexandreia-Charax**
+- **9,900** people
+- **3** characters
+- **15** faction units
+- **432** regional units
+
+</div>
 
 </div>
 

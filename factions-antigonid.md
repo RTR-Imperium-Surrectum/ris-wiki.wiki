@@ -6,11 +6,26 @@
 
 ![Starting territory of Antigonid Kingdom, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/antigonid.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/antigonid.png" alt="Antigonid Kingdom" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) · **34** settlements · capital **Pella** · **98,800** people · **35** characters · **24** faction units · **438** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/antigonid.png" alt="Antigonid Kingdom" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian)
+- **34** settlements
+- capital **Pella**
+- **98,800** people
+- **35** characters
+- **24** faction units
+- **438** regional units
+
+</div>
 
 </div>
 

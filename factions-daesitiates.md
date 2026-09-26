@@ -6,11 +6,26 @@
 
 ![Starting territory of Daesitiates, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/daesitiates.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/daesitiates.png" alt="Daesitiates" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/delmato_pannonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) · **1** settlement · capital **Arduba** · **2,900** people · **4** characters · **14** faction units · **434** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/daesitiates.png" alt="Daesitiates" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/delmato_pannonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian)
+- **1** settlement
+- capital **Arduba**
+- **2,900** people
+- **4** characters
+- **14** faction units
+- **434** regional units
+
+</div>
 
 </div>
 

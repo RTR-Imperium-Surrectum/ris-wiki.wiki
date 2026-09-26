@@ -6,11 +6,26 @@
 
 ![Starting territory of Paeonia, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/paeonia.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/paeonia.png" alt="Paeonia" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/paeonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) · **2** settlements · capital **Bylazora** · **5,300** people · **2** characters · **16** faction units · **433** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/paeonia.png" alt="Paeonia" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/paeonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian)
+- **2** settlements
+- capital **Bylazora**
+- **5,300** people
+- **2** characters
+- **16** faction units
+- **433** regional units
+
+</div>
 
 </div>
 

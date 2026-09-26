@@ -6,11 +6,26 @@
 
 ![Starting territory of Vaccaei, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/vaccaei.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/vaccaei.png" alt="Vaccaei" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Pallantia** · **6,100** people · **2** characters · **15** faction units · **434** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/vaccaei.png" alt="Vaccaei" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
+- **2** settlements
+- capital **Pallantia**
+- **6,100** people
+- **2** characters
+- **15** faction units
+- **434** regional units
+
+</div>
 
 </div>
 

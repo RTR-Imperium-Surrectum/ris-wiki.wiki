@@ -6,11 +6,26 @@
 
 ![Starting territory of Bithynia, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/bithynia.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bithynia.png" alt="Bithynia" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/bithynian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) · **2** settlements · capital **Nikaia** · **6,800** people · **2** characters · **18** faction units · **435** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bithynia.png" alt="Bithynia" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/bithynian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian)
+- **2** settlements
+- capital **Nikaia**
+- **6,800** people
+- **2** characters
+- **18** faction units
+- **435** regional units
+
+</div>
 
 </div>
 

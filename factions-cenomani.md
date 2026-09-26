@@ -6,11 +6,26 @@
 
 ![Starting territory of Cenomani, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/cenomani.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cenomani.png" alt="Cenomani" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Brixia** · **10,500** people · **2** characters · **19** faction units · **432** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cenomani.png" alt="Cenomani" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
+- **3** settlements
+- capital **Brixia**
+- **10,500** people
+- **2** characters
+- **19** faction units
+- **432** regional units
+
+</div>
 
 </div>
 

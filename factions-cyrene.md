@@ -6,11 +6,26 @@
 
 ![Starting territory of Cyrene, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/cyrene.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cyrene.png" alt="Cyrene" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) · **7** settlements · capital **Kyrene** · **22,300** people · **8** characters · **19** faction units · **437** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cyrene.png" alt="Cyrene" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian)
+- **7** settlements
+- capital **Kyrene**
+- **22,300** people
+- **8** characters
+- **19** faction units
+- **437** regional units
+
+</div>
 
 </div>
 

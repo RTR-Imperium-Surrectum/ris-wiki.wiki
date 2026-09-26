@@ -6,11 +6,26 @@
 
 ![Starting territory of Selge, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/selge.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/selge.png" alt="Selge" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/pisidian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) · **1** settlement · capital **Selge** · **4,000** people · **2** characters · **14** faction units · **433** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/selge.png" alt="Selge" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/pisidian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian)
+- **1** settlement
+- capital **Selge**
+- **4,000** people
+- **2** characters
+- **14** faction units
+- **433** regional units
+
+</div>
 
 </div>
 

@@ -6,11 +6,26 @@
 
 ![Starting territory of Heniochi, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/heniochi.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/heniochi.png" alt="Heniochi" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) · **1** settlement · capital **Heniochon Kome** · **2,500** people · **2** characters · **17** faction units · **442** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/heniochi.png" alt="Heniochi" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian)
+- **1** settlement
+- capital **Heniochon Kome**
+- **2,500** people
+- **2** characters
+- **17** faction units
+- **442** regional units
+
+</div>
 
 </div>
 

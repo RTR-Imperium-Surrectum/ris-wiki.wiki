@@ -6,11 +6,26 @@
 
 ![Starting territory of Cherusci, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/cherusci.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cherusci.png" alt="Cherusci" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) · **1** settlement · capital **Ascalingium** · **2,900** people · **2** characters · **17** faction units · **442** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cherusci.png" alt="Cherusci" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
+- **1** settlement
+- capital **Ascalingium**
+- **2,900** people
+- **2** characters
+- **17** faction units
+- **442** regional units
+
+</div>
 
 </div>
 

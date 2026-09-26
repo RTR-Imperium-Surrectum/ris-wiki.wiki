@@ -6,11 +6,26 @@
 
 ![Starting territory of Sinope, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/sinope.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sinope.png" alt="Sinope" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · **1** settlement · capital **Sinope** · **6,800** people · **4** characters · **15** faction units · **433** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sinope.png" alt="Sinope" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
+- **1** settlement
+- capital **Sinope**
+- **6,800** people
+- **4** characters
+- **15** faction units
+- **433** regional units
+
+</div>
 
 </div>
 

@@ -6,11 +6,26 @@
 
 ![Starting territory of Liburni, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/liburni.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/liburni.png" alt="Liburni" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/liburnian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) · **4** settlements · capital **Idassa** · **8,700** people · **5** characters · **16** faction units · **432** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/liburni.png" alt="Liburni" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/liburnian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian)
+- **4** settlements
+- capital **Idassa**
+- **8,700** people
+- **5** characters
+- **16** faction units
+- **432** regional units
+
+</div>
 
 </div>
 

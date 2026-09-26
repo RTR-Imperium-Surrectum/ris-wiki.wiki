@@ -2,15 +2,28 @@
 
 [← all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<div class="fhead femblem">
+<div class="fhead">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/thessaly.png" alt="Thessalian League" width="120" height="120" style="vertical-align:middle">
+<div class="fmeta fcard">
 
-<div class="fmeta">
+<div class="fcard-emb">
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/thessaly.png" alt="Thessalian League" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
 
 **This faction does not exist at the start of the campaign.** It only comes to life through [The Thessalian Revolt](/Tarnholm/ris-wiki/wiki/revolts-thessaly).
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/aeolian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) · **0** settlements · **0** characters · **16** faction units · **432** regional
+- **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/aeolian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian)
+- **0** settlements
+- **0** characters
+- **16** faction units
+- **432** regional units
+
+</div>
 
 </div>
 

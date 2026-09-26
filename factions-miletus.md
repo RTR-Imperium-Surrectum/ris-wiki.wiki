@@ -2,15 +2,28 @@
 
 [← all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<div class="fhead femblem">
+<div class="fhead">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/miletus.png" alt="Miletus" width="120" height="120" style="vertical-align:middle">
+<div class="fmeta fcard">
 
-<div class="fmeta">
+<div class="fcard-emb">
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/miletus.png" alt="Miletus" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
 
 **This faction does not exist at the start of the campaign.** It only comes to life through [The Revolt of Miletos](/Tarnholm/ris-wiki/wiki/revolts-miletus).
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · **0** settlements · **0** characters · **16** faction units · **433** regional
+- **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
+- **0** settlements
+- **0** characters
+- **16** faction units
+- **433** regional units
+
+</div>
 
 </div>
 

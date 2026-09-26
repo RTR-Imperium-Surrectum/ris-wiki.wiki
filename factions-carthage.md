@@ -6,11 +6,26 @@
 
 ![Starting territory of Carthage, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/carthage.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/carthage.png" alt="Carthage" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) · **41** settlements · capital **Carthage** · **128,600** people · **44** characters · **20** faction units · **433** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/carthage.png" alt="Carthage" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician)
+- **41** settlements
+- capital **Carthage**
+- **128,600** people
+- **44** characters
+- **20** faction units
+- **433** regional units
+
+</div>
 
 </div>
 

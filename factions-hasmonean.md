@@ -2,13 +2,26 @@
 
 [← all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<div class="fhead femblem">
+<div class="fhead">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/hasmonean.png" alt="Hasmonean Kingdom" width="120" height="120" style="vertical-align:middle">
+<div class="fmeta fcard">
 
-<div class="fmeta">
+<div class="fcard-emb">
 
-**[Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/judaean.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) · **0** settlements · **0** characters · **15** faction units · **432** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/hasmonean.png" alt="Hasmonean Kingdom" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/judaean.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean)
+- **0** settlements
+- **0** characters
+- **15** faction units
+- **432** regional units
+
+</div>
 
 </div>
 

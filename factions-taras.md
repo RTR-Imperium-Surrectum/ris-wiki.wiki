@@ -6,11 +6,26 @@
 
 ![Starting territory of Taras, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/taras.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/taras.png" alt="Taras" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **1** settlement · capital **Tarentum** · **6,400** people · **2** characters · **17** faction units · **432** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/taras.png" alt="Taras" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
+- **1** settlement
+- capital **Tarentum**
+- **6,400** people
+- **2** characters
+- **17** faction units
+- **432** regional units
+
+</div>
 
 </div>
 

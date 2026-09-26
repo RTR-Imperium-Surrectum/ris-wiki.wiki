@@ -6,11 +6,26 @@
 
 ![Starting territory of Axum, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/axum.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/axum.png" alt="Axum" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) · **1** settlement · capital **Auxoume** · **3,000** people · **2** characters · **11** faction units · **442** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/axum.png" alt="Axum" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian)
+- **1** settlement
+- capital **Auxoume**
+- **3,000** people
+- **2** characters
+- **11** faction units
+- **442** regional units
+
+</div>
 
 </div>
 

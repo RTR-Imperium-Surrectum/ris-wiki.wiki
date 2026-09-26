@@ -6,11 +6,26 @@
 
 ![Starting territory of Trinovantes, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/trinovantes.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/trinovantes.png" alt="Trinovantes" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Castrum Trinobantium** · **4,400** people · **3** characters · **13** faction units · **438** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/trinovantes.png" alt="Trinovantes" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
+- **2** settlements
+- capital **Castrum Trinobantium**
+- **4,400** people
+- **3** characters
+- **13** faction units
+- **438** regional units
+
+</div>
 
 </div>
 

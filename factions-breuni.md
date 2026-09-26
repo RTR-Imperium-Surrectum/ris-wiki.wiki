@@ -6,11 +6,26 @@
 
 ![Starting territory of Breuni, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/breuni.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/breuni.png" alt="Breuni" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **1** settlement · capital **Veldidena** · **3,500** people · **2** characters · **18** faction units · **436** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/breuni.png" alt="Breuni" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
+- **1** settlement
+- capital **Veldidena**
+- **3,500** people
+- **2** characters
+- **18** faction units
+- **436** regional units
+
+</div>
 
 </div>
 

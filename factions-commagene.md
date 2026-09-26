@@ -2,13 +2,26 @@
 
 [← all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<div class="fhead femblem">
+<div class="fhead">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/commagene.png" alt="Commagene" width="120" height="120" style="vertical-align:middle">
+<div class="fmeta fcard">
 
-<div class="fmeta">
+<div class="fcard-emb">
 
-**[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) · **0** settlements · **0** characters · **17** faction units · **432** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/commagene.png" alt="Commagene" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian)
+- **0** settlements
+- **0** characters
+- **17** faction units
+- **432** regional units
+
+</div>
 
 </div>
 

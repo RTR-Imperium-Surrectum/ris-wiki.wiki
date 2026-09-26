@@ -6,11 +6,26 @@
 
 ![Starting territory of Achaean League, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/achaea.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/achaea.png" alt="Achaean League" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) · **3** settlements · capital **Aigion** · **7,500** people · **4** characters · **21** faction units · **436** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/achaea.png" alt="Achaean League" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
+- **3** settlements
+- capital **Aigion**
+- **7,500** people
+- **4** characters
+- **21** faction units
+- **436** regional units
+
+</div>
 
 </div>
 

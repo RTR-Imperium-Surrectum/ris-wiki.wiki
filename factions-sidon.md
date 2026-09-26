@@ -6,11 +6,26 @@
 
 ![Starting territory of Sidon, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/sidon.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sidon.png" alt="Sidon" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) · **1** settlement · capital **Sidon** · **6,400** people · **2** characters · **15** faction units · **442** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/sidon.png" alt="Sidon" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician)
+- **1** settlement
+- capital **Sidon**
+- **6,400** people
+- **2** characters
+- **15** faction units
+- **442** regional units
+
+</div>
 
 </div>
 

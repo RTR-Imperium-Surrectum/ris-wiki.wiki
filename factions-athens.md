@@ -6,11 +6,26 @@
 
 ![Starting territory of Athens, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/athens.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/athens.png" alt="Athens" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) · **3** settlements · capital **Athens** · **13,600** people · **5** characters · **22** faction units · **433** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/athens.png" alt="Athens" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
+- **3** settlements
+- capital **Athens**
+- **13,600** people
+- **5** characters
+- **22** faction units
+- **433** regional units
+
+</div>
 
 </div>
 

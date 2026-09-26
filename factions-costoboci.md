@@ -6,11 +6,26 @@
 
 ![Starting territory of Costoboci, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/costoboci.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/costoboci.png" alt="Costoboci" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) · **3** settlements · capital **Vibantarium** · **5,500** people · **2** characters · **14** faction units · **434** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/costoboci.png" alt="Costoboci" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian)
+- **3** settlements
+- capital **Vibantarium**
+- **5,500** people
+- **2** characters
+- **14** faction units
+- **434** regional units
+
+</div>
 
 </div>
 

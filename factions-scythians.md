@@ -2,13 +2,26 @@
 
 [← all factions](/Tarnholm/ris-wiki/wiki/factions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-<div class="fhead femblem">
+<div class="fhead">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/scythians.png" alt="Scythians" width="120" height="120" style="vertical-align:middle">
+<div class="fmeta fcard">
 
-<div class="fmeta">
+<div class="fcard-emb">
 
-**[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) · **0** settlements · **0** characters · **3** faction units · **442** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/scythians.png" alt="Scythians" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian)
+- **0** settlements
+- **0** characters
+- **3** faction units
+- **442** regional units
+
+</div>
 
 </div>
 

@@ -6,11 +6,26 @@
 
 ![Starting territory of Volcae, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/volcae.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/volcae.png" alt="Volcae" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **4** settlements · capital **Menosgada** · **11,000** people · **4** characters · **19** faction units · **432** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/volcae.png" alt="Volcae" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
+- **4** settlements
+- capital **Menosgada**
+- **11,000** people
+- **4** characters
+- **19** faction units
+- **432** regional units
+
+</div>
 
 </div>
 

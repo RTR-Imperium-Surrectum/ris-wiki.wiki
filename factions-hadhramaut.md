@@ -6,11 +6,26 @@
 
 ![Starting territory of Hadhramaut, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/hadhramaut.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/hadhramaut.png" alt="Hadhramaut" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) · **4** settlements · capital **Sabbatha** · **8,500** people · **2** characters · **20** faction units · **433** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/hadhramaut.png" alt="Hadhramaut" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab)
+- **4** settlements
+- capital **Sabbatha**
+- **8,500** people
+- **2** characters
+- **20** faction units
+- **433** regional units
+
+</div>
 
 </div>
 

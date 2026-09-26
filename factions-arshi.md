@@ -6,11 +6,26 @@
 
 ![Starting territory of Arshi, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/arshi.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/arshi.png" alt="Arshi" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) · **1** settlement · capital **Arshi** · **3,200** people · **2** characters · **10** faction units · **439** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/arshi.png" alt="Arshi" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian)
+- **1** settlement
+- capital **Arshi**
+- **3,200** people
+- **2** characters
+- **10** faction units
+- **439** regional units
+
+</div>
 
 </div>
 

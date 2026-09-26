@@ -6,11 +6,26 @@
 
 ![Starting territory of Megalopolis, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/megalopolis.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/megalopolis.png" alt="Megalopolis" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arcadian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) · **1** settlement · capital **Megalopolis** · **4,400** people · **1** character · **15** faction units · **434** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/megalopolis.png" alt="Megalopolis" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arcadian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian)
+- **1** settlement
+- capital **Megalopolis**
+- **4,400** people
+- **1** character
+- **15** faction units
+- **434** regional units
+
+</div>
 
 </div>
 

@@ -6,11 +6,26 @@
 
 ![Starting territory of Histri, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/histri.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/histri.png" alt="Histri" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/venetic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) · **2** settlements · capital **Nesactium** · **4,600** people · **3** characters · **14** faction units · **434** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/histri.png" alt="Histri" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/venetic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic)
+- **2** settlements
+- capital **Nesactium**
+- **4,600** people
+- **3** characters
+- **14** faction units
+- **434** regional units
+
+</div>
 
 </div>
 

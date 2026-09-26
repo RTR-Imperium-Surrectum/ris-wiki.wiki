@@ -6,11 +6,26 @@
 
 ![Starting territory of Ptolemaic Empire, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/ptolemaic.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ptolemaic.png" alt="Ptolemaic Empire" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) · **84** settlements · capital **Alexandria** · **277,800** people · **90** characters · **28** faction units · **439** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ptolemaic.png" alt="Ptolemaic Empire" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian)
+- **84** settlements
+- capital **Alexandria**
+- **277,800** people
+- **90** characters
+- **28** faction units
+- **439** regional units
+
+</div>
 
 </div>
 

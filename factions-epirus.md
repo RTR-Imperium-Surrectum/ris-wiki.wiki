@@ -6,11 +6,26 @@
 
 ![Starting territory of Epirus, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/epirus.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/epirus.png" alt="Epirus" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/epirote.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) · **9** settlements · capital **Ambrakia** · **23,700** people · **10** characters · **21** faction units · **436** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/epirus.png" alt="Epirus" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/epirote.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote)
+- **9** settlements
+- capital **Ambrakia**
+- **23,700** people
+- **10** characters
+- **21** faction units
+- **436** regional units
+
+</div>
 
 </div>
 

@@ -6,11 +6,26 @@
 
 ![Starting territory of Lihyan, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/lihyan.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lihyan.png" alt="Lihyan" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) · **2** settlements · capital **Egra** · **3,800** people · **2** characters · **21** faction units · **433** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/lihyan.png" alt="Lihyan" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab)
+- **2** settlements
+- capital **Egra**
+- **3,800** people
+- **2** characters
+- **21** faction units
+- **433** regional units
+
+</div>
 
 </div>
 

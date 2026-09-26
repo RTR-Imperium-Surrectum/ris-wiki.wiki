@@ -6,11 +6,26 @@
 
 ![Starting territory of Illyrian Kingdom, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/illyrian_kingdom.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/illyrian_kingdom.png" alt="Illyrian Kingdom" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/illyrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) · **5** settlements · capital **Lissos** · **16,800** people · **6** characters · **15** faction units · **435** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/illyrian_kingdom.png" alt="Illyrian Kingdom" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/illyrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian)
+- **5** settlements
+- capital **Lissos**
+- **16,800** people
+- **6** characters
+- **15** faction units
+- **435** regional units
+
+</div>
 
 </div>
 

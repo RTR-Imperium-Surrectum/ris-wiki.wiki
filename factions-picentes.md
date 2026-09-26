@@ -6,11 +6,26 @@
 
 ![Starting territory of Picentes, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/picentes.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/picentes.png" alt="Picentes" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · **1** settlement · capital **Asculum** · **3,900** people · **2** characters · **10** faction units · **436** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/picentes.png" alt="Picentes" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic)
+- **1** settlement
+- capital **Asculum**
+- **3,900** people
+- **2** characters
+- **10** faction units
+- **436** regional units
+
+</div>
 
 </div>
 

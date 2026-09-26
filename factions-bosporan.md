@@ -6,11 +6,26 @@
 
 ![Starting territory of Bosporans, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/bosporan.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bosporan.png" alt="Bosporans" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/bosporan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) · **8** settlements · capital **Pantikapaion** · **21,900** people · **9** characters · **24** faction units · **427** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/bosporan.png" alt="Bosporans" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/bosporan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan)
+- **8** settlements
+- capital **Pantikapaion**
+- **21,900** people
+- **9** characters
+- **24** faction units
+- **427** regional units
+
+</div>
 
 </div>
 

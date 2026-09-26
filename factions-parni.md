@@ -6,11 +6,26 @@
 
 ![Starting territory of Parni, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/parni.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/parni.png" alt="Parni" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) · **1** settlement · capital **Parnon Taphai** · **4,400** people · **3** characters · **16** faction units · **433** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/parni.png" alt="Parni" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian)
+- **1** settlement
+- capital **Parnon Taphai**
+- **4,400** people
+- **3** characters
+- **16** faction units
+- **433** regional units
+
+</div>
 
 </div>
 

@@ -6,11 +6,26 @@
 
 ![Starting territory of Messapians, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/messapians.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/messapians.png" alt="Messapians" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · **2** settlements · capital **Brundisium** · **6,100** people · **2** characters · **12** faction units · **434** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/messapians.png" alt="Messapians" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic)
+- **2** settlements
+- capital **Brundisium**
+- **6,100** people
+- **2** characters
+- **12** faction units
+- **434** regional units
+
+</div>
 
 </div>
 

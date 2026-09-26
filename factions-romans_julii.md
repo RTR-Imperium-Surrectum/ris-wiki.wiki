@@ -6,11 +6,26 @@
 
 ![Starting territory of Rome, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/romans_julii.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/romans_julii.png" alt="Rome" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) · **26** settlements · capital **Rome** · **78,300** people · **30** characters · **26** faction units · **440** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/romans_julii.png" alt="Rome" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic)
+- **26** settlements
+- capital **Rome**
+- **78,300** people
+- **30** characters
+- **26** faction units
+- **440** regional units
+
+</div>
 
 </div>
 

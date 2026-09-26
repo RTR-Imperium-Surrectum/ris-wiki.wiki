@@ -6,11 +6,26 @@
 
 ![Starting territory of Dardania, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/dardania.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/dardania.png" alt="Dardania" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dardanian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) · **3** settlements · capital **Dardanopolis** · **7,100** people · **5** characters · **13** faction units · **437** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/dardania.png" alt="Dardania" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dardanian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian)
+- **3** settlements
+- capital **Dardanopolis**
+- **7,100** people
+- **5** characters
+- **13** faction units
+- **437** regional units
+
+</div>
 
 </div>
 

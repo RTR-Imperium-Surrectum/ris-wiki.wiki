@@ -6,11 +6,26 @@
 
 ![Starting territory of Indians, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/indians.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/indians.png" alt="Indians" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/indian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) · **15** settlements · capital **Peukelaotis** · **34,200** people · **1** character · **17** faction units · **432** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/indians.png" alt="Indians" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/indian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Indian](/Tarnholm/ris-wiki/wiki/religions-indian)
+- **15** settlements
+- capital **Peukelaotis**
+- **34,200** people
+- **1** character
+- **17** faction units
+- **432** regional units
+
+</div>
 
 </div>
 

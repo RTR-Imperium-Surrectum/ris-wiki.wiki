@@ -6,11 +6,26 @@
 
 ![Starting territory of Kush, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/kush.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/kush.png" alt="Kush" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) · **8** settlements · capital **Meroe** · **21,300** people · **4** characters · **11** faction units · **438** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/kush.png" alt="Kush" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian)
+- **8** settlements
+- capital **Meroe**
+- **21,300** people
+- **4** characters
+- **11** faction units
+- **438** regional units
+
+</div>
 
 </div>
 

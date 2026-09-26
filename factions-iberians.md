@@ -6,11 +6,26 @@
 
 ![Starting territory of Iberians, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/iberians.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/iberians.png" alt="Iberians" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) · **2** settlements · capital **Harmozike-Seusamora** · **4,600** people · **2** characters · **17** faction units · **432** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/iberians.png" alt="Iberians" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian)
+- **2** settlements
+- capital **Harmozike-Seusamora**
+- **4,600** people
+- **2** characters
+- **17** faction units
+- **432** regional units
+
+</div>
 
 </div>
 

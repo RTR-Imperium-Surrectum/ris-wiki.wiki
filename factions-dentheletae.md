@@ -6,11 +6,26 @@
 
 ![Starting territory of Dentheletae, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/dentheletae.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/dentheletae.png" alt="Dentheletae" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) · **1** settlement · capital **Pautalia** · **2,600** people · **2** characters · **14** faction units · **434** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/dentheletae.png" alt="Dentheletae" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian)
+- **1** settlement
+- capital **Pautalia**
+- **2,600** people
+- **2** characters
+- **14** faction units
+- **434** regional units
+
+</div>
 
 </div>
 

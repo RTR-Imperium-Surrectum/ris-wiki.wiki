@@ -6,11 +6,26 @@
 
 ![Starting territory of Garamantes, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/garamantes.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/garamantes.png" alt="Garamantes" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) · **3** settlements · capital **Garama** · **7,900** people · **2** characters · **12** faction units · **435** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/garamantes.png" alt="Garamantes" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan)
+- **3** settlements
+- capital **Garama**
+- **7,900** people
+- **2** characters
+- **12** faction units
+- **435** regional units
+
+</div>
 
 </div>
 

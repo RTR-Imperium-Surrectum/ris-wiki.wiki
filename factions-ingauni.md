@@ -6,11 +6,26 @@
 
 ![Starting territory of Ingauni, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/ingauni.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ingauni.png" alt="Ingauni" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **1** settlement · capital **Ingaunum** · **2,600** people · **2** characters · **19** faction units · **432** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ingauni.png" alt="Ingauni" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
+- **1** settlement
+- capital **Ingaunum**
+- **2,600** people
+- **2** characters
+- **19** faction units
+- **432** regional units
+
+</div>
 
 </div>
 

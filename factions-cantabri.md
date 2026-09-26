@@ -6,11 +6,26 @@
 
 ![Starting territory of Cantabri, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/cantabri.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cantabri.png" alt="Cantabri" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **2** settlements · capital **Aracillum** · **4,300** people · **2** characters · **16** faction units · **433** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/cantabri.png" alt="Cantabri" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
+- **2** settlements
+- capital **Aracillum**
+- **4,300** people
+- **2** characters
+- **16** faction units
+- **433** regional units
+
+</div>
 
 </div>
 

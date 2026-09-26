@@ -6,11 +6,26 @@
 
 ![Starting territory of Arverni, with its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/maps/arverni.png)
 
-<div class="fmeta">
+<div class="fmeta fcard">
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/arverni.png" alt="Arverni" width="120" height="120" style="vertical-align:middle">
+<div class="fcard-emb">
 
-**[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture · believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) · **3** settlements · capital **Arvernium** · **10,000** people · **4** characters · **20** faction units · **430** regional
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/arverni.png" alt="Arverni" width="150" height="150" style="vertical-align:middle">
+
+</div>
+
+<div class="fcard-facts">
+
+- **[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)** culture
+- believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
+- **3** settlements
+- capital **Arvernium**
+- **10,000** people
+- **4** characters
+- **20** faction units
+- **430** regional units
+
+</div>
 
 </div>
 
