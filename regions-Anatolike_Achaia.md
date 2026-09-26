@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Anatolike Achaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Anatolike_Achaia.webp)
+
 **Its settlement is [Pellene](/Tarnholm/ris-wiki/wiki/settlements-Pellene)**, held at the campaign start by [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

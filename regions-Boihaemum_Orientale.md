@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Boihaemum Orientale and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Boihaemum_Orientale.webp)
+
 **Its settlement is [Singone](/Tarnholm/ris-wiki/wiki/settlements-Singone)**, held at the campaign start by [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

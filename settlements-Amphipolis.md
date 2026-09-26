@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Edonis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Edonis.webp)
+
 The settlement of the region of **[Edonis](/Tarnholm/ris-wiki/wiki/regions-Edonis)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)).
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,000 · **Buildings:** 14

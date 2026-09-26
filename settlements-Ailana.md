@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Ailanitos Kolpos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ailanitos_Kolpos.webp)
+
 The settlement of the region of **[Ailanitos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ailanitos_Kolpos)**, held at the campaign start by [Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 6

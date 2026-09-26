@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Notia Parthia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Notia_Parthia.webp)
+
 **Its settlement is [Apameia-Rhagiane](/Tarnholm/ris-wiki/wiki/settlements-Apameia-Rhagiane)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

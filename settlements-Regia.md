@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Ivernia Septentrionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ivernia_Septentrionalis.webp)
+
 The settlement of the region of **[Ivernia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Ivernia_Septentrionalis)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 4

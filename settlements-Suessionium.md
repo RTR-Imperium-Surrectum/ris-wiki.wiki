@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Suessionia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Suessionia.webp)
+
 The settlement of the region of **[Suessionia](/Tarnholm/ris-wiki/wiki/regions-Suessionia)**, held at the campaign start by [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,700 · **Buildings:** 4

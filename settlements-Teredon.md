@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Notia Charakene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Notia_Charakene.webp)
+
 The settlement of the region of **[Notia Charakene](/Tarnholm/ris-wiki/wiki/regions-Notia_Charakene)**, held at the campaign start by [Characene](/Tarnholm/ris-wiki/wiki/factions-characene) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,100 · **Buildings:** 10

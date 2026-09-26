@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Eudaimon Arabia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Eudaimon_Arabia.webp)
+
 The settlement of the region of **[Eudaimon Arabia](/Tarnholm/ris-wiki/wiki/regions-Eudaimon_Arabia)**, held at the campaign start by [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 5

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Durotrigia Occidentalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Durotrigia_Occidentalis.webp)
+
 The settlement of the region of **[Durotrigia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Occidentalis)**, held at the campaign start by [Durotriges](/Tarnholm/ris-wiki/wiki/factions-durotriges) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 5

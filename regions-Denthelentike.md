@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Denthelentike and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Denthelentike.webp)
+
 **Its settlement is [Pautalia](/Tarnholm/ris-wiki/wiki/settlements-Pautalia)**, held at the campaign start by [Dentheletae](/Tarnholm/ris-wiki/wiki/factions-dentheletae) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

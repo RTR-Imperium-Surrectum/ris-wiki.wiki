@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Gaulanitis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Gaulanitis.webp)
+
 The settlement of the region of **[Gaulanitis](/Tarnholm/ris-wiki/wiki/regions-Gaulanitis)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,200 · **Buildings:** 4

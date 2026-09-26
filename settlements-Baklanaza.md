@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Thamoudaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Thamoudaia.webp)
+
 The settlement of the region of **[Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia)**, held at the campaign start by [Thamud](/Tarnholm/ris-wiki/wiki/factions-thamud) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,700 · **Buildings:** 10

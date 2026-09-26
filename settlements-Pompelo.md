@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Vasconia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Vasconia.webp)
+
 The settlement of the region of **[Vasconia](/Tarnholm/ris-wiki/wiki/regions-Vasconia)**, held at the campaign start by [Vascones](/Tarnholm/ris-wiki/wiki/factions-vascones) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,800 · **Buildings:** 9

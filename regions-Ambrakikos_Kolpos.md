@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Ambrakikos Kolpos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ambrakikos_Kolpos.webp)
+
 **Its settlement is [Ambrakia](/Tarnholm/ris-wiki/wiki/settlements-Ambrakia)**, held at the campaign start by [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

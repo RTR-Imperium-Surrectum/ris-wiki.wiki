@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Raybun and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Raybun.webp)
+
 The settlement of the region of **[Raybun](/Tarnholm/ris-wiki/wiki/regions-Raybun)**, held at the campaign start by [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,500 · **Buildings:** 4

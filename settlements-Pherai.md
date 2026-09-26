@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Pelasgiotis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Pelasgiotis.webp)
+
 The settlement of the region of **[Pelasgiotis](/Tarnholm/ris-wiki/wiki/regions-Pelasgiotis)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,800 · **Buildings:** 10

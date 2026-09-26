@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Nea Tektosagia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Nea_Tektosagia.webp)
+
 The settlement of the region of **[Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia)**, held at the campaign start by [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 3,000 · **Buildings:** 7

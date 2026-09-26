@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Persia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Persia.webp)
+
 The settlement of the region of **[Persia](/Tarnholm/ris-wiki/wiki/regions-Persia)**, held at the campaign start by [Persis](/Tarnholm/ris-wiki/wiki/factions-persis) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)) — **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 3,200 · **Buildings:** 14

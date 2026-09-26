@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Iliensia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Iliensia.webp)
+
 The settlement of the region of **[Iliensia](/Tarnholm/ris-wiki/wiki/regions-Iliensia)**, held at the campaign start by [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 6

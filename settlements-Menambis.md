@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Manahiytim and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Manahiytim.webp)
+
 The settlement of the region of **[Manahiytim](/Tarnholm/ris-wiki/wiki/regions-Manahiytim)**, held at the campaign start by [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 6

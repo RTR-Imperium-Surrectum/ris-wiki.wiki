@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Elis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Elis.webp)
+
 The settlement of the region of **[Elis](/Tarnholm/ris-wiki/wiki/regions-Elis)**, held at the campaign start by [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,000 · **Buildings:** 14

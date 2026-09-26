@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Trinobantia Orientalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Trinobantia_Orientalis.webp)
+
 The settlement of the region of **[Trinobantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Trinobantia_Orientalis)**, held at the campaign start by [Trinovantes](/Tarnholm/ris-wiki/wiki/factions-trinovantes) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 5

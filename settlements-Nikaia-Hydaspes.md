@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Hydaspes and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Hydaspes.webp)
+
 The settlement of the region of **[Hydaspes](/Tarnholm/ris-wiki/wiki/regions-Hydaspes)**, held at the campaign start by [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,300 · **Buildings:** 7

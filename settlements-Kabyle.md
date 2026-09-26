@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Kabylia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kabylia.webp)
+
 The settlement of the region of **[Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia)**, held at the campaign start by [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,300 · **Buildings:** 10

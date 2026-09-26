@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Anatolike Chatramonitaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Anatolike_Chatramonitaia.webp)
+
 The settlement of the region of **[Anatolike Chatramonitaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chatramonitaia)**, held at the campaign start by [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 5

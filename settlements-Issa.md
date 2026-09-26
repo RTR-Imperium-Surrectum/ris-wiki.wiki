@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Issa and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Issa.webp)
+
 The settlement of the region of **[Issa](/Tarnholm/ris-wiki/wiki/regions-Issa)**, held at the campaign start by [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,100 · **Buildings:** 11

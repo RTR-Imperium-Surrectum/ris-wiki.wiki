@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Salassia Meridionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Salassia_Meridionalis.webp)
+
 The settlement of the region of **[Salassia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Salassia_Meridionalis)**, held at the campaign start by [Salassi](/Tarnholm/ris-wiki/wiki/factions-salassi) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 3

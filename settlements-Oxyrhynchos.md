@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Oxyrhynchites-Herakleopolites Nomoi and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Oxyrhynchites-Herakleopolites_Nomoi.webp)
+
 The settlement of the region of **[Oxyrhynchites-Herakleopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Oxyrhynchites-Herakleopolites_Nomoi)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 4,600 · **Buildings:** 15

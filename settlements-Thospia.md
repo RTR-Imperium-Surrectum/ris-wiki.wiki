@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Basoropeda and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Basoropeda.webp)
+
 The settlement of the region of **[Basoropeda](/Tarnholm/ris-wiki/wiki/regions-Basoropeda)**, held at the campaign start by [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,700 · **Buildings:** 11

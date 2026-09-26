@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Anatolike Chatramonitaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Anatolike_Chatramonitaia.webp)
+
 **Its settlement is [Sadasara](/Tarnholm/ris-wiki/wiki/settlements-Sadasara)**, held at the campaign start by [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

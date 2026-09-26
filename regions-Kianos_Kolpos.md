@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Kianos Kolpos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kianos_Kolpos.webp)
+
 **Its settlement is [Kios](/Tarnholm/ris-wiki/wiki/settlements-Kios)**, held at the campaign start by [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

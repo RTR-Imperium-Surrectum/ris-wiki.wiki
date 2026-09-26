@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Amantinia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Amantinia.webp)
+
 The settlement of the region of **[Amantinia](/Tarnholm/ris-wiki/wiki/regions-Amantinia)**, held at the campaign start by [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 4

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Tauriscia Orientalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Tauriscia_Orientalis.webp)
+
 The settlement of the region of **[Tauriscia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Orientalis)**, held at the campaign start by [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,200 · **Buildings:** 3

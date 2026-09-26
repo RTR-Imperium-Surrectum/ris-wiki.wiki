@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Baktriane and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Baktriane.webp)
+
 The settlement of the region of **[Baktriane](/Tarnholm/ris-wiki/wiki/regions-Baktriane)**, held at the campaign start by [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)) — **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 4,400 · **Buildings:** 15

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Indicetia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Indicetia.webp)
+
 The settlement of the region of **[Indicetia](/Tarnholm/ris-wiki/wiki/regions-Indicetia)**, held at the campaign start by [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,900 · **Buildings:** 7

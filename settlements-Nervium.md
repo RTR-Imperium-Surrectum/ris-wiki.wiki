@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Nervia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Nervia.webp)
+
 The settlement of the region of **[Nervia](/Tarnholm/ris-wiki/wiki/regions-Nervia)**, held at the campaign start by [Nervii](/Tarnholm/ris-wiki/wiki/factions-nervii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,500 · **Buildings:** 10

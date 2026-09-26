@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Kolchis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kolchis.webp)
+
 **Its settlement is [Koutatision](/Tarnholm/ris-wiki/wiki/settlements-Koutatision)**, held at the campaign start by [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

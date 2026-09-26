@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Caeracatia-Triboccia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Caeracatia-Triboccia.webp)
+
 The settlement of the region of **[Caeracatia-Triboccia](/Tarnholm/ris-wiki/wiki/regions-Caeracatia-Triboccia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,600 · **Buildings:** 4

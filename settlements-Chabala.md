@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Albania and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Albania.webp)
+
 The settlement of the region of **[Albania](/Tarnholm/ris-wiki/wiki/regions-Albania)**, held at the campaign start by [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,300 · **Buildings:** 11

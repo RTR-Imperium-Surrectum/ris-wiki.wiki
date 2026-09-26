@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Brigantia Orientalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Brigantia_Orientalis.webp)
+
 The settlement of the region of **[Brigantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Brigantia_Orientalis)**, held at the campaign start by [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 5

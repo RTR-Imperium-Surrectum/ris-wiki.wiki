@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Boihaemum Orientale and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Boihaemum_Orientale.webp)
+
 The settlement of the region of **[Boihaemum Orientale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Orientale)**, held at the campaign start by [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,500 · **Buildings:** 9

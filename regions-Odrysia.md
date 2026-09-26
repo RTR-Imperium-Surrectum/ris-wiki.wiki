@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Basilike Brenaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Odrysia.webp)
+
 **Its settlement is [Seuthopolis](/Tarnholm/ris-wiki/wiki/settlements-Seuthopolis)**, held at the campaign start by [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

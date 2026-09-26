@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Vettonia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Vettonia.webp)
+
 The settlement of the region of **[Vettonia](/Tarnholm/ris-wiki/wiki/regions-Vettonia)**, held at the campaign start by [Vettones](/Tarnholm/ris-wiki/wiki/factions-vettones) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,200 · **Buildings:** 4

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Balaria and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Balaria.webp)
+
 **Its settlement is [Cornus](/Tarnholm/ris-wiki/wiki/settlements-Cornus)**, held at the campaign start by [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

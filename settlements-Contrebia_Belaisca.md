@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Bellia Orientalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Bellia_Orientalis.webp)
+
 The settlement of the region of **[Bellia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Bellia_Orientalis)**, held at the campaign start by [Belli](/Tarnholm/ris-wiki/wiki/factions-belli) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,100 · **Buildings:** 9

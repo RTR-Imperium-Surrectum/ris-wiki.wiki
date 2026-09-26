@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Oxyrhynchites-Herakleopolites Nomoi and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Oxyrhynchites-Herakleopolites_Nomoi.webp)
+
 **Its settlement is [Oxyrhynchos](/Tarnholm/ris-wiki/wiki/settlements-Oxyrhynchos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

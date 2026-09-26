@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Bithynia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Bithynia.webp)
+
 The settlement of the region of **[Bithynia](/Tarnholm/ris-wiki/wiki/regions-Bithynia)**, held at the campaign start by [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,800 · **Buildings:** 8

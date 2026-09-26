@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Garamantia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Garamantia.webp)
+
 The settlement of the region of **[Garamantia](/Tarnholm/ris-wiki/wiki/regions-Garamantia)**, held at the campaign start by [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,300 · **Buildings:** 9

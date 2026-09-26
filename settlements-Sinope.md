@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Sinopeia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Sinopeia.webp)
+
 The settlement of the region of **[Sinopeia](/Tarnholm/ris-wiki/wiki/regions-Sinopeia)**, held at the campaign start by [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,800 · **Buildings:** 12

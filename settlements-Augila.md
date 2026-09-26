@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Nasamonia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Nasamonia.webp)
+
 The settlement of the region of **[Nasamonia](/Tarnholm/ris-wiki/wiki/regions-Nasamonia)**, held at the campaign start by [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 9

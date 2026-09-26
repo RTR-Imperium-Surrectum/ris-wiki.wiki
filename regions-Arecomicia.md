@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Arecomicia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Arecomicia.webp)
+
 **Its settlement is [Nemausus](/Tarnholm/ris-wiki/wiki/settlements-Nemausus)**, held at the campaign start by [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

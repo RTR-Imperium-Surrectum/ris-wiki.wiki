@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Kydoniatis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kydoniatis.webp)
+
 **Its settlement is [Kydonia](/Tarnholm/ris-wiki/wiki/settlements-Kydonia)**, held at the campaign start by [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

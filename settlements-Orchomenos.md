@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Boiotia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Boiotia.webp)
+
 The settlement of the region of **[Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boiotia)**, held at the campaign start by [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,800 · **Buildings:** 13

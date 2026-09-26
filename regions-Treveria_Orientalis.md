@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Treveria Orientalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Treveria_Orientalis.webp)
+
 **Its settlement is [Oppidum Treverorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Treverorum)**, held at the campaign start by [Treveri](/Tarnholm/ris-wiki/wiki/factions-treveri) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

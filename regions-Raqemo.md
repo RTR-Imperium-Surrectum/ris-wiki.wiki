@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Raqemo and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Raqemo.webp)
+
 **Its settlement is [Petra](/Tarnholm/ris-wiki/wiki/settlements-Petra)**, held at the campaign start by [Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

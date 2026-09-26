@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Hebros and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Hebros.webp)
+
 The settlement of the region of **[Hebros](/Tarnholm/ris-wiki/wiki/regions-Hebros)**, held at the campaign start by [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,200 · **Buildings:** 11

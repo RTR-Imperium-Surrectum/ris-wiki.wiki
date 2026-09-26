@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Phrykonis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Phrykonis.webp)
+
 The settlement of the region of **[Phrykonis](/Tarnholm/ris-wiki/wiki/regions-Phrykonis)**, held at the campaign start by [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,700 · **Buildings:** 11

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Ordovicia Meridionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ordovicia_Meridionalis.webp)
+
 **Its settlement is [Oppidum Ordovicum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Ordovicum)**, held at the campaign start by [Ordovices](/Tarnholm/ris-wiki/wiki/factions-ordovices) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

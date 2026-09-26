@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Trinakria and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Trinakria.webp)
+
 **Its settlement is [Syracuse](/Tarnholm/ris-wiki/wiki/settlements-Syracuse)**, held at the campaign start by [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

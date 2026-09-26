@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Hercynia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Hercynia.webp)
+
 The settlement of the region of **[Hercynia](/Tarnholm/ris-wiki/wiki/regions-Hercynia)**, held at the campaign start by [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 3

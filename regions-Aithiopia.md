@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Aithiopia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Aithiopia.webp)
+
 **Its settlement is [Aithiopikon Kome](/Tarnholm/ris-wiki/wiki/settlements-Aithiopikon_Kome)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

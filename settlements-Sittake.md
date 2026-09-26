@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Boreia Sittakene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Boreia_Sittakene.webp)
+
 The settlement of the region of **[Boreia Sittakene](/Tarnholm/ris-wiki/wiki/regions-Boreia_Sittakene)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 1,800 · **Buildings:** 11

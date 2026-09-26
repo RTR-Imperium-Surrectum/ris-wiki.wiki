@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Nashaq and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Nashaq.webp)
+
 The settlement of the region of **[Nashaq](/Tarnholm/ris-wiki/wiki/regions-Nashaq)**, held at the campaign start by [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,300 · **Buildings:** 9

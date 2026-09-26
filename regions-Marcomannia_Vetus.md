@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Marcomannia Vetus and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Marcomannia_Vetus.webp)
+
 **Its settlement is [Galaegia](/Tarnholm/ris-wiki/wiki/settlements-Galaegia)**, held at the campaign start by [Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

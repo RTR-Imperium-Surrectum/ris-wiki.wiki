@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Turdetania Centralis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Turdetania_Centralis.webp)
+
 The settlement of the region of **[Turdetania Centralis](/Tarnholm/ris-wiki/wiki/regions-Turdetania_Centralis)**, held at the campaign start by [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)) — **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,400 · **Buildings:** 13

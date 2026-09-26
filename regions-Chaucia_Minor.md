@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Chaucia Minor and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Chaucia_Minor.webp)
+
 **Its settlement is [Tecelia](/Tarnholm/ris-wiki/wiki/settlements-Tecelia)**, held at the campaign start by [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

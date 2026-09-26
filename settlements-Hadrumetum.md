@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Adrumet and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Adrumet.webp)
+
 The settlement of the region of **[Adrumet](/Tarnholm/ris-wiki/wiki/regions-Adrumet)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,400 · **Buildings:** 15

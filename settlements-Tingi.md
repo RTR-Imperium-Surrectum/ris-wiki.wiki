@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Ting and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ting.webp)
+
 The settlement of the region of **[Ting](/Tarnholm/ris-wiki/wiki/regions-Ting)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,100 · **Buildings:** 12

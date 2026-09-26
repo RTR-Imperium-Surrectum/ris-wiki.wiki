@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Aorsia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Aorsia.webp)
+
 **Its settlement is [Hexapolis](/Tarnholm/ris-wiki/wiki/settlements-Hexapolis)**, held at the campaign start by [Aorsi](/Tarnholm/ris-wiki/wiki/factions-aorsi) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

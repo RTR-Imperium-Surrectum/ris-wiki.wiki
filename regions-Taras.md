@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Taras and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Taras.webp)
+
 **Its settlement is [Tarentum](/Tarnholm/ris-wiki/wiki/settlements-Tarentum)**, held at the campaign start by [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Hellenike Dekiataia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Hellenike_Dekiataia.webp)
+
 **Its settlement is [Antipolis](/Tarnholm/ris-wiki/wiki/settlements-Antipolis)**, held at the campaign start by [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

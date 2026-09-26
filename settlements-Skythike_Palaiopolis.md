@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Megale Chersonesos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Megale_Chersonesos.webp)
+
 The settlement of the region of **[Megale Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Megale_Chersonesos)**, held at the campaign start by [Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,800 · **Buildings:** 7

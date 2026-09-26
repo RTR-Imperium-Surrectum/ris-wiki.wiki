@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Vasconia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Vasconia.webp)
+
 **Its settlement is [Pompelo](/Tarnholm/ris-wiki/wiki/settlements-Pompelo)**, held at the campaign start by [Vascones](/Tarnholm/ris-wiki/wiki/factions-vascones) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

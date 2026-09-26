@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Brasiai and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Brasiai.webp)
+
 The settlement of the region of **[Brasiai](/Tarnholm/ris-wiki/wiki/regions-Brasiai)**, held at the campaign start by [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 5

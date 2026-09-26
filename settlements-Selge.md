@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Eurymedoneia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Eurymedoneia.webp)
+
 The settlement of the region of **[Eurymedoneia](/Tarnholm/ris-wiki/wiki/regions-Eurymedoneia)**, held at the campaign start by [Selge](/Tarnholm/ris-wiki/wiki/factions-selge) ([Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,000 · **Buildings:** 12

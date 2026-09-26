@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Asturia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Asturia.webp)
+
 The settlement of the region of **[Asturia](/Tarnholm/ris-wiki/wiki/regions-Asturia)**, held at the campaign start by [Astures](/Tarnholm/ris-wiki/wiki/factions-astures) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,300 · **Buildings:** 11

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Basilike Skythia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Basilike_Skythia.webp)
+
 **Its settlement is [Skythopolis](/Tarnholm/ris-wiki/wiki/settlements-Skythopolis)**, held at the campaign start by [Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

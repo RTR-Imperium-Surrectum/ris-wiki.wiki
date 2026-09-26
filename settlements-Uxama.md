@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Arevacia Septentrionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Arevacia_Septentrionalis.webp)
+
 The settlement of the region of **[Arevacia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Septentrionalis)**, held at the campaign start by [Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 4

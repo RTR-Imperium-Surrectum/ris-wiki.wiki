@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Kounindia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kounindia.webp)
+
 The settlement of the region of **[Kounindia](/Tarnholm/ris-wiki/wiki/regions-Kounindia)**, held at the campaign start by [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,400 · **Buildings:** 6

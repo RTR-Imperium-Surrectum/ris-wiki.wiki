@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Kimmerikos Bosporos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kimmerikos_Bosporos.webp)
+
 The settlement of the region of **[Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/regions-Kimmerikos_Bosporos)**, held at the campaign start by [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)) — **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 5,000 · **Buildings:** 14

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Marcomannia Vetus and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Marcomannia_Vetus.webp)
+
 The settlement of the region of **[Marcomannia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marcomannia_Vetus)**, held at the campaign start by [Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,400 · **Buildings:** 11

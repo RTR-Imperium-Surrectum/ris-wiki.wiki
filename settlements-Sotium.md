@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Sotiatia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Sotiatia.webp)
+
 The settlement of the region of **[Sotiatia](/Tarnholm/ris-wiki/wiki/regions-Sotiatia)**, held at the campaign start by [Sotiates](/Tarnholm/ris-wiki/wiki/factions-sotiates) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,500 · **Buildings:** 9

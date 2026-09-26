@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Pentria-Carricinia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Pentria-Carricinia.webp)
+
 **Its settlement is [Bovianum](/Tarnholm/ris-wiki/wiki/settlements-Bovianum)**, held at the campaign start by [Samnites](/Tarnholm/ris-wiki/wiki/factions-samnites) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

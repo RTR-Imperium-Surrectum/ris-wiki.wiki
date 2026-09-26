@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Aeduia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Aeduia.webp)
+
 **Its settlement is [Cabillonum](/Tarnholm/ris-wiki/wiki/settlements-Cabillonum)**, held at the campaign start by [Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

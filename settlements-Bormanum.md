@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Eraviscia Orientalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Eraviscia_Orientalis.webp)
+
 The settlement of the region of **[Eraviscia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Orientalis)**, held at the campaign start by [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 5

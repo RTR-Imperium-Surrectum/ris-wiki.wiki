@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Baktriane and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Baktriane.webp)
+
 **Its settlement is [Baktra-Zariaspa](/Tarnholm/ris-wiki/wiki/settlements-Baktra-Zariaspa)**, held at the campaign start by [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

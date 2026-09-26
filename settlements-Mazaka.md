@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Kappadokia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kappadokia.webp)
+
 The settlement of the region of **[Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia)**, held at the campaign start by [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,200 · **Buildings:** 12

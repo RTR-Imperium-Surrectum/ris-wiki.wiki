@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Gaetulia Septentrionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Gaetulia_Septentrionalis.webp)
+
 **Its settlement is [Miglis](/Tarnholm/ris-wiki/wiki/settlements-Miglis)**, held at the campaign start by [Musulamii](/Tarnholm/ris-wiki/wiki/factions-musulamii) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

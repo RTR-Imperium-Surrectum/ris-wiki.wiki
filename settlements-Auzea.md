@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Masaesylia Septentrionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Masaesylia_Septentrionalis.webp)
+
 The settlement of the region of **[Masaesylia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Masaesylia_Septentrionalis)**, held at the campaign start by [Masaesyli](/Tarnholm/ris-wiki/wiki/factions-masaesyli) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 5

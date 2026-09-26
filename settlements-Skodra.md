@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Labeataia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Labeataia.webp)
+
 The settlement of the region of **[Labeataia](/Tarnholm/ris-wiki/wiki/regions-Labeataia)**, held at the campaign start by [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,800 · **Buildings:** 11

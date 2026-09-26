@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Insubria Meridionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Insubria_Meridionalis.webp)
+
 The settlement of the region of **[Insubria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Insubria_Meridionalis)**, held at the campaign start by [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,500 · **Buildings:** 12

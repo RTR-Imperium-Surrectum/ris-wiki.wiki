@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Rushikade and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Rushikade.webp)
+
 **Its settlement is [Rusicade](/Tarnholm/ris-wiki/wiki/settlements-Rusicade)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

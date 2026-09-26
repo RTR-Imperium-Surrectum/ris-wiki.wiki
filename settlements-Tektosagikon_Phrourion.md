@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Tektosagia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Tektosagia.webp)
+
 The settlement of the region of **[Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia)**, held at the campaign start by [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 10

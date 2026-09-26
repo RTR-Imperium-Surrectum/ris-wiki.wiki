@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Anatolike Homeritis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Anatolike_Homeritis.webp)
+
 The settlement of the region of **[Anatolike Homeritis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Homeritis)**, held at the campaign start by [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 5

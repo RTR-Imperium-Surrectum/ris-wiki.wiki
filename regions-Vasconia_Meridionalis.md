@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Vasconia Meridionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Vasconia_Meridionalis.webp)
+
 **Its settlement is [Andelos](/Tarnholm/ris-wiki/wiki/settlements-Andelos)**, held at the campaign start by [Vascones](/Tarnholm/ris-wiki/wiki/factions-vascones) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

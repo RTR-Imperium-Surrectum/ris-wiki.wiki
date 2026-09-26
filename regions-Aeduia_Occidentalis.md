@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Aeduia Occidentalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Aeduia_Occidentalis.webp)
+
 **Its settlement is [Decetia](/Tarnholm/ris-wiki/wiki/settlements-Decetia)**, held at the campaign start by [Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Celticia Maritima and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Celticia_Maritima.webp)
+
 The settlement of the region of **[Celticia Maritima](/Tarnholm/ris-wiki/wiki/regions-Celticia_Maritima)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,600 · **Buildings:** 8

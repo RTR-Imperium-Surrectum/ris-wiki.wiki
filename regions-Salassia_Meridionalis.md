@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Salassia Meridionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Salassia_Meridionalis.webp)
+
 **Its settlement is [Eporedia](/Tarnholm/ris-wiki/wiki/settlements-Eporedia)**, held at the campaign start by [Salassi](/Tarnholm/ris-wiki/wiki/factions-salassi) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

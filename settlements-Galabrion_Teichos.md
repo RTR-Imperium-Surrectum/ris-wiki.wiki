@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Galabria and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Galabria.webp)
+
 The settlement of the region of **[Galabria](/Tarnholm/ris-wiki/wiki/regions-Galabria)**, held at the campaign start by [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 3

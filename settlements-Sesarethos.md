@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Taulantia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Taulantia.webp)
+
 The settlement of the region of **[Taulantia](/Tarnholm/ris-wiki/wiki/regions-Taulantia)**, held at the campaign start by [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,100 · **Buildings:** 6

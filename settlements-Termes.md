@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Arevacia Centralis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Arevacia_Centralis.webp)
+
 The settlement of the region of **[Arevacia Centralis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Centralis)**, held at the campaign start by [Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,400 · **Buildings:** 5

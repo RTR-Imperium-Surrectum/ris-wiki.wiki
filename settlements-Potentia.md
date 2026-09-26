@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Lucania Vetus and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Lucania_Vetus.webp)
+
 The settlement of the region of **[Lucania Vetus](/Tarnholm/ris-wiki/wiki/regions-Lucania_Vetus)**, held at the campaign start by [Lucanians](/Tarnholm/ris-wiki/wiki/factions-lucanians) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 5

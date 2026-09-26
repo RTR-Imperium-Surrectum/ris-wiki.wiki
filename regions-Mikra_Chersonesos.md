@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Mikra Chersonesos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Mikra_Chersonesos.webp)
+
 **Its settlement is [Chersonesos](/Tarnholm/ris-wiki/wiki/settlements-Chersonesos)**, held at the campaign start by [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

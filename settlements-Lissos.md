@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Illyria and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Illyria.webp)
+
 The settlement of the region of **[Illyria](/Tarnholm/ris-wiki/wiki/regions-Illyria)**, held at the campaign start by [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,700 · **Buildings:** 13

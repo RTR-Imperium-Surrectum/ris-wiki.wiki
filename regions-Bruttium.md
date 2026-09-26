@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Bruttium and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Bruttium.webp)
+
 **Its settlement is [Consentia](/Tarnholm/ris-wiki/wiki/settlements-Consentia)**, held at the campaign start by [Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

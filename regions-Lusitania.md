@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Lusitania and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Lusitania.webp)
+
 **Its settlement is [Oxthracae](/Tarnholm/ris-wiki/wiki/settlements-Oxthracae)**, held at the campaign start by [Lusitanians](/Tarnholm/ris-wiki/wiki/factions-lusitani) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Hieratikos Pontos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Hieratikos_Pontos.webp)
+
 The settlement of the region of **[Hieratikos Pontos](/Tarnholm/ris-wiki/wiki/regions-Hieratikos_Pontos)**, held at the campaign start by [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,800 · **Buildings:** 11

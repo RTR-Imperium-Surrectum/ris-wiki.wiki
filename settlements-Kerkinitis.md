@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Hesperos Chersonesos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Hesperos_Chersonesos.webp)
+
 The settlement of the region of **[Hesperos Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chersonesos)**, held at the campaign start by [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 8

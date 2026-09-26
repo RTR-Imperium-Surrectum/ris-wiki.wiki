@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Malaka and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Malaka.webp)
+
 The settlement of the region of **[Malaka](/Tarnholm/ris-wiki/wiki/regions-Malaka)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,700 · **Buildings:** 12

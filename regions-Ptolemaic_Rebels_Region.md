@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Ptolemaic Rebels Region and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ptolemaic_Rebels_Region.webp)
+
 **Its settlement is [Ptolemaic Rebels Settlement](/Tarnholm/ris-wiki/wiki/settlements-Ptolemaic_Rebels_Settlement)**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

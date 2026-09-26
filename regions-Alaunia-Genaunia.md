@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Alaunia-Genaunia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Alaunia-Genaunia.webp)
+
 **Its settlement is [Bedacum](/Tarnholm/ris-wiki/wiki/settlements-Bedacum)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

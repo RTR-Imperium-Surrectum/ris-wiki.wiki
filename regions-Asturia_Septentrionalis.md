@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Asturia Septentrionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Asturia_Septentrionalis.webp)
+
 **Its settlement is [Noega](/Tarnholm/ris-wiki/wiki/settlements-Noega)**, held at the campaign start by [Astures](/Tarnholm/ris-wiki/wiki/factions-astures) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Latia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Latia.webp)
+
 The settlement of the region of **[Latia](/Tarnholm/ris-wiki/wiki/regions-Latia)**, held at the campaign start by [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,100 · **Buildings:** 5

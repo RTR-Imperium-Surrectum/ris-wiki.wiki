@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Bructeria Maior and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Bructeria_Maior.webp)
+
 The settlement of the region of **[Bructeria Maior](/Tarnholm/ris-wiki/wiki/regions-Bructeria_Maior)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,300 · **Buildings:** 2

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Hesperos Ariane and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Hesperos_Ariane.webp)
+
 The settlement of the region of **[Hesperos Ariane](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Ariane)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,500 · **Buildings:** 7

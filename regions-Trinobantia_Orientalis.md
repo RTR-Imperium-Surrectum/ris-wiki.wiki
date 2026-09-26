@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Trinobantia Orientalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Trinobantia_Orientalis.webp)
+
 **Its settlement is [Oppidum Trinobantium](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Trinobantium)**, held at the campaign start by [Trinovantes](/Tarnholm/ris-wiki/wiki/factions-trinovantes) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

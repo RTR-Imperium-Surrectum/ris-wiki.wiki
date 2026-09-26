@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Nagran and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Nagran.webp)
+
 The settlement of the region of **[Nagran](/Tarnholm/ris-wiki/wiki/regions-Nagran)**, held at the campaign start by [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,300 · **Buildings:** 6

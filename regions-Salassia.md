@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Salassia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Salassia.webp)
+
 **Its settlement is [Salassium](/Tarnholm/ris-wiki/wiki/settlements-Salassium)**, held at the campaign start by [Salassi](/Tarnholm/ris-wiki/wiki/factions-salassi) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Tolistobogia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Tolistobogia.webp)
+
 **Its settlement is [Peion](/Tarnholm/ris-wiki/wiki/settlements-Peion)**, held at the campaign start by [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

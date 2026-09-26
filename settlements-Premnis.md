@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Notios Dodekaschoinos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Notios_Dodekaschoinos.webp)
+
 The settlement of the region of **[Notios Dodekaschoinos](/Tarnholm/ris-wiki/wiki/regions-Notios_Dodekaschoinos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,500 · **Buildings:** 10

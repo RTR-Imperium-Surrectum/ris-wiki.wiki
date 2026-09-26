@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Messenia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Messenia.webp)
+
 **Its settlement is [Messene](/Tarnholm/ris-wiki/wiki/settlements-Messene)**, held at the campaign start by [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Woyxat and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Woyxat.webp)
+
 The settlement of the region of **[Woyxat](/Tarnholm/ris-wiki/wiki/regions-Woyxat)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,100 · **Buildings:** 6

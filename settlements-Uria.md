@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Salentinia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Salentinia.webp)
+
 The settlement of the region of **[Salentinia](/Tarnholm/ris-wiki/wiki/regions-Salentinia)**, held at the campaign start by [Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,900 · **Buildings:** 6

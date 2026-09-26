@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Odessia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Odessia.webp)
+
 The settlement of the region of **[Odessia](/Tarnholm/ris-wiki/wiki/regions-Odessia)**, held at the campaign start by [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,100 · **Buildings:** 10

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Garsaouritis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Garsaouritis.webp)
+
 The settlement of the region of **[Garsaouritis](/Tarnholm/ris-wiki/wiki/regions-Garsaouritis)**, held at the campaign start by [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 5

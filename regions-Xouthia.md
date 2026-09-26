@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Xouthia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Xouthia.webp)
+
 **Its settlement is [Leontinoi](/Tarnholm/ris-wiki/wiki/settlements-Leontinoi)**, held at the campaign start by [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Tegeatis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Tegeatis.webp)
+
 The settlement of the region of **[Tegeatis](/Tarnholm/ris-wiki/wiki/regions-Tegeatis)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 2,800 · **Buildings:** 6

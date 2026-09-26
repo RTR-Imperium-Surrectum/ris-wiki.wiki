@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Taokene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Taokene.webp)
+
 The settlement of the region of **[Taokene](/Tarnholm/ris-wiki/wiki/regions-Taokene)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 3,600 · **Buildings:** 14

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Chios and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Chios.webp)
+
 The settlement of the region of **[Chios](/Tarnholm/ris-wiki/wiki/regions-Chios)**, held at the campaign start by [Chios](/Tarnholm/ris-wiki/wiki/factions-chios) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,200 · **Buildings:** 14

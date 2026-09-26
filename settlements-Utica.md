@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Xatiq and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Xatiq.webp)
+
 The settlement of the region of **[Xatiq](/Tarnholm/ris-wiki/wiki/regions-Xatiq)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 5,900 · **Buildings:** 14

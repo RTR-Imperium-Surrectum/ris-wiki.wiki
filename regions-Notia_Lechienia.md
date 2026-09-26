@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Notia Lechienia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Notia_Lechienia.webp)
+
 **Its settlement is [Ausara](/Tarnholm/ris-wiki/wiki/settlements-Ausara)**, held at the campaign start by [Lihyan](/Tarnholm/ris-wiki/wiki/factions-lihyan) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Onuba and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Onuba.webp)
+
 **Its settlement is [Onoba](/Tarnholm/ris-wiki/wiki/settlements-Onoba)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Dumnonia Meridionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Dumnonia_Meridionalis.webp)
+
 **Its settlement is [Dumnonium](/Tarnholm/ris-wiki/wiki/settlements-Dumnonium)**, held at the campaign start by [Dumnonii](/Tarnholm/ris-wiki/wiki/factions-dumnonii) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

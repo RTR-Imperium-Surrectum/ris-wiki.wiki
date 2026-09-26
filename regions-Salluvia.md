@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Salluvia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Salluvia.webp)
+
 **Its settlement is [Glanum](/Tarnholm/ris-wiki/wiki/settlements-Glanum)**, held at the campaign start by [Salluvii](/Tarnholm/ris-wiki/wiki/factions-salluvii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Catuvellaunia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Catuvellaunia.webp)
+
 **Its settlement is [Catuvellaunium](/Tarnholm/ris-wiki/wiki/settlements-Catuvellaunium)**, held at the campaign start by [Catuvellauni](/Tarnholm/ris-wiki/wiki/factions-catuvellauni) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

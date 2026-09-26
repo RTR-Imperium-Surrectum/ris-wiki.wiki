@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Tectosagia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Tectosagia.webp)
+
 The settlement of the region of **[Tectosagia](/Tarnholm/ris-wiki/wiki/regions-Tectosagia)**, held at the campaign start by [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,200 · **Buildings:** 12

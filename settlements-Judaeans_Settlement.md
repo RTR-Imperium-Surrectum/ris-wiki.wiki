@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Judaeans Region and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Judaeans_Region.webp)
+
 The settlement of the region of **[Judaeans Region](/Tarnholm/ris-wiki/wiki/regions-Judaeans_Region)**.
 
 No faction holds it at the campaign start. If the region revolts, the rebels are Judaeans.

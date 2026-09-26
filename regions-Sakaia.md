@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Sakaia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Sakaia.webp)
+
 **Its settlement is [Sakon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakon_Taphai)**, held at the campaign start by [Saka](/Tarnholm/ris-wiki/wiki/factions-saka) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Chaucia Minor and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Chaucia_Minor.webp)
+
 The settlement of the region of **[Chaucia Minor](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Minor)**, held at the campaign start by [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,700 · **Buildings:** 5

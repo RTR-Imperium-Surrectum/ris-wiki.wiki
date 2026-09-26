@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Hermunduria and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Hermunduria.webp)
+
 The settlement of the region of **[Hermunduria](/Tarnholm/ris-wiki/wiki/regions-Hermunduria)**, held at the campaign start by [Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,400 · **Buildings:** 8

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Cantiacia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Cantiacia.webp)
+
 The settlement of the region of **[Cantiacia](/Tarnholm/ris-wiki/wiki/regions-Cantiacia)**, held at the campaign start by [Cantiaci](/Tarnholm/ris-wiki/wiki/factions-cantiaci) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,250 · **Buildings:** 11

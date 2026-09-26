@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Taucheira and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Taucheira.webp)
+
 The settlement of the region of **[Taucheira](/Tarnholm/ris-wiki/wiki/regions-Taucheira)**, held at the campaign start by [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,600 · **Buildings:** 11

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Pyrogeria and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Pyrogeria.webp)
+
 **Its settlement is [Beroia-Thraike](/Tarnholm/ris-wiki/wiki/settlements-Beroia-Thraike)**, held at the campaign start by [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

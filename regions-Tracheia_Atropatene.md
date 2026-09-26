@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Tracheia Atropatene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Tracheia_Atropatene.webp)
+
 **Its settlement is [Ouera](/Tarnholm/ris-wiki/wiki/settlements-Ouera)**, held at the campaign start by [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

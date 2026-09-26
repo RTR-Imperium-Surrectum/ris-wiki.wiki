@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Osismia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Osismia.webp)
+
 The settlement of the region of **[Osismia](/Tarnholm/ris-wiki/wiki/regions-Osismia)**, held at the campaign start by [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,900 · **Buildings:** 12

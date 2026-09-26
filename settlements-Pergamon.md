@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Kaikia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kaikia.webp)
+
 The settlement of the region of **[Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia)**, held at the campaign start by [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)) — **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 4,800 · **Buildings:** 15

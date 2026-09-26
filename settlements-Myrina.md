@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Lemnos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Lemnos.webp)
+
 The settlement of the region of **[Lemnos](/Tarnholm/ris-wiki/wiki/regions-Lemnos)**, held at the campaign start by [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,300 · **Buildings:** 12

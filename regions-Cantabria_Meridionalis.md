@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Cantabria Meridionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Cantabria_Meridionalis.webp)
+
 **Its settlement is [Bergida](/Tarnholm/ris-wiki/wiki/settlements-Bergida)**, held at the campaign start by [Cantabri](/Tarnholm/ris-wiki/wiki/factions-cantabri) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

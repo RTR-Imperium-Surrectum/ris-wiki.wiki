@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Picenum and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Picenum.webp)
+
 The settlement of the region of **[Picenum](/Tarnholm/ris-wiki/wiki/regions-Picenum)**, held at the campaign start by [Picentes](/Tarnholm/ris-wiki/wiki/factions-picentes) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,900 · **Buildings:** 12

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Ivernia Meridionalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ivernia_Meridionalis.webp)
+
 **Its settlement is [Ivernis](/Tarnholm/ris-wiki/wiki/settlements-Ivernis)**, held at the campaign start by [Iverni](/Tarnholm/ris-wiki/wiki/factions-iverni) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Oretania and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Oretania.webp)
+
 **Its settlement is [Oretum](/Tarnholm/ris-wiki/wiki/settlements-Oretum)**, held at the campaign start by [Oretani](/Tarnholm/ris-wiki/wiki/factions-oretani) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

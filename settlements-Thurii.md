@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Thourioi and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Thourioi.webp)
+
 The settlement of the region of **[Thourioi](/Tarnholm/ris-wiki/wiki/regions-Thourioi)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,500 · **Buildings:** 12

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Pytho and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Pytho.webp)
+
 **Its settlement is [Delphoi](/Tarnholm/ris-wiki/wiki/settlements-Delphoi)**, held at the campaign start by [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

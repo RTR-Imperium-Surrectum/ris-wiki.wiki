@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Sirtibis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Sirtibis.webp)
+
 The settlement of the region of **[Sirtibis](/Tarnholm/ris-wiki/wiki/regions-Sirtibis)**, held at the campaign start by [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,600 · **Buildings:** 5

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Celticia Orientalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Celticia_Orientalis.webp)
+
 The settlement of the region of **[Celticia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Orientalis)**, held at the campaign start by [Celtici](/Tarnholm/ris-wiki/wiki/factions-celtici) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,200 · **Buildings:** 3

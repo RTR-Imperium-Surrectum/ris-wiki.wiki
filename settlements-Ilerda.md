@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Ilergetia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Ilergetia.webp)
+
 The settlement of the region of **[Ilergetia](/Tarnholm/ris-wiki/wiki/regions-Ilergetia)**, held at the campaign start by [Ilergetes](/Tarnholm/ris-wiki/wiki/factions-ilergetes) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,200 · **Buildings:** 6

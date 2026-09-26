@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Boihaemum and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Boihaemum.webp)
+
 The settlement of the region of **[Boihaemum](/Tarnholm/ris-wiki/wiki/regions-Boihaemum)**, held at the campaign start by [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,600 · **Buildings:** 12

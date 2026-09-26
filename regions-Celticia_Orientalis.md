@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Celticia Orientalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Celticia_Orientalis.webp)
+
 **Its settlement is [Nertobriga Celticorum](/Tarnholm/ris-wiki/wiki/settlements-Nertobriga_Celticorum)**, held at the campaign start by [Celtici](/Tarnholm/ris-wiki/wiki/factions-celtici) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Rucinatia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Rucinatia.webp)
+
 **Its settlement is [Rucinatium](/Tarnholm/ris-wiki/wiki/settlements-Rucinatium)**, held at the campaign start by [Vindelici](/Tarnholm/ris-wiki/wiki/factions-vindelici) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

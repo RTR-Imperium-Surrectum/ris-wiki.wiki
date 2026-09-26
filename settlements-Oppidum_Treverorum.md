@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Treveria Orientalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Treveria_Orientalis.webp)
+
 The settlement of the region of **[Treveria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Treveria_Orientalis)**, held at the campaign start by [Treveri](/Tarnholm/ris-wiki/wiki/factions-treveri) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,200 · **Buildings:** 10

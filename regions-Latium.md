@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Latium and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Latium.webp)
+
 **Its settlement is [Praeneste](/Tarnholm/ris-wiki/wiki/settlements-Praeneste)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

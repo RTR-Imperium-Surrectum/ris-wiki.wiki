@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Notios Rhodos and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Notios_Rhodos.webp)
+
 **Its settlement is [Lindos](/Tarnholm/ris-wiki/wiki/settlements-Lindos)**, held at the campaign start by [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Licatia-Focunatia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Licatia-Focunatia.webp)
+
 The settlement of the region of **[Licatia-Focunatia](/Tarnholm/ris-wiki/wiki/regions-Licatia-Focunatia)**, held at the campaign start by [Vindelici](/Tarnholm/ris-wiki/wiki/factions-vindelici) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,800 · **Buildings:** 9

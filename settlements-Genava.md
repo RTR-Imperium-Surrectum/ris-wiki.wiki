@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Lemannus Inferior and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Lemannus_Inferior.webp)
+
 The settlement of the region of **[Lemannus Inferior](/Tarnholm/ris-wiki/wiki/regions-Lemannus_Inferior)**, held at the campaign start by [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,100 · **Buildings:** 3

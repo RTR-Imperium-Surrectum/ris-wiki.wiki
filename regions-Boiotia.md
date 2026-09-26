@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Boiotia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Boiotia.webp)
+
 **Its settlement is [Orchomenos](/Tarnholm/ris-wiki/wiki/settlements-Orchomenos)**, held at the campaign start by [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

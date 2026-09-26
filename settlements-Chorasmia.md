@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Chorasmene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Chorasmene.webp)
+
 The settlement of the region of **[Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Chorasmene)**, held at the campaign start by [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,300 · **Buildings:** 12

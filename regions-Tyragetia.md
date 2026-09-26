@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Tyragetia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Tyragetia.webp)
+
 **Its settlement is [Tyragetaike Kome](/Tarnholm/ris-wiki/wiki/settlements-Tyragetaike_Kome)**, held at the campaign start by [Tyragetae](/Tarnholm/ris-wiki/wiki/factions-tyragetae) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

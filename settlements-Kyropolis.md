@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Kyreschata and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kyreschata.webp)
+
 The settlement of the region of **[Kyreschata](/Tarnholm/ris-wiki/wiki/regions-Kyreschata)**, held at the campaign start by [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 8

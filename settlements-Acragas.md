@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Akragas and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Akragas.webp)
+
 The settlement of the region of **[Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas)**, held at the campaign start by [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)) — **their capital**.
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 5,200 · **Buildings:** 15

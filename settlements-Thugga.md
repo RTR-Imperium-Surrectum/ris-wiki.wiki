@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Tobgaxag and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Tobgaxag.webp)
+
 The settlement of the region of **[Tobgaxag](/Tarnholm/ris-wiki/wiki/regions-Tobgaxag)**, held at the campaign start by [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,000 · **Buildings:** 11

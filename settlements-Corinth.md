@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Korinthia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Korinthia.webp)
+
 The settlement of the region of **[Korinthia](/Tarnholm/ris-wiki/wiki/regions-Korinthia)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)).
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 7,500 · **Buildings:** 15

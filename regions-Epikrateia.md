@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Epikrateia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Epikrateia.webp)
+
 **Its settlement is [Lilybaion](/Tarnholm/ris-wiki/wiki/settlements-Lilybaion)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

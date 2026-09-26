@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Astia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Astia.webp)
+
 The settlement of the region of **[Astia](/Tarnholm/ris-wiki/wiki/regions-Astia)**, held at the campaign start by [Asti](/Tarnholm/ris-wiki/wiki/factions-asti) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,200 · **Buildings:** 11

@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Patalene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Patalene.webp)
+
 The settlement of the region of **[Patalene](/Tarnholm/ris-wiki/wiki/regions-Patalene)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,700 · **Buildings:** 10

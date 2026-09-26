@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Sugambria and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Sugambria.webp)
+
 The settlement of the region of **[Sugambria](/Tarnholm/ris-wiki/wiki/regions-Sugambria)**, held at the campaign start by [Sugambri](/Tarnholm/ris-wiki/wiki/factions-sugambri) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,600 · **Buildings:** 10

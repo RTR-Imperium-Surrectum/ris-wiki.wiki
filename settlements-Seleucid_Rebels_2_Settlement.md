@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Seleucid Rebels 2 Region and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Seleucid_Rebels_2_Region.webp)
+
 The settlement of the region of **[Seleucid Rebels 2 Region](/Tarnholm/ris-wiki/wiki/regions-Seleucid_Rebels_2_Region)**.
 
 No faction holds it at the campaign start. If the region revolts, the rebels are Macedonians.

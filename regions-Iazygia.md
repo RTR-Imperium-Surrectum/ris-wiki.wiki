@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Iazygia and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Iazygia.webp)
+
 **Its settlement is [Kremnoi](/Tarnholm/ris-wiki/wiki/settlements-Kremnoi)**, held at the campaign start by [Iazyges](/Tarnholm/ris-wiki/wiki/factions-iazyges) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)) — **their capital**. That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

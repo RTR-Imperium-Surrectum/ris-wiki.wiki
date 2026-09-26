@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Treveria and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Treveria.webp)
+
 The settlement of the region of **[Treveria](/Tarnholm/ris-wiki/wiki/regions-Treveria)**, held at the campaign start by [Treveri](/Tarnholm/ris-wiki/wiki/factions-treveri) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 11

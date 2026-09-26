@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Lhabwat and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Lhabwat.webp)
+
 The settlement of the region of **[Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat)**, held at the campaign start by [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)) — **their capital**.
 
 **Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,100 · **Buildings:** 11

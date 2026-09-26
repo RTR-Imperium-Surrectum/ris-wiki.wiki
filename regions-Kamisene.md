@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Kamisene and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Kamisene.webp)
+
 **Its settlement is [Kamisa](/Tarnholm/ris-wiki/wiki/settlements-Kamisa)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 

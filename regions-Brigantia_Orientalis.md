@@ -2,6 +2,8 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
+![Map of Brigantia Orientalis and its neighbours](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/region-maps/Brigantia_Orientalis.webp)
+
 **Its settlement is [Castrum Brigantum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Brigantum)**, held at the campaign start by [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)). That page has the town —
 its size, its population, what is built there and what it can raise. This one is the land.
 
