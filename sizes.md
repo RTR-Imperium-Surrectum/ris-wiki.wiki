@@ -32,31 +32,35 @@ The campaign file places **1,306** settlements and gives every one of them a siz
 
 Culture is the owning faction's.
 
-Read the largest row with care: **Free Peoples** alone holds **500** settlements — 38% of the map — and that faction's culture is `libyan`, so every one of them counts on that row. It is unclaimed ground, not a people.
+Read the largest row with care: **Free Peoples** alone holds **500** settlements — 38% of the map — and that faction's culture is [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), so every one of them counts on that row. It is unclaimed ground, not a people.
+
+<div class="nodeal">
 
 | Culture | Town | Large town | City | Large city | Huge city | Total |
 |---|---:|---:|---:|---:|---:|---:|
-| libyan | 403 | 99 | 9 | 1 | — | 512 |
-| e_hellenistic | 73 | 100 | 36 | 10 | 3 | 222 |
-| barbarian | 46 | 51 | 6 | — | — | 103 |
-| greek | 23 | 41 | 9 | 3 | — | 76 |
-| w_hellenistic | 21 | 24 | 8 | — | — | 53 |
-| carthaginian | 22 | 14 | 8 | — | 1 | 45 |
-| roman | 14 | 25 | 1 | 1 | — | 41 |
-| arab | 19 | 11 | 1 | — | — | 31 |
-| brittonic | 13 | 11 | — | — | — | 24 |
-| germanic | 9 | 15 | — | — | — | 24 |
-| celtiberian | 10 | 13 | — | — | — | 23 |
-| illyrian | 11 | 12 | — | — | — | 23 |
-| indian | 13 | 3 | 5 | — | — | 21 |
-| iranian | 9 | 11 | 1 | — | — | 21 |
-| eastern | 11 | 9 | — | — | — | 20 |
-| scythian | 7 | 13 | — | — | — | 20 |
-| iberian | 3 | 7 | 3 | — | — | 13 |
-| thracian | 4 | 9 | — | — | — | 13 |
-| ethiopian | 3 | 6 | 1 | — | — | 10 |
-| dacian | 3 | 5 | 1 | — | — | 9 |
-| anatolian | — | 2 | — | — | — | 2 |
+| [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 403 | 99 | 9 | 1 | — | 512 |
+| [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 73 | 100 | 36 | 10 | 3 | 222 |
+| [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 46 | 51 | 6 | — | — | 103 |
+| [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 23 | 41 | 9 | 3 | — | 76 |
+| [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) | 21 | 24 | 8 | — | — | 53 |
+| [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) | 22 | 14 | 8 | — | 1 | 45 |
+| [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) | 14 | 25 | 1 | 1 | — | 41 |
+| [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) | 19 | 11 | 1 | — | — | 31 |
+| [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) | 13 | 11 | — | — | — | 24 |
+| [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) | 9 | 15 | — | — | — | 24 |
+| [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) | 10 | 13 | — | — | — | 23 |
+| [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) | 11 | 12 | — | — | — | 23 |
+| [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) | 13 | 3 | 5 | — | — | 21 |
+| [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) | 9 | 11 | 1 | — | — | 21 |
+| [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) | 11 | 9 | — | — | — | 20 |
+| [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) | 7 | 13 | — | — | — | 20 |
+| [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) | 3 | 7 | 3 | — | — | 13 |
+| [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) | 4 | 9 | — | — | — | 13 |
+| [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) | 3 | 6 | 1 | — | — | 10 |
+| [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) | 3 | 5 | 1 | — | — | 9 |
+| [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) | — | 2 | — | — | — | 2 |
 | **All** | 717 | 481 | 89 | 15 | 4 | **1,306** |
+
+</div>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
