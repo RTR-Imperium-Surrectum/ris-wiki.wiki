@@ -69,5 +69,6 @@ For anything you want to sort or search rather than read:
 | | Pages | What is on them |
 |---|---:|---|
 | [**Developer diaries**](/Tarnholm/ris-wiki/wiki/diaries) | 65 | Every diary the team has posted on the RIS Discord, with its pictures, newest first |
+| [**Community videos**](/Tarnholm/ris-wiki/wiki/community-videos) | 94 | Roster previews, faction guides, deep dives and campaigns by players and YouTubers |
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

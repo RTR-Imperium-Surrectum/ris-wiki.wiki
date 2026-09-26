@@ -1,6 +1,7 @@
 # Developer diaries
 
 The RIS team's developer diaries, as posted on the RIS Discord, newest first.
+For videos about the mod made by players and YouTubers, see [community videos](/Tarnholm/ris-wiki/wiki/community-videos).
 
 | Diary | Date | By |
 |---|---|---|

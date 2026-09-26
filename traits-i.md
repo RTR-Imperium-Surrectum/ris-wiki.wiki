@@ -172,7 +172,7 @@ Appears on family members — generals, governors, leaders · **3** levels · ne
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 1% | `Trait Selflessness > 3 and Trait NaturalIntelligence > 3 and Trait NaturalEnergy > 3 and Trait NaturalCharisma > 3 and Trait Temperament > 3 and RandomPercent < 15` |
+| at the end of the character's turn | +1 | 1% | `Trait Selflessness > 3 and Trait NaturalIntelligence > 2 and Trait NaturalEnergy > 2 and Trait NaturalCharisma > 2 and Trait Temperament > 2 and RandomPercent < 10 and ( FactionType romans_julii or FactionType roman_rebe…` |
 | leader senate mission success | +1 | 10% | always |
 | at the end of the character's turn | +1 | 1% | `Trait PlainRomanVirtue >= 1 and RandomPercent < 20` |
 | on coming of age | +1 | 50% | `FatherTrait PlainRomanVirtue >= 1 and FatherTrait Corrupt < 2` |
