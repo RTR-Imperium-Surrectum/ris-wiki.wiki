@@ -1,6 +1,6 @@
-# RIS vs Vanilla — what is different
+# RIS vs Vanilla: what is different
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/ris-logo.png" alt="Rome: Total Realism — Imperium Surrectum" width="128" style="float:none;margin:.2rem 0 1rem">
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/ris-logo.png" alt="Rome: Total Realism, Imperium Surrectum" width="128" style="float:none;margin:.2rem 0 1rem">
 
 A player's guide to how **RTR: Imperium Surrectum** differs from vanilla *Rome: Total
 War Remastered*.
@@ -19,17 +19,17 @@ War Remastered*.
 | Building levels (total) | 165 | 274 | +109 | 1.7x |
 
 The short version: **RIS is far larger than vanilla in almost every direction a player
-notices — but not uniformly.** The map and the unit roster grow enormously. The building
-tree grows least: 2.1x the chains but 1.7x the levels, so a chain is shorter on average — 3.3 levels against vanilla's 4.2.
+notices, but not uniformly.** The map and the unit roster grow enormously. The building
+tree grows least: 2.1x the chains but 1.7x the levels, so a chain is shorter on average: 3.3 levels against vanilla's 4.2.
 
 
 ## Sortable tables
 
 For anything you want to sort or search rather than read:
 
-- [Unit roster](/Tarnholm/ris-wiki/wiki/units) — all 1,193 units, sortable by any stat
-- [Regions](/Tarnholm/ris-wiki/wiki/regions) — all 1,305, sortable and searchable
-- [Factions](/Tarnholm/ris-wiki/wiki/factions) — sortable by what each starts with
+- [Unit roster](/Tarnholm/ris-wiki/wiki/units): all 1,193 units, sortable by any stat
+- [Regions](/Tarnholm/ris-wiki/wiki/regions): all 1,305, sortable and searchable
+- [Factions](/Tarnholm/ris-wiki/wiki/factions): sortable by what each starts with
 
 ### The world
 

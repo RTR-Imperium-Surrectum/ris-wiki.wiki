@@ -2,9 +2,9 @@
 
 [← back to index](/Tarnholm/ris-wiki/wiki/README)
 
-[![The campaign map — open the interactive map](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/world-map/preview.webp)](world-map.html)
+<a href="world-map.html"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/world-map/preview.webp" alt="The campaign map: open the interactive map" width="1020" height="700" style="max-width:100%;height:auto;display:block;border-radius:8px"></a>
 
-**[Open the interactive map](world-map.html)** — drag, zoom, point at a region to see who holds it, click to open it.
+**[Open the interactive map](world-map.html)**: drag, zoom, point at a region to see who holds it, click to open it.
 
 | | Vanilla | RIS | Change | |
 |---|---:|---:|---:|---:|
@@ -24,6 +24,6 @@ single biggest structural difference in RIS, and it changes the pace of everythi
   220 territory-holding factions possible at all.
 
 Every region has its own page with its settlement, owner, trade goods and starting
-buildings — see [all regions](/Tarnholm/ris-wiki/wiki/regions).
+buildings. See [all regions](/Tarnholm/ris-wiki/wiki/regions).
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

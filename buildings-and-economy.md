@@ -20,10 +20,10 @@ What that does to a settlement:
 - **More decisions, less laddering.** RIS gives many more distinct, shorter chains, so the
   question shifts from *how far up* to *which ones at all*.
 - **Local conditions matter more.** Many RIS chains are gated on what a region actually
-  has — terrain, resources, culture — so two settlements of the same size can offer quite
+  has (terrain, resources, culture), so two settlements of the same size can offer quite
   different options.
 
 Every chain has its own page with what each level does, its cost, its upgrade path and
-what it rules out — see [all buildings](/Tarnholm/ris-wiki/wiki/buildings).
+what it rules out. See [all buildings](/Tarnholm/ris-wiki/wiki/buildings).
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
