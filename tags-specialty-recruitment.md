@@ -20,6 +20,8 @@ get their own page here too. Mechanically they are ordinary recruitment zones.
 
 **41** regions · **0** units
 
+![Regions carrying Camillan](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-8ff5b2e06841.webp)
+
 **No unit is gated on this zone.** 41 regions carry it, but nothing in the mod conditions a recruitment line on it, and the only files that name it at all are RIS_Campaign_Script.txt. So as the mod ships it unlocks nothing.
 
 <details>
@@ -32,6 +34,8 @@ get their own page here too. Mechanically they are ordinary recruitment zones.
 ## Deuteroi
 
 **7** regions · **1** unit
+
+![Regions carrying Deuteroi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-b0ba42eb0c8f.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -47,6 +51,8 @@ get their own page here too. Mechanically they are ordinary recruitment zones.
 ## Euzonoi
 
 **60** regions · **1** unit
+
+![Regions carrying Euzonoi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-bd16850eb850.webp)
 
 | Unit | Raised at |
 |---|---|
@@ -65,6 +71,8 @@ get their own page here too. Mechanically they are ordinary recruitment zones.
 
 **5** regions · **2** units
 
+![Regions carrying Oscan southern](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-3ef0eaf16b9c.webp)
+
 | Unit | Raised at |
 |---|---|
 | [**Oscan Heavy Skirmishers**](/Tarnholm/ris-wiki/wiki/units-oscan_heavy_skirmisher) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
@@ -82,6 +90,8 @@ get their own page here too. Mechanically they are ordinary recruitment zones.
 ## Thracian hillmen
 
 **5** regions · **1** unit
+
+![Regions carrying Thracian hillmen](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-34723d1038bc.webp)
 
 | Unit | Raised at |
 |---|---|
