@@ -62,7 +62,7 @@ Only for your factional units outsides homeland, you will need to provide fine h
 
 The growth and resource systems have been revamped to add more depth and strategy. Growing your settlements will now be more challenging, making it take longer to upgrade them and creating a clearer distinction between large cities and small towns. There are now 10 different farming building chains, but usually regions will only have 1 or 2 of them available due the local terrain, climate and your factions agricultural specializations. In most cases, you get to choose between a crop variant (better growth) and an animal husbandry variant (better income). All farms can also be further boosted by the resources present, meaning there is no best option in every case. The terrain not only determines what options you have available in a region but also how far it can be upgraded. It is therefore advised to look at the building browser before choosing.
 
-[Sanitation](/Tarnholm/ris-wiki/wiki/buildings-health) has been split into a water&sanitation and a healing chain. For 'civilized' factions the water&sanitation line has greater growth potential, but it's more expensive and regions without a source of fresh water will not be able to fully upgrade it.
+Sanitation has been split into a [water&sanitation](/Tarnholm/ris-wiki/wiki/buildings-health) and a [healing chain](/Tarnholm/ris-wiki/wiki/buildings-hospitals). For 'civilized' factions the water&sanitation line has greater growth potential, but it's more expensive and regions without a source of fresh water will not be able to fully upgrade it.
 
 You can force boost growth by importing grain into your settlements, but you must conquer and develop grain exporting regions for that first.
 
