@@ -4,7 +4,7 @@
 
 Every settlement in RIS is one of **5** sizes. Its size decides three
 things: what it can build, what it can raise, and how large it is allowed to grow before
-overcrowding starts. These pages say what each size does, one page per size.
+overcrowding starts.
 
 [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city)
 

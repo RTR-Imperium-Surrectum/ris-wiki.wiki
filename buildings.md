@@ -2,8 +2,7 @@
 
 [← wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-82 building chains, 274 levels in all. Each page follows a chain level by
-level: what it looks like, what it does, what it costs and needs, and what it upgrades into.
+82 building chains, 274 levels in all.
 
 **Some buildings rule others out:** once one is built, the other cannot be built in
 that settlement. The *Excl.* column counts the levels in a chain that do this, and each page

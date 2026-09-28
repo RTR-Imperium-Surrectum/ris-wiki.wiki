@@ -5,10 +5,9 @@
 1,305 regions, each with one settlement, every one held by a faction at the campaign start.
 220 settlements are a faction's capital, marked ★.
 The region is the land (terrain, fertility, trade goods); the settlement is the town (its size,
-population and buildings). Each has its own page.
+manpower and buildings).
 
-Size is one of 5 levels, and it decides what a settlement can build and raise;
-each one links to [what that size does](/Tarnholm/ris-wiki/wiki/sizes).
+Size is one of 5 [levels](/Tarnholm/ris-wiki/wiki/sizes), and it decides what a settlement can build and raise.
 
 | Region | Settlement | Held by | Size | Manpower | Goods | Buildings |
 |---|---|---|---|---:|---:|---:|

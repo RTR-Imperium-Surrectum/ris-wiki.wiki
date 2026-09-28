@@ -1,6 +1,6 @@
 # Revolts
 
-Revolts, breakaways and civil wars that can happen in a campaign. Each page says what starts it, what happens and whether you can take over the rebels.
+Revolts, breakaways and civil wars that can happen in a campaign.
 
 | Revolt | Who breaks away | From |
 |---|---|---|

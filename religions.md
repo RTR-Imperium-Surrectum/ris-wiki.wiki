@@ -4,8 +4,7 @@
 
 RIS replaces the base game's handful of religions with **51** local beliefs, one per people, near
 enough. In each region a belief is either the **majority** or a **minority** held alongside a
-larger one. Every belief has its own page: where it is, who its people are, who follows it, and
-what builds it.
+larger one.
 
 **51** of the 51 are on the map at the campaign start, across 1,305 regions. 
 
