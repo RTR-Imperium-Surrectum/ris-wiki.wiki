@@ -6,11 +6,6 @@
 
 **[Open the interactive map](world-map.html)**
 
-| | Vanilla | RIS | Change | |
-|---|---:|---:|---:|---:|
-| Regions | 103 | 1,305 | +1,202 | 12.7x |
-| Settlements at campaign start | 96 | 1,305 | +1,209 | 13.6x |
-
 ## What this means to play
 
 **The map is cut far finer.** 103 regions become 1,305. This is the

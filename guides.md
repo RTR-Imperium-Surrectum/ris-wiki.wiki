@@ -28,7 +28,7 @@ Barracks, ranges, and stables have been replaced by the [Military Industry Compl
 
 Each recruitment point reduces by one turns required to train a unit. Garrison chain only enables recruiting of most basic units.
 
-In regions with homeland [government](/Tarnholm/ris-wiki/wiki/buildings-core_building) types, elite units are available at [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex#basic-armoury). Similarly, all Area of Recruitment (AOR) units, including elites, are unlocked at [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex#basic-armoury), ensuring every faction starts with access to its best troops.
+In regions with homeland [government](/Tarnholm/ris-wiki/wiki/buildings-core_building) types, elite units are available at [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex#basic-armoury). Similarly, all [Area of Recruitment](/Tarnholm/ris-wiki/wiki/aor) (AOR) units, including elites, are unlocked at [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex#basic-armoury), ensuring every faction starts with access to its best troops.
 
 ### Government & Colonies
 
@@ -42,7 +42,7 @@ Conquering a region alone won’t allow troop recruitment. You'll need basic con
 
 Governments determine troop recruitment options based on integration levels. There are four types:
 
-[Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta#dependency) - Full AOR roster; no factional units.
+[Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta#dependency) - Full [AOR](/Tarnholm/ris-wiki/wiki/aor) roster; no factional units.
 
 [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb#indirect-rule) - Basic and professional factional and AOR troops. Non-local factional units require [Colony Level](/Tarnholm/ris-wiki/wiki/buildings-colony) 1.
 

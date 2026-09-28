@@ -121,7 +121,7 @@ Pontus can recruit Greek units instead of Cappadocian in Creek settlements.
 
 **Pontus reforms 2 requirements:** Own 25 cities
 
-**Unlocks:** Pontic General, [Pontic Hetairoi](/Tarnholm/ris-wiki/wiki/units-pontic_hetairoi), [Pontic Chalkaspides](/Tarnholm/ris-wiki/wiki/units-pontic_chalkaspides), [Pontic Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-pontic_aspidophoroi), [Pontic Thorakitai](/Tarnholm/ris-wiki/wiki/units-pontic_thorakitai), [Pontic Guards](/Tarnholm/ris-wiki/wiki/units-pontic_guards), [Freedmen Phalangites](/Tarnholm/ris-wiki/wiki/units-freedmen_phalangites) and enables recruitment of AOR phalangites
+**Unlocks:** Pontic General, [Pontic Hetairoi](/Tarnholm/ris-wiki/wiki/units-pontic_hetairoi), [Pontic Chalkaspides](/Tarnholm/ris-wiki/wiki/units-pontic_chalkaspides), [Pontic Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-pontic_aspidophoroi), [Pontic Thorakitai](/Tarnholm/ris-wiki/wiki/units-pontic_thorakitai), [Pontic Guards](/Tarnholm/ris-wiki/wiki/units-pontic_guards), [Freedmen Phalangites](/Tarnholm/ris-wiki/wiki/units-freedmen_phalangites) and enables recruitment of [AOR](/Tarnholm/ris-wiki/wiki/aor) phalangites
 
 **Pontus reforms 3 requirements:** five battles against [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii)
 
