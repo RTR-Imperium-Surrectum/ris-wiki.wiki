@@ -21,14 +21,14 @@ Recruitment times are now tiered into three categories:
 
 Barracks, ranges, and stables have been replaced by the [Military Industry Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) (MIC) chain and [garrison chain](/Tarnholm/ris-wiki/wiki/buildings-garrison). Each MIC level determines troop quality:
 
-- MIC 1 -  Recruit levy and basic units
-- MIC 2 - Unlock professional units
-- MIC 3 - Unlock elite units (+1 recruitment point)
-- MIC 4 - Same as MIC 3, but with +2 recruitment points
+- [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex#training-grounds) -  Recruit levy and basic units
+- [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex#basic-armoury) - Unlock professional units
+- [Barracks and Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex#barracks-and-armoury) - Unlock elite units (+1 recruitment point)
+- [Barracks and Foundry Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex#barracks-and-foundry-complex) - Same as [Barracks and Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex#barracks-and-armoury), but with +2 recruitment points
 
 Each recruitment point reduces by one turns required to train a unit. Garrison chain only enables recruiting of most basic units.
 
-In regions with homeland [government](/Tarnholm/ris-wiki/wiki/buildings-core_building) types, elite units are available at MIC 2. Similarly, all Area of Recruitment (AOR) units, including elites, are unlocked at MIC 2, ensuring every faction starts with access to its best troops.
+In regions with homeland [government](/Tarnholm/ris-wiki/wiki/buildings-core_building) types, elite units are available at [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex#basic-armoury). Similarly, all Area of Recruitment (AOR) units, including elites, are unlocked at [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex#basic-armoury), ensuring every faction starts with access to its best troops.
 
 ### Government & Colonies
 
