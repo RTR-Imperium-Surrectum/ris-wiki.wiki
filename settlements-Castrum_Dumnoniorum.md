@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Dumnonia](/Tarnholm/ris-wiki/wiki/regions-Dumnonia)**, held at the campaign start by [Dumnonii](/Tarnholm/ris-wiki/wiki/factions-dumnonii) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,800 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 1,800 · **Buildings:** 11
 
 </div>
 

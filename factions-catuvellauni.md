@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[3 settlements](#starting-settlements)**
 - capital **[Catuvellaunium](/Tarnholm/ris-wiki/wiki/settlements-Catuvellaunium)**
-- **5,900** people
+- **5,900** manpower
 - **[2 characters](#starting-characters)**
 - **[13 faction units](#faction-units)**
 - **[437 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Catuvellauni begins with **3 settlements** and **5,900** people.
+Catuvellauni begins with **3 settlements** and **5,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Catuvellaunium](/Tarnholm/ris-wiki/wiki/settlements-Catuvellaunium) **(capital)** | [Catuvellaunia](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia) | large town | 2,100 | 12 buildings |
 | [Castrum Catuvellaunorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Catuvellaunorum) | [Catuvellaunia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia_Occidentalis) | town | 1,800 | 4 buildings |

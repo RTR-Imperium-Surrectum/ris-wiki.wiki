@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Amardion Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Amardion_Phrourion)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 100% · **Trade goods:** Perfumes & Medicinal Herbs ×2, Fish, Grain, Iron, Lead
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Lemnos](/Tarnholm/ris-wiki/wiki/regions-Lemnos)**, held at the campaign start by [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,300 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,300 · **Buildings:** 12
 
 </div>
 

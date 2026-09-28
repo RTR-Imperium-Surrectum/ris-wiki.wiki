@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Castrum Macaeorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Macaeorum)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 90%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 10% · **Trade goods:** Salt ×2, Stone ×2, Livestock
 

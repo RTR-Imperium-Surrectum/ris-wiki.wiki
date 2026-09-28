@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Arevacia](/Tarnholm/ris-wiki/wiki/regions-Arevacia)**, held at the campaign start by [Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,900 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 4,900 · **Buildings:** 12
 
 </div>
 

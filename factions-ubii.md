@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Arctaunum](/Tarnholm/ris-wiki/wiki/settlements-Arctaunum)**
-- **2,400** people
+- **2,400** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Ubii begins with **1 settlement** and **2,400** people.
+Ubii begins with **1 settlement** and **2,400** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Arctaunum](/Tarnholm/ris-wiki/wiki/settlements-Arctaunum) **(capital)** | [Ubia Vetus](/Tarnholm/ris-wiki/wiki/regions-Ubia_Vetus) | large town | 2,400 | 9 buildings |
 

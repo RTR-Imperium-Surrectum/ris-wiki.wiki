@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/paphlagonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Gangra](/Tarnholm/ris-wiki/wiki/settlements-Gangra)**
-- **3,200** people
+- **3,200** manpower
 - **[2 characters](#starting-characters)**
 - **[11 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Paphlagonia begins with **1 settlement** and **3,200** people.
+Paphlagonia begins with **1 settlement** and **3,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Gangra](/Tarnholm/ris-wiki/wiki/settlements-Gangra) **(capital)** | [Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paphlagonia) | large town | 3,200 | 9 buildings |
 

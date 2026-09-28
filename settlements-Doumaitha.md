@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Rhaabenia-Masania](/Tarnholm/ris-wiki/wiki/regions-Rhaabenia-Masania)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,600 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,600 · **Buildings:** 5
 
 </div>
 

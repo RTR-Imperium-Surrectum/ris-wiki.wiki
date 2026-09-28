@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Emporitia](/Tarnholm/ris-wiki/wiki/regions-Emporitia)**, held at the campaign start by [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 5,200 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 5,200 · **Buildings:** 12
 
 </div>
 

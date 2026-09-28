@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Amaseia](/Tarnholm/ris-wiki/wiki/settlements-Amaseia)**, held at the campaign start by [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) 70%, [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 30% · **Trade goods:** Fruits ×3, Grain ×2, Horses ×2, Livestock ×2, Lead, Wild Animals
 

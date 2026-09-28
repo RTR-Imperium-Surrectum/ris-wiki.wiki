@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Alexandreia-Troas](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Troas)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) 90%, [Mysian](/Tarnholm/ris-wiki/wiki/religions-mysian) 10% · **Trade goods:** Stone ×3, Fruits ×2, Salt ×2, Grain, Marble
 

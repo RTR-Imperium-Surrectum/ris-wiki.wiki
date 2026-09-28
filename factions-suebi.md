@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Susudata](/Tarnholm/ris-wiki/wiki/settlements-Susudata)**
-- **4,600** people
+- **4,600** manpower
 - **[3 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[440 regional units](#regional-units)**
@@ -56,9 +56,9 @@
 
 ## Starting settlements
 
-Semnones begins with **1 settlement** and **4,600** people.
+Semnones begins with **1 settlement** and **4,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Susudata](/Tarnholm/ris-wiki/wiki/settlements-Susudata) **(capital)** | [Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia) | large town | 4,600 | 11 buildings |
 

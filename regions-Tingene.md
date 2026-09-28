@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Doura-Europos](/Tarnholm/ris-wiki/wiki/settlements-Doura-Europos)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 40%, [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 30%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 30% · **Trade goods:** Camels ×2, Livestock ×2, Pitch, Bitumen & Tars ×2, Grain, Silk
 

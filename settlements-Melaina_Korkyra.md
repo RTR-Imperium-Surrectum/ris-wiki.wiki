@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Melaina Korkyra](/Tarnholm/ris-wiki/wiki/regions-Melaina_Korkyra)**, held at the campaign start by [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 7
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,800 · **Buildings:** 7
 
 </div>
 

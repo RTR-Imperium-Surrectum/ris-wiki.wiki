@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Segesta](/Tarnholm/ris-wiki/wiki/settlements-Segesta)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Olives ×2, Honey, Perfumes & Medicinal Herbs
 

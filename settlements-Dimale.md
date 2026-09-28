@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Parthinia](/Tarnholm/ris-wiki/wiki/regions-Parthinia)**, held at the campaign start by [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,500 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,500 · **Buildings:** 12
 
 </div>
 

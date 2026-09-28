@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Kios](/Tarnholm/ris-wiki/wiki/settlements-Kios)**
-- **3,600** people
+- **3,600** manpower
 - **[3 characters](#starting-characters)**
 - **[14 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Cius begins with **1 settlement** and **3,600** people.
+Cius begins with **1 settlement** and **3,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Kios](/Tarnholm/ris-wiki/wiki/settlements-Kios) **(capital)** | [Kianos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Kianos_Kolpos) | large town | 3,600 | 11 buildings |
 

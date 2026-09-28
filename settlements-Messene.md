@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Messenia](/Tarnholm/ris-wiki/wiki/regions-Messenia)**, held at the campaign start by [Messene](/Tarnholm/ris-wiki/wiki/factions-messene) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,800 · **Buildings:** 13
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,800 · **Buildings:** 13
 
 </div>
 

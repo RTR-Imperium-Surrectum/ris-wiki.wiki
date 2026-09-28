@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Trapezous](/Tarnholm/ris-wiki/wiki/settlements-Trapezous)**
-- **3,800** people
+- **3,800** manpower
 - **[3 characters](#starting-characters)**
 - **[12 faction units](#faction-units)**
 - **[436 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Trapezus begins with **1 settlement** and **3,800** people.
+Trapezus begins with **1 settlement** and **3,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Trapezous](/Tarnholm/ris-wiki/wiki/settlements-Trapezous) **(capital)** | [Hellenike Makronia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Makronia) | large town | 3,800 | 11 buildings |
 

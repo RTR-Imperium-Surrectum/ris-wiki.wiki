@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/delmato_pannonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Metulum](/Tarnholm/ris-wiki/wiki/settlements-Metulum)**
-- **5,300** people
+- **5,300** manpower
 - **[3 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Iapodes begins with **2 settlements** and **5,300** people.
+Iapodes begins with **2 settlements** and **5,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Metulum](/Tarnholm/ris-wiki/wiki/settlements-Metulum) **(capital)** | [Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapodia) | large town | 3,300 | 9 buildings |
 | [Argyruntum](/Tarnholm/ris-wiki/wiki/settlements-Argyruntum) | [Sinus Liburnicus](/Tarnholm/ris-wiki/wiki/regions-Sinus_Liburnicus) | town | 2,000 | 8 buildings |

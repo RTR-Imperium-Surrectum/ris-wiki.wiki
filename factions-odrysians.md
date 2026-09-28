@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Seuthopolis](/Tarnholm/ris-wiki/wiki/settlements-Seuthopolis)**
-- **5,200** people
+- **5,200** manpower
 - **[6 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -52,9 +52,9 @@
 
 ## Starting settlements
 
-Odrysian Kingdom begins with **2 settlements** and **5,200** people.
+Odrysian Kingdom begins with **2 settlements** and **5,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Seuthopolis](/Tarnholm/ris-wiki/wiki/settlements-Seuthopolis) **(capital)** | [Basilike Brenaia](/Tarnholm/ris-wiki/wiki/regions-Odrysia) | large town | 3,200 | 9 buildings |
 | [Beroia-Thraike](/Tarnholm/ris-wiki/wiki/settlements-Beroia-Thraike) | [Pyrogeria](/Tarnholm/ris-wiki/wiki/regions-Pyrogeria) | town | 2,000 | 3 buildings |

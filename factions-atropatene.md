@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian)
 - **[3 settlements](#starting-settlements)**
 - capital **[Gazaka](/Tarnholm/ris-wiki/wiki/settlements-Gazaka)**
-- **8,700** people
+- **8,700** manpower
 - **[3 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -46,9 +46,9 @@
 
 ## Starting settlements
 
-Atropatene begins with **3 settlements** and **8,700** people.
+Atropatene begins with **3 settlements** and **8,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Gazaka](/Tarnholm/ris-wiki/wiki/settlements-Gazaka) **(capital)** | [Pedias Atropatene](/Tarnholm/ris-wiki/wiki/regions-Pedias_Atropatene) | large town | 4,000 | 12 buildings |
 | [Ouera](/Tarnholm/ris-wiki/wiki/settlements-Ouera) | [Tracheia Atropatene](/Tarnholm/ris-wiki/wiki/regions-Tracheia_Atropatene) | town | 2,800 | 6 buildings |

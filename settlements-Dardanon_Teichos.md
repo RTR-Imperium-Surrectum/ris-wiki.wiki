@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania)**, held at the campaign start by [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,100 · **Buildings:** 4
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,100 · **Buildings:** 4
 
 </div>
 

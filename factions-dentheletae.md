@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Pautalia](/Tarnholm/ris-wiki/wiki/settlements-Pautalia)**
-- **2,600** people
+- **2,600** manpower
 - **[2 characters](#starting-characters)**
 - **[14 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Dentheletae begins with **1 settlement** and **2,600** people.
+Dentheletae begins with **1 settlement** and **2,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Pautalia](/Tarnholm/ris-wiki/wiki/settlements-Pautalia) **(capital)** | [Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike) | large town | 2,600 | 11 buildings |
 

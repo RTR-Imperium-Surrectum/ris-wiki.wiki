@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Chabala](/Tarnholm/ris-wiki/wiki/settlements-Chabala)**
-- **4,300** people
+- **4,300** manpower
 - **[2 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Albanians begins with **2 settlements** and **4,300** people.
+Albanians begins with **2 settlements** and **4,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Chabala](/Tarnholm/ris-wiki/wiki/settlements-Chabala) **(capital)** | [Albania](/Tarnholm/ris-wiki/wiki/regions-Albania) | large town | 2,300 | 11 buildings |
 | [Chadacha](/Tarnholm/ris-wiki/wiki/settlements-Chadacha) | [Anatolike Albania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Albania) | town | 2,000 | 5 buildings |

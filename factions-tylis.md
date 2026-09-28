@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Tylis](/Tarnholm/ris-wiki/wiki/settlements-Tylis)**
-- **6,100** people
+- **6,100** manpower
 - **[5 characters](#starting-characters)**
 - **[20 faction units](#faction-units)**
 - **[430 regional units](#regional-units)**
@@ -46,9 +46,9 @@
 
 ## Starting settlements
 
-Tylis begins with **2 settlements** and **6,100** people.
+Tylis begins with **2 settlements** and **6,100** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Tylis](/Tarnholm/ris-wiki/wiki/settlements-Tylis) **(capital)** | [Tyle](/Tarnholm/ris-wiki/wiki/regions-Tyle) | large town | 3,500 | 9 buildings |
 | [Debelton](/Tarnholm/ris-wiki/wiki/settlements-Debelton) | [Kyrmianaia-Nipsaia](/Tarnholm/ris-wiki/wiki/regions-Kyrmianaia-Nipsaia) | large town | 2,600 | 10 buildings |

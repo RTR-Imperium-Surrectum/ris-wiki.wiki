@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Veldidena](/Tarnholm/ris-wiki/wiki/settlements-Veldidena)**
-- **3,500** people
+- **3,500** manpower
 - **[2 characters](#starting-characters)**
 - **[18 faction units](#faction-units)**
 - **[435 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Breuni begins with **1 settlement** and **3,500** people.
+Breuni begins with **1 settlement** and **3,500** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Veldidena](/Tarnholm/ris-wiki/wiki/settlements-Veldidena) **(capital)** | [Breunia](/Tarnholm/ris-wiki/wiki/regions-Breunia) | large town | 3,500 | 9 buildings |
 

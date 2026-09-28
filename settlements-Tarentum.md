@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Taras](/Tarnholm/ris-wiki/wiki/regions-Taras)**, held at the campaign start by [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,400 · **Buildings:** 15
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 6,400 · **Buildings:** 15
 
 </div>
 

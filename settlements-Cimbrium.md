@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Cimbria](/Tarnholm/ris-wiki/wiki/regions-Cimbria)**, held at the campaign start by [Cimbri](/Tarnholm/ris-wiki/wiki/factions-cimbri) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,800 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,800 · **Buildings:** 9
 
 </div>
 

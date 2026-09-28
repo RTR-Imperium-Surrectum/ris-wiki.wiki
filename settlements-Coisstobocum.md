@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Coisstobocia Transmontana](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Transmontana)**, held at the campaign start by [Costoboci](/Tarnholm/ris-wiki/wiki/factions-costoboci) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,600 · **Buildings:** 3
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,600 · **Buildings:** 3
 
 </div>
 

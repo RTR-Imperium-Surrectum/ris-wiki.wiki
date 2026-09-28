@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Lepqi Adir](/Tarnholm/ris-wiki/wiki/regions-Lepqi_Adir)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,800 · **Buildings:** 14
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 4,800 · **Buildings:** 14
 
 </div>
 

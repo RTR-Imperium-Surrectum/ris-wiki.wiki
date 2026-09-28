@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Segeda](/Tarnholm/ris-wiki/wiki/settlements-Segeda)**, held at the campaign start by [Belli](/Tarnholm/ris-wiki/wiki/factions-belli) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 70%, [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 30% · **Trade goods:** Iron ×3, Grapes ×2, Coal
 

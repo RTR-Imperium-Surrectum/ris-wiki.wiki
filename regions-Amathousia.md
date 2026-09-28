@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Amathous](/Tarnholm/ris-wiki/wiki/settlements-Amathous)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Cypriot Greek](/Tarnholm/ris-wiki/wiki/religions-cypriot_greek) 60%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 40% · **Trade goods:** Perfumes & Medicinal Herbs ×3, Gemstones ×2, Grapes ×2, Spices
 

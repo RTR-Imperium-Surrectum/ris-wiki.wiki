@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Calabria](/Tarnholm/ris-wiki/wiki/regions-Calabria)**, held at the campaign start by [Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,200 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,200 · **Buildings:** 12
 
 </div>
 

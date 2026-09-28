@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian)
 - **[3 settlements](#starting-settlements)**
 - capital **[Kamakh](/Tarnholm/ris-wiki/wiki/settlements-Kamakh)**
-- **6,300** people
+- **6,300** manpower
 - **[2 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Armenia Minor begins with **3 settlements** and **6,300** people.
+Armenia Minor begins with **3 settlements** and **6,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Kamakh](/Tarnholm/ris-wiki/wiki/settlements-Kamakh) **(capital)** | [Mikra Armenia](/Tarnholm/ris-wiki/wiki/regions-Mikra_Armenia) | large town | 2,600 | 9 buildings |
 | [Karana](/Tarnholm/ris-wiki/wiki/settlements-Karana) | [Karanitis](/Tarnholm/ris-wiki/wiki/regions-Karanitis) | town | 1,700 | 3 buildings |

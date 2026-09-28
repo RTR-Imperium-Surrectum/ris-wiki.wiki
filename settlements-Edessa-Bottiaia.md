@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Bottiaia](/Tarnholm/ris-wiki/wiki/regions-Bottiaia)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,300 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,300 · **Buildings:** 10
 
 </div>
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Darapsia](/Tarnholm/ris-wiki/wiki/regions-Darapsia)**, held at the campaign start by [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 2,400 · **Buildings:** 13
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 2,400 · **Buildings:** 13
 
 </div>
 

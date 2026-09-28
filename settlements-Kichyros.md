@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Thesprotia](/Tarnholm/ris-wiki/wiki/regions-Thesprotia)**, held at the campaign start by [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,400 · **Buildings:** 7
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,400 · **Buildings:** 7
 
 </div>
 

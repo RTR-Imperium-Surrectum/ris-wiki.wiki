@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Kanysion](/Tarnholm/ris-wiki/wiki/regions-Kanysion)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,400 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,400 · **Buildings:** 11
 
 </div>
 

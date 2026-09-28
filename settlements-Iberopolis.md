@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Hesperos Iberia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Iberia)**, held at the campaign start by [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 4
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,000 · **Buildings:** 4
 
 </div>
 

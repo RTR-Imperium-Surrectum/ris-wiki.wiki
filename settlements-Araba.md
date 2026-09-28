@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Aborepi](/Tarnholm/ris-wiki/wiki/regions-Aborepi)**, held at the campaign start by [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,000 · **Buildings:** 5
 
 </div>
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Pytho](/Tarnholm/ris-wiki/wiki/regions-Pytho)**, held at the campaign start by [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,100 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,100 · **Buildings:** 6
 
 </div>
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)), **their capital**.
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 4,100 · **Buildings:** 16
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 4,100 · **Buildings:** 16
 
 </div>
 

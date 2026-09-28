@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Castrum Ordovicum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Ordovicum)**
-- **3,700** people
+- **3,700** manpower
 - **[2 characters](#starting-characters)**
 - **[13 faction units](#faction-units)**
 - **[437 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Ordovices begins with **2 settlements** and **3,700** people.
+Ordovices begins with **2 settlements** and **3,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Castrum Ordovicum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Ordovicum) **(capital)** | [Ordovicia](/Tarnholm/ris-wiki/wiki/regions-Ordovicia) | large town | 1,700 | 10 buildings |
 | [Oppidum Ordovicum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Ordovicum) | [Ordovicia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Ordovicia_Meridionalis) | town | 2,000 | 6 buildings |

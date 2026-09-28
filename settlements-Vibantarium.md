@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Coisstobocia](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia)**, held at the campaign start by [Costoboci](/Tarnholm/ris-wiki/wiki/factions-costoboci) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,000 · **Buildings:** 9
 
 </div>
 

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Messene](/Tarnholm/ris-wiki/wiki/settlements-Messene)**
-- **3,800** people
+- **3,800** manpower
 - **[3 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -44,9 +44,9 @@
 
 ## Starting settlements
 
-Messene begins with **1 settlement** and **3,800** people.
+Messene begins with **1 settlement** and **3,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Messene](/Tarnholm/ris-wiki/wiki/settlements-Messene) **(capital)** | [Messenia](/Tarnholm/ris-wiki/wiki/regions-Messenia) | large town | 3,800 | 13 buildings |
 

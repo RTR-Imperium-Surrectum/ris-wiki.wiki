@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Bastetania](/Tarnholm/ris-wiki/wiki/regions-Bastetania)**, held at the campaign start by [Basti](/Tarnholm/ris-wiki/wiki/factions-basti) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,400 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,400 · **Buildings:** 12
 
 </div>
 

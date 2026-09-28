@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Celticia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Meridionalis)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,400 · **Buildings:** 2
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,400 · **Buildings:** 2
 
 </div>
 

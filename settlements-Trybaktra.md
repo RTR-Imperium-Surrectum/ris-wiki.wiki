@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Anatolike Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Chorasmene)**, held at the campaign start by [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,600 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,600 · **Buildings:** 12
 
 </div>
 

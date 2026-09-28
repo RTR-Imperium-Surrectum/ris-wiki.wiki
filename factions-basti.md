@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Basti](/Tarnholm/ris-wiki/wiki/settlements-Basti)**
-- **3,400** people
+- **3,400** manpower
 - **[2 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Basti begins with **1 settlement** and **3,400** people.
+Basti begins with **1 settlement** and **3,400** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Basti](/Tarnholm/ris-wiki/wiki/settlements-Basti) **(capital)** | [Bastetania](/Tarnholm/ris-wiki/wiki/regions-Bastetania) | large town | 3,400 | 12 buildings |
 

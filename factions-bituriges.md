@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[3 settlements](#starting-settlements)**
 - capital **[Avaricum](/Tarnholm/ris-wiki/wiki/settlements-Avaricum)**
-- **7,500** people
+- **7,500** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Bituriges begins with **3 settlements** and **7,500** people.
+Bituriges begins with **3 settlements** and **7,500** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Avaricum](/Tarnholm/ris-wiki/wiki/settlements-Avaricum) **(capital)** | [Biturigia](/Tarnholm/ris-wiki/wiki/regions-Biturigia) | large town | 3,700 | 11 buildings |
 | [Argentomagus](/Tarnholm/ris-wiki/wiki/settlements-Argentomagus) | [Biturigia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Biturigia_Meridionalis) | town | 1,800 | 4 buildings |

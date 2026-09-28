@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Frisia](/Tarnholm/ris-wiki/wiki/regions-Frisia)**, held at the campaign start by [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,400 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,400 · **Buildings:** 10
 
 </div>
 

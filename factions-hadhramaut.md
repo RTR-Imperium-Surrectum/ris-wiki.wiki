@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab)
 - **[4 settlements](#starting-settlements)**
 - capital **[Sabbatha](/Tarnholm/ris-wiki/wiki/settlements-Sabbatha)**
-- **8,500** people
+- **8,500** manpower
 - **[2 characters](#starting-characters)**
 - **[20 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Hadhramaut begins with **4 settlements** and **8,500** people.
+Hadhramaut begins with **4 settlements** and **8,500** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Sabbatha](/Tarnholm/ris-wiki/wiki/settlements-Sabbatha) **(capital)** | [Lhabwat](/Tarnholm/ris-wiki/wiki/regions-Lhabwat) | large town | 3,100 | 11 buildings |
 | [Thabba](/Tarnholm/ris-wiki/wiki/settlements-Thabba) | [Raybun](/Tarnholm/ris-wiki/wiki/regions-Raybun) | town | 1,500 | 4 buildings |

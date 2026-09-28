@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Auxoume](/Tarnholm/ris-wiki/wiki/settlements-Auxoume)**
-- **3,000** people
+- **3,000** manpower
 - **[2 characters](#starting-characters)**
 - **[11 faction units](#faction-units)**
 - **[441 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Axum begins with **1 settlement** and **3,000** people.
+Axum begins with **1 settlement** and **3,000** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Auxoume](/Tarnholm/ris-wiki/wiki/settlements-Auxoume) **(capital)** | [Axoumitis](/Tarnholm/ris-wiki/wiki/regions-Axoumitis) | large town | 3,000 | 10 buildings |
 

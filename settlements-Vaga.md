@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Vagensia](/Tarnholm/ris-wiki/wiki/regions-Vagensia)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,300 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,300 · **Buildings:** 6
 
 </div>
 

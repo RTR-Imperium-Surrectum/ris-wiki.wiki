@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Ikaros](/Tarnholm/ris-wiki/wiki/regions-Ikaros)**, held at the campaign start by [Characene](/Tarnholm/ris-wiki/wiki/factions-characene) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,900 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 1,900 · **Buildings:** 10
 
 </div>
 

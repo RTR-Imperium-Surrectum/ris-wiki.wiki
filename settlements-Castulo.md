@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Oretania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Oretania_Meridionalis)**, held at the campaign start by [Oretani](/Tarnholm/ris-wiki/wiki/factions-oretani) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)), **their capital**.
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 5,600 · **Buildings:** 12
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 5,600 · **Buildings:** 12
 
 </div>
 

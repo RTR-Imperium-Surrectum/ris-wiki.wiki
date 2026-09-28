@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Redintuinum](/Tarnholm/ris-wiki/wiki/settlements-Redintuinum)**, held at the campaign start by [Quadi](/Tarnholm/ris-wiki/wiki/factions-quadi) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 90%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 10% · **Trade goods:** Fruits, Pottery, Timber
 

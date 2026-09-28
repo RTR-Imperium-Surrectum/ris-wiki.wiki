@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Histiaiotis](/Tarnholm/ris-wiki/wiki/regions-Histiaiotis)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 8
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,000 · **Buildings:** 8
 
 </div>
 

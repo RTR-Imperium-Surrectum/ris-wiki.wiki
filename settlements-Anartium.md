@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Anartia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Anartia_Septentrionalis)**, held at the campaign start by [Anartes](/Tarnholm/ris-wiki/wiki/factions-anartes) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,900 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,900 · **Buildings:** 11
 
 </div>
 

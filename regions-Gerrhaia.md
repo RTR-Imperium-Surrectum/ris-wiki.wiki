@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Gerrha](/Tarnholm/ris-wiki/wiki/settlements-Gerrha)**, held at the campaign start by [Gerrha](/Tarnholm/ris-wiki/wiki/factions-gerrha) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Dates ×3, Incense ×3, Salt ×3, Pitch, Bitumen & Tars ×2, Silk ×2, Spices
 

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian)
 - **[34 settlements](#starting-settlements)**
 - capital **[Pella](/Tarnholm/ris-wiki/wiki/settlements-Pella)**
-- **98,800** people
+- **98,800** manpower
 - **[35 characters](#starting-characters)**
 - **[24 faction units](#faction-units)**
 - **[438 regional units](#regional-units)**
@@ -54,9 +54,9 @@
 
 ## Starting settlements
 
-Antigonid Kingdom begins with **34 settlements** and **98,800** people.
+Antigonid Kingdom begins with **34 settlements** and **98,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Pella](/Tarnholm/ris-wiki/wiki/settlements-Pella) **(capital)** | [Emathia](/Tarnholm/ris-wiki/wiki/regions-Emathia) | city | 4,100 | 16 buildings |
 | [Amphipolis](/Tarnholm/ris-wiki/wiki/settlements-Amphipolis) | [Edonis](/Tarnholm/ris-wiki/wiki/regions-Edonis) | city | 6,000 | 14 buildings |

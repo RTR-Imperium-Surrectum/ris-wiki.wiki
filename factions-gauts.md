@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
 - **[3 settlements](#starting-settlements)**
 - capital **[Gutum](/Tarnholm/ris-wiki/wiki/settlements-Gutum)**
-- **5,300** people
+- **5,300** manpower
 - **[2 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[440 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Gauts begins with **3 settlements** and **5,300** people.
+Gauts begins with **3 settlements** and **5,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Gutum](/Tarnholm/ris-wiki/wiki/settlements-Gutum) **(capital)** | [Gutia](/Tarnholm/ris-wiki/wiki/regions-Gutia) | large town | 1,900 | 10 buildings |
 | [Castrum Gutarum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Gutarum) | [Gutia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Gutia_Orientalis) | town | 1,800 | 5 buildings |

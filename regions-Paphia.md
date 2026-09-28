@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Paphos](/Tarnholm/ris-wiki/wiki/settlements-Paphos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Cypriot Greek](/Tarnholm/ris-wiki/wiki/religions-cypriot_greek) 85%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 15% · **Trade goods:** Copper ×3, Timber ×3, Purple Dye, Grapes
 

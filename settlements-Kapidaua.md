@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Krobyzia](/Tarnholm/ris-wiki/wiki/regions-Krobyzia)**, held at the campaign start by [Crobyzi](/Tarnholm/ris-wiki/wiki/factions-crobyzi) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,700 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,700 · **Buildings:** 10
 
 </div>
 

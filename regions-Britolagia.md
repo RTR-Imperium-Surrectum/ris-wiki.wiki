@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Erakton](/Tarnholm/ris-wiki/wiki/settlements-Erakton)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 50%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 30%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 20% · **Trade goods:** Amber, Flax, Grain
 

@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Auxoume](/Tarnholm/ris-wiki/wiki/settlements-Auxoume)**, held at the campaign start by [Axum](/Tarnholm/ris-wiki/wiki/factions-axum) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Gemstones ×2, Gold ×2, Perfumes & Medicinal Herbs ×2, Elephants, Grain
 

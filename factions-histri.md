@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/venetic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Nesactium](/Tarnholm/ris-wiki/wiki/settlements-Nesactium)**
-- **4,600** people
+- **4,600** manpower
 - **[3 characters](#starting-characters)**
 - **[14 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Histri begins with **2 settlements** and **4,600** people.
+Histri begins with **2 settlements** and **4,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Nesactium](/Tarnholm/ris-wiki/wiki/settlements-Nesactium) **(capital)** | [Histria](/Tarnholm/ris-wiki/wiki/regions-Histria) | large town | 2,600 | 11 buildings |
 | [Tergeste](/Tarnholm/ris-wiki/wiki/settlements-Tergeste) | [Histria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Histria_Septentrionalis) | town | 2,000 | 6 buildings |

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Bovianum](/Tarnholm/ris-wiki/wiki/settlements-Bovianum)**
-- **4,100** people
+- **4,100** manpower
 - **[2 characters](#starting-characters)**
 - **[11 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Samnites begins with **2 settlements** and **4,100** people.
+Samnites begins with **2 settlements** and **4,100** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Bovianum](/Tarnholm/ris-wiki/wiki/settlements-Bovianum) **(capital)** | [Pentria-Carricinia](/Tarnholm/ris-wiki/wiki/regions-Pentria-Carricinia) | large town | 2,300 | 9 buildings |
 | [Compsa](/Tarnholm/ris-wiki/wiki/settlements-Compsa) | [Hirpinia](/Tarnholm/ris-wiki/wiki/regions-Hirpinia) | town | 1,800 | 3 buildings |

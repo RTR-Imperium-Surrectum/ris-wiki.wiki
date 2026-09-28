@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Bellovacia](/Tarnholm/ris-wiki/wiki/regions-Bellovacia)**, held at the campaign start by [Belgae](/Tarnholm/ris-wiki/wiki/factions-belgae) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 4
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,000 · **Buildings:** 4
 
 </div>
 

@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Perinthos](/Tarnholm/ris-wiki/wiki/settlements-Perinthos)**, held at the campaign start by [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 95%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 5% · **Trade goods:** Fish ×3, Grain ×2, Slave Trade, Stone
 

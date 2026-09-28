@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Denthelentike](/Tarnholm/ris-wiki/wiki/regions-Denthelentike)**, held at the campaign start by [Dentheletae](/Tarnholm/ris-wiki/wiki/factions-dentheletae) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,600 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,600 · **Buildings:** 11
 
 </div>
 

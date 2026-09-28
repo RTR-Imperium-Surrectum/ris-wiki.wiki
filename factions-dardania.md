@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dardanian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian)
 - **[3 settlements](#starting-settlements)**
 - capital **[Dardanopolis](/Tarnholm/ris-wiki/wiki/settlements-Dardanopolis)**
-- **7,100** people
+- **7,100** manpower
 - **[5 characters](#starting-characters)**
 - **[13 faction units](#faction-units)**
 - **[436 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Dardania begins with **3 settlements** and **7,100** people.
+Dardania begins with **3 settlements** and **7,100** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Dardanopolis](/Tarnholm/ris-wiki/wiki/settlements-Dardanopolis) **(capital)** | [Dardania](/Tarnholm/ris-wiki/wiki/regions-Dardania) | large town | 3,000 | 9 buildings |
 | [Dardanon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Dardanon_Teichos) | [Anatolike Dardania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Dardania) | town | 2,100 | 4 buildings |

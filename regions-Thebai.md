@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Thebes](/Tarnholm/ris-wiki/wiki/settlements-Thebes)**, held at the campaign start by [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) 100% · **Trade goods:** Salt ×2, Stone ×2, Fruits
 

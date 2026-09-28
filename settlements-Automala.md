@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Hesperos Kyrenaike](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Kyrenaike)**, held at the campaign start by [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,800 · **Buildings:** 6
 
 </div>
 

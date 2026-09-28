@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[3 settlements](#starting-settlements)**
 - capital **[Diablintium](/Tarnholm/ris-wiki/wiki/settlements-Diablintium)**
-- **6,300** people
+- **6,300** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Aulerci begins with **3 settlements** and **6,300** people.
+Aulerci begins with **3 settlements** and **6,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Diablintium](/Tarnholm/ris-wiki/wiki/settlements-Diablintium) **(capital)** | [Diablintia](/Tarnholm/ris-wiki/wiki/regions-Diablintia) | large town | 2,000 | 11 buildings |
 | [Vindinum](/Tarnholm/ris-wiki/wiki/settlements-Vindinum) | [Cenomania-Eburovicia](/Tarnholm/ris-wiki/wiki/regions-Cenomania-Eburovicia) | town | 2,200 | 4 buildings |

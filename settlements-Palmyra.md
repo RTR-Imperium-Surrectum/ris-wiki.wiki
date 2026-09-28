@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Palmyrene](/Tarnholm/ris-wiki/wiki/regions-Palmyrene)**, held at the campaign start by [Palmyra](/Tarnholm/ris-wiki/wiki/factions-palmyra) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,200 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,200 · **Buildings:** 12
 
 </div>
 

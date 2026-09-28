@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Ilergetia](/Tarnholm/ris-wiki/wiki/regions-Ilergetia)**, held at the campaign start by [Ilergetes](/Tarnholm/ris-wiki/wiki/factions-ilergetes) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,200 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,200 · **Buildings:** 6
 
 </div>
 

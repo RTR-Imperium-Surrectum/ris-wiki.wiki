@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[3 settlements](#starting-settlements)**
 - capital **[Brixia](/Tarnholm/ris-wiki/wiki/settlements-Brixia)**
-- **10,500** people
+- **10,500** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Cenomani begins with **3 settlements** and **10,500** people.
+Cenomani begins with **3 settlements** and **10,500** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Brixia](/Tarnholm/ris-wiki/wiki/settlements-Brixia) **(capital)** | [Cenomania](/Tarnholm/ris-wiki/wiki/regions-Cenomania) | large town | 4,300 | 11 buildings |
 | [Mantua](/Tarnholm/ris-wiki/wiki/settlements-Mantua) | [Cenomania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Cenomania_Meridionalis) | town | 2,400 | 5 buildings |

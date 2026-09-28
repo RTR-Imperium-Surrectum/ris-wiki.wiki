@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Anatolike Albania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Albania)**, held at the campaign start by [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,000 · **Buildings:** 5
 
 </div>
 

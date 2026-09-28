@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Koptites-Tentyrites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Koptites-Tentyrites_Nomoi)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,300 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,300 · **Buildings:** 6
 
 </div>
 

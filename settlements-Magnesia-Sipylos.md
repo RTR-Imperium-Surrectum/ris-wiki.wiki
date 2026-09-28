@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Sipylos](/Tarnholm/ris-wiki/wiki/regions-Sipylos)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,700 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 1,700 · **Buildings:** 11
 
 </div>
 

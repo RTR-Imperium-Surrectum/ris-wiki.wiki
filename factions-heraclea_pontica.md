@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
 - **[3 settlements](#starting-settlements)**
 - capital **[Herakleia-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Herakleia-Pontos)**
-- **10,700** people
+- **10,700** manpower
 - **[4 characters](#starting-characters)**
 - **[16 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Heraclea Pontica begins with **3 settlements** and **10,700** people.
+Heraclea Pontica begins with **3 settlements** and **10,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Herakleia-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Herakleia-Pontos) **(capital)** | [Hellenike Mariandynia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mariandynia) | city | 6,200 | 12 buildings |
 | [Kieros](/Tarnholm/ris-wiki/wiki/settlements-Kieros) | [Hypios](/Tarnholm/ris-wiki/wiki/regions-Hypios) | town | 2,000 | 3 buildings |

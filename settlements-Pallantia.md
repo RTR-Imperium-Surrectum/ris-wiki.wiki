@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Vaccaea](/Tarnholm/ris-wiki/wiki/regions-Vaccaea)**, held at the campaign start by [Vaccaei](/Tarnholm/ris-wiki/wiki/factions-vaccaei) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,300 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 4,300 · **Buildings:** 11
 
 </div>
 

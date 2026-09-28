@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Avaticia](/Tarnholm/ris-wiki/wiki/regions-Avaticia)**, held at the campaign start by [Salluvii](/Tarnholm/ris-wiki/wiki/factions-salluvii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,900 · **Buildings:** 6
 
 </div>
 

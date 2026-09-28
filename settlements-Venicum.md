@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Corsica](/Tarnholm/ris-wiki/wiki/regions-Corsica)**, held at the campaign start by [Corsi](/Tarnholm/ris-wiki/wiki/factions-corsi) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,300 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,300 · **Buildings:** 11
 
 </div>
 

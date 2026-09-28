@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Helvetium](/Tarnholm/ris-wiki/wiki/settlements-Helvetium)**, held at the campaign start by [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Timber ×3, Flax ×2, Livestock
 

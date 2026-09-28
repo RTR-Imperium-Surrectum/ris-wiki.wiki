@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Mendes-Thmouis](/Tarnholm/ris-wiki/wiki/settlements-Mendes-Thmouis)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) 90%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 10% · **Trade goods:** Perfumes & Medicinal Herbs ×4, Flax ×2, Grain ×2, Fish, Slaves
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Attike](/Tarnholm/ris-wiki/wiki/regions-Attike)**, held at the campaign start by [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 9,500 · **Buildings:** 16
+**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Manpower:** 9,500 · **Buildings:** 16
 
 </div>
 

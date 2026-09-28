@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Aornos-Baktria](/Tarnholm/ris-wiki/wiki/settlements-Aornos-Baktria)**, held at the campaign start by [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 60%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 25%, [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) 15% · **Trade goods:** Iron ×2, Sheep ×2, Stone ×2, Timber ×2
 

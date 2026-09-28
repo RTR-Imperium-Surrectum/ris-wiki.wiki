@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Dumnonia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Dumnonia_Meridionalis)**, held at the campaign start by [Dumnonii](/Tarnholm/ris-wiki/wiki/factions-dumnonii) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,900 · **Buildings:** 6
 
 </div>
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat)**, held at the campaign start by [Arados](/Tarnholm/ris-wiki/wiki/factions-arados) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)), **their capital**.
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 3,600 · **Buildings:** 12
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 3,600 · **Buildings:** 12
 
 </div>
 

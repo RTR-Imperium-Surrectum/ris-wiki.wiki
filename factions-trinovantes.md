@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Castrum Trinobantium](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Trinobantium)**
-- **4,400** people
+- **4,400** manpower
 - **[3 characters](#starting-characters)**
 - **[13 faction units](#faction-units)**
 - **[437 regional units](#regional-units)**
@@ -54,9 +54,9 @@
 
 ## Starting settlements
 
-Trinovantes begins with **2 settlements** and **4,400** people.
+Trinovantes begins with **2 settlements** and **4,400** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Castrum Trinobantium](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Trinobantium) **(capital)** | [Trinobantia](/Tarnholm/ris-wiki/wiki/regions-Trinobantia) | large town | 2,400 | 12 buildings |
 | [Oppidum Trinobantium](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Trinobantium) | [Trinobantia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Trinobantia_Orientalis) | town | 2,000 | 5 buildings |

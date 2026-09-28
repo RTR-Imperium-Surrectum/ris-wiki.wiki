@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Pedeme](/Tarnholm/ris-wiki/wiki/regions-Pedeme)**, held at the campaign start by [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,100 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,100 · **Buildings:** 9
 
 </div>
 

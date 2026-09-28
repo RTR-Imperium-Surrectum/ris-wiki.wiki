@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/indian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Indian](/Tarnholm/ris-wiki/wiki/religions-indian)
 - **[6 settlements](#starting-settlements)**
 - capital **[The Road to Palibothra](/Tarnholm/ris-wiki/wiki/settlements-The_Road_to_Palibothra)**
-- **35,700** people
+- **35,700** manpower
 - **[1 character](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -48,9 +48,9 @@
 
 ## Starting settlements
 
-Maurya Empire begins with **6 settlements** and **35,700** people.
+Maurya Empire begins with **6 settlements** and **35,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [The Road to Palibothra](/Tarnholm/ris-wiki/wiki/settlements-The_Road_to_Palibothra) **(capital)** | [The Road to Palibothra](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Palibothra) | city | 11,000 | 13 buildings |
 | [The Road to Methora](/Tarnholm/ris-wiki/wiki/settlements-The_Road_to_Methora) | [The Road to Methora](/Tarnholm/ris-wiki/wiki/regions-The_Road_to_Methora) | city | 9,500 | 13 buildings |

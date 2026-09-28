@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Tyle](/Tarnholm/ris-wiki/wiki/regions-Tyle)**, held at the campaign start by [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,500 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,500 · **Buildings:** 9
 
 </div>
 

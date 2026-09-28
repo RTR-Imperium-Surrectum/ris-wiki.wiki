@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Oppidum Indicetum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Indicetum)**, held at the campaign start by [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 70%, [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 30% · **Trade goods:** Grain ×2, Timber ×2, Livestock
 

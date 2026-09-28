@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Arcinna](/Tarnholm/ris-wiki/wiki/settlements-Arcinna)**, held at the campaign start by [Buri](/Tarnholm/ris-wiki/wiki/factions-buri) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 100% · **Trade goods:** Perfumes & Medicinal Herbs ×2, Wild Animals
 

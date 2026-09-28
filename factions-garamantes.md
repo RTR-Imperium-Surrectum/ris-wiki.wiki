@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan)
 - **[3 settlements](#starting-settlements)**
 - capital **[Garama](/Tarnholm/ris-wiki/wiki/settlements-Garama)**
-- **7,900** people
+- **7,900** manpower
 - **[2 characters](#starting-characters)**
 - **[12 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Garamantes begins with **3 settlements** and **7,900** people.
+Garamantes begins with **3 settlements** and **7,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Garama](/Tarnholm/ris-wiki/wiki/settlements-Garama) **(capital)** | [Garamantia](/Tarnholm/ris-wiki/wiki/regions-Garamantia) | large town | 3,300 | 9 buildings |
 | [Bedirum](/Tarnholm/ris-wiki/wiki/settlements-Bedirum) | [Garamantia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Occidentalis) | town | 2,200 | 6 buildings |

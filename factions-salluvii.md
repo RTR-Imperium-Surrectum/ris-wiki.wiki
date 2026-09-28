@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Glanum](/Tarnholm/ris-wiki/wiki/settlements-Glanum)**
-- **5,900** people
+- **5,900** manpower
 - **[2 characters](#starting-characters)**
 - **[20 faction units](#faction-units)**
 - **[430 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Salluvii begins with **2 settlements** and **5,900** people.
+Salluvii begins with **2 settlements** and **5,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Glanum](/Tarnholm/ris-wiki/wiki/settlements-Glanum) **(capital)** | [Salluvia](/Tarnholm/ris-wiki/wiki/regions-Salluvia) | large town | 4,000 | 12 buildings |
 | [Avaticium](/Tarnholm/ris-wiki/wiki/settlements-Avaticium) | [Avaticia](/Tarnholm/ris-wiki/wiki/regions-Avaticia) | town | 1,900 | 6 buildings |

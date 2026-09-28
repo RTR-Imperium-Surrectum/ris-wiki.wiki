@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Teuriscium](/Tarnholm/ris-wiki/wiki/settlements-Teuriscium)**
-- **4,000** people
+- **4,000** manpower
 - **[2 characters](#starting-characters)**
 - **[18 faction units](#faction-units)**
 - **[435 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Teurisci begins with **2 settlements** and **4,000** people.
+Teurisci begins with **2 settlements** and **4,000** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Teuriscium](/Tarnholm/ris-wiki/wiki/settlements-Teuriscium) **(capital)** | [Teuriscia](/Tarnholm/ris-wiki/wiki/regions-Teuriscia) | large town | 2,100 | 11 buildings |
 | [Oppidum Teuriscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Teuriscorum) | [Teuriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Teuriscia_Occidentalis) | town | 1,900 | 4 buildings |

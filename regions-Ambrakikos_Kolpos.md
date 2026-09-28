@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Ambrakia](/Tarnholm/ris-wiki/wiki/settlements-Ambrakia)**, held at the campaign start by [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 80%, [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) 15%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 5% · **Trade goods:** Fish ×3, Livestock ×3, Timber ×3
 

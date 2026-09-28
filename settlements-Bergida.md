@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Cantabria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Cantabria_Meridionalis)**, held at the campaign start by [Cantabri](/Tarnholm/ris-wiki/wiki/factions-cantabri) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,500 · **Buildings:** 4
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,500 · **Buildings:** 4
 
 </div>
 

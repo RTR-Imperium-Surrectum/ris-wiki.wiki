@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Achaia](/Tarnholm/ris-wiki/wiki/regions-Achaia)**, held at the campaign start by [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,200 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,200 · **Buildings:** 12
 
 </div>
 

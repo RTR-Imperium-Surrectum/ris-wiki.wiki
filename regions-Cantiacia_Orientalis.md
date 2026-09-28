@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Oppidum Cantiacorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Cantiacorum)**, held at the campaign start by [Cantiaci](/Tarnholm/ris-wiki/wiki/factions-cantiaci) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Livestock ×2, Fish, Grain
 

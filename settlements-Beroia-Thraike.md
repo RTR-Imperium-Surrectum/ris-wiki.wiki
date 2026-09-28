@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Pyrogeria](/Tarnholm/ris-wiki/wiki/regions-Pyrogeria)**, held at the campaign start by [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 3
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,000 · **Buildings:** 3
 
 </div>
 

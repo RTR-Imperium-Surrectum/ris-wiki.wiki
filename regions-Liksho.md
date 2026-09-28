@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Lixus](/Tarnholm/ris-wiki/wiki/settlements-Lixus)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 60%, [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 40% · **Trade goods:** Fish ×3, Fruits, Purple Dye
 

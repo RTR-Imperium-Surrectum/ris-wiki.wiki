@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Atanagrus](/Tarnholm/ris-wiki/wiki/settlements-Atanagrus)**
-- **4,100** people
+- **4,100** manpower
 - **[2 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Ilergetes begins with **2 settlements** and **4,100** people.
+Ilergetes begins with **2 settlements** and **4,100** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Atanagrus](/Tarnholm/ris-wiki/wiki/settlements-Atanagrus) **(capital)** | [Ilergetia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Ilergetia_Orientalis) | large town | 1,900 | 11 buildings |
 | [Ilerda](/Tarnholm/ris-wiki/wiki/settlements-Ilerda) | [Ilergetia](/Tarnholm/ris-wiki/wiki/regions-Ilergetia) | town | 2,200 | 6 buildings |

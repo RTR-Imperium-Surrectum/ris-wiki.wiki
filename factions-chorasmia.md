@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian)
 - **[4 settlements](#starting-settlements)**
 - capital **[Chorasmia](/Tarnholm/ris-wiki/wiki/settlements-Chorasmia)**
-- **9,300** people
+- **9,300** manpower
 - **[2 characters](#starting-characters)**
 - **[10 faction units](#faction-units)**
 - **[438 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Chorasmia begins with **4 settlements** and **9,300** people.
+Chorasmia begins with **4 settlements** and **9,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Chorasmia](/Tarnholm/ris-wiki/wiki/settlements-Chorasmia) **(capital)** | [Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Chorasmene) | large town | 3,300 | 12 buildings |
 | [Alikodra](/Tarnholm/ris-wiki/wiki/settlements-Alikodra) | [Boreia Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Boreia_Chorasmene) | town | 1,800 | 5 buildings |

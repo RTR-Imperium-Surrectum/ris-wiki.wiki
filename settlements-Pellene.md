@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Anatolike Achaia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Achaia)**, held at the campaign start by [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,200 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,200 · **Buildings:** 6
 
 </div>
 

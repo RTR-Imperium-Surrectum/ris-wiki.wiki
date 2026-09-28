@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Indicetia](/Tarnholm/ris-wiki/wiki/regions-Indicetia)**, held at the campaign start by [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,900 · **Buildings:** 7
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,900 · **Buildings:** 7
 
 </div>
 

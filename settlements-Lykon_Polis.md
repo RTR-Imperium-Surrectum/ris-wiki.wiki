@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Lykopolites-Hypselites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Lykopolites-Hypselites_Nomoi)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,700 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,700 · **Buildings:** 9
 
 </div>
 

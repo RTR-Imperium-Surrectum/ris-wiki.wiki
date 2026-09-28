@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Epichos](/Tarnholm/ris-wiki/wiki/regions-Epichos)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,600 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,600 · **Buildings:** 5
 
 </div>
 

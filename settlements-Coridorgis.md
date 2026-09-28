@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Volcaea Orientalis](/Tarnholm/ris-wiki/wiki/regions-Volcaea_Orientalis)**, held at the campaign start by [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,800 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,800 · **Buildings:** 9
 
 </div>
 

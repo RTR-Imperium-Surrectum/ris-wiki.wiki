@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Euonymitaia](/Tarnholm/ris-wiki/wiki/regions-Euonymitaia)**, held at the campaign start by [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,800 · **Buildings:** 5
 
 </div>
 

@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Gaza](/Tarnholm/ris-wiki/wiki/settlements-Gaza)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 75%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 15%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 10% · **Trade goods:** Incense ×4, Grapes ×4, Spices ×2, Dates, Silk
 

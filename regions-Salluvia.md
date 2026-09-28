@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Glanum](/Tarnholm/ris-wiki/wiki/settlements-Glanum)**, held at the campaign start by [Salluvii](/Tarnholm/ris-wiki/wiki/factions-salluvii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Fruits ×2, Glass ×2, Grain ×2, Olives ×2
 

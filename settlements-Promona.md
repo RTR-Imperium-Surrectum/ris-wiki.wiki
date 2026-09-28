@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Ditionia](/Tarnholm/ris-wiki/wiki/regions-Ditionia)**, held at the campaign start by [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 4
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,800 · **Buildings:** 4
 
 </div>
 

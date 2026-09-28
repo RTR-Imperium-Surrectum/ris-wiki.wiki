@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[3 settlements](#starting-settlements)**
 - capital **[Cabillonum](/Tarnholm/ris-wiki/wiki/settlements-Cabillonum)**
-- **8,400** people
+- **8,400** manpower
 - **[4 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -48,9 +48,9 @@
 
 ## Starting settlements
 
-Aedui begins with **3 settlements** and **8,400** people.
+Aedui begins with **3 settlements** and **8,400** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Cabillonum](/Tarnholm/ris-wiki/wiki/settlements-Cabillonum) **(capital)** | [Aeduia](/Tarnholm/ris-wiki/wiki/regions-Aeduia) | large town | 4,200 | 11 buildings |
 | [Alesia](/Tarnholm/ris-wiki/wiki/settlements-Alesia) | [Mandubia-Blannovia](/Tarnholm/ris-wiki/wiki/regions-Mandubia-Blannovia) | town | 2,200 | 4 buildings |

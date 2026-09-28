@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/triballian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Oiskos](/Tarnholm/ris-wiki/wiki/settlements-Oiskos)**
-- **5,100** people
+- **5,100** manpower
 - **[4 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Triballi begins with **2 settlements** and **5,100** people.
+Triballi begins with **2 settlements** and **5,100** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Oiskos](/Tarnholm/ris-wiki/wiki/settlements-Oiskos) **(capital)** | [Triballia](/Tarnholm/ris-wiki/wiki/regions-Triballia) | large town | 3,000 | 11 buildings |
 | [Triballon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Triballon_Teichos) | [Hesperos Triballia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Triballia) | town | 2,100 | 3 buildings |

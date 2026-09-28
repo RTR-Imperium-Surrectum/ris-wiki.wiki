@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Iliensia](/Tarnholm/ris-wiki/wiki/regions-Iliensia)**, held at the campaign start by [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,800 · **Buildings:** 6
 
 </div>
 

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Olbia](/Tarnholm/ris-wiki/wiki/settlements-Olbia)**
-- **4,400** people
+- **4,400** manpower
 - **[3 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Olbia begins with **1 settlement** and **4,400** people.
+Olbia begins with **1 settlement** and **4,400** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Olbia](/Tarnholm/ris-wiki/wiki/settlements-Olbia) **(capital)** | [Olbiana](/Tarnholm/ris-wiki/wiki/regions-Olbiana) | large town | 4,400 | 13 buildings |
 

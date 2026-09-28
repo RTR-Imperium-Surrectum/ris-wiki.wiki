@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Vettonia Montana](/Tarnholm/ris-wiki/wiki/regions-Vettonia_Montana)**, held at the campaign start by [Vettones](/Tarnholm/ris-wiki/wiki/factions-vettones) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,800 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 1,800 · **Buildings:** 11
 
 </div>
 

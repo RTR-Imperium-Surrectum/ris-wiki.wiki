@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Marionis](/Tarnholm/ris-wiki/wiki/settlements-Marionis)**
-- **2,300** people
+- **2,300** manpower
 - **[2 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[440 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Langobardi begins with **1 settlement** and **2,300** people.
+Langobardi begins with **1 settlement** and **2,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Marionis](/Tarnholm/ris-wiki/wiki/settlements-Marionis) **(capital)** | [Langobardia](/Tarnholm/ris-wiki/wiki/regions-Langobardia) | large town | 2,300 | 11 buildings |
 

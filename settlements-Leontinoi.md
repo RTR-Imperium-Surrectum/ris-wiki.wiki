@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Xouthia](/Tarnholm/ris-wiki/wiki/regions-Xouthia)**, held at the campaign start by [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,200 · **Buildings:** 15
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,200 · **Buildings:** 15
 
 </div>
 

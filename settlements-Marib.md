@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Sabaia](/Tarnholm/ris-wiki/wiki/regions-Sabaia)**, held at the campaign start by [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)), **their capital**.
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 5,800 · **Buildings:** 13
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 5,800 · **Buildings:** 13
 
 </div>
 

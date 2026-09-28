@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Tomis](/Tarnholm/ris-wiki/wiki/settlements-Tomis)**, held at the campaign start by [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 90%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 5%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 5% · **Trade goods:** Fish ×2, Grain ×2
 

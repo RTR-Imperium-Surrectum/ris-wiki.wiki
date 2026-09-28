@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Hirpinia](/Tarnholm/ris-wiki/wiki/regions-Hirpinia)**, held at the campaign start by [Samnites](/Tarnholm/ris-wiki/wiki/factions-samnites) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 3
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,800 · **Buildings:** 3
 
 </div>
 

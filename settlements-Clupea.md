@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Aspis](/Tarnholm/ris-wiki/wiki/regions-Aspis)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,700 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,700 · **Buildings:** 12
 
 </div>
 

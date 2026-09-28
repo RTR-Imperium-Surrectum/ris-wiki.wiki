@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Trinakria](/Tarnholm/ris-wiki/wiki/regions-Trinakria)**, held at the campaign start by [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 11,000 · **Buildings:** 18
+**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Manpower:** 11,000 · **Buildings:** 18
 
 </div>
 

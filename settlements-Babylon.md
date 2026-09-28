@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Babylonia](/Tarnholm/ris-wiki/wiki/regions-Babylonia)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 6,400 · **Buildings:** 15
+**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Manpower:** 6,400 · **Buildings:** 15
 
 </div>
 

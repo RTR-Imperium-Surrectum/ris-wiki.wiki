@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Roma](/Tarnholm/ris-wiki/wiki/regions-Roma)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**.
 
-**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 12,500 · **Buildings:** 16
+**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Manpower:** 12,500 · **Buildings:** 16
 
 </div>
 

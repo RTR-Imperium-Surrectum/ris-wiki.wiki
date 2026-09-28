@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Iapodia](/Tarnholm/ris-wiki/wiki/regions-Iapodia)**, held at the campaign start by [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,300 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,300 · **Buildings:** 9
 
 </div>
 

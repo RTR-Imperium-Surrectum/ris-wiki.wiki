@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Croton](/Tarnholm/ris-wiki/wiki/settlements-Croton)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 70%, [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 30% · **Trade goods:** Fish, Grapes
 

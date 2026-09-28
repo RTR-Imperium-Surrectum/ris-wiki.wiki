@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Maleventum](/Tarnholm/ris-wiki/wiki/settlements-Maleventum)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Livestock ×3, Sheep ×2
 

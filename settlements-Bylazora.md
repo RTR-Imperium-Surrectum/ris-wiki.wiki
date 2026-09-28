@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia)**, held at the campaign start by [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,000 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,000 · **Buildings:** 11
 
 </div>
 

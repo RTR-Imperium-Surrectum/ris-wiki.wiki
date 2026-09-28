@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Adramitia](/Tarnholm/ris-wiki/wiki/regions-Adramitia)**, held at the campaign start by [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,100 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,100 · **Buildings:** 6
 
 </div>
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Auranitis](/Tarnholm/ris-wiki/wiki/regions-Auranitis)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,400 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,400 · **Buildings:** 5
 
 </div>
 

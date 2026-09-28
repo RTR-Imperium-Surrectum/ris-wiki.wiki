@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Treveria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Treveria_Orientalis)**, held at the campaign start by [Treveri](/Tarnholm/ris-wiki/wiki/factions-treveri) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,200 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,200 · **Buildings:** 10
 
 </div>
 

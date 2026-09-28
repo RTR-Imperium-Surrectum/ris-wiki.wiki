@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Teuriscia](/Tarnholm/ris-wiki/wiki/regions-Teuriscia)**, held at the campaign start by [Teurisci](/Tarnholm/ris-wiki/wiki/factions-teurisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,100 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,100 · **Buildings:** 11
 
 </div>
 

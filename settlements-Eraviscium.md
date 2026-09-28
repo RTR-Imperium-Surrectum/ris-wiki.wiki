@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Eraviscia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Septentrionalis)**, held at the campaign start by [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,600 · **Buildings:** 3
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,600 · **Buildings:** 3
 
 </div>
 

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic)
 - **[26 settlements](#starting-settlements)**
 - capital **[Rome](/Tarnholm/ris-wiki/wiki/settlements-Rome)**
-- **78,300** people
+- **78,300** manpower
 - **[34 characters](#starting-characters)**
 - **[21 faction units](#faction-units)**
 - **[439 regional units](#regional-units)**
@@ -48,9 +48,9 @@
 
 ## Starting settlements
 
-Rome begins with **26 settlements** and **78,300** people.
+Rome begins with **26 settlements** and **78,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Rome](/Tarnholm/ris-wiki/wiki/settlements-Rome) **(capital)** | [Roma](/Tarnholm/ris-wiki/wiki/regions-Roma) | large city | 12,500 | 16 buildings |
 | [Arretium](/Tarnholm/ris-wiki/wiki/settlements-Arretium) | [Etruria](/Tarnholm/ris-wiki/wiki/regions-Etruria) | large town | 5,100 | 13 buildings |

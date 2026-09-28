@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Raqemo](/Tarnholm/ris-wiki/wiki/regions-Raqemo)**, held at the campaign start by [Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,800 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,800 · **Buildings:** 10
 
 </div>
 

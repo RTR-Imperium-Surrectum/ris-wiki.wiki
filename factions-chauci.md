@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Fabiranum](/Tarnholm/ris-wiki/wiki/settlements-Fabiranum)**
-- **4,600** people
+- **4,600** manpower
 - **[2 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[440 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Chauci begins with **2 settlements** and **4,600** people.
+Chauci begins with **2 settlements** and **4,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Fabiranum](/Tarnholm/ris-wiki/wiki/settlements-Fabiranum) **(capital)** | [Chaucia Maior](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Maior) | large town | 2,900 | 10 buildings |
 | [Tecelia](/Tarnholm/ris-wiki/wiki/settlements-Tecelia) | [Chaucia Minor](/Tarnholm/ris-wiki/wiki/regions-Chaucia_Minor) | town | 1,700 | 5 buildings |

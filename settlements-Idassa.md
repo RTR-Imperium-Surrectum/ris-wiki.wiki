@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Liburnia](/Tarnholm/ris-wiki/wiki/regions-Liburnia)**, held at the campaign start by [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,800 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,800 · **Buildings:** 11
 
 </div>
 

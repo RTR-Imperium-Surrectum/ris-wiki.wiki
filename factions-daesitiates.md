@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/delmato_pannonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Arduba](/Tarnholm/ris-wiki/wiki/settlements-Arduba)**
-- **2,900** people
+- **2,900** manpower
 - **[4 characters](#starting-characters)**
 - **[14 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Daesitiates begins with **1 settlement** and **2,900** people.
+Daesitiates begins with **1 settlement** and **2,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Arduba](/Tarnholm/ris-wiki/wiki/settlements-Arduba) **(capital)** | [Daesitiatia](/Tarnholm/ris-wiki/wiki/regions-Daesitiatia) | large town | 2,900 | 11 buildings |
 

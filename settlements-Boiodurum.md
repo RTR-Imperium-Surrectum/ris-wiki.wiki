@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Boihaemum Meridionale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Meridionale)**, held at the campaign start by [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,900 · **Buildings:** 5
 
 </div>
 

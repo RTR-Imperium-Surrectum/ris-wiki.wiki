@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/bithynian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Nikaia](/Tarnholm/ris-wiki/wiki/settlements-Nikaia)**
-- **6,800** people
+- **6,800** manpower
 - **[2 characters](#starting-characters)**
 - **[18 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -48,9 +48,9 @@
 
 ## Starting settlements
 
-Bithynia begins with **2 settlements** and **6,800** people.
+Bithynia begins with **2 settlements** and **6,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Nikaia](/Tarnholm/ris-wiki/wiki/settlements-Nikaia) **(capital)** | [Notia Bithynia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bithynia) | large town | 4,000 | 11 buildings |
 | [Nikomedia](/Tarnholm/ris-wiki/wiki/settlements-Nikomedia) | [Bithynia](/Tarnholm/ris-wiki/wiki/regions-Bithynia) | town | 2,800 | 8 buildings |

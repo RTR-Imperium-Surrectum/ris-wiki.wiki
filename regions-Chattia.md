@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Canduum](/Tarnholm/ris-wiki/wiki/settlements-Canduum)**, held at the campaign start by [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 75%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 25% · **Trade goods:** Horses ×3, Iron ×2, Livestock
 

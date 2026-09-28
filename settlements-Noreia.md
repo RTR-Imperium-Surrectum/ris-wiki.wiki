@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Noricum](/Tarnholm/ris-wiki/wiki/regions-Noricum)**, held at the campaign start by [Norici](/Tarnholm/ris-wiki/wiki/factions-norici) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,400 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,400 · **Buildings:** 12
 
 </div>
 

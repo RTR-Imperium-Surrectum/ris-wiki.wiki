@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Chios](/Tarnholm/ris-wiki/wiki/settlements-Chios)**
-- **4,200** people
+- **4,200** manpower
 - **[3 characters](#starting-characters)**
 - **[16 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Chios begins with **1 settlement** and **4,200** people.
+Chios begins with **1 settlement** and **4,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Chios](/Tarnholm/ris-wiki/wiki/settlements-Chios) **(capital)** | [Chios](/Tarnholm/ris-wiki/wiki/regions-Chios) | large town | 4,200 | 14 buildings |
 

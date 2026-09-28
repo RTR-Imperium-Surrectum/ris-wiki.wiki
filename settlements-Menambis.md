@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Manahiytim](/Tarnholm/ris-wiki/wiki/regions-Manahiytim)**, held at the campaign start by [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,800 · **Buildings:** 6
 
 </div>
 

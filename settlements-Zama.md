@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Zama Meizon](/Tarnholm/ris-wiki/wiki/regions-Zama_Meizon)**, held at the campaign start by [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 4
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,000 · **Buildings:** 4
 
 </div>
 

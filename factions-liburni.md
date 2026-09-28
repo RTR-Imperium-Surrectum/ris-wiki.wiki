@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/liburnian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian)
 - **[4 settlements](#starting-settlements)**
 - capital **[Idassa](/Tarnholm/ris-wiki/wiki/settlements-Idassa)**
-- **8,700** people
+- **8,700** manpower
 - **[5 characters](#starting-characters)**
 - **[16 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Liburni begins with **4 settlements** and **8,700** people.
+Liburni begins with **4 settlements** and **8,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Idassa](/Tarnholm/ris-wiki/wiki/settlements-Idassa) **(capital)** | [Liburnia](/Tarnholm/ris-wiki/wiki/regions-Liburnia) | large town | 2,800 | 11 buildings |
 | [Athyinites](/Tarnholm/ris-wiki/wiki/settlements-Athyinites) | [Seniensia](/Tarnholm/ris-wiki/wiki/regions-Seniensia) | town | 2,000 | 5 buildings |

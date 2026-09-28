@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab)
 - **[3 settlements](#starting-settlements)**
 - capital **[Tamna](/Tarnholm/ris-wiki/wiki/settlements-Tamna)**
-- **7,000** people
+- **7,000** manpower
 - **[2 characters](#starting-characters)**
 - **[20 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Qataban begins with **3 settlements** and **7,000** people.
+Qataban begins with **3 settlements** and **7,000** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Tamna](/Tarnholm/ris-wiki/wiki/settlements-Tamna) **(capital)** | [Kattabaneia](/Tarnholm/ris-wiki/wiki/regions-Kattabaneia) | large town | 3,300 | 11 buildings |
 | [Karipeta](/Tarnholm/ris-wiki/wiki/settlements-Karipeta) | [Haribut](/Tarnholm/ris-wiki/wiki/regions-Haribut) | town | 1,900 | 4 buildings |

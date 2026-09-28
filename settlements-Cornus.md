@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Balaria](/Tarnholm/ris-wiki/wiki/regions-Balaria)**, held at the campaign start by [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,200 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,200 · **Buildings:** 11
 
 </div>
 

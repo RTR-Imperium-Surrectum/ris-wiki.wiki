@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Saue](/Tarnholm/ris-wiki/wiki/settlements-Saue)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Honey ×2, Salt ×2, Iron, Timber
 

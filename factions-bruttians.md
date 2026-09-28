@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Consentia](/Tarnholm/ris-wiki/wiki/settlements-Consentia)**
-- **5,300** people
+- **5,300** manpower
 - **[2 characters](#starting-characters)**
 - **[12 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Bruttians begins with **2 settlements** and **5,300** people.
+Bruttians begins with **2 settlements** and **5,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Consentia](/Tarnholm/ris-wiki/wiki/settlements-Consentia) **(capital)** | [Bruttium](/Tarnholm/ris-wiki/wiki/regions-Bruttium) | large town | 3,100 | 13 buildings |
 | [Petelia](/Tarnholm/ris-wiki/wiki/settlements-Petelia) | [Chonia](/Tarnholm/ris-wiki/wiki/regions-Chonia) | large town | 2,200 | 11 buildings |

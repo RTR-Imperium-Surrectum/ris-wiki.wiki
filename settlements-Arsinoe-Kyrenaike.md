@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Taucheira](/Tarnholm/ris-wiki/wiki/regions-Taucheira)**, held at the campaign start by [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,600 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,600 · **Buildings:** 11
 
 </div>
 

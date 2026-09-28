@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Acheloos](/Tarnholm/ris-wiki/wiki/regions-Acheloos)**, held at the campaign start by [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,600 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,600 · **Buildings:** 12
 
 </div>
 

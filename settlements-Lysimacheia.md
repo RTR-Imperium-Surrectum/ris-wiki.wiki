@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Kardia](/Tarnholm/ris-wiki/wiki/regions-Kardia)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 4,300 · **Buildings:** 15
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 4,300 · **Buildings:** 15
 
 </div>
 

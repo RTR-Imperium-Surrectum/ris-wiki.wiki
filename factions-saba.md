@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab)
 - **[6 settlements](#starting-settlements)**
 - capital **[Marib](/Tarnholm/ris-wiki/wiki/settlements-Marib)**
-- **15,400** people
+- **15,400** manpower
 - **[3 characters](#starting-characters)**
 - **[20 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -52,9 +52,9 @@
 
 ## Starting settlements
 
-Saba begins with **6 settlements** and **15,400** people.
+Saba begins with **6 settlements** and **15,400** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Marib](/Tarnholm/ris-wiki/wiki/settlements-Marib) **(capital)** | [Sabaia](/Tarnholm/ris-wiki/wiki/regions-Sabaia) | city | 5,800 | 13 buildings |
 | [Marasdou](/Tarnholm/ris-wiki/wiki/settlements-Marasdou) | [Swirwakh](/Tarnholm/ris-wiki/wiki/regions-Swirwakh) | town | 2,200 | 4 buildings |

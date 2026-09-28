@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Gaetulia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Gaetulia_Septentrionalis)**, held at the campaign start by [Musulamii](/Tarnholm/ris-wiki/wiki/factions-musulamii) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,900 · **Buildings:** 5
 
 </div>
 

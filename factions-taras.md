@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Tarentum](/Tarnholm/ris-wiki/wiki/settlements-Tarentum)**
-- **6,400** people
+- **6,400** manpower
 - **[2 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Taras begins with **1 settlement** and **6,400** people.
+Taras begins with **1 settlement** and **6,400** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Tarentum](/Tarnholm/ris-wiki/wiki/settlements-Tarentum) **(capital)** | [Taras](/Tarnholm/ris-wiki/wiki/regions-Taras) | city | 6,400 | 15 buildings |
 

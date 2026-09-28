@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Orchoe](/Tarnholm/ris-wiki/wiki/regions-Orchoe)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 5,500 · **Buildings:** 14
+**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Manpower:** 5,500 · **Buildings:** 14
 
 </div>
 

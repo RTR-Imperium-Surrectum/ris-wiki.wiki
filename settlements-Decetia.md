@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Aeduia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Aeduia_Occidentalis)**, held at the campaign start by [Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 4
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,000 · **Buildings:** 4
 
 </div>
 

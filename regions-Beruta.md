@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Berytos](/Tarnholm/ris-wiki/wiki/settlements-Berytos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 100% · **Trade goods:** Timber ×3, Dates, Purple Dye
 

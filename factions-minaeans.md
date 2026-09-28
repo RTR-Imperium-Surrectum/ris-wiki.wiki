@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab)
 - **[5 settlements](#starting-settlements)**
 - capital **[Karna](/Tarnholm/ris-wiki/wiki/settlements-Karna)**
-- **11,800** people
+- **11,800** manpower
 - **[2 characters](#starting-characters)**
 - **[20 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Minaeans begins with **5 settlements** and **11,800** people.
+Minaeans begins with **5 settlements** and **11,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Karna](/Tarnholm/ris-wiki/wiki/settlements-Karna) **(capital)** | [Qarnawu](/Tarnholm/ris-wiki/wiki/regions-Qarnawu) | large town | 3,000 | 10 buildings |
 | [Nestos-Arabia](/Tarnholm/ris-wiki/wiki/settlements-Nestos-Arabia) | [Nalhan](/Tarnholm/ris-wiki/wiki/regions-Nalhan) | town | 1,800 | 5 buildings |

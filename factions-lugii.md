@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
 - **[5 settlements](#starting-settlements)**
 - capital **[Leucaristus](/Tarnholm/ris-wiki/wiki/settlements-Leucaristus)**
-- **11,200** people
+- **11,200** manpower
 - **[3 characters](#starting-characters)**
 - **[18 faction units](#faction-units)**
 - **[440 regional units](#regional-units)**
@@ -46,9 +46,9 @@
 
 ## Starting settlements
 
-Lugii begins with **5 settlements** and **11,200** people.
+Lugii begins with **5 settlements** and **11,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Leucaristus](/Tarnholm/ris-wiki/wiki/settlements-Leucaristus) **(capital)** | [Naharvalia](/Tarnholm/ris-wiki/wiki/regions-Naharvalia) | large town | 2,800 | 10 buildings |
 | [Helveconium](/Tarnholm/ris-wiki/wiki/settlements-Helveconium) | [Helveconia](/Tarnholm/ris-wiki/wiki/regions-Helveconia) | town | 1,900 | 3 buildings |

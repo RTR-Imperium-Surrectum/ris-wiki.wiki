@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Taokene](/Tarnholm/ris-wiki/wiki/regions-Taokene)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 3,600 · **Buildings:** 14
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 3,600 · **Buildings:** 14
 
 </div>
 

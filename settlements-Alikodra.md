@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Boreia Chorasmene](/Tarnholm/ris-wiki/wiki/regions-Boreia_Chorasmene)**, held at the campaign start by [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,800 · **Buildings:** 5
 
 </div>
 

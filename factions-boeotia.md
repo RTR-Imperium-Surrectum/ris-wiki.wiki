@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/aeolian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian)
 - **[3 settlements](#starting-settlements)**
 - capital **[Orchomenos](/Tarnholm/ris-wiki/wiki/settlements-Orchomenos)**
-- **8,700** people
+- **8,700** manpower
 - **[4 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[435 regional units](#regional-units)**
@@ -54,9 +54,9 @@
 
 ## Starting settlements
 
-Boeotians begins with **3 settlements** and **8,700** people.
+Boeotians begins with **3 settlements** and **8,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Orchomenos](/Tarnholm/ris-wiki/wiki/settlements-Orchomenos) **(capital)** | [Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boiotia) | large town | 3,800 | 13 buildings |
 | [Tanagra](/Tarnholm/ris-wiki/wiki/settlements-Tanagra) | [Poimandris](/Tarnholm/ris-wiki/wiki/regions-Poimandris) | large town | 3,300 | 12 buildings |

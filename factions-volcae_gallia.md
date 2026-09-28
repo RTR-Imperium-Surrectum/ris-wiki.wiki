@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Nemausus](/Tarnholm/ris-wiki/wiki/settlements-Nemausus)**
-- **10,200** people
+- **10,200** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Volcae (Gaul) begins with **2 settlements** and **10,200** people.
+Volcae (Gaul) begins with **2 settlements** and **10,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Nemausus](/Tarnholm/ris-wiki/wiki/settlements-Nemausus) **(capital)** | [Arecomicia](/Tarnholm/ris-wiki/wiki/regions-Arecomicia) | city | 6,000 | 13 buildings |
 | [Tolosa](/Tarnholm/ris-wiki/wiki/settlements-Tolosa) | [Tectosagia](/Tarnholm/ris-wiki/wiki/regions-Tectosagia) | large town | 4,200 | 12 buildings |

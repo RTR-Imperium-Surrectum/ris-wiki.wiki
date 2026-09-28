@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Notia Kolchis](/Tarnholm/ris-wiki/wiki/regions-Notia_Kolchis)**, held at the campaign start by [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,000 · **Buildings:** 6
 
 </div>
 

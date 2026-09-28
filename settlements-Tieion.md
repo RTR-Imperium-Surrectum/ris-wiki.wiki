@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Kaukonia](/Tarnholm/ris-wiki/wiki/regions-Kaukonia)**, held at the campaign start by [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,500 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,500 · **Buildings:** 10
 
 </div>
 

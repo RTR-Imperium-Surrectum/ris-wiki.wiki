@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Vellavia-Eleutetia](/Tarnholm/ris-wiki/wiki/regions-Vellavia-Eleutetia)**, held at the campaign start by [Arverni](/Tarnholm/ris-wiki/wiki/factions-arverni) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,900 · **Buildings:** 5
 
 </div>
 

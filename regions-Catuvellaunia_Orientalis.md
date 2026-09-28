@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Oppidum Catuvellaunorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Catuvellaunorum)**, held at the campaign start by [Catuvellauni](/Tarnholm/ris-wiki/wiki/factions-catuvellauni) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Salt ×2, Grain
 

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Carrodunum-Ambronia](/Tarnholm/ris-wiki/wiki/settlements-Carrodunum-Ambronia)**
-- **2,100** people
+- **2,100** manpower
 - **[2 characters](#starting-characters)**
 - **[18 faction units](#faction-units)**
 - **[435 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Ambrones begins with **1 settlement** and **2,100** people.
+Ambrones begins with **1 settlement** and **2,100** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Carrodunum-Ambronia](/Tarnholm/ris-wiki/wiki/settlements-Carrodunum-Ambronia) **(capital)** | [Ambronia](/Tarnholm/ris-wiki/wiki/regions-Ambronia) | large town | 2,100 | 9 buildings |
 

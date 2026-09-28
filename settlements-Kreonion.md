@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Basilike Dassaretia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Dassaretia)**, held at the campaign start by [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,900 · **Buildings:** 5
 
 </div>
 

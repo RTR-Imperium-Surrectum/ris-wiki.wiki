@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Karaly](/Tarnholm/ris-wiki/wiki/regions-Karaly)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,800 · **Buildings:** 14
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,800 · **Buildings:** 14
 
 </div>
 

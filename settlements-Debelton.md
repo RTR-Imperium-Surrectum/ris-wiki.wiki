@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Kyrmianaia-Nipsaia](/Tarnholm/ris-wiki/wiki/regions-Kyrmianaia-Nipsaia)**, held at the campaign start by [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,600 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,600 · **Buildings:** 10
 
 </div>
 

@@ -4,18 +4,18 @@
 
 [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < **City** < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city)
 
-A settlement reaches this size at a population of **9,000**. It is rung **4** of 6, above Large town and below Large city.
+A settlement reaches this size at a manpower of **9,000**. It is rung **4** of 6, above Large town and below Large city.
 
 
 ## What it takes to reach it, and what holds it there
 
-| | Population |
+| | Manpower |
 |---|---:|
-| Population needed to reach it | **9,000** |
+| Manpower needed to reach it | **9,000** |
 | Floor | **400** |
 | Overcrowding starts | **22,000** |
 | Squalour doubles | **17,000** |
-| Base population | **9,000** |
+| Base manpower | **9,000** |
 
 These numbers are the same for every culture.
 
@@ -172,7 +172,7 @@ At the start of the campaign **88** of the 1,305 settlements are this size, 6.7%
 <details>
 <summary>Every settlement that begins at this size (88)</summary>
 
-| Settlement | Held by | Population | Buildings |
+| Settlement | Held by | Manpower | Buildings |
 |---|---|---:|---:|
 | [Acragas](/Tarnholm/ris-wiki/wiki/settlements-Acragas) ★ | [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) | 5,200 | 15 |
 | [Agedincum](/Tarnholm/ris-wiki/wiki/settlements-Agedincum) ★ | [Senones](/Tarnholm/ris-wiki/wiki/factions-senones) | 5,100 | 12 |

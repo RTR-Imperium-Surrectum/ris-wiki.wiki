@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Trinobantia](/Tarnholm/ris-wiki/wiki/regions-Trinobantia)**, held at the campaign start by [Trinovantes](/Tarnholm/ris-wiki/wiki/factions-trinovantes) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,400 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,400 · **Buildings:** 12
 
 </div>
 

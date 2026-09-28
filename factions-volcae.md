@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[4 settlements](#starting-settlements)**
 - capital **[Menosgada](/Tarnholm/ris-wiki/wiki/settlements-Menosgada)**
-- **11,000** people
+- **11,000** manpower
 - **[4 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -48,9 +48,9 @@
 
 ## Starting settlements
 
-Volcae begins with **4 settlements** and **11,000** people.
+Volcae begins with **4 settlements** and **11,000** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Menosgada](/Tarnholm/ris-wiki/wiki/settlements-Menosgada) **(capital)** | [Volcaea](/Tarnholm/ris-wiki/wiki/regions-Volcaea) | large town | 4,800 | 10 buildings |
 | [Coridorgis](/Tarnholm/ris-wiki/wiki/settlements-Coridorgis) | [Volcaea Orientalis](/Tarnholm/ris-wiki/wiki/regions-Volcaea_Orientalis) | large town | 2,800 | 9 buildings |

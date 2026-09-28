@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Scurgum](/Tarnholm/ris-wiki/wiki/settlements-Scurgum)**
-- **2,600** people
+- **2,600** manpower
 - **[2 characters](#starting-characters)**
 - **[18 faction units](#faction-units)**
 - **[439 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Bastarnae begins with **1 settlement** and **2,600** people.
+Bastarnae begins with **1 settlement** and **2,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Scurgum](/Tarnholm/ris-wiki/wiki/settlements-Scurgum) **(capital)** | [Bastarnia Vetus](/Tarnholm/ris-wiki/wiki/regions-Bastarnia_Vetus) | large town | 2,600 | 11 buildings |
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Lacetania](/Tarnholm/ris-wiki/wiki/regions-Lacetania)**, held at the campaign start by [Lacetani](/Tarnholm/ris-wiki/wiki/factions-lacetani) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,400 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,400 · **Buildings:** 11
 
 </div>
 

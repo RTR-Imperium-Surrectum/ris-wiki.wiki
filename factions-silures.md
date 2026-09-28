@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Ratostabius](/Tarnholm/ris-wiki/wiki/settlements-Ratostabius)**
-- **4,100** people
+- **4,100** manpower
 - **[2 characters](#starting-characters)**
 - **[13 faction units](#faction-units)**
 - **[437 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Silures begins with **2 settlements** and **4,100** people.
+Silures begins with **2 settlements** and **4,100** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Ratostabius](/Tarnholm/ris-wiki/wiki/settlements-Ratostabius) **(capital)** | [Siluria](/Tarnholm/ris-wiki/wiki/regions-Siluria) | large town | 2,000 | 13 buildings |
 | [Oppidum Silurum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Silurum) | [Siluria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Siluria_Orientalis) | town | 2,100 | 4 buildings |

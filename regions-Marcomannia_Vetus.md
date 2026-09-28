@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Galaegia](/Tarnholm/ris-wiki/wiki/settlements-Galaegia)**, held at the campaign start by [Marcomanni](/Tarnholm/ris-wiki/wiki/factions-marcomanni) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 90%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 10% · **Trade goods:** Horses ×2, Copper, Grain
 

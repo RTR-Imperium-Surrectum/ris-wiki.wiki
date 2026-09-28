@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Ingaunum](/Tarnholm/ris-wiki/wiki/settlements-Ingaunum)**
-- **2,600** people
+- **2,600** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Ingauni begins with **1 settlement** and **2,600** people.
+Ingauni begins with **1 settlement** and **2,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Ingaunum](/Tarnholm/ris-wiki/wiki/settlements-Ingaunum) **(capital)** | [Ingaunia](/Tarnholm/ris-wiki/wiki/regions-Ingaunia) | large town | 2,600 | 12 buildings |
 

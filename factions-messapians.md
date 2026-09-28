@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Brundisium](/Tarnholm/ris-wiki/wiki/settlements-Brundisium)**
-- **6,100** people
+- **6,100** manpower
 - **[2 characters](#starting-characters)**
 - **[12 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Messapians begins with **2 settlements** and **6,100** people.
+Messapians begins with **2 settlements** and **6,100** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Brundisium](/Tarnholm/ris-wiki/wiki/settlements-Brundisium) **(capital)** | [Calabria](/Tarnholm/ris-wiki/wiki/regions-Calabria) | large town | 3,200 | 12 buildings |
 | [Uria](/Tarnholm/ris-wiki/wiki/settlements-Uria) | [Salentinia](/Tarnholm/ris-wiki/wiki/regions-Salentinia) | town | 2,900 | 6 buildings |

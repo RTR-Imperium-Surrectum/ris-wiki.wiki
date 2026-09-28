@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Tamuda](/Tarnholm/ris-wiki/wiki/settlements-Tamuda)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 80%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 20% · **Trade goods:** Timber ×3, Elephants ×2, Dyes, Iron, Olives
 

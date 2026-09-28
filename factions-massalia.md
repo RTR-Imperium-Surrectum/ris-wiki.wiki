@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
 - **[3 settlements](#starting-settlements)**
 - capital **[Massalia](/Tarnholm/ris-wiki/wiki/settlements-Massalia)**
-- **9,700** people
+- **9,700** manpower
 - **[5 characters](#starting-characters)**
 - **[16 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -46,9 +46,9 @@
 
 ## Starting settlements
 
-Massalia begins with **3 settlements** and **9,700** people.
+Massalia begins with **3 settlements** and **9,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Massalia](/Tarnholm/ris-wiki/wiki/settlements-Massalia) **(capital)** | [Segobrigia](/Tarnholm/ris-wiki/wiki/regions-Segobrigia) | city | 6,200 | 13 buildings |
 | [Antipolis](/Tarnholm/ris-wiki/wiki/settlements-Antipolis) | [Hellenike Dekiataia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Dekiataia) | town | 1,800 | 5 buildings |

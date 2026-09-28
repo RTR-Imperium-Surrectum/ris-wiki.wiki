@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Notia Bithynia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bithynia)**, held at the campaign start by [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,000 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 4,000 · **Buildings:** 11
 
 </div>
 

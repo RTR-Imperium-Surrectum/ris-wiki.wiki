@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan)
 - **[2 settlements](#starting-settlements)**
 - capital **[Siga](/Tarnholm/ris-wiki/wiki/settlements-Siga)**
-- **4,400** people
+- **4,400** manpower
 - **[3 characters](#starting-characters)**
 - **[12 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -46,9 +46,9 @@
 
 ## Starting settlements
 
-Masaesyli begins with **2 settlements** and **4,400** people.
+Masaesyli begins with **2 settlements** and **4,400** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Siga](/Tarnholm/ris-wiki/wiki/settlements-Siga) **(capital)** | [Shigan](/Tarnholm/ris-wiki/wiki/regions-Shigan) | large town | 2,600 | 12 buildings |
 | [Auzea](/Tarnholm/ris-wiki/wiki/settlements-Auzea) | [Masaesylia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Masaesylia_Septentrionalis) | town | 1,800 | 5 buildings |

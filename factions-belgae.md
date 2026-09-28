@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[5 settlements](#starting-settlements)**
 - capital **[Viromanduium](/Tarnholm/ris-wiki/wiki/settlements-Viromanduium)**
-- **10,300** people
+- **10,300** manpower
 - **[4 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[430 regional units](#regional-units)**
@@ -48,9 +48,9 @@
 
 ## Starting settlements
 
-Belgae begins with **5 settlements** and **10,300** people.
+Belgae begins with **5 settlements** and **10,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Viromanduium](/Tarnholm/ris-wiki/wiki/settlements-Viromanduium) **(capital)** | [Viromandua](/Tarnholm/ris-wiki/wiki/regions-Viromandua) | large town | 2,900 | 11 buildings |
 | [Samarobriva](/Tarnholm/ris-wiki/wiki/settlements-Samarobriva) | [Ambiana](/Tarnholm/ris-wiki/wiki/regions-Ambiana) | town | 1,900 | 6 buildings |

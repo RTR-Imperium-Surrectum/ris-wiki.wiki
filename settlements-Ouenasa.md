@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Morimene-Chammanene](/Tarnholm/ris-wiki/wiki/regions-Morimene-Chammanene)**, held at the campaign start by [Cappadocia](/Tarnholm/ris-wiki/wiki/factions-cappadocia) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,400 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,400 · **Buildings:** 5
 
 </div>
 

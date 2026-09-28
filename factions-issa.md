@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
 - **[4 settlements](#starting-settlements)**
 - capital **[Issa](/Tarnholm/ris-wiki/wiki/settlements-Issa)**
-- **8,500** people
+- **8,500** manpower
 - **[6 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Issa begins with **4 settlements** and **8,500** people.
+Issa begins with **4 settlements** and **8,500** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Issa](/Tarnholm/ris-wiki/wiki/settlements-Issa) **(capital)** | [Issa](/Tarnholm/ris-wiki/wiki/regions-Issa) | large town | 3,100 | 11 buildings |
 | [Epetion-Salona](/Tarnholm/ris-wiki/wiki/settlements-Epetion-Salona) | [Epetia-Salonitis](/Tarnholm/ris-wiki/wiki/regions-Epetia-Salonitis) | town | 2,000 | 7 buildings |

@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Malao](/Tarnholm/ris-wiki/wiki/settlements-Malao)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Hemp ×2, Incense ×2, Perfumes & Medicinal Herbs ×2, Spices ×2
 

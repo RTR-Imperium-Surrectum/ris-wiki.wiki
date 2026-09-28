@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Sotium](/Tarnholm/ris-wiki/wiki/settlements-Sotium)**
-- **2,500** people
+- **2,500** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Sotiates begins with **1 settlement** and **2,500** people.
+Sotiates begins with **1 settlement** and **2,500** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Sotium](/Tarnholm/ris-wiki/wiki/settlements-Sotium) **(capital)** | [Sotiatia](/Tarnholm/ris-wiki/wiki/regions-Sotiatia) | large town | 2,500 | 9 buildings |
 

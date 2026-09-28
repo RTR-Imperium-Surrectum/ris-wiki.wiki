@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab)
 - **[1 settlement](#starting-settlements)**
 - capital **[Palmyra](/Tarnholm/ris-wiki/wiki/settlements-Palmyra)**
-- **3,200** people
+- **3,200** manpower
 - **[2 characters](#starting-characters)**
 - **[20 faction units](#faction-units)**
 - **[441 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Palmyra begins with **1 settlement** and **3,200** people.
+Palmyra begins with **1 settlement** and **3,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Palmyra](/Tarnholm/ris-wiki/wiki/settlements-Palmyra) **(capital)** | [Palmyrene](/Tarnholm/ris-wiki/wiki/regions-Palmyrene) | large town | 3,200 | 12 buildings |
 

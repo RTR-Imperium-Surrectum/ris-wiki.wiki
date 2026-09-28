@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan)
 - **[2 settlements](#starting-settlements)**
 - capital **[Augila](/Tarnholm/ris-wiki/wiki/settlements-Augila)**
-- **3,600** people
+- **3,600** manpower
 - **[2 characters](#starting-characters)**
 - **[12 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Nasamones begins with **2 settlements** and **3,600** people.
+Nasamones begins with **2 settlements** and **3,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Augila](/Tarnholm/ris-wiki/wiki/settlements-Augila) **(capital)** | [Nasamonia](/Tarnholm/ris-wiki/wiki/regions-Nasamonia) | large town | 2,000 | 9 buildings |
 | [Castrum Psyllorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Psyllorum) | [Psyllia](/Tarnholm/ris-wiki/wiki/regions-Psyllia) | town | 1,600 | 4 buildings |

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab)
 - **[3 settlements](#starting-settlements)**
 - capital **[Gerrha](/Tarnholm/ris-wiki/wiki/settlements-Gerrha)**
-- **5,200** people
+- **5,200** manpower
 - **[2 characters](#starting-characters)**
 - **[20 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Gerrha begins with **3 settlements** and **5,200** people.
+Gerrha begins with **3 settlements** and **5,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Gerrha](/Tarnholm/ris-wiki/wiki/settlements-Gerrha) **(capital)** | [Gerrhaia](/Tarnholm/ris-wiki/wiki/regions-Gerrhaia) | large town | 2,500 | 12 buildings |
 | [Labai](/Tarnholm/ris-wiki/wiki/settlements-Labai) | [Chattenia](/Tarnholm/ris-wiki/wiki/regions-Chattenia) | town | 1,400 | 6 buildings |

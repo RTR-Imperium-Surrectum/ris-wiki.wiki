@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Vaccaea Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Vaccaea_Meridionalis)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,300 · **Buildings:** 6
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,300 · **Buildings:** 6
 
 </div>
 

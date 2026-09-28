@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Siluria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Siluria_Orientalis)**, held at the campaign start by [Silures](/Tarnholm/ris-wiki/wiki/factions-silures) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,100 · **Buildings:** 4
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,100 · **Buildings:** 4
 
 </div>
 

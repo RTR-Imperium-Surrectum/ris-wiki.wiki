@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Lutetia](/Tarnholm/ris-wiki/wiki/settlements-Lutetia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Dyes ×2, Flax ×2, Grain ×2, Stone ×2
 

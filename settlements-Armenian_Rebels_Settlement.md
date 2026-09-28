@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Armenian Rebels Region](/Tarnholm/ris-wiki/wiki/regions-Armenian_Rebels_Region)**, held at the campaign start by [Dummies](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 400 · **Buildings:** 2
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 400 · **Buildings:** 2
 
 </div>
 

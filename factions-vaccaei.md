@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Pallantia](/Tarnholm/ris-wiki/wiki/settlements-Pallantia)**
-- **6,100** people
+- **6,100** manpower
 - **[2 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Vaccaei begins with **2 settlements** and **6,100** people.
+Vaccaei begins with **2 settlements** and **6,100** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Pallantia](/Tarnholm/ris-wiki/wiki/settlements-Pallantia) **(capital)** | [Vaccaea](/Tarnholm/ris-wiki/wiki/regions-Vaccaea) | large town | 4,300 | 11 buildings |
 | [Intercatia](/Tarnholm/ris-wiki/wiki/settlements-Intercatia) | [Vaccaea Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Vaccaea_Occidentalis) | large town | 1,800 | 11 buildings |

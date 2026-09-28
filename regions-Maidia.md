@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Iamphorynna](/Tarnholm/ris-wiki/wiki/settlements-Iamphorynna)**, held at the campaign start by [Maedi](/Tarnholm/ris-wiki/wiki/factions-maedi) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 95%, [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) 5% · **Trade goods:** Wild Animals ×2, Copper, Silver
 

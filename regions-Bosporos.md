@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Byzantium](/Tarnholm/ris-wiki/wiki/settlements-Byzantium)**, held at the campaign start by [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 95%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 5% · **Trade goods:** Fish ×5, Grain ×2, Salt ×2, Slave Trade ×2, Silk
 

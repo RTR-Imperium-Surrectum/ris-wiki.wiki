@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[3 settlements](#starting-settlements)**
 - capital **[Arvernium](/Tarnholm/ris-wiki/wiki/settlements-Arvernium)**
-- **10,000** people
+- **10,000** manpower
 - **[4 characters](#starting-characters)**
 - **[20 faction units](#faction-units)**
 - **[429 regional units](#regional-units)**
@@ -48,9 +48,9 @@
 
 ## Starting settlements
 
-Arverni begins with **3 settlements** and **10,000** people.
+Arverni begins with **3 settlements** and **10,000** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Arvernium](/Tarnholm/ris-wiki/wiki/settlements-Arvernium) **(capital)** | [Arvernia](/Tarnholm/ris-wiki/wiki/regions-Arvernia) | city | 6,100 | 13 buildings |
 | [Indiciacum](/Tarnholm/ris-wiki/wiki/settlements-Indiciacum) | [Vellavia-Eleutetia](/Tarnholm/ris-wiki/wiki/regions-Vellavia-Eleutetia) | town | 1,900 | 5 buildings |

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Lyktos](/Tarnholm/ris-wiki/wiki/settlements-Lyktos)**
-- **5,700** people
+- **5,700** manpower
 - **[4 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Lyttos begins with **2 settlements** and **5,700** people.
+Lyttos begins with **2 settlements** and **5,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Lyktos](/Tarnholm/ris-wiki/wiki/settlements-Lyktos) **(capital)** | [Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lyttos) | large town | 3,600 | 11 buildings |
 | [Lato](/Tarnholm/ris-wiki/wiki/settlements-Lato) | [Latia](/Tarnholm/ris-wiki/wiki/regions-Latia) | town | 2,100 | 5 buildings |

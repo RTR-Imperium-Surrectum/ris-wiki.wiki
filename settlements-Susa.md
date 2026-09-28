@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Sousiane](/Tarnholm/ris-wiki/wiki/regions-Sousiane)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 8,500 · **Buildings:** 16
+**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Manpower:** 8,500 · **Buildings:** 16
 
 </div>
 

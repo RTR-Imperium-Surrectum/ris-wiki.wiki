@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
 - **[3 settlements](#starting-settlements)**
 - capital **[Canduum](/Tarnholm/ris-wiki/wiki/settlements-Canduum)**
-- **7,500** people
+- **7,500** manpower
 - **[3 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[440 regional units](#regional-units)**
@@ -54,9 +54,9 @@
 
 ## Starting settlements
 
-Chatti begins with **3 settlements** and **7,500** people.
+Chatti begins with **3 settlements** and **7,500** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Canduum](/Tarnholm/ris-wiki/wiki/settlements-Canduum) **(capital)** | [Chattia](/Tarnholm/ris-wiki/wiki/regions-Chattia) | large town | 3,800 | 11 buildings |
 | [Bicurgium](/Tarnholm/ris-wiki/wiki/settlements-Bicurgium) | [Canninefatia Vetus](/Tarnholm/ris-wiki/wiki/regions-Canninefatia_Vetus) | town | 1,800 | 4 buildings |

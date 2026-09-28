@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Chattia](/Tarnholm/ris-wiki/wiki/regions-Chattia)**, held at the campaign start by [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,800 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,800 · **Buildings:** 11
 
 </div>
 

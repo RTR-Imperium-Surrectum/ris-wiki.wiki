@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Bracarensia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Bracarensia_Septentrionalis)**, held at the campaign start by [Gallaeci](/Tarnholm/ris-wiki/wiki/factions-gallaeci) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,600 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,600 · **Buildings:** 5
 
 </div>
 

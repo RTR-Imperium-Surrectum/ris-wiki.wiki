@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan)
 - **[1 settlement](#starting-settlements)**
 - capital **[Volubilis](/Tarnholm/ris-wiki/wiki/settlements-Volubilis)**
-- **5,800** people
+- **5,800** manpower
 - **[2 characters](#starting-characters)**
 - **[12 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Mauri begins with **1 settlement** and **5,800** people.
+Mauri begins with **1 settlement** and **5,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Volubilis](/Tarnholm/ris-wiki/wiki/settlements-Volubilis) **(capital)** | [Mauretania](/Tarnholm/ris-wiki/wiki/regions-Mauretania) | large town | 5,800 | 12 buildings |
 

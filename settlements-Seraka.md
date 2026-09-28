@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Sirakene](/Tarnholm/ris-wiki/wiki/regions-Sirakene)**, held at the campaign start by [Siraces](/Tarnholm/ris-wiki/wiki/factions-siraces) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,600 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,600 · **Buildings:** 10
 
 </div>
 

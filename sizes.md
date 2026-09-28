@@ -10,11 +10,11 @@ overcrowding starts. These pages say what each rung does, one page per size.
 
 ## The ladder
 
-**Population** is what it takes to reach the rung; **ceiling** is the population above which
+**Manpower** is what it takes to reach the rung; **ceiling** is the manpower above which
 overcrowding starts. Both are the same for all 22 cultures. **Builds** and **units** are what
 *first* becomes available at that size; the cumulative figures are on each page.
 
-| | Size | Population | Ceiling | Builds | Units | At the start |
+| | Size | Manpower | Ceiling | Builds | Units | At the start |
 |:-:|---|---:|---:|---:|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_village.png" alt="" width="78"> | [Village](/Tarnholm/ris-wiki/wiki/sizes-village) | 0 | 5,800 | 1 | — | 0 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_town.png" alt="" width="78"> | [Town](/Tarnholm/ris-wiki/wiki/sizes-town) | 1,500 | 9,000 | 47 | 745 | 717 |

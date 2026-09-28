@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Priene](/Tarnholm/ris-wiki/wiki/settlements-Priene)**
-- **6,000** people
+- **6,000** manpower
 - **[4 characters](#starting-characters)**
 - **[16 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Priene begins with **1 settlement** and **6,000** people.
+Priene begins with **1 settlement** and **6,000** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Priene](/Tarnholm/ris-wiki/wiki/settlements-Priene) **(capital)** | [Mykale](/Tarnholm/ris-wiki/wiki/regions-Mykale) | large town | 6,000 | 11 buildings |
 

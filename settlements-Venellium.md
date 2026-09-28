@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Venellia](/Tarnholm/ris-wiki/wiki/regions-Venellia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,100 · **Buildings:** 7
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 6,100 · **Buildings:** 7
 
 </div>
 

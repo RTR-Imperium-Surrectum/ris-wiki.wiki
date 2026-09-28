@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Segeda](/Tarnholm/ris-wiki/wiki/settlements-Segeda)**
-- **7,100** people
+- **7,100** manpower
 - **[2 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Belli begins with **2 settlements** and **7,100** people.
+Belli begins with **2 settlements** and **7,100** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Segeda](/Tarnholm/ris-wiki/wiki/settlements-Segeda) **(capital)** | [Bellia](/Tarnholm/ris-wiki/wiki/regions-Bellia) | large town | 5,000 | 11 buildings |
 | [Contrebia Belaisca](/Tarnholm/ris-wiki/wiki/settlements-Contrebia_Belaisca) | [Bellia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Bellia_Orientalis) | large town | 2,100 | 9 buildings |

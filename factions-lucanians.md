@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Grumentum](/Tarnholm/ris-wiki/wiki/settlements-Grumentum)**
-- **4,300** people
+- **4,300** manpower
 - **[2 characters](#starting-characters)**
 - **[13 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Lucanians begins with **2 settlements** and **4,300** people.
+Lucanians begins with **2 settlements** and **4,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Grumentum](/Tarnholm/ris-wiki/wiki/settlements-Grumentum) **(capital)** | [Lucania](/Tarnholm/ris-wiki/wiki/regions-Lucania) | large town | 2,500 | 10 buildings |
 | [Potentia](/Tarnholm/ris-wiki/wiki/settlements-Potentia) | [Lucania Vetus](/Tarnholm/ris-wiki/wiki/regions-Lucania_Vetus) | town | 1,800 | 5 buildings |

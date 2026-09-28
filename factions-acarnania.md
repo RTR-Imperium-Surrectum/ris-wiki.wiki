@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
 - **[3 settlements](#starting-settlements)**
 - capital **[Stratos](/Tarnholm/ris-wiki/wiki/settlements-Stratos)**
-- **8,700** people
+- **8,700** manpower
 - **[5 characters](#starting-characters)**
 - **[14 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Acarnanian League begins with **3 settlements** and **8,700** people.
+Acarnanian League begins with **3 settlements** and **8,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Stratos](/Tarnholm/ris-wiki/wiki/settlements-Stratos) **(capital)** | [Akarnania](/Tarnholm/ris-wiki/wiki/regions-Akarnania) | large town | 3,600 | 11 buildings |
 | [Oiniadai](/Tarnholm/ris-wiki/wiki/settlements-Oiniadai) | [Acheloos](/Tarnholm/ris-wiki/wiki/regions-Acheloos) | large town | 2,600 | 12 buildings |

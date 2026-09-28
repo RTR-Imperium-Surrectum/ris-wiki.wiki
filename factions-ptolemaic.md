@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian)
 - **[84 settlements](#starting-settlements)**
 - capital **[Alexandria](/Tarnholm/ris-wiki/wiki/settlements-Alexandria)**
-- **277,800** people
+- **277,800** manpower
 - **[90 characters](#starting-characters)**
 - **[28 faction units](#faction-units)**
 - **[438 regional units](#regional-units)**
@@ -54,9 +54,9 @@
 
 ## Starting settlements
 
-Ptolemaic Empire begins with **84 settlements** and **277,800** people.
+Ptolemaic Empire begins with **84 settlements** and **277,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Alexandria](/Tarnholm/ris-wiki/wiki/settlements-Alexandria) **(capital)** | [Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos) | huge city | 20,000 | 16 buildings |
 | [Memphis](/Tarnholm/ris-wiki/wiki/settlements-Memphis) | [Memphites-Letopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Memphites-Letopolites_Nomoi) | large city | 13,000 | 16 buildings |

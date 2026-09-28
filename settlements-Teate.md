@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Marrucinia-Vestinia](/Tarnholm/ris-wiki/wiki/regions-Marrucinia-Vestinia)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,800 · **Buildings:** 7
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 1,800 · **Buildings:** 7
 
 </div>
 

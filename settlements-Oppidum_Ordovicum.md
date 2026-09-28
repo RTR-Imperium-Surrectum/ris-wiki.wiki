@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Ordovicia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Ordovicia_Meridionalis)**, held at the campaign start by [Ordovices](/Tarnholm/ris-wiki/wiki/factions-ordovices) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,000 · **Buildings:** 6
 
 </div>
 

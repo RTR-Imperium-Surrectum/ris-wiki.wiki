@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Melocabus](/Tarnholm/ris-wiki/wiki/settlements-Melocabus)**
-- **3,000** people
+- **3,000** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Usipetes begins with **1 settlement** and **3,000** people.
+Usipetes begins with **1 settlement** and **3,000** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Melocabus](/Tarnholm/ris-wiki/wiki/settlements-Melocabus) **(capital)** | [Usipetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Usipetia_Vetus) | large town | 3,000 | 11 buildings |
 

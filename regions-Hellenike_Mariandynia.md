@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Herakleia-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Herakleia-Pontos)**, held at the campaign start by [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 90%, [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) 10% · **Trade goods:** Fish ×3, Timber ×3, Grapes ×3, Pottery ×2, Purple Dye
 

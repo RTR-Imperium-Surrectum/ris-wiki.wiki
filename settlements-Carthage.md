@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Qart-Khadasht](/Tarnholm/ris-wiki/wiki/regions-Qart-Khadasht)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)), **their capital**.
 
-**Size:** [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) · **Population:** 17,000 · **Buildings:** 16
+**Size:** [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) · **Manpower:** 17,000 · **Buildings:** 16
 
 </div>
 

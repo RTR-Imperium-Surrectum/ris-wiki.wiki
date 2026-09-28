@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Euphranta](/Tarnholm/ris-wiki/wiki/settlements-Euphranta)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 80%, [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 20% · **Trade goods:** Fish
 

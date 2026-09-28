@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Ubia Vetus](/Tarnholm/ris-wiki/wiki/regions-Ubia_Vetus)**, held at the campaign start by [Ubii](/Tarnholm/ris-wiki/wiki/factions-ubii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,400 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,400 · **Buildings:** 9
 
 </div>
 

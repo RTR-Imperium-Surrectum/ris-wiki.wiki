@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Syria](/Tarnholm/ris-wiki/wiki/regions-Syria)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) · **Population:** 15,000 · **Buildings:** 13
+**Size:** [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) · **Manpower:** 15,000 · **Buildings:** 13
 
 </div>
 

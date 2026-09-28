@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Helisia](/Tarnholm/ris-wiki/wiki/regions-Helisia)**, held at the campaign start by [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,300 · **Buildings:** 4
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,300 · **Buildings:** 4
 
 </div>
 

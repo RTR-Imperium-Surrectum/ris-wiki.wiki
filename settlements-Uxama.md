@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Arevacia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Septentrionalis)**, held at the campaign start by [Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 4
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,900 · **Buildings:** 4
 
 </div>
 

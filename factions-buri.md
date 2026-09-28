@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Buridava](/Tarnholm/ris-wiki/wiki/settlements-Buridava)**
-- **7,500** people
+- **7,500** manpower
 - **[2 characters](#starting-characters)**
 - **[14 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Buri begins with **2 settlements** and **7,500** people.
+Buri begins with **2 settlements** and **7,500** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Buridava](/Tarnholm/ris-wiki/wiki/settlements-Buridava) **(capital)** | [Buridavensia](/Tarnholm/ris-wiki/wiki/regions-Buridavensia) | city | 5,600 | 12 buildings |
 | [Arcinna](/Tarnholm/ris-wiki/wiki/settlements-Arcinna) | [Buridavensia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Buridavensia_Meridionalis) | town | 1,900 | 3 buildings |

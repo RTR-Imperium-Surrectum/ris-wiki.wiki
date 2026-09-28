@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Ardiaia](/Tarnholm/ris-wiki/wiki/regions-Ardiaia)**, held at the campaign start by [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,300 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,300 · **Buildings:** 12
 
 </div>
 

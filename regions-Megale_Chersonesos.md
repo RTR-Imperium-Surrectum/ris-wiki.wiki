@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Skythike Palaiopolis](/Tarnholm/ris-wiki/wiki/settlements-Skythike_Palaiopolis)**, held at the campaign start by [Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 100% · **Trade goods:** Livestock ×3, Grain ×2, Honey ×2, Horses ×2, Sheep
 

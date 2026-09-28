@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Kythera](/Tarnholm/ris-wiki/wiki/regions-Kythera)**, held at the campaign start by [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,700 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,700 · **Buildings:** 5
 
 </div>
 

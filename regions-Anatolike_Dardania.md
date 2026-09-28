@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Dardanon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Dardanon_Teichos)**, held at the campaign start by [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) 100% · **Trade goods:** Iron ×3, Silver ×3, Lead ×2, Sheep
 

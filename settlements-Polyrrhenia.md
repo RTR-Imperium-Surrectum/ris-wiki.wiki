@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Polyrhen](/Tarnholm/ris-wiki/wiki/regions-Polyrhen)**, held at the campaign start by [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,400 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,400 · **Buildings:** 11
 
 </div>
 

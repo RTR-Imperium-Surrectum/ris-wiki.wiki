@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Istrie](/Tarnholm/ris-wiki/wiki/settlements-Istrie)**
-- **3,900** people
+- **3,900** manpower
 - **[4 characters](#starting-characters)**
 - **[14 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Histria begins with **1 settlement** and **3,900** people.
+Histria begins with **1 settlement** and **3,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Istrie](/Tarnholm/ris-wiki/wiki/settlements-Istrie) **(capital)** | [Halmyris](/Tarnholm/ris-wiki/wiki/regions-Halmyris) | large town | 3,900 | 11 buildings |
 

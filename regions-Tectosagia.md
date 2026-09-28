@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Tolosa](/Tarnholm/ris-wiki/wiki/settlements-Tolosa)**, held at the campaign start by [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Dyes ×2, Grain ×2, Grapes ×2, Copper, Flax, Stone
 

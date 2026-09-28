@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Hesperos Chattenia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chattenia)**, held at the campaign start by [Gerrha](/Tarnholm/ris-wiki/wiki/factions-gerrha) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,300 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,300 · **Buildings:** 5
 
 </div>
 

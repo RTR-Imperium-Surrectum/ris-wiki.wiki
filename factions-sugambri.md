@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Sugambrium](/Tarnholm/ris-wiki/wiki/settlements-Sugambrium)**
-- **2,600** people
+- **2,600** manpower
 - **[2 characters](#starting-characters)**
 - **[18 faction units](#faction-units)**
 - **[440 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Sugambri begins with **1 settlement** and **2,600** people.
+Sugambri begins with **1 settlement** and **2,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Sugambrium](/Tarnholm/ris-wiki/wiki/settlements-Sugambrium) **(capital)** | [Sugambria](/Tarnholm/ris-wiki/wiki/regions-Sugambria) | large town | 2,600 | 10 buildings |
 

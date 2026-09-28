@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/greco_bactrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian)
 - **[12 settlements](#starting-settlements)**
 - capital **[Baktra-Zariaspa](/Tarnholm/ris-wiki/wiki/settlements-Baktra-Zariaspa)**
-- **32,300** people
+- **32,300** manpower
 - **[12 characters](#starting-characters)**
 - **[20 faction units](#faction-units)**
 - **[435 regional units](#regional-units)**
@@ -70,9 +70,9 @@
 
 ## Starting settlements
 
-Bactria begins with **12 settlements** and **32,300** people.
+Bactria begins with **12 settlements** and **32,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Baktra-Zariaspa](/Tarnholm/ris-wiki/wiki/settlements-Baktra-Zariaspa) **(capital)** | [Baktriane](/Tarnholm/ris-wiki/wiki/regions-Baktriane) | city | 4,400 | 15 buildings |
 | [Baktrias Basileion](/Tarnholm/ris-wiki/wiki/settlements-Baktrias_Basileion) | [Anatolike Baktriane](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Baktriane) | city | 2,900 | 11 buildings |

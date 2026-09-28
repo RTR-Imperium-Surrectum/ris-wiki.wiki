@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia)**, held at the campaign start by [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,300 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,300 · **Buildings:** 10
 
 </div>
 

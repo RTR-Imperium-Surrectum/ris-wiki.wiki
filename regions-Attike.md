@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Athens](/Tarnholm/ris-wiki/wiki/settlements-Athens)**, held at the campaign start by [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 50%, [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) 5%, [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 5%, [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) 5%, [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) 5%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 5%, [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) 5%, [Lydian](/Tarnholm/ris-wiki/wiki/religions-lydian) 5%, [Phrygian](/Tarnholm/ris-wiki/wiki/religions-phrygian) 5%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 5%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 5% · **Trade goods:** Honey ×4, Marble ×3, Olives ×3, Pottery ×3, Lead ×2, Silver ×2
 

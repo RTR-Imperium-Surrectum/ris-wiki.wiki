@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Dorylaia](/Tarnholm/ris-wiki/wiki/regions-Dorylaia)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,400 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,400 · **Buildings:** 6
 
 </div>
 

@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Bergida](/Tarnholm/ris-wiki/wiki/settlements-Bergida)**, held at the campaign start by [Cantabri](/Tarnholm/ris-wiki/wiki/factions-cantabri) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 90%, [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 10% · **Trade goods:** Livestock ×2
 

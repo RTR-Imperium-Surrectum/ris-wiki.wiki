@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Anaouon](/Tarnholm/ris-wiki/wiki/regions-Anaouon)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 2,600 · **Buildings:** 11
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 2,600 · **Buildings:** 11
 
 </div>
 

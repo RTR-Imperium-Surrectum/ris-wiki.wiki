@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Boreia Minaia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Minaia)**, held at the campaign start by [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,400 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,400 · **Buildings:** 9
 
 </div>
 

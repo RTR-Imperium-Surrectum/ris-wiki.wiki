@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Lusitania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Lusitania_Orientalis)**, held at the campaign start by [Lusitanians](/Tarnholm/ris-wiki/wiki/factions-lusitani) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,800 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,800 · **Buildings:** 6
 
 </div>
 

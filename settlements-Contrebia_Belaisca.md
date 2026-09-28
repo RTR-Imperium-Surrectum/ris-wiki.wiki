@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Bellia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Bellia_Orientalis)**, held at the campaign start by [Belli](/Tarnholm/ris-wiki/wiki/factions-belli) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,100 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,100 · **Buildings:** 9
 
 </div>
 

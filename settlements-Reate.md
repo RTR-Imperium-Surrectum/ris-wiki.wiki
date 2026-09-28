@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Sabinia-Aequia](/Tarnholm/ris-wiki/wiki/regions-Sabinia-Aequia)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,900 · **Buildings:** 6
 
 </div>
 

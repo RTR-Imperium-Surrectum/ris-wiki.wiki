@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kilikia)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 5,000 · **Buildings:** 15
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 5,000 · **Buildings:** 15
 
 </div>
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Histria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Histria_Septentrionalis)**, held at the campaign start by [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,000 · **Buildings:** 6
 
 </div>
 

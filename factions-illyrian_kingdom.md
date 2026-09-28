@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/illyrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian)
 - **[5 settlements](#starting-settlements)**
 - capital **[Lissos](/Tarnholm/ris-wiki/wiki/settlements-Lissos)**
-- **16,800** people
+- **16,800** manpower
 - **[6 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Illyrian Kingdom begins with **5 settlements** and **16,800** people.
+Illyrian Kingdom begins with **5 settlements** and **16,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Lissos](/Tarnholm/ris-wiki/wiki/settlements-Lissos) **(capital)** | [Illyria](/Tarnholm/ris-wiki/wiki/regions-Illyria) | large town | 4,700 | 13 buildings |
 | [Sesarethos](/Tarnholm/ris-wiki/wiki/settlements-Sesarethos) | [Taulantia](/Tarnholm/ris-wiki/wiki/regions-Taulantia) | town | 2,100 | 6 buildings |

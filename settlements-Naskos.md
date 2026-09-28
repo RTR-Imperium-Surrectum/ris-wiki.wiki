@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Nashaq](/Tarnholm/ris-wiki/wiki/regions-Nashaq)**, held at the campaign start by [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,300 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,300 · **Buildings:** 9
 
 </div>
 

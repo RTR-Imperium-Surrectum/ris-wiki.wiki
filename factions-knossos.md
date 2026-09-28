@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Knosos](/Tarnholm/ris-wiki/wiki/settlements-Knosos)**
-- **7,100** people
+- **7,100** manpower
 - **[4 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -46,9 +46,9 @@
 
 ## Starting settlements
 
-Knossos begins with **2 settlements** and **7,100** people.
+Knossos begins with **2 settlements** and **7,100** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Knosos](/Tarnholm/ris-wiki/wiki/settlements-Knosos) **(capital)** | [Minoa](/Tarnholm/ris-wiki/wiki/regions-Minoa) | large town | 4,700 | 12 buildings |
 | [Aptera](/Tarnholm/ris-wiki/wiki/settlements-Aptera) | [Apteraia](/Tarnholm/ris-wiki/wiki/regions-Apteraia) | large town | 2,400 | 10 buildings |

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Toletum](/Tarnholm/ris-wiki/wiki/settlements-Toletum)**
-- **5,900** people
+- **5,900** manpower
 - **[2 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Carpetani begins with **2 settlements** and **5,900** people.
+Carpetani begins with **2 settlements** and **5,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Toletum](/Tarnholm/ris-wiki/wiki/settlements-Toletum) **(capital)** | [Carpetania](/Tarnholm/ris-wiki/wiki/regions-Carpetania) | large town | 4,000 | 12 buildings |
 | [Consabura](/Tarnholm/ris-wiki/wiki/settlements-Consabura) | [Carpetania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Carpetania_Meridionalis) | town | 1,900 | 3 buildings |

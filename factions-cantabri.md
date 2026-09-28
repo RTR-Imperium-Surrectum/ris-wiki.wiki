@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Aracillum](/Tarnholm/ris-wiki/wiki/settlements-Aracillum)**
-- **4,300** people
+- **4,300** manpower
 - **[2 characters](#starting-characters)**
 - **[16 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Cantabri begins with **2 settlements** and **4,300** people.
+Cantabri begins with **2 settlements** and **4,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Aracillum](/Tarnholm/ris-wiki/wiki/settlements-Aracillum) **(capital)** | [Cantabria](/Tarnholm/ris-wiki/wiki/regions-Cantabria) | large town | 1,800 | 12 buildings |
 | [Bergida](/Tarnholm/ris-wiki/wiki/settlements-Bergida) | [Cantabria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Cantabria_Meridionalis) | town | 2,500 | 4 buildings |

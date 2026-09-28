@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Biturigia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Biturigia_Meridionalis)**, held at the campaign start by [Bituriges](/Tarnholm/ris-wiki/wiki/factions-bituriges) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 4
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,800 · **Buildings:** 4
 
 </div>
 

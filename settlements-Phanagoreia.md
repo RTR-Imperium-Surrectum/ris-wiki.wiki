@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Phanagoreion](/Tarnholm/ris-wiki/wiki/regions-Phanagoreion)**, held at the campaign start by [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,700 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,700 · **Buildings:** 11
 
 </div>
 

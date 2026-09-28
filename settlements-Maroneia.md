@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Briantike-Korpilike](/Tarnholm/ris-wiki/wiki/regions-Briantike-Korpilike)**, held at the campaign start by [Seleucid Dynasts](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,000 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,000 · **Buildings:** 12
 
 </div>
 

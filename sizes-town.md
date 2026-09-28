@@ -4,18 +4,18 @@
 
 [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < **Town** < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city)
 
-A settlement reaches this size at a population of **1,500**. It is rung **2** of 6, above Village and below Large town.
+A settlement reaches this size at a manpower of **1,500**. It is rung **2** of 6, above Village and below Large town.
 
 
 ## What it takes to reach it, and what holds it there
 
-| | Population |
+| | Manpower |
 |---|---:|
-| Population needed to reach it | **1,500** |
+| Manpower needed to reach it | **1,500** |
 | Floor | **400** |
 | Overcrowding starts | **9,000** |
 | Squalour doubles | **6,000** |
-| Base population | **2,000** |
+| Base manpower | **2,000** |
 
 These numbers are the same for every culture.
 
@@ -977,7 +977,7 @@ At the start of the campaign **717** of the 1,305 settlements are this size, 54.
 <details>
 <summary>Every settlement that begins at this size (717)</summary>
 
-| Settlement | Held by | Population | Buildings |
+| Settlement | Held by | Manpower | Buildings |
 |---|---|---:|---:|
 | [Abai](/Tarnholm/ris-wiki/wiki/settlements-Abai) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,600 | 3 |
 | [Abastaniopolis](/Tarnholm/ris-wiki/wiki/settlements-Abastaniopolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 5 |

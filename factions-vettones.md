@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Vettonium](/Tarnholm/ris-wiki/wiki/settlements-Vettonium)**
-- **4,000** people
+- **4,000** manpower
 - **[2 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Vettones begins with **2 settlements** and **4,000** people.
+Vettones begins with **2 settlements** and **4,000** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Vettonium](/Tarnholm/ris-wiki/wiki/settlements-Vettonium) **(capital)** | [Vettonia Montana](/Tarnholm/ris-wiki/wiki/regions-Vettonia_Montana) | large town | 1,800 | 11 buildings |
 | [Mirobriga](/Tarnholm/ris-wiki/wiki/settlements-Mirobriga) | [Vettonia](/Tarnholm/ris-wiki/wiki/regions-Vettonia) | town | 2,200 | 4 buildings |

@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Gangra](/Tarnholm/ris-wiki/wiki/settlements-Gangra)**, held at the campaign start by [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia) ([Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) 100% · **Trade goods:** Fruits, Sheep, Slave Trade
 

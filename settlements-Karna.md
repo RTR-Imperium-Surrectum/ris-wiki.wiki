@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Qarnawu](/Tarnholm/ris-wiki/wiki/regions-Qarnawu)**, held at the campaign start by [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,000 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,000 · **Buildings:** 10
 
 </div>
 

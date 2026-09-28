@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Dourostoron](/Tarnholm/ris-wiki/wiki/settlements-Dourostoron)**
-- **6,400** people
+- **6,400** manpower
 - **[3 characters](#starting-characters)**
 - **[14 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -44,9 +44,9 @@
 
 ## Starting settlements
 
-Getae begins with **2 settlements** and **6,400** people.
+Getae begins with **2 settlements** and **6,400** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Dourostoron](/Tarnholm/ris-wiki/wiki/settlements-Dourostoron) **(capital)** | [Getaia](/Tarnholm/ris-wiki/wiki/regions-Getaia) | large town | 3,000 | 9 buildings |
 | [Helis](/Tarnholm/ris-wiki/wiki/settlements-Helis) | [Hesperos Getaia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Getaia) | large town | 3,400 | 11 buildings |

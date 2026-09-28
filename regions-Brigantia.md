@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Brigantium](/Tarnholm/ris-wiki/wiki/settlements-Brigantium)**, held at the campaign start by [Brigantes](/Tarnholm/ris-wiki/wiki/factions-brigantes) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Lead ×2, Livestock ×2, Slave Trade ×2, Honey, Iron
 

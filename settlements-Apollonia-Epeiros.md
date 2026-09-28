@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Gylakeia](/Tarnholm/ris-wiki/wiki/regions-Gylakeia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 5,100 · **Buildings:** 9
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 5,100 · **Buildings:** 9
 
 </div>
 

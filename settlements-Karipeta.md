@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Haribut](/Tarnholm/ris-wiki/wiki/regions-Haribut)**, held at the campaign start by [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 4
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,900 · **Buildings:** 4
 
 </div>
 

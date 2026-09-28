@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Durotrigia Centralis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Centralis)**, held at the campaign start by [Durotriges](/Tarnholm/ris-wiki/wiki/factions-durotriges) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 3
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,800 · **Buildings:** 3
 
 </div>
 

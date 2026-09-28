@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Gouraia](/Tarnholm/ris-wiki/wiki/regions-Gouraia)**, held at the campaign start by [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)).
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 2,100 · **Buildings:** 13
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 2,100 · **Buildings:** 13
 
 </div>
 

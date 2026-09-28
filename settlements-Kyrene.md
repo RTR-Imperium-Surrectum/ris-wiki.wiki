@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Kyrenaike](/Tarnholm/ris-wiki/wiki/regions-Kyrenaike)**, held at the campaign start by [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)), **their capital**.
 
-**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 7,400 · **Buildings:** 16
+**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Manpower:** 7,400 · **Buildings:** 16
 
 </div>
 

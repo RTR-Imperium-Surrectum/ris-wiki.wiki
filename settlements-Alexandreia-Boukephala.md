@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Pandoouia](/Tarnholm/ris-wiki/wiki/regions-Pandoouia)**, held at the campaign start by [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,800 · **Buildings:** 8
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,800 · **Buildings:** 8
 
 </div>
 

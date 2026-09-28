@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Pasargadai](/Tarnholm/ris-wiki/wiki/settlements-Pasargadai)**, held at the campaign start by [Persis](/Tarnholm/ris-wiki/wiki/factions-persis) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 95%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 5% · **Trade goods:** Horses ×2, Sheep ×2, Wild Animals ×2, Stone
 

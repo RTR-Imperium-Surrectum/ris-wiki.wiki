@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Melaina Korkyra](/Tarnholm/ris-wiki/wiki/settlements-Melaina_Korkyra)**, held at the campaign start by [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 60%, [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) 40% · **Trade goods:** Fruits ×2, Olives, Timber
 

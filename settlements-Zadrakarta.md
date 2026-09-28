@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Boreia Hyrkania](/Tarnholm/ris-wiki/wiki/regions-Boreia_Hyrkania)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,600 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,600 · **Buildings:** 12
 
 </div>
 

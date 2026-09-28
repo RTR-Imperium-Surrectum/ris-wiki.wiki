@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Tencteria Vetus](/Tarnholm/ris-wiki/wiki/regions-Tencteria_Vetus)**, held at the campaign start by [Tencteri](/Tarnholm/ris-wiki/wiki/factions-tencteri) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,300 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,300 · **Buildings:** 11
 
 </div>
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun)**, held at the campaign start by [Sidon](/Tarnholm/ris-wiki/wiki/factions-sidon) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)), **their capital**.
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,400 · **Buildings:** 12
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 6,400 · **Buildings:** 12
 
 </div>
 

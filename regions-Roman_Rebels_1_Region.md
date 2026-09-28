@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Roman Rebels 1 Settlement](/Tarnholm/ris-wiki/wiki/settlements-Roman_Rebels_1_Settlement)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 100%
 

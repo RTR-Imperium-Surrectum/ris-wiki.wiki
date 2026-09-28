@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Nasamonia](/Tarnholm/ris-wiki/wiki/regions-Nasamonia)**, held at the campaign start by [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,000 · **Buildings:** 9
 
 </div>
 

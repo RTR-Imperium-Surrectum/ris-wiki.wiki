@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Cenomania-Eburovicia](/Tarnholm/ris-wiki/wiki/regions-Cenomania-Eburovicia)**, held at the campaign start by [Aulerci](/Tarnholm/ris-wiki/wiki/factions-aulerci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,200 · **Buildings:** 4
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,200 · **Buildings:** 4
 
 </div>
 

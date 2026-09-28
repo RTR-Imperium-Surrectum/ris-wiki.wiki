@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Argos](/Tarnholm/ris-wiki/wiki/settlements-Argos)**
-- **6,300** people
+- **6,300** manpower
 - **[3 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Argos begins with **2 settlements** and **6,300** people.
+Argos begins with **2 settlements** and **6,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Argos](/Tarnholm/ris-wiki/wiki/settlements-Argos) **(capital)** | [Argolis](/Tarnholm/ris-wiki/wiki/regions-Argolis) | city | 4,400 | 14 buildings |
 | [Prasiai](/Tarnholm/ris-wiki/wiki/settlements-Prasiai) | [Brasiai](/Tarnholm/ris-wiki/wiki/regions-Brasiai) | town | 1,900 | 5 buildings |

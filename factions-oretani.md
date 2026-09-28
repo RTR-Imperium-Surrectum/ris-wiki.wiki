@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Castulo](/Tarnholm/ris-wiki/wiki/settlements-Castulo)**
-- **8,600** people
+- **8,600** manpower
 - **[2 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Oretani begins with **2 settlements** and **8,600** people.
+Oretani begins with **2 settlements** and **8,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Castulo](/Tarnholm/ris-wiki/wiki/settlements-Castulo) **(capital)** | [Oretania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Oretania_Meridionalis) | city | 5,600 | 12 buildings |
 | [Oretum](/Tarnholm/ris-wiki/wiki/settlements-Oretum) | [Oretania](/Tarnholm/ris-wiki/wiki/regions-Oretania) | town | 3,000 | 3 buildings |

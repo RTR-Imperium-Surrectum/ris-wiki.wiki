@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Lancia](/Tarnholm/ris-wiki/wiki/settlements-Lancia)**
-- **4,700** people
+- **4,700** manpower
 - **[2 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Astures begins with **2 settlements** and **4,700** people.
+Astures begins with **2 settlements** and **4,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Lancia](/Tarnholm/ris-wiki/wiki/settlements-Lancia) **(capital)** | [Asturia](/Tarnholm/ris-wiki/wiki/regions-Asturia) | large town | 2,300 | 11 buildings |
 | [Noega](/Tarnholm/ris-wiki/wiki/settlements-Noega) | [Asturia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Asturia_Septentrionalis) | town | 2,400 | 6 buildings |

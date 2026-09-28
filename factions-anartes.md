@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[3 settlements](#starting-settlements)**
 - capital **[Oppidum Anartorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Anartorum)**
-- **8,700** people
+- **8,700** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Anartes begins with **3 settlements** and **8,700** people.
+Anartes begins with **3 settlements** and **8,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Oppidum Anartorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Anartorum) **(capital)** | [Anartia](/Tarnholm/ris-wiki/wiki/regions-Anartia) | large town | 3,000 | 9 buildings |
 | [Castrum Anartorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Anartorum) | [Anartia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Anartia_Orientalis) | town | 1,800 | 3 buildings |

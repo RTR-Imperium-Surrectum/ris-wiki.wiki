@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
 - **[3 settlements](#starting-settlements)**
 - capital **[Byzantium](/Tarnholm/ris-wiki/wiki/settlements-Byzantium)**
-- **11,200** people
+- **11,200** manpower
 - **[4 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -44,9 +44,9 @@
 
 ## Starting settlements
 
-Byzantium begins with **3 settlements** and **11,200** people.
+Byzantium begins with **3 settlements** and **11,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Byzantium](/Tarnholm/ris-wiki/wiki/settlements-Byzantium) **(capital)** | [Bosporos](/Tarnholm/ris-wiki/wiki/regions-Bosporos) | large town | 4,600 | 14 buildings |
 | [Chalkedon](/Tarnholm/ris-wiki/wiki/settlements-Chalkedon) | [Chalkedonia](/Tarnholm/ris-wiki/wiki/regions-Chalkedonia) | large town | 2,800 | 11 buildings |

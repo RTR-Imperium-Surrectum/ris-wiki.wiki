@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Kapouta](/Tarnholm/ris-wiki/wiki/settlements-Kapouta)**, held at the campaign start by [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 100% · **Trade goods:** Livestock, Slave Trade, Stone, Timber
 

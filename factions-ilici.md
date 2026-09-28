@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Ilici](/Tarnholm/ris-wiki/wiki/settlements-Ilici)**
-- **3,000** people
+- **3,000** manpower
 - **[2 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Ilici begins with **1 settlement** and **3,000** people.
+Ilici begins with **1 settlement** and **3,000** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Ilici](/Tarnholm/ris-wiki/wiki/settlements-Ilici) **(capital)** | [Contestania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Contestania_Meridionalis) | large town | 3,000 | 12 buildings |
 

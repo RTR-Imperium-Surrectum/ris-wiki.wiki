@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/mesopotamian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian)
 - **[4 settlements](#starting-settlements)**
 - capital **[Alexandreia-Charax](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Charax)**
-- **9,900** people
+- **9,900** manpower
 - **[3 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Characene begins with **4 settlements** and **9,900** people.
+Characene begins with **4 settlements** and **9,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Alexandreia-Charax](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Charax) **(capital)** | [Charakene](/Tarnholm/ris-wiki/wiki/regions-Charakene) | large town | 3,100 | 11 buildings |
 | [Teredon](/Tarnholm/ris-wiki/wiki/settlements-Teredon) | [Notia Charakene](/Tarnholm/ris-wiki/wiki/regions-Notia_Charakene) | large town | 2,100 | 10 buildings |

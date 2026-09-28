@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Asturia](/Tarnholm/ris-wiki/wiki/regions-Asturia)**, held at the campaign start by [Astures](/Tarnholm/ris-wiki/wiki/factions-astures) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,300 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,300 · **Buildings:** 11
 
 </div>
 

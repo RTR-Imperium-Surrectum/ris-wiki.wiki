@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Capua](/Tarnholm/ris-wiki/wiki/settlements-Capua)**
-- **9,000** people
+- **9,000** manpower
 - **[2 characters](#starting-characters)**
 - **[11 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Capua begins with **1 settlement** and **9,000** people.
+Capua begins with **1 settlement** and **9,000** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Capua](/Tarnholm/ris-wiki/wiki/settlements-Capua) **(capital)** | [Campania](/Tarnholm/ris-wiki/wiki/regions-Campania) | city | 9,000 | 15 buildings |
 

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[5 settlements](#starting-settlements)**
 - capital **[Poetovio](/Tarnholm/ris-wiki/wiki/settlements-Poetovio)**
-- **11,700** people
+- **11,700** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Taurisci begins with **5 settlements** and **11,700** people.
+Taurisci begins with **5 settlements** and **11,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Poetovio](/Tarnholm/ris-wiki/wiki/settlements-Poetovio) **(capital)** | [Tauriscia](/Tarnholm/ris-wiki/wiki/regions-Tauriscia) | large town | 3,600 | 12 buildings |
 | [Acervo](/Tarnholm/ris-wiki/wiki/settlements-Acervo) | [Tauriscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Occidentalis) | town | 2,000 | 3 buildings |

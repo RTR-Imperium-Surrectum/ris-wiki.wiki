@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Kattabaneia](/Tarnholm/ris-wiki/wiki/regions-Kattabaneia)**, held at the campaign start by [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,300 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,300 · **Buildings:** 11
 
 </div>
 

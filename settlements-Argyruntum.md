@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Sinus Liburnicus](/Tarnholm/ris-wiki/wiki/regions-Sinus_Liburnicus)**, held at the campaign start by [Iapodes](/Tarnholm/ris-wiki/wiki/factions-iapodes) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 8
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,000 · **Buildings:** 8
 
 </div>
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Etruria](/Tarnholm/ris-wiki/wiki/regions-Etruria)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 5,100 · **Buildings:** 13
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 5,100 · **Buildings:** 13
 
 </div>
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Cantiacia](/Tarnholm/ris-wiki/wiki/regions-Cantiacia)**, held at the campaign start by [Cantiaci](/Tarnholm/ris-wiki/wiki/factions-cantiaci) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,250 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,250 · **Buildings:** 11
 
 </div>
 

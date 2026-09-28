@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Barke](/Tarnholm/ris-wiki/wiki/regions-Barke)**, held at the campaign start by [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 4,000 · **Buildings:** 14
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 4,000 · **Buildings:** 14
 
 </div>
 

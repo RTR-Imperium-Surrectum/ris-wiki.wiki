@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Parnon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Parnon_Taphai)**
-- **4,400** people
+- **4,400** manpower
 - **[3 characters](#starting-characters)**
 - **[16 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -44,9 +44,9 @@
 
 ## Starting settlements
 
-Parni begins with **1 settlement** and **4,400** people.
+Parni begins with **1 settlement** and **4,400** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Parnon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Parnon_Taphai) **(capital)** | [Parnia](/Tarnholm/ris-wiki/wiki/regions-Parnia) | large town | 4,400 | 9 buildings |
 

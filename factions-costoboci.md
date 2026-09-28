@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian)
 - **[3 settlements](#starting-settlements)**
 - capital **[Vibantarium](/Tarnholm/ris-wiki/wiki/settlements-Vibantarium)**
-- **5,500** people
+- **5,500** manpower
 - **[2 characters](#starting-characters)**
 - **[14 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Costoboci begins with **3 settlements** and **5,500** people.
+Costoboci begins with **3 settlements** and **5,500** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Vibantarium](/Tarnholm/ris-wiki/wiki/settlements-Vibantarium) **(capital)** | [Coisstobocia](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia) | large town | 2,000 | 9 buildings |
 | [Patridava](/Tarnholm/ris-wiki/wiki/settlements-Patridava) | [Coisstobocia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Coisstobocia_Meridionalis) | town | 1,900 | 3 buildings |

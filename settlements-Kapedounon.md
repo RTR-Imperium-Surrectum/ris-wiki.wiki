@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Hesperos Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Skordiskia)**, held at the campaign start by [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,600 · **Buildings:** 4
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,600 · **Buildings:** 4
 
 </div>
 

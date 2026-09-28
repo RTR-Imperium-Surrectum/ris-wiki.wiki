@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab)
 - **[1 settlement](#starting-settlements)**
 - capital **[Baklanaza](/Tarnholm/ris-wiki/wiki/settlements-Baklanaza)**
-- **2,700** people
+- **2,700** manpower
 - **[2 characters](#starting-characters)**
 - **[21 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Thamud begins with **1 settlement** and **2,700** people.
+Thamud begins with **1 settlement** and **2,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Baklanaza](/Tarnholm/ris-wiki/wiki/settlements-Baklanaza) **(capital)** | [Thamoudaia](/Tarnholm/ris-wiki/wiki/regions-Thamoudaia) | large town | 2,700 | 10 buildings |
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Garamantia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Garamantia_Occidentalis)**, held at the campaign start by [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,200 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,200 · **Buildings:** 6
 
 </div>
 

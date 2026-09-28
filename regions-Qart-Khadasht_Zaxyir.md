@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Karchedonike Neapolis](/Tarnholm/ris-wiki/wiki/settlements-Karchedonike_Neapolis)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 100% · **Trade goods:** Fish ×3, Grain, Honey
 

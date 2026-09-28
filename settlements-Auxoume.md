@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Axoumitis](/Tarnholm/ris-wiki/wiki/regions-Axoumitis)**, held at the campaign start by [Axum](/Tarnholm/ris-wiki/wiki/factions-axum) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,000 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,000 · **Buildings:** 10
 
 </div>
 

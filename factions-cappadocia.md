@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian)
 - **[5 settlements](#starting-settlements)**
 - capital **[Mazaka](/Tarnholm/ris-wiki/wiki/settlements-Mazaka)**
-- **14,000** people
+- **14,000** manpower
 - **[6 characters](#starting-characters)**
 - **[20 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -52,9 +52,9 @@
 
 ## Starting settlements
 
-Cappadocia begins with **5 settlements** and **14,000** people.
+Cappadocia begins with **5 settlements** and **14,000** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Mazaka](/Tarnholm/ris-wiki/wiki/settlements-Mazaka) **(capital)** | [Kappadokia](/Tarnholm/ris-wiki/wiki/regions-Kappadokia) | large town | 4,200 | 12 buildings |
 | [Tyana](/Tarnholm/ris-wiki/wiki/settlements-Tyana) | [Tyanitis](/Tarnholm/ris-wiki/wiki/regions-Tyanitis) | large town | 3,200 | 11 buildings |

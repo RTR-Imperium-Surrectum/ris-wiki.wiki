@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Debelton](/Tarnholm/ris-wiki/wiki/settlements-Debelton)**, held at the campaign start by [Tylis](/Tarnholm/ris-wiki/wiki/factions-tylis) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 65%, [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 35% · **Trade goods:** Hemp ×3, Fish
 

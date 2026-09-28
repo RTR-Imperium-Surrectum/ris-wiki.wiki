@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[3 settlements](#starting-settlements)**
 - capital **[Noreia](/Tarnholm/ris-wiki/wiki/settlements-Noreia)**
-- **8,200** people
+- **8,200** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Norici begins with **3 settlements** and **8,200** people.
+Norici begins with **3 settlements** and **8,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Noreia](/Tarnholm/ris-wiki/wiki/settlements-Noreia) **(capital)** | [Noricum](/Tarnholm/ris-wiki/wiki/regions-Noricum) | large town | 3,400 | 12 buildings |
 | [Lentia](/Tarnholm/ris-wiki/wiki/settlements-Lentia) | [Noricum Septentrionale](/Tarnholm/ris-wiki/wiki/regions-Noricum_Septentrionale) | large town | 2,800 | 9 buildings |

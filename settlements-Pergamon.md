@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia)**, held at the campaign start by [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)), **their capital**.
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 4,800 · **Buildings:** 15
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 4,800 · **Buildings:** 15
 
 </div>
 

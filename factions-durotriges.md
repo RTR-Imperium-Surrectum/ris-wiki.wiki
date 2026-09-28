@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[4 settlements](#starting-settlements)**
 - capital **[Castrum Durotrigum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Durotrigum)**
-- **7,500** people
+- **7,500** manpower
 - **[2 characters](#starting-characters)**
 - **[13 faction units](#faction-units)**
 - **[437 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Durotriges begins with **4 settlements** and **7,500** people.
+Durotriges begins with **4 settlements** and **7,500** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Castrum Durotrigum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Durotrigum) **(capital)** | [Durotrigia](/Tarnholm/ris-wiki/wiki/regions-Durotrigia) | large town | 1,900 | 13 buildings |
 | [Oppidum Durotrigum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Durotrigum) | [Durotrigia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Durotrigia_Orientalis) | town | 2,000 | 6 buildings |

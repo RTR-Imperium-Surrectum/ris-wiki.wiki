@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Semnonia](/Tarnholm/ris-wiki/wiki/regions-Semnonia)**, held at the campaign start by [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,600 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 4,600 · **Buildings:** 11
 
 </div>
 

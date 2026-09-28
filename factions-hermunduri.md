@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Mersovium](/Tarnholm/ris-wiki/wiki/settlements-Mersovium)**
-- **2,400** people
+- **2,400** manpower
 - **[2 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[440 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Hermunduri begins with **1 settlement** and **2,400** people.
+Hermunduri begins with **1 settlement** and **2,400** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Mersovium](/Tarnholm/ris-wiki/wiki/settlements-Mersovium) **(capital)** | [Hermunduria](/Tarnholm/ris-wiki/wiki/regions-Hermunduria) | large town | 2,400 | 8 buildings |
 

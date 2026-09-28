@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician)
 - **[1 settlement](#starting-settlements)**
 - capital **[Arados-Marathos](/Tarnholm/ris-wiki/wiki/settlements-Arados-Marathos)**
-- **3,600** people
+- **3,600** manpower
 - **[2 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Arados begins with **1 settlement** and **3,600** people.
+Arados begins with **1 settlement** and **3,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Arados-Marathos](/Tarnholm/ris-wiki/wiki/settlements-Arados-Marathos) **(capital)** | [Arwad-Marat](/Tarnholm/ris-wiki/wiki/regions-Arwad-Marat) | city | 3,600 | 12 buildings |
 

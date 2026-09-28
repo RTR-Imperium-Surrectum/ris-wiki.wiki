@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
 - **[6 settlements](#starting-settlements)**
 - capital **[Syracuse](/Tarnholm/ris-wiki/wiki/settlements-Syracuse)**
-- **26,300** people
+- **26,300** manpower
 - **[7 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -58,9 +58,9 @@
 
 ## Starting settlements
 
-Syracuse begins with **6 settlements** and **26,300** people.
+Syracuse begins with **6 settlements** and **26,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Syracuse](/Tarnholm/ris-wiki/wiki/settlements-Syracuse) **(capital)** | [Trinakria](/Tarnholm/ris-wiki/wiki/regions-Trinakria) | large city | 11,000 | 18 buildings |
 | [Kamarina](/Tarnholm/ris-wiki/wiki/settlements-Kamarina) | [Hipparia](/Tarnholm/ris-wiki/wiki/regions-Hipparia) | large town | 3,600 | 14 buildings |

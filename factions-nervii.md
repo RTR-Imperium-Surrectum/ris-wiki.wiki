@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Nervium](/Tarnholm/ris-wiki/wiki/settlements-Nervium)**
-- **3,500** people
+- **3,500** manpower
 - **[2 characters](#starting-characters)**
 - **[20 faction units](#faction-units)**
 - **[430 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Nervii begins with **1 settlement** and **3,500** people.
+Nervii begins with **1 settlement** and **3,500** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Nervium](/Tarnholm/ris-wiki/wiki/settlements-Nervium) **(capital)** | [Nervia](/Tarnholm/ris-wiki/wiki/regions-Nervia) | large town | 3,500 | 10 buildings |
 

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[4 settlements](#starting-settlements)**
 - capital **[Rucinatium](/Tarnholm/ris-wiki/wiki/settlements-Rucinatium)**
-- **12,700** people
+- **12,700** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Vindelici begins with **4 settlements** and **12,700** people.
+Vindelici begins with **4 settlements** and **12,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Rucinatium](/Tarnholm/ris-wiki/wiki/settlements-Rucinatium) **(capital)** | [Rucinatia](/Tarnholm/ris-wiki/wiki/regions-Rucinatia) | large town | 4,100 | 12 buildings |
 | [Sorviodurum](/Tarnholm/ris-wiki/wiki/settlements-Sorviodurum) | [Cosuanetia](/Tarnholm/ris-wiki/wiki/regions-Cosuanetia) | large town | 3,000 | 11 buildings |

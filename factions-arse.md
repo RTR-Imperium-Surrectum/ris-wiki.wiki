@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Arse](/Tarnholm/ris-wiki/wiki/settlements-Arse)**
-- **6,200** people
+- **6,200** manpower
 - **[2 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Arse begins with **1 settlement** and **6,200** people.
+Arse begins with **1 settlement** and **6,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Arse](/Tarnholm/ris-wiki/wiki/settlements-Arse) **(capital)** | [Saguntia](/Tarnholm/ris-wiki/wiki/regions-Saguntia) | large town | 6,200 | 12 buildings |
 

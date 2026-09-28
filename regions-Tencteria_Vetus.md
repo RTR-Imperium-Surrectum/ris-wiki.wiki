@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Tencterium](/Tarnholm/ris-wiki/wiki/settlements-Tencterium)**, held at the campaign start by [Tencteri](/Tarnholm/ris-wiki/wiki/factions-tencteri) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 75%, [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 25% · **Trade goods:** Grain ×2, Flax, Fruits, Silver
 

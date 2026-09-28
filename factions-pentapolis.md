@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
 - **[5 settlements](#starting-settlements)**
 - capital **[Kallatis](/Tarnholm/ris-wiki/wiki/settlements-Kallatis)**
-- **17,300** people
+- **17,300** manpower
 - **[8 characters](#starting-characters)**
 - **[16 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Pontic Pentapolis begins with **5 settlements** and **17,300** people.
+Pontic Pentapolis begins with **5 settlements** and **17,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Kallatis](/Tarnholm/ris-wiki/wiki/settlements-Kallatis) **(capital)** | [Kallatia](/Tarnholm/ris-wiki/wiki/regions-Kallatia) | city | 4,200 | 12 buildings |
 | [Apollonia-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Apollonia-Pontos) | [Antheia](/Tarnholm/ris-wiki/wiki/regions-Antheia) | large town | 3,500 | 10 buildings |

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Glausaia](/Tarnholm/ris-wiki/wiki/regions-Glausaia)**, held at the campaign start by [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,900 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 1,900 · **Buildings:** 12
 
 </div>
 

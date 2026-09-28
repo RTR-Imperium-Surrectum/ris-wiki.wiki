@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Kyropolis](/Tarnholm/ris-wiki/wiki/settlements-Kyropolis)**, held at the campaign start by [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 75%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 15%, [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) 10% · **Trade goods:** Gold ×2, Iron, Sheep
 

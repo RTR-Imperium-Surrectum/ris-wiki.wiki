@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Thermon](/Tarnholm/ris-wiki/wiki/settlements-Thermon)**, held at the campaign start by [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) 100% · **Trade goods:** Horses ×2, Sheep ×2, Wild Animals
 

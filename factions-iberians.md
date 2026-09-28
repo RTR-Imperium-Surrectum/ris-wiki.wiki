@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Harmozike-Seusamora](/Tarnholm/ris-wiki/wiki/settlements-Harmozike-Seusamora)**
-- **4,600** people
+- **4,600** manpower
 - **[2 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Iberians begins with **2 settlements** and **4,600** people.
+Iberians begins with **2 settlements** and **4,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Harmozike-Seusamora](/Tarnholm/ris-wiki/wiki/settlements-Harmozike-Seusamora) **(capital)** | [Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberia) | large town | 2,600 | 10 buildings |
 | [Iberopolis](/Tarnholm/ris-wiki/wiki/settlements-Iberopolis) | [Hesperos Iberia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Iberia) | town | 2,000 | 4 buildings |

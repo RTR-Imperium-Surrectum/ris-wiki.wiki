@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/venetic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic)
 - **[3 settlements](#starting-settlements)**
 - capital **[Patavium](/Tarnholm/ris-wiki/wiki/settlements-Patavium)**
-- **9,000** people
+- **9,000** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Veneti begins with **3 settlements** and **9,000** people.
+Veneti begins with **3 settlements** and **9,000** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Patavium](/Tarnholm/ris-wiki/wiki/settlements-Patavium) **(capital)** | [Venetia](/Tarnholm/ris-wiki/wiki/regions-Venetia) | large town | 5,000 | 15 buildings |
 | [Ateste](/Tarnholm/ris-wiki/wiki/settlements-Ateste) | [Venetia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Venetia_Occidentalis) | town | 1,900 | 5 buildings |

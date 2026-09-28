@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Chorasmia](/Tarnholm/ris-wiki/wiki/settlements-Chorasmia)**, held at the campaign start by [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 80%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 20% · **Trade goods:** Cotton ×2, Grain ×2, Horses ×2, Dyes, Gemstones
 

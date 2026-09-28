@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Tyre](/Tarnholm/ris-wiki/wiki/settlements-Tyre)**, held at the campaign start by [Tyre](/Tarnholm/ris-wiki/wiki/factions-tyre) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 100% · **Trade goods:** Purple Dye ×5, Fish ×2, Glass ×2, Slave Trade ×2, Spices ×2, Flax
 

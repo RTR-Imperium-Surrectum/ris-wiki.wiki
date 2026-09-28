@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Karanitis](/Tarnholm/ris-wiki/wiki/regions-Karanitis)**, held at the campaign start by [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,700 · **Buildings:** 3
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,700 · **Buildings:** 3
 
 </div>
 

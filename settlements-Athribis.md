@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Athribites-Leontopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Athribites-Leontopolites_Nomoi)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 4,800 · **Buildings:** 12
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 4,800 · **Buildings:** 12
 
 </div>
 

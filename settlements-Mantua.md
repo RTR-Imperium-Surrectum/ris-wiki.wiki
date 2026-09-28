@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Cenomania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Cenomania_Meridionalis)**, held at the campaign start by [Cenomani](/Tarnholm/ris-wiki/wiki/factions-cenomani) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,400 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,400 · **Buildings:** 5
 
 </div>
 

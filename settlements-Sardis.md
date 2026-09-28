@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Lydia](/Tarnholm/ris-wiki/wiki/regions-Lydia)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 11,000 · **Buildings:** 13
+**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Manpower:** 11,000 · **Buildings:** 13
 
 </div>
 

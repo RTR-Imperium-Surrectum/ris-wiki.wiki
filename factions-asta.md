@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Asta](/Tarnholm/ris-wiki/wiki/settlements-Asta)**
-- **6,000** people
+- **6,000** manpower
 - **[2 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Asta begins with **1 settlement** and **6,000** people.
+Asta begins with **1 settlement** and **6,000** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Asta](/Tarnholm/ris-wiki/wiki/settlements-Asta) **(capital)** | [Hasta](/Tarnholm/ris-wiki/wiki/regions-Hasta) | city | 6,000 | 15 buildings |
 

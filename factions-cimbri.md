@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Cimbrium](/Tarnholm/ris-wiki/wiki/settlements-Cimbrium)**
-- **2,800** people
+- **2,800** manpower
 - **[3 characters](#starting-characters)**
 - **[16 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -46,9 +46,9 @@
 
 ## Starting settlements
 
-Cimbri begins with **1 settlement** and **2,800** people.
+Cimbri begins with **1 settlement** and **2,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Cimbrium](/Tarnholm/ris-wiki/wiki/settlements-Cimbrium) **(capital)** | [Cimbria](/Tarnholm/ris-wiki/wiki/regions-Cimbria) | large town | 2,800 | 9 buildings |
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Tauriscia Centralis](/Tarnholm/ris-wiki/wiki/regions-Tauriscia_Centralis)**, held at the campaign start by [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 3
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,800 · **Buildings:** 3
 
 </div>
 

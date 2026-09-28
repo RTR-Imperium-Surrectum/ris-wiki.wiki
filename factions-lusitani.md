@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Oxthracae](/Tarnholm/ris-wiki/wiki/settlements-Oxthracae)**
-- **7,800** people
+- **7,800** manpower
 - **[3 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -48,9 +48,9 @@
 
 ## Starting settlements
 
-Lusitanians begins with **2 settlements** and **7,800** people.
+Lusitanians begins with **2 settlements** and **7,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Oxthracae](/Tarnholm/ris-wiki/wiki/settlements-Oxthracae) **(capital)** | [Lusitania](/Tarnholm/ris-wiki/wiki/regions-Lusitania) | large town | 5,000 | 11 buildings |
 | [Oppidum Lusitanorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Lusitanorum) | [Lusitania Orientalis](/Tarnholm/ris-wiki/wiki/regions-Lusitania_Orientalis) | town | 2,800 | 6 buildings |

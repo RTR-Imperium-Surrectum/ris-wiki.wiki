@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Sinope](/Tarnholm/ris-wiki/wiki/settlements-Sinope)**, held at the campaign start by [Sinope](/Tarnholm/ris-wiki/wiki/factions-sinope) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 90%, [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) 10% · **Trade goods:** Dyes ×4, Fish ×4, Pottery ×3, Olives ×2, Silk
 

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arcadian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Megalopolis](/Tarnholm/ris-wiki/wiki/settlements-Megalopolis)**
-- **4,400** people
+- **4,400** manpower
 - **[1 character](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Megalopolis begins with **1 settlement** and **4,400** people.
+Megalopolis begins with **1 settlement** and **4,400** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Megalopolis](/Tarnholm/ris-wiki/wiki/settlements-Megalopolis) **(capital)** | [Arkadia](/Tarnholm/ris-wiki/wiki/regions-Arkadia) | city | 4,400 | 13 buildings |
 

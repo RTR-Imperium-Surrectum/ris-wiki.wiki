@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Sakon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakon_Taphai)**, held at the campaign start by [Saka](/Tarnholm/ris-wiki/wiki/factions-saka) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 80%, [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 20% · **Trade goods:** Hemp ×3, Copper ×2, Fruits ×2, Silk, Tin
 

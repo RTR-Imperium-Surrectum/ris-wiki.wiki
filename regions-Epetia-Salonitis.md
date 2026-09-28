@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Epetion-Salona](/Tarnholm/ris-wiki/wiki/settlements-Epetion-Salona)**, held at the campaign start by [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 80%, [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) 20% · **Trade goods:** Olives ×2, Purple Dye, Slave Trade, Stone
 

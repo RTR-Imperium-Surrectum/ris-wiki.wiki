@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Hexapolis](/Tarnholm/ris-wiki/wiki/settlements-Hexapolis)**
-- **6,600** people
+- **6,600** manpower
 - **[2 characters](#starting-characters)**
 - **[12 faction units](#faction-units)**
 - **[438 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Aorsi begins with **2 settlements** and **6,600** people.
+Aorsi begins with **2 settlements** and **6,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Hexapolis](/Tarnholm/ris-wiki/wiki/settlements-Hexapolis) **(capital)** | [Aorsia](/Tarnholm/ris-wiki/wiki/regions-Aorsia) | large town | 3,800 | 10 buildings |
 | [Aorson Taphai](/Tarnholm/ris-wiki/wiki/settlements-Aorson_Taphai) | [Ano Aorsia](/Tarnholm/ris-wiki/wiki/regions-Ano_Aorsia) | large town | 2,800 | 11 buildings |

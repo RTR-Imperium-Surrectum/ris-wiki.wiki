@@ -20,7 +20,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan)
 - **[2 settlements](#starting-settlements)**
 - capital **[Castrum Gaetulorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Gaetulorum)**
-- **3,900** people
+- **3,900** manpower
 - **[2 characters](#starting-characters)**
 - **[12 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -33,9 +33,9 @@
 
 ## Starting settlements
 
-Musulamii begins with **2 settlements** and **3,900** people.
+Musulamii begins with **2 settlements** and **3,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Castrum Gaetulorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Gaetulorum) **(capital)** | [Gaetulia](/Tarnholm/ris-wiki/wiki/regions-Gaetulia) | large town | 2,000 | 9 buildings |
 | [Miglis](/Tarnholm/ris-wiki/wiki/settlements-Miglis) | [Gaetulia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Gaetulia_Septentrionalis) | town | 1,900 | 5 buildings |

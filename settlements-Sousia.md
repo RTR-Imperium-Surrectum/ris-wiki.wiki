@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Hesperos Ariane](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Ariane)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,500 · **Buildings:** 7
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,500 · **Buildings:** 7
 
 </div>
 

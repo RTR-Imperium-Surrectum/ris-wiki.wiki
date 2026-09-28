@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Olbiana](/Tarnholm/ris-wiki/wiki/regions-Olbiana)**, held at the campaign start by [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,400 · **Buildings:** 13
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 4,400 · **Buildings:** 13
 
 </div>
 

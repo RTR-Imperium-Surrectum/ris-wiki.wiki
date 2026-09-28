@@ -9,13 +9,13 @@ Every settlement starts here: it takes no population at all to be this size, whi
 
 ## What it takes to reach it, and what holds it there
 
-| | Population |
+| | Manpower |
 |---|---:|
-| Population needed to reach it | **0** |
+| Manpower needed to reach it | **0** |
 | Floor | **400** |
 | Overcrowding starts | **5,800** |
 | Squalour doubles | **1,800** |
-| Base population | **400** |
+| Base manpower | **400** |
 
 These numbers are the same for every culture.
 

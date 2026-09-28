@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Basilikon Sauromaton Taphai](/Tarnholm/ris-wiki/wiki/settlements-Basilikon_Sauromaton_Taphai)**
-- **6,600** people
+- **6,600** manpower
 - **[2 characters](#starting-characters)**
 - **[12 faction units](#faction-units)**
 - **[438 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Royal Sarmatians begins with **2 settlements** and **6,600** people.
+Royal Sarmatians begins with **2 settlements** and **6,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Basilikon Sauromaton Taphai](/Tarnholm/ris-wiki/wiki/settlements-Basilikon_Sauromaton_Taphai) **(capital)** | [Basilike Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Sauromataia) | large town | 2,700 | 10 buildings |
 | [Sauromaton Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sauromaton_Taphai) | [Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Sauromataia) | large town | 3,900 | 10 buildings |

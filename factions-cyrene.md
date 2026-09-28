@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian)
 - **[7 settlements](#starting-settlements)**
 - capital **[Kyrene](/Tarnholm/ris-wiki/wiki/settlements-Kyrene)**
-- **22,300** people
+- **22,300** manpower
 - **[8 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[437 regional units](#regional-units)**
@@ -52,9 +52,9 @@
 
 ## Starting settlements
 
-Cyrene begins with **7 settlements** and **22,300** people.
+Cyrene begins with **7 settlements** and **22,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Kyrene](/Tarnholm/ris-wiki/wiki/settlements-Kyrene) **(capital)** | [Kyrenaike](/Tarnholm/ris-wiki/wiki/regions-Kyrenaike) | large city | 7,400 | 16 buildings |
 | [Paraitonion](/Tarnholm/ris-wiki/wiki/settlements-Paraitonion) | [Hesperos Aigyptos](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Aigyptos) | town | 1,900 | 5 buildings |

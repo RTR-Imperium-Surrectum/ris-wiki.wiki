@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician)
 - **[1 settlement](#starting-settlements)**
 - capital **[Sidon](/Tarnholm/ris-wiki/wiki/settlements-Sidon)**
-- **6,400** people
+- **6,400** manpower
 - **[2 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[441 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Sidon begins with **1 settlement** and **6,400** people.
+Sidon begins with **1 settlement** and **6,400** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Sidon](/Tarnholm/ris-wiki/wiki/settlements-Sidon) **(capital)** | [Zidun](/Tarnholm/ris-wiki/wiki/regions-Zidun) | city | 6,400 | 12 buildings |
 

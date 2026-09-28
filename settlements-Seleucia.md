@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)), **their capital**.
 
-**Size:** [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) · **Population:** 16,000 · **Buildings:** 16
+**Size:** [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) · **Manpower:** 16,000 · **Buildings:** 16
 
 </div>
 

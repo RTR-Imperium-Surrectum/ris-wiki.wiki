@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Apua](/Tarnholm/ris-wiki/wiki/settlements-Apua)**
-- **2,800** people
+- **2,800** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Apuani begins with **1 settlement** and **2,800** people.
+Apuani begins with **1 settlement** and **2,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Apua](/Tarnholm/ris-wiki/wiki/settlements-Apua) **(capital)** | [Apuania](/Tarnholm/ris-wiki/wiki/regions-Apuania) | large town | 2,800 | 10 buildings |
 

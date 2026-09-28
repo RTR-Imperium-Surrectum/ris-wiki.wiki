@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
 - **[3 settlements](#starting-settlements)**
 - capital **[Athens](/Tarnholm/ris-wiki/wiki/settlements-Athens)**
-- **13,600** people
+- **13,600** manpower
 - **[5 characters](#starting-characters)**
 - **[20 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -52,9 +52,9 @@
 
 ## Starting settlements
 
-Athens begins with **3 settlements** and **13,600** people.
+Athens begins with **3 settlements** and **13,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Athens](/Tarnholm/ris-wiki/wiki/settlements-Athens) **(capital)** | [Attike](/Tarnholm/ris-wiki/wiki/regions-Attike) | large city | 9,500 | 16 buildings |
 | [Myrina](/Tarnholm/ris-wiki/wiki/settlements-Myrina) | [Lemnos](/Tarnholm/ris-wiki/wiki/regions-Lemnos) | large town | 2,300 | 12 buildings |

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Edetania](/Tarnholm/ris-wiki/wiki/regions-Edetania)**, held at the campaign start by [Edeta](/Tarnholm/ris-wiki/wiki/factions-edeta) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,700 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,700 · **Buildings:** 11
 
 </div>
 

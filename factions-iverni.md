@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Ivernis](/Tarnholm/ris-wiki/wiki/settlements-Ivernis)**
-- **1,900** people
+- **1,900** manpower
 - **[2 characters](#starting-characters)**
 - **[13 faction units](#faction-units)**
 - **[437 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Iverni begins with **1 settlement** and **1,900** people.
+Iverni begins with **1 settlement** and **1,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Ivernis](/Tarnholm/ris-wiki/wiki/settlements-Ivernis) **(capital)** | [Ivernia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Ivernia_Meridionalis) | large town | 1,900 | 9 buildings |
 

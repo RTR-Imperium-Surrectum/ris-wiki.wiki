@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Baktrias Basileion](/Tarnholm/ris-wiki/wiki/settlements-Baktrias_Basileion)**, held at the campaign start by [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) 60%, [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 40% · **Trade goods:** Gemstones ×5, Gold ×3, Copper ×2, Honey, Lead, Timber
 

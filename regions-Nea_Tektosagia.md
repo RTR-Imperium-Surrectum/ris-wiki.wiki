@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Ankyra](/Tarnholm/ris-wiki/wiki/settlements-Ankyra)**, held at the campaign start by [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Phrygian](/Tarnholm/ris-wiki/wiki/religions-phrygian) 90%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 10% · **Trade goods:** Livestock ×3, Grain ×2, Silk, Slave Trade
 

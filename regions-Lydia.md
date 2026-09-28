@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Sardis](/Tarnholm/ris-wiki/wiki/settlements-Sardis)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Lydian](/Tarnholm/ris-wiki/wiki/religions-lydian) 60%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 30%, [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 10% · **Trade goods:** Dyes ×3, Sheep ×3, Perfumes & Medicinal Herbs ×2, Gold, Grain, Silk
 

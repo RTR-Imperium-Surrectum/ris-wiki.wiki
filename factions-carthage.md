@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician)
 - **[41 settlements](#starting-settlements)**
 - capital **[Carthage](/Tarnholm/ris-wiki/wiki/settlements-Carthage)**
-- **128,600** people
+- **128,600** manpower
 - **[44 characters](#starting-characters)**
 - **[20 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -50,9 +50,9 @@
 
 ## Starting settlements
 
-Carthage begins with **41 settlements** and **128,600** people.
+Carthage begins with **41 settlements** and **128,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Carthage](/Tarnholm/ris-wiki/wiki/settlements-Carthage) **(capital)** | [Qart-Khadasht](/Tarnholm/ris-wiki/wiki/regions-Qart-Khadasht) | huge city | 17,000 | 16 buildings |
 | [Lilybaion](/Tarnholm/ris-wiki/wiki/settlements-Lilybaion) | [Epikrateia](/Tarnholm/ris-wiki/wiki/regions-Epikrateia) | city | 6,000 | 14 buildings |

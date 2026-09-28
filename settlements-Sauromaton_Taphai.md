@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Sauromataia](/Tarnholm/ris-wiki/wiki/regions-Sauromataia)**, held at the campaign start by [Royal Sarmatians](/Tarnholm/ris-wiki/wiki/factions-royal_sarmatians) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,900 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,900 · **Buildings:** 10
 
 </div>
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Arkadia](/Tarnholm/ris-wiki/wiki/regions-Arkadia)**, held at the campaign start by [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 4,400 · **Buildings:** 13
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 4,400 · **Buildings:** 13
 
 </div>
 

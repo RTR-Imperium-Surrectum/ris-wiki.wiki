@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/northwest_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek)
 - **[2 settlements](#starting-settlements)**
 - capital **[Elis](/Tarnholm/ris-wiki/wiki/settlements-Elis)**
-- **4,900** people
+- **4,900** manpower
 - **[3 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Elis begins with **2 settlements** and **4,900** people.
+Elis begins with **2 settlements** and **4,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Elis](/Tarnholm/ris-wiki/wiki/settlements-Elis) **(capital)** | [Elis](/Tarnholm/ris-wiki/wiki/regions-Elis) | large town | 3,000 | 14 buildings |
 | [Olympia](/Tarnholm/ris-wiki/wiki/settlements-Olympia) | [Pisatis](/Tarnholm/ris-wiki/wiki/regions-Pisatis) | town | 1,900 | 7 buildings |

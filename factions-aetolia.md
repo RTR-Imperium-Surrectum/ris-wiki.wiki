@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/northwest_greek.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek)
 - **[4 settlements](#starting-settlements)**
 - capital **[Thermon](/Tarnholm/ris-wiki/wiki/settlements-Thermon)**
-- **10,100** people
+- **10,100** manpower
 - **[6 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -48,9 +48,9 @@
 
 ## Starting settlements
 
-Aetolian League begins with **4 settlements** and **10,100** people.
+Aetolian League begins with **4 settlements** and **10,100** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Thermon](/Tarnholm/ris-wiki/wiki/settlements-Thermon) **(capital)** | [Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aitolia) | large town | 2,500 | 11 buildings |
 | [Delphoi](/Tarnholm/ris-wiki/wiki/settlements-Delphoi) | [Pytho](/Tarnholm/ris-wiki/wiki/regions-Pytho) | town | 2,100 | 6 buildings |

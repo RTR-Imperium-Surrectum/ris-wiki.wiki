@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Pompelo](/Tarnholm/ris-wiki/wiki/settlements-Pompelo)**
-- **3,800** people
+- **3,800** manpower
 - **[2 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Vascones begins with **2 settlements** and **3,800** people.
+Vascones begins with **2 settlements** and **3,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Pompelo](/Tarnholm/ris-wiki/wiki/settlements-Pompelo) **(capital)** | [Vasconia](/Tarnholm/ris-wiki/wiki/regions-Vasconia) | large town | 1,800 | 9 buildings |
 | [Andelos](/Tarnholm/ris-wiki/wiki/settlements-Andelos) | [Vasconia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Vasconia_Meridionalis) | town | 2,000 | 3 buildings |

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Daunia](/Tarnholm/ris-wiki/wiki/regions-Daunia)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,900 · **Buildings:** 13
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,900 · **Buildings:** 13
 
 </div>
 

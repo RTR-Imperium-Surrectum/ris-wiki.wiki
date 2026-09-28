@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Lyttos](/Tarnholm/ris-wiki/wiki/regions-Lyttos)**, held at the campaign start by [Lyttos](/Tarnholm/ris-wiki/wiki/factions-lyttos) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,600 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,600 · **Buildings:** 11
 
 </div>
 

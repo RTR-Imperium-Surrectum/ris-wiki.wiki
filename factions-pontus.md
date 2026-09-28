@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian)
 - **[6 settlements](#starting-settlements)**
 - capital **[Amaseia](/Tarnholm/ris-wiki/wiki/settlements-Amaseia)**
-- **15,100** people
+- **15,100** manpower
 - **[6 characters](#starting-characters)**
 - **[14 faction units](#faction-units)**
 - **[446 regional units](#regional-units)**
@@ -46,9 +46,9 @@
 
 ## Starting settlements
 
-Pontus begins with **6 settlements** and **15,100** people.
+Pontus begins with **6 settlements** and **15,100** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Amaseia](/Tarnholm/ris-wiki/wiki/settlements-Amaseia) **(capital)** | [Pontos](/Tarnholm/ris-wiki/wiki/regions-Pontos) | large town | 4,400 | 13 buildings |
 | [Komana-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Komana-Pontos) | [Hieratikos Pontos](/Tarnholm/ris-wiki/wiki/regions-Hieratikos_Pontos) | large town | 2,800 | 11 buildings |

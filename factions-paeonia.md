@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/paeonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Bylazora](/Tarnholm/ris-wiki/wiki/settlements-Bylazora)**
-- **5,300** people
+- **5,300** manpower
 - **[2 characters](#starting-characters)**
 - **[16 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Paeonia begins with **2 settlements** and **5,300** people.
+Paeonia begins with **2 settlements** and **5,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Bylazora](/Tarnholm/ris-wiki/wiki/settlements-Bylazora) **(capital)** | [Paionia](/Tarnholm/ris-wiki/wiki/regions-Paionia) | large town | 3,000 | 11 buildings |
 | [Stoboi](/Tarnholm/ris-wiki/wiki/settlements-Stoboi) | [Erigonia](/Tarnholm/ris-wiki/wiki/regions-Erigonia) | town | 2,300 | 3 buildings |

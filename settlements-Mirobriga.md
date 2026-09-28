@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Vettonia](/Tarnholm/ris-wiki/wiki/regions-Vettonia)**, held at the campaign start by [Vettones](/Tarnholm/ris-wiki/wiki/factions-vettones) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,200 · **Buildings:** 4
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,200 · **Buildings:** 4
 
 </div>
 

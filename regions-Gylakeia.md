@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Apollonia-Epeiros](/Tarnholm/ris-wiki/wiki/settlements-Apollonia-Epeiros)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 90%, [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) 10% · **Trade goods:** Pitch, Bitumen & Tars ×3, Pottery ×2, Grain
 

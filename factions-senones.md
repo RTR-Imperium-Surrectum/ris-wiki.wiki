@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[3 settlements](#starting-settlements)**
 - capital **[Agedincum](/Tarnholm/ris-wiki/wiki/settlements-Agedincum)**
-- **8,900** people
+- **8,900** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Senones begins with **3 settlements** and **8,900** people.
+Senones begins with **3 settlements** and **8,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Agedincum](/Tarnholm/ris-wiki/wiki/settlements-Agedincum) **(capital)** | [Senonia](/Tarnholm/ris-wiki/wiki/regions-Senonia) | city | 5,100 | 12 buildings |
 | [Senonium](/Tarnholm/ris-wiki/wiki/settlements-Senonium) | [Senonia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Senonia_Septentrionalis) | town | 2,000 | 3 buildings |

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Catuvellaunia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Catuvellaunia_Orientalis)**, held at the campaign start by [Catuvellauni](/Tarnholm/ris-wiki/wiki/factions-catuvellauni) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 3
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,000 · **Buildings:** 3
 
 </div>
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Mese Ariane](/Tarnholm/ris-wiki/wiki/regions-Mese_Ariane)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,400 · **Buildings:** 4
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,400 · **Buildings:** 4
 
 </div>
 

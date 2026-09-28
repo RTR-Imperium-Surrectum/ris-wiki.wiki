@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian)
 - **[4 settlements](#starting-settlements)**
 - capital **[Skythopolis](/Tarnholm/ris-wiki/wiki/settlements-Skythopolis)**
-- **11,100** people
+- **11,100** manpower
 - **[2 characters](#starting-characters)**
 - **[11 faction units](#faction-units)**
 - **[438 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Royal Scythians begins with **4 settlements** and **11,100** people.
+Royal Scythians begins with **4 settlements** and **11,100** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Skythopolis](/Tarnholm/ris-wiki/wiki/settlements-Skythopolis) **(capital)** | [Basilike Skythia](/Tarnholm/ris-wiki/wiki/regions-Basilike_Skythia) | large town | 3,900 | 11 buildings |
 | [Skython Taphai](/Tarnholm/ris-wiki/wiki/settlements-Skython_Taphai) | [Nomadike Skythia](/Tarnholm/ris-wiki/wiki/regions-Nomadike_Skythia) | town | 2,000 | 5 buildings |

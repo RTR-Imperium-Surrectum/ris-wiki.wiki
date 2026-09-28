@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Hellenike Makronia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Makronia)**, held at the campaign start by [Trapezus](/Tarnholm/ris-wiki/wiki/factions-trapezus) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,800 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,800 · **Buildings:** 11
 
 </div>
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Vasconia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Vasconia_Meridionalis)**, held at the campaign start by [Vascones](/Tarnholm/ris-wiki/wiki/factions-vascones) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 3
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,000 · **Buildings:** 3
 
 </div>
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Kapisene](/Tarnholm/ris-wiki/wiki/regions-Kapisene)**, held at the campaign start by [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)).
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 3,200 · **Buildings:** 12
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 3,200 · **Buildings:** 12
 
 </div>
 

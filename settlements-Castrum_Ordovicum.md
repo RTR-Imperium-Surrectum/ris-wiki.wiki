@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Ordovicia](/Tarnholm/ris-wiki/wiki/regions-Ordovicia)**, held at the campaign start by [Ordovices](/Tarnholm/ris-wiki/wiki/factions-ordovices) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,700 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 1,700 · **Buildings:** 10
 
 </div>
 

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/pisidian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Selge](/Tarnholm/ris-wiki/wiki/settlements-Selge)**
-- **4,000** people
+- **4,000** manpower
 - **[2 characters](#starting-characters)**
 - **[14 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Selge begins with **1 settlement** and **4,000** people.
+Selge begins with **1 settlement** and **4,000** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Selge](/Tarnholm/ris-wiki/wiki/settlements-Selge) **(capital)** | [Eurymedoneia](/Tarnholm/ris-wiki/wiki/regions-Eurymedoneia) | large town | 4,000 | 12 buildings |
 

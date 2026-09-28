@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Gortyna](/Tarnholm/ris-wiki/wiki/settlements-Gortyna)**
-- **6,700** people
+- **6,700** manpower
 - **[2 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -40,9 +40,9 @@
 
 ## Starting settlements
 
-Gortyn begins with **2 settlements** and **6,700** people.
+Gortyn begins with **2 settlements** and **6,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Gortyna](/Tarnholm/ris-wiki/wiki/settlements-Gortyna) **(capital)** | [Gortynia](/Tarnholm/ris-wiki/wiki/regions-Gortynia) | large town | 5,000 | 12 buildings |
 | [Oaxos](/Tarnholm/ris-wiki/wiki/settlements-Oaxos) | [Ida](/Tarnholm/ris-wiki/wiki/regions-Ida) | town | 1,700 | 6 buildings |

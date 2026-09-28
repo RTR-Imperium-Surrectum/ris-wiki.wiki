@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Buridavensia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Buridavensia_Meridionalis)**, held at the campaign start by [Buri](/Tarnholm/ris-wiki/wiki/factions-buri) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 3
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,900 · **Buildings:** 3
 
 </div>
 

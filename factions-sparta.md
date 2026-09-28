@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
 - **[3 settlements](#starting-settlements)**
 - capital **[Sparta](/Tarnholm/ris-wiki/wiki/settlements-Sparta)**
-- **8,800** people
+- **8,800** manpower
 - **[5 characters](#starting-characters)**
 - **[16 faction units](#faction-units)**
 - **[441 regional units](#regional-units)**
@@ -48,9 +48,9 @@
 
 ## Starting settlements
 
-Sparta begins with **3 settlements** and **8,800** people.
+Sparta begins with **3 settlements** and **8,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Sparta](/Tarnholm/ris-wiki/wiki/settlements-Sparta) **(capital)** | [Lakonia](/Tarnholm/ris-wiki/wiki/regions-Lakonia) | large town | 4,200 | 11 buildings |
 | [Gytheion](/Tarnholm/ris-wiki/wiki/settlements-Gytheion) | [Lakonikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Lakonikos_Kolpos) | town | 2,900 | 5 buildings |

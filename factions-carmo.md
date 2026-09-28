@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Carmo](/Tarnholm/ris-wiki/wiki/settlements-Carmo)**
-- **6,400** people
+- **6,400** manpower
 - **[2 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Carmo begins with **1 settlement** and **6,400** people.
+Carmo begins with **1 settlement** and **6,400** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Carmo](/Tarnholm/ris-wiki/wiki/settlements-Carmo) **(capital)** | [Turdetania Centralis](/Tarnholm/ris-wiki/wiki/regions-Turdetania_Centralis) | city | 6,400 | 13 buildings |
 

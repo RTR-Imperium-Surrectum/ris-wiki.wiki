@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[3 settlements](#starting-settlements)**
 - capital **[Helvetium](/Tarnholm/ris-wiki/wiki/settlements-Helvetium)**
-- **6,100** people
+- **6,100** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Helvetii begins with **3 settlements** and **6,100** people.
+Helvetii begins with **3 settlements** and **6,100** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Helvetium](/Tarnholm/ris-wiki/wiki/settlements-Helvetium) **(capital)** | [Helvetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Helvetia_Vetus) | large town | 2,300 | 11 buildings |
 | [Riusiava](/Tarnholm/ris-wiki/wiki/settlements-Riusiava) | [Rauracia-Latobrigia](/Tarnholm/ris-wiki/wiki/regions-Rauracia-Latobrigia) | town | 1,800 | 4 buildings |

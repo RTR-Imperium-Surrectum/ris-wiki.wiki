@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Grumentum](/Tarnholm/ris-wiki/wiki/settlements-Grumentum)**, held at the campaign start by [Lucanians](/Tarnholm/ris-wiki/wiki/factions-lucanians) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Pitch, Bitumen & Tars, Pottery, Grapes
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Licatia-Focunatia](/Tarnholm/ris-wiki/wiki/regions-Licatia-Focunatia)**, held at the campaign start by [Vindelici](/Tarnholm/ris-wiki/wiki/factions-vindelici) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,800 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,800 · **Buildings:** 9
 
 </div>
 

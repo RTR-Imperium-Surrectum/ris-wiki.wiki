@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Diablintia](/Tarnholm/ris-wiki/wiki/regions-Diablintia)**, held at the campaign start by [Aulerci](/Tarnholm/ris-wiki/wiki/factions-aulerci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,000 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,000 · **Buildings:** 11
 
 </div>
 

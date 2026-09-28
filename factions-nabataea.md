@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab)
 - **[3 settlements](#starting-settlements)**
 - capital **[Petra](/Tarnholm/ris-wiki/wiki/settlements-Petra)**
-- **7,600** people
+- **7,600** manpower
 - **[4 characters](#starting-characters)**
 - **[21 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -54,9 +54,9 @@
 
 ## Starting settlements
 
-Nabataea begins with **3 settlements** and **7,600** people.
+Nabataea begins with **3 settlements** and **7,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Petra](/Tarnholm/ris-wiki/wiki/settlements-Petra) **(capital)** | [Raqemo](/Tarnholm/ris-wiki/wiki/regions-Raqemo) | large town | 3,800 | 10 buildings |
 | [Eboda](/Tarnholm/ris-wiki/wiki/settlements-Eboda) | [Hesperos Arabia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Arabia) | town | 1,800 | 6 buildings |

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Sakon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakon_Taphai)**
-- **5,500** people
+- **5,500** manpower
 - **[4 characters](#starting-characters)**
 - **[10 faction units](#faction-units)**
 - **[438 regional units](#regional-units)**
@@ -50,9 +50,9 @@
 
 ## Starting settlements
 
-Saka begins with **2 settlements** and **5,500** people.
+Saka begins with **2 settlements** and **5,500** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Sakon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakon_Taphai) **(capital)** | [Sakaia](/Tarnholm/ris-wiki/wiki/regions-Sakaia) | large town | 3,100 | 10 buildings |
 | [Sakaraulon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakaraulon_Taphai) | [Sakaraulia](/Tarnholm/ris-wiki/wiki/regions-Sakaraulia) | town | 2,400 | 6 buildings |

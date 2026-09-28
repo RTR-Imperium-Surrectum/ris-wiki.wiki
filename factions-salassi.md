@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Salassium](/Tarnholm/ris-wiki/wiki/settlements-Salassium)**
-- **3,900** people
+- **3,900** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Salassi begins with **2 settlements** and **3,900** people.
+Salassi begins with **2 settlements** and **3,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Salassium](/Tarnholm/ris-wiki/wiki/settlements-Salassium) **(capital)** | [Salassia](/Tarnholm/ris-wiki/wiki/regions-Salassia) | large town | 2,000 | 9 buildings |
 | [Eporedia](/Tarnholm/ris-wiki/wiki/settlements-Eporedia) | [Salassia Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Salassia_Meridionalis) | town | 1,900 | 3 buildings |

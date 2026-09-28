@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Bizye](/Tarnholm/ris-wiki/wiki/settlements-Bizye)**
-- **3,200** people
+- **3,200** manpower
 - **[1 character](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Asti begins with **1 settlement** and **3,200** people.
+Asti begins with **1 settlement** and **3,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Bizye](/Tarnholm/ris-wiki/wiki/settlements-Bizye) **(capital)** | [Astia](/Tarnholm/ris-wiki/wiki/regions-Astia) | large town | 3,200 | 11 buildings |
 

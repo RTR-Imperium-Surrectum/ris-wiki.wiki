@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician)
 - **[1 settlement](#starting-settlements)**
 - capital **[Gades](/Tarnholm/ris-wiki/wiki/settlements-Gades)**
-- **7,800** people
+- **7,800** manpower
 - **[2 characters](#starting-characters)**
 - **[20 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Gades begins with **1 settlement** and **7,800** people.
+Gades begins with **1 settlement** and **7,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Gades](/Tarnholm/ris-wiki/wiki/settlements-Gades) **(capital)** | [Agadir](/Tarnholm/ris-wiki/wiki/regions-Agadir) | city | 7,800 | 13 buildings |
 

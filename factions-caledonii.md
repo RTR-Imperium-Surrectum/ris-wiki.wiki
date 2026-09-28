@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Castrum Caledoniorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Caledoniorum)**
-- **2,200** people
+- **2,200** manpower
 - **[2 characters](#starting-characters)**
 - **[13 faction units](#faction-units)**
 - **[437 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Caledonii begins with **1 settlement** and **2,200** people.
+Caledonii begins with **1 settlement** and **2,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Castrum Caledoniorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Caledoniorum) **(capital)** | [Caledonia](/Tarnholm/ris-wiki/wiki/regions-Caledonia) | large town | 2,200 | 11 buildings |
 

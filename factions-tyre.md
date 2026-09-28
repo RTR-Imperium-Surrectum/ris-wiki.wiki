@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/phoenician.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician)
 - **[1 settlement](#starting-settlements)**
 - capital **[Tyre](/Tarnholm/ris-wiki/wiki/settlements-Tyre)**
-- **6,000** people
+- **6,000** manpower
 - **[2 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Tyre begins with **1 settlement** and **6,000** people.
+Tyre begins with **1 settlement** and **6,000** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Tyre](/Tarnholm/ris-wiki/wiki/settlements-Tyre) **(capital)** | [Zur](/Tarnholm/ris-wiki/wiki/regions-Zur) | city | 6,000 | 14 buildings |
 

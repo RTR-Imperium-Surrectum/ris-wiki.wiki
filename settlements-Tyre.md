@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Zur](/Tarnholm/ris-wiki/wiki/regions-Zur)**, held at the campaign start by [Tyre](/Tarnholm/ris-wiki/wiki/factions-tyre) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)), **their capital**.
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,000 · **Buildings:** 14
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 6,000 · **Buildings:** 14
 
 </div>
 

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Koutatision](/Tarnholm/ris-wiki/wiki/settlements-Koutatision)**
-- **4,400** people
+- **4,400** manpower
 - **[2 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Colchians begins with **2 settlements** and **4,400** people.
+Colchians begins with **2 settlements** and **4,400** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Koutatision](/Tarnholm/ris-wiki/wiki/settlements-Koutatision) **(capital)** | [Kolchis](/Tarnholm/ris-wiki/wiki/regions-Kolchis) | large town | 2,400 | 12 buildings |
 | [Sourion](/Tarnholm/ris-wiki/wiki/settlements-Sourion) | [Notia Kolchis](/Tarnholm/ris-wiki/wiki/regions-Notia_Kolchis) | town | 2,000 | 6 buildings |

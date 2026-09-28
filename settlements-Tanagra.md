@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Poimandris](/Tarnholm/ris-wiki/wiki/regions-Poimandris)**, held at the campaign start by [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,300 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,300 · **Buildings:** 12
 
 </div>
 

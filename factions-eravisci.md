@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[4 settlements](#starting-settlements)**
 - capital **[Aquincum](/Tarnholm/ris-wiki/wiki/settlements-Aquincum)**
-- **7,900** people
+- **7,900** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Eravisci begins with **4 settlements** and **7,900** people.
+Eravisci begins with **4 settlements** and **7,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Aquincum](/Tarnholm/ris-wiki/wiki/settlements-Aquincum) **(capital)** | [Eraviscia](/Tarnholm/ris-wiki/wiki/regions-Eraviscia) | large town | 2,400 | 12 buildings |
 | [Oppidum Eraviscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eraviscorum) | [Eraviscia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Eraviscia_Occidentalis) | town | 1,900 | 4 buildings |

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)), **their capital**.
 
-**Size:** [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) · **Population:** 20,000 · **Buildings:** 16
+**Size:** [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) · **Manpower:** 20,000 · **Buildings:** 16
 
 </div>
 

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/caucasian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Heniochon Kome](/Tarnholm/ris-wiki/wiki/settlements-Heniochon_Kome)**
-- **2,500** people
+- **2,500** manpower
 - **[2 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[441 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Heniochi begins with **1 settlement** and **2,500** people.
+Heniochi begins with **1 settlement** and **2,500** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Heniochon Kome](/Tarnholm/ris-wiki/wiki/settlements-Heniochon_Kome) **(capital)** | [Heniochia](/Tarnholm/ris-wiki/wiki/regions-Heniochia) | large town | 2,500 | 10 buildings |
 

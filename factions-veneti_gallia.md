@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Venetium](/Tarnholm/ris-wiki/wiki/settlements-Venetium)**
-- **4,200** people
+- **4,200** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Veneti (Gauls) begins with **1 settlement** and **4,200** people.
+Veneti (Gauls) begins with **1 settlement** and **4,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Venetium](/Tarnholm/ris-wiki/wiki/settlements-Venetium) **(capital)** | [Venetia-Aremorica](/Tarnholm/ris-wiki/wiki/regions-Venetia-Aremorica) | large town | 4,200 | 13 buildings |
 

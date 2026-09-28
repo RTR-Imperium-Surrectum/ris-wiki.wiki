@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Bosporos](/Tarnholm/ris-wiki/wiki/regions-Bosporos)**, held at the campaign start by [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,600 · **Buildings:** 14
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 4,600 · **Buildings:** 14
 
 </div>
 

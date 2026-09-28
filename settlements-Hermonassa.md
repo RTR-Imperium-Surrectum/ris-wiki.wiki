@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Korokondamitis](/Tarnholm/ris-wiki/wiki/regions-Korokondamitis)**, held at the campaign start by [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,700 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,700 · **Buildings:** 6
 
 </div>
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Mamertina](/Tarnholm/ris-wiki/wiki/regions-Mamertina)**, held at the campaign start by [Mamertines](/Tarnholm/ris-wiki/wiki/factions-mamertines) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,100 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,100 · **Buildings:** 11
 
 </div>
 

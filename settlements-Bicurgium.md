@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Canninefatia Vetus](/Tarnholm/ris-wiki/wiki/regions-Canninefatia_Vetus)**, held at the campaign start by [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 4
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,800 · **Buildings:** 4
 
 </div>
 

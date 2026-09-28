@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Tomea](/Tarnholm/ris-wiki/wiki/regions-Tomea)**, held at the campaign start by [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,500 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,500 · **Buildings:** 6
 
 </div>
 

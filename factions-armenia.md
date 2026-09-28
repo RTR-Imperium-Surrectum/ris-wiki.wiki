@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian)
 - **[5 settlements](#starting-settlements)**
 - capital **[Armavir](/Tarnholm/ris-wiki/wiki/settlements-Armavir)**
-- **12,800** people
+- **12,800** manpower
 - **[3 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -46,9 +46,9 @@
 
 ## Starting settlements
 
-Armenia begins with **5 settlements** and **12,800** people.
+Armenia begins with **5 settlements** and **12,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Armavir](/Tarnholm/ris-wiki/wiki/settlements-Armavir) **(capital)** | [Megale Armenia](/Tarnholm/ris-wiki/wiki/regions-Megale_Armenia) | large town | 4,500 | 13 buildings |
 | [Thospia](/Tarnholm/ris-wiki/wiki/settlements-Thospia) | [Basoropeda](/Tarnholm/ris-wiki/wiki/regions-Basoropeda) | large town | 2,700 | 11 buildings |

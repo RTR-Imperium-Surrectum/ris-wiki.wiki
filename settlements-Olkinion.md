@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Olkinia](/Tarnholm/ris-wiki/wiki/regions-Olkinia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,900 · **Buildings:** 7
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 1,900 · **Buildings:** 7
 
 </div>
 

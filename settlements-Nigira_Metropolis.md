@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Nigiria Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Nigiria_Septentrionalis)**, held at the campaign start by [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,300 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 4,300 · **Buildings:** 9
 
 </div>
 

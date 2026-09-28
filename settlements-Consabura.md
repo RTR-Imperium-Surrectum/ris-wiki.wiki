@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Carpetania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Carpetania_Meridionalis)**, held at the campaign start by [Carpetani](/Tarnholm/ris-wiki/wiki/factions-carpetani) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 3
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,900 · **Buildings:** 3
 
 </div>
 

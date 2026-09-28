@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Cornus](/Tarnholm/ris-wiki/wiki/settlements-Cornus)**
-- **4,000** people
+- **4,000** manpower
 - **[2 characters](#starting-characters)**
 - **[16 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Sardinians begins with **2 settlements** and **4,000** people.
+Sardinians begins with **2 settlements** and **4,000** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Cornus](/Tarnholm/ris-wiki/wiki/settlements-Cornus) **(capital)** | [Balaria](/Tarnholm/ris-wiki/wiki/regions-Balaria) | large town | 2,200 | 11 buildings |
 | [Uselis](/Tarnholm/ris-wiki/wiki/settlements-Uselis) | [Iliensia](/Tarnholm/ris-wiki/wiki/regions-Iliensia) | town | 1,800 | 6 buildings |

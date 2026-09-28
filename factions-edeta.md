@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Edeta](/Tarnholm/ris-wiki/wiki/settlements-Edeta)**
-- **3,700** people
+- **3,700** manpower
 - **[3 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -50,9 +50,9 @@
 
 ## Starting settlements
 
-Edeta begins with **1 settlement** and **3,700** people.
+Edeta begins with **1 settlement** and **3,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Edeta](/Tarnholm/ris-wiki/wiki/settlements-Edeta) **(capital)** | [Edetania](/Tarnholm/ris-wiki/wiki/regions-Edetania) | large town | 3,700 | 11 buildings |
 

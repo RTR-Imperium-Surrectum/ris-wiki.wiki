@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis)**, held at the campaign start by [Kydonia](/Tarnholm/ris-wiki/wiki/factions-kydonia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,900 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,900 · **Buildings:** 11
 
 </div>
 

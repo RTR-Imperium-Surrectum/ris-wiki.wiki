@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Boia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Boia_Occidentalis)**, held at the campaign start by [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 5,000 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 5,000 · **Buildings:** 12
 
 </div>
 

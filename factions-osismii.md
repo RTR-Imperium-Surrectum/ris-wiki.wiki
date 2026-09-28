@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Osismium](/Tarnholm/ris-wiki/wiki/settlements-Osismium)**
-- **6,900** people
+- **6,900** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Osismii begins with **1 settlement** and **6,900** people.
+Osismii begins with **1 settlement** and **6,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Osismium](/Tarnholm/ris-wiki/wiki/settlements-Osismium) **(capital)** | [Osismia](/Tarnholm/ris-wiki/wiki/regions-Osismia) | city | 6,900 | 12 buildings |
 

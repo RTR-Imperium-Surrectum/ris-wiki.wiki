@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Ebora](/Tarnholm/ris-wiki/wiki/settlements-Ebora)**, held at the campaign start by [Celtici](/Tarnholm/ris-wiki/wiki/factions-celtici) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 70%, [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 30% · **Trade goods:** Dyes ×3, Livestock ×2, Marble ×2, Iron
 

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Tyragetaike Kome](/Tarnholm/ris-wiki/wiki/settlements-Tyragetaike_Kome)**
-- **2,300** people
+- **2,300** manpower
 - **[2 characters](#starting-characters)**
 - **[14 faction units](#faction-units)**
 - **[441 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Tyragetae begins with **1 settlement** and **2,300** people.
+Tyragetae begins with **1 settlement** and **2,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Tyragetaike Kome](/Tarnholm/ris-wiki/wiki/settlements-Tyragetaike_Kome) **(capital)** | [Tyragetia](/Tarnholm/ris-wiki/wiki/regions-Tyragetia) | large town | 2,300 | 11 buildings |
 

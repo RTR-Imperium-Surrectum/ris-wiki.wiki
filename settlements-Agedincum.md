@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Senonia](/Tarnholm/ris-wiki/wiki/regions-Senonia)**, held at the campaign start by [Senones](/Tarnholm/ris-wiki/wiki/factions-senones) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 5,100 · **Buildings:** 12
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 5,100 · **Buildings:** 12
 
 </div>
 

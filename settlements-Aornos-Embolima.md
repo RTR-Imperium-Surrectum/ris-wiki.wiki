@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Anatolike Assakenia](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Assakenia)**, held at the campaign start by [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,600 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,600 · **Buildings:** 6
 
 </div>
 

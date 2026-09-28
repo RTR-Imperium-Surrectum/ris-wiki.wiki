@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Messana](/Tarnholm/ris-wiki/wiki/settlements-Messana)**
-- **3,100** people
+- **3,100** manpower
 - **[2 characters](#starting-characters)**
 - **[11 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Mamertines begins with **1 settlement** and **3,100** people.
+Mamertines begins with **1 settlement** and **3,100** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Messana](/Tarnholm/ris-wiki/wiki/settlements-Messana) **(capital)** | [Mamertina](/Tarnholm/ris-wiki/wiki/regions-Mamertina) | large town | 3,100 | 11 buildings |
 

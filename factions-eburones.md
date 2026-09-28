@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Eburonium](/Tarnholm/ris-wiki/wiki/settlements-Eburonium)**
-- **4,100** people
+- **4,100** manpower
 - **[2 characters](#starting-characters)**
 - **[20 faction units](#faction-units)**
 - **[430 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Eburones begins with **2 settlements** and **4,100** people.
+Eburones begins with **2 settlements** and **4,100** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Eburonium](/Tarnholm/ris-wiki/wiki/settlements-Eburonium) **(capital)** | [Eburonia](/Tarnholm/ris-wiki/wiki/regions-Eburonia) | large town | 2,000 | 10 buildings |
 | [Oppidum Eburonum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Eburonum) | [Eburonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Eburonia_Orientalis) | town | 2,100 | 4 buildings |

@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Berge](/Tarnholm/ris-wiki/wiki/settlements-Berge)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 60%, [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 40% · **Trade goods:** Flax ×2, Gold, Grain
 

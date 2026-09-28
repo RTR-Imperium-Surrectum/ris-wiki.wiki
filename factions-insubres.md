@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Mediolanum](/Tarnholm/ris-wiki/wiki/settlements-Mediolanum)**
-- **8,900** people
+- **8,900** manpower
 - **[3 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[430 regional units](#regional-units)**
@@ -46,9 +46,9 @@
 
 ## Starting settlements
 
-Insubres begins with **2 settlements** and **8,900** people.
+Insubres begins with **2 settlements** and **8,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Mediolanum](/Tarnholm/ris-wiki/wiki/settlements-Mediolanum) **(capital)** | [Insubria](/Tarnholm/ris-wiki/wiki/regions-Insubria) | city | 6,400 | 13 buildings |
 | [Acerrae](/Tarnholm/ris-wiki/wiki/settlements-Acerrae) | [Insubria Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Insubria_Meridionalis) | large town | 2,500 | 12 buildings |

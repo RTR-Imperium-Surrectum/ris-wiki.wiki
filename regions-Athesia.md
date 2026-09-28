@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Verona](/Tarnholm/ris-wiki/wiki/settlements-Verona)**, held at the campaign start by [Cenomani](/Tarnholm/ris-wiki/wiki/factions-cenomani) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Stone ×4, Grapes ×2, Amber
 

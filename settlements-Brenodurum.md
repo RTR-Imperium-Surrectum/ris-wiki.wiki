@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Sequania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Meridionalis)**, held at the campaign start by [Sequani](/Tarnholm/ris-wiki/wiki/factions-sequani) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,200 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,200 · **Buildings:** 9
 
 </div>
 

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Pergamon](/Tarnholm/ris-wiki/wiki/settlements-Pergamon)**
-- **7,500** people
+- **7,500** manpower
 - **[4 characters](#starting-characters)**
 - **[21 faction units](#faction-units)**
 - **[435 regional units](#regional-units)**
@@ -52,9 +52,9 @@
 
 ## Starting settlements
 
-Pergamon begins with **2 settlements** and **7,500** people.
+Pergamon begins with **2 settlements** and **7,500** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Pergamon](/Tarnholm/ris-wiki/wiki/settlements-Pergamon) **(capital)** | [Kaikia](/Tarnholm/ris-wiki/wiki/regions-Kaikia) | city | 4,800 | 15 buildings |
 | [Kyme](/Tarnholm/ris-wiki/wiki/settlements-Kyme) | [Phrykonis](/Tarnholm/ris-wiki/wiki/regions-Phrykonis) | large town | 2,700 | 11 buildings |

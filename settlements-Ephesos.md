@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Ionia](/Tarnholm/ris-wiki/wiki/regions-Ionia)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
-**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 10,000 · **Buildings:** 16
+**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Manpower:** 10,000 · **Buildings:** 16
 
 </div>
 

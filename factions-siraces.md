@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Seraka](/Tarnholm/ris-wiki/wiki/settlements-Seraka)**
-- **5,700** people
+- **5,700** manpower
 - **[3 characters](#starting-characters)**
 - **[12 faction units](#faction-units)**
 - **[438 regional units](#regional-units)**
@@ -46,9 +46,9 @@
 
 ## Starting settlements
 
-Siraces begins with **2 settlements** and **5,700** people.
+Siraces begins with **2 settlements** and **5,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Seraka](/Tarnholm/ris-wiki/wiki/settlements-Seraka) **(capital)** | [Sirakene](/Tarnholm/ris-wiki/wiki/regions-Sirakene) | large town | 3,600 | 10 buildings |
 | [Ouspe](/Tarnholm/ris-wiki/wiki/settlements-Ouspe) | [Pandaia](/Tarnholm/ris-wiki/wiki/regions-Pandaia) | town | 2,100 | 3 buildings |

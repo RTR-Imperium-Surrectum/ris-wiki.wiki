@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Rhodetia](/Tarnholm/ris-wiki/wiki/regions-Rhodetia)**, held at the campaign start by [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 3,000 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 3,000 · **Buildings:** 5
 
 </div>
 

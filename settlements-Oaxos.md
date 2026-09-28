@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Ida](/Tarnholm/ris-wiki/wiki/regions-Ida)**, held at the campaign start by [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,700 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,700 · **Buildings:** 6
 
 </div>
 

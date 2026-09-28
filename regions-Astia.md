@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Bizye](/Tarnholm/ris-wiki/wiki/settlements-Bizye)**, held at the campaign start by [Asti](/Tarnholm/ris-wiki/wiki/factions-asti) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 95%, [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) 5% · **Trade goods:** Stone ×2, Coal, Iron, Livestock
 

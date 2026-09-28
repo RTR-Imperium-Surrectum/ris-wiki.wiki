@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Mygdonia](/Tarnholm/ris-wiki/wiki/regions-Mygdonia)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)).
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 4,400 · **Buildings:** 15
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 4,400 · **Buildings:** 15
 
 </div>
 

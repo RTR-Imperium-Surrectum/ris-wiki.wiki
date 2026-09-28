@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Paelignia-Marsica](/Tarnholm/ris-wiki/wiki/regions-Paelignia-Marsica)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,100 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,100 · **Buildings:** 5
 
 </div>
 

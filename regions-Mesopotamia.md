@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Seleucia](/Tarnholm/ris-wiki/wiki/settlements-Seleucia)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) 75%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 25% · **Trade goods:** Flax ×3, Grain ×3, Fruits ×2, Glass ×2, Pottery ×2, Silk ×2, Slave Trade
 

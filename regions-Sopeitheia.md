@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Sopeithopolis](/Tarnholm/ris-wiki/wiki/settlements-Sopeithopolis)**, held at the campaign start by [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) ([Indian](/Tarnholm/ris-wiki/wiki/cultures-indian)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) 80%, [Indo-Greek](/Tarnholm/ris-wiki/wiki/religions-indo_greek) 20% · **Trade goods:** Perfumes & Medicinal Herbs ×2, Flax, Spices
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Segobrigia](/Tarnholm/ris-wiki/wiki/regions-Segobrigia)**, held at the campaign start by [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,200 · **Buildings:** 13
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 6,200 · **Buildings:** 13
 
 </div>
 

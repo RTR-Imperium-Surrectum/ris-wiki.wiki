@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Zakynthos](/Tarnholm/ris-wiki/wiki/regions-Zakynthos)**, held at the campaign start by [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 1,800 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 1,800 · **Buildings:** 11
 
 </div>
 

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/armenian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian)
 - **[4 settlements](#starting-settlements)**
 - capital **[Karkathiokerta](/Tarnholm/ris-wiki/wiki/settlements-Karkathiokerta)**
-- **9,300** people
+- **9,300** manpower
 - **[2 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Sophene begins with **4 settlements** and **9,300** people.
+Sophene begins with **4 settlements** and **9,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Karkathiokerta](/Tarnholm/ris-wiki/wiki/settlements-Karkathiokerta) **(capital)** | [Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene) | large town | 3,000 | 12 buildings |
 | [Tomisa](/Tarnholm/ris-wiki/wiki/settlements-Tomisa) | [Hesperos Sophene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Sophene) | town | 2,500 | 3 buildings |

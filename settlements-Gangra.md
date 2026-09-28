@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Paphlagonia](/Tarnholm/ris-wiki/wiki/regions-Paphlagonia)**, held at the campaign start by [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia) ([Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,200 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,200 · **Buildings:** 9
 
 </div>
 

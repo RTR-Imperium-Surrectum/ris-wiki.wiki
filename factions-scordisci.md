@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[4 settlements](#starting-settlements)**
 - capital **[Singidounon](/Tarnholm/ris-wiki/wiki/settlements-Singidounon)**
-- **7,800** people
+- **7,800** manpower
 - **[2 characters](#starting-characters)**
 - **[21 faction units](#faction-units)**
 - **[430 regional units](#regional-units)**
@@ -50,9 +50,9 @@
 
 ## Starting settlements
 
-Scordisci begins with **4 settlements** and **7,800** people.
+Scordisci begins with **4 settlements** and **7,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Singidounon](/Tarnholm/ris-wiki/wiki/settlements-Singidounon) **(capital)** | [Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Skordiskia) | large town | 2,500 | 12 buildings |
 | [Akouminkon](/Tarnholm/ris-wiki/wiki/settlements-Akouminkon) | [Boreia Skordiskia](/Tarnholm/ris-wiki/wiki/regions-Boreia_Skordiskia) | town | 1,800 | 5 buildings |

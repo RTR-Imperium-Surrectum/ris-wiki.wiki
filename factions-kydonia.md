@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Kydonia](/Tarnholm/ris-wiki/wiki/settlements-Kydonia)**
-- **6,300** people
+- **6,300** manpower
 - **[4 characters](#starting-characters)**
 - **[14 faction units](#faction-units)**
 - **[435 regional units](#regional-units)**
@@ -44,9 +44,9 @@
 
 ## Starting settlements
 
-Kydonia begins with **2 settlements** and **6,300** people.
+Kydonia begins with **2 settlements** and **6,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Kydonia](/Tarnholm/ris-wiki/wiki/settlements-Kydonia) **(capital)** | [Kydoniatis](/Tarnholm/ris-wiki/wiki/regions-Kydoniatis) | large town | 3,900 | 11 buildings |
 | [Polyrrhenia](/Tarnholm/ris-wiki/wiki/settlements-Polyrrhenia) | [Polyrhen](/Tarnholm/ris-wiki/wiki/regions-Polyrhen) | large town | 2,400 | 11 buildings |

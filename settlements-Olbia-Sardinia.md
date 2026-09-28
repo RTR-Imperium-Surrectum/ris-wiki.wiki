@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Olbiana-Sardinia](/Tarnholm/ris-wiki/wiki/regions-Olbiana-Sardinia)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 8
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,800 · **Buildings:** 8
 
 </div>
 

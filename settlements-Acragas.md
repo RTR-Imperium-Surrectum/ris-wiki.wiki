@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas)**, held at the campaign start by [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 5,200 · **Buildings:** 15
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 5,200 · **Buildings:** 15
 
 </div>
 

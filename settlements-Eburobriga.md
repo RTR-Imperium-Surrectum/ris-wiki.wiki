@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Senonia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Senonia_Orientalis)**, held at the campaign start by [Senones](/Tarnholm/ris-wiki/wiki/factions-senones) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 3
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,800 · **Buildings:** 3
 
 </div>
 

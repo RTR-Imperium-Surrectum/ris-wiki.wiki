@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Aorsia](/Tarnholm/ris-wiki/wiki/regions-Aorsia)**, held at the campaign start by [Aorsi](/Tarnholm/ris-wiki/wiki/factions-aorsi) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,800 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,800 · **Buildings:** 10
 
 </div>
 

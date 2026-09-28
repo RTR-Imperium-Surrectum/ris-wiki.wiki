@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Kotyora](/Tarnholm/ris-wiki/wiki/settlements-Kotyora)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 80%, [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) 20% · **Trade goods:** Fish ×2, Livestock
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Campania](/Tarnholm/ris-wiki/wiki/regions-Campania)**, held at the campaign start by [Capua](/Tarnholm/ris-wiki/wiki/factions-capua) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**.
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 9,000 · **Buildings:** 15
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 9,000 · **Buildings:** 15
 
 </div>
 

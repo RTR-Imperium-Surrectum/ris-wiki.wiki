@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[3 settlements](#starting-settlements)**
 - capital **[Numantia](/Tarnholm/ris-wiki/wiki/settlements-Numantia)**
-- **9,200** people
+- **9,200** manpower
 - **[3 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -44,9 +44,9 @@
 
 ## Starting settlements
 
-Arevaci begins with **3 settlements** and **9,200** people.
+Arevaci begins with **3 settlements** and **9,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Numantia](/Tarnholm/ris-wiki/wiki/settlements-Numantia) **(capital)** | [Arevacia](/Tarnholm/ris-wiki/wiki/regions-Arevacia) | large town | 4,900 | 12 buildings |
 | [Uxama](/Tarnholm/ris-wiki/wiki/settlements-Uxama) | [Arevacia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Arevacia_Septentrionalis) | town | 1,900 | 4 buildings |

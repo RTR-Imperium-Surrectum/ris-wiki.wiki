@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Tencterium](/Tarnholm/ris-wiki/wiki/settlements-Tencterium)**
-- **3,300** people
+- **3,300** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Tencteri begins with **1 settlement** and **3,300** people.
+Tencteri begins with **1 settlement** and **3,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Tencterium](/Tarnholm/ris-wiki/wiki/settlements-Tencterium) **(capital)** | [Tencteria Vetus](/Tarnholm/ris-wiki/wiki/regions-Tencteria_Vetus) | large town | 3,300 | 11 buildings |
 

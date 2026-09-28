@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Soloi-Kilikia](/Tarnholm/ris-wiki/wiki/settlements-Soloi-Kilikia)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 90%, [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) 10% · **Trade goods:** Spices ×3, Fruits ×2, Pitch, Bitumen & Tars, Slave Trade
 

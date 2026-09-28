@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Uxellodunum](/Tarnholm/ris-wiki/wiki/settlements-Uxellodunum)**
-- **2,800** people
+- **2,800** manpower
 - **[2 characters](#starting-characters)**
 - **[18 faction units](#faction-units)**
 - **[435 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Cadurci begins with **1 settlement** and **2,800** people.
+Cadurci begins with **1 settlement** and **2,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Uxellodunum](/Tarnholm/ris-wiki/wiki/settlements-Uxellodunum) **(capital)** | [Cadurcia](/Tarnholm/ris-wiki/wiki/regions-Cadurcia) | large town | 2,800 | 10 buildings |
 

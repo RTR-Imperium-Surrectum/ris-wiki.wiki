@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Persia](/Tarnholm/ris-wiki/wiki/regions-Persia)**, held at the campaign start by [Persis](/Tarnholm/ris-wiki/wiki/factions-persis) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)), **their capital**.
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 3,200 · **Buildings:** 14
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 3,200 · **Buildings:** 14
 
 </div>
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Apteraia](/Tarnholm/ris-wiki/wiki/regions-Apteraia)**, held at the campaign start by [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,400 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,400 · **Buildings:** 10
 
 </div>
 

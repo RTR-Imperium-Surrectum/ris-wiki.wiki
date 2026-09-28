@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Asculum](/Tarnholm/ris-wiki/wiki/settlements-Asculum)**
-- **3,900** people
+- **3,900** manpower
 - **[2 characters](#starting-characters)**
 - **[10 faction units](#faction-units)**
 - **[435 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Picentes begins with **1 settlement** and **3,900** people.
+Picentes begins with **1 settlement** and **3,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Asculum](/Tarnholm/ris-wiki/wiki/settlements-Asculum) **(capital)** | [Picenum](/Tarnholm/ris-wiki/wiki/regions-Picenum) | large town | 3,900 | 12 buildings |
 

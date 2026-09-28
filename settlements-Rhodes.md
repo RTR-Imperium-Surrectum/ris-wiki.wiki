@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos)**, held at the campaign start by [Rhodes](/Tarnholm/ris-wiki/wiki/factions-rhodes) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Population:** 8,600 · **Buildings:** 13
+**Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Manpower:** 8,600 · **Buildings:** 13
 
 </div>
 

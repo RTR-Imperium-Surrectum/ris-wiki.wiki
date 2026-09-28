@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Oppidum Gutarum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Gutarum)**, held at the campaign start by [Gauts](/Tarnholm/ris-wiki/wiki/factions-gauts) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 100% · **Trade goods:** Sheep ×2, Stone
 

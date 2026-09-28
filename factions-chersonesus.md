@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Chersonesos](/Tarnholm/ris-wiki/wiki/settlements-Chersonesos)**
-- **5,200** people
+- **5,200** manpower
 - **[4 characters](#starting-characters)**
 - **[13 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Chersonesus begins with **2 settlements** and **5,200** people.
+Chersonesus begins with **2 settlements** and **5,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Chersonesos](/Tarnholm/ris-wiki/wiki/settlements-Chersonesos) **(capital)** | [Mikra Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Mikra_Chersonesos) | large town | 3,200 | 13 buildings |
 | [Kerkinitis](/Tarnholm/ris-wiki/wiki/settlements-Kerkinitis) | [Hesperos Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Chersonesos) | town | 2,000 | 8 buildings |

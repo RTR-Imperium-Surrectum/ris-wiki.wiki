@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Thugga](/Tarnholm/ris-wiki/wiki/settlements-Thugga)**, held at the campaign start by [Massylii](/Tarnholm/ris-wiki/wiki/factions-massylii) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 70%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 30% · **Trade goods:** Olives ×2, Livestock, Stone
 

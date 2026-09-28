@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/delmato_pannonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Delmium](/Tarnholm/ris-wiki/wiki/settlements-Delmium)**
-- **4,900** people
+- **4,900** manpower
 - **[3 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Delmatae begins with **2 settlements** and **4,900** people.
+Delmatae begins with **2 settlements** and **4,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Delmium](/Tarnholm/ris-wiki/wiki/settlements-Delmium) **(capital)** | [Delmatia](/Tarnholm/ris-wiki/wiki/regions-Delmatia) | large town | 3,100 | 10 buildings |
 | [Promona](/Tarnholm/ris-wiki/wiki/settlements-Promona) | [Ditionia](/Tarnholm/ris-wiki/wiki/regions-Ditionia) | town | 1,800 | 4 buildings |

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Odessia](/Tarnholm/ris-wiki/wiki/regions-Odessia)**, held at the campaign start by [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,100 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 4,100 · **Buildings:** 10
 
 </div>
 

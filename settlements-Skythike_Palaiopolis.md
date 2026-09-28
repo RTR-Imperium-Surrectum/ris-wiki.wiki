@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Megale Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Megale_Chersonesos)**, held at the campaign start by [Royal Scythians](/Tarnholm/ris-wiki/wiki/factions-royal_scythians) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,800 · **Buildings:** 7
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,800 · **Buildings:** 7
 
 </div>
 

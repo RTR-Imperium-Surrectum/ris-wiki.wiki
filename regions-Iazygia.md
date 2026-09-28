@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Kremnoi](/Tarnholm/ris-wiki/wiki/settlements-Kremnoi)**, held at the campaign start by [Iazyges](/Tarnholm/ris-wiki/wiki/factions-iazyges) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 100% · **Trade goods:** Livestock ×2, Slave Trade ×2, Grain, Salt
 

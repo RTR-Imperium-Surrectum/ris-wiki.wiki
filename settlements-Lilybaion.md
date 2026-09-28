@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Epikrateia](/Tarnholm/ris-wiki/wiki/regions-Epikrateia)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,000 · **Buildings:** 14
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 6,000 · **Buildings:** 14
 
 </div>
 

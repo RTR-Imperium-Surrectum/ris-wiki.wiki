@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian)
 - **[115 settlements](#starting-settlements)**
 - capital **[Seleucia](/Tarnholm/ris-wiki/wiki/settlements-Seleucia)**
-- **353,900** people
+- **353,900** manpower
 - **[120 characters](#starting-characters)**
 - **[27 faction units](#faction-units)**
 - **[438 regional units](#regional-units)**
@@ -50,9 +50,9 @@
 
 ## Starting settlements
 
-Seleucid Empire begins with **115 settlements** and **353,900** people.
+Seleucid Empire begins with **115 settlements** and **353,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Seleucia](/Tarnholm/ris-wiki/wiki/settlements-Seleucia) **(capital)** | [Mesopotamia](/Tarnholm/ris-wiki/wiki/regions-Mesopotamia) | huge city | 16,000 | 16 buildings |
 | [Antioch](/Tarnholm/ris-wiki/wiki/settlements-Antioch) | [Syria](/Tarnholm/ris-wiki/wiki/regions-Syria) | huge city | 15,000 | 13 buildings |

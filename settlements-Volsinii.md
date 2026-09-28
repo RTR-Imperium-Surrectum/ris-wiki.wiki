@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Velzna](/Tarnholm/ris-wiki/wiki/regions-Velzna)**, held at the campaign start by [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 5,200 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 5,200 · **Buildings:** 10
 
 </div>
 

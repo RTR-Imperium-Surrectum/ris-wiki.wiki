@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Hygreis](/Tarnholm/ris-wiki/wiki/settlements-Hygreis)**
-- **2,900** people
+- **2,900** manpower
 - **[2 characters](#starting-characters)**
 - **[12 faction units](#faction-units)**
 - **[438 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Rhoxolani begins with **1 settlement** and **2,900** people.
+Rhoxolani begins with **1 settlement** and **2,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Hygreis](/Tarnholm/ris-wiki/wiki/settlements-Hygreis) **(capital)** | [Rhoxolania](/Tarnholm/ris-wiki/wiki/regions-Rhoxolania) | large town | 2,900 | 12 buildings |
 

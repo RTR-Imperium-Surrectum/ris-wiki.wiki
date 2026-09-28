@@ -4,18 +4,18 @@
 
 [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < **Huge city**
 
-A settlement reaches this size at a population of **27,000**. It is rung **6** of 6, above Large city.
+A settlement reaches this size at a manpower of **27,000**. It is rung **6** of 6, above Large city.
 
 
 ## What it takes to reach it, and what holds it there
 
-| | Population |
+| | Manpower |
 |---|---:|
-| Population needed to reach it | **27,000** |
+| Manpower needed to reach it | **27,000** |
 | Floor | **400** |
 | Overcrowding starts | **60,000** |
 | Squalour doubles | **40,000** |
-| Base population | **18,000** |
+| Base manpower | **18,000** |
 
 These numbers are the same for every culture.
 
@@ -79,7 +79,7 @@ At the start of the campaign **4** of the 1,305 settlements are this size, 0.3% 
 <details>
 <summary>Every settlement that begins at this size (4)</summary>
 
-| Settlement | Held by | Population | Buildings |
+| Settlement | Held by | Manpower | Buildings |
 |---|---|---:|---:|
 | [Alexandria](/Tarnholm/ris-wiki/wiki/settlements-Alexandria) ★ | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 20,000 | 16 |
 | [Antioch](/Tarnholm/ris-wiki/wiki/settlements-Antioch) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 15,000 | 13 |

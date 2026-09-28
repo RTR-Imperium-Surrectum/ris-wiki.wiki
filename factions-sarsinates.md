@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Sarsina](/Tarnholm/ris-wiki/wiki/settlements-Sarsina)**
-- **3,200** people
+- **3,200** manpower
 - **[2 characters](#starting-characters)**
 - **[11 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Sarsinates begins with **1 settlement** and **3,200** people.
+Sarsinates begins with **1 settlement** and **3,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Sarsina](/Tarnholm/ris-wiki/wiki/settlements-Sarsina) **(capital)** | [Sassinia](/Tarnholm/ris-wiki/wiki/regions-Sassinia) | large town | 3,200 | 12 buildings |
 

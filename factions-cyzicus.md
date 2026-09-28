@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Kyzikos](/Tarnholm/ris-wiki/wiki/settlements-Kyzikos)**
-- **4,500** people
+- **4,500** manpower
 - **[3 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Cyzicus begins with **1 settlement** and **4,500** people.
+Cyzicus begins with **1 settlement** and **4,500** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Kyzikos](/Tarnholm/ris-wiki/wiki/settlements-Kyzikos) **(capital)** | [Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos) | city | 4,500 | 14 buildings |
 

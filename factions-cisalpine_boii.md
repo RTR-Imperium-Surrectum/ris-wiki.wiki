@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Bononia](/Tarnholm/ris-wiki/wiki/settlements-Bononia)**
-- **11,800** people
+- **11,800** manpower
 - **[2 characters](#starting-characters)**
 - **[20 faction units](#faction-units)**
 - **[430 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Cisalpine Boii begins with **2 settlements** and **11,800** people.
+Cisalpine Boii begins with **2 settlements** and **11,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Bononia](/Tarnholm/ris-wiki/wiki/settlements-Bononia) **(capital)** | [Boia](/Tarnholm/ris-wiki/wiki/regions-Boia) | city | 6,800 | 13 buildings |
 | [Mutina](/Tarnholm/ris-wiki/wiki/settlements-Mutina) | [Boia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Boia_Occidentalis) | large town | 5,000 | 12 buildings |

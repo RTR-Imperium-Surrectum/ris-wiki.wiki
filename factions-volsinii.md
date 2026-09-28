@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Volsinii](/Tarnholm/ris-wiki/wiki/settlements-Volsinii)**
-- **5,200** people
+- **5,200** manpower
 - **[2 characters](#starting-characters)**
 - **[13 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -46,9 +46,9 @@
 
 ## Starting settlements
 
-Volsinii begins with **1 settlement** and **5,200** people.
+Volsinii begins with **1 settlement** and **5,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Volsinii](/Tarnholm/ris-wiki/wiki/settlements-Volsinii) **(capital)** | [Velzna](/Tarnholm/ris-wiki/wiki/regions-Velzna) | large town | 5,200 | 10 buildings |
 

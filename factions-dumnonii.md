@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[3 settlements](#starting-settlements)**
 - capital **[Castrum Dumnoniorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Dumnoniorum)**
-- **5,900** people
+- **5,900** manpower
 - **[2 characters](#starting-characters)**
 - **[13 faction units](#faction-units)**
 - **[437 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Dumnonii begins with **3 settlements** and **5,900** people.
+Dumnonii begins with **3 settlements** and **5,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Castrum Dumnoniorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Dumnoniorum) **(capital)** | [Dumnonia](/Tarnholm/ris-wiki/wiki/regions-Dumnonia) | large town | 1,800 | 11 buildings |
 | [Oppidum Dumnoniorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Dumnoniorum) | [Dumnonia Occidentalis](/Tarnholm/ris-wiki/wiki/regions-Dumnonia_Occidentalis) | large town | 2,200 | 11 buildings |

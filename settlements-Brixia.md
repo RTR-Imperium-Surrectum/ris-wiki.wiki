@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Cenomania](/Tarnholm/ris-wiki/wiki/regions-Cenomania)**, held at the campaign start by [Cenomani](/Tarnholm/ris-wiki/wiki/factions-cenomani) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,300 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 4,300 · **Buildings:** 11
 
 </div>
 

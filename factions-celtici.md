@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Ebora](/Tarnholm/ris-wiki/wiki/settlements-Ebora)**
-- **4,800** people
+- **4,800** manpower
 - **[2 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Celtici begins with **2 settlements** and **4,800** people.
+Celtici begins with **2 settlements** and **4,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Ebora](/Tarnholm/ris-wiki/wiki/settlements-Ebora) **(capital)** | [Celticia](/Tarnholm/ris-wiki/wiki/regions-Celticia) | large town | 2,600 | 12 buildings |
 | [Nertobriga Celticorum](/Tarnholm/ris-wiki/wiki/settlements-Nertobriga_Celticorum) | [Celticia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Celticia_Orientalis) | town | 2,200 | 3 buildings |

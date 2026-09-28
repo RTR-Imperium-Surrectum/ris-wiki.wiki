@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Bastetania Maritima](/Tarnholm/ris-wiki/wiki/regions-Bastetania_Maritima)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,300 · **Buildings:** 7
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,300 · **Buildings:** 7
 
 </div>
 

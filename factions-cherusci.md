@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Ascalingium](/Tarnholm/ris-wiki/wiki/settlements-Ascalingium)**
-- **2,900** people
+- **2,900** manpower
 - **[2 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[441 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Cherusci begins with **1 settlement** and **2,900** people.
+Cherusci begins with **1 settlement** and **2,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Ascalingium](/Tarnholm/ris-wiki/wiki/settlements-Ascalingium) **(capital)** | [Cheruscia](/Tarnholm/ris-wiki/wiki/regions-Cheruscia) | large town | 2,900 | 9 buildings |
 

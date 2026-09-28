@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Aitolia](/Tarnholm/ris-wiki/wiki/regions-Aitolia)**, held at the campaign start by [Aetolian League](/Tarnholm/ris-wiki/wiki/factions-aetolia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,500 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,500 · **Buildings:** 11
 
 </div>
 

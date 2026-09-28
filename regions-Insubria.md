@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Mediolanum](/Tarnholm/ris-wiki/wiki/settlements-Mediolanum)**, held at the campaign start by [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Livestock ×3, Fruits ×2, Grain ×2, Horses ×2, Glass
 

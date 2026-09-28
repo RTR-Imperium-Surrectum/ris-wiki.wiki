@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
 - **[3 settlements](#starting-settlements)**
 - capital **[Emporion](/Tarnholm/ris-wiki/wiki/settlements-Emporion)**
-- **11,100** people
+- **11,100** manpower
 - **[4 characters](#starting-characters)**
 - **[12 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -46,9 +46,9 @@
 
 ## Starting settlements
 
-Emporion begins with **3 settlements** and **11,100** people.
+Emporion begins with **3 settlements** and **11,100** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Emporion](/Tarnholm/ris-wiki/wiki/settlements-Emporion) **(capital)** | [Emporitia](/Tarnholm/ris-wiki/wiki/regions-Emporitia) | large town | 5,200 | 12 buildings |
 | [Rhode](/Tarnholm/ris-wiki/wiki/settlements-Rhode) | [Rhodetia](/Tarnholm/ris-wiki/wiki/regions-Rhodetia) | town | 3,000 | 5 buildings |

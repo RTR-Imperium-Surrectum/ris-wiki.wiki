@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Chattenia](/Tarnholm/ris-wiki/wiki/regions-Chattenia)**, held at the campaign start by [Gerrha](/Tarnholm/ris-wiki/wiki/factions-gerrha) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,400 · **Buildings:** 6
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,400 · **Buildings:** 6
 
 </div>
 

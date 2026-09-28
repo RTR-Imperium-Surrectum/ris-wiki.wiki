@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Kushi](/Tarnholm/ris-wiki/wiki/settlements-Kushi)**
-- **3,800** people
+- **3,800** manpower
 - **[2 characters](#starting-characters)**
 - **[10 faction units](#faction-units)**
 - **[438 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Kucha begins with **1 settlement** and **3,800** people.
+Kucha begins with **1 settlement** and **3,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Kushi](/Tarnholm/ris-wiki/wiki/settlements-Kushi) **(capital)** | [Gusan](/Tarnholm/ris-wiki/wiki/regions-Gusan) | large town | 3,800 | 11 buildings |
 

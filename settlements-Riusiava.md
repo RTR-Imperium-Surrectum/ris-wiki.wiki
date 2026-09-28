@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Rauracia-Latobrigia](/Tarnholm/ris-wiki/wiki/regions-Rauracia-Latobrigia)**, held at the campaign start by [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,800 · **Buildings:** 4
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,800 · **Buildings:** 4
 
 </div>
 

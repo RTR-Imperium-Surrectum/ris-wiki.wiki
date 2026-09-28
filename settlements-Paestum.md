@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Poseidonia](/Tarnholm/ris-wiki/wiki/regions-Poseidonia)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,400 · **Buildings:** 14
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,400 · **Buildings:** 14
 
 </div>
 

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[4 settlements](#starting-settlements)**
 - capital **[Eburodunum-Boihaemum](/Tarnholm/ris-wiki/wiki/settlements-Eburodunum-Boihaemum)**
-- **11,700** people
+- **11,700** manpower
 - **[2 characters](#starting-characters)**
 - **[20 faction units](#faction-units)**
 - **[430 regional units](#regional-units)**
@@ -46,9 +46,9 @@
 
 ## Starting settlements
 
-Boii begins with **4 settlements** and **11,700** people.
+Boii begins with **4 settlements** and **11,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Eburodunum-Boihaemum](/Tarnholm/ris-wiki/wiki/settlements-Eburodunum-Boihaemum) **(capital)** | [Boihaemum](/Tarnholm/ris-wiki/wiki/regions-Boihaemum) | large town | 4,600 | 12 buildings |
 | [Singone](/Tarnholm/ris-wiki/wiki/settlements-Singone) | [Boihaemum Orientale](/Tarnholm/ris-wiki/wiki/regions-Boihaemum_Orientale) | large town | 2,500 | 9 buildings |

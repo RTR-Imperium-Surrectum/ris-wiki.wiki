@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Treverium](/Tarnholm/ris-wiki/wiki/settlements-Treverium)**
-- **5,200** people
+- **5,200** manpower
 - **[2 characters](#starting-characters)**
 - **[20 faction units](#faction-units)**
 - **[430 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Treveri begins with **2 settlements** and **5,200** people.
+Treveri begins with **2 settlements** and **5,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Treverium](/Tarnholm/ris-wiki/wiki/settlements-Treverium) **(capital)** | [Treveria](/Tarnholm/ris-wiki/wiki/regions-Treveria) | large town | 2,000 | 11 buildings |
 | [Oppidum Treverorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Treverorum) | [Treveria Orientalis](/Tarnholm/ris-wiki/wiki/regions-Treveria_Orientalis) | large town | 3,200 | 10 buildings |

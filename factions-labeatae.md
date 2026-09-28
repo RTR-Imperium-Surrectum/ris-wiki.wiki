@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/illyrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Skodra](/Tarnholm/ris-wiki/wiki/settlements-Skodra)**
-- **5,700** people
+- **5,700** manpower
 - **[3 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Labeatae begins with **2 settlements** and **5,700** people.
+Labeatae begins with **2 settlements** and **5,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Skodra](/Tarnholm/ris-wiki/wiki/settlements-Skodra) **(capital)** | [Labeataia](/Tarnholm/ris-wiki/wiki/regions-Labeataia) | large town | 3,800 | 11 buildings |
 | [Meteon](/Tarnholm/ris-wiki/wiki/settlements-Meteon) | [Boreia Labeataia](/Tarnholm/ris-wiki/wiki/regions-Boreios_Labeataia) | town | 1,900 | 3 buildings |

@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Naukratis](/Tarnholm/ris-wiki/wiki/settlements-Naukratis)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 30%, [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 30%, [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) 20%, [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) 10%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 10% · **Trade goods:** Pottery ×3, Papyrus ×2, Salt ×2, Hemp
 

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Venicum](/Tarnholm/ris-wiki/wiki/settlements-Venicum)**
-- **2,300** people
+- **2,300** manpower
 - **[2 characters](#starting-characters)**
 - **[18 faction units](#faction-units)**
 - **[435 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Corsi begins with **1 settlement** and **2,300** people.
+Corsi begins with **1 settlement** and **2,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Venicum](/Tarnholm/ris-wiki/wiki/settlements-Venicum) **(capital)** | [Corsica](/Tarnholm/ris-wiki/wiki/regions-Corsica) | large town | 2,300 | 11 buildings |
 

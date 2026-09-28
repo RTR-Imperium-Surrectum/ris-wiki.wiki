@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Kapidaua](/Tarnholm/ris-wiki/wiki/settlements-Kapidaua)**
-- **2,700** people
+- **2,700** manpower
 - **[2 characters](#starting-characters)**
 - **[14 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Crobyzi begins with **1 settlement** and **2,700** people.
+Crobyzi begins with **1 settlement** and **2,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Kapidaua](/Tarnholm/ris-wiki/wiki/settlements-Kapidaua) **(capital)** | [Krobyzia](/Tarnholm/ris-wiki/wiki/regions-Krobyzia) | large town | 2,700 | 10 buildings |
 

@@ -4,18 +4,18 @@
 
 [Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < **Large town** < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city)
 
-A settlement reaches this size at a population of **4,000**. It is rung **3** of 6, above Town and below City.
+A settlement reaches this size at a manpower of **4,000**. It is rung **3** of 6, above Town and below City.
 
 
 ## What it takes to reach it, and what holds it there
 
-| | Population |
+| | Manpower |
 |---|---:|
-| Population needed to reach it | **4,000** |
+| Manpower needed to reach it | **4,000** |
 | Floor | **400** |
 | Overcrowding starts | **16,000** |
 | Squalour doubles | **9,000** |
-| Base population | **4,000** |
+| Base manpower | **4,000** |
 
 These numbers are the same for every culture.
 
@@ -328,7 +328,7 @@ At the start of the campaign **481** of the 1,305 settlements are this size, 36.
 <details>
 <summary>Every settlement that begins at this size (481)</summary>
 
-| Settlement | Held by | Population | Buildings |
+| Settlement | Held by | Manpower | Buildings |
 |---|---|---:|---:|
 | [Abdera-Thraike](/Tarnholm/ris-wiki/wiki/settlements-Abdera-Thraike) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,800 | 7 |
 | [Abydos](/Tarnholm/ris-wiki/wiki/settlements-Abydos) | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 2,800 | 10 |

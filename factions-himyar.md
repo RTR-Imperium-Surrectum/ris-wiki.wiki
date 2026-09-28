@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab)
 - **[3 settlements](#starting-settlements)**
 - capital **[Sapphar](/Tarnholm/ris-wiki/wiki/settlements-Sapphar)**
-- **5,900** people
+- **5,900** manpower
 - **[2 characters](#starting-characters)**
 - **[20 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Himyar begins with **3 settlements** and **5,900** people.
+Himyar begins with **3 settlements** and **5,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Sapphar](/Tarnholm/ris-wiki/wiki/settlements-Sapphar) **(capital)** | [Homeritis](/Tarnholm/ris-wiki/wiki/regions-Homeritis) | large town | 2,000 | 9 buildings |
 | [Mesala](/Tarnholm/ris-wiki/wiki/settlements-Mesala) | [Anatolike Homeritis](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Homeritis) | town | 2,000 | 5 buildings |

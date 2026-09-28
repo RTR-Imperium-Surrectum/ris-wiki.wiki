@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Chalkis-Libanos](/Tarnholm/ris-wiki/wiki/settlements-Chalkis-Libanos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 60%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 30%, [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 10% · **Trade goods:** Sheep ×2, Timber ×2, Copper, Livestock
 

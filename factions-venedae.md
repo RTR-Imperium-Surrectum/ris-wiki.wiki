@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Venedium](/Tarnholm/ris-wiki/wiki/settlements-Venedium)**
-- **2,300** people
+- **2,300** manpower
 - **[2 characters](#starting-characters)**
 - **[4 faction units](#faction-units)**
 - **[441 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Venedae begins with **1 settlement** and **2,300** people.
+Venedae begins with **1 settlement** and **2,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Venedium](/Tarnholm/ris-wiki/wiki/settlements-Venedium) **(capital)** | [Venedia](/Tarnholm/ris-wiki/wiki/regions-Venedia) | large town | 2,300 | 11 buildings |
 

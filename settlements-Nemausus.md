@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Arecomicia](/Tarnholm/ris-wiki/wiki/regions-Arecomicia)**, held at the campaign start by [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 6,000 · **Buildings:** 13
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 6,000 · **Buildings:** 13
 
 </div>
 

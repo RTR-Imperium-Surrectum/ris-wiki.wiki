@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Usipetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Usipetia_Vetus)**, held at the campaign start by [Usipetes](/Tarnholm/ris-wiki/wiki/factions-usipetes) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,000 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,000 · **Buildings:** 11
 
 </div>
 

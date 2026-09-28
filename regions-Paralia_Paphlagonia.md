@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Koloussa](/Tarnholm/ris-wiki/wiki/settlements-Koloussa)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 65%, [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) 35% · **Trade goods:** Coal ×2, Pitch, Bitumen & Tars ×2, Timber ×2, Fish
 

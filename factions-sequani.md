@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[3 settlements](#starting-settlements)**
 - capital **[Vesontio](/Tarnholm/ris-wiki/wiki/settlements-Vesontio)**
-- **8,000** people
+- **8,000** manpower
 - **[2 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Sequani begins with **3 settlements** and **8,000** people.
+Sequani begins with **3 settlements** and **8,000** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Vesontio](/Tarnholm/ris-wiki/wiki/settlements-Vesontio) **(capital)** | [Sequania](/Tarnholm/ris-wiki/wiki/regions-Sequania) | large town | 3,000 | 12 buildings |
 | [Brenodurum](/Tarnholm/ris-wiki/wiki/settlements-Brenodurum) | [Sequania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Sequania_Meridionalis) | large town | 3,200 | 9 buildings |

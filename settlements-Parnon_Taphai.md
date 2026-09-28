@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Parnia](/Tarnholm/ris-wiki/wiki/regions-Parnia)**, held at the campaign start by [Parni](/Tarnholm/ris-wiki/wiki/factions-parni) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,400 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 4,400 · **Buildings:** 9
 
 </div>
 

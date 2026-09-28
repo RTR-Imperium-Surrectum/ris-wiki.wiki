@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Pisatis](/Tarnholm/ris-wiki/wiki/regions-Pisatis)**, held at the campaign start by [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 7
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,900 · **Buildings:** 7
 
 </div>
 

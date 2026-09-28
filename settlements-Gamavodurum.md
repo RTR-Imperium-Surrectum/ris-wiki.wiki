@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Noricum Occidentale](/Tarnholm/ris-wiki/wiki/regions-Noricum_Occidentale)**, held at the campaign start by [Norici](/Tarnholm/ris-wiki/wiki/factions-norici) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,000 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,000 · **Buildings:** 5
 
 </div>
 

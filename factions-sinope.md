@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ionian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Sinope](/Tarnholm/ris-wiki/wiki/settlements-Sinope)**
-- **6,800** people
+- **6,800** manpower
 - **[4 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Sinope begins with **1 settlement** and **6,800** people.
+Sinope begins with **1 settlement** and **6,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Sinope](/Tarnholm/ris-wiki/wiki/settlements-Sinope) **(capital)** | [Sinopeia](/Tarnholm/ris-wiki/wiki/regions-Sinopeia) | city | 6,800 | 12 buildings |
 

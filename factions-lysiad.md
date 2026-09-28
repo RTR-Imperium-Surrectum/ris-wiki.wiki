@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/macedonian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Synnada](/Tarnholm/ris-wiki/wiki/settlements-Synnada)**
-- **3,600** people
+- **3,600** manpower
 - **[5 characters](#starting-characters)**
 - **[21 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Lysiad Kingdom begins with **1 settlement** and **3,600** people.
+Lysiad Kingdom begins with **1 settlement** and **3,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Synnada](/Tarnholm/ris-wiki/wiki/settlements-Synnada) **(capital)** | [Synnadia](/Tarnholm/ris-wiki/wiki/regions-Synnadia) | large town | 3,600 | 11 buildings |
 

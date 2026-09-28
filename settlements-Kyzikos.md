@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Arktonnesos](/Tarnholm/ris-wiki/wiki/regions-Arktonnesos)**, held at the campaign start by [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 4,500 · **Buildings:** 14
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 4,500 · **Buildings:** 14
 
 </div>
 

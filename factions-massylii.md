@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/libyan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan)
 - **[2 settlements](#starting-settlements)**
 - capital **[Thugga](/Tarnholm/ris-wiki/wiki/settlements-Thugga)**
-- **5,000** people
+- **5,000** manpower
 - **[3 characters](#starting-characters)**
 - **[12 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -46,9 +46,9 @@
 
 ## Starting settlements
 
-Massylii begins with **2 settlements** and **5,000** people.
+Massylii begins with **2 settlements** and **5,000** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Thugga](/Tarnholm/ris-wiki/wiki/settlements-Thugga) **(capital)** | [Tobgaxag](/Tarnholm/ris-wiki/wiki/regions-Tobgaxag) | large town | 3,000 | 11 buildings |
 | [Zama](/Tarnholm/ris-wiki/wiki/settlements-Zama) | [Zama Meizon](/Tarnholm/ris-wiki/wiki/regions-Zama_Meizon) | town | 2,000 | 4 buildings |

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iranian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Persepolis](/Tarnholm/ris-wiki/wiki/settlements-Persepolis)**
-- **6,200** people
+- **6,200** manpower
 - **[2 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Persis begins with **2 settlements** and **6,200** people.
+Persis begins with **2 settlements** and **6,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Persepolis](/Tarnholm/ris-wiki/wiki/settlements-Persepolis) **(capital)** | [Persia](/Tarnholm/ris-wiki/wiki/regions-Persia) | city | 3,200 | 14 buildings |
 | [Pasargadai](/Tarnholm/ris-wiki/wiki/settlements-Pasargadai) | [Pasargadaia-Kyrtia](/Tarnholm/ris-wiki/wiki/regions-Pasargadaia-Kyrtia) | large town | 3,000 | 11 buildings |

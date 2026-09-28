@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Acervo](/Tarnholm/ris-wiki/wiki/settlements-Acervo)**, held at the campaign start by [Taurisci](/Tarnholm/ris-wiki/wiki/factions-taurisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Amber ×2, Honey, Pitch, Bitumen & Tars
 

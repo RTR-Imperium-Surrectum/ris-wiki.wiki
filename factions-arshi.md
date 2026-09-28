@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/scythian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Arshi](/Tarnholm/ris-wiki/wiki/settlements-Arshi)**
-- **3,200** people
+- **3,200** manpower
 - **[2 characters](#starting-characters)**
 - **[10 faction units](#faction-units)**
 - **[438 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Arshi begins with **1 settlement** and **3,200** people.
+Arshi begins with **1 settlement** and **3,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Arshi](/Tarnholm/ris-wiki/wiki/settlements-Arshi) **(capital)** | [Agni](/Tarnholm/ris-wiki/wiki/regions-Agni) | large town | 3,200 | 9 buildings |
 

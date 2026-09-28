@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Laodikeia-Katakekaumene](/Tarnholm/ris-wiki/wiki/settlements-Laodikeia-Katakekaumene)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Lycaonian](/Tarnholm/ris-wiki/wiki/religions-lycaonian) 80%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 20% · **Trade goods:** Flax ×2, Copper, Dyes
 

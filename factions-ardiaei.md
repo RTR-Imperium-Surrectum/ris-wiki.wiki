@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/illyrian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Rhizon](/Tarnholm/ris-wiki/wiki/settlements-Rhizon)**
-- **5,200** people
+- **5,200** manpower
 - **[5 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -48,9 +48,9 @@
 
 ## Starting settlements
 
-Ardiaei begins with **2 settlements** and **5,200** people.
+Ardiaei begins with **2 settlements** and **5,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Rhizon](/Tarnholm/ris-wiki/wiki/settlements-Rhizon) **(capital)** | [Ardiaia](/Tarnholm/ris-wiki/wiki/regions-Ardiaia) | large town | 3,300 | 12 buildings |
 | [Narenson Teichos](/Tarnholm/ris-wiki/wiki/settlements-Narenson_Teichos) | [Narensia](/Tarnholm/ris-wiki/wiki/regions-Narensia) | town | 1,900 | 3 buildings |

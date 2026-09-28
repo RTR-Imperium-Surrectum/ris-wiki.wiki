@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/indian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Indian](/Tarnholm/ris-wiki/wiki/religions-indian)
 - **[15 settlements](#starting-settlements)**
 - capital **[Peukelaotis](/Tarnholm/ris-wiki/wiki/settlements-Peukelaotis)**
-- **34,200** people
+- **34,200** manpower
 - **[1 character](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Indians begins with **15 settlements** and **34,200** people.
+Indians begins with **15 settlements** and **34,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Peukelaotis](/Tarnholm/ris-wiki/wiki/settlements-Peukelaotis) **(capital)** | [Gandaritis](/Tarnholm/ris-wiki/wiki/regions-Gandaritis) | large town | 4,000 | 13 buildings |
 | [Alexandreia-Kaukasia](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Kaukasia) | [Kapisene](/Tarnholm/ris-wiki/wiki/regions-Kapisene) | city | 3,200 | 12 buildings |

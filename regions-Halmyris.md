@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Istrie](/Tarnholm/ris-wiki/wiki/settlements-Istrie)**, held at the campaign start by [Histria](/Tarnholm/ris-wiki/wiki/factions-histria) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 60%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 30%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 10% · **Trade goods:** Fish ×3, Pottery, Salt
 

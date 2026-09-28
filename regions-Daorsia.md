@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Daorson](/Tarnholm/ris-wiki/wiki/settlements-Daorson)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) 100% · **Trade goods:** Grapes ×2, Pottery
 

@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Kabyle](/Tarnholm/ris-wiki/wiki/settlements-Kabyle)**
-- **3,300** people
+- **3,300** manpower
 - **[2 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Cabyle begins with **1 settlement** and **3,300** people.
+Cabyle begins with **1 settlement** and **3,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Kabyle](/Tarnholm/ris-wiki/wiki/settlements-Kabyle) **(capital)** | [Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia) | large town | 3,300 | 10 buildings |
 

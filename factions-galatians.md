@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[6 settlements](#starting-settlements)**
 - capital **[Tektosagikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Tektosagikon_Phrourion)**
-- **13,600** people
+- **13,600** manpower
 - **[6 characters](#starting-characters)**
 - **[21 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -46,9 +46,9 @@
 
 ## Starting settlements
 
-Galatians begins with **6 settlements** and **13,600** people.
+Galatians begins with **6 settlements** and **13,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Tektosagikon Phrourion](/Tarnholm/ris-wiki/wiki/settlements-Tektosagikon_Phrourion) **(capital)** | [Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Tektosagia) | large town | 2,000 | 10 buildings |
 | [Ankyra](/Tarnholm/ris-wiki/wiki/settlements-Ankyra) | [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) | town | 3,000 | 7 buildings |

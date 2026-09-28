@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Minoa](/Tarnholm/ris-wiki/wiki/regions-Minoa)**, held at the campaign start by [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,700 · **Buildings:** 12
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 4,700 · **Buildings:** 12
 
 </div>
 

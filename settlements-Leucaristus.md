@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Naharvalia](/Tarnholm/ris-wiki/wiki/regions-Naharvalia)**, held at the campaign start by [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 2,800 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 2,800 · **Buildings:** 10
 
 </div>
 

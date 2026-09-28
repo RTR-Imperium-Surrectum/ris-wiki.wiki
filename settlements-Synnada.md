@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Synnadia](/Tarnholm/ris-wiki/wiki/regions-Synnadia)**, held at the campaign start by [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,600 · **Buildings:** 11
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,600 · **Buildings:** 11
 
 </div>
 

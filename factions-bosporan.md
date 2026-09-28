@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/bosporan.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan)
 - **[8 settlements](#starting-settlements)**
 - capital **[Pantikapaion](/Tarnholm/ris-wiki/wiki/settlements-Pantikapaion)**
-- **21,900** people
+- **21,900** manpower
 - **[9 characters](#starting-characters)**
 - **[24 faction units](#faction-units)**
 - **[426 regional units](#regional-units)**
@@ -46,9 +46,9 @@
 
 ## Starting settlements
 
-Bosporans begins with **8 settlements** and **21,900** people.
+Bosporans begins with **8 settlements** and **21,900** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Pantikapaion](/Tarnholm/ris-wiki/wiki/settlements-Pantikapaion) **(capital)** | [Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/regions-Kimmerikos_Bosporos) | city | 5,000 | 14 buildings |
 | [Phanagoreia](/Tarnholm/ris-wiki/wiki/settlements-Phanagoreia) | [Phanagoreion](/Tarnholm/ris-wiki/wiki/regions-Phanagoreion) | large town | 3,700 | 11 buildings |

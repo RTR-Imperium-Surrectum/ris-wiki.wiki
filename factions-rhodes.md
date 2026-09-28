@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
 - **[2 settlements](#starting-settlements)**
 - capital **[Rhodes](/Tarnholm/ris-wiki/wiki/settlements-Rhodes)**
-- **10,600** people
+- **10,600** manpower
 - **[4 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -70,9 +70,9 @@
 
 ## Starting settlements
 
-Rhodes begins with **2 settlements** and **10,600** people.
+Rhodes begins with **2 settlements** and **10,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Rhodes](/Tarnholm/ris-wiki/wiki/settlements-Rhodes) **(capital)** | [Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodos) | large city | 8,600 | 13 buildings |
 | [Lindos](/Tarnholm/ris-wiki/wiki/settlements-Lindos) | [Notios Rhodos](/Tarnholm/ris-wiki/wiki/regions-Notios_Rhodos) | town | 2,000 | 6 buildings |

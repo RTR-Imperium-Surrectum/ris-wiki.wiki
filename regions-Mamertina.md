@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Messana](/Tarnholm/ris-wiki/wiki/settlements-Messana)**, held at the campaign start by [Mamertines](/Tarnholm/ris-wiki/wiki/factions-mamertines) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 70%, [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 30% · **Trade goods:** Grapes ×3, Timber ×2
 

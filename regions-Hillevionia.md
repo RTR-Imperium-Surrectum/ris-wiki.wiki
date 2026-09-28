@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Hillevionum](/Tarnholm/ris-wiki/wiki/settlements-Hillevionum)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 100% · **Trade goods:** Amber ×2, Fish ×2, Wild Animals ×2
 

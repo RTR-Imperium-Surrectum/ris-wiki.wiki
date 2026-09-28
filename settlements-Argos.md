@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Argolis](/Tarnholm/ris-wiki/wiki/regions-Argolis)**, held at the campaign start by [Argos](/Tarnholm/ris-wiki/wiki/factions-argos) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
-**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Population:** 4,400 · **Buildings:** 14
+**Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 4,400 · **Buildings:** 14
 
 </div>
 

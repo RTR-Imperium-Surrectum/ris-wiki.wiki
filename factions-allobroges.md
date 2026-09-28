@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[3 settlements](#starting-settlements)**
 - capital **[Vienna](/Tarnholm/ris-wiki/wiki/settlements-Vienna)**
-- **8,700** people
+- **8,700** manpower
 - **[5 characters](#starting-characters)**
 - **[19 faction units](#faction-units)**
 - **[431 regional units](#regional-units)**
@@ -44,9 +44,9 @@
 
 ## Starting settlements
 
-Allobroges begins with **3 settlements** and **8,700** people.
+Allobroges begins with **3 settlements** and **8,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Vienna](/Tarnholm/ris-wiki/wiki/settlements-Vienna) **(capital)** | [Allobrogia](/Tarnholm/ris-wiki/wiki/regions-Allobrogia) | large town | 4,800 | 12 buildings |
 | [Genava](/Tarnholm/ris-wiki/wiki/settlements-Genava) | [Lemannus Inferior](/Tarnholm/ris-wiki/wiki/regions-Lemannus_Inferior) | town | 2,100 | 3 buildings |

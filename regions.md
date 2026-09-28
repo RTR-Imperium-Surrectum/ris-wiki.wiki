@@ -10,7 +10,7 @@ population and buildings). Each has its own page.
 Size is a rung on a ladder of 6, and it decides what a settlement can build and raise;
 each one links to [what that size does](/Tarnholm/ris-wiki/wiki/sizes).
 
-| Region | Settlement | Held by | Size | Population | Goods | Buildings |
+| Region | Settlement | Held by | Size | Manpower | Goods | Buildings |
 |---|---|---|---|---:|---:|---:|
 | [Abastania](/Tarnholm/ris-wiki/wiki/regions-Abastania) | [Abastaniopolis](/Tarnholm/ris-wiki/wiki/settlements-Abastaniopolis) | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="20" height="20" style="vertical-align:middle"> Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Town](/Tarnholm/ris-wiki/wiki/sizes-town) | 1,900 | 3 | 5 |
 | [Abilene](/Tarnholm/ris-wiki/wiki/regions-Abilene) | [Abila](/Tarnholm/ris-wiki/wiki/settlements-Abila) | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/ptolemaic.png" alt="" width="20" height="20" style="vertical-align:middle"> Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | [Town](/Tarnholm/ris-wiki/wiki/sizes-town) | 1,800 | 2 | 3 |

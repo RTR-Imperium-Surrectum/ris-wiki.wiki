@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/epirote.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote)
 - **[9 settlements](#starting-settlements)**
 - capital **[Ambrakia](/Tarnholm/ris-wiki/wiki/settlements-Ambrakia)**
-- **23,700** people
+- **23,700** manpower
 - **[10 characters](#starting-characters)**
 - **[21 faction units](#faction-units)**
 - **[436 regional units](#regional-units)**
@@ -50,9 +50,9 @@
 
 ## Starting settlements
 
-Epirus begins with **9 settlements** and **23,700** people.
+Epirus begins with **9 settlements** and **23,700** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Ambrakia](/Tarnholm/ris-wiki/wiki/settlements-Ambrakia) **(capital)** | [Ambrakikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Ambrakikos_Kolpos) | large town | 4,600 | 14 buildings |
 | [Phoinike](/Tarnholm/ris-wiki/wiki/settlements-Phoinike) | [Chaonia](/Tarnholm/ris-wiki/wiki/regions-Chaonia) | large town | 3,600 | 11 buildings |

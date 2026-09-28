@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Bithynia](/Tarnholm/ris-wiki/wiki/regions-Bithynia)**, held at the campaign start by [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,800 · **Buildings:** 8
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,800 · **Buildings:** 8
 
 </div>
 

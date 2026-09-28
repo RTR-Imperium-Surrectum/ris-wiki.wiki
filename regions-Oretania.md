@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Oretum](/Tarnholm/ris-wiki/wiki/settlements-Oretum)**, held at the campaign start by [Oretani](/Tarnholm/ris-wiki/wiki/factions-oretani) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 100% · **Trade goods:** Silver ×2, Lead, Olives
 

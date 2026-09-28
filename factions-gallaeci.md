@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Bracarium](/Tarnholm/ris-wiki/wiki/settlements-Bracarium)**
-- **3,600** people
+- **3,600** manpower
 - **[2 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Gallaeci begins with **2 settlements** and **3,600** people.
+Gallaeci begins with **2 settlements** and **3,600** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Bracarium](/Tarnholm/ris-wiki/wiki/settlements-Bracarium) **(capital)** | [Bracarensia](/Tarnholm/ris-wiki/wiki/regions-Bracarensia) | large town | 2,000 | 11 buildings |
 | [Tude](/Tarnholm/ris-wiki/wiki/settlements-Tude) | [Bracarensia Septentrionalis](/Tarnholm/ris-wiki/wiki/regions-Bracarensia_Septentrionalis) | town | 1,600 | 5 buildings |

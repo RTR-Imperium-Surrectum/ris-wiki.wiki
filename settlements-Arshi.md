@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Agni](/Tarnholm/ris-wiki/wiki/regions-Agni)**, held at the campaign start by [Arshi](/Tarnholm/ris-wiki/wiki/factions-arshi) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,200 · **Buildings:** 9
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,200 · **Buildings:** 9
 
 </div>
 

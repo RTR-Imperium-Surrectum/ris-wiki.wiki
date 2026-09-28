@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/iberian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Iesso](/Tarnholm/ris-wiki/wiki/settlements-Iesso)**
-- **2,400** people
+- **2,400** manpower
 - **[2 characters](#starting-characters)**
 - **[15 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Lacetani begins with **1 settlement** and **2,400** people.
+Lacetani begins with **1 settlement** and **2,400** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Iesso](/Tarnholm/ris-wiki/wiki/settlements-Iesso) **(capital)** | [Lacetania](/Tarnholm/ris-wiki/wiki/regions-Lacetania) | large town | 2,400 | 11 buildings |
 

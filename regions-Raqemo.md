@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Petra](/Tarnholm/ris-wiki/wiki/settlements-Petra)**, held at the campaign start by [Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Incense ×4, Camels ×2, Pottery ×2, Spices ×2, Gold, Silk
 

@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Volcaea](/Tarnholm/ris-wiki/wiki/regions-Volcaea)**, held at the campaign start by [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 4,800 · **Buildings:** 10
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 4,800 · **Buildings:** 10
 
 </div>
 

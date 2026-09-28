@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/germanic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic)
 - **[1 settlement](#starting-settlements)**
 - capital **[Redintuinum](/Tarnholm/ris-wiki/wiki/settlements-Redintuinum)**
-- **2,500** people
+- **2,500** manpower
 - **[2 characters](#starting-characters)**
 - **[17 faction units](#faction-units)**
 - **[440 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Quadi begins with **1 settlement** and **2,500** people.
+Quadi begins with **1 settlement** and **2,500** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Redintuinum](/Tarnholm/ris-wiki/wiki/settlements-Redintuinum) **(capital)** | [Quadia Vetus](/Tarnholm/ris-wiki/wiki/regions-Quadia_Vetus) | large town | 2,500 | 9 buildings |
 

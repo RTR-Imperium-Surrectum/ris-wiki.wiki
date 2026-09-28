@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/dorian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Acragas](/Tarnholm/ris-wiki/wiki/settlements-Acragas)**
-- **5,200** people
+- **5,200** manpower
 - **[3 characters](#starting-characters)**
 - **[13 faction units](#faction-units)**
 - **[434 regional units](#regional-units)**
@@ -44,9 +44,9 @@
 
 ## Starting settlements
 
-Acragas begins with **1 settlement** and **5,200** people.
+Acragas begins with **1 settlement** and **5,200** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Acragas](/Tarnholm/ris-wiki/wiki/settlements-Acragas) **(capital)** | [Akragas](/Tarnholm/ris-wiki/wiki/regions-Akragas) | city | 5,200 | 15 buildings |
 

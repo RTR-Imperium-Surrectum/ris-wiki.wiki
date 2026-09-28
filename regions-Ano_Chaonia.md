@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Antigoneia-Chaonia](/Tarnholm/ris-wiki/wiki/settlements-Antigoneia-Chaonia)**, held at the campaign start by [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) 100% · **Trade goods:** Timber ×2, Honey
 

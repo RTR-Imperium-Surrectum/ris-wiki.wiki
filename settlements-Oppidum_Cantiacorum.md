@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Cantiacia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Cantiacia_Orientalis)**, held at the campaign start by [Cantiaci](/Tarnholm/ris-wiki/wiki/factions-cantiaci) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 2,300 · **Buildings:** 5
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 2,300 · **Buildings:** 5
 
 </div>
 

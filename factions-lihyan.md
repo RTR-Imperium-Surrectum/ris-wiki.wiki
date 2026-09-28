@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/arab.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Arab](/Tarnholm/ris-wiki/wiki/religions-arab)
 - **[2 settlements](#starting-settlements)**
 - capital **[Egra](/Tarnholm/ris-wiki/wiki/settlements-Egra)**
-- **3,800** people
+- **3,800** manpower
 - **[2 characters](#starting-characters)**
 - **[21 faction units](#faction-units)**
 - **[432 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Lihyan begins with **2 settlements** and **3,800** people.
+Lihyan begins with **2 settlements** and **3,800** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Egra](/Tarnholm/ris-wiki/wiki/settlements-Egra) **(capital)** | [Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia) | large town | 2,200 | 9 buildings |
 | [Ausara](/Tarnholm/ris-wiki/wiki/settlements-Ausara) | [Notia Lechienia](/Tarnholm/ris-wiki/wiki/regions-Notia_Lechienia) | town | 1,600 | 4 buildings |

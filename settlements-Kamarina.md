@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Hipparia](/Tarnholm/ris-wiki/wiki/regions-Hipparia)**, held at the campaign start by [Syracuse](/Tarnholm/ris-wiki/wiki/factions-syracuse) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
-**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Population:** 3,600 · **Buildings:** 14
+**Size:** [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) · **Manpower:** 3,600 · **Buildings:** 14
 
 </div>
 

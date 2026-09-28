@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/thracian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian)
 - **[1 settlement](#starting-settlements)**
 - capital **[Keirpara](/Tarnholm/ris-wiki/wiki/settlements-Keirpara)**
-- **3,400** people
+- **3,400** manpower
 - **[3 characters](#starting-characters)**
 - **[14 faction units](#faction-units)**
 - **[433 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Bessi begins with **1 settlement** and **3,400** people.
+Bessi begins with **1 settlement** and **3,400** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Keirpara](/Tarnholm/ris-wiki/wiki/settlements-Keirpara) **(capital)** | [Bessike](/Tarnholm/ris-wiki/wiki/regions-Bessike) | large town | 3,400 | 10 buildings |
 

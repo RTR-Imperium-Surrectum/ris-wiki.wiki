@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[4 settlements](#starting-settlements)**
 - capital **[Brigantium](/Tarnholm/ris-wiki/wiki/settlements-Brigantium)**
-- **8,000** people
+- **8,000** manpower
 - **[2 characters](#starting-characters)**
 - **[13 faction units](#faction-units)**
 - **[437 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Brigantes begins with **4 settlements** and **8,000** people.
+Brigantes begins with **4 settlements** and **8,000** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Brigantium](/Tarnholm/ris-wiki/wiki/settlements-Brigantium) **(capital)** | [Brigantia](/Tarnholm/ris-wiki/wiki/regions-Brigantia) | large town | 2,300 | 12 buildings |
 | [Castrum Itunae](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Itunae) | [Ituna Aestuarium](/Tarnholm/ris-wiki/wiki/regions-Ituna_Aestuarium) | town | 1,800 | 6 buildings |

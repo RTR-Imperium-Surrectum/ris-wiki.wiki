@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/celtic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic)
 - **[2 settlements](#starting-settlements)**
 - capital **[Castrum Cantiacorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Cantiacorum)**
-- **4,550** people
+- **4,550** manpower
 - **[2 characters](#starting-characters)**
 - **[13 faction units](#faction-units)**
 - **[437 regional units](#regional-units)**
@@ -34,9 +34,9 @@
 
 ## Starting settlements
 
-Cantiaci begins with **2 settlements** and **4,550** people.
+Cantiaci begins with **2 settlements** and **4,550** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Castrum Cantiacorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Cantiacorum) **(capital)** | [Cantiacia](/Tarnholm/ris-wiki/wiki/regions-Cantiacia) | large town | 2,250 | 11 buildings |
 | [Oppidum Cantiacorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Cantiacorum) | [Cantiacia Orientalis](/Tarnholm/ris-wiki/wiki/regions-Cantiacia_Orientalis) | town | 2,300 | 5 buildings |

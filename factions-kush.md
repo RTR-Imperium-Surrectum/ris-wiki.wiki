@@ -21,7 +21,7 @@
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/ethiopian.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian)
 - **[8 settlements](#starting-settlements)**
 - capital **[Meroe](/Tarnholm/ris-wiki/wiki/settlements-Meroe)**
-- **21,300** people
+- **21,300** manpower
 - **[4 characters](#starting-characters)**
 - **[11 faction units](#faction-units)**
 - **[437 regional units](#regional-units)**
@@ -44,9 +44,9 @@
 
 ## Starting settlements
 
-Kush begins with **8 settlements** and **21,300** people.
+Kush begins with **8 settlements** and **21,300** manpower.
 
-| Settlement | Region | Size | Population | Already built |
+| Settlement | Region | Size | Manpower | Already built |
 |---|---|---|---:|---|
 | [Meroe](/Tarnholm/ris-wiki/wiki/settlements-Meroe) **(capital)** | [Medwi](/Tarnholm/ris-wiki/wiki/regions-Medwi) | large town | 6,000 | 13 buildings |
 | [Napata](/Tarnholm/ris-wiki/wiki/settlements-Napata) | [Napa](/Tarnholm/ris-wiki/wiki/regions-Napa) | city | 3,000 | 12 buildings |

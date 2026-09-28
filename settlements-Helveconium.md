@@ -10,7 +10,7 @@
 
 The settlement of the region of **[Helveconia](/Tarnholm/ris-wiki/wiki/regions-Helveconia)**, held at the campaign start by [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)).
 
-**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Population:** 1,900 · **Buildings:** 3
+**Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,900 · **Buildings:** 3
 
 </div>
 

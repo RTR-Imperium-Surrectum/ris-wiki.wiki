@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Kyzikos](/Tarnholm/ris-wiki/wiki/settlements-Kyzikos)**, held at the campaign start by [Cyzicus](/Tarnholm/ris-wiki/wiki/factions-cyzicus) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 60%, [Mysian](/Tarnholm/ris-wiki/wiki/religions-mysian) 40% · **Trade goods:** Fish ×3, Marble ×3, Olives ×2, Pottery ×2
 

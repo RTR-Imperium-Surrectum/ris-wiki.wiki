@@ -9,7 +9,7 @@
 <div class="fmeta">
 
 **Its settlement is [Dardanopolis](/Tarnholm/ris-wiki/wiki/settlements-Dardanopolis)**, held at the campaign start by [Dardania](/Tarnholm/ris-wiki/wiki/factions-dardania) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)), **their capital**. That page has the town:
-its size, its population, what is built there and what it can raise. This one is the land.
+its size, its manpower, what is built there and what it can raise. This one is the land.
 
 **People:** [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) 100% · **Trade goods:** Lead ×3, Slave Trade ×2, Gold
 
