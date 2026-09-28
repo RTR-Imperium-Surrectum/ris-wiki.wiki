@@ -35,8 +35,8 @@ For anything you want to sort or search rather than read:
 
 | | Pages | What is on them |
 |---|---:|---|
-| [**All regions and settlements**](/Tarnholm/ris-wiki/wiki/regions) | 1,305 | Every region with its town in one sortable table. A region page is the land: terrain, climate, fertility, water, port, trade goods. A settlement page is the town: size, population, who holds it, what is built, what can be raised |
-| [**Settlement sizes**](/Tarnholm/ris-wiki/wiki/sizes) | 6 | Each rung of the ladder: the population it takes, what it first lets you build, how many start there |
+| [**All regions and settlements**](/Tarnholm/ris-wiki/wiki/regions) | 1,305 | Every region with its town in one sortable table. A region page is the land: terrain, climate, fertility, water, port, trade goods. A settlement page is the town: size, manpower, who holds it, what is built, what can be raised |
+| [**Settlement sizes**](/Tarnholm/ris-wiki/wiki/sizes) | 6 | The settlement size feature is a campaign progression mechanic where crossing specific population thresholds unlocks upgraded government buildings, which in turn allow you to construct higher-tier military and economic structures. |
 | [**Trade goods**](/Tarnholm/ris-wiki/wiki/trade-goods) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="24"> | 42 | What each good is worth, where on the map it is, who holds it, what it unlocks |
 | **Region tags** | 10 | What a region's [terrain](/Tarnholm/ris-wiki/wiki/tags-terrain), [climate](/Tarnholm/ris-wiki/wiki/tags-climate), [water source](/Tarnholm/ris-wiki/wiki/tags-irrigation), [harbour](/Tarnholm/ris-wiki/wiki/tags-ports), [recruitment zones](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones), [homeland](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland) and [fertility](/Tarnholm/ris-wiki/wiki/tags-fertility) each decide |
 | [The map](/Tarnholm/ris-wiki/wiki/map-and-regions) | — | How the density compares with vanilla |
