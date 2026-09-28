@@ -110,19 +110,19 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Special Mechanics
 
-The Bosporan Kingdom has a mercenary centre in Pantikapaion, check its Region Information Building for more details.
+The Bosporan Kingdom has a mercenary centre in [Pantikapaion](/Tarnholm/ris-wiki/wiki/settlements-Pantikapaion), check its [Region Information Building](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) for more details.
 
 ### Military reforms
 
 Bosporan Kingdom has three reforms.
 
-**Bosporan reforms 1 requirements:** Have at least 1 huge city.
+**Bosporan reforms 1 requirements:** Have at least 1 [huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city).
 
-**Unlocks:** Thureophoroi Cavalry
+**Unlocks:** [Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry)
 
 **Bosporan reforms 2 requirements:** Fight 30 battles
 
@@ -130,7 +130,7 @@ Bosporan Kingdom has three reforms.
 
 **Bosporan reforms 3 requirements:** 3 huge cities
 
-**Unlocks:** Bosporan Heavy Swordsmen
+**Unlocks:** [Bosporan Heavy Swordsmen](/Tarnholm/ris-wiki/wiki/units-bosporan_heavy_swordsmen)
 
 ## Reforms
 

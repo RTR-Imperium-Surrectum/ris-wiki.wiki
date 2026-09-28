@@ -102,11 +102,11 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Special Mechanics
 
-Achaea has a mercenary centre in Aigion, check its Region Information Building for more details.
+Achaea has a mercenary centre in [Aigion](/Tarnholm/ris-wiki/wiki/settlements-Aigion), check its [Region Information Building](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) for more details.
 
 ### Military reforms
 
@@ -114,15 +114,15 @@ Achaea has three reforms.
 
 **Achaian reforms 1 requirements:** Fight 25 battles.
 
-**Unlocks:** Megalopolitan Chalkaspides (Megalopolis only), Argive Epilektoi (Argos only) and Achaian Thorakitai.
+**Unlocks:** [Megalopolitan Chalkaspides](/Tarnholm/ris-wiki/wiki/units-megalopolitan_chalkaspides) (Megalopolis only), [Argive Epilektoi](/Tarnholm/ris-wiki/wiki/units-argive_epilektoi) (Argos only) and [Achaian Thorakitai](/Tarnholm/ris-wiki/wiki/units-achaian_thorakitai).
 
 **Achaian reforms 2 requirements:** Control 14 cities and at least 65 turns.
 
-**Unlocks:** Achaian Epilektoi Phalangites, Late Achaian Xystophoroi, Achaian Peltophoroi, Neocretan Ephebes and Achaian Thureophoroi
+**Unlocks:** [Achaian Epilektoi Phalangites](/Tarnholm/ris-wiki/wiki/units-achaian_epilektoi_phalangites), Late [Achaian Xystophoroi](/Tarnholm/ris-wiki/wiki/units-achaian_xystophoroi), [Achaian Peltophoroi](/Tarnholm/ris-wiki/wiki/units-achaian_peltophoroi), [Neocretan Ephebes](/Tarnholm/ris-wiki/wiki/units-neocretan_ephebes) and Achaian [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi)
 
-**Achaian reforms 3 requirements:** Own 1 huge city.
+**Achaian reforms 3 requirements:** Own 1 [huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city).
 
-**Unlocks:** Aspidophoroi
+**Unlocks:** [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi)
 
 ## Reforms
 

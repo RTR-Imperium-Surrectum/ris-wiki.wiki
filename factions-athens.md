@@ -101,11 +101,11 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Special Mechanics
 
-Athens has a mercenary centre in the capital, check its Region Information Building for more details.
+Athens has a mercenary centre in the capital, check its [Region Information Building](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) for more details.
 
 ### Military reforms
 
@@ -113,11 +113,11 @@ Athens has two reforms.
 
 **Athenian reforms 1 requirements:** Control 10 cities
 
-**Unlocks:** Thureophoroi
+**Unlocks:** [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi)
 
-**Athenian reforms 2 requirements:** Have at least 1 huge city.
+**Athenian reforms 2 requirements:** Have at least 1 [huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city).
 
-**Unlocks:** Athenian Tarentine Cavalry, Aspidophoroi
+**Unlocks:** Athenian Tarentine Cavalry, [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi)
 
 ## Reforms
 

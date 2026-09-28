@@ -122,19 +122,19 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Special Mechanics
 
-Epirus has a mercenary centre in Ambrakia, check its Region Information Building for more details.
+Epirus has a mercenary centre in [Ambrakia](/Tarnholm/ris-wiki/wiki/settlements-Ambrakia), check its [Region Information Building](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) for more details.
 
 ### Military reforms
 
 Epirus has one reform.
 
-**Epirote reforms requirements:** Have at least 1 huge city
+**Epirote reforms requirements:** Have at least 1 [huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city)
 
-**Unlocks:** Aspidophoroi
+**Unlocks:** [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi)
 
 ## Reforms
 

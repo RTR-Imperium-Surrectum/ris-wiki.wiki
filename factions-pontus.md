@@ -105,11 +105,11 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Special Mechanics
 
-Pontus has a mercenary centre in Amaseia, check its Region Information Building for more details.
+Pontus has a mercenary centre in [Amaseia](/Tarnholm/ris-wiki/wiki/settlements-Amaseia), check its [Region Information Building](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) for more details.
 
 ### Military reforms
 
@@ -117,13 +117,13 @@ Pontus can recruit Greek units instead of Cappadocian in Creek settlements.
 
 **Pontus reforms 1 requirements:** Own 10 ships.
 
-**Unlocks:** Galato-Pontic Epibatai
+**Unlocks:** [Galato-Pontic Epibatai](/Tarnholm/ris-wiki/wiki/units-galato_pontic_epibatai)
 
 **Pontus reforms 2 requirements:** Own 25 cities
 
-**Unlocks:** Pontic General, Pontic Hetairoi, Pontic Chalkaspides, Pontic Aspidophoroi, Pontic Thorakitai, Pontic Guards, Freedmen Phalangites and enables recruitment of AOR phalangites
+**Unlocks:** Pontic General, [Pontic Hetairoi](/Tarnholm/ris-wiki/wiki/units-pontic_hetairoi), [Pontic Chalkaspides](/Tarnholm/ris-wiki/wiki/units-pontic_chalkaspides), [Pontic Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-pontic_aspidophoroi), [Pontic Thorakitai](/Tarnholm/ris-wiki/wiki/units-pontic_thorakitai), [Pontic Guards](/Tarnholm/ris-wiki/wiki/units-pontic_guards), [Freedmen Phalangites](/Tarnholm/ris-wiki/wiki/units-freedmen_phalangites) and enables recruitment of AOR phalangites
 
-**Pontus reforms 3 requirements:** five battles against Rome
+**Pontus reforms 3 requirements:** five battles against [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii)
 
 **Unlocks:** Imitation Legionaries
 

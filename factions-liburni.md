@@ -82,13 +82,13 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Military reforms
 
-Liburnian Thureophoroi reforms requirements: Have at least 1 large city.
+[Liburnian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-liburnian_thureophoroi) reforms requirements: Have at least 1 [large city](/Tarnholm/ris-wiki/wiki/sizes-large_city).
 
-**Unlocks:** Liburnian Thureophoroi
+**Unlocks:** Liburnian [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi)
 
 ## Reforms
 

@@ -550,11 +550,11 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Special Mechanics
 
-The Seleucids have four mercenary centres in Seleucia, Antioch, Ekbatana and Sardis, check its Region Information Buildings for more details.
+The Seleucids have four mercenary centres in [Seleucia](/Tarnholm/ris-wiki/wiki/settlements-Seleucia), [Antioch](/Tarnholm/ris-wiki/wiki/settlements-Antioch), [Ekbatana](/Tarnholm/ris-wiki/wiki/settlements-Ekbatana) and [Sardis](/Tarnholm/ris-wiki/wiki/settlements-Sardis), check its [Region Information Buildings](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) for more details.
 
 ### Military reforms
 
@@ -562,17 +562,17 @@ The Seleucid Empire has four reforms.
 
 **Seleucid reforms 1 requirements:** recruit 14 mercenaries
 
-**Unlocks:** Chrysaspides, Seleucid Thorakitai, Neo-Cretan Archers
+**Unlocks:** Chrysaspides, [Seleucid Thorakitai](/Tarnholm/ris-wiki/wiki/units-seleucid_thorakitai), Neo-Cretan Archers
 
-**Seleucid reforms 2 requirements:** 5 battles against Parni
+**Seleucid reforms 2 requirements:** 5 battles against [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)
 
-**Unlocks:** Seleucid Cataphracts, Seleucid Late General
+**Unlocks:** [Seleucid Cataphracts](/Tarnholm/ris-wiki/wiki/units-seleucid_cataphracts), Seleucid Late General
 
-**Seleucid reforms 3 requirements:** 5 battles against Rome and Romans must own at least 5 cities in Greece.
+**Seleucid reforms 3 requirements:** 5 battles against [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) and Romans must own at least 5 cities in Greece.
 
-**Unlocks:** Seleucid Argyraspides (Reform Swordsmen)
+**Unlocks:** [Seleucid Argyraspides (Reform Swordsmen)](/Tarnholm/ris-wiki/wiki/units-argyraspides_reformed)
 
-**Thracian Sica Cavalry Reform requirements:** 75 Turns
+**[Thracian Sica Cavalry](/Tarnholm/ris-wiki/wiki/units-thracian_sica_cavalry) Reform requirements:** 75 Turns
 
 ## Reforms
 

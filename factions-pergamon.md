@@ -97,25 +97,25 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Special Mechanics
 
-Pergamon has a mercenary centre in the capital, check its Region Information Building for more details.
+Pergamon has a mercenary centre in the capital, check its [Region Information Building](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) for more details.
 
 ### Military reforms
 
 Pergamon has three reforms.
 
-**Attalid reforms 1 requirements:** Own 30 units and be at war with the Seleucid Empire
+**Attalid reforms 1 requirements:** Own 30 units and be at war with the [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid)
 
-**Unlocks:** Mysian Javelinmen, Mysian Archers
+**Unlocks:** [Mysian Javelinmen](/Tarnholm/ris-wiki/wiki/units-mysian_javelineers), [Mysian Archers](/Tarnholm/ris-wiki/wiki/units-mysian_archers)
 
 **Attalid reforms 2 requirements:** Control 25 cities.
 
-**Unlocks:** Pergamene Agema Phalangites, Aspidophoroi, Mysian Cavalry, Pergamene Thorakitai, Mysian Thureophoroi
+**Unlocks:** [Pergamene Agema Phalangites](/Tarnholm/ris-wiki/wiki/units-pergamene_agema_phalangites), [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi), [Mysian Cavalry](/Tarnholm/ris-wiki/wiki/units-mysian_cavalry), [Pergamene Thorakitai](/Tarnholm/ris-wiki/wiki/units-pergamene_thorakitai_hoplite_epikletoi), [Mysian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-mysian_thureophoroi)
 
-**Thracian Sica Cavalry Reform requirements:** 75 Turns
+**[Thracian Sica Cavalry](/Tarnholm/ris-wiki/wiki/units-thracian_sica_cavalry) Reform requirements:** 75 Turns
 
 **Unlocks:** Thracian Sica Cavalry
 

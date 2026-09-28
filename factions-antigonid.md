@@ -226,25 +226,25 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Special Mechanics
 
-The Antigonids have two mercenary centres in Pella and Corinth. Please check its Region Information Buildings for more details.
+The Antigonids have two mercenary centres in [Pella](/Tarnholm/ris-wiki/wiki/settlements-Pella) and [Corinth](/Tarnholm/ris-wiki/wiki/settlements-Corinth). Please check its [Region Information Buildings](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) for more details.
 
 ### Military reforms
 
 The Antigonid Kingdom has three reforms.
 
-**Antigonid reforms 1 requirements:** Have at least 1 huge city
+**Antigonid reforms 1 requirements:** Have at least 1 [huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city)
 
-**Unlocks:** Leukaspides, Trallian Infantry, Macedonian Aspidophoroi
+**Unlocks:** [Leukaspides](/Tarnholm/ris-wiki/wiki/units-leukaspides), [Trallian Infantry](/Tarnholm/ris-wiki/wiki/units-trallian_infantry), Macedonian [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi)
 
 **Antigonid reforms 2 requirements:** Turn 100.
 
-**Unlocks:** Kestros Slingers
+**Unlocks:** [Kestros Slingers](/Tarnholm/ris-wiki/wiki/units-kestros_slingers)
 
-**Thracian Sica Cavalry Reform requirements:** 75 Turns
+**[Thracian Sica Cavalry](/Tarnholm/ris-wiki/wiki/units-thracian_sica_cavalry) Reform requirements:** 75 Turns
 
 **Unlocks:** Thracian Sica Cavalry
 

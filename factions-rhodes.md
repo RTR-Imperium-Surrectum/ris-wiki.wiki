@@ -115,11 +115,11 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Special Mechanics
 
-Rhodes has a mercenary centre in the capital, check its Region Information Building for more details.
+Rhodes has a mercenary centre in the capital, check its [Region Information Building](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) for more details.
 
 ### Military reforms
 
@@ -127,11 +127,11 @@ Rhodes has two reforms.
 
 **Rhodian reforms 1 requirements:** Own 4 minor cities
 
-**Unlocks:** Thureophoroi
+**Unlocks:** [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi)
 
-**Rhodian reforms 2 requirements:** Have at least 1 huge city.
+**Rhodian reforms 2 requirements:** Have at least 1 [huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city).
 
-**Unlocks:** Aspidophoroi
+**Unlocks:** [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi)
 
 ## Reforms
 

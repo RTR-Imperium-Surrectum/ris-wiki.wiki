@@ -91,19 +91,19 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Special Mechanics
 
-Knossos has a mercenary centre in the capital, check its Region Information Building for more details.
+Knossos has a mercenary centre in the capital, check its [Region Information Building](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) for more details.
 
 ### Military reforms
 
 Knossos has one reform.
 
-**Knossos reforms requirements:** Have at least 1 large city in Crete
+**Knossos reforms requirements:** Have at least 1 [large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) in Crete
 
-**Unlocks:** Knossian General (Late), Knossian Hippeis (Late) and Knossian Aspidophoroi
+**Unlocks:** Knossian General (Late), [Knossian Hippeis (Late)](/Tarnholm/ris-wiki/wiki/units-knossian_hippeis_late) and [Knossian Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-knossian_aspidophoroi)
 
 ## Reforms
 

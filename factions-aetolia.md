@@ -101,19 +101,19 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Special Mechanics
 
-Aetolia has a mercenary centre in Naupaktos, check its Region Information Building for more details.
+Aetolia has a mercenary centre in [Naupaktos](/Tarnholm/ris-wiki/wiki/settlements-Naupaktos), check its [Region Information Building](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) for more details.
 
 ### Military reforms
 
 Aetolia has two reforms.
 
-**Aitolian reforms 1 requirements:** Have at least 1 large city
+**Aitolian reforms 1 requirements:** Have at least 1 [large city](/Tarnholm/ris-wiki/wiki/sizes-large_city)
 
-**Unlocks:** Aitolian Aspidophoroi, Aitolian Thorakitai
+**Unlocks:** [Aitolian Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aitolian_aspidophoroi), [Aitolian Thorakitai](/Tarnholm/ris-wiki/wiki/units-aitolian_thorakitai)
 
 **Aitolian reforms 2 requirements:** Conquer a city in Crete.
 

@@ -118,11 +118,11 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Special Mechanics
 
-Syracuse has a mercenary centre in the capital, check its Region Information Building for more details.
+Syracuse has a mercenary centre in the capital, check its [Region Information Building](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) for more details.
 
 ### Military reforms
 
@@ -130,11 +130,11 @@ Syracuse has two reforms.
 
 **Syracusan reforms 1 requirements:** Fight 20 battles.
 
-**Unlocks:** Syracusan Thorakitai, Thureophoroi Cavalry
+**Unlocks:** [Syracusan Thorakitai](/Tarnholm/ris-wiki/wiki/units-syracusan_thorakitai), [Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry)
 
 **Syracusan reforms 2 requirements:** own all of Sicily.
 
-**Unlocks:** Syracusan Aspidophoroi
+**Unlocks:** [Syracusan Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-syracusan_aspidophoroi)
 
 ## Reforms
 

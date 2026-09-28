@@ -252,7 +252,7 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Military reforms
 
@@ -260,11 +260,11 @@ Carthage has two reforms.
 
 **Carthaginian First Reform requirements:** 30 Turns
 
-**Unlocks:** Carthaginian Thureophoroi
+**Unlocks:** [Carthaginian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-carthaginian_thureophoroi)
 
 **Carthaginian Reforms 2 Requirements:** Own all of Sicily, two cities in Italy, and 100 turns or more have passed.
 
-**Unlocks:** Carthaginian Lonchophoroi, African Infantry
+**Unlocks:** [Carthaginian Lonchophoroi](/Tarnholm/ris-wiki/wiki/units-carthaginian_lonchophoroi), [African Infantry](/Tarnholm/ris-wiki/wiki/units-african_infantry)
 
 ## Reforms
 

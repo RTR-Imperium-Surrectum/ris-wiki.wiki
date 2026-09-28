@@ -19,7 +19,7 @@ Recruitment times are now tiered into three categories:
 
 ### Military Infrastructure
 
-Barracks, ranges, and stables have been replaced by the Military Industry Complex (MIC) chain and garrison chain. Each MIC level determines troop quality:
+Barracks, ranges, and stables have been replaced by the [Military Industry Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) (MIC) chain and [garrison chain](/Tarnholm/ris-wiki/wiki/buildings-garrison). Each MIC level determines troop quality:
 
 - MIC 1 -  Recruit levy and basic units
 - MIC 2 - Unlock professional units
@@ -28,11 +28,11 @@ Barracks, ranges, and stables have been replaced by the Military Industry Comple
 
 Each recruitment point reduces by one turns required to train a unit. Garrison chain only enables recruiting of most basic units.
 
-In regions with homeland government types, elite units are available at MIC 2. Similarly, all Area of Recruitment (AOR) units, including elites, are unlocked at MIC 2, ensuring every faction starts with access to its best troops.
+In regions with homeland [government](/Tarnholm/ris-wiki/wiki/buildings-core_building) types, elite units are available at MIC 2. Similarly, all Area of Recruitment (AOR) units, including elites, are unlocked at MIC 2, ensuring every faction starts with access to its best troops.
 
 ### Government & Colonies
 
-Conquering a region alone won’t allow troop recruitment. You'll need basic control of the land and manpower by establishing a government. If the region’s population isn’t of your ethnicity, building a colony is required to unlock recruitment for faction-specific troops.
+Conquering a region alone won’t allow troop recruitment. You'll need basic control of the land and manpower by establishing a [government](/Tarnholm/ris-wiki/wiki/buildings-core_building). If the region’s population isn’t of your ethnicity, building a [colony](/Tarnholm/ris-wiki/wiki/buildings-colony) is required to unlock recruitment for faction-specific troops.
 
 **Example:** As a Greek faction like Boeotia, conquering an Aetolian region lets you recruit generic Greek troops, but Boeotian-specific units require a colony. In Celtic regions, colonies are needed for all Greek units since local manpower is unavailable.
 
@@ -42,17 +42,17 @@ Conquering a region alone won’t allow troop recruitment. You'll need basic con
 
 Governments determine troop recruitment options based on integration levels. There are four types:
 
-Dependency - Full AOR roster; no factional units.
+[Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta#dependency) - Full AOR roster; no factional units.
 
-Indirect Rule - Basic and professional factional and AOR troops. Non-local factional units require Colony Level 1.
+[Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb#indirect-rule) - Basic and professional factional and AOR troops. Non-local factional units require [Colony Level](/Tarnholm/ris-wiki/wiki/buildings-colony) 1.
 
-Direct Rule - All factional units and basic AOR troops. Elite factional units require Colony Level 2 for non-local ethnicities.
+[Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc#direct-rule) - All factional units and basic AOR troops. Elite factional units require Colony Level 2 for non-local ethnicities.
 
-Homeland - Full access to all factional units and basic AOR troops without colonies. Early access to elite troops in homeland regions.
+[Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd#homeland) - Full access to all factional units and basic AOR troops without colonies. Early access to elite troops in homeland regions.
 
 Governments also impact other aspects of gameplay. Check building descriptions for details.
 
-**Tip:** To see locally available AOR units and requirements, check the Region Information Building in each settlement. This will also help you explore factional troops for each government type before construction.
+**Tip:** To see locally available AOR units and requirements, check the [Region Information Building](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) in each settlement. This will also help you explore factional troops for each [government](/Tarnholm/ris-wiki/wiki/buildings-core_building) type before construction.
 
 ### Heavy Cavalry and Camel factional units
 
@@ -62,7 +62,7 @@ Only for your factional units outsides homeland, you will need to provide fine h
 
 The growth and resource systems have been revamped to add more depth and strategy. Growing your settlements will now be more challenging, making it take longer to upgrade them and creating a clearer distinction between large cities and small towns. There are now 10 different farming building chains, but usually regions will only have 1 or 2 of them available due the local terrain, climate and your factions agricultural specializations. In most cases, you get to choose between a crop variant (better growth) and an animal husbandry variant (better income). All farms can also be further boosted by the resources present, meaning there is no best option in every case. The terrain not only determines what options you have available in a region but also how far it can be upgraded. It is therefore advised to look at the building browser before choosing.
 
-Sanitation has been split into a water&sanitation and a healing chain. For 'civilized' factions the water&sanitation line has greater growth potential, but it's more expensive and regions without a source of fresh water will not be able to fully upgrade it.
+[Sanitation](/Tarnholm/ris-wiki/wiki/buildings-health) has been split into a water&sanitation and a healing chain. For 'civilized' factions the water&sanitation line has greater growth potential, but it's more expensive and regions without a source of fresh water will not be able to fully upgrade it.
 
 You can force boost growth by importing grain into your settlements, but you must conquer and develop grain exporting regions for that first.
 
@@ -76,55 +76,55 @@ This means you'll need to plan which settlements to grow or capture to get these
 
 Some resource exploitation building chains include a special export level at the end of their chain that offer unique strategic bonuses, and you can only build one of each type across your realm. Effects on other buildings can will also be fulfilled by the resource being available locally, in which case the bonusses will not stack if you also have a export level built in your faction. Controlling and developing key settlements is essential to unlocking these powerful features:
 
-**Lead:** +5% health bonus to public baths and aquaducts factionwide and +10% trade for Metalworkers factionwide
+**[Lead](/Tarnholm/ris-wiki/wiki/goods-lead):** +5% health bonus to public baths and aquaducts factionwide and +10% trade for [Metalworkers](/Tarnholm/ris-wiki/wiki/buildings-artisans) factionwide
 
-**Wine:** +5% happiness factionwide.
+**[Wine](/Tarnholm/ris-wiki/wiki/goods-wine):** +5% happiness factionwide.
 
-**Tin:** +10% trade bonus factionwide, +20 trade to Metalworkers trade income factionwide if combined with copper.
+**[Tin](/Tarnholm/ris-wiki/wiki/goods-tin):** +10% trade bonus factionwide, +20 trade to Metalworkers trade income factionwide if combined with copper.
 
-**Copper:** +10% trade bonus factionwide, +20 trade to Metalworkers trade income factionwide if combined with tin.
+**[Copper](/Tarnholm/ris-wiki/wiki/goods-copper):** +10% trade bonus factionwide, +20 trade to Metalworkers trade income factionwide if combined with tin.
 
-**Iron:** Enables weapon and armor upgrades and reduces Weaponsmiths tax penalty factionwide.
+**[Iron](/Tarnholm/ris-wiki/wiki/goods-iron):** Enables weapon and armor upgrades and reduces [Weaponsmiths](/Tarnholm/ris-wiki/wiki/buildings-smith) tax penalty factionwide.
 
-**Purple Dye:** +5% law bonus factionwide to all cities (minor, large, huge) and 10% trade bonus for tier 2, 3 textiles building.
+**[Purple Dye](/Tarnholm/ris-wiki/wiki/goods-purple_dye):** +5% law bonus factionwide to all cities (minor, large, huge) and 10% trade bonus for tier 2, 3 textiles building.
 
-**Marble:** 10% construction cost discount for temples factionwide and 10% construction cost discount for civic buildings in your capital.
+**[Marble](/Tarnholm/ris-wiki/wiki/goods-marble):** 10% construction cost discount for temples factionwide and 10% construction cost discount for civic buildings in your capital.
 
-**Horses:** Enables factional heavy cavalry recruitment factionwide and increased happiness from horse racing buildings factionwide.
+**[Horses](/Tarnholm/ris-wiki/wiki/goods-horses):** Enables factional heavy cavalry recruitment factionwide and increased happiness from horse racing buildings factionwide.
 
-**Camels:** Enables factional camel units production factionwide.
+**[Camels](/Tarnholm/ris-wiki/wiki/goods-camels):** Enables factional camel units production factionwide.
 
-**Papyrus:** +5% law bonus factionwide.
+**[Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus):** +5% law bonus factionwide.
 
-**Salt:** +10% trade for tier 2, 3, 4, 5 animal husbandry farms and fish salting buildings factionwide and +3% tax bonus factionwide.
+**[Salt](/Tarnholm/ris-wiki/wiki/goods-salt):** +10% trade for tier 2, 3, 4, 5 animal husbandry farms and fish salting buildings factionwide and +3% tax bonus factionwide.
 
-**Silk:** +10% trade bonus factionwide.
+**[Silk](/Tarnholm/ris-wiki/wiki/goods-silk):** +10% trade bonus factionwide.
 
-**Incense:** +10% happiness factionwide.
+**[Incense](/Tarnholm/ris-wiki/wiki/goods-incense):** +10% happiness factionwide.
 
-**Amber:** +10% culture conversion bonus factionwide.
+**[Amber](/Tarnholm/ris-wiki/wiki/goods-amber):** +10% culture conversion bonus factionwide.
 
-**Medicinal herbs & Perfumes:** +5% health to tier 2 and 3 healers factionwide.
+**[Medicinal herbs & Perfumes](/Tarnholm/ris-wiki/wiki/goods-perfumes):** +5% health to tier 2 and 3 healers factionwide.
 
-**Wild Animals:** +5% happiness bonus factionwide.
+**[Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals):** +5% happiness bonus factionwide.
 
-**Pitch, Bitumen & Tars:** +1 attack for slingers and ships for ports factionwide (can stack with timber and hemp).
+**[Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch):** +1 attack for slingers and ships for ports factionwide (can stack with timber and hemp).
 
-**Hemp:** +1 attack for slingers and ships for ports factionwide (can stack with timber and pitch).
+**[Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp):** +1 attack for slingers and ships for ports factionwide (can stack with timber and pitch).
 
-**Timber:** +1 attack for slingers and ships for ports factionwide (can stack with pitch and hemp).
+**[Timber](/Tarnholm/ris-wiki/wiki/goods-timber):** +1 attack for slingers and ships for ports factionwide (can stack with pitch and hemp).
 
-**Slave Trade:** tax bonus to high tier farms, mines, quarries, salt exploitation, Sulphur: +1 farming for tier 3, 4, 5 cropfarms.
+**[Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade):** tax bonus to high tier farms, mines, quarries, salt exploitation, [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur): +1 farming for tier 3, 4, 5 cropfarms.
 
-**Stone:** +1 construction point in your capital (reduces building time by one turn) but also -10 tax in capital.
+**[Stone](/Tarnholm/ris-wiki/wiki/goods-stone):** +1 construction point in your capital (reduces building time by one turn) but also -10 tax in capital.
 
-**Honey:** +2 health (10% happiness and 1% growth) in your capital.
+**[Honey](/Tarnholm/ris-wiki/wiki/goods-honey):** +2 health (10% happiness and 1% growth) in your capital.
 
 **Jewelry:** +10% trade bonus in your capital.
 
-**Olive Oil:** +1% population growth bonus in your capital.
+**[Olive Oil](/Tarnholm/ris-wiki/wiki/goods-olive_oil):** +1% population growth bonus in your capital.
 
-**Spices:** +10% trade bonus in your capital.
+**[Spices](/Tarnholm/ris-wiki/wiki/goods-spices):** +10% trade bonus in your capital.
 
 ## Siege and Blockade Effects
 
@@ -154,7 +154,7 @@ For best results, reload your saved game every 8 turns.
 
 These factions also have a guide of their own, on the faction's page.
 
-<div class="nodeal">
+<div class="nodeal cols">
 
 - [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/achaea.png" alt="" width="24" height="24" style="vertical-align:middle"> Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea#faction-mechanics)
 - [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/acragas.png" alt="" width="24" height="24" style="vertical-align:middle"> Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas#faction-mechanics)

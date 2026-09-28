@@ -75,15 +75,15 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Military reforms
 
 Cyzicus has one reform.
 
-**Cyzicus reforms requirements:** Have at least 1 large city
+**Cyzicus reforms requirements:** Have at least 1 [large city](/Tarnholm/ris-wiki/wiki/sizes-large_city)
 
-**Unlocks:** Kyzikan Aspidophoroi
+**Unlocks:** [Kyzikan Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-kyzikan_aspidophoroi)
 
 ## Reforms
 

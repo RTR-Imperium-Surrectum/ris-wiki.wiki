@@ -97,7 +97,7 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Military reforms
 
@@ -105,11 +105,11 @@ The Semnones have two reforms.
 
 **Semnonian reforms 1 requirements:** Fight 25 battles against civilized factions.
 
-**Unlocks:** Warband (Frameae), Outsider Slinger Rabble, Mounted Warband (Frameae)
+**Unlocks:** [Warband (Frameae)](/Tarnholm/ris-wiki/wiki/units-warband_frameae), [Outsider Slinger Rabble](/Tarnholm/ris-wiki/wiki/units-outsider_slinger_rabble), [Mounted Warband (Frameae)](/Tarnholm/ris-wiki/wiki/units-mounted_warband_frameae)
 
 **Suebian reforms 2 requirements:** Fight 50 battles against civilized factions.
 
-**Unlocks:** Bodyguard (Angons and Swords), Dismounted Bodyguard (Swords and Angons), Mounted Warband (Angons and Swords), Flying Warband (Angons and Spears), Warband (Angons and Swords)
+**Unlocks:** [Bodyguard (Angons and Swords)](/Tarnholm/ris-wiki/wiki/units-bodyguard_angon_sword), [Dismounted Bodyguard (Swords and Angons)](/Tarnholm/ris-wiki/wiki/units-dismounted_bodyguard_angon_sword), [Mounted Warband (Angons and Swords)](/Tarnholm/ris-wiki/wiki/units-mounter_warband_angon_sword), [Flying Warband (Angons and Spears)](/Tarnholm/ris-wiki/wiki/units-flying_warband_angon_spear), [Warband (Angons and Swords)](/Tarnholm/ris-wiki/wiki/units-warband_angon_sword)
 
 ## Reforms
 

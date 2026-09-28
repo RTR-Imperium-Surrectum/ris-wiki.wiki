@@ -153,17 +153,17 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Special Mechanics
 
-Bactria has a mercenary centre in Baktra-Zariaspa, check its Region Information Building for more details.
+Bactria has a mercenary centre in [Baktra-Zariaspa](/Tarnholm/ris-wiki/wiki/settlements-Baktra-Zariaspa), check its [Region Information Building](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) for more details.
 
 ### Military reforms
 
 **Baktrian reforms requirements:** Conquer 20 new cities and 50 turns
 
-**Unlocks:** Baktrian Thorakitai, Baktrian Late General, Bactrian Cataphracts, Baktrian Hetairoi, Epigonoi Hypaspists, Epigonoi Phalangites.
+**Unlocks:** Baktrian Thorakitai, Baktrian Late General, [Bactrian Cataphracts](/Tarnholm/ris-wiki/wiki/units-bactrian_cataphracts), Baktrian [Hetairoi](/Tarnholm/ris-wiki/wiki/units-hetairoi), Epigonoi [Hypaspists](/Tarnholm/ris-wiki/wiki/units-hypaspists), Epigonoi [Phalangites](/Tarnholm/ris-wiki/wiki/units-phalangites).
 
 ## Reforms
 

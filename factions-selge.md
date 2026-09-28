@@ -70,7 +70,7 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Military reforms
 
@@ -78,11 +78,11 @@ Selge has two reforms.
 
 **Selge reforms 1 requirements:** turn 30
 
-**Unlocks:** Pisidian Thureophoroi
+**Unlocks:** [Pisidian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-pisidian_thureophoroi)
 
 **Selge reforms 2 requirements:** fight 20 battles
 
-**Unlocks:** Aspidophoroi
+**Unlocks:** [Aspidophoroi](/Tarnholm/ris-wiki/wiki/units-aspidophoroi)
 
 ## Reforms
 

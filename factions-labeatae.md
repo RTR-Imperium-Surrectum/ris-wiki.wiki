@@ -78,19 +78,19 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Special Mechanics
 
-The Labeatae has a mercenary centre in Lissos, check its Region Information Building for more details.
+The Labeatae has a mercenary centre in [Lissos](/Tarnholm/ris-wiki/wiki/settlements-Lissos), check its [Region Information Building](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) for more details.
 
 ### Military reforms
 
-Labeataean Thureophoroi reforms requirements: 10 battles against Celtic or Hellenistic factions.
+[Labeataean Thureophoroi](/Tarnholm/ris-wiki/wiki/units-labeataean_thureophoroi) reforms requirements: 10 battles against Celtic or Hellenistic factions.
 
-**Unlocks:** Labeataean Thureophoroi
+**Unlocks:** Labeataean [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi)
 
-**Illyrian Epilektoi reforms requirements:** Control 15 cities.
+**[Illyrian Epilektoi](/Tarnholm/ris-wiki/wiki/units-illyrian_spearmen) reforms requirements:** Control 15 cities.
 
 **Unlocks:** Illyrian Epilektoi
 

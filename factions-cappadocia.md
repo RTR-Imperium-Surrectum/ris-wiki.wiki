@@ -108,25 +108,25 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Special Mechanics
 
-Cappadocia has a mercenary centre in Mazaka, check its Region Information Building for more details.
+Cappadocia has a mercenary centre in [Mazaka](/Tarnholm/ris-wiki/wiki/settlements-Mazaka), check its [Region Information Building](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) for more details.
 
 ### Military reforms
 
 **Cappadocia reforms 1 requirements:** Fight 10 battles against Hellenistic or Greek factions.
 
-**Unlocks:** Cappadocian Thureophoroi
+**Unlocks:** [Cappadocian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-cappadocian_thureophoroi)
 
 **Cappadocia reforms 2 requirements:** 50 turns pass + take at least 5 settlements
 
-**Unlocks:** Cappadocian Heavy Skirmisher Cavalry
+**Unlocks:** [Cappadocian Heavy Skirmisher Cavalry](/Tarnholm/ris-wiki/wiki/units-cappadocian_heavy_skirmisher_cavalry)
 
 **Cappadocia reforms 3 requirements:** Fight 50 battles
 
-**Unlocks:** Cappadocian Cataphracts; Cappadocian Noble Cavalry; Cappadocian Bodyguards (late)
+**Unlocks:** [Cappadocian Cataphracts](/Tarnholm/ris-wiki/wiki/units-cappadocian_cataphracts); [Cappadocian Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-cappadocian_noble_cavalry); Cappadocian Bodyguards (late)
 
 ## Reforms
 

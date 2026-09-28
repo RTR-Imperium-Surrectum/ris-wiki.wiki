@@ -91,17 +91,17 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Special Mechanics
 
-Bithynia has a mercenary centre in Nikaia, check its Region Information Building for more details.
+Bithynia has a mercenary centre in [Nikaia](/Tarnholm/ris-wiki/wiki/settlements-Nikaia), check its [Region Information Building](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) for more details.
 
 ### Military reforms
 
 **Bithynian reforms requirements:** Control 20 cities.
 
-**Unlocks:** Bithynian Thureophoroi, Bithynian Royal Peltasts, Bithynian Epibatai
+**Unlocks:** [Bithynian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-bithynian_thureophoroi), [Bithynian Royal Peltasts](/Tarnholm/ris-wiki/wiki/units-bithynian_royal_peltasts), [Bithynian Epibatai](/Tarnholm/ris-wiki/wiki/units-bithynian_epibatai)
 
 ## Reforms
 

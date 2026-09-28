@@ -116,11 +116,11 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Special Mechanics
 
-Cyrene has a mercenary centre in the capital, check its Region Information Building for more details.
+Cyrene has a mercenary centre in the capital, check its [Region Information Building](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) for more details.
 
 ### Military reforms
 
@@ -128,11 +128,11 @@ Cyrene has two reforms.
 
 **Kyrenean reforms 1 requirements:** Control 15 cities
 
-**Unlocks:** Thureophoroi, Libyan Phalangites
+**Unlocks:** [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi), [Libyan Phalangites](/Tarnholm/ris-wiki/wiki/units-libyan_phalangites)
 
 **Kyrenean reforms 2 requirements:** 25 battles against Ptolemaic Egypt.
 
-**Unlocks:** Kyrenaian Hypaspists, Kyrenaian Agema Phalangites
+**Unlocks:** [Kyrenaian Hypaspists](/Tarnholm/ris-wiki/wiki/units-kyrenaian_hypaspists), Kyrenaian [Agema Phalangites](/Tarnholm/ris-wiki/wiki/units-agema_phalangites)
 
 ## Reforms
 

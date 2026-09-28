@@ -95,7 +95,7 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 ## Faction mechanics
 
-_The game's own guide for this faction, shown when you press the **?** button beside your advisor. The [other game guides](/Tarnholm/ris-wiki/wiki/guides) apply to every faction._
+_From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/wiki/guides)._
 
 ### Military reforms
 
@@ -103,11 +103,11 @@ Massalia has two reforms.
 
 **Massaliote reforms 1 requirements:** Fight 10 battles
 
-**Unlocks:** Thureophoroi, Thureophoroi Cavalry
+**Unlocks:** [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi), [Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry)
 
 **Massaliote reforms 2 requirements:** Own 15 cities.
 
-**Unlocks:** Massaliote Thorakitai
+**Unlocks:** [Massaliote Thorakitai](/Tarnholm/ris-wiki/wiki/units-massaliote_thorakitai)
 
 ## Reforms
 
