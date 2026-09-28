@@ -2,21 +2,19 @@
 
 [← all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-Every settlement in RIS sits on a ladder of **6** sizes. The rung it is on decides three
+Every settlement in RIS is one of **5** sizes. Its size decides three
 things: what it can build, what it can raise, and how large it is allowed to grow before
-overcrowding starts. These pages say what each rung does, one page per size.
+overcrowding starts. These pages say what each size does, one page per size.
 
-[Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city)
+[Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city)
 
 ## The ladder
 
-**Manpower** is what it takes to reach the rung; **ceiling** is the manpower above which
-overcrowding starts. Both are the same for all 22 cultures. **Builds** and **units** are what
-*first* becomes available at that size; the cumulative figures are on each page.
+**Manpower** is what it takes to reach the size; **ceiling** is the manpower above which
+overcrowding starts. Both are the same for all 22 cultures.
 
 | | Size | Manpower | Ceiling | Builds | Units | At the start |
 |:-:|---|---:|---:|---:|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_village.png" alt="" width="78"> | [Village](/Tarnholm/ris-wiki/wiki/sizes-village) | 0 | 5,800 | 1 | — | 0 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_town.png" alt="" width="78"> | [Town](/Tarnholm/ris-wiki/wiki/sizes-town) | 1,500 | 9,000 | 47 | 745 | 717 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_large_town.png" alt="" width="78"> | [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) | 4,000 | 16,000 | 80 | — | 481 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_city.png" alt="" width="78"> | [City](/Tarnholm/ris-wiki/wiki/sizes-city) | 9,000 | 22,000 | 76 | 3 | 88 |
@@ -28,17 +26,15 @@ overcrowding starts. Both are the same for all 22 cultures. **Builds** and **uni
 ## How the map is distributed
 
 At the start of the campaign there are **1,305** settlements.
-**Village** is a rung no settlement starts on; it exists in the rules and nowhere on the map at turn 0.
+
 
 Culture is the owning faction's.
-
-Read the largest row with care: **Free Peoples** alone holds **500** settlements (38% of the map), and that faction's culture is [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), so every one of them counts on that row. It is unclaimed ground, not a people.
 
 <div class="nodeal">
 
 | Culture | Town | Large town | City | Large city | Huge city | Total |
 |---|---:|---:|---:|---:|---:|---:|
-| [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 403 | 99 | 9 | 1 | — | 512 |
+| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 397 | 93 | 9 | 1 | — | 500 |
 | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 73 | 100 | 36 | 10 | 3 | 222 |
 | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 46 | 51 | 6 | — | — | 103 |
 | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 23 | 41 | 9 | 3 | — | 76 |
@@ -56,6 +52,7 @@ Read the largest row with care: **Free Peoples** alone holds **500** settlements
 | [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) | 7 | 13 | — | — | — | 20 |
 | [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) | 3 | 7 | 3 | — | — | 13 |
 | [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) | 4 | 9 | — | — | — | 13 |
+| [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 6 | 6 | — | — | — | 12 |
 | [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) | 3 | 5 | 1 | — | — | 9 |
 | [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) | 3 | 6 | — | — | — | 9 |
 | [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) | — | 2 | — | — | — | 2 |

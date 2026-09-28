@@ -2,9 +2,9 @@
 
 [← settlement sizes](/Tarnholm/ris-wiki/wiki/sizes) · [all regions and settlements](/Tarnholm/ris-wiki/wiki/regions) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-[Village](/Tarnholm/ris-wiki/wiki/sizes-village) < [Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < **Huge city**
+[Town](/Tarnholm/ris-wiki/wiki/sizes-town) < [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) < [City](/Tarnholm/ris-wiki/wiki/sizes-city) < [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) < **Huge city**
 
-A settlement reaches this size at a manpower of **27,000**. It is rung **6** of 6, above Large city.
+A settlement reaches this size at a manpower of **27,000**. It is level **5** of 5, above Large city.
 
 
 ## What it takes to reach it, and what holds it there
@@ -24,7 +24,7 @@ These numbers are the same for every culture.
 
 ### Building levels first buildable here (23)
 
-**23** building levels need at least this size, so they are the buildings a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **274** building levels are available at this size.
+**23** building levels need at least this size, so they are the buildings a settlement can first put up on reaching it. Counting everything from the bottom of the ladder up to here, **273** building levels are available at this size.
 
 <details>
 <summary>The 23 levels</summary>

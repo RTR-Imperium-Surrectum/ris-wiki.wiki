@@ -12,7 +12,7 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_house.png" alt="" width="56"> | Governor's House | 1,600 | 2 | village | Governor's Villa |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_house.png" alt="" width="56"> | Governor's House | 1,600 | 2 | any | Governor's Villa |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_villa.png" alt="" width="56"> | Governor's Villa | 3,200 | 4 | town | Governor's Palace |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_palace.png" alt="" width="56"> | Governor's Palace | 6,400 | 6 | large town | Pro-Consul's Palace |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__proconsuls_palace.png" alt="" width="56"> | Pro-Consul's Palace | 12,800 | 8 | city | Imperial Palace |
@@ -36,7 +36,6 @@ While not exactly luxurious, the Governor's House is usually the best building i
 |---|---|
 | Cost | 1,600 denarii |
 | Build time | 2 turns |
-| Minimum settlement | village |
 | Upgrades to | Governor's Villa |
 
 **What it does**
