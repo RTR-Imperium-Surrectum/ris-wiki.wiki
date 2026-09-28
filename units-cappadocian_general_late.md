@@ -73,7 +73,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 </details>
 
 
-**In battle:** A unit suitable for a general · Very good stamina · Powerful charge
+**In battle:** A unit suitable for a general · Good stamina · Powerful charge
 
 
 ## Who can recruit it

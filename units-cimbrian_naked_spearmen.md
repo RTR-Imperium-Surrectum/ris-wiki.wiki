@@ -17,7 +17,7 @@ Large-scale deployment of naked warriors was a Celtic custom rather than a Germa
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 17 | `█████████·` 90% |
 | Charge bonus | 31 | `█████████·` 92% |
-| Defence | 29 | `████······` 41% |
+| Defence | 29 | `████······` 40% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 5 | `██████····` 58% |

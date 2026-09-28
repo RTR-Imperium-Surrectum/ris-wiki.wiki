@@ -25,7 +25,7 @@ Regarding this unit’s equipment, the ancient sources do not describe how Etrus
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 7 | `█·········` 9% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 26 | `███·······` 33% |
+| Defence | 26 | `███·······` 32% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 19 | `█████·····` 45% |
 |   · shield | 5 | `██████····` 58% |

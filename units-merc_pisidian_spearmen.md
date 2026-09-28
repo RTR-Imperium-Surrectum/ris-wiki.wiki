@@ -17,7 +17,7 @@ These spearmen are very Pisidian.
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 7 | `█·········` 9% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 29 | `████······` 41% |
+| Defence | 29 | `████······` 40% |
 |   · armour | 3 | `██········` 22% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 3 | `████······` 38% |

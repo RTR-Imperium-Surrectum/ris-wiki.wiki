@@ -34,7 +34,7 @@ Strabo makes note of a ‘Celto-Illyrian mixture’ of the Iapodes (Strabo, 6.4.
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,400 dn | `███████···` 66% |
+| Recruitment cost | 2,400 dn | `███████···` 65% |
 | Upkeep per turn | 878 dn | `████████··` 84% |
 | Turns to recruit | 4 |  |
 

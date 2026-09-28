@@ -30,14 +30,14 @@ Even though the Macedonians entered Asia as conquerors, they, or at least their 
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 28 | `█████████·` 86% |
 | Defence | 38 | `███████···` 69% |
-|   · armour | 16 | `█████████·` 91% |
+|   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 3,244 dn | `█████████·` 88% |
-| Upkeep per turn | 1,306 dn | `██████████` 98% |
+| Upkeep per turn | 1,306 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
 
 ### Weapons

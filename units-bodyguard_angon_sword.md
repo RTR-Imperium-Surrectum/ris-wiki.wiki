@@ -20,13 +20,13 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 28 | `█████████·` 86% |
 | Defence | 44 | `█████████·` 85% |
-|   · armour | 15 | `████████··` 84% |
+|   · armour | 15 | `████████··` 83% |
 |   · defence skill | 24 | `███████···` 68% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,924 dn | `██████████` 97% |
+| Recruitment cost | 4,924 dn | `██████████` 96% |
 | Upkeep per turn | 74 dn | `█·········` 3% |
 | Turns to recruit | 4 |  |
 

@@ -30,8 +30,8 @@ The Cretan Koinon subsequently dispatched envoys to Rome to renew its old allian
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 14 | `███████···` 72% |
-| Charge bonus | 24 | `████████··` 81% |
-| Defence | 30 | `████······` 44% |
+| Charge bonus | 24 | `████████··` 80% |
+| Defence | 30 | `████······` 43% |
 |   · armour | 10 | `██████····` 55% |
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 5 | `██████····` 58% |

@@ -34,14 +34,14 @@ Mysian mercenaries were also hired by the Antigonid and Seleucid kings (see desc
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 9 | `███·······` 33% |
 | Defence | 38 | `███████···` 69% |
-|   · armour | 11 | `███████···` 66% |
+|   · armour | 11 | `███████···` 65% |
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,686 dn | `████████··` 76% |
-| Upkeep per turn | 656 dn | `█████·····` 54% |
+| Recruitment cost | 2,686 dn | `████████··` 75% |
+| Upkeep per turn | 656 dn | `█████·····` 53% |
 | Turns to recruit | 2 |  |
 
 ### Weapons

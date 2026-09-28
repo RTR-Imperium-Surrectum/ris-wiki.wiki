@@ -17,7 +17,7 @@ Liby-Phoenician cavalry are mail-armoured spearmen capable of delivering a decis
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 29 | `█████████·` 88% |
-| Defence | 31 | `█████·····` 47% |
+| Defence | 31 | `█████·····` 46% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 19 | `█████·····` 45% |
 |   · shield | 4 | `█████·····` 49% |

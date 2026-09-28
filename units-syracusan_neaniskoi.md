@@ -27,7 +27,7 @@ In RIS, we have therefore decided to represent the Neaniskoi as a light infantry
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 24 | `███·······` 27% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |

@@ -25,7 +25,7 @@ From the 2nd century BC onwards, deceased Bosporan Greeks even began to be portr
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 4 | `██········` 21% |
-| Defence | 23 | `███·······` 26% |
+| Defence | 23 | `███·······` 25% |
 |   · armour | 6 | `████······` 39% |
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 2 | `███·······` 26% |

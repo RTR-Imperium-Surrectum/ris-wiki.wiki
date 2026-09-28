@@ -16,9 +16,9 @@ In 107 BC, influenced by reports of gold and plunder available in southern Gaul 
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 14 | `███████···` 72% |
-| Charge bonus | 24 | `████████··` 81% |
+| Charge bonus | 24 | `████████··` 80% |
 | Defence | 48 | `█████████·` 93% |
-|   · armour | 13 | `████████··` 77% |
+|   · armour | 13 | `████████··` 76% |
 |   · defence skill | 30 | `█████████·` 93% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 13 | `███████···` 71% |

@@ -33,7 +33,7 @@ In nearby Ionian Priene, the ephebes had to learn the usage of all weapons, but 
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 31 | `█████·····` 47% |
+| Defence | 31 | `█████·····` 46% |
 |   · armour | 5 | `████······` 36% |
 |   · defence skill | 24 | `███████···` 68% |
 |   · shield | 2 | `███·······` 26% |

@@ -27,9 +27,9 @@ Those who proved especially able in the fight with the Sarissa were elected into
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 21 | `██████████` 99% |
 | Charge bonus | 4 | `██········` 21% |
-| Defence | 30 | `████······` 44% |
-|   · armour | 11 | `███████···` 66% |
-|   · defence skill | 16 | `███·······` 28% |
+| Defence | 30 | `████······` 43% |
+|   · armour | 11 | `███████···` 65% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | Normal | |

@@ -2244,9 +2244,9 @@ Retinue whose arrival is tied to this trait: [Priestess of Minerva](/Tarnholm/ri
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 10% | the general's hit-point loss ratio above 0.3 · of Roman culture |
-| after a battle | +1 | 10% | the general's own unit killed above 6 men · of Roman culture |
-| after a battle | +1 | 10% | the general's own unit killed above 8 men · of Roman culture |
+| after a battle | +1 | 10% | the general's hit-point loss ratio above 0.3 · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 10% | the general's own unit killed above 6 men · belongs to Rome or Roman Rebels |
+| after a battle | +1 | 15% | the general's own unit killed above 8 men · belongs to Rome or Roman Rebels |
 
 </details>
 

@@ -18,7 +18,7 @@ Dio Cassius comments upon Hadrian and the rigorous training that he insisted his
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 23 | `████████··` 79% |
 | Defence | 34 | `██████····` 56% |
-|   · armour | 16 | `█████████·` 91% |
+|   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 13 | `█·········` 14% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |

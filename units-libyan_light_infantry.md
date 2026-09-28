@@ -21,7 +21,7 @@ The light spearmen were especially useful, since their light equipment and great
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 7 | `███·······` 29% |
-| Defence | 33 | `█████·····` 54% |
+| Defence | 33 | `█████·····` 53% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 26 | `████████··` 78% |
 |   · shield | 5 | `██████····` 58% |

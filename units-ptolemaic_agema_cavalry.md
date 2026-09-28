@@ -27,8 +27,8 @@ For equipment, Du Plessis (Seleucid Army (2022), p. 84) suggests for the Seleuci
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 31 | `█████████·` 92% |
-| Defence | 35 | `██████····` 59% |
-|   · armour | 14 | `████████··` 80% |
+| Defence | 35 | `██████····` 58% |
+|   · armour | 14 | `████████··` 79% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |

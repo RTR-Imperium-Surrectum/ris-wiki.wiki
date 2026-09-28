@@ -26,10 +26,10 @@ The felt cataphracts are well armoured against both heat and enemy fire, and an 
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 13 | `██████····` 62% |
-| Charge bonus | 26 | `████████··` 84% |
-| Defence | 31 | `█████·····` 47% |
-|   · armour | 15 | `████████··` 84% |
-|   · defence skill | 16 | `███·······` 28% |
+| Charge bonus | 26 | `████████··` 83% |
+| Defence | 31 | `█████·····` 46% |
+|   · armour | 15 | `████████··` 83% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | Normal | |
@@ -79,7 +79,7 @@ The felt cataphracts are well armoured against both heat and enemy fire, and an 
 </details>
 
 
-**In battle:** Very good stamina · Powerful charge
+**In battle:** Good stamina · Powerful charge
 
 
 ## Who can recruit it

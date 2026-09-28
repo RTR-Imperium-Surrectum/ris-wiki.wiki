@@ -29,7 +29,7 @@ Despite extensive military service, the Vestini suffered military subordination,
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 11 | `████······` 39% |
-| Defence | 32 | `█████·····` 51% |
+| Defence | 32 | `█████·····` 50% |
 |   · armour | 5 | `████······` 36% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 4 | `█████·····` 49% |

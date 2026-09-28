@@ -30,7 +30,7 @@ Even though they are not explicitly mentioned in other armies, it is very likely
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 40 | `████████··` 75% |
-|   · armour | 11 | `███████···` 66% |
+|   · armour | 11 | `███████···` 65% |
 |   · defence skill | 24 | `███████···` 68% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |

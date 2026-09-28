@@ -27,7 +27,7 @@ The thureophoroi in RIS wear Sarmatian or Greek clothes, inspired by the 3rd cen
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 7 | `███·······` 29% |
-| Defence | 37 | `███████···` 66% |
+| Defence | 37 | `███████···` 65% |
 |   · armour | 3 | `██········` 22% |
 |   · defence skill | 29 | `█████████·` 91% |
 |   · shield | 5 | `██████····` 58% |

@@ -23,7 +23,7 @@ According to some authors Rhodes, too, possessed an ephebeia at least from the t
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 29 | `████······` 41% |
+| Defence | 29 | `████······` 40% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 27 | `████████··` 84% |
 |   · shield | 0 | `█·········` 0% |

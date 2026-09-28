@@ -26,7 +26,7 @@ When the Thessalians were eventually overcome by Philip II of Macedon (Diod. 16.
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 32 | `█████████·` 94% |
 | Defence | 34 | `██████····` 56% |
-|   · armour | 15 | `████████··` 84% |
+|   · armour | 15 | `████████··` 83% |
 |   · defence skill | 19 | `█████·····` 45% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 71% |

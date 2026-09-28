@@ -42,7 +42,7 @@ Two additional renowned pirates featured during the Roman civil wars. Menas and 
 | Morale | 14 | `████████··` 79% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
-| Recruitment cost | 2,150 dn | `██████····` 55% |
+| Recruitment cost | 2,150 dn | `██████····` 56% |
 | Upkeep per turn | 787 dn | `████████··` 76% |
 | Turns to recruit | 4 |  |
 

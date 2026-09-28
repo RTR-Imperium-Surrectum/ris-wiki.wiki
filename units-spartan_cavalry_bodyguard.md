@@ -19,15 +19,15 @@ The military reforms of Kleomenes III during the 220s BC also seem to have inclu
 | Men per unit | 6 | `█·········` 0% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 34 | `██████████` 96% |
-| Defence | 37 | `███████···` 66% |
-|   · armour | 17 | `██████████` 97% |
+| Defence | 38 | `███████···` 69% |
+|   · armour | 18 | `██████████` 97% |
 |   · defence skill | 20 | `█████·····` 49% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,367 dn | `█████████·` 93% |
-| Upkeep per turn | 66 dn | `█·········` 1% |
+| Recruitment cost | 4,410 dn | `█████████·` 93% |
+| Upkeep per turn | 67 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -45,8 +45,8 @@ The military reforms of Kleomenes III during the 220s BC also seem to have inclu
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 37 | — |
-| Armour | 17 | — |
+| Total | 38 | — |
+| Armour | 18 | — |
 | Defence skill | 20 | — |
 | Shield | 0 | — |
 

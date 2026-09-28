@@ -27,7 +27,7 @@ On the other side of the Eastern Mediterranean, in Sidon in Phoenicia, a city mu
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 20 | `███████···` 74% |
-| Defence | 18 | `██········` 16% |
+| Defence | 18 | `██········` 15% |
 |   · armour | 3 | `██········` 22% |
 |   · defence skill | 13 | `█·········` 14% |
 |   · shield | 2 | `███·······` 26% |

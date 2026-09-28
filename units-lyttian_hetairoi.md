@@ -40,14 +40,14 @@ Lyttos’ proclaimed kinship with Sparta was an important factor in the city’s
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 29 | `█████████·` 88% |
 | Defence | 38 | `███████···` 69% |
-|   · armour | 15 | `████████··` 84% |
+|   · armour | 15 | `████████··` 83% |
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,067 dn | `█████████·` 86% |
-| Upkeep per turn | 1,235 dn | `██████████` 97% |
+| Recruitment cost | 3,067 dn | `█████████·` 85% |
+| Upkeep per turn | 1,235 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
 ### Weapons

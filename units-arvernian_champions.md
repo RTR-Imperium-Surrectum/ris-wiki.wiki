@@ -18,9 +18,9 @@ Often accused of being glory seekers and nothing else, the Champions of the Arve
 |---|---:|---|
 | Men per unit | 20 | `█·········` 7% |
 | Attack | 16 | `█████████·` 89% |
-| Charge bonus | 27 | `█████████·` 85% |
+| Charge bonus | 27 | `████████··` 84% |
 | Defence | 53 | `██████████` 99% |
-|   · armour | 14 | `████████··` 80% |
+|   · armour | 14 | `████████··` 79% |
 |   · defence skill | 34 | `██████████` 98% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |

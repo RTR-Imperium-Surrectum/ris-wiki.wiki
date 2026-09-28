@@ -15,14 +15,14 @@
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 21 | `████████··` 75% |
-| Defence | 19 | `██········` 18% |
+| Defence | 19 | `██········` 17% |
 |   · armour | 5 | `████······` 36% |
 |   · defence skill | 13 | `█·········` 14% |
 |   · shield | 1 | `███·······` 25% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 640 dn | `█████·····` 51% |
+| Upkeep per turn | 640 dn | `█████·····` 50% |
 
 ### Weapons
 

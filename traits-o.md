@@ -811,10 +811,11 @@ Appears on family members (generals, governors, leaders) · pulls against [Boior
 > "Heir"--Risen high on the shoulders of his folk, recognized by those who wield judgement, this man is heir to the great Boii nation.
 
 <details>
-<summary>How it is gained: on becoming faction heir</summary>
+<summary>How it is gained: at the start of the character's turn, on becoming faction heir</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
+| at the start of the character's turn | +1 | 100% | has [Orbios](/Tarnholm/ris-wiki/wiki/traits-o#orbios) · is not the faction heir |
 | on becoming faction heir | +1 | 100% | belongs to Boii |
 
 </details>
@@ -976,10 +977,11 @@ Appears on family members (generals, governors, leaders) · pulls against [Leadi
 > This man is both well situated among the aristocracy of the city, and also supported by the people as the second most popular man in Carthage. While power is still primarily held by the old aristocratic families of Carthage, influence in politics is also determined by an individuals ability to gain the favour of the Popular Assembly, who can appoint generals through popular demand, and whose support allows a politician to enforce amendments that might be unpopular among the Punic senate. Often there is more than one man who stands at the height of power in the city, and if they oppose each other in politics, it can be devastating for the city.
 
 <details>
-<summary>How it is gained: on becoming faction heir</summary>
+<summary>How it is gained: at the start of the character's turn, on becoming faction heir</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
+| at the start of the character's turn | +1 | 100% | has [Other Leading Noble](/Tarnholm/ris-wiki/wiki/traits-o#other-leading-noble) · is not the faction heir |
 | on becoming faction heir | +1 | 100% | belongs to Carthage |
 
 </details>

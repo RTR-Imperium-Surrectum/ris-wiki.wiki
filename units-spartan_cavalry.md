@@ -16,8 +16,8 @@ Spartan cavalry did exist, but these were not the Spartan elite themselves: whil
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 8 | `█·········` 11% |
-| Charge bonus | 24 | `████████··` 81% |
-| Defence | 20 | `██········` 20% |
+| Charge bonus | 24 | `████████··` 80% |
+| Defence | 20 | `██········` 19% |
 |   · armour | 3 | `██········` 22% |
 |   · defence skill | 12 | `█·········` 10% |
 |   · shield | 5 | `██████····` 58% |

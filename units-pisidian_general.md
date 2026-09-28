@@ -18,13 +18,13 @@ These men are Pisidians in general
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 29 | `█████████·` 88% |
 | Defence | 36 | `██████····` 62% |
-|   · armour | 15 | `████████··` 84% |
+|   · armour | 15 | `████████··` 83% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,476 dn | `█████████·` 94% |
+| Recruitment cost | 4,476 dn | `█████████·` 93% |
 | Upkeep per turn | 68 dn | `█·········` 1% |
 | Turns to recruit | 3 |  |
 

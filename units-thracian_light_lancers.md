@@ -17,9 +17,9 @@ In December 2000, an impressive Thracian tomb chamber was found at Alexandrovo i
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 22 | `████████··` 77% |
-| Defence | 20 | `██········` 20% |
+| Defence | 20 | `██········` 19% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | Normal | |

@@ -18,7 +18,7 @@ In 2001, archaeologists unearthed a burial mound at Nenchova Mogila, near the vi
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 17 | `███████···` 71% |
 | Defence | 42 | `████████··` 81% |
-|   · armour | 13 | `████████··` 77% |
+|   · armour | 13 | `████████··` 76% |
 |   · defence skill | 24 | `███████···` 68% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |

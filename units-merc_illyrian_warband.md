@@ -27,7 +27,7 @@ Southern Illyrian Skirmishers are herders, shepherds, and hunters, so wear simpl
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 19 | `██········` 18% |
+| Defence | 19 | `██········` 17% |
 |   · armour | 3 | `██········` 22% |
 |   · defence skill | 13 | `█·········` 14% |
 |   · shield | 3 | `████······` 38% |

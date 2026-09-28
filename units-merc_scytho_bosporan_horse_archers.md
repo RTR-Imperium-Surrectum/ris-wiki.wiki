@@ -30,22 +30,22 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 12 | `█████·····` 53% |
-| Charge bonus | 24 | `████████··` 81% |
-| Defence | 26 | `███·······` 33% |
-|   · armour | 10 | `██████····` 55% |
-|   · defence skill | 16 | `███·······` 28% |
+| Charge bonus | 23 | `████████··` 79% |
+| Defence | 27 | `████······` 35% |
+|   · armour | 11 | `███████···` 65% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 1,065 dn | `█████████·` 92% |
+| Upkeep per turn | 1,086 dn | `█████████·` 92% |
 
 ### Weapons
 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 9 |
-| Charge bonus | 24 | 31 |
+| Charge bonus | 23 | 29 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -56,8 +56,8 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 26 | — |
-| Armour | 10 | — |
+| Total | 27 | — |
+| Armour | 11 | — |
 | Defence skill | 16 | — |
 | Shield | 0 | — |
 
@@ -66,9 +66,9 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | light horse |
+| Mount | medium horse |
 | Modifier against mounts | elephant -1 |
-| Ground: scrub / sand / forest / snow | 0 / -1 / -4 / -1 |
+| Ground: scrub / sand / forest / snow | -1 / -1 / -5 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -78,7 +78,7 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 2 |
+| Extra fatigue in hot climates | 3 |
 | Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
 | Default ranks | 5 |
 

@@ -45,7 +45,7 @@ There is no doubt that Koans, Knidians, Rhodians or Carians, Doric and Ionian Gr
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 13 | `█████·····` 53% |
-| Defence | 37 | `███████···` 66% |
+| Defence | 37 | `███████···` 65% |
 |   · armour | 10 | `██████····` 55% |
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 5 | `██████····` 58% |

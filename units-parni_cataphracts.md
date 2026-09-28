@@ -16,16 +16,16 @@ The Parthians are nothing if not inventive, seeking an answer to the heavily arm
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 15 | `████████··` 83% |
-| Charge bonus | 35 | `██████████` 96% |
-| Defence | 35 | `██████····` 59% |
-|   · armour | 17 | `██████████` 97% |
+| Charge bonus | 36 | `██████████` 97% |
+| Defence | 38 | `███████···` 69% |
+|   · armour | 20 | `██████████` 99% |
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,980 dn | `████████··` 83% |
-| Upkeep per turn | 1,200 dn | `██████████` 96% |
+| Recruitment cost | 3,106 dn | `█████████·` 86% |
+| Upkeep per turn | 1,250 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -35,7 +35,7 @@ The Parthians are nothing if not inventive, seeking an answer to the heavily arm
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 16 |
-| Charge bonus | 35 | 27 |
+| Charge bonus | 36 | 28 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -43,8 +43,8 @@ The Parthians are nothing if not inventive, seeking an answer to the heavily arm
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 35 | — |
-| Armour | 17 | — |
+| Total | 38 | — |
+| Armour | 20 | — |
 | Defence skill | 18 | — |
 | Shield | 0 | — |
 
@@ -54,7 +54,7 @@ The Parthians are nothing if not inventive, seeking an answer to the heavily arm
 |---|---|
 | Hit points | 1 |
 | Mount | armoured horse |
-| Ground: scrub / sand / forest / snow | -6 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -6 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 
@@ -64,14 +64,14 @@ The Parthians are nothing if not inventive, seeking an answer to the heavily arm
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 4 |
+| Extra fatigue in hot climates | 5 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 
 </details>
 
 
-**In battle:** Very good stamina · Powerful charge
+**In battle:** Good stamina · Powerful charge
 
 
 ## Who can recruit it

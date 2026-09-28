@@ -19,9 +19,9 @@ The "Tarantines" are typical of traditional Greek cavalry, in that they used jav
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 23 | `████████··` 79% |
-| Defence | 28 | `████······` 39% |
+| Defence | 28 | `████······` 38% |
 |   · armour | 9 | `█████·····` 51% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | Normal | |

@@ -18,13 +18,13 @@ In the armies of Philip II and Alexander the Great, the elite infantry regiments
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 51 | `██████████` 95% |
-|   · armour | 11 | `███████···` 66% |
+|   · armour | 11 | `███████···` 65% |
 |   · defence skill | 35 | `██████████` 98% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,649 dn | `████████··` 75% |
+| Recruitment cost | 2,649 dn | `███████···` 74% |
 | Upkeep per turn | 1,066 dn | `█████████·` 92% |
 | Turns to recruit | 4 |  |
 

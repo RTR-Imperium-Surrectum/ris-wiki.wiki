@@ -31,7 +31,7 @@ Finally, the last question is whom the Etennians fought for, and that one is the
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 20 | `███████···` 74% |
-| Defence | 32 | `█████·····` 51% |
+| Defence | 32 | `█████·····` 50% |
 |   · armour | 9 | `█████·····` 51% |
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 5 | `██████····` 58% |

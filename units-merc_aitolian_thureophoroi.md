@@ -27,8 +27,8 @@ The preferred usage of the thureos shield for skirmishers can be explained by it
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 5 | `███·······` 26% |
-| Defence | 35 | `██████····` 59% |
-|   · armour | 7 | `████······` 42% |
+| Defence | 35 | `██████····` 58% |
+|   · armour | 7 | `████······` 43% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |

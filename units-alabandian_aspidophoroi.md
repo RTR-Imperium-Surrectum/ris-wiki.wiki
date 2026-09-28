@@ -19,8 +19,8 @@ Nobody expects the Alabandian Aspidophoroi.
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 22 | `████████··` 77% |
-| Defence | 31 | `█████·····` 47% |
-|   · armour | 11 | `███████···` 66% |
+| Defence | 31 | `█████·····` 46% |
+|   · armour | 11 | `███████···` 65% |
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |

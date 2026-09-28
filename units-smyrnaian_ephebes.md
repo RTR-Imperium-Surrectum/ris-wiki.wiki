@@ -29,7 +29,7 @@ Due to its early declaration for Rome, Smyrna profited over the next centuries. 
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 29 | `████······` 41% |
+| Defence | 29 | `████······` 40% |
 |   · armour | 3 | `██········` 22% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 5 | `██████····` 58% |

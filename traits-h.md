@@ -311,7 +311,7 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 | after a battle | +1 | 1% | the general's hit-point loss ratio above 0.3 |
 | after a battle | +1 | 5% | the general's hit-point loss ratio above 0.2 (plus hidden conditions) |
 | after a battle | +1 | 5% | the general's own unit killed above 6 men |
-| after a battle | +1 | 5% | the general's own unit killed above 8 men · of Roman culture |
+| after a battle | +1 | 5% | the general's own unit killed above 8 men · belongs to Rome or Roman Rebels |
 | at the end of the character's turn | +1 | 1% | has [Anger](/Tarnholm/ris-wiki/wiki/traits-a#anger) · 45% chance |
 | at the end of the character's turn | +1 | 1% | has [Unusual](/Tarnholm/ris-wiki/wiki/traits-u#unusual) · 45% chance |
 | at the end of the character's turn | +1 | 1% | has [Lively](/Tarnholm/ris-wiki/wiki/traits-l#lively) · 40% chance |

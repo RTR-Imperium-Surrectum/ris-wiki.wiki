@@ -29,7 +29,7 @@ As most people in this part of the world, their destinies eventually intertwined
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 26 | `███·······` 33% |
+| Defence | 26 | `███·······` 32% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 2 | `███·······` 26% |

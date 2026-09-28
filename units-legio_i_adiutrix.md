@@ -18,7 +18,7 @@ Legio I Adiutrix ("assistant"), was a Roman legion formed in 68, possibly by Gal
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 52 | `██████████` 98% |
-|   · armour | 17 | `██████████` 97% |
+|   · armour | 17 | `██████████` 96% |
 |   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 7 | `█████████·` 92% |
 | Morale | 13 | `███████···` 71% |

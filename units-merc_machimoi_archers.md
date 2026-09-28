@@ -29,7 +29,7 @@ How long machimoi served as archers for the Ptolemies is debatable. While Egypti
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 23 | `███·······` 26% |
+| Defence | 23 | `███·······` 25% |
 |   · armour | 9 | `█████·····` 51% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |

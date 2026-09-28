@@ -32,7 +32,7 @@ Protected by scale armour and Linothorakes, these Hoplites wear a heavy Aspis de
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 15 | `██████····` 64% |
 | Defence | 45 | `█████████·` 87% |
-|   · armour | 11 | `███████···` 66% |
+|   · armour | 11 | `███████···` 65% |
 |   · defence skill | 29 | `█████████·` 91% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |

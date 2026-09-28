@@ -32,7 +32,7 @@ Towards the end of the 2nd century BC Chersonesos would be incorporated into the
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 42 | `████████··` 81% |
-|   · armour | 11 | `███████···` 66% |
+|   · armour | 11 | `███████···` 65% |
 |   · defence skill | 26 | `████████··` 78% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |

@@ -19,7 +19,7 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 26 | `███·······` 33% |
+| Defence | 26 | `███·······` 32% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 3 | `████······` 38% |

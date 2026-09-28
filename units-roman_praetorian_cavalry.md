@@ -20,14 +20,14 @@ The Praetorian cavalry are depicted here as they appeared from the reign of Tibe
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 33 | `██████████` 95% |
 | Defence | 41 | `████████··` 77% |
-|   · armour | 16 | `█████████·` 91% |
+|   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 20 | `█████·····` 49% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 3,651 dn | `█████████·` 90% |
-| Upkeep per turn | 1,470 dn | `██████████` 99% |
+| Upkeep per turn | 1,470 dn | `██████████` 98% |
 | Turns to recruit | 4 |  |
 
 ### Weapons

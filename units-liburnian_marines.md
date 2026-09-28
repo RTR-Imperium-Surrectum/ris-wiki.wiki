@@ -35,7 +35,7 @@ The more unique features for this unit are their shield and the sword, as they b
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 14 | `██████····` 59% |
-| Defence | 32 | `█████·····` 51% |
+| Defence | 32 | `█████·····` 50% |
 |   · armour | 3 | `██········` 22% |
 |   · defence skill | 25 | `███████···` 74% |
 |   · shield | 4 | `█████·····` 49% |

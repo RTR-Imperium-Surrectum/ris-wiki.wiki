@@ -26,7 +26,7 @@ These Boiotian Hoplites have become Thureophoroi by virtue of adopting the Thure
 | Morale | 11 | `████······` 40% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 656 dn | `█████·····` 54% |
+| Upkeep per turn | 656 dn | `█████·····` 53% |
 
 ### Weapons
 

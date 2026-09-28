@@ -26,8 +26,8 @@ The equipment used by the Penestae Axemen represents archaeological findings fro
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 9 | `█·········` 14% |
-| Charge bonus | 24 | `████████··` 81% |
-| Defence | 33 | `█████·····` 54% |
+| Charge bonus | 24 | `████████··` 80% |
+| Defence | 33 | `█████·····` 53% |
 |   · armour | 3 | `██········` 22% |
 |   · defence skill | 25 | `███████···` 74% |
 |   · shield | 5 | `██████····` 58% |

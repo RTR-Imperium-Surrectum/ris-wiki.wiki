@@ -16,9 +16,9 @@ Protected by iron helmets and metal chainmail as well as a reinforced thureos sh
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 15 | `████████··` 83% |
-| Charge bonus | 24 | `████████··` 81% |
+| Charge bonus | 24 | `████████··` 80% |
 | Defence | 46 | `█████████·` 89% |
-|   · armour | 14 | `████████··` 80% |
+|   · armour | 14 | `████████··` 79% |
 |   · defence skill | 27 | `████████··` 84% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |

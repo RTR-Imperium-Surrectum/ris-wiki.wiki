@@ -18,14 +18,14 @@ The Molossian Agema were recruited from the King's companions and courtiers. The
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 36 | `██████████` 97% |
 | Defence | 36 | `██████····` 62% |
-|   · armour | 15 | `████████··` 84% |
+|   · armour | 15 | `████████··` 83% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,964 dn | `████████··` 83% |
-| Upkeep per turn | 1,193 dn | `██████████` 96% |
+| Recruitment cost | 2,964 dn | `████████··` 82% |
+| Upkeep per turn | 1,193 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
 
 ### Weapons

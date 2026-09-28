@@ -19,7 +19,7 @@ Very much like other kings and generals who faced Rome, Mithridates VI of Pontos
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 0 | `█·········` 0% |
-| Defence | 19 | `██········` 18% |
+| Defence | 19 | `██········` 17% |
 |   · armour | 6 | `████······` 39% |
 |   · defence skill | 10 | `█·········` 5% |
 |   · shield | 3 | `████······` 38% |

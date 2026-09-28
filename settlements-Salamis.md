@@ -51,7 +51,7 @@ The settlement of the region of **[Salamina](/Tarnholm/ris-wiki/wiki/regions-Sal
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,343 | 541 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/machairaphoroi.png" alt="" width="41" height="56"> | [**Ptolemaic Machairophoroi**](/Tarnholm/ris-wiki/wiki/units-machairaphoroi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,576 | 577 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,740 | 637 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56"> | [**Thureophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,513 | 609 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56"> | [**Thureophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,619 | 652 |
 
 **4 more units are raised here once something changes**, greyed out below, grouped by what each is waiting on.
 

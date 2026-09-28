@@ -33,7 +33,7 @@ Cilician Pirates were, thus, not only a problem for the Romans and Greeks, but a
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 5 | `███·······` 26% |
-| Defence | 23 | `███·······` 26% |
+| Defence | 23 | `███·······` 25% |
 |   · armour | 4 | `███·······` 33% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 5 | `██████····` 58% |

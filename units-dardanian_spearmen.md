@@ -27,7 +27,7 @@ Supporting evidence for Dardanian Spearmen and their equipment in RIS can be fou
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 13 | `█████·····` 53% |
-| Defence | 39 | `███████···` 72% |
+| Defence | 39 | `███████···` 71% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 30 | `█████████·` 93% |
 |   · shield | 7 | `█████████·` 92% |

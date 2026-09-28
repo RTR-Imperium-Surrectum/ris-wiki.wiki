@@ -27,7 +27,7 @@ As mentioned previously, the Daesitiates have not left behind any particularly n
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 16 | `███████···` 68% |
-| Defence | 35 | `██████····` 59% |
+| Defence | 35 | `██████····` 58% |
 |   · armour | 3 | `██········` 22% |
 |   · defence skill | 29 | `█████████·` 91% |
 |   · shield | 3 | `████······` 38% |

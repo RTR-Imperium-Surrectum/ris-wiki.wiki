@@ -26,8 +26,8 @@ The Bithynian hoplites are equipped with the Linothorax, greaves, long spear, an
 | Morale | 11 | `████······` 40% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,686 dn | `████████··` 76% |
-| Upkeep per turn | 656 dn | `█████·····` 54% |
+| Recruitment cost | 2,686 dn | `████████··` 75% |
+| Upkeep per turn | 656 dn | `█████·····` 53% |
 | Turns to recruit | 2 |  |
 
 ### Weapons

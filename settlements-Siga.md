@@ -37,7 +37,7 @@ The settlement of the region of **[Shigan](/Tarnholm/ris-wiki/wiki/regions-Shiga
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/massylian_royal_bodyguards.png" alt="" width="41" height="56"> | [**Massylian Royal Bodyguards**](/Tarnholm/ris-wiki/wiki/units-massylian_royal_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,422 | 67 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/massylian_royal_bodyguards.png" alt="" width="41" height="56"> | [**Massylian Royal Bodyguards**](/Tarnholm/ris-wiki/wiki/units-massylian_royal_bodyguards) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,491 | 68 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_archers.png" alt="" width="41" height="56"> | [**Numidian Archers**](/Tarnholm/ris-wiki/wiki/units-numidian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,326 | 485 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_cavalry.png" alt="" width="41" height="56"> | [**Numidian Cavalry**](/Tarnholm/ris-wiki/wiki/units-numidian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,669 | 672 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_javelinmen.png" alt="" width="41" height="56"> | [**Numidian Javelinmen**](/Tarnholm/ris-wiki/wiki/units-numidian_javelinmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,170 | 428 |

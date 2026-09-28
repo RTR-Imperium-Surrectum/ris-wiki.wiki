@@ -19,14 +19,14 @@ The ancient city of Pergamon lay in the South West of a landscape called Mysia, 
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 31 | `█████████·` 92% |
-| Defence | 35 | `██████····` 59% |
-|   · armour | 14 | `████████··` 80% |
-|   · defence skill | 16 | `███·······` 28% |
+| Defence | 35 | `██████····` 58% |
+|   · armour | 14 | `████████··` 79% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,426 dn | `███████···` 67% |
+| Recruitment cost | 2,426 dn | `███████···` 66% |
 | Upkeep per turn | 977 dn | `█████████·` 87% |
 | Turns to recruit | 4 |  |
 

@@ -36,7 +36,7 @@ The settlement of the region of **[Histria](/Tarnholm/ris-wiki/wiki/regions-Hist
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/histri_axe_cavalry.png" alt="" width="41" height="56"> | [**Histri Axe Cavalry**](/Tarnholm/ris-wiki/wiki/units-histri_axe_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,490 | 600 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/histri_axe_cavalry.png" alt="" width="41" height="56"> | [**Histri Axe Cavalry**](/Tarnholm/ris-wiki/wiki/units-histri_axe_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,482 | 597 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/histri_swordsmen.png" alt="" width="41" height="56"> | [**Histri Swordsmen**](/Tarnholm/ris-wiki/wiki/units-histri_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,835 | 672 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_thureophoroi.png" alt="" width="41" height="56"> | [**Northern Illyrian Axemen**](/Tarnholm/ris-wiki/wiki/units-illyrian_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,678 | 614 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/iapodian_skirmisher_cavalry.png" alt="" width="41" height="56"> | [**Northern Illyrian Cavalry**](/Tarnholm/ris-wiki/wiki/units-iapodian_skirmisher_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,243 | 500 |

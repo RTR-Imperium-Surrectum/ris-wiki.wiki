@@ -20,7 +20,7 @@ The Triarii were the oldest and most experienced soldiers, who along with the Ve
 | Attack | 16 | `█████████·` 89% |
 | Charge bonus | 20 | `███████···` 74% |
 | Defence | 53 | `██████████` 99% |
-|   · armour | 14 | `████████··` 80% |
+|   · armour | 14 | `████████··` 79% |
 |   · defence skill | 34 | `██████████` 98% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |

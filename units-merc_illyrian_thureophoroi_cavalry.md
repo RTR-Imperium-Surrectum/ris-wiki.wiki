@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** missile · **Category:** cavalry · **Men per unit:** 30
+**Class:** light · **Category:** cavalry · **Men per unit:** 30
 
 ## Description
 
@@ -27,20 +27,20 @@ Illyrian Thureophoroi Cavalry meld the elite martial culture of the Illyrians wi
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 19 | `███████···` 73% |
-| Defence | 20 | `██········` 20% |
+| Defence | 23 | `███·······` 25% |
 |   · armour | 3 | `██········` 22% |
-|   · defence skill | 12 | `█·········` 10% |
+|   · defence skill | 15 | `██········` 24% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 591 dn | `████······` 38% |
+| Upkeep per turn | 600 dn | `████······` 41% |
 
 ### Weapons
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 7 |
+| Attack | 13 | 8 |
 | Charge bonus | 19 | 25 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
@@ -53,9 +53,9 @@ Illyrian Thureophoroi Cavalry meld the elite martial culture of the Illyrians wi
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 20 | — |
+| Total | 23 | — |
 | Armour | 3 | — |
-| Defence skill | 12 | — |
+| Defence skill | 15 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain
@@ -75,13 +75,13 @@ Illyrian Thureophoroi Cavalry meld the elite martial culture of the Illyrians wi
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
 | Extra fatigue in hot climates | 0 |
-| Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 
 </details>
 
 
-**In battle:** Can form Cantabrian circle · Very good stamina
+**In battle:** Very good stamina
 
 
 ## Where to hire it

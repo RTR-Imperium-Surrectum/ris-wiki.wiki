@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_axe_cavalry_info.png" alt="Illyrian Axe Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_axe_cavalry.png" alt="Illyrian Axe Cavalry unit card" width="164" height="224" align="right">
 
-**Class:** light · **Category:** cavalry · **Men per unit:** 30
+**Class:** missile · **Category:** cavalry · **Men per unit:** 30
 
 ## Description
 
@@ -25,22 +25,22 @@ Light armour would also be a benefit for skirmishing and irregular warfare, whic
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 18 | `███████···` 72% |
-| Defence | 19 | `██········` 18% |
+| Defence | 17 | `█·········` 13% |
 |   · armour | 3 | `██········` 22% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,497 dn | `██········` 17% |
-| Upkeep per turn | 603 dn | `████······` 41% |
+| Recruitment cost | 1,500 dn | `██········` 17% |
+| Upkeep per turn | 604 dn | `████······` 43% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 7 |
+| Attack | 9 | 6 |
 | Charge bonus | 18 | 25 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |
@@ -53,9 +53,9 @@ Light armour would also be a benefit for skirmishing and irregular warfare, whic
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 19 | — |
+| Total | 17 | — |
 | Armour | 3 | — |
-| Defence skill | 16 | — |
+| Defence skill | 14 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -75,13 +75,13 @@ Light armour would also be a benefit for skirmishing and irregular warfare, whic
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
 | Extra fatigue in hot climates | 0 |
-| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
 | Default ranks | 5 |
 
 </details>
 
 
-**In battle:** Very good stamina
+**In battle:** Can form Cantabrian circle · Very good stamina
 
 
 ## Who can recruit it

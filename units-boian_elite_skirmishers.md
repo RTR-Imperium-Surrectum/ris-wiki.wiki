@@ -17,8 +17,8 @@ The heaviest and most experienced of the Boii skirmishers, these veterans can be
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 7 | `███·······` 29% |
-| Defence | 33 | `█████·····` 54% |
-|   · armour | 11 | `███████···` 66% |
+| Defence | 33 | `█████·····` 53% |
+|   · armour | 11 | `███████···` 65% |
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 8 | `██········` 19% |

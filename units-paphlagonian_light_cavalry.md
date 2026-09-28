@@ -24,10 +24,10 @@ During the 4th century BC, the Bosporan Kingdom was ruled by the Spartokid dynas
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 8 | `█·········` 11% |
-| Charge bonus | 25 | `████████··` 83% |
-| Defence | 18 | `██········` 16% |
+| Charge bonus | 25 | `████████··` 82% |
+| Defence | 18 | `██········` 15% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | Impetuous (may charge without orders) | |

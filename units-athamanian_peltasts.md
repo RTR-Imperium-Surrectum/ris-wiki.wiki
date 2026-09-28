@@ -25,9 +25,9 @@ While it is unclear in what style the Athamanian infantry fought, the military t
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 29 | `████······` 41% |
+| Defence | 29 | `████······` 40% |
 |   · armour | 10 | `██████····` 55% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |

@@ -1064,7 +1064,7 @@ Appears on every character, agents included · pulls against [Deep Sleeper](/Tar
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the start of the character's turn | +1 | 1% | has [Anxious under Siege](/Tarnholm/ris-wiki/wiki/traits-a#anxious-under-siege) · under siege · has less than level 2 of [Nervous General](/Tarnholm/ris-wiki/wiki/traits-n#nervous-general) · has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 3 or higher |
+| at the start of the character's turn | +1 | 1% | has [Anxious under Siege](/Tarnholm/ris-wiki/wiki/traits-a#anxious-under-siege) · under siege · has less than level 2 of [Nervous General](/Tarnholm/ris-wiki/wiki/traits-n#nervous-general) · has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 4 or higher |
 | at the end of the character's turn | +1 | 2% | has [Scant Trust](/Tarnholm/ris-wiki/wiki/traits-s#scant-trust) · does not have [Vigilant Watcher](/Tarnholm/ris-wiki/wiki/traits-v#vigilant-watcher) |
 | at the end of the character's turn | +1 | 1% | has [Distrusts Outsiders](/Tarnholm/ris-wiki/wiki/traits-d#distrusts-outsiders) · does not have [Vigilant Watcher](/Tarnholm/ris-wiki/wiki/traits-v#vigilant-watcher) |
 | at the end of the character's turn | +1 | 1% | has [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) at level 3 or higher · does not have [Vigilant Watcher](/Tarnholm/ris-wiki/wiki/traits-v#vigilant-watcher) |

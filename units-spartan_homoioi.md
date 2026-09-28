@@ -20,7 +20,7 @@ These world-famous Spartan Hoplites are armed with a big round aspis shield, mea
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 18 | `███████···` 72% |
 | Defence | 58 | `██████████` 100% |
-|   · armour | 11 | `███████···` 66% |
+|   · armour | 11 | `███████···` 65% |
 |   · defence skill | 40 | `██████████` 100% |
 |   · shield | 7 | `█████████·` 92% |
 | Morale | 15 | `█████████·` 90% |

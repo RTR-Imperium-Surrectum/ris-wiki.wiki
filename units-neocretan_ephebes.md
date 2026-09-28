@@ -29,7 +29,7 @@ There are only two things we can rather safely deduce from it all. Firstly, at R
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 20 | `██········` 20% |
+| Defence | 20 | `██········` 19% |
 |   · armour | 6 | `████······` 39% |
 |   · defence skill | 12 | `█·········` 10% |
 |   · shield | 2 | `███·······` 26% |

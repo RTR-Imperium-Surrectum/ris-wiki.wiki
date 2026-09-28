@@ -61,14 +61,14 @@ Herodotos (VII, 91) states on Cilician marines during the Persian invasion of Gr
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 9 | `███·······` 33% |
-| Defence | 23 | `███·······` 26% |
+| Defence | 23 | `███·······` 25% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 11 | `████······` 40% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
-| Recruitment cost | 1,588 dn | `██········` 24% |
+| Recruitment cost | 1,588 dn | `██········` 23% |
 | Upkeep per turn | 581 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
 

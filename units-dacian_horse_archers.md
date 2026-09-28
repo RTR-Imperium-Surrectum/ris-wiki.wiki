@@ -17,7 +17,7 @@ Dacians are good horse archers, well able to inflict losses as they harass enemi
 | Men per unit | 32 | `██········` 23% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 19 | `███████···` 73% |
-| Defence | 19 | `██········` 18% |
+| Defence | 19 | `██········` 17% |
 |   · armour | 4 | `███·······` 33% |
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 0 | `█·········` 0% |

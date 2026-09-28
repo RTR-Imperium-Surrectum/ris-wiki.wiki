@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bithynian_thureophoroi_cavalry_info.png" alt="Bithynian Thureophoroi Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bithynian_thureophoroi_cavalry.png" alt="Bithynian Thureophoroi Cavalry unit card" width="164" height="224" align="right">
 
-**Class:** missile · **Category:** cavalry · **Men per unit:** 30
+**Class:** light · **Category:** cavalry · **Men per unit:** 30
 
 **Reforms:** Unlocked by [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2), [Bithynian Reforms I](/Tarnholm/ris-wiki/wiki/reforms-bithynia_reforms)
 
@@ -33,22 +33,22 @@ In the early 2nd century BC, a rich man from Nikaia, Diliporis, had a gigantic g
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 21 | `████████··` 75% |
-| Defence | 17 | `█·········` 13% |
+| Defence | 20 | `██········` 19% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 11 | `█·········` 6% |
+|   · defence skill | 14 | `██········` 18% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,524 dn | `██········` 19% |
-| Upkeep per turn | 614 dn | `█████·····` 47% |
+| Recruitment cost | 1,635 dn | `███·······` 27% |
+| Upkeep per turn | 658 dn | `██████····` 55% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 9 |
+| Attack | 13 | 10 |
 | Charge bonus | 21 | 26 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
@@ -61,9 +61,9 @@ In the early 2nd century BC, a rich man from Nikaia, Diliporis, had a gigantic g
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 17 | — |
+| Total | 20 | — |
 | Armour | 1 | — |
-| Defence skill | 11 | — |
+| Defence skill | 14 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain
@@ -83,13 +83,13 @@ In the early 2nd century BC, a rich man from Nikaia, Diliporis, had a gigantic g
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
 | Extra fatigue in hot climates | 0 |
-| Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 
 </details>
 
 
-**In battle:** Can form Cantabrian circle · Very good stamina
+**In battle:** Very good stamina
 
 
 ## Who can recruit it

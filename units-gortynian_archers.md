@@ -28,8 +28,8 @@ Cretan mercenary archers did not only serve the Ptolemies, however: they are att
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 25 | `███·······` 29% |
-|   · armour | 7 | `████······` 42% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · armour | 7 | `████······` 43% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | Normal | |

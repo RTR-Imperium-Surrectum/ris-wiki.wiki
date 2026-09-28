@@ -18,14 +18,14 @@ The Veneti, whose name means 'noble' or 'shining', can be traced back to legenda
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 29 | `█████████·` 88% |
 | Defence | 44 | `█████████·` 85% |
-|   · armour | 15 | `████████··` 84% |
+|   · armour | 15 | `████████··` 83% |
 |   · defence skill | 26 | `████████··` 78% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 3,038 dn | `█████████·` 85% |
-| Upkeep per turn | 1,223 dn | `██████████` 97% |
+| Upkeep per turn | 1,223 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
 ### Weapons

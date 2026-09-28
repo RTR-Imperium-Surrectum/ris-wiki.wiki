@@ -46,7 +46,7 @@ The settlement of the region of **[Emathia](/Tarnholm/ris-wiki/wiki/regions-Emat
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/agema_of_the_peltasts.png" alt="" width="41" height="56"> | [**Agema of the Peltasts**](/Tarnholm/ris-wiki/wiki/units-agema_of_the_peltasts) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,486 | 1,001 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 804 | 294 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/antigonid_general.png" alt="" width="41" height="56"> | [**Antigonid General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-antigonid_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,586 | 93 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/antigonid_general.png" alt="" width="41" height="56"> | [**Antigonid General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-antigonid_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,637 | 94 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/chalkaspides.png" alt="" width="41" height="56"> | [**Chalkaspides**](/Tarnholm/ris-wiki/wiki/units-chalkaspides) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,094 | 843 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ephebes.png" alt="" width="41" height="56"> | [**Ephebes**](/Tarnholm/ris-wiki/wiki/units-ephebes) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,365 | 550 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/euzonoi.png" alt="" width="41" height="56"> | [**Euzonoi**](/Tarnholm/ris-wiki/wiki/units-euzonoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,154 | 422 |
@@ -59,7 +59,7 @@ The settlement of the region of **[Emathia](/Tarnholm/ris-wiki/wiki/regions-Emat
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/royal_peltasts_assault.png" alt="" width="41" height="56"> | [**Royal Peltasts (Assault Infantry)**](/Tarnholm/ris-wiki/wiki/units-royal_peltasts_assault) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,589 | 1,042 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/royal_peltasts_spearmen.png" alt="" width="41" height="56"> | [**Royal Peltasts (Spearmen)**](/Tarnholm/ris-wiki/wiki/units-royal_peltasts_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,649 | 1,066 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,740 | 637 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56"> | [**Thureophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,513 | 609 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56"> | [**Thureophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,619 | 652 |
 
 </details>
 

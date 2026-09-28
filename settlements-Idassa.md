@@ -36,7 +36,7 @@ The settlement of the region of **[Liburnia](/Tarnholm/ris-wiki/wiki/regions-Lib
 
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_axe_cavalry.png" alt="" width="41" height="56"> | [**Illyrian Axe Cavalry**](/Tarnholm/ris-wiki/wiki/units-illyrian_axe_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,497 | 603 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_axe_cavalry.png" alt="" width="41" height="56"> | [**Illyrian Axe Cavalry**](/Tarnholm/ris-wiki/wiki/units-illyrian_axe_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,500 | 604 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/liburnian_marines.png" alt="" width="41" height="56"> | [**Liburnian Marines**](/Tarnholm/ris-wiki/wiki/units-liburnian_marines) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,787 | 654 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/liburnian_pirates.png" alt="" width="41" height="56"> | [**Liburnian Pirates**](/Tarnholm/ris-wiki/wiki/units-liburnian_pirates) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,679 | 615 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/northern_illyrian_general.png" alt="" width="41" height="56"> | [**Northern Illyrian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-northern_illyrian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 3,899 | 59 |

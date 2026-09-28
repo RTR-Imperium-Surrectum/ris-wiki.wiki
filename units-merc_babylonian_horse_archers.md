@@ -18,22 +18,22 @@ The Babylonian Horse Archers are the richer, older aristocrats who can afford go
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `████······` 44% |
-| Charge bonus | 24 | `████████··` 81% |
-| Defence | 33 | `█████·····` 54% |
-|   · armour | 16 | `█████████·` 91% |
+| Charge bonus | 27 | `████████··` 84% |
+| Defence | 35 | `██████····` 58% |
+|   · armour | 18 | `██████████` 97% |
 |   · defence skill | 17 | `████······` 36% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Upkeep per turn | 1,298 dn | `██████████` 97% |
+| Upkeep per turn | 1,495 dn | `██████████` 99% |
 
 ### Weapons
 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 9 |
-| Charge bonus | 24 | 30 |
+| Charge bonus | 27 | 34 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -44,8 +44,8 @@ The Babylonian Horse Archers are the richer, older aristocrats who can afford go
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 33 | — |
-| Armour | 16 | — |
+| Total | 35 | — |
+| Armour | 18 | — |
 | Defence skill | 17 | — |
 | Shield | 0 | — |
 
@@ -54,9 +54,9 @@ The Babylonian Horse Archers are the richer, older aristocrats who can afford go
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | generals horse |
+| Mount | half armoured horse |
 | Modifier against mounts | elephant -1 |
-| Ground: scrub / sand / forest / snow | -1 / -1 / -5 / -1 |
+| Ground: scrub / sand / forest / snow | -3 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -66,7 +66,7 @@ The Babylonian Horse Archers are the richer, older aristocrats who can afford go
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 3 |
+| Extra fatigue in hot climates | 5 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
 | Default ranks | 5 |
 

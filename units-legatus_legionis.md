@@ -20,7 +20,7 @@ After the Marian reforms created a professional system, legions were commanded b
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 30 | `█████████·` 91% |
 | Defence | 41 | `████████··` 77% |
-|   · armour | 16 | `█████████·` 91% |
+|   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 20 | `█████·····` 49% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |

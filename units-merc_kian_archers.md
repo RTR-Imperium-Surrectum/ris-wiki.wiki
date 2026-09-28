@@ -37,7 +37,7 @@ Seeing that Kios was weakened, in 202 BC Philip V of Macedon launched a campaign
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 20 | `██········` 20% |
+| Defence | 20 | `██········` 19% |
 |   · armour | 3 | `██········` 22% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 3 | `████······` 38% |

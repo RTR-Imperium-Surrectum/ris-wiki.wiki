@@ -5261,7 +5261,7 @@ Retinue whose arrival is tied to this trait: [Armourer](/Tarnholm/ris-wiki/wiki/
 | after a battle | +1 | 50% | the general's hit-point loss ratio above 0.6 · the general's hit-point loss ratio below 0.8 · has less than level 4 of [Lightly Wounded](/Tarnholm/ris-wiki/wiki/traits-l#lightly-wounded) · in his own faction's lands |
 | after a battle | +1 | 100% | the general's hit-point loss ratio above 0.8 · has less than level 4 of [Lightly Wounded](/Tarnholm/ris-wiki/wiki/traits-l#lightly-wounded) · in his own faction's lands |
 | after a battle | +1 | 10% | the general's hit-point loss ratio above 0.3 · has [Axebitten](/Tarnholm/ris-wiki/wiki/traits-a#axebitten) |
-| after a battle | +1 | 10% | the general's hit-point loss ratio above 0.3 · of Roman culture |
+| after a battle | +1 | 10% | the general's hit-point loss ratio above 0.3 · belongs to Rome or Roman Rebels |
 | after a battle | +1 | 5% | the general's own unit killed above 6 men |
 | after a battle | +1 | 10% | the general's own unit killed above 8 men |
 | when the general routs in battle | +1 | 15% | is a general · in his own faction's lands |

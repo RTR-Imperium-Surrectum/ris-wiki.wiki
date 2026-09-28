@@ -29,7 +29,7 @@ The first Roman intervention in Cyprus happened in 168 BC, when Popillius Laenas
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 23 | `████████··` 79% |
-| Defence | 20 | `██········` 20% |
+| Defence | 20 | `██········` 19% |
 |   · armour | 3 | `██········` 22% |
 |   · defence skill | 12 | `█·········` 10% |
 |   · shield | 5 | `██████····` 58% |

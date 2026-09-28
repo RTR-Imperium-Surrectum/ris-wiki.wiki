@@ -27,7 +27,7 @@ This reliance upon forced rural levies persisted under the Ariarathid dynasty an
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 5 | `█·········` 0% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 26 | `███·······` 33% |
+| Defence | 26 | `███·······` 32% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 2 | `███·······` 26% |

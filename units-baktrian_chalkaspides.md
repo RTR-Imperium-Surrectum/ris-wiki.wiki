@@ -25,7 +25,7 @@ Some scholars even argue that Macedonian military tactics were used in central A
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 20 | `██████████` 98% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 26 | `███·······` 33% |
+| Defence | 26 | `███·······` 32% |
 |   · armour | 10 | `██████····` 55% |
 |   · defence skill | 13 | `█·········` 14% |
 |   · shield | 3 | `████······` 38% |

@@ -29,14 +29,14 @@ Accordingly, the Sindian horse archers have a few helmets, linothorakes, and sca
 | Men per unit | 32 | `██········` 23% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 15 | `██████····` 64% |
-| Defence | 20 | `██········` 20% |
-|   · armour | 7 | `████······` 42% |
+| Defence | 20 | `██········` 19% |
+|   · armour | 7 | `████······` 43% |
 |   · defence skill | 13 | `█·········` 14% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,907 dn | `████████··` 82% |
+| Recruitment cost | 2,907 dn | `████████··` 81% |
 | Upkeep per turn | 780 dn | `████████··` 75% |
 | Turns to recruit | 2 |  |
 

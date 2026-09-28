@@ -18,14 +18,14 @@ Legio IX Hispaniensis was probably levied by Julius Caesar before 58 BC, for his
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 46 | `█████████·` 89% |
-|   · armour | 15 | `████████··` 84% |
+|   · armour | 15 | `████████··` 83% |
 |   · defence skill | 24 | `███████···` 68% |
 |   · shield | 7 | `█████████·` 92% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,792 dn | `████······` 36% |
-| Upkeep per turn | 656 dn | `█████·····` 54% |
+| Upkeep per turn | 656 dn | `█████·····` 53% |
 | Turns to recruit | 16 |  |
 
 ### Weapons

@@ -16,16 +16,16 @@ Cataphract archers are very heavily armoured, but slow, horse-archers that are a
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `████······` 44% |
-| Charge bonus | 25 | `████████··` 83% |
-| Defence | 28 | `████······` 39% |
-|   · armour | 14 | `████████··` 80% |
+| Charge bonus | 26 | `████████··` 83% |
+| Defence | 32 | `█████·····` 50% |
+|   · armour | 18 | `██████████` 97% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,100 dn | `█████████·` 86% |
-| Upkeep per turn | 1,248 dn | `██████████` 97% |
+| Recruitment cost | 3,844 dn | `█████████·` 91% |
+| Upkeep per turn | 1,548 dn | `██████████` 99% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -33,7 +33,7 @@ Cataphract archers are very heavily armoured, but slow, horse-archers that are a
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 11 |
-| Charge bonus | 25 | 33 |
+| Charge bonus | 26 | 34 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -44,8 +44,8 @@ Cataphract archers are very heavily armoured, but slow, horse-archers that are a
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 28 | — |
-| Armour | 14 | — |
+| Total | 32 | — |
+| Armour | 18 | — |
 | Defence skill | 14 | — |
 | Shield | 0 | — |
 
@@ -66,14 +66,14 @@ Cataphract archers are very heavily armoured, but slow, horse-archers that are a
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 2 |
+| Extra fatigue in hot climates | 4 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
 | Default ranks | 5 |
 
 </details>
 
 
-**In battle:** Can form Cantabrian circle · Very good stamina
+**In battle:** Can form Cantabrian circle · Good stamina
 
 
 ## Who can recruit it

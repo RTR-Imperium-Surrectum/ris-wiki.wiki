@@ -27,7 +27,7 @@ These Southern Illyrian Levy have a light assortment of equipment, mostly of Ill
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 30 | `████······` 44% |
+| Defence | 30 | `████······` 43% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 25 | `███████···` 74% |
 |   · shield | 3 | `████······` 38% |

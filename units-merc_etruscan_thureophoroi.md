@@ -38,13 +38,13 @@ Similarly, terracotta votive statuettes from Caere housed in the Phoebe Hearst M
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 8 | `███·······` 31% |
 | Defence | 40 | `████████··` 75% |
-|   · armour | 7 | `████······` 42% |
+|   · armour | 7 | `████······` 43% |
 |   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 628 dn | `█████·····` 49% |
+| Upkeep per turn | 628 dn | `█████·····` 48% |
 
 ### Weapons
 

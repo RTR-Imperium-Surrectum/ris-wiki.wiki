@@ -16,16 +16,16 @@ Siracenian Noble Archers would be one of the sub-tribes who lived in the area be
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 12 | `█████·····` 53% |
-| Charge bonus | 24 | `████████··` 81% |
-| Defence | 28 | `████······` 39% |
-|   · armour | 12 | `███████···` 71% |
-|   · defence skill | 16 | `███·······` 28% |
+| Charge bonus | 24 | `████████··` 80% |
+| Defence | 31 | `█████·····` 46% |
+|   · armour | 15 | `████████··` 83% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,807 dn | `████████··` 79% |
-| Upkeep per turn | 1,130 dn | `██████████` 95% |
+| Recruitment cost | 3,209 dn | `█████████·` 87% |
+| Upkeep per turn | 1,292 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -33,7 +33,7 @@ Siracenian Noble Archers would be one of the sub-tribes who lived in the area be
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 9 |
-| Charge bonus | 24 | 30 |
+| Charge bonus | 24 | 31 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -44,8 +44,8 @@ Siracenian Noble Archers would be one of the sub-tribes who lived in the area be
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 28 | — |
-| Armour | 12 | — |
+| Total | 31 | — |
+| Armour | 15 | — |
 | Defence skill | 16 | — |
 | Shield | 0 | — |
 
@@ -54,9 +54,9 @@ Siracenian Noble Archers would be one of the sub-tribes who lived in the area be
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | medium horse |
+| Mount | heavy horse |
 | Modifier against mounts | elephant -1 |
-| Ground: scrub / sand / forest / snow | -1 / -1 / -5 / -1 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -6 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -66,7 +66,7 @@ Siracenian Noble Archers would be one of the sub-tribes who lived in the area be
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 4 |
+| Extra fatigue in hot climates | 5 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
 | Default ranks | 5 |
 

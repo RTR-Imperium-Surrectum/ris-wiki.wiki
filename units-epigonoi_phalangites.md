@@ -27,7 +27,7 @@ Separation from the Hellenistic homelands would also mean a quickly diminished i
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 21 | `██████████` 99% |
 | Charge bonus | 4 | `██········` 21% |
-| Defence | 30 | `████······` 44% |
+| Defence | 30 | `████······` 43% |
 |   · armour | 12 | `███████···` 71% |
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 3 | `████······` 38% |

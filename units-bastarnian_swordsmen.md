@@ -17,7 +17,7 @@ The Bastarnae Swordsmen were armed with a pair of framae (throwing spears) and t
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 17 | `█████████·` 90% |
 | Charge bonus | 30 | `█████████·` 91% |
-| Defence | 20 | `██········` 20% |
+| Defence | 20 | `██········` 19% |
 |   · armour | 0 | `█·········` 0% |
 |   · defence skill | 20 | `█████·····` 49% |
 |   · shield | 0 | `█·········` 0% |

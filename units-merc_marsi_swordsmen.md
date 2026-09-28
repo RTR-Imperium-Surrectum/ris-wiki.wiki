@@ -40,22 +40,22 @@ The establishment of municipia initiated a period of rapid economic growth and a
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 15 | `████████··` 83% |
-| Charge bonus | 14 | `██████····` 59% |
-| Defence | 43 | `████████··` 83% |
-|   · armour | 8 | `█████·····` 47% |
+| Charge bonus | 13 | `█████·····` 53% |
+| Defence | 41 | `████████··` 77% |
+|   · armour | 6 | `████······` 39% |
 |   · defence skill | 30 | `█████████·` 93% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 787 dn | `████████··` 76% |
+| Upkeep per turn | 763 dn | `███████···` 74% |
 
 ### Weapons
 
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 13 |
-| Charge bonus | 14 | 15 |
+| Charge bonus | 13 | 14 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | javelin | — |
@@ -67,8 +67,8 @@ The establishment of municipia initiated a period of rapid economic growth and a
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 43 | — |
-| Armour | 8 | — |
+| Total | 41 | — |
+| Armour | 6 | — |
 | Defence skill | 30 | — |
 | Shield | 5 | — |
 
@@ -88,7 +88,7 @@ The establishment of municipia initiated a period of rapid economic growth and a
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
 | Extra fatigue in hot climates | 1 |
-| Collision mass per man (1.0 is normal) | 1.12 |
+| Collision mass per man (1.0 is normal) | 1.05 |
 | Spacing between men: close / loose | 1 × 1.2 m / 2 × 2.4 m |
 | Default ranks | 5 |
 

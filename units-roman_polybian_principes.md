@@ -20,7 +20,7 @@ The Principes were armed similarly to the Hastati who, traditionally, deployed i
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 41 | `████████··` 77% |
-|   · armour | 11 | `███████···` 66% |
+|   · armour | 11 | `███████···` 65% |
 |   · defence skill | 25 | `███████···` 74% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |

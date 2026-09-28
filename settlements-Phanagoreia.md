@@ -40,7 +40,7 @@ The settlement of the region of **[Phanagoreion](/Tarnholm/ris-wiki/wiki/regions
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bosporan_thureophoroi.png" alt="" width="41" height="56"> | [**Bosporan Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-bosporan_thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,668 | 610 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_paphlagonian_cavalry.png" alt="" width="41" height="56"> | [**Mercenary Paphlagonian Skirmisher Cavalry**](/Tarnholm/ris-wiki/wiki/units-merc_paphlagonian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,692 | 723 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scytho_bosporan_archers.png" alt="" width="41" height="56"> | [**Scytho-Bosporan Archers**](/Tarnholm/ris-wiki/wiki/units-scytho_bosporan_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,560 | 571 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scytho_bosporan_horse_archers.png" alt="" width="41" height="56"> | [**Scytho-Bosporan Horse Archers**](/Tarnholm/ris-wiki/wiki/units-scytho_bosporan_horse_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,645 | 1,065 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scytho_bosporan_horse_archers.png" alt="" width="41" height="56"> | [**Scytho-Bosporan Horse Archers**](/Tarnholm/ris-wiki/wiki/units-scytho_bosporan_horse_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,698 | 1,086 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scytho_bosporan_infantry.png" alt="" width="41" height="56"> | [**Scytho-Bosporan Infantry**](/Tarnholm/ris-wiki/wiki/units-scytho_bosporan_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,655 | 606 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/taurian_archers.png" alt="" width="41" height="56"> | [**Taurian Archers**](/Tarnholm/ris-wiki/wiki/units-taurian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,291 | 473 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/taurian_skirmishers.png" alt="" width="41" height="56"> | [**Taurian Skirmishers**](/Tarnholm/ris-wiki/wiki/units-taurian_skirmishers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 823 | 301 |
@@ -51,7 +51,7 @@ The settlement of the region of **[Phanagoreion](/Tarnholm/ris-wiki/wiki/regions
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56"> | [**Thureophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,513 | 609 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56"> | [**Thureophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,619 | 652 |
 
 **3 more units once the building is up**, greyed out, with what each needs.
 

@@ -18,9 +18,9 @@ Mercenary Galatian Thorakitai are heavily armoured infantry, recruited from the 
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 15 | `████████··` 83% |
-| Charge bonus | 25 | `████████··` 83% |
+| Charge bonus | 25 | `████████··` 82% |
 | Defence | 46 | `█████████·` 89% |
-|   · armour | 13 | `████████··` 77% |
+|   · armour | 13 | `████████··` 76% |
 |   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |

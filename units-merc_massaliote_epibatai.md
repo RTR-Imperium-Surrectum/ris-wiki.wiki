@@ -34,7 +34,7 @@ Consequently, Massalia increasingly relied on Roman military aid to deal with th
 | Morale | 11 | `████······` 40% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,979 dn | `████████··` 83% |
+| Recruitment cost | 2,979 dn | `████████··` 82% |
 | Upkeep per turn | 727 dn | `███████···` 69% |
 | Turns to recruit | 3 |  |
 

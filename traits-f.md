@@ -14,11 +14,12 @@ Appears on family members (generals, governors, leaders) · pulls against [Disin
 > This man is widely acknowledged as the next-in-line for the succession of authority over his people. This gives him a certain amount of power and influence regardless of his abilities.
 
 <details>
-<summary>How it is gained: on becoming faction heir</summary>
+<summary>How it is gained: on becoming faction heir, at the start of the character's turn</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | on becoming faction heir | +2 | 100% | has [Disinherited](/Tarnholm/ris-wiki/wiki/traits-d#disinherited) |
+| at the start of the character's turn | +1 | 100% | has [Faction Heir](/Tarnholm/ris-wiki/wiki/traits-f#faction-heir) · is not the faction heir |
 | on becoming faction heir | +1 | 100% | does not belong to Carthage · does not belong to Antigonid Kingdom · does not belong to Ptolemaic Empire · does not belong to Seleucid Empire · does not belong to Boii · does not belong to Rome · does not belong to Roman Rebels · does not belong to Roman Rebels |
 | on becoming faction heir | +1 | 100% | is the faction leader |
 

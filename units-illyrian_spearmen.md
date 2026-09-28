@@ -26,7 +26,7 @@ Far and wide across the Greek and Roman worlds, the Illyrians are a byword for p
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,357 dn | `██████····` 64% |
+| Recruitment cost | 2,357 dn | `██████····` 63% |
 | Upkeep per turn | 863 dn | `████████··` 83% |
 | Turns to recruit | 4 |  |
 

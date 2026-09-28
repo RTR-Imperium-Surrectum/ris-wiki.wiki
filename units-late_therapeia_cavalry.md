@@ -30,13 +30,13 @@ As the case of the mercenary commander Polykrates of Argos at Raphia shows, the 
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 35 | `██████████` 96% |
 | Defence | 38 | `███████···` 69% |
-|   · armour | 17 | `██████████` 97% |
+|   · armour | 17 | `██████████` 96% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 97% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 5,176 dn | `██████████` 98% |
+| Recruitment cost | 5,176 dn | `██████████` 97% |
 | Upkeep per turn | 78 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
 

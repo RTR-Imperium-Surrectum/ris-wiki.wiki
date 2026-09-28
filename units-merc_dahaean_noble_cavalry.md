@@ -20,13 +20,13 @@ The Dahae are not a subtle people....when they arm themselves for close combat, 
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 36 | `██████████` 97% |
 | Defence | 38 | `███████···` 69% |
-|   · armour | 15 | `████████··` 84% |
+|   · armour | 15 | `████████··` 83% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 1,268 dn | `██████████` 97% |
+| Upkeep per turn | 1,268 dn | `██████████` 96% |
 
 ### Weapons
 

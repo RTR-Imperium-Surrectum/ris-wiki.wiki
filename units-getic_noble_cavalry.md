@@ -17,15 +17,15 @@ The heavy cavalry of the Getae was equipped in a manner akin to the Sarmatians, 
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 33 | `██████████` 95% |
-| Defence | 36 | `██████····` 62% |
-|   · armour | 17 | `██████████` 97% |
+| Defence | 37 | `███████···` 65% |
+|   · armour | 18 | `██████████` 97% |
 |   · defence skill | 19 | `█████·····` 45% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,535 dn | `███████···` 72% |
-| Upkeep per turn | 1,021 dn | `█████████·` 89% |
+| Recruitment cost | 2,558 dn | `███████···` 72% |
+| Upkeep per turn | 1,030 dn | `█████████·` 90% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -43,8 +43,8 @@ The heavy cavalry of the Getae was equipped in a manner akin to the Sarmatians, 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 36 | — |
-| Armour | 17 | — |
+| Total | 37 | — |
+| Armour | 18 | — |
 | Defence skill | 19 | — |
 | Shield | 0 | — |
 
@@ -53,7 +53,7 @@ The heavy cavalry of the Getae was equipped in a manner akin to the Sarmatians, 
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | half armoured horse |
+| Mount | heavy horse |
 | Ground: scrub / sand / forest / snow | -4 / -1 / -8 / -1 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |

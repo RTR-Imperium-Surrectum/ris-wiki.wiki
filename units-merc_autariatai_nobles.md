@@ -34,7 +34,7 @@ Despite having already been subjugated for some time, there is further evidence 
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 18 | `███████···` 72% |
 | Defence | 48 | `█████████·` 93% |
-|   · armour | 7 | `████······` 42% |
+|   · armour | 7 | `████······` 43% |
 |   · defence skill | 38 | `██████████` 99% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 14 | `████████··` 79% |

@@ -21,14 +21,14 @@ Armed with the best armour available, these Pergamene nobles are trained to defe
 | Men per unit | 6 | `█·········` 0% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 34 | `██████████` 96% |
-| Defence | 38 | `███████···` 69% |
-|   · armour | 17 | `██████████` 97% |
+| Defence | 39 | `███████···` 71% |
+|   · armour | 18 | `██████████` 97% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 97% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 5,135 dn | `██████████` 97% |
+| Recruitment cost | 5,184 dn | `██████████` 97% |
 | Upkeep per turn | 78 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
 
@@ -47,8 +47,8 @@ Armed with the best armour available, these Pergamene nobles are trained to defe
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 38 | — |
-| Armour | 17 | — |
+| Total | 39 | — |
+| Armour | 18 | — |
 | Defence skill | 21 | — |
 | Shield | 0 | — |
 

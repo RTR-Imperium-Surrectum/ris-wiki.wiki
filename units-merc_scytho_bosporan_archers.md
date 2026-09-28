@@ -25,7 +25,7 @@ A rich vase from a Scythian royal barrow at Kul-Oba near Pantikapaion, dated to 
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 5 | `███·······` 26% |
-| Defence | 29 | `████······` 41% |
+| Defence | 29 | `████······` 40% |
 |   · armour | 3 | `██········` 22% |
 |   · defence skill | 26 | `████████··` 78% |
 |   · shield | 0 | `█·········` 0% |

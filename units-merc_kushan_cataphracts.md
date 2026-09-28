@@ -19,8 +19,8 @@ The Kushan Cataphract is a heavy ranged cavalry unit. The cataphracts (κατά�
 | Men per unit | 32 | `██········` 23% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 31 | `█████████·` 92% |
-| Defence | 32 | `█████·····` 51% |
-|   · armour | 18 | `██████████` 98% |
+| Defence | 32 | `█████·····` 50% |
+|   · armour | 18 | `██████████` 97% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
@@ -56,7 +56,7 @@ The Kushan Cataphract is a heavy ranged cavalry unit. The cataphracts (κατά�
 | Hit points | 1 |
 | Mount | horse cataphract |
 | Modifier against mounts | elephant -1 |
-| Ground: scrub / sand / forest / snow | -6 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -6 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -73,7 +73,7 @@ The Kushan Cataphract is a heavy ranged cavalry unit. The cataphracts (κατά�
 </details>
 
 
-**In battle:** Can form Cantabrian circle · Very good stamina
+**In battle:** Can form Cantabrian circle · Good stamina
 
 
 ## Where to hire it

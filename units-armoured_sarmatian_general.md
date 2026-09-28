@@ -18,13 +18,13 @@ A Sarmatian General (or a minor King of a tribe), would be the leader who would 
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 37 | `██████████` 98% |
 | Defence | 40 | `████████··` 75% |
-|   · armour | 19 | `██████████` 99% |
+|   · armour | 19 | `██████████` 98% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 97% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 5,258 dn | `██████████` 98% |
+| Recruitment cost | 5,258 dn | `██████████` 97% |
 | Upkeep per turn | 79 dn | `█·········` 5% |
 | Turns to recruit | 4 |  |
 

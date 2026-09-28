@@ -18,9 +18,9 @@ The heavy cavalry were formed from among the kin, aristocrats and personal retai
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 18 | `█████████·` 91% |
-| Charge bonus | 24 | `████████··` 81% |
-| Defence | 29 | `████······` 41% |
-|   · armour | 7 | `████······` 42% |
+| Charge bonus | 24 | `████████··` 80% |
+| Defence | 29 | `████······` 40% |
+|   · armour | 7 | `████······` 43% |
 |   · defence skill | 17 | `████······` 36% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |

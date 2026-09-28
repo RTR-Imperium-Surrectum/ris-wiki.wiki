@@ -19,7 +19,7 @@ Sources reveals little about Chaucian methods of warfare, but states that they w
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 10 | `████······` 35% |
-| Defence | 32 | `█████·····` 51% |
+| Defence | 32 | `█████·····` 50% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 26 | `████████··` 78% |
 |   · shield | 5 | `██████····` 58% |

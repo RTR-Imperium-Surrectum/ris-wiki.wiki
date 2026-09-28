@@ -29,7 +29,7 @@ The armament of the leves consists of spears and javelins (Liv. XIII.8.5). They 
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 17 | `█·········` 13% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 4 | `█·········` 0% |
 | Discipline | Low | |

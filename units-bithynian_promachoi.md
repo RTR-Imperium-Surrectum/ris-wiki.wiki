@@ -31,7 +31,7 @@ Having decided that Menas was a Bithynian promachos who lived in the early to mi
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 8 | `███·······` 31% |
-| Defence | 29 | `████······` 41% |
+| Defence | 29 | `████······` 40% |
 |   · armour | 9 | `█████·····` 51% |
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 2 | `███·······` 26% |

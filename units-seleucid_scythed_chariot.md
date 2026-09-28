@@ -53,8 +53,8 @@ Chariots had a long history in the East. As warfare changed, so did their form a
 | Men per unit | 18 | `█·········` 7% |
 | Attack | 8 | `█·········` 11% |
 | Charge bonus | 15 | `██████····` 64% |
-| Defence | 35 | `██████····` 59% |
-|   · armour | 16 | `█████████·` 91% |
+| Defence | 35 | `██████····` 58% |
+|   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 19 | `█████·····` 45% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 97% |

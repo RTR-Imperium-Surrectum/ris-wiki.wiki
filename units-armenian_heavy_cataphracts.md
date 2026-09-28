@@ -16,16 +16,16 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 15 | `████████··` 83% |
-| Charge bonus | 40 | `██████████` 99% |
-| Defence | 36 | `██████····` 62% |
-|   · armour | 18 | `██████████` 98% |
+| Charge bonus | 41 | `██████████` 100% |
+| Defence | 37 | `███████···` 65% |
+|   · armour | 19 | `██████████` 98% |
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,229 dn | `█████████·` 88% |
-| Upkeep per turn | 1,300 dn | `██████████` 98% |
+| Recruitment cost | 3,309 dn | `█████████·` 88% |
+| Upkeep per turn | 1,332 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -35,7 +35,7 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 15 | 16 |
-| Charge bonus | 40 | 31 |
+| Charge bonus | 41 | 32 |
 | Type | melee · blade | melee · blade |
 | Damage | piercing | slashing |
 
@@ -43,8 +43,8 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 36 | — |
-| Armour | 18 | — |
+| Total | 37 | — |
+| Armour | 19 | — |
 | Defence skill | 18 | — |
 | Shield | 0 | — |
 
@@ -54,7 +54,7 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 |---|---|
 | Hit points | 1 |
 | Mount | horse cataphract |
-| Ground: scrub / sand / forest / snow | -7 / -1 / -8 / -1 |
+| Ground: scrub / sand / forest / snow | -7 / -2 / -8 / -2 |
 | Charge distance | 40 |
 | Formations | Square · Wedge |
 
@@ -64,14 +64,14 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 4 |
+| Extra fatigue in hot climates | 5 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 
 </details>
 
 
-**In battle:** Very good stamina · Powerful charge
+**In battle:** Good stamina · Powerful charge
 
 
 ## Who can recruit it

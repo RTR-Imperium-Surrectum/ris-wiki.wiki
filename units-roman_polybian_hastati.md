@@ -19,7 +19,7 @@ The Hastati were the youngest and, excepting the Velites, the poorest men servin
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 16 | `███████···` 68% |
-| Defence | 37 | `███████···` 66% |
+| Defence | 37 | `███████···` 65% |
 |   · armour | 9 | `█████·····` 51% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 5 | `██████····` 58% |

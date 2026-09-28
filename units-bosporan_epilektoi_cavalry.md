@@ -28,7 +28,7 @@ Without shields, these riders would have relied on their armour for protection. 
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 29 | `█████████·` 88% |
 | Defence | 36 | `██████····` 62% |
-|   · armour | 15 | `████████··` 84% |
+|   · armour | 15 | `████████··` 83% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 97% |

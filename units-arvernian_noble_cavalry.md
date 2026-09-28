@@ -20,14 +20,14 @@ Before Caesar marched against all Gaul, the nobility had trained and ridden cava
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 35 | `██████████` 96% |
 | Defence | 44 | `█████████·` 85% |
-|   · armour | 15 | `████████··` 84% |
+|   · armour | 15 | `████████··` 83% |
 |   · defence skill | 26 | `████████··` 78% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 3,019 dn | `████████··` 84% |
-| Upkeep per turn | 1,215 dn | `██████████` 96% |
+| Recruitment cost | 3,019 dn | `████████··` 83% |
+| Upkeep per turn | 1,215 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
 
 ### Weapons

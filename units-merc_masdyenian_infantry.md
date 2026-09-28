@@ -30,7 +30,7 @@ What happened to the Masdyenians we do not know, nor how they were equipped. Her
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 11 | `████······` 39% |
 | Defence | 40 | `████████··` 75% |
-|   · armour | 11 | `███████···` 66% |
+|   · armour | 11 | `███████···` 65% |
 |   · defence skill | 27 | `████████··` 84% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 12 | `██████····` 58% |

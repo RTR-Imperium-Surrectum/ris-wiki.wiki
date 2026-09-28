@@ -913,10 +913,11 @@ Appears on family members (generals, governors, leaders) · pulls against [Basil
 > This man is expected to take the throne when its current occupant has breathed his last. Naturally, this makes him a central figure at court.
 
 <details>
-<summary>How it is gained: on becoming faction heir</summary>
+<summary>How it is gained: at the start of the character's turn, on becoming faction heir</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
+| at the start of the character's turn | +1 | 100% | has [Diadokhos](/Tarnholm/ris-wiki/wiki/traits-d#diadokhos) · is not the faction heir |
 | on becoming faction heir | +1 | 100% | belongs to Antigonid Kingdom |
 | on becoming faction heir | +1 | 100% | belongs to Ptolemaic Empire |
 | on becoming faction heir | +1 | 100% | belongs to Seleucid Empire |
@@ -1551,7 +1552,7 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 | ending a turn in a settlement | +1 | 1% | has [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences) at level 2 or higher · Command below 3 · does not have [Natural Command Talent](/Tarnholm/ris-wiki/wiki/traits-n#natural-command-talent) · has less than level 4 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · 10% chance |
 | ending a turn in a settlement | +1 | 1% | has [Curious Cartographer](/Tarnholm/ris-wiki/wiki/traits-c#curious-cartographer) at level 2 or higher · Command above 3 · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 4 or higher · has less than level 3 of [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) · 20% chance |
 | at the end of the character's turn | +1 | 2% | has [Ignores Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#ignores-military-arts) at level 2 or higher · Command below 5 |
-| on withdrawing before battle | +1 | 5% | was the attacker |
+| on withdrawing before battle | +1 | 2% | was the attacker |
 | on capturing a settlement | +1 | 30% | is a general (plus hidden conditions) |
 | on capturing a settlement | +1 | 1% | not of Roman culture · not of Gallic culture · not of Dacian culture · not of Brittonic culture · not of Germanic culture · not of Celtiberian culture |
 | on capturing a settlement | +1 | 20% | of Roman culture |
@@ -1869,21 +1870,21 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 </details>
 
 <details>
-<summary>How it is gained: after a battle, on coming of age, when the general routs in battle, ending a turn in a settlement</summary>
+<summary>How it is gained: on withdrawing before battle, after a battle, on coming of age, when the general routs in battle</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 3% | did not fight in person · battle odds below 1 (his strength against the enemy's) · has less than level 4 of [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) · has less than level 2 of [Untouched By Fear](/Tarnholm/ris-wiki/wiki/traits-u#untouched-by-fear) |
-| after a battle | +1 | 5% | did not fight in person · lost over 40% of his army · has less than level 4 of [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) · not a siege assault · has less than level 6 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) |
+| on withdrawing before battle | +1 | 1% | is a general · withdrew before battle · battle odds above 0.8 (his strength against the enemy's) · battle odds below 3 (his strength against the enemy's) |
+| after a battle | +1 | 5% | did not fight in person · lost over 40% of his army · has less than level 4 of [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) · not a siege assault · has less than level 5 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) |
 | after a battle | +1 | 100% | won the battle · has less than level 4 of [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) · routed · in his own faction's lands |
 | on coming of age | +3 | 5% | his father has [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) |
 | on coming of age | +3 | 2% | always |
-| after a battle | +1 | 5% | did not fight in person · killed exactly 0% of the enemy · battle odds 1.2 or less (his strength against the enemy's) · in his own faction's lands |
 | when the general routs in battle | +1 | 80% | is a general · in his own faction's lands |
 | when the general routs in battle | +1 | 30% | is a general · in his own faction's lands |
 | when the general routs in battle | +1 | 5% | is a general · outside his own faction's lands |
-| after a battle | +1 | 1% | did not fight in person · in his own faction's lands · has less than level 2 of [Untouched By Fear](/Tarnholm/ris-wiki/wiki/traits-u#untouched-by-fear) |
-| ending a turn in a settlement | +1 | 1% | has [Tribune of the Plebs](/Tarnholm/ris-wiki/wiki/traits-t#tribune-of-the-plebs) · does not have [Afraid to Veto](/Tarnholm/ris-wiki/wiki/traits-a#afraid-to-veto) · 3% chance (plus hidden conditions) |
+| after a battle | +1 | 2% | did not fight in person · in his own faction's lands · has less than level 2 of [Untouched By Fear](/Tarnholm/ris-wiki/wiki/traits-u#untouched-by-fear) |
+| ending a turn in a settlement | +1 | 5% | has [Tribune of the Plebs](/Tarnholm/ris-wiki/wiki/traits-t#tribune-of-the-plebs) · has [Afraid to Veto](/Tarnholm/ris-wiki/wiki/traits-a#afraid-to-veto) at level 1 |
+| at the start of the character's turn | +1 | 1% | has [Anxious under Siege](/Tarnholm/ris-wiki/wiki/traits-a#anxious-under-siege) · under siege · has less than level 2 of [Nervous General](/Tarnholm/ris-wiki/wiki/traits-n#nervous-general) · has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 4 or higher |
 
 </details>
 

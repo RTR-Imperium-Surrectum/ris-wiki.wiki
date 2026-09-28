@@ -35,7 +35,7 @@ The success of the peltasts carried on into Hellenistic times, where even parts 
 | Charge bonus | 5 | `███·······` 26% |
 | Defence | 21 | `██········` 22% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | Normal | |

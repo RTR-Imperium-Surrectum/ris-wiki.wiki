@@ -19,8 +19,8 @@ Made up of a plethora of new citizens, the Spartan phalanx is the definite symbo
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 19 | `██████████` 97% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 23 | `███·······` 26% |
-|   · armour | 7 | `████······` 42% |
+| Defence | 23 | `███·······` 25% |
+|   · armour | 7 | `████······` 43% |
 |   · defence skill | 13 | `█·········` 14% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 11 | `████······` 40% |

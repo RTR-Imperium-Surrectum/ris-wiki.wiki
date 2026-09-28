@@ -17,7 +17,7 @@ The land of the Britons are, like any other Celtic enClaue, ready to send spearm
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 17 | `█████████·` 90% |
 | Charge bonus | 32 | `█████████·` 94% |
-| Defence | 31 | `█████·····` 47% |
+| Defence | 31 | `█████·····` 46% |
 |   · armour | 5 | `████······` 36% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 5 | `██████····` 58% |

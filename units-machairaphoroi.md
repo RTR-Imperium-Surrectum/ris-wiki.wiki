@@ -27,8 +27,8 @@ The equipment of the Machairophoroi was provided by the Ptolemaic state (Polyb. 
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 5 | `███·······` 26% |
-| Defence | 33 | `█████·····` 54% |
-|   · armour | 11 | `███████···` 66% |
+| Defence | 33 | `█████·····` 53% |
+|   · armour | 11 | `███████···` 65% |
 |   · defence skill | 17 | `████······` 36% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 7 | `█·········` 11% |

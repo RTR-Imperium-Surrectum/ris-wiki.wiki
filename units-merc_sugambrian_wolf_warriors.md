@@ -19,7 +19,7 @@ Tacitus has left the only known written description of Germanic warriors dressed
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 25 | `██████████` 100% |
 | Charge bonus | 32 | `█████████·` 94% |
-| Defence | 19 | `██········` 18% |
+| Defence | 19 | `██········` 17% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 0 | `█·········` 0% |

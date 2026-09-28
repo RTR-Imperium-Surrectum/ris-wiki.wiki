@@ -24,15 +24,15 @@ A Paionian king called Patraos (340-315 BC), possibly the brother of Alexander�
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
 | Attack | 13 | `██████····` 62% |
-| Charge bonus | 27 | `█████████·` 85% |
-| Defence | 30 | `████······` 44% |
+| Charge bonus | 27 | `████████··` 84% |
+| Defence | 30 | `████······` 43% |
 |   · armour | 9 | `█████·····` 51% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 4,193 dn | `█████████·` 93% |
+| Recruitment cost | 4,193 dn | `█████████·` 92% |
 | Upkeep per turn | 63 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 

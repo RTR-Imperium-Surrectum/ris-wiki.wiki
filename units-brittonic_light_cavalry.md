@@ -25,7 +25,7 @@ The Celts were famous for their cavalry and their Light Cavalry was well mounted
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
 | Recruitment cost | 1,570 dn | `██········` 22% |
-| Upkeep per turn | 632 dn | `█████·····` 50% |
+| Upkeep per turn | 632 dn | `█████·····` 49% |
 | Turns to recruit | 2 |  |
 
 ### Weapons

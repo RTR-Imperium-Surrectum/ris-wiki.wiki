@@ -18,8 +18,8 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 15 | `████████··` 83% |
-| Charge bonus | 24 | `████████··` 81% |
-| Defence | 31 | `█████·····` 47% |
+| Charge bonus | 24 | `████████··` 80% |
+| Defence | 31 | `█████·····` 46% |
 |   · armour | 9 | `█████·····` 51% |
 |   · defence skill | 17 | `████······` 36% |
 |   · shield | 5 | `██████····` 58% |

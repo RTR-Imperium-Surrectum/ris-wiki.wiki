@@ -36,7 +36,7 @@ Even though they are not explicitly mentioned in other armies, it is very likely
 | Morale | 12 | `██████····` 58% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,992 dn | `████████··` 84% |
+| Recruitment cost | 2,992 dn | `████████··` 83% |
 | Upkeep per turn | 730 dn | `███████···` 70% |
 | Turns to recruit | 3 |  |
 

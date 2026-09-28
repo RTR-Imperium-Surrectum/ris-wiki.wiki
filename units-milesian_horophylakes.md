@@ -35,7 +35,7 @@ In RIS, we have given the Horophylakes to Miletos and Herakleia, where they were
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 31 | `█████·····` 47% |
+| Defence | 31 | `█████·····` 46% |
 |   · armour | 5 | `████······` 36% |
 |   · defence skill | 24 | `███████···` 68% |
 |   · shield | 2 | `███·······` 26% |

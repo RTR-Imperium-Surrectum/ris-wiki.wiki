@@ -29,8 +29,8 @@ This was not the end of Etrurian unrest in the region and in 241 BC, following t
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 29 | `█████████·` 88% |
-| Defence | 30 | `████······` 44% |
-|   · armour | 11 | `███████···` 66% |
+| Defence | 30 | `████······` 43% |
+|   · armour | 11 | `███████···` 65% |
 |   · defence skill | 19 | `█████·····` 45% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 40% |

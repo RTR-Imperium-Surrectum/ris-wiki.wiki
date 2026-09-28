@@ -31,7 +31,7 @@ Pharnakes I of Pontos eventually captured the city by surprise in 183 BC. Their 
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 19 | `██········` 18% |
+| Defence | 19 | `██········` 17% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 2 | `███·······` 26% |

@@ -25,7 +25,7 @@ Trallians are also mentioned in an inscription from an Attalid garrison at Ilion
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 38 | `██████████` 98% |
-| Defence | 31 | `█████·····` 47% |
+| Defence | 31 | `█████·····` 46% |
 |   · armour | 12 | `███████···` 71% |
 |   · defence skill | 17 | `████······` 36% |
 |   · shield | 2 | `███·······` 26% |

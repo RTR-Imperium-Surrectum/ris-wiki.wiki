@@ -17,7 +17,7 @@ These troops are spearmen-javelineers that hail from the shores of the Adriatic.
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 4 | `██········` 21% |
-| Defence | 18 | `██········` 16% |
+| Defence | 18 | `██········` 15% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 3 | `████······` 38% |

@@ -32,7 +32,7 @@ Hence, both cities were in need of additional soldiers, and this is why Miletos 
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 24 | `███·······` 27% |
-|   · armour | 7 | `████······` 42% |
+|   · armour | 7 | `████······` 43% |
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 8 | `██········` 19% |

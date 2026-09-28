@@ -30,7 +30,7 @@ That the institution of the epilektoi remained intact for a long time is demonst
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 14 | `██████····` 59% |
 | Defence | 47 | `█████████·` 92% |
-|   · armour | 11 | `███████···` 66% |
+|   · armour | 11 | `███████···` 65% |
 |   · defence skill | 31 | `██████████` 95% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |

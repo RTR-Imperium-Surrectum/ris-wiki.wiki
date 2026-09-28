@@ -31,8 +31,8 @@ Apollodides also wore a javelin or other kind of spear, which fits the equipment
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 10 | `████······` 35% |
-| Defence | 30 | `████······` 44% |
-|   · armour | 7 | `████······` 42% |
+| Defence | 30 | `████······` 43% |
+|   · armour | 7 | `████······` 43% |
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |

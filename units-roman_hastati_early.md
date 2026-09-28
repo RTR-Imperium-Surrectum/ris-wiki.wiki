@@ -27,7 +27,7 @@ We mostly see allusions to these men’s equipment, though there may be anachron
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 14 | `██████····` 59% |
-| Defence | 30 | `████······` 44% |
+| Defence | 30 | `████······` 43% |
 |   · armour | 6 | `████······` 39% |
 |   · defence skill | 19 | `█████·····` 45% |
 |   · shield | 5 | `██████····` 58% |

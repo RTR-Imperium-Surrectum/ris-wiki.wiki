@@ -58,7 +58,7 @@ The settlement of the region of **[Baktriane](/Tarnholm/ris-wiki/wiki/regions-Ba
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
-| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/baktrian_general.png" alt="" width="41" height="56"> | [**Bactrian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-baktrian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,437 | 82 |
+| <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/baktrian_general.png" alt="" width="41" height="56"> | [**Bactrian General's Bodyguard**](/Tarnholm/ris-wiki/wiki/units-baktrian_general) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,489 | 83 |
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|

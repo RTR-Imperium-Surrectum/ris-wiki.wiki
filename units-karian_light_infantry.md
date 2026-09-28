@@ -23,7 +23,7 @@ Karians continued to emigrate to Egypt for pay and land (see e.g. Polyb. V, 36, 
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 10 | `████······` 35% |
-| Defence | 26 | `███·······` 33% |
+| Defence | 26 | `███·······` 32% |
 |   · armour | 3 | `██········` 22% |
 |   · defence skill | 18 | `████······` 38% |
 |   · shield | 5 | `██████····` 58% |

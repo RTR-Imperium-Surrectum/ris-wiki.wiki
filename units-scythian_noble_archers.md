@@ -16,16 +16,16 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 12 | `█████·····` 53% |
-| Charge bonus | 23 | `████████··` 79% |
-| Defence | 25 | `███·······` 29% |
-|   · armour | 12 | `███████···` 71% |
+| Charge bonus | 26 | `████████··` 83% |
+| Defence | 30 | `████······` 43% |
+|   · armour | 17 | `██████████` 96% |
 |   · defence skill | 13 | `█·········` 14% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,787 dn | `████████··` 79% |
-| Upkeep per turn | 1,122 dn | `██████████` 95% |
+| Recruitment cost | 3,514 dn | `█████████·` 89% |
+| Upkeep per turn | 1,415 dn | `██████████` 98% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -33,7 +33,7 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 11 |
-| Charge bonus | 23 | 31 |
+| Charge bonus | 26 | 34 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -44,8 +44,8 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 25 | — |
-| Armour | 12 | — |
+| Total | 30 | — |
+| Armour | 17 | — |
 | Defence skill | 13 | — |
 | Shield | 0 | — |
 
@@ -54,9 +54,9 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | medium horse |
+| Mount | half armoured horse |
 | Modifier against mounts | elephant -1 |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -66,7 +66,7 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 4 |
+| Extra fatigue in hot climates | 5 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
 | Default ranks | 5 |
 

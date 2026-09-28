@@ -29,15 +29,15 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 | Men per unit | 6 | `█·········` 0% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 38 | `██████████` 98% |
-| Defence | 38 | `███████···` 69% |
-|   · armour | 17 | `██████████` 97% |
+| Defence | 39 | `███████···` 71% |
+|   · armour | 18 | `██████████` 97% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 97% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 5,354 dn | `██████████` 98% |
-| Upkeep per turn | 81 dn | `█·········` 5% |
+| Recruitment cost | 5,402 dn | `██████████` 98% |
+| Upkeep per turn | 82 dn | `█·········` 5% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -53,8 +53,8 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 38 | — |
-| Armour | 17 | — |
+| Total | 39 | — |
+| Armour | 18 | — |
 | Defence skill | 21 | — |
 | Shield | 0 | — |
 

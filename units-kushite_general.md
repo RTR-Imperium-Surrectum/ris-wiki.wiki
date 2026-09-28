@@ -26,7 +26,7 @@ Like all general's guards, this unit is best committed to the fight at the point
 | Morale | 15 | `█████████·` 90% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,216 dn | `█████████·` 93% |
+| Recruitment cost | 4,216 dn | `█████████·` 92% |
 | Upkeep per turn | 64 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
 

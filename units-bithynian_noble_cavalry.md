@@ -39,9 +39,9 @@ annihilate!" –  Epitaph of Mokazis, ll. 11-13 (in: Held/Rumscheid (1994), p. 9
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 29 | `█████████·` 88% |
-| Defence | 32 | `█████·····` 51% |
-|   · armour | 11 | `███████···` 66% |
-|   · defence skill | 16 | `███·······` 28% |
+| Defence | 32 | `█████·····` 50% |
+|   · armour | 11 | `███████···` 65% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | Normal | |

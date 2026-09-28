@@ -19,13 +19,13 @@ Many writers over the years have become lost in the complicated mire of steppe p
 | Charge bonus | 40 | `██████████` 99% |
 | Defence | 36 | `██████····` 62% |
 |   · armour | 20 | `██████████` 99% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 3,564 dn | `█████████·` 90% |
-| Upkeep per turn | 1,435 dn | `██████████` 99% |
+| Upkeep per turn | 1,435 dn | `██████████` 98% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -69,7 +69,7 @@ Many writers over the years have become lost in the complicated mire of steppe p
 </details>
 
 
-**In battle:** Very good stamina · Powerful charge
+**In battle:** Good stamina · Powerful charge
 
 
 ## Who can recruit it

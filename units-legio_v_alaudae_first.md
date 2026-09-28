@@ -18,13 +18,13 @@ Legio V Alaudae, the larks, sometimes known as Gallica, was levied by Julius Cae
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 46 | `█████████·` 89% |
-|   · armour | 15 | `████████··` 84% |
+|   · armour | 15 | `████████··` 83% |
 |   · defence skill | 24 | `███████···` 68% |
 |   · shield | 7 | `█████████·` 92% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,845 dn | `████████··` 80% |
+| Recruitment cost | 2,845 dn | `████████··` 79% |
 | Upkeep per turn | 1,041 dn | `█████████·` 90% |
 | Turns to recruit | 16 |  |
 

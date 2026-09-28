@@ -25,7 +25,7 @@ Although the thureophoroi type of heavy skirmisher only became popular in Greece
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 13 | `█████·····` 53% |
-| Defence | 32 | `█████·····` 51% |
+| Defence | 32 | `█████·····` 50% |
 |   · armour | 3 | `██········` 22% |
 |   · defence skill | 25 | `███████···` 74% |
 |   · shield | 4 | `█████·····` 49% |

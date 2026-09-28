@@ -27,7 +27,7 @@ These Karians fight for whoever pays most. However, don't make the mistake of un
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 15 | `██████····` 64% |
-| Defence | 39 | `███████···` 72% |
+| Defence | 39 | `███████···` 71% |
 |   · armour | 10 | `██████····` 55% |
 |   · defence skill | 24 | `███████···` 68% |
 |   · shield | 5 | `██████····` 58% |

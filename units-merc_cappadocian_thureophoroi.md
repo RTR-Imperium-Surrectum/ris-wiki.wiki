@@ -29,7 +29,7 @@ These Cappadocians were sent by the king Ariarathes IV (220-c.162), the son of t
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 11 | `████······` 39% |
-| Defence | 33 | `█████·····` 54% |
+| Defence | 33 | `█████·····` 53% |
 |   · armour | 8 | `█████·····` 47% |
 |   · defence skill | 20 | `█████·····` 49% |
 |   · shield | 5 | `██████····` 58% |

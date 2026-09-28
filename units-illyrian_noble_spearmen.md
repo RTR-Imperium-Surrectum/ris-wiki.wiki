@@ -34,7 +34,7 @@ The equipment of Illyrian Noble Spearmen in particular was inspired by finds suc
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,428 dn | `███████···` 67% |
+| Recruitment cost | 2,428 dn | `███████···` 66% |
 | Upkeep per turn | 889 dn | `████████··` 84% |
 | Turns to recruit | 4 |  |
 

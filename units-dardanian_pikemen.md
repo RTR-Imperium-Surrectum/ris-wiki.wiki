@@ -27,7 +27,7 @@ In part thanks to this military innovation, the Dardanians became a substantial 
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 19 | `██████████` 97% |
 | Charge bonus | 2 | `█·········` 11% |
-| Defence | 19 | `██········` 18% |
+| Defence | 19 | `██········` 17% |
 |   · armour | 3 | `██········` 22% |
 |   · defence skill | 13 | `█·········` 14% |
 |   · shield | 3 | `████······` 38% |

@@ -18,15 +18,15 @@ The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 12 | `█████·····` 53% |
-| Charge bonus | 26 | `████████··` 84% |
-| Defence | 29 | `████······` 41% |
-|   · armour | 15 | `████████··` 84% |
+| Charge bonus | 26 | `████████··` 83% |
+| Defence | 30 | `████······` 43% |
+|   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 1,360 dn | `██████████` 98% |
+| Upkeep per turn | 1,429 dn | `██████████` 98% |
 
 ### Weapons
 
@@ -44,8 +44,8 @@ The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 29 | — |
-| Armour | 15 | — |
+| Total | 30 | — |
+| Armour | 16 | — |
 | Defence skill | 14 | — |
 | Shield | 0 | — |
 
@@ -73,7 +73,7 @@ The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon
 </details>
 
 
-**In battle:** Can form Cantabrian circle · Very good stamina
+**In battle:** Can form Cantabrian circle · Good stamina
 
 
 ## Where to hire it

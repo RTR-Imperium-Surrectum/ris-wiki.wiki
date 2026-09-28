@@ -36,7 +36,7 @@ The best warriors of Boiotia are a flexible infantry force that protects the fla
 | Morale | 13 | `███████···` 71% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,319 dn | `██████····` 62% |
+| Recruitment cost | 2,319 dn | `██████····` 61% |
 | Upkeep per turn | 849 dn | `████████··` 82% |
 | Turns to recruit | 4 |  |
 

@@ -37,8 +37,8 @@ Though Knossos had been defeated, it remained a major player, and that it had ma
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 22 | `████████··` 77% |
-| Defence | 30 | `████······` 44% |
-|   · armour | 11 | `███████···` 66% |
+| Defence | 30 | `████······` 43% |
+|   · armour | 11 | `███████···` 65% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |

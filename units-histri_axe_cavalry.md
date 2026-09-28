@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/histri_axe_cavalry_info.png" alt="Histri Axe Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/histri_axe_cavalry.png" alt="Histri Axe Cavalry unit card" width="164" height="224" align="right">
 
-**Class:** light · **Category:** cavalry · **Men per unit:** 30
+**Class:** missile · **Category:** cavalry · **Men per unit:** 30
 
 ## Description
 
@@ -27,22 +27,22 @@ The equipment of the Histri Axe Cavalry is based on findings from tumulus, which
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 18 | `███████···` 72% |
-| Defence | 18 | `██········` 16% |
+| Defence | 16 | `█·········` 10% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,490 dn | `██········` 17% |
-| Upkeep per turn | 600 dn | `████······` 41% |
+| Recruitment cost | 1,482 dn | `██········` 16% |
+| Upkeep per turn | 597 dn | `████······` 40% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 9 | 7 |
+| Attack | 9 | 6 |
 | Charge bonus | 18 | 25 |
 | Type | thrown · archery | melee · blade |
 | Damage | piercing | slashing |
@@ -55,9 +55,9 @@ The equipment of the Histri Axe Cavalry is based on findings from tumulus, which
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 18 | — |
+| Total | 16 | — |
 | Armour | 2 | — |
-| Defence skill | 16 | — |
+| Defence skill | 14 | — |
 | Shield | 0 | — |
 
 ### Condition and terrain
@@ -77,13 +77,13 @@ The equipment of the Histri Axe Cavalry is based on findings from tumulus, which
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
 | Extra fatigue in hot climates | 0 |
-| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
+| Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
 | Default ranks | 5 |
 
 </details>
 
 
-**In battle:** Very good stamina
+**In battle:** Can form Cantabrian circle · Very good stamina
 
 
 ## Who can recruit it

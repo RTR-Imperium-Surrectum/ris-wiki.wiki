@@ -30,7 +30,7 @@ No detailed description of the equipment of Elian Hoplites survives, but one can
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 16 | `███████···` 68% |
 | Defence | 49 | `█████████·` 93% |
-|   · armour | 11 | `███████···` 66% |
+|   · armour | 11 | `███████···` 65% |
 |   · defence skill | 33 | `██████████` 97% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |

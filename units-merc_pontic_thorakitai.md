@@ -29,7 +29,7 @@ Even though they are not explicitly mentioned in other armies, it is very likely
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 12 | `████······` 42% |
-| Defence | 39 | `███████···` 72% |
+| Defence | 39 | `███████···` 71% |
 |   · armour | 12 | `███████···` 71% |
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 5 | `██████····` 58% |

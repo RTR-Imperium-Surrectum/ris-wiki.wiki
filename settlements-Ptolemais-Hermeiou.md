@@ -59,7 +59,7 @@ The settlement of the region of **[Thinites-Diospolites Mikros Nomoi](/Tarnholm/
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ptolemaic_xystophoroi_katoikoi.png" alt="" width="41" height="56"> | [**Ptolemaic Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-ptolemaic_xystophoroi_katoikoi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,121 | 854 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/therapeia_infantry.png" alt="" width="41" height="56"> | [**Therapeia Infantry**](/Tarnholm/ris-wiki/wiki/units-therapeia_infantry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,340 | 856 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,740 | 637 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56"> | [**Thureophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,513 | 609 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56"> | [**Thureophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,619 | 652 |
 
 </details>
 

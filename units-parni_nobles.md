@@ -16,16 +16,16 @@ From the great estates of Parthia come these warriors, combining the wild horsem
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 12 | `█████·····` 53% |
-| Charge bonus | 23 | `████████··` 79% |
-| Defence | 28 | `████······` 39% |
-|   · armour | 14 | `████████··` 80% |
+| Charge bonus | 26 | `████████··` 83% |
+| Defence | 32 | `█████·····` 50% |
+|   · armour | 18 | `██████████` 97% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,125 dn | `█████████·` 87% |
-| Upkeep per turn | 1,258 dn | `██████████` 97% |
+| Recruitment cost | 3,916 dn | `█████████·` 91% |
+| Upkeep per turn | 1,577 dn | `██████████` 99% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -33,7 +33,7 @@ From the great estates of Parthia come these warriors, combining the wild horsem
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 11 |
-| Charge bonus | 23 | 30 |
+| Charge bonus | 26 | 34 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -44,8 +44,8 @@ From the great estates of Parthia come these warriors, combining the wild horsem
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 28 | — |
-| Armour | 14 | — |
+| Total | 32 | — |
+| Armour | 18 | — |
 | Defence skill | 14 | — |
 | Shield | 0 | — |
 
@@ -54,9 +54,9 @@ From the great estates of Parthia come these warriors, combining the wild horsem
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | generals horse |
+| Mount | half armoured horse |
 | Modifier against mounts | elephant -1 |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -66,14 +66,14 @@ From the great estates of Parthia come these warriors, combining the wild horsem
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 1 |
+| Extra fatigue in hot climates | 4 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
 | Default ranks | 5 |
 
 </details>
 
 
-**In battle:** Can form Cantabrian circle · Very good stamina
+**In battle:** Can form Cantabrian circle · Good stamina
 
 
 ## Who can recruit it

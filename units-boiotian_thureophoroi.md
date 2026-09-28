@@ -25,7 +25,7 @@ These Boiotian Hoplites have become Thureophoroi by virtue of adopting the Thure
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 1,791 dn | `████······` 36% |
-| Upkeep per turn | 656 dn | `█████·····` 54% |
+| Upkeep per turn | 656 dn | `█████·····` 53% |
 | Turns to recruit | 2 |  |
 
 ### Weapons

@@ -29,7 +29,7 @@ Despite their extensive military contributions, the Paeligni remained politicall
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 24 | `███·······` 27% |
 |   · armour | 4 | `███·······` 33% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |

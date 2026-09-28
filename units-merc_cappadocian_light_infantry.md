@@ -27,7 +27,7 @@ As a basis for this unit’s equipment in RIS, finally, we might cite Herodotos,
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 9 | `███·······` 33% |
-| Defence | 29 | `████······` 41% |
+| Defence | 29 | `████······` 40% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 25 | `███████···` 74% |
 |   · shield | 2 | `███·······` 26% |

@@ -19,8 +19,8 @@ Following the proud Assyrian, Urartian, and Achaemenid tradition of bowmanship, 
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 5 | `███·······` 26% |
-| Defence | 23 | `███·······` 26% |
-|   · armour | 11 | `███████···` 66% |
+| Defence | 23 | `███·······` 25% |
+|   · armour | 11 | `███████···` 65% |
 |   · defence skill | 12 | `█·········` 10% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 10 | `███·······` 30% |

@@ -18,13 +18,13 @@ A Galatian warlord surrounds himself with fierce warriors as a personal guard. T
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 31 | `█████████·` 92% |
 | Defence | 45 | `█████████·` 87% |
-|   · armour | 16 | `█████████·` 91% |
+|   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 25 | `███████···` 74% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 4,802 dn | `██████████` 96% |
+| Recruitment cost | 4,802 dn | `██████████` 95% |
 | Upkeep per turn | 72 dn | `█·········` 3% |
 | Turns to recruit | 4 |  |
 

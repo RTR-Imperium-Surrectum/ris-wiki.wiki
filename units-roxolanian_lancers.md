@@ -16,16 +16,16 @@ Sarmatian Roxolani lancers are the horse archer killers. While enemy horse arche
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 12 | `█████·····` 53% |
-| Charge bonus | 23 | `████████··` 79% |
-| Defence | 18 | `██········` 16% |
-|   · armour | 5 | `████······` 36% |
-|   · defence skill | 13 | `█·········` 14% |
-|   · shield | 0 | `█·········` 0% |
+| Charge bonus | 22 | `████████··` 77% |
+| Defence | 23 | `███·······` 25% |
+|   · armour | 8 | `█████·····` 47% |
+|   · defence skill | 14 | `██········` 18% |
+|   · shield | 1 | `███·······` 25% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
-| Recruitment cost | 2,396 dn | `███████···` 66% |
-| Upkeep per turn | 965 dn | `█████████·` 87% |
+| Recruitment cost | 2,509 dn | `███████···` 71% |
+| Upkeep per turn | 1,010 dn | `█████████·` 89% |
 | Turns to recruit | 3 |  |
 
 ### Weapons
@@ -33,7 +33,7 @@ Sarmatian Roxolani lancers are the horse archer killers. While enemy horse arche
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 12 | 11 |
-| Charge bonus | 23 | 31 |
+| Charge bonus | 22 | 29 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -44,19 +44,19 @@ Sarmatian Roxolani lancers are the horse archer killers. While enemy horse arche
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 18 | — |
-| Armour | 5 | — |
-| Defence skill | 13 | — |
-| Shield | 0 | — |
+| Total | 23 | — |
+| Armour | 8 | — |
+| Defence skill | 14 | — |
+| Shield | 1 | — |
 
 ### Condition and terrain
 
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | light horse |
+| Mount | medium horse |
 | Modifier against mounts | elephant -1 |
-| Ground: scrub / sand / forest / snow | -1 / 0 / -4 / 0 |
+| Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -66,7 +66,7 @@ Sarmatian Roxolani lancers are the horse archer killers. While enemy horse arche
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 1 |
+| Extra fatigue in hot climates | 2 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
 | Default ranks | 5 |
 

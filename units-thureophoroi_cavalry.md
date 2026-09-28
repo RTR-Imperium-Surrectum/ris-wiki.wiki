@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry_info.png" alt="Thureophoroi Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="Thureophoroi Cavalry unit card" width="164" height="224" align="right">
 
-**Class:** missile · **Category:** cavalry · **Men per unit:** 30
+**Class:** light · **Category:** cavalry · **Men per unit:** 30
 
 **Reforms:** Unlocked by [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Adoption of the Thorakitai](/Tarnholm/ris-wiki/wiki/reforms-seleucid_reforms_1), [Bosporan Thureos Reform](/Tarnholm/ris-wiki/wiki/reforms-bosporan_reforms_1), [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-massalia_reforms_1), [Adoption of the Thureos](/Tarnholm/ris-wiki/wiki/reforms-syracuse_reforms_1), [Greek Reforms: Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/reforms-thureophoroi_cavalry_reforms)
 
@@ -19,22 +19,22 @@ These mobile, javelin-wielding cavalry are protected by a classic Galatian thure
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 21 | `████████··` 75% |
-| Defence | 17 | `█·········` 13% |
+| Defence | 20 | `██········` 19% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 11 | `█·········` 6% |
+|   · defence skill | 14 | `██········` 18% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,513 dn | `██········` 18% |
-| Upkeep per turn | 609 dn | `█████·····` 45% |
+| Recruitment cost | 1,619 dn | `███·······` 25% |
+| Upkeep per turn | 652 dn | `█████·····` 53% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 9 |
+| Attack | 13 | 10 |
 | Charge bonus | 21 | 25 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
@@ -47,9 +47,9 @@ These mobile, javelin-wielding cavalry are protected by a classic Galatian thure
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 17 | — |
+| Total | 20 | — |
 | Armour | 1 | — |
-| Defence skill | 11 | — |
+| Defence skill | 14 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain
@@ -69,13 +69,13 @@ These mobile, javelin-wielding cavalry are protected by a classic Galatian thure
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
 | Extra fatigue in hot climates | 0 |
-| Spacing between men: close / loose | 2.2 × 5.2 m / 3.96 × 7.28 m |
+| Spacing between men: close / loose | 2.2 × 5.2 m / 3.3 × 7.8 m |
 | Default ranks | 5 |
 
 </details>
 
 
-**In battle:** Can form Cantabrian circle · Very good stamina
+**In battle:** Very good stamina
 
 
 ## Who can recruit it

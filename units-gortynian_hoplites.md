@@ -24,7 +24,7 @@ Despite the popular impression that all Cretans fought as archers, there is ther
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 14 | `██████····` 59% |
 | Defence | 42 | `████████··` 81% |
-|   · armour | 11 | `███████···` 66% |
+|   · armour | 11 | `███████···` 65% |
 |   · defence skill | 26 | `████████··` 78% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |

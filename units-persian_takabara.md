@@ -19,12 +19,12 @@ The Persians recruited a particularly ferocious Iranian tribe (known to them as 
 | Charge bonus | 2 | `█·········` 11% |
 | Defence | 22 | `██········` 24% |
 |   · armour | 3 | `██········` 22% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 7 | `█·········` 11% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,534 dn | `██········` 20% |
+| Recruitment cost | 1,534 dn | `██········` 19% |
 | Upkeep per turn | 561 dn | `███·······` 31% |
 | Turns to recruit | 2 |  |
 

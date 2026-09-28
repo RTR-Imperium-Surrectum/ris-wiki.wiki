@@ -27,15 +27,15 @@ If you are playing as Parthia, you will be able to unlock Thureophoroi as your f
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 7 | `███·······` 29% |
-| Defence | 37 | `███████···` 66% |
-|   · armour | 7 | `████······` 42% |
+| Defence | 37 | `███████···` 65% |
+|   · armour | 7 | `████······` 43% |
 |   · defence skill | 25 | `███████···` 74% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | Normal | |
 | Training | Trained | |
 | Recruitment cost | 2,576 dn | `███████···` 73% |
-| Upkeep per turn | 628 dn | `█████·····` 49% |
+| Upkeep per turn | 628 dn | `█████·····` 48% |
 | Turns to recruit | 2 |  |
 
 ### Weapons

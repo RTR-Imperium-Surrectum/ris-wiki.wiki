@@ -19,7 +19,7 @@ The Scordisci were an ancient tribe centred in what would become the Roman Provi
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 16 | `███████···` 68% |
-| Defence | 30 | `████······` 44% |
+| Defence | 30 | `████······` 43% |
 |   · armour | 6 | `████······` 39% |
 |   · defence skill | 19 | `█████·····` 45% |
 |   · shield | 5 | `██████····` 58% |

@@ -29,8 +29,8 @@ Herodotus already talked of Scythian soldiers both mounted and on foot in the ea
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 9 | `███·······` 33% |
-| Defence | 35 | `██████····` 59% |
-|   · armour | 7 | `████······` 42% |
+| Defence | 35 | `██████····` 58% |
+|   · armour | 7 | `████······` 43% |
 |   · defence skill | 26 | `████████··` 78% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 11 | `████······` 40% |

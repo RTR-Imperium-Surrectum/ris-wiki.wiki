@@ -28,7 +28,7 @@ Compared to their neighbours, as represented by the Selgian Slingers unit, in ou
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 25 | `███·······` 29% |
-|   · armour | 13 | `████████··` 77% |
+|   · armour | 13 | `████████··` 76% |
 |   · defence skill | 12 | `█·········` 10% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 7 | `█·········` 11% |

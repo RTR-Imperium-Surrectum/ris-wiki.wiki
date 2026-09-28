@@ -39,7 +39,7 @@ Since the triarii are the only battleline that kept its spears (hastae), they ar
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,778 dn | `████······` 35% |
-| Upkeep per turn | 651 dn | `█████·····` 53% |
+| Upkeep per turn | 651 dn | `█████·····` 52% |
 | Turns to recruit | 4 |  |
 
 ### Weapons

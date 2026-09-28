@@ -27,7 +27,7 @@ The size of the kleroi would have made the agema into one of the biggest propert
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 22 | `██████████` 99% |
 | Charge bonus | 6 | `███·······` 29% |
-| Defence | 30 | `████······` 44% |
+| Defence | 30 | `████······` 43% |
 |   · armour | 12 | `███████···` 71% |
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 3 | `████······` 38% |

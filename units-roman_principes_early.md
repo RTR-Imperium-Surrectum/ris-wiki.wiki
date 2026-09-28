@@ -25,7 +25,7 @@ While the principes of Polybios’ time (ca. 200-120 BC) were armed in the same 
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 11 | `████······` 39% |
-| Defence | 37 | `███████···` 66% |
+| Defence | 37 | `███████···` 65% |
 |   · armour | 9 | `█████·····` 51% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 5 | `██████····` 58% |

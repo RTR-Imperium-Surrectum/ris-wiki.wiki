@@ -16,16 +16,16 @@ The East was renowned for its horse-archers, and these one may have strongly par
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
 | Attack | 11 | `████······` 44% |
-| Charge bonus | 23 | `████████··` 79% |
-| Defence | 27 | `████······` 35% |
-|   · armour | 12 | `███████···` 71% |
+| Charge bonus | 27 | `████████··` 84% |
+| Defence | 31 | `█████·····` 46% |
+|   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,646 dn | `████████··` 75% |
-| Upkeep per turn | 1,065 dn | `█████████·` 92% |
+| Recruitment cost | 3,245 dn | `█████████·` 88% |
+| Upkeep per turn | 1,306 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -33,7 +33,7 @@ The East was renowned for its horse-archers, and these one may have strongly par
 | | Primary | Secondary |
 |---|---|---|
 | Attack | 11 | 11 |
-| Charge bonus | 23 | 30 |
+| Charge bonus | 27 | 35 |
 | Type | missile · archery | melee · blade |
 | Damage | piercing | piercing |
 | Projectile | arrow | — |
@@ -44,8 +44,8 @@ The East was renowned for its horse-archers, and these one may have strongly par
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 27 | — |
-| Armour | 12 | — |
+| Total | 31 | — |
+| Armour | 16 | — |
 | Defence skill | 15 | — |
 | Shield | 0 | — |
 
@@ -54,9 +54,9 @@ The East was renowned for its horse-archers, and these one may have strongly par
 | | |
 |---|---|
 | Hit points | 1 |
-| Mount | generals horse |
+| Mount | half armoured horse |
 | Modifier against mounts | elephant -1 |
-| Ground: scrub / sand / forest / snow | -2 / -1 / -5 / -1 |
+| Ground: scrub / sand / forest / snow | -4 / -1 / -7 / -1 |
 | Charge distance | 40 |
 | Formations | Square |
 
@@ -66,7 +66,7 @@ The East was renowned for its horse-archers, and these one may have strongly par
 | | |
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
-| Extra fatigue in hot climates | 1 |
+| Extra fatigue in hot climates | 3 |
 | Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
 | Default ranks | 5 |
 

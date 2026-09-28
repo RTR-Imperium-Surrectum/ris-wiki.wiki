@@ -30,8 +30,8 @@ Since the members of the agela trained while hunting, we have designed them as a
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 1 | `█·········` 4% |
 | Defence | 25 | `███·······` 29% |
-|   · armour | 7 | `████······` 42% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · armour | 7 | `████······` 43% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |

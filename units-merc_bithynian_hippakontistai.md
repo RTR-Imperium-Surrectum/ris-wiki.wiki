@@ -29,7 +29,7 @@ The Galatians would go on and take a part of Phrygia for themselves, but that is
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 15 | `██████····` 64% |
-| Defence | 18 | `██········` 16% |
+| Defence | 18 | `██········` 15% |
 |   · armour | 4 | `███·······` 33% |
 |   · defence skill | 11 | `█·········` 6% |
 |   · shield | 3 | `████······` 38% |

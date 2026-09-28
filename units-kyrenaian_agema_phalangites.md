@@ -23,7 +23,7 @@ Not much is known about the army of Kyrene under Magas, but since the city was a
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 21 | `██████████` 99% |
 | Charge bonus | 3 | `██········` 16% |
-| Defence | 30 | `████······` 44% |
+| Defence | 30 | `████······` 43% |
 |   · armour | 12 | `███████···` 71% |
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 3 | `████······` 38% |

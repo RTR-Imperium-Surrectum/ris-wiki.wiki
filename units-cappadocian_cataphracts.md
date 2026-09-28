@@ -29,13 +29,13 @@ In this late phase of Cappadocian history, the royal army was heavily influenced
 | Charge bonus | 39 | `██████████` 99% |
 | Defence | 36 | `██████····` 62% |
 |   · armour | 20 | `██████████` 99% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,061 dn | `█████████·` 86% |
-| Upkeep per turn | 1,232 dn | `██████████` 97% |
+| Recruitment cost | 3,061 dn | `█████████·` 85% |
+| Upkeep per turn | 1,232 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -79,7 +79,7 @@ In this late phase of Cappadocian history, the royal army was heavily influenced
 </details>
 
 
-**In battle:** Very good stamina · Powerful charge
+**In battle:** Good stamina · Powerful charge
 
 
 ## Who can recruit it

@@ -33,7 +33,7 @@ The reader may still have one question, though: why slings? According to the int
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 10 | `████······` 35% |
-| Defence | 35 | `██████····` 59% |
+| Defence | 35 | `██████····` 58% |
 |   · armour | 9 | `█████·····` 51% |
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 4 | `█████·····` 49% |

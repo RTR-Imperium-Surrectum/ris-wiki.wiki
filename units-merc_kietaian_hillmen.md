@@ -40,7 +40,7 @@ The only thing Tacitus tells us about the fighting style of the Kietai is that t
 | Morale | 7 | `█·········` 11% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,932 dn | `█████·····` 47% |
+| Recruitment cost | 1,932 dn | `█████·····` 46% |
 | Upkeep per turn | 471 dn | `██········` 19% |
 | Turns to recruit | 2 |  |
 

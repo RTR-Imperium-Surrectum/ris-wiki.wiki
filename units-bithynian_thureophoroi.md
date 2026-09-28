@@ -43,7 +43,7 @@ In this context, it may come as no surprise that Nikomedes’ soldiers, too, beg
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 8 | `███·······` 31% |
-| Defence | 31 | `█████·····` 47% |
+| Defence | 31 | `█████·····` 46% |
 |   · armour | 3 | `██········` 22% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 5 | `██████····` 58% |

@@ -19,7 +19,7 @@ Cassius Dio (Historiarum Romanorum quae Supersunt LXXI.xvi.2) records that 5,500
 | Charge bonus | 38 | `██████████` 98% |
 | Defence | 36 | `██████····` 62% |
 |   · armour | 20 | `██████████` 99% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
@@ -71,7 +71,7 @@ Cassius Dio (Historiarum Romanorum quae Supersunt LXXI.xvi.2) records that 5,500
 </details>
 
 
-**In battle:** Very good stamina · Powerful charge
+**In battle:** Good stamina · Powerful charge
 
 
 ## Who can recruit it

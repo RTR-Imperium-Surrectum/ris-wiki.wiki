@@ -27,7 +27,7 @@ This unit is further armed with xiphos swords like those found at the Zimnica ne
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 16 | `███████···` 68% |
-| Defence | 30 | `████······` 44% |
+| Defence | 30 | `████······` 43% |
 |   · armour | 3 | `██········` 22% |
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 5 | `██████····` 58% |

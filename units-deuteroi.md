@@ -19,7 +19,7 @@ The word Deuteroi means "the second ones" in ancient Greek. There is no safe evi
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 18 | `█████████·` 91% |
 | Charge bonus | 0 | `█·········` 0% |
-| Defence | 23 | `███·······` 26% |
+| Defence | 23 | `███·······` 25% |
 |   · armour | 10 | `██████····` 55% |
 |   · defence skill | 10 | `█·········` 5% |
 |   · shield | 3 | `████······` 38% |

@@ -26,14 +26,14 @@ From the time of Ptolemy I, Cyrenaica had been a crucial supplier of mercenaries
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 35 | `██████████` 96% |
 | Defence | 36 | `██████····` 62% |
-|   · armour | 15 | `████████··` 84% |
+|   · armour | 15 | `████████··` 83% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 15 | `█████████·` 90% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 3,060 dn | `█████████·` 86% |
-| Upkeep per turn | 1,232 dn | `██████████` 97% |
+| Recruitment cost | 3,060 dn | `█████████·` 85% |
+| Upkeep per turn | 1,232 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
 
 ### Weapons

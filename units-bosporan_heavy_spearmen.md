@@ -34,13 +34,13 @@ Spears, body armour, helmets, and clothes are rounded off with some Celtic torqu
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 13 | `█████·····` 53% |
 | Defence | 57 | `██████████` 100% |
-|   · armour | 16 | `█████████·` 91% |
+|   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 34 | `██████████` 98% |
 |   · shield | 7 | `█████████·` 92% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,927 dn | `████████··` 82% |
+| Recruitment cost | 2,927 dn | `████████··` 81% |
 | Upkeep per turn | 1,071 dn | `█████████·` 92% |
 | Turns to recruit | 3 |  |
 

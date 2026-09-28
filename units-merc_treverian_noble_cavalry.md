@@ -19,7 +19,7 @@ Coming directly from the skilful trainers and veteran cavalry, the Treveri caval
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 22 | `████████··` 77% |
-| Defence | 31 | `█████·····` 47% |
+| Defence | 31 | `█████·····` 46% |
 |   · armour | 6 | `████······` 39% |
 |   · defence skill | 20 | `█████·····` 49% |
 |   · shield | 5 | `██████····` 58% |

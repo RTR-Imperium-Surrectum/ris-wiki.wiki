@@ -18,7 +18,7 @@ No cavalry dare attack these spearman, especially the experienced soldiers of th
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 20 | `███████···` 74% |
 | Defence | 50 | `█████████·` 94% |
-|   · armour | 14 | `████████··` 80% |
+|   · armour | 14 | `████████··` 79% |
 |   · defence skill | 31 | `██████████` 95% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 13 | `███████···` 71% |

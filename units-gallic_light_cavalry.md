@@ -19,13 +19,13 @@ The Celts were famous for their cavalry and their Light Cavalry was well mounted
 | Charge bonus | 21 | `████████··` 75% |
 | Defence | 21 | `██········` 22% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 4 | `█████·····` 49% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
 | Recruitment cost | 1,571 dn | `██········` 22% |
-| Upkeep per turn | 632 dn | `█████·····` 50% |
+| Upkeep per turn | 632 dn | `█████·····` 49% |
 | Turns to recruit | 2 |  |
 
 ### Weapons

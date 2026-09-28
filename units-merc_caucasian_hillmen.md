@@ -19,7 +19,7 @@ These men come from the heart of the mountains around Armenia. They are armed wi
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 4 | `█·········` 0% |
 | Charge bonus | 11 | `████······` 39% |
-| Defence | 20 | `██········` 20% |
+| Defence | 20 | `██········` 19% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 4 | `█████·····` 49% |

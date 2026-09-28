@@ -17,14 +17,14 @@ Even the Athenians have to admit, after all, that the Macedonian way of wars has
 | Men per unit | 6 | `█·········` 0% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 29 | `█████████·` 88% |
-| Defence | 35 | `██████····` 59% |
-|   · armour | 14 | `████████··` 80% |
+| Defence | 35 | `██████····` 58% |
+|   · armour | 14 | `████████··` 79% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 97% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 4,672 dn | `██████████` 95% |
+| Recruitment cost | 4,672 dn | `█████████·` 94% |
 | Upkeep per turn | 71 dn | `█·········` 2% |
 | Turns to recruit | 4 |  |
 

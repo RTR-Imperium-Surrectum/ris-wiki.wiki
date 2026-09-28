@@ -16,8 +16,8 @@ Even if the sources do not quite specify from which social group these cavalryme
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 15 | `████████··` 83% |
-| Charge bonus | 24 | `████████··` 81% |
-| Defence | 35 | `██████····` 59% |
+| Charge bonus | 24 | `████████··` 80% |
+| Defence | 35 | `██████····` 58% |
 |   · armour | 9 | `█████·····` 51% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 5 | `██████····` 58% |

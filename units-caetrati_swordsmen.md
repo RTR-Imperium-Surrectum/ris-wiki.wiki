@@ -17,7 +17,7 @@ The Caetra Falcata were light infantry found throughout Iberia; they were quick 
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 17 | `█████████·` 90% |
 | Charge bonus | 16 | `███████···` 68% |
-| Defence | 28 | `████······` 39% |
+| Defence | 28 | `████······` 38% |
 |   · armour | 5 | `████······` 36% |
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 1 | `███·······` 25% |

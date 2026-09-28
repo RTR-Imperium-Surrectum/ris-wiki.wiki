@@ -17,7 +17,7 @@ These Judaean mercenaries are tough, disciplined men who are used to hardship an
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 8 | `███·······` 31% |
-| Defence | 39 | `███████···` 72% |
+| Defence | 39 | `███████···` 71% |
 |   · armour | 10 | `██████····` 55% |
 |   · defence skill | 24 | `███████···` 68% |
 |   · shield | 5 | `██████····` 58% |
@@ -25,7 +25,7 @@ These Judaean mercenaries are tough, disciplined men who are used to hardship an
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 1,768 dn | `███·······` 34% |
-| Upkeep per turn | 647 dn | `█████·····` 52% |
+| Upkeep per turn | 647 dn | `█████·····` 51% |
 | Turns to recruit | 2 |  |
 
 ### Weapons

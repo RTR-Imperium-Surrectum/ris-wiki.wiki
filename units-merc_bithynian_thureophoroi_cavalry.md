@@ -6,7 +6,7 @@
 
 > **Mercenary.** Hired from a regional pool, not recruited from a building.
 
-**Class:** missile · **Category:** cavalry · **Men per unit:** 30
+**Class:** light · **Category:** cavalry · **Men per unit:** 30
 
 ## Description
 
@@ -33,22 +33,22 @@ In the early 2nd century BC, a rich man from Nikaia, Diliporis, had a gigantic g
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 21 | `████████··` 75% |
-| Defence | 17 | `█·········` 13% |
+| Defence | 20 | `██········` 19% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 11 | `█·········` 6% |
+|   · defence skill | 14 | `██········` 18% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 2,286 dn | `██████····` 60% |
-| Upkeep per turn | 614 dn | `█████·····` 47% |
+| Recruitment cost | 2,452 dn | `███████···` 68% |
+| Upkeep per turn | 658 dn | `██████····` 55% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 9 |
+| Attack | 13 | 10 |
 | Charge bonus | 21 | 26 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
@@ -61,9 +61,9 @@ In the early 2nd century BC, a rich man from Nikaia, Diliporis, had a gigantic g
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 17 | — |
+| Total | 20 | — |
 | Armour | 1 | — |
-| Defence skill | 11 | — |
+| Defence skill | 14 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain
@@ -83,13 +83,13 @@ In the early 2nd century BC, a rich man from Nikaia, Diliporis, had a gigantic g
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
 | Extra fatigue in hot climates | 0 |
-| Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 
 </details>
 
 
-**In battle:** Can form Cantabrian circle · Very good stamina
+**In battle:** Very good stamina
 
 
 ## Where to hire it

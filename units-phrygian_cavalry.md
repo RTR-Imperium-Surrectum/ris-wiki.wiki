@@ -24,7 +24,7 @@ We hear even less about Phrygian cavalry, but there is no doubt that they existe
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 8 | `█·········` 11% |
-| Charge bonus | 26 | `████████··` 84% |
+| Charge bonus | 26 | `████████··` 83% |
 | Defence | 21 | `██········` 22% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 17 | `████······` 36% |

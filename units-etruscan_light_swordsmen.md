@@ -25,7 +25,7 @@ While the Etruscan aristocracy celebrated their social distinction through intri
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 10 | `████······` 35% |
-| Defence | 29 | `████······` 41% |
+| Defence | 29 | `████······` 40% |
 |   · armour | 3 | `██········` 22% |
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 4 | `█████·····` 49% |

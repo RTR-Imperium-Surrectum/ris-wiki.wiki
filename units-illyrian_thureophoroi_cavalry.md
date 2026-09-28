@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_thureophoroi_cavalry_info.png" alt="Illyrian Thureophoroi Cavalry info card" width="164" height="224" align="right" style="margin-left:8px"><img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/illyrian_thureophoroi_cavalry.png" alt="Illyrian Thureophoroi Cavalry unit card" width="164" height="224" align="right">
 
-**Class:** missile · **Category:** cavalry · **Men per unit:** 30
+**Class:** light · **Category:** cavalry · **Men per unit:** 30
 
 **Reforms:** Unlocked by [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Illyrian Thureophoroi Cavalry Reform](/Tarnholm/ris-wiki/wiki/reforms-illyrian_thureophoroi_cav_reform)
 
@@ -27,22 +27,22 @@ Illyrian Thureophoroi Cavalry meld the elite martial culture of the Illyrians wi
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 19 | `███████···` 73% |
-| Defence | 20 | `██········` 20% |
+| Defence | 23 | `███·······` 25% |
 |   · armour | 3 | `██········` 22% |
-|   · defence skill | 12 | `█·········` 10% |
+|   · defence skill | 15 | `██········` 24% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 9 | `███·······` 27% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,467 dn | `██········` 15% |
-| Upkeep per turn | 591 dn | `████······` 38% |
+| Recruitment cost | 1,491 dn | `██········` 17% |
+| Upkeep per turn | 600 dn | `████······` 41% |
 | Turns to recruit | 2 |  |
 
 ### Weapons
 
 | | Primary | Secondary |
 |---|---|---|
-| Attack | 13 | 7 |
+| Attack | 13 | 8 |
 | Charge bonus | 19 | 25 |
 | Type | thrown · blade | melee · blade |
 | Damage | piercing | piercing |
@@ -55,9 +55,9 @@ Illyrian Thureophoroi Cavalry meld the elite martial culture of the Illyrians wi
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 20 | — |
+| Total | 23 | — |
 | Armour | 3 | — |
-| Defence skill | 12 | — |
+| Defence skill | 15 | — |
 | Shield | 5 | — |
 
 ### Condition and terrain
@@ -77,13 +77,13 @@ Illyrian Thureophoroi Cavalry meld the elite martial culture of the Illyrians wi
 |---|---|
 | Time between blows (primary / secondary) | 2.5 s / 2.5 s |
 | Extra fatigue in hot climates | 0 |
-| Spacing between men: close / loose | 2 × 4.8 m / 3.6 × 6.72 m |
+| Spacing between men: close / loose | 2 × 4.8 m / 3 × 7.2 m |
 | Default ranks | 5 |
 
 </details>
 
 
-**In battle:** Can form Cantabrian circle · Very good stamina
+**In battle:** Very good stamina
 
 
 ## Who can recruit it

@@ -19,14 +19,14 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | Men per unit | 6 | `█·········` 0% |
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 34 | `██████████` 96% |
-| Defence | 37 | `███████···` 66% |
-|   · armour | 17 | `██████████` 97% |
+| Defence | 38 | `███████···` 69% |
+|   · armour | 18 | `██████████` 97% |
 |   · defence skill | 20 | `█████·····` 49% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 4,544 dn | `█████████·` 94% |
+| Recruitment cost | 4,586 dn | `█████████·` 94% |
 | Upkeep per turn | 69 dn | `█·········` 2% |
 | Turns to recruit | 4 |  |
 
@@ -45,8 +45,8 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 
 | | Primary | Secondary |
 |---|---|---|
-| Total | 37 | — |
-| Armour | 17 | — |
+| Total | 38 | — |
+| Armour | 18 | — |
 | Defence skill | 20 | — |
 | Shield | 0 | — |
 

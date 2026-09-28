@@ -29,7 +29,7 @@ Thracian foot soldiers were so popular that most Hellenistic kings attempted to 
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 11 | `████······` 39% |
-| Defence | 26 | `███·······` 33% |
+| Defence | 26 | `███·······` 32% |
 |   · armour | 4 | `███·······` 33% |
 |   · defence skill | 17 | `████······` 36% |
 |   · shield | 5 | `██████····` 58% |

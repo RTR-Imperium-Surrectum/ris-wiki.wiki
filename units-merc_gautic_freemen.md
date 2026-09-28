@@ -26,7 +26,7 @@ Jordanes described the Gauts as a "race of men bold and quick to fight,” and t
 | Morale | 12 | `██████····` 58% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Upkeep per turn | 651 dn | `█████·····` 53% |
+| Upkeep per turn | 651 dn | `█████·····` 52% |
 
 ### Weapons
 

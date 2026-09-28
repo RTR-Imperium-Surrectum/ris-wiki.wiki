@@ -16,9 +16,9 @@ The only ones allowed to use the falx, a sacred weapon, were the elite troops of
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 15 | `████████··` 83% |
-| Charge bonus | 24 | `████████··` 81% |
+| Charge bonus | 24 | `████████··` 80% |
 | Defence | 45 | `█████████·` 87% |
-|   · armour | 11 | `███████···` 66% |
+|   · armour | 11 | `███████···` 65% |
 |   · defence skill | 29 | `█████████·` 91% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |

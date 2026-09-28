@@ -19,7 +19,7 @@ When the Scythian horse archers have disrupted the enemy with their clouds of ar
 | Charge bonus | 23 | `████████··` 79% |
 | Defence | 27 | `████······` 35% |
 |   · armour | 8 | `█████·····` 47% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 12 | `██████····` 58% |
 | Discipline | Normal | |

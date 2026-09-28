@@ -4204,7 +4204,7 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 | at the end of the character's turn | +1 | 2% | under siege · Command below 5 |
 | at the end of the character's turn | +1 | 3% | under siege · Command below 3 |
 | at the end of the character's turn | +1 | 3% | under siege · has less than level 3 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) |
-| at the start of the character's turn | +1 | 1% | has [Anxious under Siege](/Tarnholm/ris-wiki/wiki/traits-a#anxious-under-siege) · under siege · has less than level 2 of [Nervous General](/Tarnholm/ris-wiki/wiki/traits-n#nervous-general) · has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 3 or higher |
+| at the start of the character's turn | +1 | 1% | has [Anxious under Siege](/Tarnholm/ris-wiki/wiki/traits-a#anxious-under-siege) · under siege · has less than level 2 of [Nervous General](/Tarnholm/ris-wiki/wiki/traits-n#nervous-general) · has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 4 or higher |
 
 </details>
 

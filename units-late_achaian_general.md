@@ -29,8 +29,8 @@ Polybios describes the division of the cavalry into Hipparchiai, Ilai and Oulamo
 | Men per unit | 6 | `█·········` 0% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 30 | `█████████·` 91% |
-| Defence | 35 | `██████····` 59% |
-|   · armour | 14 | `████████··` 80% |
+| Defence | 35 | `██████····` 58% |
+|   · armour | 14 | `████████··` 79% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 16 | `██████████` 97% |

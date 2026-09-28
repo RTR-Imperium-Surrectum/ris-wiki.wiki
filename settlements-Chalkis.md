@@ -48,7 +48,7 @@ The settlement of the region of **[Euboia](/Tarnholm/ris-wiki/wiki/regions-Euboi
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/macedonian_hoplites.png" alt="" width="41" height="56"> | [**Macedonian Hoplites**](/Tarnholm/ris-wiki/wiki/units-macedonian_hoplites) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,619 | 593 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56"> | [**Prodromoi**](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,343 | 541 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,740 | 637 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56"> | [**Thureophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,513 | 609 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56"> | [**Thureophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,619 | 652 |
 
 **3 more units once the building is up**, greyed out, with what each needs.
 

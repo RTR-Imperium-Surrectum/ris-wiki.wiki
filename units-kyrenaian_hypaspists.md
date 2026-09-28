@@ -26,7 +26,7 @@ When Alexander the Great passed away, his famed elite soldiers, the Hypaspists a
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 50 | `█████████·` 94% |
-|   · armour | 11 | `███████···` 66% |
+|   · armour | 11 | `███████···` 65% |
 |   · defence skill | 34 | `██████████` 98% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |

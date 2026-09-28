@@ -25,7 +25,7 @@ Thus, these Thracian Hillmen can be recruited by both the Maidoi and the Denthel
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 6 | `█·········` 5% |
 | Charge bonus | 5 | `███·······` 26% |
-| Defence | 18 | `██········` 16% |
+| Defence | 18 | `██········` 15% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 3 | `████······` 38% |

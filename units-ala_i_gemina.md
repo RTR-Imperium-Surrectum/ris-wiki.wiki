@@ -17,15 +17,15 @@ The cataphract was widely adopted by the Seleucid Empire, the Hellenistic succes
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 34 | `██████████` 96% |
-| Defence | 37 | `███████···` 66% |
+| Defence | 37 | `███████···` 65% |
 |   · armour | 21 | `██████████` 100% |
-|   · defence skill | 16 | `███·······` 28% |
+|   · defence skill | 16 | `███·······` 29% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 3,708 dn | `█████████·` 91% |
-| Upkeep per turn | 1,493 dn | `██████████` 99% |
+| Recruitment cost | 3,708 dn | `█████████·` 90% |
+| Upkeep per turn | 1,493 dn | `██████████` 98% |
 | Turns to recruit | 16 |  |
 
 ### Weapons
@@ -71,7 +71,7 @@ The cataphract was widely adopted by the Seleucid Empire, the Hellenistic succes
 </details>
 
 
-**In battle:** Very good stamina · Powerful charge
+**In battle:** Good stamina · Powerful charge
 
 
 ## Who can recruit it

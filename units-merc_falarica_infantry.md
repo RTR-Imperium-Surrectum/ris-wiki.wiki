@@ -19,14 +19,14 @@ Falarica Infantry are light infantry armed with a special javelin, the Falarica.
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 19 | `██████████` 97% |
 | Charge bonus | 16 | `███████···` 68% |
-| Defence | 28 | `████······` 39% |
+| Defence | 28 | `████······` 38% |
 |   · armour | 5 | `████······` 36% |
 |   · defence skill | 22 | `██████····` 60% |
 |   · shield | 1 | `███·······` 25% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 651 dn | `█████·····` 53% |
+| Upkeep per turn | 651 dn | `█████·····` 52% |
 
 ### Weapons
 

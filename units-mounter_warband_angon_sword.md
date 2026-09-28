@@ -20,14 +20,14 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 31 | `█████████·` 92% |
 | Defence | 43 | `████████··` 83% |
-|   · armour | 14 | `████████··` 80% |
+|   · armour | 14 | `████████··` 79% |
 |   · defence skill | 24 | `███████···` 68% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 3,021 dn | `████████··` 84% |
-| Upkeep per turn | 1,216 dn | `██████████` 96% |
+| Recruitment cost | 3,021 dn | `████████··` 83% |
+| Upkeep per turn | 1,216 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
 
 ### Weapons

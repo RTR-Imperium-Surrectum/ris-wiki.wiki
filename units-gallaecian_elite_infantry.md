@@ -16,9 +16,9 @@ The Gallaeci have long been recognised by neighbouring tribes as dominant. Their
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 19 | `██████████` 97% |
-| Charge bonus | 25 | `████████··` 83% |
+| Charge bonus | 25 | `████████··` 82% |
 | Defence | 45 | `█████████·` 87% |
-|   · armour | 14 | `████████··` 80% |
+|   · armour | 14 | `████████··` 79% |
 |   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 3 | `████······` 38% |
 | Morale | 14 | `████████··` 79% |

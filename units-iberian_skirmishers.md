@@ -17,7 +17,7 @@ The Iberian Skirmisher is a lightly armed and armored infantry unit. In fact, th
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 4 | `██········` 21% |
-| Defence | 18 | `██········` 16% |
+| Defence | 18 | `██········` 15% |
 |   · armour | 1 | `█·········` 0% |
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 2 | `███·······` 26% |

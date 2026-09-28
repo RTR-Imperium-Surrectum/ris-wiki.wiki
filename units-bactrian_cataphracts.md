@@ -35,7 +35,7 @@ The great weight of the armoured rider, as well as the horses’ armour, meant t
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 3,360 dn | `█████████·` 89% |
-| Upkeep per turn | 1,353 dn | `██████████` 98% |
+| Upkeep per turn | 1,353 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
 
 ### Weapons
@@ -79,7 +79,7 @@ The great weight of the armoured rider, as well as the horses’ armour, meant t
 </details>
 
 
-**In battle:** Very good stamina · Powerful charge
+**In battle:** Good stamina · Powerful charge
 
 
 ## Who can recruit it

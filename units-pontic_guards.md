@@ -28,7 +28,7 @@ Hoplites will have been a feature of earlier Pontic armies ever since the first 
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 12 | `████······` 42% |
 | Defence | 44 | `█████████·` 85% |
-|   · armour | 11 | `███████···` 66% |
+|   · armour | 11 | `███████···` 65% |
 |   · defence skill | 28 | `█████████·` 86% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 13 | `███████···` 71% |

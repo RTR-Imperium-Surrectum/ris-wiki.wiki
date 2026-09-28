@@ -39,8 +39,8 @@ The historical overview has illustrated how significant the epibatai were in saf
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 8 | `███·······` 31% |
-| Defence | 39 | `███████···` 72% |
-|   · armour | 7 | `████······` 42% |
+| Defence | 39 | `███████···` 71% |
+|   · armour | 7 | `████······` 43% |
 |   · defence skill | 27 | `████████··` 84% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 12 | `██████····` 58% |

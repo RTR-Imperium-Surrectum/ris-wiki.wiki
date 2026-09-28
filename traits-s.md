@@ -433,7 +433,7 @@ Retinue whose arrival is tied to this trait: [Foodtaster](/Tarnholm/ris-wiki/wik
 | at the end of the character's turn | +1 | 1% | 10% chance (plus hidden conditions) |
 | at the end of the character's turn | +1 | 4% | 10% chance · has [Burdened with Debt](/Tarnholm/ris-wiki/wiki/traits-b#burdened-with-debt) at level 2 or higher (plus hidden conditions) |
 | at the end of the character's turn | +1 | 4% | 10% chance · has [Broke](/Tarnholm/ris-wiki/wiki/traits-b#broke) at level 2 or higher · of Gallic, Dacian, Brittonic, Germanic or Celtiberian culture (plus hidden conditions) |
-| at the start of the character's turn | +1 | 1% | has [Anxious under Siege](/Tarnholm/ris-wiki/wiki/traits-a#anxious-under-siege) · under siege · has less than level 2 of [Nervous General](/Tarnholm/ris-wiki/wiki/traits-n#nervous-general) · has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 3 or higher |
+| at the start of the character's turn | +1 | 1% | has [Anxious under Siege](/Tarnholm/ris-wiki/wiki/traits-a#anxious-under-siege) · under siege · has less than level 2 of [Nervous General](/Tarnholm/ris-wiki/wiki/traits-n#nervous-general) · has [Under Siege](/Tarnholm/ris-wiki/wiki/traits-u#under-siege) at level 4 or higher |
 
 </details>
 
@@ -777,10 +777,11 @@ Appears on family members (generals, governors, leaders) · never on 14 of the c
 </details>
 
 <details>
-<summary>How it is gained: on becoming faction heir</summary>
+<summary>How it is gained: at the start of the character's turn, on becoming faction heir</summary>
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
+| at the start of the character's turn | +1 | 100% | has [Second in Rome](/Tarnholm/ris-wiki/wiki/traits-s#second-in-rome) · is not the faction heir |
 | on becoming faction heir | +1 | 100% | belongs to Rome |
 | on becoming faction heir | +1 | 100% | belongs to Roman Rebels |
 | on becoming faction heir | +1 | 100% | belongs to Roman Rebels |

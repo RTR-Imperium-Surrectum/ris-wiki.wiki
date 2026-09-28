@@ -27,7 +27,7 @@ Our Phrygian javelinmen represent the equipment with short spears and javelins d
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 9 | `█·········` 14% |
 | Charge bonus | 1 | `█·········` 4% |
-| Defence | 18 | `██········` 16% |
+| Defence | 18 | `██········` 15% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 14 | `██········` 18% |
 |   · shield | 2 | `███·······` 26% |

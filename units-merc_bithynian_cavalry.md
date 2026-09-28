@@ -28,8 +28,8 @@ During these campaigns, Bithynian cavalry would have been most useful for both Z
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `███·······` 27% |
-| Charge bonus | 24 | `████████··` 81% |
-| Defence | 29 | `████······` 41% |
+| Charge bonus | 24 | `████████··` 80% |
+| Defence | 29 | `████······` 40% |
 |   · armour | 9 | `█████·····` 51% |
 |   · defence skill | 15 | `██········` 24% |
 |   · shield | 5 | `██████····` 58% |

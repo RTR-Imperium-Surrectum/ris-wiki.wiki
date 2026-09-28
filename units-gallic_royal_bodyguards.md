@@ -18,7 +18,7 @@ A Celtic royal surrounds himself with fierce warriors as a personal guard. These
 | Attack | 12 | `█████·····` 53% |
 | Charge bonus | 32 | `█████████·` 94% |
 | Defence | 46 | `█████████·` 89% |
-|   · armour | 16 | `█████████·` 91% |
+|   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 25 | `███████···` 74% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 15 | `█████████·` 90% |
