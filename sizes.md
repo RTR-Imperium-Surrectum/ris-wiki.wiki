@@ -13,7 +13,7 @@ overcrowding starts.
 **Manpower** is what it takes to reach the size; **ceiling** is the manpower above which
 overcrowding starts. Both are the same for all 22 cultures.
 
-| | Size | Manpower | Ceiling | New buildings | New units | Settlements at start |
+| | Size | Manpower | Ceiling | Buildings unlocked | Units unlocked | Settlements at start |
 |:-:|---|---:|---:|---:|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_town.png" alt="" width="78"> | [Town](/Tarnholm/ris-wiki/wiki/sizes-town) | 1,500 | 9,000 | 47 | 745 | 717 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_large_town.png" alt="" width="78"> | [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) | 4,000 | 16,000 | 80 | — | 481 |
