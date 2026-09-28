@@ -197,9 +197,8 @@ that also belong to a more specific one, so the local speciality is raised there
 | [Praetorian](#praetorian) | — | 1 |
 | [Tomian](#tomian) | — | 1 |
 
-## Achaian
-
-**3** regions · **6** units
+<details id="achaian">
+<summary>Achaian · 3 regions · 6 units</summary>
 
 ![Regions carrying Achaian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-507ba3910681.webp)
 
@@ -221,9 +220,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Aeduian
+</details>
 
-**2** regions · **1** unit
+<details id="aeduian">
+<summary>Aeduian · 2 regions · 1 unit</summary>
 
 ![Regions carrying Aeduian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-90e8286ba893.webp)
 
@@ -240,9 +240,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Aestian
+</details>
 
-**5** regions · **1** unit
+<details id="aestian">
+<summary>Aestian · 5 regions · 1 unit</summary>
 
 ![Regions carrying Aestian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-11fab1e69f62.webp)
 
@@ -257,9 +258,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Aitolian
+</details>
 
-**1** region · **7** units
+<details id="aitolian">
+<summary>Aitolian · 1 region · 7 units</summary>
 
 ![Regions carrying Aitolian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-c8ca8bc935ef.webp)
 
@@ -282,9 +284,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Akarnanian
+</details>
 
-**2** regions · **2** units
+<details id="akarnanian">
+<summary>Akarnanian · 2 regions · 2 units</summary>
 
 ![Regions carrying Akarnanian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-f2acbfd5b49f.webp)
 
@@ -302,9 +305,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Alabandian
+</details>
 
-**1** region · **1** unit
+<details id="alabandian">
+<summary>Alabandian · 1 region · 1 unit</summary>
 
 ![Regions carrying Alabandian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-52a195f2aab0.webp)
 
@@ -319,9 +323,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Alanic
+</details>
 
-**5** regions · **1** unit
+<details id="alanic">
+<summary>Alanic · 5 regions · 1 unit</summary>
 
 ![Regions carrying Alanic](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-61ec6f91da00.webp)
 
@@ -338,9 +343,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Alaudae early
+</details>
 
-**30** regions · **0** units
+<details id="alaudae-early">
+<summary>Alaudae early · 30 regions · 0 units</summary>
 
 ![Regions carrying Alaudae early](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-d4303e00eef1.webp)
 
@@ -353,9 +359,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Albanian
+</details>
 
-**2** regions · **2** units
+<details id="albanian">
+<summary>Albanian · 2 regions · 2 units</summary>
 
 ![Regions carrying Albanian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-ccc671d2a074.webp)
 
@@ -371,9 +378,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Allobrogian
+</details>
 
-**2** regions · **1** unit
+<details id="allobrogian">
+<summary>Allobrogian · 2 regions · 1 unit</summary>
 
 ![Regions carrying Allobrogian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-8690e0d8dfb4.webp)
 
@@ -390,9 +398,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Ambrakiote
+</details>
 
-**1** region · **1** unit
+<details id="ambrakiote">
+<summary>Ambrakiote · 1 region · 1 unit</summary>
 
 ![Regions carrying Ambrakiote](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-4b1113006bdb.webp)
 
@@ -407,9 +416,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Ankonitan
+</details>
 
-**1** region · **2** units
+<details id="ankonitan">
+<summary>Ankonitan · 1 region · 2 units</summary>
 
 ![Regions carrying Ankonitan](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-2f6d6cccc1f1.webp)
 
@@ -427,9 +437,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Arab
+</details>
 
-**73** regions · **10** units
+<details id="arab">
+<summary>Arab · 73 regions · 10 units</summary>
 
 ![Regions carrying Arab](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-7b876aee93cf.webp)
 
@@ -455,9 +466,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Arcadian
+</details>
 
-**5** regions · **1** unit
+<details id="arcadian">
+<summary>Arcadian · 5 regions · 1 unit</summary>
 
 ![Regions carrying Arcadian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-5a152b84354c.webp)
 
@@ -474,9 +486,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Argive
+</details>
 
-**1** region · **1** unit
+<details id="argive">
+<summary>Argive · 1 region · 1 unit</summary>
 
 ![Regions carrying Argive](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-664f5da4bf86.webp)
 
@@ -491,9 +504,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Armenian
+</details>
 
-**12** regions · **5** units
+<details id="armenian">
+<summary>Armenian · 12 regions · 5 units</summary>
 
 ![Regions carrying Armenian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-8841caebbe54.webp)
 
@@ -514,9 +528,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Arvernian
+</details>
 
-**2** regions · **2** units
+<details id="arvernian">
+<summary>Arvernian · 2 regions · 2 units</summary>
 
 ![Regions carrying Arvernian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-ce41f25ede31.webp)
 
@@ -532,9 +547,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Asascenian
+</details>
 
-**3** regions · **1** unit
+<details id="asascenian">
+<summary>Asascenian · 3 regions · 1 unit</summary>
 
 ![Regions carrying Asascenian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-ffcc517b0c35.webp)
 
@@ -549,9 +565,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Asian
+</details>
 
-**111** regions · **4** units
+<details id="asian">
+<summary>Asian · 111 regions · 4 units</summary>
 
 ![Regions carrying Asian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-dfe0e7408f86.webp)
 
@@ -569,9 +586,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Athamanian
+</details>
 
-**1** region · **1** unit
+<details id="athamanian">
+<summary>Athamanian · 1 region · 1 unit</summary>
 
 ![Regions carrying Athamanian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-a06173c33cf3.webp)
 
@@ -588,9 +606,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Athenian
+</details>
 
-**4** regions · **4** units
+<details id="athenian">
+<summary>Athenian · 4 regions · 4 units</summary>
 
 ![Regions carrying Athenian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-68b0a8bbb0d9.webp)
 
@@ -610,9 +629,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Autariataian
+</details>
 
-**2** regions · **2** units
+<details id="autariataian">
+<summary>Autariataian · 2 regions · 2 units</summary>
 
 ![Regions carrying Autariataian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-214465a5ed5c.webp)
 
@@ -630,9 +650,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Babylonian
+</details>
 
-**15** regions · **1** unit
+<details id="babylonian">
+<summary>Babylonian · 15 regions · 1 unit</summary>
 
 ![Regions carrying Babylonian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-d5e5e84157fd.webp)
 
@@ -649,9 +670,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Balearic
+</details>
 
-**2** regions · **1** unit
+<details id="balearic">
+<summary>Balearic · 2 regions · 1 unit</summary>
 
 ![Regions carrying Balearic](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-4a51bec5485e.webp)
 
@@ -668,9 +690,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Bastarnian
+</details>
 
-**2** regions · **2** units
+<details id="bastarnian">
+<summary>Bastarnian · 2 regions · 2 units</summary>
 
 ![Regions carrying Bastarnian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-8f2e87313e3f.webp)
 
@@ -688,9 +711,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Belgic
+</details>
 
-**27** regions · **5** units
+<details id="belgic">
+<summary>Belgic · 27 regions · 5 units</summary>
 
 ![Regions carrying Belgic](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-29a6d6d9fdaf.webp)
 
@@ -711,9 +735,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Bessian
+</details>
 
-**2** regions · **1** unit
+<details id="bessian">
+<summary>Bessian · 2 regions · 1 unit</summary>
 
 ![Regions carrying Bessian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-b0478cdb20c0.webp)
 
@@ -728,9 +753,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Bithynian
+</details>
 
-**3** regions · **5** units
+<details id="bithynian">
+<summary>Bithynian · 3 regions · 5 units</summary>
 
 ![Regions carrying Bithynian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-5520eba5d2ca.webp)
 
@@ -751,9 +777,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Boian
+</details>
 
-**6** regions · **1** unit
+<details id="boian">
+<summary>Boian · 6 regions · 1 unit</summary>
 
 ![Regions carrying Boian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-684c5b004186.webp)
 
@@ -770,9 +797,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Boiotian
+</details>
 
-**3** regions · **2** units
+<details id="boiotian">
+<summary>Boiotian · 3 regions · 2 units</summary>
 
 ![Regions carrying Boiotian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-c38229bb4d99.webp)
 
@@ -790,9 +818,10 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Bosporan
+</details>
 
-**5** regions · **3** units
+<details id="bosporan">
+<summary>Bosporan · 5 regions · 3 units</summary>
 
 ![Regions carrying Bosporan](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-ffae3165edda.webp)
 
@@ -811,15 +840,17 @@ that also belong to a more specific one, so the local speciality is raised there
 
 </details>
 
-## Brigantian
+</details>
 
-**0** regions · **0** units
+<details id="brigantian">
+<summary>Brigantian · 0 regions · 0 units</summary>
 
 Has no effect in the current version.
 
-## Brittonic
+</details>
 
-**55** regions · **4** units
+<details id="brittonic">
+<summary>Brittonic · 55 regions · 4 units</summary>
 
 ![Regions carrying Brittonic](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-bd4200d641f7.webp)
 
@@ -837,9 +868,10 @@ Has no effect in the current version.
 
 </details>
 
-## Byzantine
+</details>
 
-**1** region · **1** unit
+<details id="byzantine">
+<summary>Byzantine · 1 region · 1 unit</summary>
 
 ![Regions carrying Byzantine](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-47654571465c.webp)
 
@@ -856,9 +888,10 @@ Has no effect in the current version.
 
 </details>
 
-## Caledonian
+</details>
 
-**12** regions · **1** unit
+<details id="caledonian">
+<summary>Caledonian · 12 regions · 1 unit</summary>
 
 ![Regions carrying Caledonian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-7cb4a458c669.webp)
 
@@ -875,9 +908,10 @@ Has no effect in the current version.
 
 </details>
 
-## Campanian
+</details>
 
-**3** regions · **5** units
+<details id="campanian">
+<summary>Campanian · 3 regions · 5 units</summary>
 
 ![Regions carrying Campanian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-1be288ddc640.webp)
 
@@ -898,9 +932,10 @@ Has no effect in the current version.
 
 </details>
 
-## Cantabrian
+</details>
 
-**2** regions · **1** unit
+<details id="cantabrian">
+<summary>Cantabrian · 2 regions · 1 unit</summary>
 
 ![Regions carrying Cantabrian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-364eb56bd4b9.webp)
 
@@ -917,9 +952,10 @@ Has no effect in the current version.
 
 </details>
 
-## Cappadocian
+</details>
 
-**19** regions · **9** units
+<details id="cappadocian">
+<summary>Cappadocian · 19 regions · 9 units</summary>
 
 ![Regions carrying Cappadocian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-f92701630fc6.webp)
 
@@ -944,9 +980,10 @@ Has no effect in the current version.
 
 </details>
 
-## Caucasian
+</details>
 
-**29** regions · **2** units
+<details id="caucasian">
+<summary>Caucasian · 29 regions · 2 units</summary>
 
 ![Regions carrying Caucasian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-a5b749890875.webp)
 
@@ -964,9 +1001,10 @@ Has no effect in the current version.
 
 </details>
 
-## Caucasian iberian
+</details>
 
-**5** regions · **2** units
+<details id="caucasian-iberian">
+<summary>Caucasian iberian · 5 regions · 2 units</summary>
 
 ![Regions carrying Caucasian iberian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-a4424e6f0185.webp)
 
@@ -982,9 +1020,10 @@ Has no effect in the current version.
 
 </details>
 
-## Chattian
+</details>
 
-**3** regions · **1** unit
+<details id="chattian">
+<summary>Chattian · 3 regions · 1 unit</summary>
 
 ![Regions carrying Chattian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-35e36eb788cf.webp)
 
@@ -1001,9 +1040,10 @@ Has no effect in the current version.
 
 </details>
 
-## Chaucian
+</details>
 
-**2** regions · **1** unit
+<details id="chaucian">
+<summary>Chaucian · 2 regions · 1 unit</summary>
 
 ![Regions carrying Chaucian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-2d717545c7d5.webp)
 
@@ -1020,9 +1060,10 @@ Has no effect in the current version.
 
 </details>
 
-## Chersonesian
+</details>
 
-**2** regions · **1** unit
+<details id="chersonesian">
+<summary>Chersonesian · 2 regions · 1 unit</summary>
 
 ![Regions carrying Chersonesian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-d96040c5952d.webp)
 
@@ -1039,9 +1080,10 @@ Has no effect in the current version.
 
 </details>
 
-## Chian
+</details>
 
-**0** regions · **1** unit
+<details id="chian">
+<summary>Chian · 0 regions · 1 unit</summary>
 
 **No region is in this zone at the start of the campaign**, so the unit below is not raisable anywhere then.
 
@@ -1049,9 +1091,10 @@ Has no effect in the current version.
 |---|---|
 | [**Chian Horophylakes**](/Tarnholm/ris-wiki/wiki/units-chian_horophylakes) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region), [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison) |
 
-## Cilician
+</details>
 
-**10** regions · **8** units
+<details id="cilician">
+<summary>Cilician · 10 regions · 8 units</summary>
 
 ![Regions carrying Cilician](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-5384c395b85f.webp)
 
@@ -1075,9 +1118,10 @@ Has no effect in the current version.
 
 </details>
 
-## Cimbrian
+</details>
 
-**1** region · **1** unit
+<details id="cimbrian">
+<summary>Cimbrian · 1 region · 1 unit</summary>
 
 ![Regions carrying Cimbrian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-d2f252ad22bb.webp)
 
@@ -1092,9 +1136,10 @@ Has no effect in the current version.
 
 </details>
 
-## Cretan
+</details>
 
-**11** regions · **3** units
+<details id="cretan">
+<summary>Cretan · 11 regions · 3 units</summary>
 
 ![Regions carrying Cretan](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-7139938b1a9a.webp)
 
@@ -1113,9 +1158,10 @@ Has no effect in the current version.
 
 </details>
 
-## Cypriot
+</details>
 
-**5** regions · **1** unit
+<details id="cypriot">
+<summary>Cypriot · 5 regions · 1 unit</summary>
 
 ![Regions carrying Cypriot](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-2a747ff42981.webp)
 
@@ -1132,9 +1178,10 @@ Has no effect in the current version.
 
 </details>
 
-## Cyrenaica early
+</details>
 
-**97** regions · **0** units
+<details id="cyrenaica-early">
+<summary>Cyrenaica early · 97 regions · 0 units</summary>
 
 ![Regions carrying Cyrenaica early](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-85251092e481.webp)
 
@@ -1147,9 +1194,10 @@ Has no effect in the current version.
 
 </details>
 
-## Daesitiate
+</details>
 
-**1** region · **2** units
+<details id="daesitiate">
+<summary>Daesitiate · 1 region · 2 units</summary>
 
 ![Regions carrying Daesitiate](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-775e65096878.webp)
 
@@ -1167,9 +1215,10 @@ Has no effect in the current version.
 
 </details>
 
-## Dahae
+</details>
 
-**8** regions · **2** units
+<details id="dahae">
+<summary>Dahae · 8 regions · 2 units</summary>
 
 ![Regions carrying Dahae](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-0d19b8da85d3.webp)
 
@@ -1187,9 +1236,10 @@ Has no effect in the current version.
 
 </details>
 
-## Dalmatian
+</details>
 
-**2** regions · **2** units
+<details id="dalmatian">
+<summary>Dalmatian · 2 regions · 2 units</summary>
 
 ![Regions carrying Dalmatian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-df3c1c29b959.webp)
 
@@ -1207,9 +1257,10 @@ Has no effect in the current version.
 
 </details>
 
-## Dardanian
+</details>
 
-**3** regions · **2** units
+<details id="dardanian">
+<summary>Dardanian · 3 regions · 2 units</summary>
 
 ![Regions carrying Dardanian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-8ff621f1ace3.webp)
 
@@ -1227,9 +1278,10 @@ Has no effect in the current version.
 
 </details>
 
-## Dii
+</details>
 
-**1** region · **1** unit
+<details id="dii">
+<summary>Dii · 1 region · 1 unit</summary>
 
 ![Regions carrying Dii](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-70171d8cce30.webp)
 
@@ -1244,9 +1296,10 @@ Has no effect in the current version.
 
 </details>
 
-## Egyptian
+</details>
 
-**19** regions · **5** units
+<details id="egyptian">
+<summary>Egyptian · 19 regions · 5 units</summary>
 
 ![Regions carrying Egyptian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-4b234a3ac119.webp)
 
@@ -1267,9 +1320,10 @@ Has no effect in the current version.
 
 </details>
 
-## Elean
+</details>
 
-**1** region · **1** unit
+<details id="elean">
+<summary>Elean · 1 region · 1 unit</summary>
 
 ![Regions carrying Elean](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-877d64a74689.webp)
 
@@ -1286,9 +1340,10 @@ Has no effect in the current version.
 
 </details>
 
-## Emporitan
+</details>
 
-**2** regions · **1** unit
+<details id="emporitan">
+<summary>Emporitan · 2 regions · 1 unit</summary>
 
 ![Regions carrying Emporitan](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-ec3990d171f8.webp)
 
@@ -1305,9 +1360,10 @@ Has no effect in the current version.
 
 </details>
 
-## Equestris early
+</details>
 
-**47** regions · **0** units
+<details id="equestris-early">
+<summary>Equestris early · 47 regions · 0 units</summary>
 
 ![Regions carrying Equestris early](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-60f141c3fd90.webp)
 
@@ -1320,9 +1376,10 @@ Has no effect in the current version.
 
 </details>
 
-## Etennian
+</details>
 
-**1** region · **1** unit
+<details id="etennian">
+<summary>Etennian · 1 region · 1 unit</summary>
 
 ![Regions carrying Etennian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-d0b9a19bf436.webp)
 
@@ -1337,9 +1394,10 @@ Has no effect in the current version.
 
 </details>
 
-## Ethiopian
+</details>
 
-**34** regions · **6** units
+<details id="ethiopian">
+<summary>Ethiopian · 34 regions · 6 units</summary>
 
 ![Regions carrying Ethiopian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-14e1d4d104cf.webp)
 
@@ -1361,9 +1419,10 @@ Has no effect in the current version.
 
 </details>
 
-## Etruscan
+</details>
 
-**8** regions · **9** units
+<details id="etruscan">
+<summary>Etruscan · 8 regions · 9 units</summary>
 
 ![Regions carrying Etruscan](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-02fe55c9c3ce.webp)
 
@@ -1386,9 +1445,10 @@ Has no effect in the current version.
 
 </details>
 
-## Faliscan
+</details>
 
-**1** region · **1** unit
+<details id="faliscan">
+<summary>Faliscan · 1 region · 1 unit</summary>
 
 ![Regions carrying Faliscan](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-4451f4c70532.webp)
 
@@ -1405,9 +1465,10 @@ Has no effect in the current version.
 
 </details>
 
-## Ferrata early
+</details>
 
-**205** regions · **0** units
+<details id="ferrata-early">
+<summary>Ferrata early · 205 regions · 0 units</summary>
 
 ![Regions carrying Ferrata early](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-2aa9f47e2e53.webp)
 
@@ -1420,9 +1481,10 @@ Has no effect in the current version.
 
 </details>
 
-## Frentanian
+</details>
 
-**1** region · **1** unit
+<details id="frentanian">
+<summary>Frentanian · 1 region · 1 unit</summary>
 
 ![Regions carrying Frentanian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-de4c5030007f.webp)
 
@@ -1439,9 +1501,10 @@ Has no effect in the current version.
 
 </details>
 
-## Galatian
+</details>
 
-**27** regions · **9** units
+<details id="galatian">
+<summary>Galatian · 27 regions · 9 units</summary>
 
 ![Regions carrying Galatian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-23f9e5c3fc5c.webp)
 
@@ -1466,9 +1529,10 @@ Has no effect in the current version.
 
 </details>
 
-## Galato-thracian
+</details>
 
-**6** regions · **1** unit
+<details id="galato-thracian">
+<summary>Galato-thracian · 6 regions · 1 unit</summary>
 
 ![Regions carrying Galato-thracian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-24111f440da3.webp)
 
@@ -1483,9 +1547,10 @@ Has no effect in the current version.
 
 </details>
 
-## Gallic
+</details>
 
-**170** regions · **10** units
+<details id="gallic">
+<summary>Gallic · 170 regions · 10 units</summary>
 
 ![Regions carrying Gallic](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-f53577034b5e.webp)
 
@@ -1511,9 +1576,10 @@ Has no effect in the current version.
 
 </details>
 
-## Gallica early
+</details>
 
-**34** regions · **0** units
+<details id="gallica-early">
+<summary>Gallica early · 34 regions · 0 units</summary>
 
 ![Regions carrying Gallica early](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-b35da4e6b16b.webp)
 
@@ -1526,9 +1592,10 @@ Has no effect in the current version.
 
 </details>
 
-## Gemina early
+</details>
 
-**97** regions · **0** units
+<details id="gemina-early">
+<summary>Gemina early · 97 regions · 0 units</summary>
 
 ![Regions carrying Gemina early](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-77d3ba41397b.webp)
 
@@ -1541,9 +1608,10 @@ Has no effect in the current version.
 
 </details>
 
-## Germanic
+</details>
 
-**63** regions · **4** units
+<details id="germanic">
+<summary>Germanic · 63 regions · 4 units</summary>
 
 ![Regions carrying Germanic](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-3bdcf80e3fb5.webp)
 
@@ -1561,9 +1629,10 @@ Has no effect in the current version.
 
 </details>
 
-## Germanica early
+</details>
 
-**42** regions · **0** units
+<details id="germanica-early">
+<summary>Germanica early · 42 regions · 0 units</summary>
 
 ![Regions carrying Germanica early](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-d1b22254a9e8.webp)
 
@@ -1576,9 +1645,10 @@ Has no effect in the current version.
 
 </details>
 
-## Getic
+</details>
 
-**31** regions · **8** units
+<details id="getic">
+<summary>Getic · 31 regions · 8 units</summary>
 
 ![Regions carrying Getic](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-c1add9938cf4.webp)
 
@@ -1600,9 +1670,10 @@ Has no effect in the current version.
 
 </details>
 
-## Gortynian
+</details>
 
-**1** region · **4** units
+<details id="gortynian">
+<summary>Gortynian · 1 region · 4 units</summary>
 
 ![Regions carrying Gortynian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-fb3e14cabeb0.webp)
 
@@ -1622,9 +1693,10 @@ Has no effect in the current version.
 
 </details>
 
-## Gothonic
+</details>
 
-**2** regions · **1** unit
+<details id="gothonic">
+<summary>Gothonic · 2 regions · 1 unit</summary>
 
 ![Regions carrying Gothonic](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-52a9873ebbd2.webp)
 
@@ -1641,9 +1713,10 @@ Has no effect in the current version.
 
 </details>
 
-## Greco bactrian
+</details>
 
-**8** regions · **2** units
+<details id="greco-bactrian">
+<summary>Greco bactrian · 8 regions · 2 units</summary>
 
 ![Regions carrying Greco bactrian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-38bb000841d9.webp)
 
@@ -1661,9 +1734,10 @@ Has no effect in the current version.
 
 </details>
 
-## Greek
+</details>
 
-**263** regions · **10** units
+<details id="greek">
+<summary>Greek · 263 regions · 10 units</summary>
 
 ![Regions carrying Greek](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-b0102000a3e1.webp)
 
@@ -1689,9 +1763,10 @@ Has no effect in the current version.
 
 </details>
 
-## Harian
+</details>
 
-**1** region · **1** unit
+<details id="harian">
+<summary>Harian · 1 region · 1 unit</summary>
 
 ![Regions carrying Harian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-8d4bc0bcc78f.webp)
 
@@ -1706,9 +1781,10 @@ Has no effect in the current version.
 
 </details>
 
-## Herakleiote
+</details>
 
-**1** region · **3** units
+<details id="herakleiote">
+<summary>Herakleiote · 1 region · 3 units</summary>
 
 ![Regions carrying Herakleiote](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-64ba34dcc0d1.webp)
 
@@ -1727,9 +1803,10 @@ Has no effect in the current version.
 
 </details>
 
-## Hispana early
+</details>
 
-**113** regions · **0** units
+<details id="hispana-early">
+<summary>Hispana early · 113 regions · 0 units</summary>
 
 ![Regions carrying Hispana early](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-b61cca579d99.webp)
 
@@ -1742,9 +1819,10 @@ Has no effect in the current version.
 
 </details>
 
-## Histrian
+</details>
 
-**2** regions · **2** units
+<details id="histrian">
+<summary>Histrian · 2 regions · 2 units</summary>
 
 ![Regions carrying Histrian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-2c6ff3ac32ab.webp)
 
@@ -1762,9 +1840,10 @@ Has no effect in the current version.
 
 </details>
 
-## Hyrkanian
+</details>
 
-**3** regions · **2** units
+<details id="hyrkanian">
+<summary>Hyrkanian · 3 regions · 2 units</summary>
 
 ![Regions carrying Hyrkanian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-4a5f42668c39.webp)
 
@@ -1782,9 +1861,10 @@ Has no effect in the current version.
 
 </details>
 
-## Iapodian
+</details>
 
-**1** region · **2** units
+<details id="iapodian">
+<summary>Iapodian · 1 region · 2 units</summary>
 
 ![Regions carrying Iapodian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-61d0430ad43f.webp)
 
@@ -1800,9 +1880,10 @@ Has no effect in the current version.
 
 </details>
 
-## Iberian
+</details>
 
-**106** regions · **8** units
+<details id="iberian">
+<summary>Iberian · 106 regions · 8 units</summary>
 
 ![Regions carrying Iberian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-9bc39f47ec50.webp)
 
@@ -1824,9 +1905,10 @@ Has no effect in the current version.
 
 </details>
 
-## Indian
+</details>
 
-**28** regions · **10** units
+<details id="indian">
+<summary>Indian · 28 regions · 10 units</summary>
 
 ![Regions carrying Indian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-5ec4ba41d12b.webp)
 
@@ -1852,9 +1934,10 @@ Has no effect in the current version.
 
 </details>
 
-## Indo greek
+</details>
 
-**7** regions · **1** unit
+<details id="indo-greek">
+<summary>Indo greek · 7 regions · 1 unit</summary>
 
 ![Regions carrying Indo greek](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-d136ce36974d.webp)
 
@@ -1869,9 +1952,10 @@ Has no effect in the current version.
 
 </details>
 
-## Insubrian
+</details>
 
-**2** regions · **1** unit
+<details id="insubrian">
+<summary>Insubrian · 2 regions · 1 unit</summary>
 
 ![Regions carrying Insubrian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-fa5d2ce99bac.webp)
 
@@ -1886,9 +1970,10 @@ Has no effect in the current version.
 
 </details>
 
-## Ionian
+</details>
 
-**8** regions · **1** unit
+<details id="ionian">
+<summary>Ionian · 8 regions · 1 unit</summary>
 
 ![Regions carrying Ionian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-8a9aeff46b62.webp)
 
@@ -1905,9 +1990,10 @@ Has no effect in the current version.
 
 </details>
 
-## Isaurian
+</details>
 
-**3** regions · **1** unit
+<details id="isaurian">
+<summary>Isaurian · 3 regions · 1 unit</summary>
 
 ![Regions carrying Isaurian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-5312131d22f7.webp)
 
@@ -1924,9 +2010,10 @@ Has no effect in the current version.
 
 </details>
 
-## Issaian
+</details>
 
-**4** regions · **3** units
+<details id="issaian">
+<summary>Issaian · 4 regions · 3 units</summary>
 
 ![Regions carrying Issaian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-2be662a230ae.webp)
 
@@ -1945,9 +2032,10 @@ Has no effect in the current version.
 
 </details>
 
-## Istrian
+</details>
 
-**1** region · **1** unit
+<details id="istrian">
+<summary>Istrian · 1 region · 1 unit</summary>
 
 ![Regions carrying Istrian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-20aca784cae6.webp)
 
@@ -1964,9 +2052,10 @@ Has no effect in the current version.
 
 </details>
 
-## Italiote
+</details>
 
-**6** regions · **2** units
+<details id="italiote">
+<summary>Italiote · 6 regions · 2 units</summary>
 
 ![Regions carrying Italiote](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-680ca36e613e.webp)
 
@@ -1984,9 +2073,10 @@ Has no effect in the current version.
 
 </details>
 
-## Judaean
+</details>
 
-**9** regions · **1** unit
+<details id="judaean">
+<summary>Judaean · 9 regions · 1 unit</summary>
 
 ![Regions carrying Judaean](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-c590e12706f0.webp)
 
@@ -2003,9 +2093,10 @@ Has no effect in the current version.
 
 </details>
 
-## Kabylean
+</details>
 
-**1** region · **1** unit
+<details id="kabylean">
+<summary>Kabylean · 1 region · 1 unit</summary>
 
 ![Regions carrying Kabylean](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-d536758bd81a.webp)
 
@@ -2022,9 +2113,10 @@ Has no effect in the current version.
 
 </details>
 
-## Karian
+</details>
 
-**6** regions · **4** units
+<details id="karian">
+<summary>Karian · 6 regions · 4 units</summary>
 
 ![Regions carrying Karian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-0babf1b11b57.webp)
 
@@ -2042,9 +2134,10 @@ Has no effect in the current version.
 
 </details>
 
-## Kaunian
+</details>
 
-**1** region · **0** units
+<details id="kaunian">
+<summary>Kaunian · 1 region · 0 units</summary>
 
 ![Regions carrying Kaunian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-53e11c4d72d7.webp)
 
@@ -2059,9 +2152,10 @@ Has no effect in the current version.
 
 </details>
 
-## Kian
+</details>
 
-**1** region · **1** unit
+<details id="kian">
+<summary>Kian · 1 region · 1 unit</summary>
 
 ![Regions carrying Kian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-c182ff5d54bd.webp)
 
@@ -2078,9 +2172,10 @@ Has no effect in the current version.
 
 </details>
 
-## Knossian
+</details>
 
-**1** region · **4** units
+<details id="knossian">
+<summary>Knossian · 1 region · 4 units</summary>
 
 ![Regions carrying Knossian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-00040327e3c4.webp)
 
@@ -2100,9 +2195,10 @@ Has no effect in the current version.
 
 </details>
 
-## Kydonian
+</details>
 
-**1** region · **1** unit
+<details id="kydonian">
+<summary>Kydonian · 1 region · 1 unit</summary>
 
 ![Regions carrying Kydonian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-4f16d3ae8748.webp)
 
@@ -2119,9 +2215,10 @@ Has no effect in the current version.
 
 </details>
 
-## Kyrenaean
+</details>
 
-**6** regions · **1** unit
+<details id="kyrenaean">
+<summary>Kyrenaean · 6 regions · 1 unit</summary>
 
 ![Regions carrying Kyrenaean](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-c318dbd589c7.webp)
 
@@ -2138,9 +2235,10 @@ Has no effect in the current version.
 
 </details>
 
-## Kyzikan
+</details>
 
-**1** region · **3** units
+<details id="kyzikan">
+<summary>Kyzikan · 1 region · 3 units</summary>
 
 ![Regions carrying Kyzikan](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-4f0bad71a13e.webp)
 
@@ -2159,9 +2257,10 @@ Has no effect in the current version.
 
 </details>
 
-## Labeataean
+</details>
 
-**2** regions · **2** units
+<details id="labeataean">
+<summary>Labeataean · 2 regions · 2 units</summary>
 
 ![Regions carrying Labeataean](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-246bf1c61c4e.webp)
 
@@ -2179,9 +2278,10 @@ Has no effect in the current version.
 
 </details>
 
-## Latin
+</details>
 
-**3** regions · **7** units
+<details id="latin">
+<summary>Latin · 3 regions · 7 units</summary>
 
 ![Regions carrying Latin](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-eee0fbcebdb2.webp)
 
@@ -2202,9 +2302,10 @@ Has no effect in the current version.
 
 </details>
 
-## Liburnian
+</details>
 
-**5** regions · **3** units
+<details id="liburnian">
+<summary>Liburnian · 5 regions · 3 units</summary>
 
 ![Regions carrying Liburnian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-93409f59ae9d.webp)
 
@@ -2223,9 +2324,10 @@ Has no effect in the current version.
 
 </details>
 
-## Libyan
+</details>
 
-**48** regions · **4** units
+<details id="libyan">
+<summary>Libyan · 48 regions · 4 units</summary>
 
 ![Regions carrying Libyan](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-78f43d117588.webp)
 
@@ -2245,9 +2347,10 @@ Has no effect in the current version.
 
 </details>
 
-## Lucanian
+</details>
 
-**3** regions · **1** unit
+<details id="lucanian">
+<summary>Lucanian · 3 regions · 1 unit</summary>
 
 ![Regions carrying Lucanian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-d3a04db0f9ea.webp)
 
@@ -2262,9 +2365,10 @@ Has no effect in the current version.
 
 </details>
 
-## Lycian
+</details>
 
-**6** regions · **4** units
+<details id="lycian">
+<summary>Lycian · 6 regions · 4 units</summary>
 
 ![Regions carrying Lycian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-b37ec46329a5.webp)
 
@@ -2284,9 +2388,10 @@ Has no effect in the current version.
 
 </details>
 
-## Lydian
+</details>
 
-**5** regions · **2** units
+<details id="lydian">
+<summary>Lydian · 5 regions · 2 units</summary>
 
 ![Regions carrying Lydian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-d95a68cd4985.webp)
 
@@ -2304,9 +2409,10 @@ Has no effect in the current version.
 
 </details>
 
-## Lyttian
+</details>
 
-**1** region · **2** units
+<details id="lyttian">
+<summary>Lyttian · 1 region · 2 units</summary>
 
 ![Regions carrying Lyttian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-2f20c355badd.webp)
 
@@ -2324,9 +2430,10 @@ Has no effect in the current version.
 
 </details>
 
-## Macedonian
+</details>
 
-**12** regions · **1** unit
+<details id="macedonian">
+<summary>Macedonian · 12 regions · 1 unit</summary>
 
 ![Regions carrying Macedonian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-fcd7ed330646.webp)
 
@@ -2343,9 +2450,10 @@ Has no effect in the current version.
 
 </details>
 
-## Macian
+</details>
 
-**4** regions · **1** unit
+<details id="macian">
+<summary>Macian · 4 regions · 1 unit</summary>
 
 ![Regions carrying Macian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-3615d3cc343a.webp)
 
@@ -2360,9 +2468,10 @@ Has no effect in the current version.
 
 </details>
 
-## Maeotian
+</details>
 
-**1** region · **2** units
+<details id="maeotian">
+<summary>Maeotian · 1 region · 2 units</summary>
 
 ![Regions carrying Maeotian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-3f32d8ecbfba.webp)
 
@@ -2378,9 +2487,10 @@ Has no effect in the current version.
 
 </details>
 
-## Mariandynian
+</details>
 
-**2** regions · **1** unit
+<details id="mariandynian">
+<summary>Mariandynian · 2 regions · 1 unit</summary>
 
 ![Regions carrying Mariandynian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-441280d55763.webp)
 
@@ -2397,9 +2507,10 @@ Has no effect in the current version.
 
 </details>
 
-## Marrucinian
+</details>
 
-**1** region · **2** units
+<details id="marrucinian">
+<summary>Marrucinian · 1 region · 2 units</summary>
 
 ![Regions carrying Marrucinian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-a3d1eb2ea2b5.webp)
 
@@ -2415,9 +2526,10 @@ Has no effect in the current version.
 
 </details>
 
-## Massagetan
+</details>
 
-**1** region · **1** unit
+<details id="massagetan">
+<summary>Massagetan · 1 region · 1 unit</summary>
 
 ![Regions carrying Massagetan](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-fe4632eea0c1.webp)
 
@@ -2432,9 +2544,10 @@ Has no effect in the current version.
 
 </details>
 
-## Massaliote
+</details>
 
-**3** regions · **4** units
+<details id="massaliote">
+<summary>Massaliote · 3 regions · 4 units</summary>
 
 ![Regions carrying Massaliote](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-077ec8d092b1.webp)
 
@@ -2454,9 +2567,10 @@ Has no effect in the current version.
 
 </details>
 
-## Median
+</details>
 
-**5** regions · **4** units
+<details id="median">
+<summary>Median · 5 regions · 4 units</summary>
 
 ![Regions carrying Median](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-d5bee060f7b8.webp)
 
@@ -2476,9 +2590,10 @@ Has no effect in the current version.
 
 </details>
 
-## Megalopolitan
+</details>
 
-**1** region · **1** unit
+<details id="megalopolitan">
+<summary>Megalopolitan · 1 region · 1 unit</summary>
 
 ![Regions carrying Megalopolitan](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-d61f54fb23f9.webp)
 
@@ -2493,9 +2608,10 @@ Has no effect in the current version.
 
 </details>
 
-## Mesembrian
+</details>
 
-**1** region · **0** units
+<details id="mesembrian">
+<summary>Mesembrian · 1 region · 0 units</summary>
 
 ![Regions carrying Mesembrian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-7068925129fa.webp)
 
@@ -2508,9 +2624,10 @@ Has no effect in the current version.
 
 </details>
 
-## Messapian
+</details>
 
-**5** regions · **8** units
+<details id="messapian">
+<summary>Messapian · 5 regions · 8 units</summary>
 
 ![Regions carrying Messapian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-ceb7afd47a0b.webp)
 
@@ -2532,9 +2649,10 @@ Has no effect in the current version.
 
 </details>
 
-## Messenian
+</details>
 
-**1** region · **1** unit
+<details id="messenian">
+<summary>Messenian · 1 region · 1 unit</summary>
 
 ![Regions carrying Messenian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-7af8751bf9b1.webp)
 
@@ -2551,9 +2669,10 @@ Has no effect in the current version.
 
 </details>
 
-## Milesian
+</details>
 
-**1** region · **2** units
+<details id="milesian">
+<summary>Milesian · 1 region · 2 units</summary>
 
 ![Regions carrying Milesian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-00f80bc176cd.webp)
 
@@ -2571,9 +2690,10 @@ Has no effect in the current version.
 
 </details>
 
-## Mysian
+</details>
 
-**6** regions · **4** units
+<details id="mysian">
+<summary>Mysian · 6 regions · 4 units</summary>
 
 ![Regions carrying Mysian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-3a7775291040.webp)
 
@@ -2593,9 +2713,10 @@ Has no effect in the current version.
 
 </details>
 
-## Northern illyrian
+</details>
 
-**9** regions · **7** units
+<details id="northern-illyrian">
+<summary>Northern illyrian · 9 regions · 7 units</summary>
 
 ![Regions carrying Northern illyrian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-2737b4b472ce.webp)
 
@@ -2616,9 +2737,10 @@ Has no effect in the current version.
 
 </details>
 
-## Numidian
+</details>
 
-**31** regions · **6** units
+<details id="numidian">
+<summary>Numidian · 31 regions · 6 units</summary>
 
 ![Regions carrying Numidian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-91752a952a99.webp)
 
@@ -2640,9 +2762,10 @@ Has no effect in the current version.
 
 </details>
 
-## Olbian
+</details>
 
-**1** region · **0** units
+<details id="olbian">
+<summary>Olbian · 1 region · 0 units</summary>
 
 ![Regions carrying Olbian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-43dfd6d80773.webp)
 
@@ -2655,9 +2778,10 @@ Has no effect in the current version.
 
 </details>
 
-## Oscan
+</details>
 
-**12** regions · **7** units
+<details id="oscan">
+<summary>Oscan · 12 regions · 7 units</summary>
 
 ![Regions carrying Oscan](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-bdbe2e0ea7e2.webp)
 
@@ -2678,9 +2802,10 @@ Has no effect in the current version.
 
 </details>
 
-## Paelignian
+</details>
 
-**1** region · **2** units
+<details id="paelignian">
+<summary>Paelignian · 1 region · 2 units</summary>
 
 ![Regions carrying Paelignian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-216e3d121c5c.webp)
 
@@ -2696,9 +2821,10 @@ Has no effect in the current version.
 
 </details>
 
-## Paionian
+</details>
 
-**5** regions · **3** units
+<details id="paionian">
+<summary>Paionian · 5 regions · 3 units</summary>
 
 ![Regions carrying Paionian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-108d4f3b990d.webp)
 
@@ -2717,9 +2843,10 @@ Has no effect in the current version.
 
 </details>
 
-## Pamphylian
+</details>
 
-**3** regions · **3** units
+<details id="pamphylian">
+<summary>Pamphylian · 3 regions · 3 units</summary>
 
 ![Regions carrying Pamphylian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-cf200a5fdddd.webp)
 
@@ -2738,9 +2865,10 @@ Has no effect in the current version.
 
 </details>
 
-## Pannonian
+</details>
 
-**5** regions · **1** unit
+<details id="pannonian">
+<summary>Pannonian · 5 regions · 1 unit</summary>
 
 ![Regions carrying Pannonian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-2cdd02b31691.webp)
 
@@ -2757,9 +2885,10 @@ Has no effect in the current version.
 
 </details>
 
-## Paphlagonian
+</details>
 
-**4** regions · **7** units
+<details id="paphlagonian">
+<summary>Paphlagonian · 4 regions · 7 units</summary>
 
 ![Regions carrying Paphlagonian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-4a69aaf19bda.webp)
 
@@ -2782,9 +2911,10 @@ Has no effect in the current version.
 
 </details>
 
-## Parthica early
+</details>
 
-**159** regions · **0** units
+<details id="parthica-early">
+<summary>Parthica early · 159 regions · 0 units</summary>
 
 ![Regions carrying Parthica early](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-f1b894971e28.webp)
 
@@ -2797,9 +2927,10 @@ Has no effect in the current version.
 
 </details>
 
-## Paterna early
+</details>
 
-**98** regions · **0** units
+<details id="paterna-early">
+<summary>Paterna early · 98 regions · 0 units</summary>
 
 ![Regions carrying Paterna early](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-991b8e9cc419.webp)
 
@@ -2812,9 +2943,10 @@ Has no effect in the current version.
 
 </details>
 
-## Penestan
+</details>
 
-**1** region · **1** unit
+<details id="penestan">
+<summary>Penestan · 1 region · 1 unit</summary>
 
 ![Regions carrying Penestan](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-bd02675a0636.webp)
 
@@ -2831,9 +2963,10 @@ Has no effect in the current version.
 
 </details>
 
-## Pergamene
+</details>
 
-**1** region · **1** unit
+<details id="pergamene">
+<summary>Pergamene · 1 region · 1 unit</summary>
 
 ![Regions carrying Pergamene](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-202aaacc0981.webp)
 
@@ -2850,9 +2983,10 @@ Has no effect in the current version.
 
 </details>
 
-## Perrhaibian
+</details>
 
-**1** region · **1** unit
+<details id="perrhaibian">
+<summary>Perrhaibian · 1 region · 1 unit</summary>
 
 ![Regions carrying Perrhaibian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-57a0852a5076.webp)
 
@@ -2867,9 +3001,10 @@ Has no effect in the current version.
 
 </details>
 
-## Persian
+</details>
 
-**26** regions · **4** units
+<details id="persian">
+<summary>Persian · 26 regions · 4 units</summary>
 
 ![Regions carrying Persian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-2fa212c01d97.webp)
 
@@ -2889,9 +3024,10 @@ Has no effect in the current version.
 
 </details>
 
-## Phrygian
+</details>
 
-**15** regions · **4** units
+<details id="phrygian">
+<summary>Phrygian · 15 regions · 4 units</summary>
 
 ![Regions carrying Phrygian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-82f78f7f651c.webp)
 
@@ -2911,9 +3047,10 @@ Has no effect in the current version.
 
 </details>
 
-## Picentine
+</details>
 
-**2** regions · **6** units
+<details id="picentine">
+<summary>Picentine · 2 regions · 6 units</summary>
 
 ![Regions carrying Picentine](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-636304b7467f.webp)
 
@@ -2933,9 +3070,10 @@ Has no effect in the current version.
 
 </details>
 
-## Pisidian
+</details>
 
-**7** regions · **2** units
+<details id="pisidian">
+<summary>Pisidian · 7 regions · 2 units</summary>
 
 ![Regions carrying Pisidian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-7baaecb743d8.webp)
 
@@ -2953,9 +3091,10 @@ Has no effect in the current version.
 
 </details>
 
-## Praetorian
+</details>
 
-**1** region · **0** units
+<details id="praetorian">
+<summary>Praetorian · 1 region · 0 units</summary>
 
 ![Regions carrying Praetorian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-de5429d6f4fa.webp)
 
@@ -2968,9 +3107,10 @@ Has no effect in the current version.
 
 </details>
 
-## Prienian
+</details>
 
-**1** region · **3** units
+<details id="prienian">
+<summary>Prienian · 1 region · 3 units</summary>
 
 ![Regions carrying Prienian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-5a6208e8b14e.webp)
 
@@ -2989,9 +3129,10 @@ Has no effect in the current version.
 
 </details>
 
-## Rhodian
+</details>
 
-**2** regions · **3** units
+<details id="rhodian">
+<summary>Rhodian · 2 regions · 3 units</summary>
 
 ![Regions carrying Rhodian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-14039ee41386.webp)
 
@@ -3010,9 +3151,10 @@ Has no effect in the current version.
 
 </details>
 
-## Sabellian
+</details>
 
-**3** regions · **4** units
+<details id="sabellian">
+<summary>Sabellian · 3 regions · 4 units</summary>
 
 ![Regions carrying Sabellian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-a432f108d985.webp)
 
@@ -3030,9 +3172,10 @@ Has no effect in the current version.
 
 </details>
 
-## Salluvian
+</details>
 
-**4** regions · **1** unit
+<details id="salluvian">
+<summary>Salluvian · 4 regions · 1 unit</summary>
 
 ![Regions carrying Salluvian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-11ad5623c48d.webp)
 
@@ -3049,9 +3192,10 @@ Has no effect in the current version.
 
 </details>
 
-## Samnite
+</details>
 
-**4** regions · **3** units
+<details id="samnite">
+<summary>Samnite · 4 regions · 3 units</summary>
 
 ![Regions carrying Samnite](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-23d7bcb1e552.webp)
 
@@ -3070,9 +3214,10 @@ Has no effect in the current version.
 
 </details>
 
-## Sardinian
+</details>
 
-**6** regions · **1** unit
+<details id="sardinian">
+<summary>Sardinian · 6 regions · 1 unit</summary>
 
 ![Regions carrying Sardinian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-0a35ab51fa42.webp)
 
@@ -3087,9 +3232,10 @@ Has no effect in the current version.
 
 </details>
 
-## Scordiscian
+</details>
 
-**2** regions · **3** units
+<details id="scordiscian">
+<summary>Scordiscian · 2 regions · 3 units</summary>
 
 ![Regions carrying Scordiscian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-5aa949e8feba.webp)
 
@@ -3108,9 +3254,10 @@ Has no effect in the current version.
 
 </details>
 
-## Scythian
+</details>
 
-**68** regions · **8** units
+<details id="scythian">
+<summary>Scythian · 68 regions · 8 units</summary>
 
 ![Regions carrying Scythian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-df957b08edf6.webp)
 
@@ -3132,9 +3279,10 @@ Has no effect in the current version.
 
 </details>
 
-## Scytho-bosporan
+</details>
 
-**5** regions · **3** units
+<details id="scytho-bosporan">
+<summary>Scytho-bosporan · 5 regions · 3 units</summary>
 
 ![Regions carrying Scytho-bosporan](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-ffae3165edda.webp)
 
@@ -3151,9 +3299,10 @@ Has no effect in the current version.
 
 </details>
 
-## Selgian
+</details>
 
-**1** region · **1** unit
+<details id="selgian">
+<summary>Selgian · 1 region · 1 unit</summary>
 
 ![Regions carrying Selgian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-8818ba495b6a.webp)
 
@@ -3170,9 +3319,10 @@ Has no effect in the current version.
 
 </details>
 
-## Sicel
+</details>
 
-**8** regions · **2** units
+<details id="sicel">
+<summary>Sicel · 8 regions · 2 units</summary>
 
 ![Regions carrying Sicel](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-dd24c6bde1ae.webp)
 
@@ -3190,9 +3340,10 @@ Has no effect in the current version.
 
 </details>
 
-## Sindian
+</details>
 
-**1** region · **3** units
+<details id="sindian">
+<summary>Sindian · 1 region · 3 units</summary>
 
 ![Regions carrying Sindian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-e90e3dd71206.webp)
 
@@ -3209,9 +3360,10 @@ Has no effect in the current version.
 
 </details>
 
-## Sinopian
+</details>
 
-**1** region · **3** units
+<details id="sinopian">
+<summary>Sinopian · 1 region · 3 units</summary>
 
 ![Regions carrying Sinopian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-57a557cb4e0f.webp)
 
@@ -3230,9 +3382,10 @@ Has no effect in the current version.
 
 </details>
 
-## Smyrnaian
+</details>
 
-**1** region · **1** unit
+<details id="smyrnaian">
+<summary>Smyrnaian · 1 region · 1 unit</summary>
 
 ![Regions carrying Smyrnaian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-cac47065d2a6.webp)
 
@@ -3247,9 +3400,10 @@ Has no effect in the current version.
 
 </details>
 
-## Sogdian
+</details>
 
-**6** regions · **1** unit
+<details id="sogdian">
+<summary>Sogdian · 6 regions · 1 unit</summary>
 
 ![Regions carrying Sogdian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-171980d61f04.webp)
 
@@ -3264,9 +3418,10 @@ Has no effect in the current version.
 
 </details>
 
-## Southern illyrian
+</details>
 
-**29** regions · **7** units
+<details id="southern-illyrian">
+<summary>Southern illyrian · 29 regions · 7 units</summary>
 
 ![Regions carrying Southern illyrian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-1a3f61c22b88.webp)
 
@@ -3287,9 +3442,10 @@ Has no effect in the current version.
 
 </details>
 
-## Suebian
+</details>
 
-**1** region · **1** unit
+<details id="suebian">
+<summary>Suebian · 1 region · 1 unit</summary>
 
 ![Regions carrying Suebian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-22347584f1e9.webp)
 
@@ -3306,9 +3462,10 @@ Has no effect in the current version.
 
 </details>
 
-## Sugambrian
+</details>
 
-**1** region · **1** unit
+<details id="sugambrian">
+<summary>Sugambrian · 1 region · 1 unit</summary>
 
 ![Regions carrying Sugambrian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-97f3db35cfbe.webp)
 
@@ -3325,9 +3482,10 @@ Has no effect in the current version.
 
 </details>
 
-## Syracusan
+</details>
 
-**1** region · **2** units
+<details id="syracusan">
+<summary>Syracusan · 1 region · 2 units</summary>
 
 ![Regions carrying Syracusan](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-309a3be10599.webp)
 
@@ -3345,9 +3503,10 @@ Has no effect in the current version.
 
 </details>
 
-## Syrian
+</details>
 
-**24** regions · **1** unit
+<details id="syrian">
+<summary>Syrian · 24 regions · 1 unit</summary>
 
 ![Regions carrying Syrian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-ae7a10e98373.webp)
 
@@ -3364,9 +3523,10 @@ Has no effect in the current version.
 
 </details>
 
-## Tarentine
+</details>
 
-**2** regions · **1** unit
+<details id="tarentine">
+<summary>Tarentine · 2 regions · 1 unit</summary>
 
 ![Regions carrying Tarentine](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-9c3fbb09ba2d.webp)
 
@@ -3383,9 +3543,10 @@ Has no effect in the current version.
 
 </details>
 
-## Taurian
+</details>
 
-**1** region · **3** units
+<details id="taurian">
+<summary>Taurian · 1 region · 3 units</summary>
 
 ![Regions carrying Taurian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-2701ffa7e6e9.webp)
 
@@ -3402,9 +3563,10 @@ Has no effect in the current version.
 
 </details>
 
-## Thessalian
+</details>
 
-**4** regions · **2** units
+<details id="thessalian">
+<summary>Thessalian · 4 regions · 2 units</summary>
 
 ![Regions carrying Thessalian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-4f7253989e54.webp)
 
@@ -3422,9 +3584,10 @@ Has no effect in the current version.
 
 </details>
 
-## Thracian
+</details>
 
-**28** regions · **10** units
+<details id="thracian">
+<summary>Thracian · 28 regions · 10 units</summary>
 
 ![Regions carrying Thracian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-6f61b7609b68.webp)
 
@@ -3448,9 +3611,10 @@ Has no effect in the current version.
 
 </details>
 
-## Thynian
+</details>
 
-**1** region · **1** unit
+<details id="thynian">
+<summary>Thynian · 1 region · 1 unit</summary>
 
 ![Regions carrying Thynian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-60b5f2a8d839.webp)
 
@@ -3465,9 +3629,10 @@ Has no effect in the current version.
 
 </details>
 
-## Tomian
+</details>
 
-**1** region · **0** units
+<details id="tomian">
+<summary>Tomian · 1 region · 0 units</summary>
 
 ![Regions carrying Tomian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-0d1e8757e5d2.webp)
 
@@ -3480,9 +3645,10 @@ Has no effect in the current version.
 
 </details>
 
-## Tylisian
+</details>
 
-**1** region · **1** unit
+<details id="tylisian">
+<summary>Tylisian · 1 region · 1 unit</summary>
 
 ![Regions carrying Tylisian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-ca771c4bebc6.webp)
 
@@ -3499,9 +3665,10 @@ Has no effect in the current version.
 
 </details>
 
-## Umbrian
+</details>
 
-**3** regions · **7** units
+<details id="umbrian">
+<summary>Umbrian · 3 regions · 7 units</summary>
 
 ![Regions carrying Umbrian](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-6c1b652a0dac.webp)
 
@@ -3522,9 +3689,10 @@ Has no effect in the current version.
 
 </details>
 
-## Venedic
+</details>
 
-**6** regions · **1** unit
+<details id="venedic">
+<summary>Venedic · 6 regions · 1 unit</summary>
 
 ![Regions carrying Venedic](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-3b7e6254855d.webp)
 
@@ -3539,9 +3707,10 @@ Has no effect in the current version.
 
 </details>
 
-## Volcaean
+</details>
 
-**6** regions · **1** unit
+<details id="volcaean">
+<summary>Volcaean · 6 regions · 1 unit</summary>
 
 ![Regions carrying Volcaean](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-d9df21dd6668.webp)
 
@@ -3558,9 +3727,10 @@ Has no effect in the current version.
 
 </details>
 
-## Yuezhi
+</details>
 
-**16** regions · **1** unit
+<details id="yuezhi">
+<summary>Yuezhi · 16 regions · 1 unit</summary>
 
 ![Regions carrying Yuezhi](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/zone-maps/area-4d56b98c9e3d.webp)
 
@@ -3572,6 +3742,8 @@ Has no effect in the current version.
 <summary>Regions in this zone (16)</summary>
 
 [Achasa](/Tarnholm/ris-wiki/wiki/regions-Achasa) · [Agni](/Tarnholm/ris-wiki/wiki/regions-Agni) · [Auxakitis](/Tarnholm/ris-wiki/wiki/regions-Auxakitis) · [Bariy](/Tarnholm/ris-wiki/wiki/regions-Bariy) · [Chaurania](/Tarnholm/ris-wiki/wiki/regions-Chaurania) · [Gusan](/Tarnholm/ris-wiki/wiki/regions-Gusan) · [Kamuk](/Tarnholm/ris-wiki/wiki/regions-Kamuk) · [Kasiane](/Tarnholm/ris-wiki/wiki/regions-Kasiane) · [Mpraysnrarqak](/Tarnholm/ris-wiki/wiki/regions-Mpraysnrarqak) · [Nroysoqak](/Tarnholm/ris-wiki/wiki/regions-Nroysoqak) · [Ottorochora](/Tarnholm/ris-wiki/wiki/regions-Ottorochora) · [Qudsdo](/Tarnholm/ris-wiki/wiki/regions-Qudsdo) · [Qudsrilqak](/Tarnholm/ris-wiki/wiki/regions-Qudsrilqak) · [Snergaks](/Tarnholm/ris-wiki/wiki/regions-Snergaks) · [Toornaia](/Tarnholm/ris-wiki/wiki/regions-Toornaia) · [Tsendzot](/Tarnholm/ris-wiki/wiki/regions-Tsendzot)
+
+</details>
 
 </details>
 
