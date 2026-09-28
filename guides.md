@@ -120,7 +120,7 @@ Some resource exploitation building chains include a special export level at the
 
 **[Honey](/Tarnholm/ris-wiki/wiki/goods-honey):** +2 health (10% happiness and 1% growth) in your capital.
 
-**Jewelry:** +10% trade bonus in your capital.
+**[Jewelry](/Tarnholm/ris-wiki/wiki/buildings-jewelry#jewellery-exports-industry):** +10% trade bonus in your capital.
 
 **[Olive Oil](/Tarnholm/ris-wiki/wiki/goods-olive_oil):** +1% population growth bonus in your capital.
 
