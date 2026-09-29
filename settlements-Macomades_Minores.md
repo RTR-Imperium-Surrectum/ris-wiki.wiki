@@ -29,13 +29,19 @@ The settlement of the region of **[Maqoma Zaxyir](/Tarnholm/ris-wiki/wiki/region
 
 ## What can be recruited here
 
+<div class="nodeal wide">
+
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_light_infantry.png" alt="" width="41" height="56"> | [**Libyan Light Infantry**](/Tarnholm/ris-wiki/wiki/units-libyan_light_infantry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,622 | 594 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_skirmishers.png" alt="" width="41" height="56"> | [**Libyan Skirmishers**](/Tarnholm/ris-wiki/wiki/units-libyan_skirmishers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,012 | 370 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/libyan_slingers.png" alt="" width="41" height="56"> | [**Libyan Slingers**](/Tarnholm/ris-wiki/wiki/units-libyan_slingers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 915 | 335 |
 
+</div>
+
 **7 more units once the building is up**, greyed out, with what each needs.
+
+<div class="nodeal wide">
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
@@ -44,13 +50,23 @@ The settlement of the region of **[Maqoma Zaxyir](/Tarnholm/ris-wiki/wiki/region
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_archers.png" alt="" width="41" height="56"> | [**Numidian Archers**](/Tarnholm/ris-wiki/wiki/units-numidian_archers) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,326 | 485 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/numidian_cavalry.png" alt="" width="41" height="56"> | [**Numidian Cavalry**](/Tarnholm/ris-wiki/wiki/units-numidian_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,669 | 672 |
 
+</div>
+
+<div class="nodeal wide">
+
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
 
+</div>
+
+<div class="nodeal wide">
+
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
+
+</div>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

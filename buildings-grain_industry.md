@@ -144,9 +144,6 @@ Archaeological research conducted in Britain identified five different kinds of 
 
 ### Retinue
 
-<details>
-<summary>All the retinue members (21)</summary>
-
 | Member | Building |Chance |
 |---|---|---:|
 | [Brewer](/Tarnholm/ris-wiki/wiki/ancillaries-b#brewer) | Brewing Quarter (Urban) or above | 2% |
@@ -170,7 +167,5 @@ Archaeological research conducted in Britain identified five different kinds of 
 | [Titus Maccius Plautus](/Tarnholm/ris-wiki/wiki/ancillaries-t#titus-maccius-plautus) | Brewing Quarter (Urban) or above | 80% |
 | [Vates](/Tarnholm/ris-wiki/wiki/ancillaries-v#vates) | Brewing Quarter (Urban) or above | 2% |
 | [Wine Steward](/Tarnholm/ris-wiki/wiki/ancillaries-w#wine-steward) | Brewing Quarter (Urban) or above | 2% |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

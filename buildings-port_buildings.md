@@ -287,9 +287,6 @@ The circular inner harbour used for Carthage's navy is even more impressive, onl
 
 ### Retinue
 
-<details>
-<summary>All the retinue members (31)</summary>
-
 | Member | Building |Chance |
 |---|---|---:|
 | [Antigonus of Carystus](/Tarnholm/ris-wiki/wiki/ancillaries-a#antigonus-of-carystus) | Trade Port or above | 40% |
@@ -323,7 +320,5 @@ The circular inner harbour used for Carthage's navy is even more impressive, onl
 | [Silver Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-s#silver-merchant) | Shipwright or above | 1% |
 | [Spice Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-s#spice-merchant) | Trade Port or above | 1% |
 | [Syracusan Shipwright](/Tarnholm/ris-wiki/wiki/ancillaries-s#syracusan-shipwright) | Shipwright or above | 2% |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

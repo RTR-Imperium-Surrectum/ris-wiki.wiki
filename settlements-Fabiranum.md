@@ -33,6 +33,8 @@ The settlement of the region of **[Chaucia Maior](/Tarnholm/ris-wiki/wiki/region
 
 ## What can be recruited here
 
+<div class="nodeal wide">
+
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bodyguard_frameae_sword.png" alt="" width="41" height="56"> | [**Bodyguard (Frameae and Swords)**](/Tarnholm/ris-wiki/wiki/units-bodyguard_frameae_sword) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 4,676 | 71 |
@@ -42,15 +44,25 @@ The settlement of the region of **[Chaucia Maior](/Tarnholm/ris-wiki/wiki/region
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_vanguard.png" alt="" width="41" height="56"> | [**Freemen Vanguard**](/Tarnholm/ris-wiki/wiki/units-freemen_vanguard) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,935 | 708 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/outsider_skirmisher_rabble.png" alt="" width="41" height="56"> | [**Outsider Skirmish Rabble**](/Tarnholm/ris-wiki/wiki/units-outsider_skirmisher_rabble) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 829 | 303 |
 
+</div>
+
 **3 more units once the building is up**, greyed out, with what each needs.
+
+<div class="nodeal wide">
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
 
+</div>
+
+<div class="nodeal wide">
+
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
+
+</div>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -35,6 +35,8 @@ The settlement of the region of **[Lynkestis-Eordaia](/Tarnholm/ris-wiki/wiki/re
 
 ## What can be recruited here
 
+<div class="nodeal wide">
+
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 804 | 294 |
@@ -49,7 +51,11 @@ The settlement of the region of **[Lynkestis-Eordaia](/Tarnholm/ris-wiki/wiki/re
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,740 | 637 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56"> | [**Thureophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | 1,619 | 652 |
 
+</div>
+
 **8 more units once the building is up**, greyed out, with what each needs.
+
+<div class="nodeal wide">
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
@@ -59,13 +65,23 @@ The settlement of the region of **[Lynkestis-Eordaia](/Tarnholm/ris-wiki/wiki/re
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/royal_peltasts_assault.png" alt="" width="41" height="56"> | [**Royal Peltasts (Assault Infantry)**](/Tarnholm/ris-wiki/wiki/units-royal_peltasts_assault) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,589 | 1,042 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/royal_peltasts_spearmen.png" alt="" width="41" height="56"> | [**Royal Peltasts (Spearmen)**](/Tarnholm/ris-wiki/wiki/units-royal_peltasts_spearmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,649 | 1,066 |
 
+</div>
+
+<div class="nodeal wide">
+
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
 
+</div>
+
+<div class="nodeal wide">
+
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
+
+</div>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

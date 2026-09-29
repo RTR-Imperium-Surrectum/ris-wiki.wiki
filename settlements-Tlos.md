@@ -29,16 +29,22 @@ The settlement of the region of **[Tlawa](/Tarnholm/ris-wiki/wiki/regions-Tlawa)
 
 ## What can be recruited here
 
+<div class="nodeal wide">
+
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lycian_archers.png" alt="" width="41" height="56"> | [**Lycian Archers**](/Tarnholm/ris-wiki/wiki/units-lycian_archers) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,306 | 478 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lycian_drepanophoroi.png" alt="" width="41" height="56"> | [**Lycian Drepanophoroi**](/Tarnholm/ris-wiki/wiki/units-lycian_drepanophoroi) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,562 | 572 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lycian_infantry.png" alt="" width="41" height="56"> | [**Lycian Hoplites**](/Tarnholm/ris-wiki/wiki/units-lycian_infantry) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,672 | 612 |
 
+</div>
+
 **14 more units once the building is up**, greyed out, with what each needs.
 
 <details>
 <summary>14 units this settlement raises once you build for them</summary>
+
+<div class="nodeal wide">
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
@@ -54,14 +60,24 @@ The settlement of the region of **[Tlawa](/Tarnholm/ris-wiki/wiki/regions-Tlawa)
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,740 | 637 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56"> | [**Thureophoroi Cavalry**](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,619 | 652 |
 
+</div>
+
+<div class="nodeal wide">
+
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
 
+</div>
+
+<div class="nodeal wide">
+
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
+
+</div>
 
 </details>
 

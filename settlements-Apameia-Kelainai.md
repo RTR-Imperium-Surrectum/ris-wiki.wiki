@@ -35,6 +35,8 @@ The settlement of the region of **[Paroreia Phrygia](/Tarnholm/ris-wiki/wiki/reg
 
 ## What can be recruited here
 
+<div class="nodeal wide">
+
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56"> | [**Akontistai**](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc), [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 804 | 294 |
@@ -46,7 +48,11 @@ The settlement of the region of **[Paroreia Phrygia](/Tarnholm/ris-wiki/wiki/reg
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_chalkaspides.png" alt="" width="41" height="56"> | [**Seleucid Chalkaspides**](/Tarnholm/ris-wiki/wiki/units-seleucid_chalkaspides) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 2,007 | 735 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56"> | [**Thureophoroi**](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | 1,740 | 637 |
 
+</div>
+
 **9 more units once the building is up**, greyed out, with what each needs.
+
+<div class="nodeal wide">
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
@@ -57,13 +63,23 @@ The settlement of the region of **[Paroreia Phrygia](/Tarnholm/ris-wiki/wiki/reg
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_scythed_chariot.png" alt="" width="41" height="56"> | [**Seleucid Scythed Chariots**](/Tarnholm/ris-wiki/wiki/units-seleucid_scythed_chariot) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 5,468 | 2,001 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/seleucid_xystophoroi.png" alt="" width="41" height="56"> | [**Seleucid Xystophoroi**](/Tarnholm/ris-wiki/wiki/units-seleucid_xystophoroi) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 2,121 | 854 |
 
+</div>
+
+<div class="nodeal wide">
+
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
 
+</div>
+
+<div class="nodeal wide">
+
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
+
+</div>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

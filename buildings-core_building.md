@@ -181,9 +181,6 @@ The Curia allows the most advanced construction in a city, allowing magnificent 
 
 ### Traits
 
-<details>
-<summary>All the traits (29)</summary>
-
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
 | [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | above Governor's Palace | +1 | 4% |
@@ -216,12 +213,7 @@ The Curia allows the most advanced construction in a city, allowing magnificent 
 | [Struggling City](/Tarnholm/ris-wiki/wiki/traits-s#struggling-city) | Pro-Consul's Palace | +1 | 1% |
 | [Taste for Government](/Tarnholm/ris-wiki/wiki/traits-t#taste-for-government) | above Governor's Palace | +1 | 1% |
 
-</details>
-
 ### Retinue
-
-<details>
-<summary>All the retinue members (45)</summary>
 
 | Member | Building |Chance |
 |---|---|---:|
@@ -270,7 +262,5 @@ The Curia allows the most advanced construction in a city, allowing magnificent 
 | [Volumnia Cytheris](/Tarnholm/ris-wiki/wiki/ancillaries-v#volumnia-cytheris) | Pro-Consul's Palace or above | 4% |
 | [Wise Man](/Tarnholm/ris-wiki/wiki/ancillaries-w#wise-man) | Governor's Villa or below | 1% |
 | [Wrestler](/Tarnholm/ris-wiki/wiki/ancillaries-w#wrestler) | Governor's Palace or below | 2% |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

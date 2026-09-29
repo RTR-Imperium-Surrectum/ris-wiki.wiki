@@ -381,9 +381,6 @@ This building complex can be improved as the settlement grows in size and import
 
 ### Traits
 
-<details>
-<summary>All the traits (65)</summary>
-
 | Trait | Building |Points | Chance |
 |---|---|---:|---:|
 | [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Small School (Civic) or above | +1 | 1–5% |
@@ -451,8 +448,6 @@ This building complex can be improved as the settlement grows in size and import
 | [Understands Tactics](/Tarnholm/ris-wiki/wiki/traits-u#understands-tactics) | Academy (Civic) or above | +1 | 2–3% |
 | [Understands Tactics](/Tarnholm/ris-wiki/wiki/traits-u#understands-tactics) | Great Academy (Civic) | +1 | 2% |
 | [Well-informed](/Tarnholm/ris-wiki/wiki/traits-agents#well-informed) | Academy (Civic) or above | +1 | 2% |
-
-</details>
 
 ### Retinue
 

@@ -197,9 +197,6 @@ Unit recruitment requires more than just these barracks. To recruit units from y
 
 ### Retinue
 
-<details>
-<summary>All the retinue members (40)</summary>
-
 | Member | Building |Chance |
 |---|---|---:|
 | ["The Companion" Instructor](/Tarnholm/ris-wiki/wiki/ancillaries-t#the-companion-instructor) | Barracks and Armoury or above | 1% |
@@ -242,7 +239,5 @@ Unit recruitment requires more than just these barracks. To recruit units from y
 | [Quartermaster](/Tarnholm/ris-wiki/wiki/ancillaries-q#quartermaster) | Barracks and Armoury or above | 2% |
 | [Scout](/Tarnholm/ris-wiki/wiki/ancillaries-s#scout) | Barracks and Armoury or above | 2% |
 | [Steppe Archer](/Tarnholm/ris-wiki/wiki/ancillaries-s#steppe-archer) | Basic Armoury or above | 1% |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

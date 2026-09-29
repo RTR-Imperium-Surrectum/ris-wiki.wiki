@@ -29,10 +29,14 @@ _Nothing can be raised here at the campaign start._
 
 **3 more units once the building is up**, greyed out, with what each needs.
 
+<div class="nodeal wide">
+
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/gallic_light_cavalry.png" alt="" width="41" height="56"> | [**Celtic Light Cavalry**](/Tarnholm/ris-wiki/wiki/units-gallic_light_cavalry) | [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison) | 1,571 | 632 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/bellovacian_infantry.png" alt="" width="41" height="56"> | [**Celtic Spearmen**](/Tarnholm/ris-wiki/wiki/units-bellovacian_infantry) | [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison) | 1,567 | 574 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scordiscian_infantry.png" alt="" width="41" height="56"> | [**Celtic Swordsmen**](/Tarnholm/ris-wiki/wiki/units-scordiscian_infantry) | [Training Grounds](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Barracks and Foundry Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex), [Local Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Waystations and Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison), [Permanent Military Garrisons](/Tarnholm/ris-wiki/wiki/buildings-garrison) | 1,602 | 586 |
+
+</div>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

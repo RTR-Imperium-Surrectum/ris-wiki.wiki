@@ -35,6 +35,8 @@ The settlement of the region of **[Latium](/Tarnholm/ris-wiki/wiki/regions-Latiu
 
 ## What can be recruited here
 
+<div class="nodeal wide">
+
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/latin_equites.png" alt="" width="41" height="56"> | [**Latin Equites**](/Tarnholm/ris-wiki/wiki/units-latin_equites) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 2,849 | 1,147 |
@@ -42,7 +44,11 @@ The settlement of the region of **[Latium](/Tarnholm/ris-wiki/wiki/regions-Latiu
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/latin_principes.png" alt="" width="41" height="56"> | [**Latin Principes**](/Tarnholm/ris-wiki/wiki/units-latin_principes) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,373 | 503 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/latin_triarii.png" alt="" width="41" height="56"> | [**Latin Triarii**](/Tarnholm/ris-wiki/wiki/units-latin_triarii) | [Region Information Scroll](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | 1,778 | 651 |
 
+</div>
+
 **11 more units once the building is up**, greyed out, with what each needs.
+
+<div class="nodeal wide">
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
@@ -55,13 +61,23 @@ The settlement of the region of **[Latium](/Tarnholm/ris-wiki/wiki/regions-Latiu
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_rorarii.png" alt="" width="41" height="56"> | [**Rorarii**](/Tarnholm/ris-wiki/wiki/units-roman_rorarii) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 804 | 294 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_triarii_early.png" alt="" width="41" height="56"> | [**Triarii (Early)**](/Tarnholm/ris-wiki/wiki/units-roman_triarii_early) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,778 | 651 |
 
+</div>
+
+<div class="nodeal wide">
+
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
 
+</div>
+
+<div class="nodeal wide">
+
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
+
+</div>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

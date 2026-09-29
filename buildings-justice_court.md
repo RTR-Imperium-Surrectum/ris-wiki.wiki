@@ -227,9 +227,6 @@ In these great halls many legal matters are considered and rendered judgement up
 
 ### Retinue
 
-<details>
-<summary>All the retinue members (31)</summary>
-
 | Member | Building |Chance |
 |---|---|---:|
 | [Brehon](/Tarnholm/ris-wiki/wiki/ancillaries-b#brehon) | Magistrates' Court (Civic) or above | 2% |
@@ -263,7 +260,5 @@ In these great halls many legal matters are considered and rendered judgement up
 | [Priestess of Andrastea](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Court of Law (Civic) or above | 7% |
 | [Priestess of Justitia](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Court of Law (Civic) or above | 7% |
 | [Priestess of Naneh](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Court of Law (Civic) or above | 7% |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

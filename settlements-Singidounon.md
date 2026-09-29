@@ -38,6 +38,8 @@ The settlement of the region of **[Skordiskia](/Tarnholm/ris-wiki/wiki/regions-S
 <details>
 <summary>18 units, as its owner, at the campaign start</summary>
 
+<div class="nodeal wide">
+
 | | Unit | Raised at | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/arvernian_champions.png" alt="" width="41" height="56"> | [**Celtic Dismounted General**](/Tarnholm/ris-wiki/wiki/units-arvernian_champions) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 13,750 | 189 |
@@ -59,25 +61,39 @@ The settlement of the region of **[Skordiskia](/Tarnholm/ris-wiki/wiki/regions-S
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/dian_swordsmen.png" alt="" width="41" height="56"> | [**Scordisci Swordsmen**](/Tarnholm/ris-wiki/wiki/units-dian_swordsmen) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,670 | 611 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scordiscian_noble_cavalry.png" alt="" width="41" height="56"> | [**Scordiscian Noble Cavalry**](/Tarnholm/ris-wiki/wiki/units-scordiscian_noble_cavalry) | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | 1,892 | 762 |
 
+</div>
+
 </details>
 
 **1 more unit is raised here once something changes**, greyed out below, grouped by what each is waiting on.
 
 **Waiting on a condition whose bracketing the mod does not state** (1 unit)
 
+<div class="nodeal wide">
+
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/scordiscian_infantry.png" alt="" width="41" height="56"> | [**Celtic Swordsmen**](/Tarnholm/ris-wiki/wiki/units-scordiscian_infantry) | [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) | 1,602 | 586 |
 
+</div>
+
 **3 more units once the building is up**, greyed out, with what each needs.
+
+<div class="nodeal wide">
 
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/ballistas.png" alt="" width="41" height="56"> | [**Ballistas**](/Tarnholm/ris-wiki/wiki/units-ballistas) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 1,797 | 658 |
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/lithoboloi.png" alt="" width="41" height="56"> | [**Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-lithoboloi) | [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 2,592 | 949 |
 
+</div>
+
+<div class="nodeal wide">
+
 | | Unit | Once you have | Cost | Upkeep |
 |:-:|---|---|---:|---:|
 | <img style="filter:grayscale(1);opacity:.45" src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/large_lithoboloi.png" alt="" width="41" height="56"> | [**Large Lithoboloi**](/Tarnholm/ris-wiki/wiki/units-large_lithoboloi) | [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith) | 3,132 | 1,146 |
+
+</div>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

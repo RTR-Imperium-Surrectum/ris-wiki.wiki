@@ -227,9 +227,6 @@ This huge monumental bathhouse is more than a place to get clean. Its a place wh
 
 ### Retinue
 
-<details>
-<summary>All the retinue members (25)</summary>
-
 | Member | Building |Chance |
 |---|---|---:|
 | [Asclepiades](/Tarnholm/ris-wiki/wiki/ancillaries-a#asclepiades) | Sewers (Sanitation) or above | 40% |
@@ -257,7 +254,5 @@ This huge monumental bathhouse is more than a place to get clean. Its a place wh
 | [Urban Planner](/Tarnholm/ris-wiki/wiki/ancillaries-u#urban-planner) | Aqueduct (Sanitation) or above | 1% |
 | [Wine Steward](/Tarnholm/ris-wiki/wiki/ancillaries-w#wine-steward) | Great Bathhouse (Sanitation) | 2% |
 | [Wrestler](/Tarnholm/ris-wiki/wiki/ancillaries-w#wrestler) | Public Baths (Sanitation) or above | 2% |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

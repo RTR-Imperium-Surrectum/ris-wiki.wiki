@@ -141,9 +141,6 @@ Historically, the establishment of the Asclepieion at Rome was also triggered by
 
 ### Retinue
 
-<details>
-<summary>All the retinue members (41)</summary>
-
 | Member | Building |Chance |
 |---|---|---:|
 | [Beautician](/Tarnholm/ris-wiki/wiki/ancillaries-b#beautician) | Local Healer (Healing) or above | 2% |
@@ -187,7 +184,5 @@ Historically, the establishment of the Asclepieion at Rome was also triggered by
 | [Wise Woman](/Tarnholm/ris-wiki/wiki/ancillaries-w#wise-woman) | Physician's Clinics (Healing) or above | 2% |
 | [Witch](/Tarnholm/ris-wiki/wiki/ancillaries-w#witch) | Physician's Clinics (Healing) or above | 1–3% |
 | [Yose ben Yoezer](/Tarnholm/ris-wiki/wiki/ancillaries-y#yose-ben-yoezer) | Physician's Clinics (Healing) or above | 3% |
-
-</details>
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
