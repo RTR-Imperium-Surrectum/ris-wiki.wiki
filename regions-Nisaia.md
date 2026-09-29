@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Nisa](/Tarnholm/ris-wiki/wiki/settlements-Nisa)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Nisa](/Tarnholm/ris-wiki/wiki/settlements-Nisa)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 70%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 30% · **Trade goods:** Horses ×4, Fruits ×2, Pitch, Bitumen & Tars, Grapes
 

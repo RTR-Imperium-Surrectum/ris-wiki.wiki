@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Alexandreia-Drangiane](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Drangiane)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Alexandreia-Drangiane](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Drangiane)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 85%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 15% · **Trade goods:** Tin ×3, Camels, Cotton, Pitch, Bitumen & Tars, Sulphur
 

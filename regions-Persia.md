@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Persepolis](/Tarnholm/ris-wiki/wiki/settlements-Persepolis)**, held at the campaign start by [Persis](/Tarnholm/ris-wiki/wiki/factions-persis) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Persepolis](/Tarnholm/ris-wiki/wiki/settlements-Persepolis)**, held at the campaign start by [Persis](/Tarnholm/ris-wiki/wiki/factions-persis) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)), **their capital**.
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 95%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 5% · **Trade goods:** Gemstones ×3, Livestock ×2, Grapes ×2, Fruits, Silk
 

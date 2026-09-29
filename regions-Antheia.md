@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Apollonia-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Apollonia-Pontos)**, held at the campaign start by [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Apollonia-Pontos](/Tarnholm/ris-wiki/wiki/settlements-Apollonia-Pontos)**, held at the campaign start by [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 90%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 10% · **Trade goods:** Copper ×2, Fish ×2
 

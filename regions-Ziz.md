@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Panormos](/Tarnholm/ris-wiki/wiki/settlements-Panormos)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Panormos](/Tarnholm/ris-wiki/wiki/settlements-Panormos)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 60%, [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 30%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 10% · **Trade goods:** Fish ×2, Pottery ×2, Fruits, Timber
 

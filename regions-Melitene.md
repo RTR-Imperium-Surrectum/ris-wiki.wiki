@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Melita](/Tarnholm/ris-wiki/wiki/settlements-Melita)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Melita](/Tarnholm/ris-wiki/wiki/settlements-Melita)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) 95%, [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) 5% · **Trade goods:** Fruits ×3, Grapes ×3, Olives ×2
 

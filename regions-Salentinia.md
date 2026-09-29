@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Uria](/Tarnholm/ris-wiki/wiki/settlements-Uria)**, held at the campaign start by [Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Uria](/Tarnholm/ris-wiki/wiki/settlements-Uria)**, held at the campaign start by [Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Olives ×3, Horses ×2, Grapes ×2, Grain
 

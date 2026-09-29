@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Apauarktike](/Tarnholm/ris-wiki/wiki/settlements-Apauarktike)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Apauarktike](/Tarnholm/ris-wiki/wiki/settlements-Apauarktike)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 100% · **Trade goods:** Camels, Copper, Sheep
 

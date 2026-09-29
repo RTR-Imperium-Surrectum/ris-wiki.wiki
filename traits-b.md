@@ -95,7 +95,7 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 |---|---:|---|
 | **Bad Army Connections** | 2 | -2 Training Units, -1 Public Security, -1 Personal Security, -1 Line of Sight |
 | **Suspicious To Soldiers** | 4 | -4 Training Units, -2 Public Security, -1 Troop Morale, -2 Personal Security, -2 Line of Sight |
-| **Despised by the Army** | 8 | -6 Training Units, -3 Public Security, -2 Troop Morale, -3 Personal Security, -1 Command, -3 Line of Sight |
+| **Despised by the Army** | 8 | -10 Training Units, -3 Public Security, -2 Troop Morale, -3 Personal Security, -1 Command, -3 Line of Sight |
 
 <details>
 <summary>What the game says at each level</summary>

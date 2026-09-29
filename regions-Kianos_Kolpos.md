@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Kios](/Tarnholm/ris-wiki/wiki/settlements-Kios)**, held at the campaign start by [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Kios](/Tarnholm/ris-wiki/wiki/settlements-Kios)**, held at the campaign start by [Cius](/Tarnholm/ris-wiki/wiki/factions-cius) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 80%, [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) 20% · **Trade goods:** Timber ×3, Wild Animals ×2, Pitch, Bitumen & Tars, Grapes
 

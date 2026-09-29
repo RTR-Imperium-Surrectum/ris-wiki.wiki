@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Perge](/Tarnholm/ris-wiki/wiki/settlements-Perge)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Perge](/Tarnholm/ris-wiki/wiki/settlements-Perge)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **People:** [Pamphylian Greek](/Tarnholm/ris-wiki/wiki/religions-pamphylian_greek) 65%, [Pamphylian](/Tarnholm/ris-wiki/wiki/religions-pamphylian) 30%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 5% · **Trade goods:** Fruits ×2, Dyes, Grain
 

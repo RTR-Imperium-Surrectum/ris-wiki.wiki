@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sirynx-Tambrax](/Tarnholm/ris-wiki/wiki/settlements-Sirynx-Tambrax)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Sirynx-Tambrax](/Tarnholm/ris-wiki/wiki/settlements-Sirynx-Tambrax)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 100% · **Trade goods:** Wild Animals ×4, Timber ×3, Fruits ×2, Hemp ×2
 

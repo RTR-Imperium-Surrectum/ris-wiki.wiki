@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Pessinous](/Tarnholm/ris-wiki/wiki/settlements-Pessinous)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Pessinous](/Tarnholm/ris-wiki/wiki/settlements-Pessinous)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Phrygian](/Tarnholm/ris-wiki/wiki/religions-phrygian) 90%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 5%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 5% · **Trade goods:** Sheep ×3, Hemp ×2, Spices ×2, Horses
 

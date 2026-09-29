@@ -1,6 +1,8 @@
 # All factions
 
-[← wiki index](/Tarnholm/ris-wiki/wiki/README) · [factions overview](/Tarnholm/ris-wiki/wiki/factions-overview) · [cultures](/Tarnholm/ris-wiki/wiki/cultures) · [beliefs](/Tarnholm/ris-wiki/wiki/religions) · [remastered factions](/Tarnholm/ris-wiki/wiki/remastered)
+[← wiki index](/Tarnholm/ris-wiki/wiki/README) · [factions overview](/Tarnholm/ris-wiki/wiki/factions-overview) · [cultures](/Tarnholm/ris-wiki/wiki/cultures) · [beliefs](/Tarnholm/ris-wiki/wiki/religions)
+
+<div class="ptabs"><span>All factions</span><a href="/Tarnholm/ris-wiki/wiki/remastered">Remastered</a></div>
 
 230 playable factions in 22 cultures. **81** of them have been [remastered](/Tarnholm/ris-wiki/wiki/remastered) by the mod team and carry a red **(R)** after their name.
 

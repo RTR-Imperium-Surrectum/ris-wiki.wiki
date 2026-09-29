@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Skodra](/Tarnholm/ris-wiki/wiki/settlements-Skodra)**, held at the campaign start by [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Skodra](/Tarnholm/ris-wiki/wiki/settlements-Skodra)**, held at the campaign start by [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)), **their capital**.
 
 **People:** [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) 70%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 30% · **Trade goods:** Fish ×2, Perfumes & Medicinal Herbs ×2, Grain
 

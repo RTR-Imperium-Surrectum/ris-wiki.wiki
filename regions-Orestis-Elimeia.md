@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Argos Orestikon](/Tarnholm/ris-wiki/wiki/settlements-Argos_Orestikon)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Argos Orestikon](/Tarnholm/ris-wiki/wiki/settlements-Argos_Orestikon)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)).
 
 **People:** [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) 55%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 45% · **Trade goods:** Sheep ×2, Fish, Timber, Wild Animals
 

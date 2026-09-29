@@ -197,7 +197,7 @@ Appears on family members (generals, governors, leaders).
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 15% | is a general · won the battle · in his own faction's lands · a field battle · lost over 10% of his army · battle odds below 2 (his strength against the enemy's) · does not have [Captured Elephants](/Tarnholm/ris-wiki/wiki/traits-c#captured-elephants) · fought Carthage · of Phoenician, Greek, Western Hellenistic, Eastern Hellenistic or Roman culture |
+| after a battle | +1 | 30% | is a general · won the battle · in his own faction's lands · a field battle · lost over 10% of his army · does not have [Captured Elephants](/Tarnholm/ris-wiki/wiki/traits-c#captured-elephants) · fought Carthage · of Phoenician, Greek, Western Hellenistic, Eastern Hellenistic or Roman culture |
 | when selected | loses 1 | 100% | has [Captured Elephants](/Tarnholm/ris-wiki/wiki/traits-c#captured-elephants) |
 
 </details>
@@ -3645,7 +3645,7 @@ Appears on family members (generals, governors, leaders) · **2** levels · at m
 
 Appears on family members (generals, governors, leaders) · pulls against [Proconsul](/Tarnholm/ris-wiki/wiki/traits-p#proconsul), [Imperator Caesar](/Tarnholm/ris-wiki/wiki/traits-i#imperator-caesar) · at most **2** characters may hold it · never on 21 of the cultures.
 
-**Effects:** +2 Influence, +2 Management, +1 Command, +2 Training Units
+**Effects:** +2 Influence, +2 Management, +1 Command, +4 Training Units
 
 > This man has been elected as Consul and is responsible for the city's political agenda. As one of the two supreme commanders in the Roman army, he's granted two legions during his consular year, and controls important provinces. He will serve for only a year (a restriction intended to limit the concentration of power) and can only rule when the other Consul agrees, because each Consul can veto the other's decision. The Consuls alternate monthly as the chairman of the Senate, and also exercise the highest juridical power in the Republic, being the only office with the power to override the decisions of the Praetor Urbanus.
 

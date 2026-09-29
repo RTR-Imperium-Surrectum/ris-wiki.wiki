@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Asculum](/Tarnholm/ris-wiki/wiki/settlements-Asculum)**, held at the campaign start by [Picentes](/Tarnholm/ris-wiki/wiki/factions-picentes) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Asculum](/Tarnholm/ris-wiki/wiki/settlements-Asculum)**, held at the campaign start by [Picentes](/Tarnholm/ris-wiki/wiki/factions-picentes) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Olives ×3, Fruits ×2, Grapes ×2
 

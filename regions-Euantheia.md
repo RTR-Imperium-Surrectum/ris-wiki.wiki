@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Seleukeia-Tralleis](/Tarnholm/ris-wiki/wiki/settlements-Seleukeia-Tralleis)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Seleukeia-Tralleis](/Tarnholm/ris-wiki/wiki/settlements-Seleukeia-Tralleis)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Lydian](/Tarnholm/ris-wiki/wiki/religions-lydian) 70%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 30% · **Trade goods:** Fruits ×3, Grain ×2, Honey
 

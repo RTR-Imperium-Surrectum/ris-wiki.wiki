@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Agrianon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Agrianon_Teichos)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Agrianon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Agrianon_Teichos)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)).
 
 **People:** [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) 95%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 5% · **Trade goods:** Sheep, Wild Animals
 

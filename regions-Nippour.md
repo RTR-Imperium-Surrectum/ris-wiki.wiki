@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Nippur](/Tarnholm/ris-wiki/wiki/settlements-Nippur)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Nippur](/Tarnholm/ris-wiki/wiki/settlements-Nippur)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) 70%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 30% · **Trade goods:** Flax ×3, Fruits ×2, Grain ×2, Dyes, Livestock
 

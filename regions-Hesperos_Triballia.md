@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Triballon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Triballon_Teichos)**, held at the campaign start by [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Triballon Teichos](/Tarnholm/ris-wiki/wiki/settlements-Triballon_Teichos)**, held at the campaign start by [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)).
 
 **People:** [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) 85%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 10%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 5% · **Trade goods:** Horses, Marble, Wild Animals
 

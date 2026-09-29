@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Gabai](/Tarnholm/ris-wiki/wiki/settlements-Gabai)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Gabai](/Tarnholm/ris-wiki/wiki/settlements-Gabai)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 75%, [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) 10%, [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) 10%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 5% · **Trade goods:** Camels ×2, Gemstones ×2, Iron ×2, Spices ×2, Cotton
 

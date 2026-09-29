@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Brundisium](/Tarnholm/ris-wiki/wiki/settlements-Brundisium)**, held at the campaign start by [Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Brundisium](/Tarnholm/ris-wiki/wiki/settlements-Brundisium)**, held at the campaign start by [Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 75%, [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) 25% · **Trade goods:** Honey ×3, Sheep ×3, Fish ×2, Pottery ×2, Slave Trade
 

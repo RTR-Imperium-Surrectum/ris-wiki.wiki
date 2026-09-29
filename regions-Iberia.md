@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Harmozike-Seusamora](/Tarnholm/ris-wiki/wiki/settlements-Harmozike-Seusamora)**, held at the campaign start by [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Harmozike-Seusamora](/Tarnholm/ris-wiki/wiki/settlements-Harmozike-Seusamora)**, held at the campaign start by [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)), **their capital**.
 
 **People:** [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) 90%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 10% · **Trade goods:** Livestock ×2, Sheep ×2, Gold, Horses, Timber
 

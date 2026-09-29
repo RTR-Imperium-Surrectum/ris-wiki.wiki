@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Chadacha](/Tarnholm/ris-wiki/wiki/settlements-Chadacha)**, held at the campaign start by [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Chadacha](/Tarnholm/ris-wiki/wiki/settlements-Chadacha)**, held at the campaign start by [Albanians](/Tarnholm/ris-wiki/wiki/factions-albanians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)).
 
 **People:** [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) 100% · **Trade goods:** Pitch, Bitumen & Tars ×3, Cotton, Fish, Salt
 

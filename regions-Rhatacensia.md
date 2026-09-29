@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Rhatacensium](/Tarnholm/ris-wiki/wiki/settlements-Rhatacensium)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Rhatacensium](/Tarnholm/ris-wiki/wiki/settlements-Rhatacensium)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 60%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 40% · **Trade goods:** Salt ×4, Grain, Sulphur
 

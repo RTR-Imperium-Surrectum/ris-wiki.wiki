@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Thabba](/Tarnholm/ris-wiki/wiki/settlements-Thabba)**, held at the campaign start by [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Thabba](/Tarnholm/ris-wiki/wiki/settlements-Thabba)**, held at the campaign start by [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Gemstones ×2, Incense ×2, Salt ×2, Silver
 

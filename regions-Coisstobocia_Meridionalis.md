@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Patridava](/Tarnholm/ris-wiki/wiki/settlements-Patridava)**, held at the campaign start by [Costoboci](/Tarnholm/ris-wiki/wiki/factions-costoboci) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Patridava](/Tarnholm/ris-wiki/wiki/settlements-Patridava)**, held at the campaign start by [Costoboci](/Tarnholm/ris-wiki/wiki/factions-costoboci) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)).
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 100% · **Trade goods:** Iron, Sheep
 

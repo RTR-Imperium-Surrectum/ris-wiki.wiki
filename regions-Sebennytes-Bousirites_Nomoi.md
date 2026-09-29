@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sebennytos-Bousiris](/Tarnholm/ris-wiki/wiki/settlements-Sebennytos-Bousiris)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Sebennytos-Bousiris](/Tarnholm/ris-wiki/wiki/settlements-Sebennytos-Bousiris)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) 85%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 15% · **Trade goods:** Papyrus ×3, Grapes ×2, Dates, Spices
 

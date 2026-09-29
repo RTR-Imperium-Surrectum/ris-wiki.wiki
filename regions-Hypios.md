@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Kieros](/Tarnholm/ris-wiki/wiki/settlements-Kieros)**, held at the campaign start by [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Kieros](/Tarnholm/ris-wiki/wiki/settlements-Kieros)**, held at the campaign start by [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 60%, [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) 40% · **Trade goods:** Livestock
 

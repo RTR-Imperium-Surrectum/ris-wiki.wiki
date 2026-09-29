@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sabbatha](/Tarnholm/ris-wiki/wiki/settlements-Sabbatha)**, held at the campaign start by [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Sabbatha](/Tarnholm/ris-wiki/wiki/settlements-Sabbatha)**, held at the campaign start by [Hadhramaut](/Tarnholm/ris-wiki/wiki/factions-hadhramaut) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)), **their capital**.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Dates ×3, Incense ×3, Camels ×2, Copper ×2
 

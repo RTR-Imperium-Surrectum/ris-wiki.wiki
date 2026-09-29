@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Pella](/Tarnholm/ris-wiki/wiki/settlements-Pella)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Pella](/Tarnholm/ris-wiki/wiki/settlements-Pella)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)), **their capital**.
 
 **People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 100% · **Trade goods:** Flax ×2, Grain ×2, Horses ×2, Dyes
 

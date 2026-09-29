@@ -785,7 +785,7 @@ Acquisition is tied to the trait: [Phoenician Culture](/Tarnholm/ris-wiki/wiki/t
 
 **Effects:** +10 Trading
 
-> Wrapped in his chlamys, this trader of Emporion is very knowledgeable about the western trade routes and have several Iberian contacts in the eastern coast. He tends to draw up contracts, establish payment deadlines and organise expeditions to the different ports of trade of the central and western Mediterranean in order to purchase lucrative products that are selling well among the Iberian peoples.
+> Wrapped in his chlamys, this trader of Emporion is very knowledgeable about the western trade routes and has several Iberian contacts in the eastern coast. He tends to draw up contracts, establish payment deadlines and organise expeditions to the different ports of trade of the central and western Mediterranean in order to purchase lucrative products that sell well among the Iberian peoples.
 
 Acquisition is tied to traits: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy), [Wealthy Chieftain](/Tarnholm/ris-wiki/wiki/traits-w#wealthy-chieftain).
 

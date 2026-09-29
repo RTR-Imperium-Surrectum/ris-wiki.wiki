@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Armavir](/Tarnholm/ris-wiki/wiki/settlements-Armavir)**, held at the campaign start by [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Armavir](/Tarnholm/ris-wiki/wiki/settlements-Armavir)**, held at the campaign start by [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)), **their capital**.
 
 **People:** [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) 100% · **Trade goods:** Dyes ×4, Horses ×4, Gemstones ×2, Grain ×2, Grapes ×2, Silk, Sulphur
 

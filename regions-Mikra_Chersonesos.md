@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Chersonesos](/Tarnholm/ris-wiki/wiki/settlements-Chersonesos)**, held at the campaign start by [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Chersonesos](/Tarnholm/ris-wiki/wiki/settlements-Chersonesos)**, held at the campaign start by [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 80%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 20% · **Trade goods:** Fish ×2, Pottery ×2, Salt ×2, Grapes ×2, Slave Trade
 

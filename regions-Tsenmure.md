@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Limyra](/Tarnholm/ris-wiki/wiki/settlements-Limyra)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Limyra](/Tarnholm/ris-wiki/wiki/settlements-Limyra)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) 60%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 40% · **Trade goods:** Olives ×2, Stone ×2, Fruits
 

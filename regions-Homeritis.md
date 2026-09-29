@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sapphar](/Tarnholm/ris-wiki/wiki/settlements-Sapphar)**, held at the campaign start by [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Sapphar](/Tarnholm/ris-wiki/wiki/settlements-Sapphar)**, held at the campaign start by [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)), **their capital**.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Sheep ×2, Grain, Sulphur, Grapes
 

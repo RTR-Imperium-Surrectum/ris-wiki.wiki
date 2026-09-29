@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Promona](/Tarnholm/ris-wiki/wiki/settlements-Promona)**, held at the campaign start by [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Promona](/Tarnholm/ris-wiki/wiki/settlements-Promona)**, held at the campaign start by [Delmatae](/Tarnholm/ris-wiki/wiki/factions-delmatae) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)).
 
 **People:** [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) 100% · **Trade goods:** Iron, Livestock
 

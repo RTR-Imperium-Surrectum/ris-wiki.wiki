@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Arrhapa](/Tarnholm/ris-wiki/wiki/settlements-Arrhapa)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Arrhapa](/Tarnholm/ris-wiki/wiki/settlements-Arrhapa)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 80%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 20% · **Trade goods:** Sheep ×3, Honey ×2, Spices, Grapes
 

@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Methymna](/Tarnholm/ris-wiki/wiki/settlements-Methymna)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Methymna](/Tarnholm/ris-wiki/wiki/settlements-Methymna)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) 100% · **Trade goods:** Grapes ×4, Sulphur
 

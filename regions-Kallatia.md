@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Kallatis](/Tarnholm/ris-wiki/wiki/settlements-Kallatis)**, held at the campaign start by [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Kallatis](/Tarnholm/ris-wiki/wiki/settlements-Kallatis)**, held at the campaign start by [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 85%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 10%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 5% · **Trade goods:** Fish ×2, Pottery ×2, Livestock
 

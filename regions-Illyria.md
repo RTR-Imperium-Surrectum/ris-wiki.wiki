@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Lissos](/Tarnholm/ris-wiki/wiki/settlements-Lissos)**, held at the campaign start by [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Lissos](/Tarnholm/ris-wiki/wiki/settlements-Lissos)**, held at the campaign start by [Illyrian Kingdom](/Tarnholm/ris-wiki/wiki/factions-illyrian_kingdom) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)), **their capital**.
 
 **People:** [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) 80%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 20% · **Trade goods:** Timber ×3, Copper
 

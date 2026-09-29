@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Zeugma-Kommagene](/Tarnholm/ris-wiki/wiki/settlements-Zeugma-Kommagene)**, held at the campaign start by [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Zeugma-Kommagene](/Tarnholm/ris-wiki/wiki/settlements-Zeugma-Kommagene)**, held at the campaign start by [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)).
 
 **People:** [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 50%, [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) 30%, [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) 20% · **Trade goods:** Grapes ×2, Grain, Horses, Spices
 

@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Oppidum Contestanorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Contestanorum)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Oppidum Contestanorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Contestanorum)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 100% · **Trade goods:** Sulphur ×2, Honey, Wild Animals, Grapes
 

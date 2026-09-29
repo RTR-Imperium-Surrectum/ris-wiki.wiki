@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Azotos](/Tarnholm/ris-wiki/wiki/settlements-Azotos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Azotos](/Tarnholm/ris-wiki/wiki/settlements-Azotos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 70%, [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) 20%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 10% · **Trade goods:** Grain, Sheep
 

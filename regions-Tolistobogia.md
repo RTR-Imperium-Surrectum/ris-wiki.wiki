@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Peion](/Tarnholm/ris-wiki/wiki/settlements-Peion)**, held at the campaign start by [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Peion](/Tarnholm/ris-wiki/wiki/settlements-Peion)**, held at the campaign start by [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **People:** [Phrygian](/Tarnholm/ris-wiki/wiki/religions-phrygian) 60%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 40% · **Trade goods:** Gemstones, Livestock
 

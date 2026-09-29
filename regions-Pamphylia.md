@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Side](/Tarnholm/ris-wiki/wiki/settlements-Side)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Side](/Tarnholm/ris-wiki/wiki/settlements-Side)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Pamphylian](/Tarnholm/ris-wiki/wiki/religions-pamphylian) 60%, [Pamphylian Greek](/Tarnholm/ris-wiki/wiki/religions-pamphylian_greek) 40% · **Trade goods:** Olives ×2, Slave Trade ×2, Stone ×2, Fish, Purple Dye
 

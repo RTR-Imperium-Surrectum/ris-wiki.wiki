@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Augila](/Tarnholm/ris-wiki/wiki/settlements-Augila)**, held at the campaign start by [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Augila](/Tarnholm/ris-wiki/wiki/settlements-Augila)**, held at the campaign start by [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)), **their capital**.
 
 **People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 100% · **Trade goods:** Dates ×3, Slave Trade ×2, Wild Animals
 

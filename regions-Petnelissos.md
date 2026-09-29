@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Pednelissos](/Tarnholm/ris-wiki/wiki/settlements-Pednelissos)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Pednelissos](/Tarnholm/ris-wiki/wiki/settlements-Pednelissos)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **People:** [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) 90%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 10% · **Trade goods:** Olives, Sheep
 

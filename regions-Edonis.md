@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Amphipolis](/Tarnholm/ris-wiki/wiki/settlements-Amphipolis)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Amphipolis](/Tarnholm/ris-wiki/wiki/settlements-Amphipolis)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)).
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 70%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 30% · **Trade goods:** Timber ×3, Gold ×2, Silver ×2
 

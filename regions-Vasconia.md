@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Pompelo](/Tarnholm/ris-wiki/wiki/settlements-Pompelo)**, held at the campaign start by [Vascones](/Tarnholm/ris-wiki/wiki/factions-vascones) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Pompelo](/Tarnholm/ris-wiki/wiki/settlements-Pompelo)**, held at the campaign start by [Vascones](/Tarnholm/ris-wiki/wiki/factions-vascones) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)), **their capital**.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 70%, [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 30% · **Trade goods:** Timber ×2, Iron, Sheep
 

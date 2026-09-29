@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Akibiopolis](/Tarnholm/ris-wiki/wiki/settlements-Akibiopolis)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Akibiopolis](/Tarnholm/ris-wiki/wiki/settlements-Akibiopolis)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **People:** [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 80%, [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) 20% · **Trade goods:** Perfumes & Medicinal Herbs, Slave Trade
 

@@ -143,7 +143,7 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/Tarnholm/ris-wiki/w
 
 **Effects:** -1 Influence, +1 Law
 
-> After emerging victorious on the battlefield, this man has subdued his enemy and taken from him the most important of his daughters. She is now this man's hostage and her fate awaits her to dwell indefinitely in this man's home. Crestfallen and subdued, this woman ensures that her relatives, this man's enemies, lose ambition in their eyes and keep their swords sheathed.
+> After emerging victorious on the battlefield, this man has subdued his enemy and taken from him the most important of his daughters. She is now this man's hostage and her fate awaits her to stay indefinitely in this man's home, ensuring that her relatives lose ambition in their eyes and keep their swords sheathed.
 
 <details>
 <summary>How it is gained: after a battle</summary>

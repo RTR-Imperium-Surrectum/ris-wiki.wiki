@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Chomara](/Tarnholm/ris-wiki/wiki/settlements-Chomara)**, held at the campaign start by [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Chomara](/Tarnholm/ris-wiki/wiki/settlements-Chomara)**, held at the campaign start by [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)).
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 80%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 20% · **Trade goods:** Sheep ×3, Livestock
 

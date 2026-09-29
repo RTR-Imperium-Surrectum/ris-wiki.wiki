@@ -585,8 +585,8 @@ Appears on family members (generals, governors, leaders) · **2** levels · pull
 
 | Level | At points | Effects |
 |---|---:|---|
-| **Nervous General** | 2 | -1 Troop Morale, -1 Command |
-| **Paralyzed by Anxiety** | 4 | -2 Command, -2 Troop Morale |
+| **Nervous General** | 2 | -1 Troop Morale, -1 Command, -2 Training Units |
+| **Paralyzed by Anxiety** | 4 | -2 Command, -2 Troop Morale, -4 Training Units |
 
 <details>
 <summary>What the game says at each level</summary>
@@ -1385,7 +1385,7 @@ Appears on family members (generals, governors, leaders) · **2** levels · pull
 
 Appears on family members (generals, governors, leaders) · pulls against [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy), [Measures by Merit](/Tarnholm/ris-wiki/wiki/traits-m#measures-by-merit).
 
-**Effects:** -1 Command, -2 Troop Morale, +2 Influence, -1 Law
+**Effects:** -1 Command, -2 Troop Morale, +2 Influence, -1 Law, -2 Training Units
 
 > Family connections are what determines your position in this general's army. His relatives hold all the important positions in the army, even if they are the most incompetent bastards, while the more capable officers can only watch frustrated.
 

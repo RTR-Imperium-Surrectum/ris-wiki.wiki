@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Seuthopolis](/Tarnholm/ris-wiki/wiki/settlements-Seuthopolis)**, held at the campaign start by [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Seuthopolis](/Tarnholm/ris-wiki/wiki/settlements-Seuthopolis)**, held at the campaign start by [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)), **their capital**.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 60%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 20%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 20% · **Trade goods:** Dyes, Gold, Pottery, Grapes
 

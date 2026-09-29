@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Edessa-Bottiaia](/Tarnholm/ris-wiki/wiki/settlements-Edessa-Bottiaia)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Edessa-Bottiaia](/Tarnholm/ris-wiki/wiki/settlements-Edessa-Bottiaia)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)).
 
 **People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 100% · **Trade goods:** Iron ×2, Livestock, Stone
 

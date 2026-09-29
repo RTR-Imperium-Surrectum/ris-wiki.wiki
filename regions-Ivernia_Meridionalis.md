@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Ivernis](/Tarnholm/ris-wiki/wiki/settlements-Ivernis)**, held at the campaign start by [Iverni](/Tarnholm/ris-wiki/wiki/factions-iverni) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Ivernis](/Tarnholm/ris-wiki/wiki/settlements-Ivernis)**, held at the campaign start by [Iverni](/Tarnholm/ris-wiki/wiki/factions-iverni) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)), **their capital**.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Copper ×2, Livestock
 

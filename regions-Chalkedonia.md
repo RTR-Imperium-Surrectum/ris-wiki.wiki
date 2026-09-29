@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Chalkedon](/Tarnholm/ris-wiki/wiki/settlements-Chalkedon)**, held at the campaign start by [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Chalkedon](/Tarnholm/ris-wiki/wiki/settlements-Chalkedon)**, held at the campaign start by [Byzantium](/Tarnholm/ris-wiki/wiki/factions-byzantium) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 90%, [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) 10% · **Trade goods:** Copper ×2, Gemstones ×2, Wild Animals ×2, Fish
 

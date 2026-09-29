@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Alesia](/Tarnholm/ris-wiki/wiki/settlements-Alesia)**, held at the campaign start by [Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Alesia](/Tarnholm/ris-wiki/wiki/settlements-Alesia)**, held at the campaign start by [Aedui](/Tarnholm/ris-wiki/wiki/factions-aedui) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Timber ×2, Wild Animals ×2
 

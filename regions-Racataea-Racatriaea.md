@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Mediolanium](/Tarnholm/ris-wiki/wiki/settlements-Mediolanium)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Mediolanium](/Tarnholm/ris-wiki/wiki/settlements-Mediolanium)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Amber ×2, Flax ×2, Livestock, Pitch, Bitumen & Tars
 

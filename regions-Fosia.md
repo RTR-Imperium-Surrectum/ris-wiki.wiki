@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Tulisurgium](/Tarnholm/ris-wiki/wiki/settlements-Tulisurgium)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Tulisurgium](/Tarnholm/ris-wiki/wiki/settlements-Tulisurgium)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **People:** [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 100% · **Trade goods:** Lead ×2, Silver, Timber
 

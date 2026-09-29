@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Leukas](/Tarnholm/ris-wiki/wiki/settlements-Leukas)**, held at the campaign start by [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Leukas](/Tarnholm/ris-wiki/wiki/settlements-Leukas)**, held at the campaign start by [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 100% · **Trade goods:** Perfumes & Medicinal Herbs ×2, Grapes ×2, Purple Dye
 

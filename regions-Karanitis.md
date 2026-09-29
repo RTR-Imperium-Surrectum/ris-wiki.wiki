@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Karana](/Tarnholm/ris-wiki/wiki/settlements-Karana)**, held at the campaign start by [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Karana](/Tarnholm/ris-wiki/wiki/settlements-Karana)**, held at the campaign start by [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)).
 
 **People:** [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) 100% · **Trade goods:** Copper, Sheep
 

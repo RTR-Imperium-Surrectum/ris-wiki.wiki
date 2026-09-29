@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Narenson Teichos](/Tarnholm/ris-wiki/wiki/settlements-Narenson_Teichos)**, held at the campaign start by [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Narenson Teichos](/Tarnholm/ris-wiki/wiki/settlements-Narenson_Teichos)**, held at the campaign start by [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)).
 
 **People:** [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) 100% · **Trade goods:** Salt ×2, Wild Animals
 

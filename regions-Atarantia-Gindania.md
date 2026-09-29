@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Castrum Atarantorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Atarantorum)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Castrum Atarantorum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Atarantorum)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 100% · **Trade goods:** Hemp ×2, Sheep
 

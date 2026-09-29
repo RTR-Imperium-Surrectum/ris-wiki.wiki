@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Frisium](/Tarnholm/ris-wiki/wiki/settlements-Frisium)**, held at the campaign start by [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Frisium](/Tarnholm/ris-wiki/wiki/settlements-Frisium)**, held at the campaign start by [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii) ([Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic)), **their capital**.
 
 **People:** [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 65%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 35% · **Trade goods:** Horses ×2, Livestock ×2, Fish
 

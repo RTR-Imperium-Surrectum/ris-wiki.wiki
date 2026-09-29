@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Aorson Taphai](/Tarnholm/ris-wiki/wiki/settlements-Aorson_Taphai)**, held at the campaign start by [Aorsi](/Tarnholm/ris-wiki/wiki/factions-aorsi) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Aorson Taphai](/Tarnholm/ris-wiki/wiki/settlements-Aorson_Taphai)**, held at the campaign start by [Aorsi](/Tarnholm/ris-wiki/wiki/factions-aorsi) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)).
 
 **People:** [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 100% · **Trade goods:** Horses ×2, Sheep ×2, Silk ×2, Camels
 

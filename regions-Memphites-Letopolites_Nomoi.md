@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Memphis](/Tarnholm/ris-wiki/wiki/settlements-Memphis)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Memphis](/Tarnholm/ris-wiki/wiki/settlements-Memphis)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) 80%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 10%, [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) 5%, [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 5% · **Trade goods:** Grain ×4, Pottery ×3, Glass ×2, Papyrus ×2, Stone ×2, Fruits
 

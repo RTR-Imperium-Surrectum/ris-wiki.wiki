@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sareisa-Satalka](/Tarnholm/ris-wiki/wiki/settlements-Sareisa-Satalka)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Sareisa-Satalka](/Tarnholm/ris-wiki/wiki/settlements-Sareisa-Satalka)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 60%, [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) 20%, [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 20% · **Trade goods:** Perfumes & Medicinal Herbs ×4, Gemstones ×2, Gold ×2, Honey
 

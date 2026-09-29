@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Petelia](/Tarnholm/ris-wiki/wiki/settlements-Petelia)**, held at the campaign start by [Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Petelia](/Tarnholm/ris-wiki/wiki/settlements-Petelia)**, held at the campaign start by [Bruttians](/Tarnholm/ris-wiki/wiki/factions-bruttians) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Timber ×2, Livestock, Olives
 

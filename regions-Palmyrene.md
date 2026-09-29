@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Palmyra](/Tarnholm/ris-wiki/wiki/settlements-Palmyra)**, held at the campaign start by [Palmyra](/Tarnholm/ris-wiki/wiki/factions-palmyra) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Palmyra](/Tarnholm/ris-wiki/wiki/settlements-Palmyra)**, held at the campaign start by [Palmyra](/Tarnholm/ris-wiki/wiki/factions-palmyra) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)), **their capital**.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 90%, [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 10% · **Trade goods:** Silk ×3, Dates ×2, Perfumes & Medicinal Herbs ×2, Pitch, Bitumen & Tars ×2, Incense, Spices
 

@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Castrum Trinobantium](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Trinobantium)**, held at the campaign start by [Trinovantes](/Tarnholm/ris-wiki/wiki/factions-trinovantes) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Castrum Trinobantium](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Trinobantium)**, held at the campaign start by [Trinovantes](/Tarnholm/ris-wiki/wiki/factions-trinovantes) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)), **their capital**.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Fish ×2, Grain ×2, Livestock ×2, Glass, Pottery
 

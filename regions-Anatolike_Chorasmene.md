@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Trybaktra](/Tarnholm/ris-wiki/wiki/settlements-Trybaktra)**, held at the campaign start by [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Trybaktra](/Tarnholm/ris-wiki/wiki/settlements-Trybaktra)**, held at the campaign start by [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)).
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 90%, [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) 10% · **Trade goods:** Camels ×2, Pitch, Bitumen & Tars ×2, Silk ×2, Glass, Salt
 

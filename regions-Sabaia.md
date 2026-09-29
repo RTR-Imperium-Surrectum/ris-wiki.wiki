@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Marib](/Tarnholm/ris-wiki/wiki/settlements-Marib)**, held at the campaign start by [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Marib](/Tarnholm/ris-wiki/wiki/settlements-Marib)**, held at the campaign start by [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)), **their capital**.
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Dates ×2, Gold ×2, Grain ×2, Honey ×2, Incense ×2, Livestock ×2, Spices
 

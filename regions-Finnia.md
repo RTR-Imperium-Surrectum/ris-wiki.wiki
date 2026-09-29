@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Finnium](/Tarnholm/ris-wiki/wiki/settlements-Finnium)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Finnium](/Tarnholm/ris-wiki/wiki/settlements-Finnium)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **People:** [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) 100% · **Trade goods:** Wild Animals ×3, Pitch, Bitumen & Tars ×2, Fish
 

@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Karipeta](/Tarnholm/ris-wiki/wiki/settlements-Karipeta)**, held at the campaign start by [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Karipeta](/Tarnholm/ris-wiki/wiki/settlements-Karipeta)**, held at the campaign start by [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Perfumes & Medicinal Herbs ×3, Stone ×2, Salt
 

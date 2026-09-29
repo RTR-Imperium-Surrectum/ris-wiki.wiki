@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Alexandreia-Oreitaia](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Oreitaia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Alexandreia-Oreitaia](/Tarnholm/ris-wiki/wiki/settlements-Alexandreia-Oreitaia)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 90%, [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) 5%, [Indo-Greek](/Tarnholm/ris-wiki/wiki/religions-indo_greek) 5% · **Trade goods:** Copper ×2, Fish ×2, Cotton, Incense, Stone
 

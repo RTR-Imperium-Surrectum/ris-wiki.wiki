@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Ingaunum](/Tarnholm/ris-wiki/wiki/settlements-Ingaunum)**, held at the campaign start by [Ingauni](/Tarnholm/ris-wiki/wiki/factions-ingauni) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Ingaunum](/Tarnholm/ris-wiki/wiki/settlements-Ingaunum)**, held at the campaign start by [Ingauni](/Tarnholm/ris-wiki/wiki/factions-ingauni) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Livestock ×3, Timber ×2
 

@@ -205,7 +205,7 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 
 Appears on family members (generals, governors, leaders) · pulls against [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced) · at most **3** characters may hold it · never on 17 of the cultures.
 
-**Effects:** +1 Command, +2 Influence, +10 Bribe Resistance, +4 Personal Security, +5 Training Units
+**Effects:** +1 Command, +2 Influence, +10 Bribe Resistance, +4 Personal Security, +10 Training Units
 
 > This man has been elected as one of the main Generals of Carthage by the army and then confirmed by the Citizens' Assembly. He will serve as General until until he is dismissed due to peace or his own incompetence. While holding this office he has a lot of autonomy in his decisions allowing for swift and decisive action.
 

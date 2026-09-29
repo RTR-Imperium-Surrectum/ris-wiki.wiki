@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Athribis](/Tarnholm/ris-wiki/wiki/settlements-Athribis)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Athribis](/Tarnholm/ris-wiki/wiki/settlements-Athribis)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) 90%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 10% · **Trade goods:** Grain ×3, Honey ×3, Papyrus ×2, Pottery
 

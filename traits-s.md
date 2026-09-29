@@ -327,7 +327,7 @@ Appears on family members (generals, governors, leaders) · pulls against [Disgr
 
 Appears on family members (generals, governors, leaders) · pulls against [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy), [Measures by Merit](/Tarnholm/ris-wiki/wiki/traits-m#measures-by-merit).
 
-**Effects:** -1 Command, -1 Troop Morale
+**Effects:** -1 Command, -1 Troop Morale, -2 Training Units
 
 > This general rules at the whim of favours, those he gives, and those he receives. He openly rewards his personal favourites while ignoring merit and seniority, creating resentment throughout the ranks.
 
@@ -739,7 +739,7 @@ Appears on family members (generals, governors, leaders).
 
 Appears on family members (generals, governors, leaders) · pulls against [Disgraced](/Tarnholm/ris-wiki/wiki/traits-d#disgraced), [General of the Army](/Tarnholm/ris-wiki/wiki/traits-g#general-of-the-army) · at most **4** characters may hold it · never on 17 of the cultures.
 
-**Effects:** +1 Command, +1 Influence, +10 Bribe Resistance, +2 Personal Security, +2 Training Units
+**Effects:** +1 Command, +1 Influence, +10 Bribe Resistance, +2 Personal Security, +5 Training Units
 
 > This man has been elected as a General of Carthage by the Citizens' Assembly and will serve as the second-in-command until he is dismissed due to peace or his own incompetence. Although he's capable of commanding his own army, he is under the orders of the main General of his acting area or province.
 
@@ -3388,7 +3388,7 @@ Appears on family members (generals, governors, leaders).
 
 Appears on family members (generals, governors, leaders) · pulls against [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality), [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy), [Measures by Merit](/Tarnholm/ris-wiki/wiki/traits-m#measures-by-merit).
 
-**Effects:** -1 Command, -2 Troop Morale, +2 Influence, -1 Law
+**Effects:** -1 Command, -2 Troop Morale, +2 Influence, -1 Law, -2 Training Units
 
 > This commander is always surrounded by his family, friends, and those who act as his arms and legs. He promotes friends to important positions, despite them being way less qualified. While his inner circle remains fiercely loyal, the army's effectiveness suffers from the lack of talent and competence in crucial roles.
 

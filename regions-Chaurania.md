@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Chaurana](/Tarnholm/ris-wiki/wiki/settlements-Chaurana)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Chaurana](/Tarnholm/ris-wiki/wiki/settlements-Chaurana)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **People:** [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 100% · **Trade goods:** Gemstones ×4, Silk ×3, Cotton ×2, Fruits, Hemp
 

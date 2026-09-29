@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Carrodunum-Ambronia](/Tarnholm/ris-wiki/wiki/settlements-Carrodunum-Ambronia)**, held at the campaign start by [Ambrones](/Tarnholm/ris-wiki/wiki/factions-ambrones) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Carrodunum-Ambronia](/Tarnholm/ris-wiki/wiki/settlements-Carrodunum-Ambronia)**, held at the campaign start by [Ambrones](/Tarnholm/ris-wiki/wiki/factions-ambrones) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 80%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 20% · **Trade goods:** Amber, Slave Trade, Wild Animals
 

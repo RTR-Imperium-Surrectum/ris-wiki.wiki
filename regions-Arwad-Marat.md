@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Arados-Marathos](/Tarnholm/ris-wiki/wiki/settlements-Arados-Marathos)**, held at the campaign start by [Arados](/Tarnholm/ris-wiki/wiki/factions-arados) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Arados-Marathos](/Tarnholm/ris-wiki/wiki/settlements-Arados-Marathos)**, held at the campaign start by [Arados](/Tarnholm/ris-wiki/wiki/factions-arados) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)), **their capital**.
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 95%, [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 5% · **Trade goods:** Fish ×2, Flax, Honey, Purple Dye
 

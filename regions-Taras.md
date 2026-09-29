@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Tarentum](/Tarnholm/ris-wiki/wiki/settlements-Tarentum)**, held at the campaign start by [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Tarentum](/Tarnholm/ris-wiki/wiki/settlements-Tarentum)**, held at the campaign start by [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 70%, [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 30% · **Trade goods:** Sheep ×4, Olives ×2, Pottery ×2, Purple Dye ×2, Salt ×2
 

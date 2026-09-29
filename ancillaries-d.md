@@ -180,7 +180,7 @@ Acquisition is tied to the trait: [Despises Carthaginians](/Tarnholm/ris-wiki/wi
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/italic_soldier_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Famous Warrior](/Tarnholm/ris-wiki/wiki/ancillaries-f#famous-warrior) · never for 8 of the cultures.
 
-**Effects:** +3 Training Units, +1 Influence
+**Effects:** +2 Training Units, +1 Influence
 
 > His deeds on the battlefield are legendary. Your own? Well, with him standing beside you, they don’t really need to be. Let his glory be your shield!
 
@@ -555,7 +555,7 @@ Acquisition is tied to traits: [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/beard_officer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never for 7 of the cultures.
 
-**Effects:** +4 Movement Points, +2 Training Units, +1 Command
+**Effects:** +4 Movement Points, +3 Training Units, +1 Command
 
 > Battles are less frightening for new soldiers if they have been cowed by learning drill from a fierce taskmaster.
 

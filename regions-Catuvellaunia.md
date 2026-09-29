@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Catuvellaunium](/Tarnholm/ris-wiki/wiki/settlements-Catuvellaunium)**, held at the campaign start by [Catuvellauni](/Tarnholm/ris-wiki/wiki/factions-catuvellauni) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Catuvellaunium](/Tarnholm/ris-wiki/wiki/settlements-Catuvellaunium)**, held at the campaign start by [Catuvellauni](/Tarnholm/ris-wiki/wiki/factions-catuvellauni) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)), **their capital**.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Grain ×2, Horses ×2, Sheep
 

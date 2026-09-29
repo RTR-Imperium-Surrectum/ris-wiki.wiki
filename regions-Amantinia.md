@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sirmion](/Tarnholm/ris-wiki/wiki/settlements-Sirmion)**, held at the campaign start by [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Sirmion](/Tarnholm/ris-wiki/wiki/settlements-Sirmion)**, held at the campaign start by [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **People:** [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) 60%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 40% · **Trade goods:** Grain ×2, Flax, Tin
 

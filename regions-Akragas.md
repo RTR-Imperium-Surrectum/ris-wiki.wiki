@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Acragas](/Tarnholm/ris-wiki/wiki/settlements-Acragas)**, held at the campaign start by [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Acragas](/Tarnholm/ris-wiki/wiki/settlements-Acragas)**, held at the campaign start by [Acragas](/Tarnholm/ris-wiki/wiki/factions-acragas) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 70%, [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 30% · **Trade goods:** Sulphur ×4, Grain ×2, Horses ×2, Olives ×2, Pitch, Bitumen & Tars ×2
 

@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Teuriscium](/Tarnholm/ris-wiki/wiki/settlements-Teuriscium)**, held at the campaign start by [Teurisci](/Tarnholm/ris-wiki/wiki/factions-teurisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Teuriscium](/Tarnholm/ris-wiki/wiki/settlements-Teuriscium)**, held at the campaign start by [Teurisci](/Tarnholm/ris-wiki/wiki/factions-teurisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 70%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 30% · **Trade goods:** Salt ×3, Pitch, Bitumen & Tars ×2, Dyes, Gold
 

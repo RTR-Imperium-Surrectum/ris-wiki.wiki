@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Eboda](/Tarnholm/ris-wiki/wiki/settlements-Eboda)**, held at the campaign start by [Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Eboda](/Tarnholm/ris-wiki/wiki/settlements-Eboda)**, held at the campaign start by [Nabataea](/Tarnholm/ris-wiki/wiki/factions-nabataea) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 90%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 10% · **Trade goods:** Copper ×4, Camels ×2, Incense ×2, Wild Animals
 

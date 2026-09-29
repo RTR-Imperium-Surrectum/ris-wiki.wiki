@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Oxyrhynchos](/Tarnholm/ris-wiki/wiki/settlements-Oxyrhynchos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Oxyrhynchos](/Tarnholm/ris-wiki/wiki/settlements-Oxyrhynchos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) 75%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 25% · **Trade goods:** Grain ×3, Papyrus ×3, Fish ×2, Flax ×2, Fruits ×2
 

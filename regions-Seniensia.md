@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Athyinites](/Tarnholm/ris-wiki/wiki/settlements-Athyinites)**, held at the campaign start by [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Athyinites](/Tarnholm/ris-wiki/wiki/settlements-Athyinites)**, held at the campaign start by [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)).
 
 **People:** [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) 100% · **Trade goods:** Livestock, Stone, Grapes
 

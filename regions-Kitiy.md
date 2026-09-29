@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Kition](/Tarnholm/ris-wiki/wiki/settlements-Kition)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Kition](/Tarnholm/ris-wiki/wiki/settlements-Kition)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 70%, [Cypriot Greek](/Tarnholm/ris-wiki/wiki/religions-cypriot_greek) 30% · **Trade goods:** Copper ×4, Salt ×3, Olives
 

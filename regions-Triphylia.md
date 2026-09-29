@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Lepreon](/Tarnholm/ris-wiki/wiki/settlements-Lepreon)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Lepreon](/Tarnholm/ris-wiki/wiki/settlements-Lepreon)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **People:** [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) 100% · **Trade goods:** Fruits, Timber
 

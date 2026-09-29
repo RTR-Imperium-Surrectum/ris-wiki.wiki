@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Gamavodurum](/Tarnholm/ris-wiki/wiki/settlements-Gamavodurum)**, held at the campaign start by [Norici](/Tarnholm/ris-wiki/wiki/factions-norici) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Gamavodurum](/Tarnholm/ris-wiki/wiki/settlements-Gamavodurum)**, held at the campaign start by [Norici](/Tarnholm/ris-wiki/wiki/factions-norici) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Iron ×4, Salt ×4, Timber ×2, Livestock
 

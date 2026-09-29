@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Patavium](/Tarnholm/ris-wiki/wiki/settlements-Patavium)**, held at the campaign start by [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Patavium](/Tarnholm/ris-wiki/wiki/settlements-Patavium)**, held at the campaign start by [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
 **People:** [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) 100% · **Trade goods:** Sheep ×3, Grain ×2, Horses ×2, Pitch, Bitumen & Tars ×2, Dyes
 

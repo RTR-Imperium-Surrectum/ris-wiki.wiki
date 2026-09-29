@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Dumnonium](/Tarnholm/ris-wiki/wiki/settlements-Dumnonium)**, held at the campaign start by [Dumnonii](/Tarnholm/ris-wiki/wiki/factions-dumnonii) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Dumnonium](/Tarnholm/ris-wiki/wiki/settlements-Dumnonium)**, held at the campaign start by [Dumnonii](/Tarnholm/ris-wiki/wiki/factions-dumnonii) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)).
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Tin ×3, Lead ×2, Wild Animals ×2
 

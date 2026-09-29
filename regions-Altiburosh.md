@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Althiburos](/Tarnholm/ris-wiki/wiki/settlements-Althiburos)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Althiburos](/Tarnholm/ris-wiki/wiki/settlements-Althiburos)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 80%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 20% · **Trade goods:** Livestock ×2, Stone
 

@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sunicium-Texandrium](/Tarnholm/ris-wiki/wiki/settlements-Sunicium-Texandrium)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Sunicium-Texandrium](/Tarnholm/ris-wiki/wiki/settlements-Sunicium-Texandrium)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 80%, [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) 20% · **Trade goods:** Horses, Livestock
 

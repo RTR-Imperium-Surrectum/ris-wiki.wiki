@@ -1537,7 +1537,7 @@ Retinue whose arrival is tied to this trait: [Enslaved Noble](/Tarnholm/ris-wiki
 
 Appears on family members (generals, governors, leaders) · pulls against [Notorious Nepotist](/Tarnholm/ris-wiki/wiki/traits-n#notorious-nepotist), [Surrounded by His Inner Circle](/Tarnholm/ris-wiki/wiki/traits-s#surrounded-by-his-inner-circle), [Scandalous Favoritism](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-favoritism), [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander), [Tedious Speaker](/Tarnholm/ris-wiki/wiki/traits-t#tedious-speaker), [Poor Ambusher](/Tarnholm/ris-wiki/wiki/traits-p#poor-ambusher), [Bad Army Connections](/Tarnholm/ris-wiki/wiki/traits-b#bad-army-connections), [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage), [Nervous General](/Tarnholm/ris-wiki/wiki/traits-n#nervous-general).
 
-**Effects:** +1 Troop Morale
+**Effects:** +1 Troop Morale, +2 Training Units
 
 > This man’s got that special something that rallies the troops and increases morale just by himself. His mere presence on the battlefield is enough to make everyone’s awake, alert, and ready to fight.
 

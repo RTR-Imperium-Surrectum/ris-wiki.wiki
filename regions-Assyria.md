@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Assur](/Tarnholm/ris-wiki/wiki/settlements-Assur)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Assur](/Tarnholm/ris-wiki/wiki/settlements-Assur)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 100% · **Trade goods:** Grain ×3, Sheep ×2, Dyes, Fruits, Pottery, Silk
 

@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Emporion](/Tarnholm/ris-wiki/wiki/settlements-Emporion)**, held at the campaign start by [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Emporion](/Tarnholm/ris-wiki/wiki/settlements-Emporion)**, held at the campaign start by [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 80%, [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 20% · **Trade goods:** Flax ×3, Pottery ×2, Grapes ×2
 

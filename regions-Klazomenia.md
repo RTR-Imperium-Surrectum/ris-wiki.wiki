@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Klazomenai](/Tarnholm/ris-wiki/wiki/settlements-Klazomenai)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Klazomenai](/Tarnholm/ris-wiki/wiki/settlements-Klazomenai)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 100% · **Trade goods:** Olives ×4, Pottery
 

@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sakaraulon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakaraulon_Taphai)**, held at the campaign start by [Saka](/Tarnholm/ris-wiki/wiki/factions-saka) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Sakaraulon Taphai](/Tarnholm/ris-wiki/wiki/settlements-Sakaraulon_Taphai)**, held at the campaign start by [Saka](/Tarnholm/ris-wiki/wiki/factions-saka) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)).
 
 **People:** [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 100% · **Trade goods:** Gemstones ×2, Gold ×2, Horses ×2, Sheep ×2
 

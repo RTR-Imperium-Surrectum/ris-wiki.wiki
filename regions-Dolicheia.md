@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Doliche](/Tarnholm/ris-wiki/wiki/settlements-Doliche)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Doliche](/Tarnholm/ris-wiki/wiki/settlements-Doliche)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) 60%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 40% · **Trade goods:** Olives ×2, Sheep
 

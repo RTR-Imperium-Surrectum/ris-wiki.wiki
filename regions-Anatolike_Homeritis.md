@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Mesala](/Tarnholm/ris-wiki/wiki/settlements-Mesala)**, held at the campaign start by [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Mesala](/Tarnholm/ris-wiki/wiki/settlements-Mesala)**, held at the campaign start by [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Fish ×2, Spices ×2, Copper, Wild Animals
 

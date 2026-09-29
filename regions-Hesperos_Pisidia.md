@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Isinda](/Tarnholm/ris-wiki/wiki/settlements-Isinda)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Isinda](/Tarnholm/ris-wiki/wiki/settlements-Isinda)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **People:** [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) 60%, [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 20%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 20% · **Trade goods:** Sheep, Timber
 

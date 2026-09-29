@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Ateste](/Tarnholm/ris-wiki/wiki/settlements-Ateste)**, held at the campaign start by [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Ateste](/Tarnholm/ris-wiki/wiki/settlements-Ateste)**, held at the campaign start by [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **People:** [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) 100% · **Trade goods:** Horses ×2, Grain
 

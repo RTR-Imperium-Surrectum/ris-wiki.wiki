@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Venusia](/Tarnholm/ris-wiki/wiki/settlements-Venusia)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Venusia](/Tarnholm/ris-wiki/wiki/settlements-Venusia)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 70%, [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) 30% · **Trade goods:** Livestock ×2, Olives ×2, Grapes
 

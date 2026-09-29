@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Artemita](/Tarnholm/ris-wiki/wiki/settlements-Artemita)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Artemita](/Tarnholm/ris-wiki/wiki/settlements-Artemita)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 40%, [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) 35%, [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 25% · **Trade goods:** Livestock ×2, Hemp, Silk
 

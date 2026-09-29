@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Oaxos](/Tarnholm/ris-wiki/wiki/settlements-Oaxos)**, held at the campaign start by [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Oaxos](/Tarnholm/ris-wiki/wiki/settlements-Oaxos)**, held at the campaign start by [Gortyn](/Tarnholm/ris-wiki/wiki/factions-gortyn) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 100% · **Trade goods:** Honey ×3, Dyes
 

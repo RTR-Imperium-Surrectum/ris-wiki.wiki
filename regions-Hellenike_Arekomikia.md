@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Agathe](/Tarnholm/ris-wiki/wiki/settlements-Agathe)**, held at the campaign start by [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Agathe](/Tarnholm/ris-wiki/wiki/settlements-Agathe)**, held at the campaign start by [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 80%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 20% · **Trade goods:** Fish ×2, Grapes ×2
 

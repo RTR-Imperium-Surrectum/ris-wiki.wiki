@@ -25,7 +25,7 @@ Checked at the start of each turn, all of these hold:
 - it is turn 100 (246 BC) or later
 - a 35% chance each time it is checked
 - [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) has happened
-- at least 5 of these buildings stand in settlements held by any [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman#roman)-culture faction (AI factions included): **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)** or **Great Droveways (Husbandry)**
+- at least 5 of these buildings stand in settlements held by [Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable): **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)**, **Great Droveways (Husbandry)**, **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)**, **Great Droveways (Husbandry)**, **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)**, **Great Droveways (Husbandry)**, **Irrigated Great Estates (Crops)**, **Great Estates (Crops)**, **Livestock Estates (Husbandry)**, **Irrigation Aqueducts (Crops)**, **Crop Rotation (Crops)** or **Great Droveways (Husbandry)**
 - then a further 35% chance
 
 The game checks this at the end of every round.

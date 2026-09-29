@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Oppidum Teuriscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Teuriscorum)**, held at the campaign start by [Teurisci](/Tarnholm/ris-wiki/wiki/factions-teurisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Oppidum Teuriscorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Teuriscorum)**, held at the campaign start by [Teurisci](/Tarnholm/ris-wiki/wiki/factions-teurisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Hemp ×2, Livestock ×2, Fish
 

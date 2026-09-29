@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Hygreis](/Tarnholm/ris-wiki/wiki/settlements-Hygreis)**, held at the campaign start by [Rhoxolani](/Tarnholm/ris-wiki/wiki/factions-rhoxolani) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Hygreis](/Tarnholm/ris-wiki/wiki/settlements-Hygreis)**, held at the campaign start by [Rhoxolani](/Tarnholm/ris-wiki/wiki/factions-rhoxolani) ([Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian)), **their capital**.
 
 **People:** [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 100% · **Trade goods:** Sheep ×3, Horses ×2, Coal, Slave Trade
 

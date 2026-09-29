@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Ikonion](/Tarnholm/ris-wiki/wiki/settlements-Ikonion)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Ikonion](/Tarnholm/ris-wiki/wiki/settlements-Ikonion)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Lycaonian](/Tarnholm/ris-wiki/wiki/religions-lycaonian) 90%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 10% · **Trade goods:** Sheep ×3, Salt ×2, Wild Animals ×2, Fruits, Grain
 

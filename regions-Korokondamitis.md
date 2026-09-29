@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Hermonassa](/Tarnholm/ris-wiki/wiki/settlements-Hermonassa)**, held at the campaign start by [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Hermonassa](/Tarnholm/ris-wiki/wiki/settlements-Hermonassa)**, held at the campaign start by [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)).
 
 **People:** [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) 80%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 20% · **Trade goods:** Salt ×2
 

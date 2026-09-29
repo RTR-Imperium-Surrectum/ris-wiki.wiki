@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Consabura](/Tarnholm/ris-wiki/wiki/settlements-Consabura)**, held at the campaign start by [Carpetani](/Tarnholm/ris-wiki/wiki/factions-carpetani) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Consabura](/Tarnholm/ris-wiki/wiki/settlements-Consabura)**, held at the campaign start by [Carpetani](/Tarnholm/ris-wiki/wiki/factions-carpetani) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)).
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 70%, [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 30% · **Trade goods:** Flax ×2, Gold, Livestock
 

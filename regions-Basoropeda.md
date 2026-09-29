@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Thospia](/Tarnholm/ris-wiki/wiki/settlements-Thospia)**, held at the campaign start by [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Thospia](/Tarnholm/ris-wiki/wiki/settlements-Thospia)**, held at the campaign start by [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)).
 
 **People:** [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) 100% · **Trade goods:** Iron ×2, Perfumes & Medicinal Herbs ×2, Salt ×2, Sheep ×2, Silver ×2
 

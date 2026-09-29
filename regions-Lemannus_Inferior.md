@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Genava](/Tarnholm/ris-wiki/wiki/settlements-Genava)**, held at the campaign start by [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Genava](/Tarnholm/ris-wiki/wiki/settlements-Genava)**, held at the campaign start by [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Perfumes & Medicinal Herbs ×2, Stone ×2, Iron
 

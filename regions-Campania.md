@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Capua](/Tarnholm/ris-wiki/wiki/settlements-Capua)**, held at the campaign start by [Capua](/Tarnholm/ris-wiki/wiki/factions-capua) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Capua](/Tarnholm/ris-wiki/wiki/settlements-Capua)**, held at the campaign start by [Capua](/Tarnholm/ris-wiki/wiki/factions-capua) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)), **their capital**.
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Grapes ×4, Fruits ×3, Horses ×3, Perfumes & Medicinal Herbs ×3, Pottery ×3, Dyes ×2, Grain ×2
 

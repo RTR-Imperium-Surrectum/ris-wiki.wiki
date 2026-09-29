@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Atanagrus](/Tarnholm/ris-wiki/wiki/settlements-Atanagrus)**, held at the campaign start by [Ilergetes](/Tarnholm/ris-wiki/wiki/factions-ilergetes) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Atanagrus](/Tarnholm/ris-wiki/wiki/settlements-Atanagrus)**, held at the campaign start by [Ilergetes](/Tarnholm/ris-wiki/wiki/factions-ilergetes) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)), **their capital**.
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 70%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 30% · **Trade goods:** Horses ×4, Fruits ×2
 

@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Teredon](/Tarnholm/ris-wiki/wiki/settlements-Teredon)**, held at the campaign start by [Characene](/Tarnholm/ris-wiki/wiki/factions-characene) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Teredon](/Tarnholm/ris-wiki/wiki/settlements-Teredon)**, held at the campaign start by [Characene](/Tarnholm/ris-wiki/wiki/factions-characene) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)).
 
 **People:** [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) 60%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 40% · **Trade goods:** Incense ×2, Fish, Fruits
 

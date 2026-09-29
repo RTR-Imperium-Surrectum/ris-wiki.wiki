@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Oiskos](/Tarnholm/ris-wiki/wiki/settlements-Oiskos)**, held at the campaign start by [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Oiskos](/Tarnholm/ris-wiki/wiki/settlements-Oiskos)**, held at the campaign start by [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi) ([Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian)), **their capital**.
 
 **People:** [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) 75%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 15%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 10% · **Trade goods:** Sheep ×3, Grain, Iron, Livestock
 

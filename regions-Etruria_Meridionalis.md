@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Cosa](/Tarnholm/ris-wiki/wiki/settlements-Cosa)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Cosa](/Tarnholm/ris-wiki/wiki/settlements-Cosa)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Fish ×3, Iron ×2, Grapes ×2, Olives, Silver
 

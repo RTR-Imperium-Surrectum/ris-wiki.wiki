@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Strevinta](/Tarnholm/ris-wiki/wiki/settlements-Strevinta)**, held at the campaign start by [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Strevinta](/Tarnholm/ris-wiki/wiki/settlements-Strevinta)**, held at the campaign start by [Volcae](/Tarnholm/ris-wiki/wiki/factions-volcae) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Coal ×2, Iron ×2, Gemstones, Livestock, Tin
 

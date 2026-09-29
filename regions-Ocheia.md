@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Karystos](/Tarnholm/ris-wiki/wiki/settlements-Karystos)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Karystos](/Tarnholm/ris-wiki/wiki/settlements-Karystos)**, held at the campaign start by [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)).
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 100% · **Trade goods:** Marble ×3, Stone ×3, Honey ×2
 

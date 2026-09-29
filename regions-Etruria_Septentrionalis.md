@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Pisae](/Tarnholm/ris-wiki/wiki/settlements-Pisae)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Pisae](/Tarnholm/ris-wiki/wiki/settlements-Pisae)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Marble ×4, Timber ×3, Hemp
 

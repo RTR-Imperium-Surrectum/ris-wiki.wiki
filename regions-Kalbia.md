@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Kaunos](/Tarnholm/ris-wiki/wiki/settlements-Kaunos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Kaunos](/Tarnholm/ris-wiki/wiki/settlements-Kaunos)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) 60%, [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 40% · **Trade goods:** Fruits ×2, Honey ×2, Salt ×2, Fish, Pitch, Bitumen & Tars
 

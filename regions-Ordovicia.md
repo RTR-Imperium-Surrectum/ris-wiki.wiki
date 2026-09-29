@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Castrum Ordovicum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Ordovicum)**, held at the campaign start by [Ordovices](/Tarnholm/ris-wiki/wiki/factions-ordovices) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Castrum Ordovicum](/Tarnholm/ris-wiki/wiki/settlements-Castrum_Ordovicum)**, held at the campaign start by [Ordovices](/Tarnholm/ris-wiki/wiki/factions-ordovices) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)), **their capital**.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Livestock ×2, Fish
 

@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Alexandria](/Tarnholm/ris-wiki/wiki/settlements-Alexandria)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Alexandria](/Tarnholm/ris-wiki/wiki/settlements-Alexandria)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)), **their capital**.
 
 **People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 50%, [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) 30%, [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) 20% · **Trade goods:** Glass ×5, Grain ×5, Spices ×3, Grapes ×3, Flax ×2, Papyrus ×2, Silk ×2
 

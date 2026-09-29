@@ -2584,7 +2584,7 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 <details>
 <summary>What the game says at each level</summary>
 
-**Popularis Sympathiser**: This man has begun to take a quiet interest in the hardships of ordinary Romans such as the price of grain, the landless veterans, the grievances of the poor. He has not yet acted on these sympathies in any meaningful way, but he no longer looks away from them either, and his friends among the old families have started to notice a certain restlessness in him.
+**Popularis Sympathiser**: This man has begun to take a quiet interest in the hardships of ordinary Romans such as the price of grain, the landless veterans, the grievances of the poor. He has not yet acted on these sympathies in any meaningful way, but he no longer looks away from them either.
 
 **Popularis**: This man now belongs to the Popularis, who "favour the people", the popular assemblies, as opposed to the Optimates and the Senate. He thinks those governed should have more say in their governance, especially if that means weakening the power of the Nobiles.
 

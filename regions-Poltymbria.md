@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Ainos](/Tarnholm/ris-wiki/wiki/settlements-Ainos)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Ainos](/Tarnholm/ris-wiki/wiki/settlements-Ainos)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **People:** [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) 80%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 10%, [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 10% · **Trade goods:** Honey ×2, Slave Trade
 

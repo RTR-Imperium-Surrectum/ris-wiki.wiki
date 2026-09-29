@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sorviodunum](/Tarnholm/ris-wiki/wiki/settlements-Sorviodunum)**, held at the campaign start by [Durotriges](/Tarnholm/ris-wiki/wiki/factions-durotriges) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Sorviodunum](/Tarnholm/ris-wiki/wiki/settlements-Sorviodunum)**, held at the campaign start by [Durotriges](/Tarnholm/ris-wiki/wiki/factions-durotriges) ([Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic)).
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Grain ×2, Lead
 

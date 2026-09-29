@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Meteon](/Tarnholm/ris-wiki/wiki/settlements-Meteon)**, held at the campaign start by [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Meteon](/Tarnholm/ris-wiki/wiki/settlements-Meteon)**, held at the campaign start by [Labeatae](/Tarnholm/ris-wiki/wiki/factions-labeatae) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)).
 
 **People:** [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) 100% · **Trade goods:** Fruits, Hemp, Wild Animals
 

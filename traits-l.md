@@ -1302,14 +1302,14 @@ Appears on family members (generals, governors, leaders) · **8** levels.
 
 | Level | At points | Effects |
 |---|---:|---|
-| **Legions Loyal to the Republic** | 1 | -2 Movement Points, -2 Combat vs Rome, -2 Combat vs Roman Rebels, -2 Combat vs Roman Rebels, -2 Combat vs The Roman Senate |
-| **Single Cohort Allegiance** | 4 | -1 Combat vs Rome, -1 Combat vs Roman Rebels, -1 Combat vs Roman Rebels, -1 Combat vs The Roman Senate |
-| **One Loyal Legion** | 8 | +1 Movement Points |
-| **Two Loyal Legions** | 12 | +1 Combat vs Rome, +1 Combat vs Roman Rebels, +1 Combat vs Roman Rebels, +1 Combat vs The Roman Senate, +2 Movement Points, +1 Personal Security |
-| **Three Loyal Legions** | 17 | +1 Combat vs Rome, +1 Combat vs Roman Rebels, +1 Combat vs Roman Rebels, +1 Combat vs The Roman Senate, +3 Movement Points, +2 Personal Security, +1 Local Popularity |
-| **Four Loyal Legions** | 23 | +2 Combat vs Rome, +2 Combat vs Roman Rebels, +2 Combat vs Roman Rebels, +2 Combat vs The Roman Senate, +4 Movement Points, +3 Personal Security, +1 Local Popularity, +1 Influence |
-| **Five Loyal Legions** | 30 | +2 Combat vs Rome, +2 Combat vs Roman Rebels, +2 Combat vs Roman Rebels, +2 Combat vs The Roman Senate, +5 Movement Points, +4 Personal Security, +2 Local Popularity, +2 Influence |
-| **Full Support of the Legions** | 38 | +3 Combat vs Rome, +3 Combat vs Roman Rebels, +3 Combat vs Roman Rebels, +3 Combat vs The Roman Senate, +6 Movement Points, +5 Personal Security, +3 Local Popularity, +3 Influence |
+| **Legions Loyal to the Republic** | 1 | -2 Movement Points, -2 Training Units, -2 Combat vs Rome, -2 Combat vs Roman Rebels, -2 Combat vs Roman Rebels, -2 Combat vs The Roman Senate |
+| **Single Cohort Allegiance** | 4 | -1 Combat vs Rome, -1 Combat vs Roman Rebels, -1 Combat vs Roman Rebels, -1 Combat vs The Roman Senate, -1 Training Units |
+| **One Loyal Legion** | 8 | +1 Movement Points, +1 Training Units |
+| **Two Loyal Legions** | 12 | +1 Combat vs Rome, +1 Combat vs Roman Rebels, +1 Combat vs Roman Rebels, +1 Combat vs The Roman Senate, +2 Movement Points, +1 Personal Security, +2 Training Units |
+| **Three Loyal Legions** | 17 | +1 Combat vs Rome, +1 Combat vs Roman Rebels, +1 Combat vs Roman Rebels, +1 Combat vs The Roman Senate, +3 Movement Points, +2 Personal Security, +3 Training Units |
+| **Four Loyal Legions** | 23 | +2 Combat vs Rome, +2 Combat vs Roman Rebels, +2 Combat vs Roman Rebels, +2 Combat vs The Roman Senate, +4 Movement Points, +3 Personal Security, +1 Influence, +4 Training Units |
+| **Five Loyal Legions** | 30 | +2 Combat vs Rome, +2 Combat vs Roman Rebels, +2 Combat vs Roman Rebels, +2 Combat vs The Roman Senate, +5 Movement Points, +4 Personal Security, +2 Influence, +5 Training Units |
+| **Full Support of the Legions** | 38 | +3 Combat vs Rome, +3 Combat vs Roman Rebels, +3 Combat vs Roman Rebels, +3 Combat vs The Roman Senate, +6 Movement Points, +5 Personal Security, +3 Influence, +6 Training Units |
 
 <details>
 <summary>What the game says at each level</summary>
@@ -1322,13 +1322,13 @@ Appears on family members (generals, governors, leaders) · **8** levels.
 
 **Two Loyal Legions**: These two legions now view this general as their primary benefactor. They are ready to act as his sword if needed and even seize Rome should the Senate attempt to strip his command.
 
-**Three Loyal Legions**: Three legions now answer directly to this general over the Senate. Thanks to years of bonding during military campaigns and shared spoils, they stand ready at his command, waiting only for his order to march on Rome.
+**Three Loyal Legions**: Thanks to years of bonding during military campaigns and shared spoils, three legions now answer directly to this general over the Senate, waiting only for his order to march on Rome.
 
-**Four Loyal Legions**: Four legions are personally devoted to this commander rather than the corrupt senators of Rome. If asked, his legions would reject all recall orders and gladly march on Rome to put their leader in charge.
+**Four Loyal Legions**: Four legions are personally devoted to this commander rather than the corrupt senators of Rome. If asked, his legions would refuse the Senate and gladly march on Rome to put their leader in charge.
 
-**Five Loyal Legions**: Entire veteran armies are fanatically devoted to this general above all laws of the Republic. If he ever decides to cross the Rubicon and march on Rome, every legion under his banner will follow him to triumph or death.
+**Five Loyal Legions**: Five entire legions full devoted to this general above all laws of the Republic. If he ever decides to cross the Rubicon and march on Rome, every soldier under these legions will follow him to triumph or death.
 
-**Full Support of the Legions**: Legions across multiple provinces prefer to serve him instead of the Republic. To his soldiers, the Senate is an obsolete relic and their general is the sole ruler of Rome.
+**Full Support of the Legions**: Entire legions across multiple provinces prefer to serve this general instead of the Republic. To his soldiers, the Senate is an obsolete relic and their general is the sole ruler of Rome.
 
 
 </details>

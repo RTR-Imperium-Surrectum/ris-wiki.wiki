@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Orchomenos](/Tarnholm/ris-wiki/wiki/settlements-Orchomenos)**, held at the campaign start by [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Orchomenos](/Tarnholm/ris-wiki/wiki/settlements-Orchomenos)**, held at the campaign start by [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
 **People:** [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) 100% · **Trade goods:** Livestock ×3, Fish ×2, Grain ×2, Purple Dye
 

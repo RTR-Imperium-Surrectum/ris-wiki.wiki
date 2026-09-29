@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Arse](/Tarnholm/ris-wiki/wiki/settlements-Arse)**, held at the campaign start by [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Arse](/Tarnholm/ris-wiki/wiki/settlements-Arse)**, held at the campaign start by [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)), **their capital**.
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 90%, [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 10% · **Trade goods:** Fruits ×2, Olives ×2, Pottery
 

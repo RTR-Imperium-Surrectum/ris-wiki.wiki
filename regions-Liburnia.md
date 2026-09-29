@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Idassa](/Tarnholm/ris-wiki/wiki/settlements-Idassa)**, held at the campaign start by [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Idassa](/Tarnholm/ris-wiki/wiki/settlements-Idassa)**, held at the campaign start by [Liburni](/Tarnholm/ris-wiki/wiki/factions-liburni) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)), **their capital**.
 
 **People:** [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) 100% · **Trade goods:** Fish ×2, Olives, Salt
 

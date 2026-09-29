@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Elis](/Tarnholm/ris-wiki/wiki/settlements-Elis)**, held at the campaign start by [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Elis](/Tarnholm/ris-wiki/wiki/settlements-Elis)**, held at the campaign start by [Elis](/Tarnholm/ris-wiki/wiki/factions-elis) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
 **People:** [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) 100% · **Trade goods:** Flax ×4, Grain ×2, Olives ×2
 

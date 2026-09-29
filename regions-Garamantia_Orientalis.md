@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sabae](/Tarnholm/ris-wiki/wiki/settlements-Sabae)**, held at the campaign start by [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Sabae](/Tarnholm/ris-wiki/wiki/settlements-Sabae)**, held at the campaign start by [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **People:** [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 100% · **Trade goods:** Livestock ×2, Salt ×2, Dates
 

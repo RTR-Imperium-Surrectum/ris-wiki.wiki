@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Beroia-Syria](/Tarnholm/ris-wiki/wiki/settlements-Beroia-Syria)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Beroia-Syria](/Tarnholm/ris-wiki/wiki/settlements-Beroia-Syria)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 50%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 40%, [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) 5%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 5% · **Trade goods:** Olives ×3, Grain ×2, Grapes ×2, Dates
 

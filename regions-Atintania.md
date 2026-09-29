@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Atintanopolis](/Tarnholm/ris-wiki/wiki/settlements-Atintanopolis)**, held at the campaign start by [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Atintanopolis](/Tarnholm/ris-wiki/wiki/settlements-Atintanopolis)**, held at the campaign start by [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) ([Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic)).
 
 **People:** [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) 60%, [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) 40% · **Trade goods:** Sheep ×2, Pitch, Bitumen & Tars
 

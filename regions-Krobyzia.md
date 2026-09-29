@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Kapidaua](/Tarnholm/ris-wiki/wiki/settlements-Kapidaua)**, held at the campaign start by [Crobyzi](/Tarnholm/ris-wiki/wiki/factions-crobyzi) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Kapidaua](/Tarnholm/ris-wiki/wiki/settlements-Kapidaua)**, held at the campaign start by [Crobyzi](/Tarnholm/ris-wiki/wiki/factions-crobyzi) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)), **their capital**.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 85%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 10%, [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 5% · **Trade goods:** Hemp ×3, Horses, Timber
 

@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Leptis](/Tarnholm/ris-wiki/wiki/settlements-Leptis)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Leptis](/Tarnholm/ris-wiki/wiki/settlements-Leptis)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 60%, [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) 40% · **Trade goods:** Olives ×3, Wild Animals ×3, Grain ×2, Slave Trade ×2
 

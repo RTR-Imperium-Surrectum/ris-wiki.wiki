@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Antioch](/Tarnholm/ris-wiki/wiki/settlements-Antioch)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Antioch](/Tarnholm/ris-wiki/wiki/settlements-Antioch)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 30%, [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 25%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 25%, [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) 20% · **Trade goods:** Fruits ×4, Silk ×3, Perfumes & Medicinal Herbs ×2, Spices ×2, Grapes ×2, Grain
 

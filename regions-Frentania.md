@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Larinum](/Tarnholm/ris-wiki/wiki/settlements-Larinum)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Larinum](/Tarnholm/ris-wiki/wiki/settlements-Larinum)**, held at the campaign start by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) ([Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)).
 
 **People:** [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) 100% · **Trade goods:** Flax ×2, Lead, Olives
 

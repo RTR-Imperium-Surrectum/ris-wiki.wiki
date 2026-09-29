@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Thamondacana](/Tarnholm/ris-wiki/wiki/settlements-Thamondacana)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Thamondacana](/Tarnholm/ris-wiki/wiki/settlements-Thamondacana)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **People:** [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Elephants ×3, Wild Animals ×3, Fish ×2, Gold ×2, Grain
 

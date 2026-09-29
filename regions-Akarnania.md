@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Stratos](/Tarnholm/ris-wiki/wiki/settlements-Stratos)**, held at the campaign start by [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Stratos](/Tarnholm/ris-wiki/wiki/settlements-Stratos)**, held at the campaign start by [Acarnanian League](/Tarnholm/ris-wiki/wiki/factions-acarnania) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)), **their capital**.
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 100% · **Trade goods:** Sheep ×2, Gemstones, Horses
 

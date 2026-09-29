@@ -515,7 +515,7 @@ Appears on family members (generals, governors, leaders) · at most **10** chara
 
 Appears on family members (generals, governors, leaders) · pulls against [Notorious Nepotist](/Tarnholm/ris-wiki/wiki/traits-n#notorious-nepotist), [Surrounded by His Inner Circle](/Tarnholm/ris-wiki/wiki/traits-s#surrounded-by-his-inner-circle), [Scandalous Favoritism](/Tarnholm/ris-wiki/wiki/traits-s#scandalous-favoritism), [Bad Army Connections](/Tarnholm/ris-wiki/wiki/traits-b#bad-army-connections).
 
-**Effects:** -2 Influence, +1 Management, +1 Command
+**Effects:** -2 Influence, +1 Management, +1 Command, +2 Training Units
 
 > This general measures men by their abilities, not the circumstance of their birth or connections. While his meritocratic approach creates a more effective officer corps, the nobles are less impressed, complaining about old traditions and heritage.
 
@@ -933,7 +933,7 @@ Appears on family members (generals, governors, leaders) · **3** levels · neve
 |---|---:|---|
 | **Mercenary Connections** | 3 | +5 Looting |
 | **Patron of Mercenaries** | 6 | -10 Tax Collection, +15 Looting, -1 Management, +4 Personal Security, +1 Command |
-| **Pawn of the Mercenaries** | 15 | -15 Tax Collection, +30 Looting, +3 Squalor, -2 Management, +5 Personal Security, -1 Command |
+| **Pawn of the Mercenaries** | 15 | -15 Tax Collection, +30 Looting, +2 Squalor, -2 Management, +5 Personal Security, -1 Command |
 
 <details>
 <summary>What the game says at each level</summary>

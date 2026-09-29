@@ -405,7 +405,7 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 
 Appears on family members (generals, governors, leaders) · pulls against [Temple Tax Officer](/Tarnholm/ris-wiki/wiki/traits-t#temple-tax-officer), [General of the Army](/Tarnholm/ris-wiki/wiki/traits-g#general-of-the-army) · at most **2** characters may hold it.
 
-**Effects:** +6 Training Units, +1 Influence, +6 Movement Points
+**Effects:** +10 Training Units, +1 Influence, +6 Movement Points
 
 > This man has been elected as recruiting officer and he's now in charge of contacting and recruiting mercenaries in times of war. He spends his days persuading mercenaries to fight for Carthage, and has become quite the popular fellow among warriors-for-hire. After all, when the war drums sound, who doesn’t love a generous recruiter with a bag of gold?
 

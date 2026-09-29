@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sulci](/Tarnholm/ris-wiki/wiki/settlements-Sulci)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Sulci](/Tarnholm/ris-wiki/wiki/settlements-Sulci)**, held at the campaign start by [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) ([Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian)).
 
 **People:** [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 60%, [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 40% · **Trade goods:** Silver ×3, Coal, Salt
 

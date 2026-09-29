@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Antachara](/Tarnholm/ris-wiki/wiki/settlements-Antachara)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Antachara](/Tarnholm/ris-wiki/wiki/settlements-Antachara)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **People:** [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) 80%, [Indo-Greek](/Tarnholm/ris-wiki/wiki/religions-indo_greek) 20% · **Trade goods:** Salt ×2, Stone ×2, Camels, Sheep
 

@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Oppidum Lusitanorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Lusitanorum)**, held at the campaign start by [Lusitanians](/Tarnholm/ris-wiki/wiki/factions-lusitani) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Oppidum Lusitanorum](/Tarnholm/ris-wiki/wiki/settlements-Oppidum_Lusitanorum)**, held at the campaign start by [Lusitanians](/Tarnholm/ris-wiki/wiki/factions-lusitani) ([Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian)).
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 80%, [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 20% · **Trade goods:** Livestock ×3, Horses ×2, Gold, Tin
 

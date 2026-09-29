@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Ilici](/Tarnholm/ris-wiki/wiki/settlements-Ilici)**, held at the campaign start by [Ilici](/Tarnholm/ris-wiki/wiki/factions-ilici) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Ilici](/Tarnholm/ris-wiki/wiki/settlements-Ilici)**, held at the campaign start by [Ilici](/Tarnholm/ris-wiki/wiki/factions-ilici) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)), **their capital**.
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 100% · **Trade goods:** Olives ×2, Salt ×2, Stone ×2, Grapes ×2
 

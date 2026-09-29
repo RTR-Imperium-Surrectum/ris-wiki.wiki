@@ -735,7 +735,7 @@ Acquisition is tied to the trait: [War Chief](/Tarnholm/ris-wiki/wiki/traits-w#w
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/libyphoenician.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">
 
-**Effects:** -1 Influence, +1 Command
+**Effects:** -1 Influence, +1 Command, +1 Training Units
 
 > This old war veteran's been around the block and back. His fellow Carthaginian officers can’t stand the sight of him, mostly because he’s as good as they are, if not better.
 

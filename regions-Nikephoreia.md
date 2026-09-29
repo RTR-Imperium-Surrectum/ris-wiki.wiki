@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Nikephorion](/Tarnholm/ris-wiki/wiki/settlements-Nikephorion)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Nikephorion](/Tarnholm/ris-wiki/wiki/settlements-Nikephorion)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 40%, [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 30%, [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 30% · **Trade goods:** Sheep ×2, Wild Animals ×2, Grain
 

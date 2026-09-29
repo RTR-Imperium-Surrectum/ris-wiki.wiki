@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Mossynoikon Metropolis](/Tarnholm/ris-wiki/wiki/settlements-Mossynoikon_Metropolis)**, held at the campaign start by [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Mossynoikon Metropolis](/Tarnholm/ris-wiki/wiki/settlements-Mossynoikon_Metropolis)**, held at the campaign start by [Mossynoeci](/Tarnholm/ris-wiki/wiki/factions-mossynoeci) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)), **their capital**.
 
 **People:** [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) 100% · **Trade goods:** Lead ×2, Silver ×2, Copper, Honey
 

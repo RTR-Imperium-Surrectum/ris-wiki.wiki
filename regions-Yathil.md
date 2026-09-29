@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Athloula](/Tarnholm/ris-wiki/wiki/settlements-Athloula)**, held at the campaign start by [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Athloula](/Tarnholm/ris-wiki/wiki/settlements-Athloula)**, held at the campaign start by [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) ([Arab](/Tarnholm/ris-wiki/wiki/cultures-arab)).
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 100% · **Trade goods:** Camels ×3, Dates ×2, Grain
 

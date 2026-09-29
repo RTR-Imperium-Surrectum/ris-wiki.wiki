@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sotium](/Tarnholm/ris-wiki/wiki/settlements-Sotium)**, held at the campaign start by [Sotiates](/Tarnholm/ris-wiki/wiki/factions-sotiates) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Sotium](/Tarnholm/ris-wiki/wiki/settlements-Sotium)**, held at the campaign start by [Sotiates](/Tarnholm/ris-wiki/wiki/factions-sotiates) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)), **their capital**.
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Fruits, Grain, Slave Trade
 

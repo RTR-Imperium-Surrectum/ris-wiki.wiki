@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Edeta](/Tarnholm/ris-wiki/wiki/settlements-Edeta)**, held at the campaign start by [Edeta](/Tarnholm/ris-wiki/wiki/factions-edeta) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Edeta](/Tarnholm/ris-wiki/wiki/settlements-Edeta)**, held at the campaign start by [Edeta](/Tarnholm/ris-wiki/wiki/factions-edeta) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)), **their capital**.
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 100% · **Trade goods:** Honey ×3, Horses, Grapes
 

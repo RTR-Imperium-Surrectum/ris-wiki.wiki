@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Sourion](/Tarnholm/ris-wiki/wiki/settlements-Sourion)**, held at the campaign start by [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Sourion](/Tarnholm/ris-wiki/wiki/settlements-Sourion)**, held at the campaign start by [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians) ([Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern)).
 
 **People:** [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) 100% · **Trade goods:** Honey ×3, Pitch, Bitumen & Tars ×3, Timber ×2, Grapes
 

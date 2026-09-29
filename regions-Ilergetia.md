@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Ilerda](/Tarnholm/ris-wiki/wiki/settlements-Ilerda)**, held at the campaign start by [Ilergetes](/Tarnholm/ris-wiki/wiki/factions-ilergetes) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Ilerda](/Tarnholm/ris-wiki/wiki/settlements-Ilerda)**, held at the campaign start by [Ilergetes](/Tarnholm/ris-wiki/wiki/factions-ilergetes) ([Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian)).
 
 **People:** [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) 100% · **Trade goods:** Grain ×3, Olives ×2, Salt ×2, Livestock, Marble
 

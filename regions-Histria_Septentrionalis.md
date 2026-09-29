@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Tergeste](/Tarnholm/ris-wiki/wiki/settlements-Tergeste)**, held at the campaign start by [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Tergeste](/Tarnholm/ris-wiki/wiki/settlements-Tergeste)**, held at the campaign start by [Histri](/Tarnholm/ris-wiki/wiki/factions-histri) ([Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)).
 
 **People:** [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) 60%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 40% · **Trade goods:** Amber ×2, Sheep ×2, Grapes
 

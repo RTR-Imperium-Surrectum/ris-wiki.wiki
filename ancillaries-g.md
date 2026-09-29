@@ -1132,7 +1132,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/greek_mercenary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Mercenary Captain](/Tarnholm/ris-wiki/wiki/ancillaries-m#mercenary-captain).
 
-**Effects:** +1 Command, +2 Training Units, -1 Influence, -5 Tax Collection
+**Effects:** +1 Command, +3 Training Units, -1 Influence, -5 Tax Collection
 
 > Coming from Greece, this mercenary has joined the ranks of the Carthaginian army, offering his advice. His presence has caused envy among the local nobles, who disapprove seeing a Greek commanding the armies of their city.
 

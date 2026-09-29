@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Myrina](/Tarnholm/ris-wiki/wiki/settlements-Myrina)**, held at the campaign start by [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Myrina](/Tarnholm/ris-wiki/wiki/settlements-Myrina)**, held at the campaign start by [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) ([Greek](/Tarnholm/ris-wiki/wiki/cultures-greek)).
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 100% · **Trade goods:** Dyes ×2, Fish ×2, Grapes ×2
 

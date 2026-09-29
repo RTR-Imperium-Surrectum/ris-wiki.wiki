@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Kandragori](/Tarnholm/ris-wiki/wiki/settlements-Kandragori)**, held at the campaign start by [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Kandragori](/Tarnholm/ris-wiki/wiki/settlements-Kandragori)**, held at the campaign start by [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)).
 
 **People:** [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Perfumes & Medicinal Herbs ×3, Horses ×2, Sheep ×2, Gemstones
 

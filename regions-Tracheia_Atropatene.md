@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Ouera](/Tarnholm/ris-wiki/wiki/settlements-Ouera)**, held at the campaign start by [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Ouera](/Tarnholm/ris-wiki/wiki/settlements-Ouera)**, held at the campaign start by [Atropatene](/Tarnholm/ris-wiki/wiki/factions-atropatene) ([Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian)).
 
 **People:** [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) 100% · **Trade goods:** Horses ×3, Copper ×2, Iron ×2, Sheep ×2, Silk
 

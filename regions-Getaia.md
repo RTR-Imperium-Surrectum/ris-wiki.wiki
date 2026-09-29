@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Dourostoron](/Tarnholm/ris-wiki/wiki/settlements-Dourostoron)**, held at the campaign start by [Getae](/Tarnholm/ris-wiki/wiki/factions-getae) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Dourostoron](/Tarnholm/ris-wiki/wiki/settlements-Dourostoron)**, held at the campaign start by [Getae](/Tarnholm/ris-wiki/wiki/factions-getae) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)), **their capital**.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 90%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 10% · **Trade goods:** Fish, Grain, Livestock
 

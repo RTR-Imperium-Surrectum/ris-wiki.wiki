@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Buridava](/Tarnholm/ris-wiki/wiki/settlements-Buridava)**, held at the campaign start by [Buri](/Tarnholm/ris-wiki/wiki/factions-buri) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)), **their capital**. That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Buridava](/Tarnholm/ris-wiki/wiki/settlements-Buridava)**, held at the campaign start by [Buri](/Tarnholm/ris-wiki/wiki/factions-buri) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)), **their capital**.
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 100% · **Trade goods:** Salt ×3, Fruits ×2, Gold, Pottery
 

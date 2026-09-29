@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Aizanoi](/Tarnholm/ris-wiki/wiki/settlements-Aizanoi)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Aizanoi](/Tarnholm/ris-wiki/wiki/settlements-Aizanoi)**, held at the campaign start by [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Phrygian](/Tarnholm/ris-wiki/wiki/religions-phrygian) 80%, [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) 20% · **Trade goods:** Grain, Sheep, Grapes
 

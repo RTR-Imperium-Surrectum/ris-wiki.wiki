@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Balagala](/Tarnholm/ris-wiki/wiki/settlements-Balagala)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Balagala](/Tarnholm/ris-wiki/wiki/settlements-Balagala)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
 
 **People:** [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) 80%, [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) 20% · **Trade goods:** Livestock ×2, Pitch, Bitumen & Tars
 

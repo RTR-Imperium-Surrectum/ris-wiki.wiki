@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Pella-Peraia](/Tarnholm/ris-wiki/wiki/settlements-Pella-Peraia)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Pella-Peraia](/Tarnholm/ris-wiki/wiki/settlements-Pella-Peraia)**, held at the campaign start by [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) ([Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic)).
 
 **People:** [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) 45%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 35%, [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) 20% · **Trade goods:** Flax ×2, Fruits ×2, Dyes, Grain
 

@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Eraviscium](/Tarnholm/ris-wiki/wiki/settlements-Eraviscium)**, held at the campaign start by [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Eraviscium](/Tarnholm/ris-wiki/wiki/settlements-Eraviscium)**, held at the campaign start by [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci) ([Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian)).
 
 **People:** [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 100% · **Trade goods:** Copper ×2, Iron, Perfumes & Medicinal Herbs
 

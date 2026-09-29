@@ -8,8 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Helis](/Tarnholm/ris-wiki/wiki/settlements-Helis)**, held at the campaign start by [Getae](/Tarnholm/ris-wiki/wiki/factions-getae) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)). That page has the town:
-its size, its manpower, what is built there and what it can raise. This one is the land.
+**Its settlement is [Helis](/Tarnholm/ris-wiki/wiki/settlements-Helis)**, held at the campaign start by [Getae](/Tarnholm/ris-wiki/wiki/factions-getae) ([Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian)).
 
 **People:** [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) 80%, [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) 15%, [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) 5% · **Trade goods:** Pottery ×2, Sheep ×2, Wild Animals ×2
 
