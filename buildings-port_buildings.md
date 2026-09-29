@@ -271,4 +271,59 @@ The circular inner harbour used for Carthage's navy is even more impressive, onl
 - Quinquiremes (3 experience)
 - Triremes (3 experience)
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Trade Port or above | +2 | 100% |
+| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Trade Port or above | +1 | 100% |
+| [Massalian Naval Tradition](/Tarnholm/ris-wiki/wiki/traits-admirals#massalian-naval-tradition) | Shipwright or above | +1 | 100% |
+| [Phoenician Naval Tradition](/Tarnholm/ris-wiki/wiki/traits-admirals#phoenician-naval-tradition) | Shipwright or above | +1 | 100% |
+| [Publicani - Minority Share Tax Farmer](/Tarnholm/ris-wiki/wiki/traits-p#publicani-minority-share-tax-farmer) | Trade Port or above | +1 | 10% |
+| [Rhodian Naval Tradition](/Tarnholm/ris-wiki/wiki/traits-admirals#rhodian-naval-tradition) | Shipwright or above | +1 | 100% |
+| [Tyrian Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#tyrian-admiral) | Shipwright or above | +1 | 5% |
+
+### Retinue
+
+<details>
+<summary>All the retinue members (31)</summary>
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Antigonus of Carystus](/Tarnholm/ris-wiki/wiki/ancillaries-a#antigonus-of-carystus) | Trade Port or above | 40% |
+| [Eudoxus of Cyzicus](/Tarnholm/ris-wiki/wiki/ancillaries-e#eudoxus-of-cyzicus) | Dockyard or above | 40% |
+| [Fisherman](/Tarnholm/ris-wiki/wiki/ancillaries-f#fisherman) | Trade Port or above | 2% |
+| [Garum Chef](/Tarnholm/ris-wiki/wiki/ancillaries-g#garum-chef) | Trade Port or above | 1% |
+| [Grain Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-g#grain-merchant) | above Trade Port | 1% |
+| [Grain Speculator](/Tarnholm/ris-wiki/wiki/ancillaries-g#grain-speculator) | above Trade Port | 1% |
+| [Hannibal the Rhodian](/Tarnholm/ris-wiki/wiki/ancillaries-h#hannibal-the-rhodian) | Shipwright or above | 40% |
+| [Hippalus](/Tarnholm/ris-wiki/wiki/ancillaries-h#hippalus) | Trade Port or above | 40% |
+| [Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-m#merchant) | Trade Port or above | 1% |
+| [Old Seadog](/Tarnholm/ris-wiki/wiki/ancillaries-o#old-seadog) | Shipwright or above | 3% |
+| [Phoenician Shipwright](/Tarnholm/ris-wiki/wiki/ancillaries-p#phoenician-shipwright) | Shipwright or above | 10% |
+| [Polyxenidas](/Tarnholm/ris-wiki/wiki/ancillaries-p#polyxenidas) | Dockyard or above | 40% |
+| [Priest of Haurvatat](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Shipwright or above | 7% |
+| [Priest of Haurvatat](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Shipwright or above | 2% |
+| [Priest of Neptune](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Shipwright or above | 2–7% |
+| [Priest of Neptune](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Shipwright or above | 7% |
+| [Priest of Niord](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Shipwright or above | 2% |
+| [Priest of Pontus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Shipwright or above | 2% |
+| [Priest of Proteus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Shipwright or above | 2% |
+| [Priest of Thamigasados](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Shipwright or above | 7% |
+| [Priest of Thamigasados](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Shipwright or above | 2% |
+| [Priest of Yamm](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Shipwright or above | 5% |
+| [Priestess of Amphirite](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Shipwright or above | 2% |
+| [Priestess of Nabia](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Shipwright or above | 2% |
+| [Priestess of Tsovinar](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Shipwright or above | 2% |
+| [Rhodian Cartographer](/Tarnholm/ris-wiki/wiki/ancillaries-r#rhodian-cartographer) | Shipwright or above | 2% |
+| [Salt Trader](/Tarnholm/ris-wiki/wiki/ancillaries-s#salt-trader) | Trade Port or above | 2% |
+| [Shipwright](/Tarnholm/ris-wiki/wiki/ancillaries-s#shipwright) | Shipwright or above | 3% |
+| [Silver Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-s#silver-merchant) | Shipwright or above | 1% |
+| [Spice Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-s#spice-merchant) | Trade Port or above | 1% |
+| [Syracusan Shipwright](/Tarnholm/ris-wiki/wiki/ancillaries-s#syracusan-shipwright) | Shipwright or above | 2% |
+
+</details>
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

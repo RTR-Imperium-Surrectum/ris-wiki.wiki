@@ -174,4 +174,12 @@ This region now supplies your empire with purple dye, owning the colour of royal
 - (Faction) Minor, large and huge cities gain +5% law
 - (Faction) Textile industries (tier 2-3) gain +10% trade, on tier 3 textiles purple dye can stack with 'regular' dyes
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Murex Snail Collectors (Industry) or above | +1 | 25–100% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -177,4 +177,100 @@ The Curia allows the most advanced construction in a city, allowing magnificent 
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+<details>
+<summary>All the traits (29)</summary>
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | above Governor's Palace | +1 | 4% |
+| [Astynomos](/Tarnholm/ris-wiki/wiki/traits-a#astynomos) | Pro-Consul's Palace or above | +1 | 3% |
+| [Chief Magistrate](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate) | below Governor's Palace | +1 | 100% |
+| [Chief Magistrate of the Etruscan Republic](/Tarnholm/ris-wiki/wiki/traits-c#chief-magistrate-of-the-etruscan-republic) | Governor's Palace or above | +1 | 100% |
+| [City Officials](/Tarnholm/ris-wiki/wiki/traits-c#city-officials) | Governor's Palace or above | +1 | 5% |
+| [Clueless Tactician](/Tarnholm/ris-wiki/wiki/traits-c#clueless-tactician) | Governor's House | +1 | 1% |
+| [Ecclesia](/Tarnholm/ris-wiki/wiki/traits-e#ecclesia-greek-government-ecclesia) | Imperial Palace | +1 | 100% |
+| [Enjoys Urban Life](/Tarnholm/ris-wiki/wiki/traits-e#enjoys-urban-life) | Governor's Palace or above | +1 | 5% |
+| [Episemos Elegktes Nomismaton](/Tarnholm/ris-wiki/wiki/traits-e#episemos-elegktes-nomismaton) | Imperial Palace | +2 | 12% |
+| [Homesick Administrator](/Tarnholm/ris-wiki/wiki/traits-h#homesick-administrator) | Governor's Villa or below | +1 | 1% |
+| [Ignorant](/Tarnholm/ris-wiki/wiki/traits-i#ignorant) | Governor's House | +1 | 1% |
+| [Indifferent Builder](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-builder) | Governor's House | +1 | 1% |
+| [Inept Politician](/Tarnholm/ris-wiki/wiki/traits-i#inept-politician) | Governor's House | +1 | 1% |
+| [Jurist](/Tarnholm/ris-wiki/wiki/traits-j#jurist) | Imperial Palace | +1 | 1% |
+| [Mausoleum Builder](/Tarnholm/ris-wiki/wiki/traits-m#mausoleum-builder) | Imperial Palace | +1 | 2% |
+| [Mints New Coins](/Tarnholm/ris-wiki/wiki/traits-m#mints-new-coins) | Governor's Palace or above | +1 | 5% |
+| [Mocked by the Locals](/Tarnholm/ris-wiki/wiki/traits-m#mocked-by-the-locals) | Governor's Palace or above | +1 | 5% |
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Pro-Consul's Palace or above | +1 | 30% |
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Imperial Palace | +1 | 25–100% |
+| [Overworked Barracks](/Tarnholm/ris-wiki/wiki/traits-o#overworked-barracks) | below Governor's Palace | +1 | 1% |
+| [Overworked Barracks](/Tarnholm/ris-wiki/wiki/traits-o#overworked-barracks) | Governor's Palace | +1 | 1% |
+| [Rational Beliefs](/Tarnholm/ris-wiki/wiki/traits-r#rational-beliefs) | Governor's House | +1 | 2% |
+| [Restrained](/Tarnholm/ris-wiki/wiki/traits-r#restrained) | Governor's House | +1 | 1% |
+| [Siton](/Tarnholm/ris-wiki/wiki/traits-s#siton) | Imperial Palace | +2 | 12% |
+| [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) | Governor's House | +1 | 2% |
+| [Struggling City](/Tarnholm/ris-wiki/wiki/traits-s#struggling-city) | below Governor's Palace | +1 | 1% |
+| [Struggling City](/Tarnholm/ris-wiki/wiki/traits-s#struggling-city) | Governor's Palace | +1 | 1% |
+| [Struggling City](/Tarnholm/ris-wiki/wiki/traits-s#struggling-city) | Pro-Consul's Palace | +1 | 1% |
+| [Taste for Government](/Tarnholm/ris-wiki/wiki/traits-t#taste-for-government) | above Governor's Palace | +1 | 1% |
+
+</details>
+
+### Retinue
+
+<details>
+<summary>All the retinue members (45)</summary>
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Architect](/Tarnholm/ris-wiki/wiki/ancillaries-a#architect) | Pro-Consul's Palace or above | 2% |
+| [Artist](/Tarnholm/ris-wiki/wiki/ancillaries-a#artist) | Governor's Villa or above | 3% |
+| [Barbarian Hostage](/Tarnholm/ris-wiki/wiki/ancillaries-b#barbarian-hostage) | Governor's Palace or above | 2% |
+| [Brehon](/Tarnholm/ris-wiki/wiki/ancillaries-b#brehon) | Governor's Palace or above | 2% |
+| [Carnifex](/Tarnholm/ris-wiki/wiki/ancillaries-c#carnifex) | Governor's Palace or above | 4% |
+| [Carnute](/Tarnholm/ris-wiki/wiki/ancillaries-c#carnute) | Pro-Consul's Palace | 1% |
+| [Cathbad](/Tarnholm/ris-wiki/wiki/ancillaries-c#cathbad) | Pro-Consul's Palace | 1% |
+| [Cauldron](/Tarnholm/ris-wiki/wiki/ancillaries-c#cauldron) | Governor's Palace or above | 2% |
+| [Chares of Lindos](/Tarnholm/ris-wiki/wiki/ancillaries-c#chares-of-lindos) | Pro-Consul's Palace or above | 40% |
+| [Civilized Emissary](/Tarnholm/ris-wiki/wiki/ancillaries-c#civilized-emissary) | Governor's Palace or above | 2% |
+| [Deimachus](/Tarnholm/ris-wiki/wiki/ancillaries-d#deimachus) | Pro-Consul's Palace or above | 40% |
+| [Diviciacus](/Tarnholm/ris-wiki/wiki/ancillaries-d#diviciacus) | Pro-Consul's Palace | 40% |
+| [Druidic Doctor](/Tarnholm/ris-wiki/wiki/ancillaries-d#druidic-doctor) | Pro-Consul's Palace | 1% |
+| [Dyshomilos](/Tarnholm/ris-wiki/wiki/ancillaries-d#dyshomilos) | Governor's House or above | 1% |
+| [Elderly Spinster "Aunt"](/Tarnholm/ris-wiki/wiki/ancillaries-e#elderly-spinster-aunt) | above Pro-Consul's Palace | 1% |
+| [Epigonus of Pergamum](/Tarnholm/ris-wiki/wiki/ancillaries-e#epigonus-of-pergamum) | Imperial Palace or above | 40% |
+| [Equestrian](/Tarnholm/ris-wiki/wiki/ancillaries-e#equestrian) | Governor's Palace or above | 2% |
+| [Ex Auxillia Commander](/Tarnholm/ris-wiki/wiki/ancillaries-e#ex-auxillia-commander) | Pro-Consul's Palace or above | 3% |
+| [Gaius Marius](/Tarnholm/ris-wiki/wiki/ancillaries-g#gaius-marius) | Imperial Palace | 100% |
+| [Gardener](/Tarnholm/ris-wiki/wiki/ancillaries-g#gardener) | Imperial Palace or above | 2% |
+| [Greek Architect](/Tarnholm/ris-wiki/wiki/ancillaries-g#greek-architect) | Governor's Palace or above | 1% |
+| [Greek Armourer](/Tarnholm/ris-wiki/wiki/ancillaries-g#greek-armourer) | Governor's Palace or above | 1% |
+| [Idiot Savant](/Tarnholm/ris-wiki/wiki/ancillaries-i#idiot-savant) | Governor's Palace or above | 1% |
+| [Judge](/Tarnholm/ris-wiki/wiki/ancillaries-j#judge) | Pro-Consul's Palace or above | 3% |
+| [Lycortas of Megalopolis](/Tarnholm/ris-wiki/wiki/ancillaries-l#lycortas-of-megalopolis) | Pro-Consul's Palace or above | 40% |
+| [Magistrate](/Tarnholm/ris-wiki/wiki/ancillaries-m#magistrate) | Governor's Palace or above | 4% |
+| [Marcus Porcius Cato Censorius](/Tarnholm/ris-wiki/wiki/ancillaries-m#marcus-porcius-cato-censorius) | Pro-Consul's Palace or above | 40% |
+| [Marian Legion Instructor](/Tarnholm/ris-wiki/wiki/ancillaries-m#marian-legion-instructor) | Imperial Palace | 3–100% |
+| [Mistress](/Tarnholm/ris-wiki/wiki/ancillaries-m#mistress) | Governor's Palace or above | 1% |
+| [Orator](/Tarnholm/ris-wiki/wiki/ancillaries-o#orator) | Imperial Palace or above | 3% |
+| [Pet Idiot](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-idiot-lazy-guards) | Governor's House | 1% |
+| [Priestess of Athena](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Pro-Consul's Palace or above | 7% |
+| [Renowned Courtesan](/Tarnholm/ris-wiki/wiki/ancillaries-r#renowned-courtesan) | Pro-Consul's Palace or above | 4% |
+| [Scribe](/Tarnholm/ris-wiki/wiki/ancillaries-s#scribe) | Imperial Palace or above | 3% |
+| [Sculptor](/Tarnholm/ris-wiki/wiki/ancillaries-s#sculptor) | Pro-Consul's Palace or above | 1–3% |
+| [Siege Engineer](/Tarnholm/ris-wiki/wiki/ancillaries-s#siege-engineer) | Governor's Palace or above | 2% |
+| [Silk Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-s#silk-merchant) | Governor's Palace or above | 1% |
+| [Spice Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-s#spice-merchant) | Governor's Palace or above | 1% |
+| [Tax Farmer](/Tarnholm/ris-wiki/wiki/ancillaries-t#tax-farmer) | Pro-Consul's Palace or above | 2% |
+| [Tender of the Royal Backside](/Tarnholm/ris-wiki/wiki/ancillaries-t#tender-of-the-royal-backside) | Pro-Consul's Palace or above | 1% |
+| [Tertia](/Tarnholm/ris-wiki/wiki/ancillaries-t#tertia) | Pro-Consul's Palace or above | 4% |
+| [Tribune of the Plebs](/Tarnholm/ris-wiki/wiki/ancillaries-t#tribune-of-the-plebs-tribune-of-the-plebs) | Pro-Consul's Palace or above | 2% |
+| [Volumnia Cytheris](/Tarnholm/ris-wiki/wiki/ancillaries-v#volumnia-cytheris) | Pro-Consul's Palace or above | 4% |
+| [Wise Man](/Tarnholm/ris-wiki/wiki/ancillaries-w#wise-man) | Governor's Villa or below | 1% |
+| [Wrestler](/Tarnholm/ris-wiki/wiki/ancillaries-w#wrestler) | Governor's Palace or below | 2% |
+
+</details>
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

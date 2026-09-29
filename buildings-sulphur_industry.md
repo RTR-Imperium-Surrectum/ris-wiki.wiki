@@ -140,4 +140,14 @@ Meanwhile the miners here, many of them children and the enslaved, breathe poiso
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Sulphur Mine (Industry) or above | +1 | 80–100% |
+| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Sulphur Mine (Industry) or above | +1 | 80% |
+| [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) | Extensive Sulphur Mine (Industry) or above | +1 | 3% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -805,4 +805,12 @@ The advantages are the unlocking the full economic potential of the region and r
 
 > **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately: this is not reversible by demolition in every case.
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Direct Rule | +1, +2 | 25–100% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

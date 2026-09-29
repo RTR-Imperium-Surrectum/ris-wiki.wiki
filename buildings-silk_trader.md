@@ -138,4 +138,33 @@ Nobles strut in shimmering attire, commoners whisper of riches beyond reach, and
 - +1 public order (happiness)
 - +2 population growth
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Silk Trader (Urban) or above | +2 | 100% |
+| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Silk Trader (Urban) or above | +1 | 80% |
+| [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) | Silk Caravan (Urban) or above | +1 | 1% |
+| [Covetous](/Tarnholm/ris-wiki/wiki/traits-c#covetous) | Silk Caravan (Urban) or above | +1 | 2% |
+| [Gourmet of Life](/Tarnholm/ris-wiki/wiki/traits-g#gourmet-of-life) | Silk Caravan (Urban) or above | +1 | 3% |
+| [Likes a Flutter](/Tarnholm/ris-wiki/wiki/traits-l#likes-a-flutter) | Silk Caravan (Urban) or above | +1 | 1% |
+| [Lover of Beauty](/Tarnholm/ris-wiki/wiki/traits-l#lover-of-beauty) | Silk Caravan (Urban) or above | +1 | 3% |
+| [Mildly Extravagant](/Tarnholm/ris-wiki/wiki/traits-m#mildly-extravagant) | Silk Caravan (Urban) or above | +1 | 3% |
+| [Negotiatores - Local Lender](/Tarnholm/ris-wiki/wiki/traits-n#negotiatores-local-lender) | Silk Trader (Urban) or above | +1 | 5% |
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Silk Trader (Urban) or above | +1, +2 | 25–100% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Carpet Weaver](/Tarnholm/ris-wiki/wiki/ancillaries-c#carpet-weaver) | Silk Trader (Urban) or above | 2% |
+| [Debt Slave](/Tarnholm/ris-wiki/wiki/ancillaries-d#debt-slave) | Silk Caravan (Urban) or above | 2% |
+| [Han Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-h#han-merchant) | Silk Caravan (Urban) or above | 1% |
+| [Sage from the East](/Tarnholm/ris-wiki/wiki/ancillaries-s#sage-from-the-east) | Silk Caravan (Urban) or above | 1% |
+| [Silk Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-s#silk-merchant) | Silk Trader (Urban) or above | 1% |
+| [Silk Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-s#silk-merchant) | Silk Caravan (Urban) or above | 1% |
+| [Silk Road Caravan Trader](/Tarnholm/ris-wiki/wiki/ancillaries-s#silk-road-caravan-trader) | Silk Caravan (Urban) or above | 2% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -187,4 +187,29 @@ Improving the walls also adds grain stores to extend the time a settlement can r
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Lone Wolf](/Tarnholm/ris-wiki/wiki/traits-l#lone-wolf) | Stone Wall or above | +1 | 2% |
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Stone Wall or above | +1 | 25% |
+| [Teichon Epistates](/Tarnholm/ris-wiki/wiki/traits-t#teichon-epistates) | below Stone Wall | +2 | 15% |
+| [Teichon Epistates](/Tarnholm/ris-wiki/wiki/traits-t#teichon-epistates) | Stone Wall or above | +2 | 15% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Lycinus](/Tarnholm/ris-wiki/wiki/ancillaries-l#lycinus) | Stone Wall or above | 10% |
+| [Vigilis](/Tarnholm/ris-wiki/wiki/ancillaries-v#vigilis) | Small Stone Wall or above | 1% |
+| [Vigilis](/Tarnholm/ris-wiki/wiki/ancillaries-v#vigilis) | Stone Wall or above | 2% |
+| [Vigilis](/Tarnholm/ris-wiki/wiki/ancillaries-v#vigilis) | Large Stone Wall or above | 3% |
+| [Vigilis](/Tarnholm/ris-wiki/wiki/ancillaries-v#vigilis) | Epic Stone Wall | 4% |
+| [Watchman](/Tarnholm/ris-wiki/wiki/ancillaries-w#watchman) | Small Stone Wall or above | 1% |
+| [Watchman](/Tarnholm/ris-wiki/wiki/ancillaries-w#watchman) | Stone Wall or above | 2% |
+| [Watchman](/Tarnholm/ris-wiki/wiki/ancillaries-w#watchman) | Large Stone Wall or above | 3% |
+| [Watchman](/Tarnholm/ris-wiki/wiki/ancillaries-w#watchman) | Epic Stone Wall | 4% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

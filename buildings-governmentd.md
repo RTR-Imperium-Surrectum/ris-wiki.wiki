@@ -793,4 +793,15 @@ This form of government is only available in specific regions per factions, othe
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Massalian Naval Tradition](/Tarnholm/ris-wiki/wiki/traits-admirals#massalian-naval-tradition) | Homeland | +1 | 100% |
+| [Phoenician Naval Tradition](/Tarnholm/ris-wiki/wiki/traits-admirals#phoenician-naval-tradition) | Homeland | +1 | 100% |
+| [Rhodian Naval Tradition](/Tarnholm/ris-wiki/wiki/traits-admirals#rhodian-naval-tradition) | Homeland | +1 | 100% |
+| [Tyrian Admiral](/Tarnholm/ris-wiki/wiki/traits-admirals#tyrian-admiral) | Homeland | +1 | 5% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

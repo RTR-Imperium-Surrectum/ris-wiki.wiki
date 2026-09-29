@@ -367,4 +367,38 @@ The Circus Maximus is a prestige building, used to stage highly popular races. T
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Bored by Races](/Tarnholm/ris-wiki/wiki/traits-b#bored-by-races) | Racing Course (Leisure) or above | +1 | 1% |
+| [Likes a Flutter](/Tarnholm/ris-wiki/wiki/traits-l#likes-a-flutter) | Racing Course (Leisure) or above | +1 | 1% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Stadion (Leisure) | +1 | 50% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Hippodrome (Leisure) | +1 | 30–100% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Huge Hippodrome (Leisure) | +1 | 50–100% |
+| [Race Goer](/Tarnholm/ris-wiki/wiki/traits-r#race-goer) | Racing Course (Leisure) or above | +1 | 1% |
+| [Race Goer](/Tarnholm/ris-wiki/wiki/traits-r#race-goer) | Stadion (Leisure) or above | +1 | 100% |
+| [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) | Racing Course (Leisure) or above | +1 | 1% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| ["The Companion" Instructor](/Tarnholm/ris-wiki/wiki/ancillaries-t#the-companion-instructor) | Hippodrome (Leisure) | 1% |
+| ["The Companion" Instructor](/Tarnholm/ris-wiki/wiki/ancillaries-t#the-companion-instructor) | Huge Hippodrome (Leisure) | 1% |
+| [Chariot Enthusiast](/Tarnholm/ris-wiki/wiki/ancillaries-c#chariot-enthusiast) | Racing Course (Leisure) or above | 2% |
+| [Famous Charioteer](/Tarnholm/ris-wiki/wiki/ancillaries-f#famous-charioteer) | Huge Hippodrome (Leisure) | 3% |
+| [Finely Bred Horse](/Tarnholm/ris-wiki/wiki/ancillaries-f#finely-bred-horse) | Racing Course (Leisure) or above | 2% |
+| [Galloper](/Tarnholm/ris-wiki/wiki/ancillaries-g#galloper) | Racing Course (Leisure) or above | 2% |
+| [Horse Breeder](/Tarnholm/ris-wiki/wiki/ancillaries-h#horse-breeder) | Racing Course (Leisure) or above | 2% |
+| [Horse Trader](/Tarnholm/ris-wiki/wiki/ancillaries-h#horse-trader) | Racing Course (Leisure) or above | 2% |
+| [Master of Horse](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-of-horse) | Racing Course (Leisure) or above | 2% |
+| [Renowned Archer](/Tarnholm/ris-wiki/wiki/ancillaries-r#renowned-archer) | Stadion (Leisure) or above | 2% |
+| [Runner](/Tarnholm/ris-wiki/wiki/ancillaries-r#runner) | Stadion (Leisure) or above | 2% |
+| [Senatorial Horse](/Tarnholm/ris-wiki/wiki/ancillaries-s#senatorial-horse) | Huge Hippodrome (Leisure) | 3% |
+| [Trusty Steed](/Tarnholm/ris-wiki/wiki/ancillaries-t#trusty-steed) | Racing Course (Leisure) or above | 1–2% |
+| [Wrestler](/Tarnholm/ris-wiki/wiki/ancillaries-w#wrestler) | Stadion (Leisure) or above | 2% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

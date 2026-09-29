@@ -567,4 +567,14 @@ The Greeks and Romans insist on calling Lord Melqart ‘Herakles’ or ‘Tyrian
 
 - [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +3 to +5
 
+## Traits and retinue
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Oracle](/Tarnholm/ris-wiki/wiki/ancillaries-o#oracle) | Acropolis of Athens or above | 2% |
+| [Soothsayer](/Tarnholm/ris-wiki/wiki/ancillaries-s#soothsayer) | Acropolis of Athens or above | 1% |
+| [Spymaster](/Tarnholm/ris-wiki/wiki/ancillaries-s#spymaster) | Acropolis of Athens or above | 1% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

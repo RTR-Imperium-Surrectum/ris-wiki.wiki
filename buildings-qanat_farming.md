@@ -175,4 +175,14 @@ Tier 2: mountains
 
 </details>
 
+## Traits and retinue
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Agricultural Expert](/Tarnholm/ris-wiki/wiki/ancillaries-a#agricultural-expert) | Qanat Network (Crops) or above | 1% |
+| [Gardener](/Tarnholm/ris-wiki/wiki/ancillaries-g#gardener) | Qanat Network (Crops) or above | 2% |
+| [Ptolemaic Farming Advisor](/Tarnholm/ris-wiki/wiki/ancillaries-p#ptolemaic-farming-advisor) | Qanat Network (Crops) or above | 1% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -107,4 +107,14 @@ Ivory has a way of proclaiming status, and the more a patron spends, the more th
 
 - +5 trade income
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Elephant Hunters (Rural) or above | +1 | 80–100% |
+| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Elephant Hunters (Rural) or above | +1 | 80% |
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Elephant Hunters (Rural) or above | +1 | 25–100% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

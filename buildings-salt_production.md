@@ -144,4 +144,19 @@ Fields of salt shine under the sun, like white gold, filling amphorae destined f
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Saltworks (Industry) or above | +1 | 80–100% |
+| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Saltworks (Industry) or above | +1 | 80% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Salt Trader](/Tarnholm/ris-wiki/wiki/ancillaries-s#salt-trader) | Saltworks (Industry) or above | 2% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

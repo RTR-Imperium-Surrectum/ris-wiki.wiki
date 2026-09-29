@@ -142,4 +142,20 @@ Whether it’s used to anoint kings or to make even the most barbarian of diets 
 - +4 taxable income
 - (Capital) Population growth bonus per turn: 1%
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Olive Grove (Rural) or above | +1 | 80–100% |
+| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Olive Grove (Rural) or above | +1 | 80% |
+| [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) | Olive Grove (Rural) or above | +1 | 50% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Olive Grower](/Tarnholm/ris-wiki/wiki/ancillaries-o#olive-grower) | Olive Grove (Rural) or above | 1% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

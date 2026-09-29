@@ -115,4 +115,21 @@ If it's clay, we certainly make it.
 - +3 trade income
 - +15 taxable income
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Pottery Kiln (Urban) or above | +1 | 80–100% |
+| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Pottery Kiln (Urban) or above | +1 | 80% |
+| [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) | Pottery Kiln (Urban) or above | +1 | 100% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Brewer](/Tarnholm/ris-wiki/wiki/ancillaries-b#brewer) | Pottery Kiln (Urban) or above | 4% |
+| [Wine Trader](/Tarnholm/ris-wiki/wiki/ancillaries-w#wine-trader) | Pottery Kiln (Urban) or above | 2% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

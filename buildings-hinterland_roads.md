@@ -114,4 +114,24 @@ The straight-line simplicity of these roads hides the genius that has gone into 
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Roads or above | +2 | 100% |
+| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Roads or above | +1 | 80% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Roads | +1 | 25% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Paved Roads | +1 | 50% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Highways | +1 | 100% |
+| [Publicani - Minority Share Tax Farmer](/Tarnholm/ris-wiki/wiki/traits-p#publicani-minority-share-tax-farmer) | Roads | +1 | 15% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Antigonus of Carystus](/Tarnholm/ris-wiki/wiki/ancillaries-a#antigonus-of-carystus) | Paved Roads or above | 40% |
+| [Chariot Enthusiast](/Tarnholm/ris-wiki/wiki/ancillaries-c#chariot-enthusiast) | Paved Roads or above | 2% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -162,4 +162,22 @@ The Republic is no more; an Empire rises in its place. With provinces stretched 
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Small Treasury | +1 | 25–100% |
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Imperial Treasury | +1, +2 | 25–100% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Accountant](/Tarnholm/ris-wiki/wiki/ancillaries-a#accountant) | Treasury or above | 2% |
+| [Numismatist](/Tarnholm/ris-wiki/wiki/ancillaries-n#numismatist) | Treasury or above | 1–2% |
+| [Procurator](/Tarnholm/ris-wiki/wiki/ancillaries-p#procurator) | Small Treasury or above | 3% |
+| [Treasurer](/Tarnholm/ris-wiki/wiki/ancillaries-t#treasurer) | Small Treasury or above | 3% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

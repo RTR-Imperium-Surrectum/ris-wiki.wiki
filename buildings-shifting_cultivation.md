@@ -276,4 +276,24 @@ Limited to: Tier 5: forest
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Assart Clearings (Crops) or above | +1 | 30% |
+| [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) | Assart Clearings (Crops) or above | +1 | 100% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Agricultural Expert](/Tarnholm/ris-wiki/wiki/ancillaries-a#agricultural-expert) | Assart Clearings (Crops) or above | 1% |
+| [Agriculturalist](/Tarnholm/ris-wiki/wiki/ancillaries-a#agriculturalist) | Assart Clearings (Crops) or above | 2% |
+| [Agriculturalist](/Tarnholm/ris-wiki/wiki/ancillaries-a#agriculturalist) | Rotational Grove Fields (Crops) or above | 1–2% |
+| [Gardener](/Tarnholm/ris-wiki/wiki/ancillaries-g#gardener) | Assart Clearings (Crops) or above | 2% |
+| [Overseer](/Tarnholm/ris-wiki/wiki/ancillaries-o#overseer) | Slash and Burn (Crops) or above | 2% |
+| [Pious Aristocrat](/Tarnholm/ris-wiki/wiki/ancillaries-p#pious-aristocrat) | Slash and Burn (Crops) or above | 2% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -132,4 +132,35 @@ The royal mints are usually established in very important, as well as very secur
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | State Mint (Civic) | +1 | 2% |
+| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | State Mint (Civic) | +1 | 1% |
+| [Aspiring Politician](/Tarnholm/ris-wiki/wiki/traits-a#aspiring-politician) | State Mint (Civic) | +1 | 3% |
+| [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) | State Mint (Civic) | +1 | 3% |
+| [Epistates Komes](/Tarnholm/ris-wiki/wiki/traits-e#epistates-komes) | State Mint (Civic) | +1 | 2% |
+| [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible) | State Mint (Civic) | +1 | 1% |
+| [Ioeutes](/Tarnholm/ris-wiki/wiki/traits-i#ioeutes) | State Mint (Civic) | +1 | 3% |
+| [Mildly Extravagant](/Tarnholm/ris-wiki/wiki/traits-m#mildly-extravagant) | State Mint (Civic) | +1 | 3% |
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | State Mint (Civic) | +1 | 40% |
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Great Mint (Civic) | +2 | 50% |
+| [Strikes His Own Coins](/Tarnholm/ris-wiki/wiki/traits-s#strikes-his-own-coins) | State Mint (Civic) | +1 | 10% |
+| [Understanding of Logistics](/Tarnholm/ris-wiki/wiki/traits-u#understanding-of-logistics) | State Mint (Civic) | +1 | 1% |
+| [Understanding of Strategy](/Tarnholm/ris-wiki/wiki/traits-u#understanding-of-strategy) | State Mint (Civic) | +1 | 1% |
+| [Understands Mathematics](/Tarnholm/ris-wiki/wiki/traits-u#understands-mathematics) | State Mint (Civic) | +1 | 3% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Accountant](/Tarnholm/ris-wiki/wiki/ancillaries-a#accountant) | State Mint (Civic) | 2% |
+| [Freeman Clerk](/Tarnholm/ris-wiki/wiki/ancillaries-f#freeman-clerk) | State Mint (Civic) | 3% |
+| [Numismatist](/Tarnholm/ris-wiki/wiki/ancillaries-n#numismatist) | State Mint (Civic) | 1% |
+| [Scribe Steward](/Tarnholm/ris-wiki/wiki/ancillaries-s#scribe-steward) | State Mint (Civic) or above | 4% |
+| [Treasurer](/Tarnholm/ris-wiki/wiki/ancillaries-t#treasurer) | State Mint (Civic) | 3% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

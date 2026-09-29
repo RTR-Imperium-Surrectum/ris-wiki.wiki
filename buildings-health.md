@@ -207,4 +207,57 @@ This huge monumental bathhouse is more than a place to get clean. Its a place wh
 
 - [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +4
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Sewers (Sanitation) or above | +3 | 100% |
+| [Agoranomos](/Tarnholm/ris-wiki/wiki/traits-a#agoranomos) | Public Baths (Sanitation) or above | +1 | 5% |
+| [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) | Great Bathhouse (Sanitation) or above | +1 | 1% |
+| [Gourmet of Life](/Tarnholm/ris-wiki/wiki/traits-g#gourmet-of-life) | Great Bathhouse (Sanitation) or above | +1 | 3% |
+| [Health-Conscious Governor](/Tarnholm/ris-wiki/wiki/traits-h#health-conscious-governor) | Sewers (Sanitation) or above | +1 | 100% |
+| [Likes a Flutter](/Tarnholm/ris-wiki/wiki/traits-l#likes-a-flutter) | Great Bathhouse (Sanitation) or above | +1 | 1% |
+| [Lover of Beauty](/Tarnholm/ris-wiki/wiki/traits-l#lover-of-beauty) | Great Bathhouse (Sanitation) or above | +1 | 3% |
+| [Loves the Baths](/Tarnholm/ris-wiki/wiki/traits-l#loves-the-baths) | above Sewers (Sanitation) | +1 | 1% |
+| [Mildly Extravagant](/Tarnholm/ris-wiki/wiki/traits-m#mildly-extravagant) | Great Bathhouse (Sanitation) or above | +1 | 3% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Public Baths (Sanitation) | +1 | 50% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Aqueduct (Sanitation) | +1 | 40% |
+
+### Retinue
+
+<details>
+<summary>All the retinue members (25)</summary>
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Asclepiades](/Tarnholm/ris-wiki/wiki/ancillaries-a#asclepiades) | Sewers (Sanitation) or above | 40% |
+| [Beautician](/Tarnholm/ris-wiki/wiki/ancillaries-b#beautician) | Public Baths (Sanitation) or above | 2% |
+| [Chirugeon](/Tarnholm/ris-wiki/wiki/ancillaries-c#chirugeon) | Public Baths (Sanitation) or above | 1–2% |
+| [Concubine](/Tarnholm/ris-wiki/wiki/ancillaries-c#concubine) | Public Baths (Sanitation) or above | 2% |
+| [Debt Slave](/Tarnholm/ris-wiki/wiki/ancillaries-d#debt-slave) | Great Bathhouse (Sanitation) or above | 2% |
+| [Equestrian](/Tarnholm/ris-wiki/wiki/ancillaries-e#equestrian) | Sewers (Sanitation) or above | 2% |
+| [Equestrian](/Tarnholm/ris-wiki/wiki/ancillaries-e#equestrian) | Public Baths (Sanitation) or above | 2% |
+| [Gardener](/Tarnholm/ris-wiki/wiki/ancillaries-g#gardener) | Sewers (Sanitation) or above | 2% |
+| [Hydraulic Engineer](/Tarnholm/ris-wiki/wiki/ancillaries-h#hydraulic-engineer) | Sewers (Sanitation) or above | 1% |
+| [Iunius Pennus](/Tarnholm/ris-wiki/wiki/ancillaries-i#iunius-pennus) | Aqueduct (Sanitation) or above | 20% |
+| [Kleitomachos](/Tarnholm/ris-wiki/wiki/ancillaries-k#kleitomachos) | Public Baths (Sanitation) or above | 40% |
+| [Lutatius Catulus](/Tarnholm/ris-wiki/wiki/ancillaries-l#lutatius-catulus) | Great Bathhouse (Sanitation) or above | 20% |
+| [Marcus Terentius Varro](/Tarnholm/ris-wiki/wiki/ancillaries-m#marcus-terentius-varro) | Great Bathhouse (Sanitation) or above | 40% |
+| [Mystic](/Tarnholm/ris-wiki/wiki/ancillaries-m#mystic) | Public Baths (Sanitation) or above | 2% |
+| [Persian Physician](/Tarnholm/ris-wiki/wiki/ancillaries-p#persian-physician) | Great Bathhouse (Sanitation) or above | 1% |
+| [Persian Surgeon](/Tarnholm/ris-wiki/wiki/ancillaries-p#persian-surgeon) | Great Bathhouse (Sanitation) or above | 2% |
+| [Physician](/Tarnholm/ris-wiki/wiki/ancillaries-p#physician) | Public Baths (Sanitation) or above | 2% |
+| [Ptolemaic Farming Advisor](/Tarnholm/ris-wiki/wiki/ancillaries-p#ptolemaic-farming-advisor) | Sewers (Sanitation) or above | 1% |
+| [Renowned Courtesan](/Tarnholm/ris-wiki/wiki/ancillaries-r#renowned-courtesan) | Public Baths (Sanitation) or above | 4% |
+| [Runner](/Tarnholm/ris-wiki/wiki/ancillaries-r#runner) | Public Baths (Sanitation) or above | 2% |
+| [Surveyor](/Tarnholm/ris-wiki/wiki/ancillaries-s#surveyor) | Sewers (Sanitation) or above | 2% |
+| [Themison of Laodicea](/Tarnholm/ris-wiki/wiki/ancillaries-t#themison-of-laodicea) | Sewers (Sanitation) or above | 40% |
+| [Urban Planner](/Tarnholm/ris-wiki/wiki/ancillaries-u#urban-planner) | Aqueduct (Sanitation) or above | 1% |
+| [Wine Steward](/Tarnholm/ris-wiki/wiki/ancillaries-w#wine-steward) | Great Bathhouse (Sanitation) | 2% |
+| [Wrestler](/Tarnholm/ris-wiki/wiki/ancillaries-w#wrestler) | Public Baths (Sanitation) or above | 2% |
+
+</details>
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

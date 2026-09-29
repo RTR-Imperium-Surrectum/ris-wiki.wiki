@@ -149,4 +149,20 @@ This has become the land where incense travels far and wide, filling foreign lan
 - +2 population growth
 - +4 public order (happiness)
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Incense Resin Collectors (Urban) or above | +1 | 80–100% |
+| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Incense Resin Collectors (Urban) or above | +1 | 80% |
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Incense Resin Collectors (Urban) or above | +1, +2 | 25–100% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Incense Trader](/Tarnholm/ris-wiki/wiki/ancillaries-i#incense-trader) | Incense Resin Collectors (Urban) or above | 1% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

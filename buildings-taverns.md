@@ -123,4 +123,35 @@ A noble warlord should always be generous to his men and reward their loyal serv
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) | Tavern (Leisure) or above | +1 | 1% |
+| [Immoral](/Tarnholm/ris-wiki/wiki/traits-i#immoral) | Tavern (Leisure) or above | +1 | 1% |
+| [Likes a Flutter](/Tarnholm/ris-wiki/wiki/traits-l#likes-a-flutter) | Tavern (Leisure) or above | +1 | 1–5% |
+| [Naturally Funny](/Tarnholm/ris-wiki/wiki/traits-n#naturally-funny) | Tavern (Leisure) or above | +1 | 1% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Tavern (Leisure) | +1 | 30% |
+| [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) | Tavern (Leisure) or above | +1 | 1–5% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Bard](/Tarnholm/ris-wiki/wiki/ancillaries-b#bard) | Feasting Hall (Leisure) or above | 2% |
+| [Clueless Pawn](/Tarnholm/ris-wiki/wiki/ancillaries-c#clueless-pawn) | Tavern (Leisure) or above | 2% |
+| [Dancer](/Tarnholm/ris-wiki/wiki/ancillaries-d#dancer-dancer2) | Feasting Hall (Leisure) | 3% |
+| [Drinking Companion](/Tarnholm/ris-wiki/wiki/ancillaries-d#drinking-companion) | Tavern (Leisure) or above | 3% |
+| [Epic Composer](/Tarnholm/ris-wiki/wiki/ancillaries-e#epic-composer) | Feasting Hall (Leisure) | 2% |
+| [Long Separated Friend](/Tarnholm/ris-wiki/wiki/ancillaries-l#long-separated-friend) | Tavern (Leisure) or above | 2% |
+| [Lore Keeper](/Tarnholm/ris-wiki/wiki/ancillaries-l#lore-keeper) | Feasting Hall (Leisure) or above | 2% |
+| [Old Battle Companion](/Tarnholm/ris-wiki/wiki/ancillaries-o#old-battle-companion) | Tavern (Leisure) or above | 2% |
+| [Phaedimus of Bisanthe](/Tarnholm/ris-wiki/wiki/ancillaries-p#phaedimus-of-bisanthe) | Feasting Hall (Leisure) | 40% |
+| [Slubberdegullion](/Tarnholm/ris-wiki/wiki/ancillaries-s#slubberdegullion) | Tavern (Leisure) or above | 1% |
+| [Sotades](/Tarnholm/ris-wiki/wiki/ancillaries-s#sotades) | Feasting Hall (Leisure) | 40% |
+| [Trusted Drinking Companion](/Tarnholm/ris-wiki/wiki/ancillaries-t#trusted-drinking-companion) | Tavern (Leisure) or above | 2% |
+| [Vates](/Tarnholm/ris-wiki/wiki/ancillaries-v#vates) | Feasting Hall (Leisure) or above | 2% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

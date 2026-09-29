@@ -112,4 +112,19 @@ In the extensive Dyeworks, skilled artisans practice their secrets of hue and sa
 - +6 taxable income
 - (Faction) Textile industries (tier 2-3) gain +10% trade, on tier 3 textiles 'regular' dyes can stack with purple dye
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Dyes Collectors (Urban) or above | +1 | 80–100% |
+| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Dyes Collectors (Urban) or above | +1 | 80% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Dye Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-d#dye-merchant) | Dyes Collectors (Urban) or above | 1% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

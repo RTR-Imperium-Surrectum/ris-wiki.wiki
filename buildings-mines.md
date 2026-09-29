@@ -222,4 +222,22 @@ Tip: To see the actual profit put this building in the building queue (and only 
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Engineer](/Tarnholm/ris-wiki/wiki/traits-e#engineer) | Mines (Industry) or above | +1 | 3% |
+| [Miner](/Tarnholm/ris-wiki/wiki/traits-m#miner) | Mines (Industry) or above | +1 | 3% |
+| [Negotiatores - Local Lender](/Tarnholm/ris-wiki/wiki/traits-n#negotiatores-local-lender) | Mines (Industry) or above | +1 | 2% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Geomancer](/Tarnholm/ris-wiki/wiki/ancillaries-g#geomancer) | Mines (Industry) or above | 3% |
+| [Goldsmith](/Tarnholm/ris-wiki/wiki/ancillaries-g#goldsmith) | Mines (Industry) or above | 1% |
+| [Mining Engineer](/Tarnholm/ris-wiki/wiki/ancillaries-m#mining-engineer) | Mines (Industry) or above | 2% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

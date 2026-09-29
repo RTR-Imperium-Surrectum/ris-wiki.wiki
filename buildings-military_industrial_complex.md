@@ -185,4 +185,64 @@ Unit recruitment requires more than just these barracks. To recruit units from y
 
 > **Excludes:** building this rules out Local Garrisons. Choose deliberately: this is not reversible by demolition in every case.
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Barracks and Armoury | +1 | 50% |
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Barracks and Foundry Complex | +2 | 60% |
+| [Tamias](/Tarnholm/ris-wiki/wiki/traits-t#tamias) | Basic Armoury or above | +2 | 12% |
+
+### Retinue
+
+<details>
+<summary>All the retinue members (40)</summary>
+
+| Member | Building |Chance |
+|---|---|---:|
+| ["The Companion" Instructor](/Tarnholm/ris-wiki/wiki/ancillaries-t#the-companion-instructor) | Barracks and Armoury or above | 1% |
+| [Armourer](/Tarnholm/ris-wiki/wiki/ancillaries-a#armourer) | Barracks and Armoury or above | 2% |
+| [Beastmaster](/Tarnholm/ris-wiki/wiki/ancillaries-b#beastmaster) | Barracks and Armoury or above | 2% |
+| [Bodyguard](/Tarnholm/ris-wiki/wiki/ancillaries-b#bodyguard) | Barracks and Armoury or above | 2% |
+| [Cook](/Tarnholm/ris-wiki/wiki/ancillaries-c#cook) | Barracks and Armoury or above | 2% |
+| [Famous Warrior](/Tarnholm/ris-wiki/wiki/ancillaries-f#famous-warrior) | Barracks and Armoury or above | 2% |
+| [Foodtaster](/Tarnholm/ris-wiki/wiki/ancillaries-f#foodtaster) | Barracks and Armoury or above | 2% |
+| [Galloper](/Tarnholm/ris-wiki/wiki/ancillaries-g#galloper) | Barracks and Armoury or above | 2% |
+| [Marcus Vitruvius Pollio](/Tarnholm/ris-wiki/wiki/ancillaries-m#marcus-vitruvius-pollio) | Basic Armoury or above | 40% |
+| [Master of Archers](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-of-archers) | Basic Armoury or above | 1% |
+| [Master of Archers](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-of-archers) | Barracks and Armoury or above | 2% |
+| [Master of Horse](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-of-horse) | Barracks and Armoury or above | 2% |
+| [Military Engineer](/Tarnholm/ris-wiki/wiki/ancillaries-m#military-engineer) | Basic Armoury or above | 4% |
+| [Mistress](/Tarnholm/ris-wiki/wiki/ancillaries-m#mistress) | Barracks and Armoury or above | 2% |
+| [Over-Protective Nanny](/Tarnholm/ris-wiki/wiki/ancillaries-o#over-protective-nanny) | Barracks and Armoury or above | 1% |
+| [Palatine Guard](/Tarnholm/ris-wiki/wiki/ancillaries-p#palatine-guard) | Barracks and Armoury | 3% |
+| [Priest of Aram](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 7% |
+| [Priest of Ares](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Priest of Astarte](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Priest of Cybele](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 7% |
+| [Priest of Dioscuri](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Priest of Hayk](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 7% |
+| [Priest of Herakles](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Priest of Hermes](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Priest of Khursun](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 10% |
+| [Priest of Mars](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 7% |
+| [Priest of Mehr](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 10% |
+| [Priest of Nemesis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Priest of Tork Angegh](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 7% |
+| [Priest of Zalmoxis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 10% |
+| [Priest of Zeus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 7% |
+| [Priestess of Athena](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Priestess of Eirene](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Priestess of Hebe](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Priestess of Hera](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Priestess of Persephone](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Barracks and Armoury or above | 2% |
+| [Quartermaster](/Tarnholm/ris-wiki/wiki/ancillaries-q#quartermaster) | Basic Armoury or above | 2% |
+| [Quartermaster](/Tarnholm/ris-wiki/wiki/ancillaries-q#quartermaster) | Barracks and Armoury or above | 2% |
+| [Scout](/Tarnholm/ris-wiki/wiki/ancillaries-s#scout) | Barracks and Armoury or above | 2% |
+| [Steppe Archer](/Tarnholm/ris-wiki/wiki/ancillaries-s#steppe-archer) | Basic Armoury or above | 1% |
+
+</details>
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

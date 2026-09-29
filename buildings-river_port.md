@@ -87,4 +87,12 @@ The growth of fluvial trade led the Romans to improve their infrastructure. The 
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Publicani - Minority Share Tax Farmer](/Tarnholm/ris-wiki/wiki/traits-p#publicani-minority-share-tax-farmer) | River Ports or above | +1 | 15% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

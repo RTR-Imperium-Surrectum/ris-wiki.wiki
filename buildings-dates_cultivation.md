@@ -130,4 +130,14 @@ The workers toil, the palms sway, and the wealth flows in. Just don’t let the 
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Date Palm Plantation (Rural) or above | +1 | 80–100% |
+| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Date Palm Plantation (Rural) or above | +1 | 80% |
+| [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) | Date Palm Plantation (Rural) or above | +1 | 50% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

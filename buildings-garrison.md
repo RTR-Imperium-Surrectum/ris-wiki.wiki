@@ -156,4 +156,19 @@ More than simple defenses, these camps impose order upon the local populace. Wat
 
 > **Excludes:** building this rules out Training Grounds. Choose deliberately: this is not reversible by demolition in every case.
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Local Garrisons or above | +1 | 40% |
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Permanent Military Garrisons | +2 | 50% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Garrison Commander](/Tarnholm/ris-wiki/wiki/ancillaries-g#garrison-commander) | Local Garrisons or above | 1% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

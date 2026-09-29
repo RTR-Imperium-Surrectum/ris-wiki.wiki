@@ -206,4 +206,13 @@ Costs in denarii, build time in turns.
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Farms+3 | +1, +2 | 25–100% |
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Farms+4 | +1, +2 | 25–100% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -126,4 +126,16 @@ For with every hoofbeat, these horses bring prestige, power, and profit to the e
 
 </details>
 
+## Traits and retinue
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Beastmaster](/Tarnholm/ris-wiki/wiki/ancillaries-b#beastmaster) | Horse Trainer (Rural) or above | 1% |
+| [Galloper](/Tarnholm/ris-wiki/wiki/ancillaries-g#galloper) | Horse Trainer (Rural) or above | 2% |
+| [Horse Breeder](/Tarnholm/ris-wiki/wiki/ancillaries-h#horse-breeder) | Horse Trainer (Rural) or above | 2% |
+| [Horse Trader](/Tarnholm/ris-wiki/wiki/ancillaries-h#horse-trader) | Horse Trainer (Rural) or above | 2–5% |
+| [Trusty Steed](/Tarnholm/ris-wiki/wiki/ancillaries-t#trusty-steed) | Horse Trainer (Rural) or above | 2% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

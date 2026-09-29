@@ -190,4 +190,42 @@ There's always an excuse to put on some kind of show too: games to influence loc
 
 - [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +8
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) | Arena (Leisure) or above | +1 | 1% |
+| [Champion of the Plebs](/Tarnholm/ris-wiki/wiki/traits-c#champion-of-the-plebs) | Colosseum (Leisure) | +1 | 60% |
+| [Eutaksian](/Tarnholm/ris-wiki/wiki/traits-e#eutaksian) | Arena (Leisure) | +1 | 60% |
+| [Gladiatorial Fan](/Tarnholm/ris-wiki/wiki/traits-g#gladiatorial-fan) | Wooden Arena (Leisure) or above | +1 | 100% |
+| [Gymnasiarches](/Tarnholm/ris-wiki/wiki/traits-g#gymnasiarches) | Arena (Leisure) | +1 | 2% |
+| [Immoral](/Tarnholm/ris-wiki/wiki/traits-i#immoral) | Arena (Leisure) or above | +1 | 1% |
+| [Likes a Flutter](/Tarnholm/ris-wiki/wiki/traits-l#likes-a-flutter) | Arena (Leisure) or above | +1 | 1% |
+| [Naturally Funny](/Tarnholm/ris-wiki/wiki/traits-n#naturally-funny) | Arena (Leisure) or above | +1 | 1% |
+| [Pezon Taksies](/Tarnholm/ris-wiki/wiki/traits-p#pezon-taksies) | Arena (Leisure) | +1 | 50% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Arena (Leisure) | +1 | 50% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Amphitheatre (Leisure) | +1 | 30–100% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Colosseum (Leisure) | +1 | 40–100% |
+| [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) | Arena (Leisure) or above | +1 | 1% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Actor](/Tarnholm/ris-wiki/wiki/ancillaries-a#actor) | Arena (Leisure) or above | 2% |
+| [Animal Trader](/Tarnholm/ris-wiki/wiki/ancillaries-a#animal-trader) | Arena (Leisure) or above | 2% |
+| [Comedian](/Tarnholm/ris-wiki/wiki/ancillaries-c#comedian) | Arena (Leisure) or above | 2% |
+| [Editor](/Tarnholm/ris-wiki/wiki/ancillaries-e#editor) | Arena (Leisure) or above | 1% |
+| [Famous Athlete](/Tarnholm/ris-wiki/wiki/ancillaries-f#famous-athlete) | Wooden Arena (Leisure) or above | 1% |
+| [Gladiator](/Tarnholm/ris-wiki/wiki/ancillaries-g#gladiator) | Amphitheatre (Leisure) or above | 4% |
+| [Gladiator Bodyguard](/Tarnholm/ris-wiki/wiki/ancillaries-g#gladiator-bodyguard) | Amphitheatre (Leisure) or above | 2% |
+| [Herald](/Tarnholm/ris-wiki/wiki/ancillaries-h#herald) | Colosseum (Leisure) | 3% |
+| [Lanista](/Tarnholm/ris-wiki/wiki/ancillaries-l#lanista) | Arena (Leisure) or above | 1% |
+| [Lanista](/Tarnholm/ris-wiki/wiki/ancillaries-l#lanista) | Colosseum (Leisure) | 4% |
+| [Pet Lion](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-lion) | Amphitheatre (Leisure) or above | 3% |
+| [Playwright](/Tarnholm/ris-wiki/wiki/ancillaries-p#playwright) | Arena (Leisure) or above | 2% |
+| [Poet](/Tarnholm/ris-wiki/wiki/ancillaries-p#poet) | Arena (Leisure) or above | 2% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

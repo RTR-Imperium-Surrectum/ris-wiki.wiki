@@ -154,4 +154,19 @@ The bees may be small, but their impact is mighty, they’ve made this region fa
 - +10 taxable income
 - (Capital) Population growth bonus per turn (1%) and public order (10%) due to health
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Beekepers (Rural) or above | +1 | 80–100% |
+| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Beekepers (Rural) or above | +1 | 80% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Herbalist](/Tarnholm/ris-wiki/wiki/ancillaries-h#herbalist-herbalist) | Mead Brewer (Rural) or above | 2% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

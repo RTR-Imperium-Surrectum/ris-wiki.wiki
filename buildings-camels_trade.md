@@ -121,4 +121,13 @@ A good camel from this farm means wealth and comfort for those who brave the dun
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Camel Herd (Rural) or above | +1 | 80–100% |
+| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Camel Herd (Rural) or above | +1 | 80% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

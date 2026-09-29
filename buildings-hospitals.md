@@ -125,4 +125,69 @@ Historically, the establishment of the Asclepieion at Rome was also triggered by
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Feeling Poorly](/Tarnholm/ris-wiki/wiki/traits-f#feeling-poorly) | Physician's Clinics (Healing) or above | −1 | 1% |
+| [Fruitful](/Tarnholm/ris-wiki/wiki/traits-f#fruitful) | Local Healer (Healing) or above | +1 | 1% |
+| [Fruitful](/Tarnholm/ris-wiki/wiki/traits-f#fruitful) | Physician's Clinics (Healing) or above | +1 | 5% |
+| [Healthy](/Tarnholm/ris-wiki/wiki/traits-h#healthy) | Local Healer (Healing) or above | +1 | 1% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Local Healer (Healing) | +1 | 50% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Physician's Clinics (Healing) | +1 | 50–100% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Healing Sanctuary (Healing) | +1, +2 | 50–100% |
+
+### Retinue
+
+<details>
+<summary>All the retinue members (41)</summary>
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Beautician](/Tarnholm/ris-wiki/wiki/ancillaries-b#beautician) | Local Healer (Healing) or above | 2% |
+| [Brehon](/Tarnholm/ris-wiki/wiki/ancillaries-b#brehon) | Physician's Clinics (Healing) or above | 2% |
+| [Chirugeon](/Tarnholm/ris-wiki/wiki/ancillaries-c#chirugeon) | Physician's Clinics (Healing) or above | 1% |
+| [Chirugeon](/Tarnholm/ris-wiki/wiki/ancillaries-c#chirugeon) | Healing Sanctuary (Healing) or above | 1% |
+| [Doctor](/Tarnholm/ris-wiki/wiki/ancillaries-d#doctor) | Local Healer (Healing) or above | 2% |
+| [Doctor](/Tarnholm/ris-wiki/wiki/ancillaries-d#doctor) | Healing Sanctuary (Healing) or above | 1% |
+| [Druid](/Tarnholm/ris-wiki/wiki/ancillaries-d#druid) | Local Healer (Healing) or above | 3% |
+| [Healer](/Tarnholm/ris-wiki/wiki/ancillaries-h#healer) | Local Healer (Healing) or above | 2% |
+| [Herbalist](/Tarnholm/ris-wiki/wiki/ancillaries-h#herbalist-herbalist) | Local Healer (Healing) or above | 2% |
+| [Hillel the Elder](/Tarnholm/ris-wiki/wiki/ancillaries-h#hillel-the-elder) | Physician's Clinics (Healing) or above | 3% |
+| [Master Embalmer](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-embalmer) | Physician's Clinics (Healing) | 3% |
+| [Mysterious “Physician”](/Tarnholm/ris-wiki/wiki/ancillaries-m#mysterious-physician) | Local Healer (Healing) or above | 1% |
+| [Nicander](/Tarnholm/ris-wiki/wiki/ancillaries-n#nicander) | Physician's Clinics (Healing) or above | 20–80% |
+| [Persian Physician](/Tarnholm/ris-wiki/wiki/ancillaries-p#persian-physician) | Physician's Clinics (Healing) or above | 1% |
+| [Persian Surgeon](/Tarnholm/ris-wiki/wiki/ancillaries-p#persian-surgeon) | Physician's Clinics (Healing) or above | 2% |
+| [Phoenician Physician](/Tarnholm/ris-wiki/wiki/ancillaries-p#phoenician-physician) | Physician's Clinics (Healing) or above | 1% |
+| [Physician](/Tarnholm/ris-wiki/wiki/ancillaries-p#physician) | Local Healer (Healing) or above | 2% |
+| [Physician](/Tarnholm/ris-wiki/wiki/ancillaries-p#physician) | Physician's Clinics (Healing) or above | 2–4% |
+| [Physician](/Tarnholm/ris-wiki/wiki/ancillaries-p#physician) | Healing Sanctuary (Healing) or above | 1% |
+| [Priest of Airyaman](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
+| [Priest of Apollo](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
+| [Priest of Apollo](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Physician's Clinics (Healing) or above | 2% |
+| [Priest of Aralez](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
+| [Priest of Asklepios](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 2–7% |
+| [Priest of Asklepios](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Physician's Clinics (Healing) or above | 7% |
+| [Priest of Benelus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
+| [Priest of Derzelas](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 2–7% |
+| [Priest of Endovelicus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
+| [Priest of Eshmun](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
+| [Priest of Eshmun](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Physician's Clinics (Healing) or above | 2% |
+| [Priest of Goetosyrus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
+| [Priest of Imhotep](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Physician's Clinics (Healing) or above | 2–7% |
+| [Priestess of Brigantia](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
+| [Priestess of Hera](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Physician's Clinics (Healing) or above | 2% |
+| [Priestess of Juno](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Physician's Clinics (Healing) or above | 7% |
+| [Priestess of Ostara](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Local Healer (Healing) or above | 7% |
+| [Pythia](/Tarnholm/ris-wiki/wiki/ancillaries-p#pythia) | Physician's Clinics (Healing) or above | 1% |
+| [Vates](/Tarnholm/ris-wiki/wiki/ancillaries-v#vates) | Physician's Clinics (Healing) or above | 2% |
+| [Wise Woman](/Tarnholm/ris-wiki/wiki/ancillaries-w#wise-woman) | Physician's Clinics (Healing) or above | 2% |
+| [Witch](/Tarnholm/ris-wiki/wiki/ancillaries-w#witch) | Physician's Clinics (Healing) or above | 1–3% |
+| [Yose ben Yoezer](/Tarnholm/ris-wiki/wiki/ancillaries-y#yose-ben-yoezer) | Physician's Clinics (Healing) or above | 3% |
+
+</details>
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

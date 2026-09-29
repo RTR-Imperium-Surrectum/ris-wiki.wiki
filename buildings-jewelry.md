@@ -194,4 +194,21 @@ This region now supplies your capital with the most elaborated pieces of jewellr
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Jewellery Crafter (Industry) or above | +1 | 80–100% |
+| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Jewellery Crafter (Industry) or above | +1 | 80% |
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Jewellery Crafter (Industry) or above | +1 | 25–100% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Amber Trader](/Tarnholm/ris-wiki/wiki/ancillaries-a#amber-trader) | Jewellery Crafter (Industry) or above | 2% |
+| [Specialized Artisan](/Tarnholm/ris-wiki/wiki/ancillaries-s#specialized-artisan) | Artisan Jeweller (Industry) or above | 2% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

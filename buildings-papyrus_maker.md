@@ -141,4 +141,13 @@ In every scroll, there’s a bit of your empire, and with every shipment, wealth
 - +2 public order (law)
 - (Faction) Additional law bonus for law courts (tier 2-3) and Academies (tier 2-3)(does not stack with parchment bonus)
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Small Papyrus Plantation (Rural) or above | +1 | 80–100% |
+| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Small Papyrus Plantation (Rural) or above | +1 | 80% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

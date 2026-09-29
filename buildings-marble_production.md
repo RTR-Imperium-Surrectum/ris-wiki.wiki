@@ -155,4 +155,13 @@ And the capital? It stands taller, its halls clad in marble that reflects the gl
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Enjoys Luxury](/Tarnholm/ris-wiki/wiki/traits-e#enjoys-luxury) | Marble Exports (Industry) | +1 | 40% |
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Marble Pit (Industry) or above | +1 | 25–100% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

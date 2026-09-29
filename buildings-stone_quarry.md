@@ -165,4 +165,12 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 
 </details>
 
+## Traits and retinue
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Geometer](/Tarnholm/ris-wiki/wiki/ancillaries-g#geometer) | Stone Quarry (Industry) or above | 3% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

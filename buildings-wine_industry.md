@@ -149,4 +149,21 @@ The wine may go, but the prosperity stays, and that’s a trade the locals are m
 - +3 trade income
 - +1 public order (happiness)
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Grape Orchards (Rural) or above | +1 | 80–100% |
+| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Grape Orchards (Rural) or above | +1 | 80% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Brewer](/Tarnholm/ris-wiki/wiki/ancillaries-b#brewer) | Grape Orchards (Rural) or below | 4% |
+| [Brewer](/Tarnholm/ris-wiki/wiki/ancillaries-b#brewer) | Grape Orchards (Rural) or above | 4% |
+| [Wine Trader](/Tarnholm/ris-wiki/wiki/ancillaries-w#wine-trader) | Grape Orchards (Rural) or above | 2% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

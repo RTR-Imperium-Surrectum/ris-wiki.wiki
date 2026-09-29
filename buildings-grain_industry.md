@@ -140,4 +140,37 @@ Archaeological research conducted in Britain identified five different kinds of 
 
 </details>
 
+## Traits and retinue
+
+### Retinue
+
+<details>
+<summary>All the retinue members (21)</summary>
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Brewer](/Tarnholm/ris-wiki/wiki/ancillaries-b#brewer) | Brewing Quarter (Urban) or above | 2% |
+| [Cook](/Tarnholm/ris-wiki/wiki/ancillaries-c#cook) | Brewing Quarter (Urban) or above | 2% |
+| [Courtesan](/Tarnholm/ris-wiki/wiki/ancillaries-c#courtesan) | Brewing Quarter (Urban) or above | 4% |
+| [Dancer](/Tarnholm/ris-wiki/wiki/ancillaries-d#dancer) | Brewing Quarter (Urban) or above | 4% |
+| [Drinking Companion](/Tarnholm/ris-wiki/wiki/ancillaries-d#drinking-companion) | Brewing Quarter (Urban) | 3% |
+| [Idiot Savant](/Tarnholm/ris-wiki/wiki/ancillaries-i#idiot-savant) | Brewing Quarter (Urban) or above | 1% |
+| [Lur Players](/Tarnholm/ris-wiki/wiki/ancillaries-l#lur-players) | Brewing Quarter (Urban) or above | 2% |
+| [Musician](/Tarnholm/ris-wiki/wiki/ancillaries-m#musician) | Brewing Quarter (Urban) or above | 2% |
+| [Oracle](/Tarnholm/ris-wiki/wiki/ancillaries-o#oracle) | Brewing Quarter (Urban) or above | 2% |
+| [Priest of Anahit](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
+| [Priest of Bacchus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
+| [Priest of Bes](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
+| [Priest of Dionysus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7–10% |
+| [Priest of Dionysus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
+| [Priest of Haoma](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
+| [Priest of Osiris](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
+| [Priest of Phol](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
+| [Priest of Sucellus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Brewing Quarter (Urban) or above | 7% |
+| [Titus Maccius Plautus](/Tarnholm/ris-wiki/wiki/ancillaries-t#titus-maccius-plautus) | Brewing Quarter (Urban) or above | 80% |
+| [Vates](/Tarnholm/ris-wiki/wiki/ancillaries-v#vates) | Brewing Quarter (Urban) or above | 2% |
+| [Wine Steward](/Tarnholm/ris-wiki/wiki/ancillaries-w#wine-steward) | Brewing Quarter (Urban) or above | 2% |
+
+</details>
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

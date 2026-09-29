@@ -203,4 +203,67 @@ In these great halls many legal matters are considered and rendered judgement up
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Acquitted of All Charges](/Tarnholm/ris-wiki/wiki/traits-a#acquitted-of-all-charges) | Magistrates' Court (Civic) or above | +1, +2, +3 | 100% |
+| [Burdened with Debt](/Tarnholm/ris-wiki/wiki/traits-b#burdened-with-debt) | Magistrates' Court (Civic) or above | +5, +10, +15 | 100% |
+| [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devout) | Magistrates' Court (Civic) or above | +1 | 1–2% |
+| [Impartial Judge](/Tarnholm/ris-wiki/wiki/traits-i#impartial-judge) | Magistrates' Court (Civic) or above | +1 | 2% |
+| [Insensitive Ruler](/Tarnholm/ris-wiki/wiki/traits-i#insensitive-ruler) | Magistrates' Court (Civic) or above | +1 | 2% |
+| [Judgemental](/Tarnholm/ris-wiki/wiki/traits-j#judgemental) | Magistrates' Court (Civic) or above | +1 | 2% |
+| [Lawyer](/Tarnholm/ris-wiki/wiki/traits-l#lawyer) | Magistrates' Court (Civic) | +1 | 5% |
+| [Lawyer](/Tarnholm/ris-wiki/wiki/traits-l#lawyer) | Court of Law (Civic) | +1 | 10% |
+| [Lawyer](/Tarnholm/ris-wiki/wiki/traits-l#lawyer) | Magnificent Court of Law (Civic) | +1 | 15% |
+| [Light Senatorial Fine](/Tarnholm/ris-wiki/wiki/traits-l#light-senatorial-fine) | Magistrates' Court (Civic) or above | +1, +2, +3, +4, +5, +6 | 100% |
+| [Moderate Drinker](/Tarnholm/ris-wiki/wiki/traits-m#moderate-drinker) | Magistrates' Court (Civic) or above | +1 | 5% |
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Magistrates' Court (Civic) or above | +1 | 30% |
+| [Punisher Judge](/Tarnholm/ris-wiki/wiki/traits-p#punisher-judge) | Magistrates' Court (Civic) or above | +1 | 2% |
+| [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) | Magistrates' Court (Civic) or above | +1 | 2% |
+| [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) | Magistrates' Court (Civic) or above | +1 | 1% |
+
+### Retinue
+
+<details>
+<summary>All the retinue members (31)</summary>
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Brehon](/Tarnholm/ris-wiki/wiki/ancillaries-b#brehon) | Magistrates' Court (Civic) or above | 2% |
+| [Carpenter](/Tarnholm/ris-wiki/wiki/ancillaries-c#carpenter) | Magistrates' Court (Civic) or above | 2% |
+| [Corrupt Judge](/Tarnholm/ris-wiki/wiki/ancillaries-c#corrupt-judge) | Court of Law (Civic) or above | 4% |
+| [Dubious Judge](/Tarnholm/ris-wiki/wiki/ancillaries-d#dubious-judge) | Court of Law (Civic) or above | 4% |
+| [Judge](/Tarnholm/ris-wiki/wiki/ancillaries-j#judge) | Court of Law (Civic) or above | 3% |
+| [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer) | Magistrates' Court (Civic) or above | 2% |
+| [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer-lawyer) | Magistrates' Court (Civic) or above | 2% |
+| [Lictor](/Tarnholm/ris-wiki/wiki/ancillaries-l#lictor) | Court of Law (Civic) or above | 3% |
+| [Magician](/Tarnholm/ris-wiki/wiki/ancillaries-m#magician) | Magistrates' Court (Civic) or above | 3% |
+| [Priest of Aion](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Magistrates' Court (Civic) or above | 7% |
+| [Priest of Anacharsis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Court of Law (Civic) or above | 7% |
+| [Priest of Anubis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Court of Law (Civic) or above | 7% |
+| [Priest of Bashamin](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Magistrates' Court (Civic) or above | 7% |
+| [Priest of Cernunnos](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Magistrates' Court (Civic) or above | 7% |
+| [Priest of Esus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Court of Law (Civic) or above | 7% |
+| [Priest of Forsite](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Court of Law (Civic) or above | 7% |
+| [Priest of Helios](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Court of Law (Civic) or above | 7% |
+| [Priest of Horus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Magistrates' Court (Civic) or above | 7% |
+| [Priest of Mannus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Magistrates' Court (Civic) or above | 7% |
+| [Priest of Mot](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Magistrates' Court (Civic) or above | 7% |
+| [Priest of Papay](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Magistrates' Court (Civic) or above | 7% |
+| [Priest of Rashnu](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Court of Law (Civic) or above | 7% |
+| [Priest of Reue](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Court of Law (Civic) or above | 7% |
+| [Priest of Saturn](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Magistrates' Court (Civic) or above | 7% |
+| [Priest of Serapis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Magistrates' Court (Civic) or above | 7% |
+| [Priest of Set](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Court of Law (Civic) or above | 7% |
+| [Priest of Sraosha](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Magistrates' Court (Civic) or above | 7% |
+| [Priest of Zalmoxis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Magistrates' Court (Civic) or above | 7% |
+| [Priestess of Andrastea](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Court of Law (Civic) or above | 7% |
+| [Priestess of Justitia](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Court of Law (Civic) or above | 7% |
+| [Priestess of Naneh](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Court of Law (Civic) or above | 7% |
+
+</details>
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

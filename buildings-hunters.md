@@ -125,4 +125,26 @@ From sleek fox pelts to shaggy wolf hides and exotic panther skins, and from war
 
 </details>
 
+## Traits and retinue
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Beastmaster](/Tarnholm/ris-wiki/wiki/ancillaries-b#beastmaster) | Hunting Grounds (Rural) or above | 1% |
+| [Carpenter](/Tarnholm/ris-wiki/wiki/ancillaries-c#carpenter) | Hunting Grounds (Rural) or above | 2% |
+| [Hunting Dog](/Tarnholm/ris-wiki/wiki/ancillaries-h#hunting-dog) | Hunting Grounds (Rural) or above | 3% |
+| [Master Hunter](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-hunter) | Hunting Grounds (Rural) or above | 2% |
+| [Priest of Abnoba](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Hunting Grounds (Rural) or above | 7% |
+| [Priest of Anahita](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Hunting Grounds (Rural) or above | 7% |
+| [Priest of Aram](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Hunting Grounds (Rural) or above | 7% |
+| [Priest of Leipoxais](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Hunting Grounds (Rural) or above | 7% |
+| [Priestess of Artemis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Hunting Grounds (Rural) or above | 7% |
+| [Priestess of Bast](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Hunting Grounds (Rural) or above | 7% |
+| [Priestess of Bendis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Hunting Grounds (Rural) or above | 7% |
+| [Priestess of Diana](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Hunting Grounds (Rural) or above | 7% |
+| [Priestess of Holle](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Hunting Grounds (Rural) or above | 7% |
+| [Priestess of Neith](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Hunting Grounds (Rural) or above | 7% |
+| [Priestess of Trebaruna](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Hunting Grounds (Rural) or above | 7% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

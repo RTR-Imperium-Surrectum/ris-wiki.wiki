@@ -60,4 +60,21 @@ Historically, the mint was a source of wealth and control. The Ptolemies, for ex
 
 > **Excludes:** building this rules out Homeland at Homeland or above, State Mint (Civic). Choose deliberately: this is not reversible by demolition in every case.
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Local Mint (Civic) | +1 | 2% |
+| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Local Mint (Civic) | +1 | 1% |
+| [Aspiring Politician](/Tarnholm/ris-wiki/wiki/traits-a#aspiring-politician) | Local Mint (Civic) | +1 | 3% |
+| [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) | Local Mint (Civic) | +1 | 3% |
+| [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible) | Local Mint (Civic) | +1 | 1% |
+| [Mildly Extravagant](/Tarnholm/ris-wiki/wiki/traits-m#mildly-extravagant) | Local Mint (Civic) | +1 | 3% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Local Mint (Civic) | +1 | 40% |
+| [Understanding of Logistics](/Tarnholm/ris-wiki/wiki/traits-u#understanding-of-logistics) | Local Mint (Civic) | +1 | 1% |
+| [Understanding of Strategy](/Tarnholm/ris-wiki/wiki/traits-u#understanding-of-strategy) | Local Mint (Civic) | +1 | 1% |
+| [Understands Mathematics](/Tarnholm/ris-wiki/wiki/traits-u#understands-mathematics) | Local Mint (Civic) | +1 | 3% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -174,4 +174,23 @@ Some regions are so fertile that they produce grain in abundance. Exporting exce
 
 > **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately: this is not reversible by demolition in every case.
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Negotiatores - Local Lender](/Tarnholm/ris-wiki/wiki/traits-n#negotiatores-local-lender) | Large Grain Imports (Food trade) | +1 | 5% |
+| [Negotiatores - Local Lender](/Tarnholm/ris-wiki/wiki/traits-n#negotiatores-local-lender) | Huge Grain Import Network (Food trade) | +1 | 5% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Grain Imports (Food trade) | +1 | 60% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Huge Grain Import Network (Food trade) | +2 | 60% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Grain Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-g#grain-merchant) | Large Grain Imports (Food trade) or above | 1–2% |
+| [Grain Speculator](/Tarnholm/ris-wiki/wiki/ancillaries-g#grain-speculator) | Large Grain Imports (Food trade) or above | 1% |
+| [Ptolemaic Farming Advisor](/Tarnholm/ris-wiki/wiki/ancillaries-p#ptolemaic-farming-advisor) | Large Grain Imports (Food trade) or above | 1% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

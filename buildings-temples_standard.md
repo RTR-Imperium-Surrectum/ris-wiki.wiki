@@ -653,4 +653,280 @@ The effects of this temple depend on your government and what faction built it. 
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) | Awesome Temple or above | +1 | 1% |
+| [Covetous](/Tarnholm/ris-wiki/wiki/traits-c#covetous) | Awesome Temple or above | +1 | 2% |
+| [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devout) | Awesome Temple or above | +1 | 1% |
+| [Gourmet of Life](/Tarnholm/ris-wiki/wiki/traits-g#gourmet-of-life) | Awesome Temple or above | +1 | 1–3% |
+| [Likes a Flutter](/Tarnholm/ris-wiki/wiki/traits-l#likes-a-flutter) | Awesome Temple or above | +1 | 1% |
+| [Lover of Beauty](/Tarnholm/ris-wiki/wiki/traits-l#lover-of-beauty) | Awesome Temple or above | +1 | 1–3% |
+| [Mildly Extravagant](/Tarnholm/ris-wiki/wiki/traits-m#mildly-extravagant) | Awesome Temple or above | +1 | 1–3% |
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Temple or above | +1 | 40% |
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Pantheion | +1 | 40% |
+| [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) | Temple or above | +1 | 100% |
+| [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#reverent) | Awesome Temple or above | +1 | 2% |
+| [Traditionalist](/Tarnholm/ris-wiki/wiki/traits-t#traditionalist) | Pantheion | +1 | 40% |
+
+### Retinue
+
+<details>
+<summary>All the retinue members (247)</summary>
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Apocalyptic Preacher](/Tarnholm/ris-wiki/wiki/ancillaries-a#apocalyptic-preacher) | Awesome Temple or above | 2% |
+| [Astrologer](/Tarnholm/ris-wiki/wiki/ancillaries-a#astrologer) | Awesome Temple or above | 2% |
+| [Astronomy Scholar](/Tarnholm/ris-wiki/wiki/ancillaries-a#astronomy-scholar) | Large Temple or above | 1% |
+| [Astronomy Scholar](/Tarnholm/ris-wiki/wiki/ancillaries-a#astronomy-scholar) | Awesome Temple or above | 1% |
+| [Barber of the Gods](/Tarnholm/ris-wiki/wiki/ancillaries-b#barber-of-the-gods) | Awesome Temple or above | 1% |
+| [Beautician](/Tarnholm/ris-wiki/wiki/ancillaries-b#beautician) | Awesome Temple or above | 4% |
+| [Brehon](/Tarnholm/ris-wiki/wiki/ancillaries-b#brehon) | Awesome Temple or above | 2% |
+| [Carpet Weaver](/Tarnholm/ris-wiki/wiki/ancillaries-c#carpet-weaver) | Awesome Temple or above | 2% |
+| [Carthaginian Flautist](/Tarnholm/ris-wiki/wiki/ancillaries-c#carthaginian-flautist) | Awesome Temple or above | 1% |
+| [Carthaginian High Priest](/Tarnholm/ris-wiki/wiki/ancillaries-c#carthaginian-high-priest) | Awesome Temple or above | 1% |
+| [Carthaginian High Priestess](/Tarnholm/ris-wiki/wiki/ancillaries-c#carthaginian-high-priestess) | Awesome Temple or above | 1% |
+| [Carthaginian Priestess](/Tarnholm/ris-wiki/wiki/ancillaries-c#carthaginian-priestess) | Awesome Temple or above | 1% |
+| [Cauldron](/Tarnholm/ris-wiki/wiki/ancillaries-c#cauldron) | Awesome Temple or above | 1–2% |
+| [Celtic Master Smith](/Tarnholm/ris-wiki/wiki/ancillaries-c#celtic-master-smith) | Awesome Temple or above | 1–2% |
+| [Druid](/Tarnholm/ris-wiki/wiki/ancillaries-d#druid) | Awesome Temple or above | 2–7% |
+| [Druid](/Tarnholm/ris-wiki/wiki/ancillaries-d#druid-druid2) | Awesome Temple or above | 2–7% |
+| [Elder Senator](/Tarnholm/ris-wiki/wiki/ancillaries-e#elder-senator) | Awesome Temple or above | 1% |
+| [Epic Composer](/Tarnholm/ris-wiki/wiki/ancillaries-e#epic-composer) | Awesome Temple or above | 1% |
+| [Fanatic](/Tarnholm/ris-wiki/wiki/ancillaries-f#fanatic) | Awesome Temple or above | 1% |
+| [Fisherman](/Tarnholm/ris-wiki/wiki/ancillaries-f#fisherman) | Awesome Temple or above | 2% |
+| [Foreign Affairs Scholar](/Tarnholm/ris-wiki/wiki/ancillaries-f#foreign-affairs-scholar) | Awesome Temple | 1% |
+| [Foreign Affairs Scholar](/Tarnholm/ris-wiki/wiki/ancillaries-f#foreign-affairs-scholar) | Awesome Temple or above | 1% |
+| [Foreign Affairs Scholar](/Tarnholm/ris-wiki/wiki/ancillaries-f#foreign-affairs-scholar-foreign-affair-scholar2) | Awesome Temple | 1% |
+| [Foreign Affairs Scholar](/Tarnholm/ris-wiki/wiki/ancillaries-f#foreign-affairs-scholar-foreign-affair-scholar2) | Awesome Temple or above | 1% |
+| [Freeman Clerk](/Tarnholm/ris-wiki/wiki/ancillaries-f#freeman-clerk) | Awesome Temple or above | 2% |
+| [Geometer](/Tarnholm/ris-wiki/wiki/ancillaries-g#geometer) | Awesome Temple or above | 2% |
+| [Harkhebi](/Tarnholm/ris-wiki/wiki/ancillaries-h#harkhebi) | Awesome Temple or above | 20% |
+| [Iberian Master Smith](/Tarnholm/ris-wiki/wiki/ancillaries-i#iberian-master-smith) | Awesome Temple or above | 2% |
+| [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer) | Awesome Temple or above | 2% |
+| [Lore Keeper](/Tarnholm/ris-wiki/wiki/ancillaries-l#lore-keeper) | Large Temple or above | 2% |
+| [Lur Players](/Tarnholm/ris-wiki/wiki/ancillaries-l#lur-players) | Awesome Temple or above | 2% |
+| [Lyre Player](/Tarnholm/ris-wiki/wiki/ancillaries-l#lyre-player) | Awesome Temple or above | 1% |
+| [Lyre Player](/Tarnholm/ris-wiki/wiki/ancillaries-l#lyre-player-lyre-player2) | Awesome Temple or above | 1% |
+| [Lyre Player](/Tarnholm/ris-wiki/wiki/ancillaries-l#lyre-player-lyre-player3) | Awesome Temple or above | 1% |
+| [Magus](/Tarnholm/ris-wiki/wiki/ancillaries-m#magus) | Large Temple or above | 2% |
+| [Manetho](/Tarnholm/ris-wiki/wiki/ancillaries-m#manetho) | Awesome Temple or above | 20% |
+| [Navigator](/Tarnholm/ris-wiki/wiki/ancillaries-n#navigator) | Awesome Temple or above | 1% |
+| [Old Seadog](/Tarnholm/ris-wiki/wiki/ancillaries-o#old-seadog) | Awesome Temple or above | 1% |
+| [Pet Falcon](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-falcon) | Awesome Temple or above | 2% |
+| [Pet Persian Cat](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-persian-cat) | Large Temple or above | 2% |
+| [Pet White Cat](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-white-cat) | Awesome Temple or above | 9% |
+| [Phoenician Flautist](/Tarnholm/ris-wiki/wiki/ancillaries-p#phoenician-flautist) | Awesome Temple or above | 1% |
+| [Phoenician Flautist](/Tarnholm/ris-wiki/wiki/ancillaries-p#phoenician-flautist-harmonic-flautist3) | Awesome Temple or above | 1% |
+| [Pontifex](/Tarnholm/ris-wiki/wiki/ancillaries-p#pontifex) | Awesome Temple or above | 4% |
+| [Priest of Adonis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Agin](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Airyaman](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Large Temple or above | 7% |
+| [Priest of Airyaman](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 1% |
+| [Priest of Ameretat](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 1–7% |
+| [Priest of Amon](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Anahita](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2% |
+| [Priest of Andrasta](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Api](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Apollo](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Large Temple or above | 7% |
+| [Priest of Apollo](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 10% |
+| [Priest of Ara Geghetsik](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Aralez](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Large Temple or above | 7% |
+| [Priest of Ares](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Ares](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Argimpasa](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Argistis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Armazd](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Arpoxais](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Arshtat](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 1–7% |
+| [Priest of Asha Vahishta](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 1–7% |
+| [Priest of Asklepios](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Large Temple or above | 7% |
+| [Priest of Atar](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 1–7% |
+| [Priest of Atlas](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2% |
+| [Priest of Aveta](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Baal](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 3% |
+| [Priest of Bacchus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Bandua](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Belisama](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2–7% |
+| [Priest of Benelus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Large Temple or above | 7% |
+| [Priest of Benelus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Brigindo](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2–7% |
+| [Priest of Candamius](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Cariocecus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Ceres](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Cernunnos](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Cybele](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Deimos & Phobos](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Dercetius](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Derzelas](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Large Temple or above | 7% |
+| [Priest of Dionysus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Large Temple or above | 7% |
+| [Priest of Ditagoia](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Donar](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Eacus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Endovelicus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Large Temple or above | 7% |
+| [Priest of Epona](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Eshmun](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Large Temple or above | 7% |
+| [Priest of Esus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Fravashi](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 1–7% |
+| [Priest of Gausus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Gemini](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2–7% |
+| [Priest of Goetosyrus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Large Temple or above | 7% |
+| [Priest of Gurzil](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Haoma](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 1% |
+| [Priest of Haurvatat](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 1% |
+| [Priest of Haurvatat](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 1% |
+| [Priest of Hayk](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Hebeleysis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Helios](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2% |
+| [Priest of Hephaestus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Herakles](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Hermes](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Hero](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Janus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2–7% |
+| [Priest of Jupiter](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Khursun](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Kolaksay](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Kothar](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Maahes](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Mah](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 1–7% |
+| [Priest of Mars](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Large Temple or above | 7% |
+| [Priest of Mehr](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Melqart](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 3% |
+| [Priest of Mercury](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Large Temple or above | 7% |
+| [Priest of Mithra](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2–7% |
+| [Priest of Mithras](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Large Temple or above | 2% |
+| [Priest of Mithras](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Nantosuelta](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2–7% |
+| [Priest of Nehalennia](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Nehalennia](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2% |
+| [Priest of Neptune](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Large Temple or above | 2% |
+| [Priest of Nike](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2–7% |
+| [Priest of Niord](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Ogmios](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2–7% |
+| [Priest of Opheus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Pharoah](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Pontus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Poseidon](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2% |
+| [Priest of Poseidon](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2% |
+| [Priest of Prometheus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2–7% |
+| [Priest of Proteus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Ptah](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Ra](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Rashnu](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 1% |
+| [Priest of Resheph](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Rezos](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Rosmerta](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Rudianus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Runesocesius](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Sabazios](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Sandan](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Sandaramet](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Saturn](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Large Temple or above | 7% |
+| [Priest of Scythes](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Set](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Simurgh](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Sobek](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Spenta Armaiti](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 1–7% |
+| [Priest of Sraosha](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 1% |
+| [Priest of Sucellus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2% |
+| [Priest of Sufax](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Tabiti](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Taranis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2–7% |
+| [Priest of Targitaus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Thot](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Tir](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Tishtrya](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 1–7% |
+| [Priest of Tork Angegh](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Ull](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Vahagan](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Vanatur](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Verethragna](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 1–7% |
+| [Priest of Vohu Manah](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 1–7% |
+| [Priest of Vulcan](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Large Temple or above | 7% |
+| [Priest of Vulcan](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Woden](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Zalmoxis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Zeus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Zeus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Zibelthiurdos](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Zisa](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Ziu](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priest of Zoroastra](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Large Temple or above | 2% |
+| [Priest of Zoroastra](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Amphirite](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Anath](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Aphrodite](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Large Temple or above | 7% |
+| [Priestess of Artemis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2–7% |
+| [Priestess of Astghik](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Ataegina](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Atargatis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Athena](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Bellona](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2–7% |
+| [Priestess of Bendis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Brigantia](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Britannia](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Demeter](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Duillae](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Eirene](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Freyja](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Hathor](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Hebe](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Hecate](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Isis](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Kotys](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Ma](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Minerva](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Nabia](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Nerthus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Ostara](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Large Temple or above | 7% |
+| [Priestess of Sekhmet](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Sunna](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Tanit](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 3% |
+| [Priestess of Tsovinar](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Tyche](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Venus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Vesta](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2–7% |
+| [Priestess of Victoria](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 2–7% |
+| [Priestess of Volla](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Priestess of Wurt](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Awesome Temple or above | 7% |
+| [Prophet](/Tarnholm/ris-wiki/wiki/ancillaries-p#prophet) | Awesome Temple or above | 2% |
+| [Prophet](/Tarnholm/ris-wiki/wiki/ancillaries-p#prophet-prophet-carthage1) | Awesome Temple or above | 1% |
+| [Prophet](/Tarnholm/ris-wiki/wiki/ancillaries-p#prophet-prophet-carthage2) | Awesome Temple or above | 1% |
+| [Prophet](/Tarnholm/ris-wiki/wiki/ancillaries-p#prophet-prophet-carthage3) | Awesome Temple or above | 1% |
+| [Pythia](/Tarnholm/ris-wiki/wiki/ancillaries-p#pythia) | Awesome Temple or above | 5% |
+| [Rune Engraver](/Tarnholm/ris-wiki/wiki/ancillaries-r#rune-engraver) | Awesome Temple or above | 1% |
+| [Runner](/Tarnholm/ris-wiki/wiki/ancillaries-r#runner) | Awesome Temple or above | 2% |
+| [Sacred Lover of Astarte](/Tarnholm/ris-wiki/wiki/ancillaries-s#sacred-lover-of-astarte) | Awesome Temple or above | 1% |
+| [Sacred Menhir Carver](/Tarnholm/ris-wiki/wiki/ancillaries-s#sacred-menhir-carver) | Large Temple or above | 2% |
+| [Sacred Menhir Carver](/Tarnholm/ris-wiki/wiki/ancillaries-s#sacred-menhir-carver) | Awesome Temple or above | 2% |
+| [Sacred Menhir Carver](/Tarnholm/ris-wiki/wiki/ancillaries-s#sacred-menhir-carver) | Pantheion or below | 2% |
+| [Sacrificer](/Tarnholm/ris-wiki/wiki/ancillaries-s#sacrificer) | Awesome Temple or above | 1% |
+| [Sage from the East](/Tarnholm/ris-wiki/wiki/ancillaries-s#sage-from-the-east) | Awesome Temple or above | 1% |
+| [Seamaster](/Tarnholm/ris-wiki/wiki/ancillaries-s#seamaster) | Awesome Temple or above | 1% |
+| [Senior Envoy](/Tarnholm/ris-wiki/wiki/ancillaries-s#senior-envoy) | Awesome Temple or above | 2% |
+| [Shield-Maiden](/Tarnholm/ris-wiki/wiki/ancillaries-s#shield-maiden) | Awesome Temple or above | 2% |
+| [Shipwright](/Tarnholm/ris-wiki/wiki/ancillaries-s#shipwright) | Awesome Temple or above | 1% |
+| [Strategist](/Tarnholm/ris-wiki/wiki/ancillaries-s#strategist) | Awesome Temple or above | 1% |
+| [Tactician](/Tarnholm/ris-wiki/wiki/ancillaries-t#tactician) | Awesome Temple or above | 1% |
+| [Trimarcia](/Tarnholm/ris-wiki/wiki/ancillaries-t#trimarcia) | Awesome Temple or above | 2% |
+| [Trusted First Mate](/Tarnholm/ris-wiki/wiki/ancillaries-t#trusted-first-mate) | Awesome Temple or above | 1% |
+| [Trusty Steed](/Tarnholm/ris-wiki/wiki/ancillaries-t#trusty-steed) | Awesome Temple or above | 2% |
+| [Vates](/Tarnholm/ris-wiki/wiki/ancillaries-v#vates) | Awesome Temple or above | 2% |
+| [Voice of Teutatis](/Tarnholm/ris-wiki/wiki/ancillaries-v#voice-of-teutatis) | Awesome Temple or above | 7% |
+| [Wagon of Nerthus](/Tarnholm/ris-wiki/wiki/ancillaries-w#wagon-of-nerthus) | Awesome Temple or above | 2% |
+| [Wagon of Sunna](/Tarnholm/ris-wiki/wiki/ancillaries-w#wagon-of-sunna) | Awesome Temple or above | 2% |
+| [Weaponsmith](/Tarnholm/ris-wiki/wiki/ancillaries-w#weaponsmith) | Awesome Temple or above | 2% |
+| [Wilderness Prophet](/Tarnholm/ris-wiki/wiki/ancillaries-w#wilderness-prophet) | Pantheion or below | 1% |
+| [Wise Man](/Tarnholm/ris-wiki/wiki/ancillaries-w#wise-man) | Awesome Temple or above | 1–2% |
+| [Wise Man](/Tarnholm/ris-wiki/wiki/ancillaries-w#wise-man) | Pantheion or below | 2% |
+| [Wise Woman](/Tarnholm/ris-wiki/wiki/ancillaries-w#wise-woman) | Awesome Temple or above | 2% |
+| [Zealot](/Tarnholm/ris-wiki/wiki/ancillaries-z#zealot) | Awesome Temple or above | 2% |
+| [Zurvanist Priest](/Tarnholm/ris-wiki/wiki/ancillaries-z#zurvanist-priest) | Awesome Temple or above | 2% |
+
+</details>
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

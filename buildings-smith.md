@@ -174,4 +174,22 @@ Note that you just need the resource in the region, you don't need to build up t
 - Large Lithoboloi (3 experience)
 - Lithoboloi (3 experience)
 
+## Traits and retinue
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Armourer](/Tarnholm/ris-wiki/wiki/ancillaries-a#armourer) | Foundry (Industry) or above | 2% |
+| [Blacksmith](/Tarnholm/ris-wiki/wiki/ancillaries-b#blacksmith) | Blacksmith (Industry) or above | 2% |
+| [Celtic Master Smith](/Tarnholm/ris-wiki/wiki/ancillaries-c#celtic-master-smith) | Armourer (Industry) or above | 1–2% |
+| [Iberian Master Smith](/Tarnholm/ris-wiki/wiki/ancillaries-i#iberian-master-smith) | Armourer (Industry) or above | 1–2% |
+| [Labrys Maker](/Tarnholm/ris-wiki/wiki/ancillaries-l#labrys-maker) | Blacksmith (Industry) or above | 2% |
+| [Master Smith](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-smith) | Armourer (Industry) or above | 1–2% |
+| [Military Engineer](/Tarnholm/ris-wiki/wiki/ancillaries-m#military-engineer) | Armourer (Industry) or above | 2–4% |
+| [Priest of Vahagan](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Armourer (Industry) or above | 7% |
+| [Rune Engraver](/Tarnholm/ris-wiki/wiki/ancillaries-r#rune-engraver) | Armourer (Industry) or above | 1% |
+| [Sacred Menhir Carver](/Tarnholm/ris-wiki/wiki/ancillaries-s#sacred-menhir-carver) | Blacksmith (Industry) or above | 2% |
+| [Weaponsmith](/Tarnholm/ris-wiki/wiki/ancillaries-w#weaponsmith) | Foundry (Industry) or above | 2% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

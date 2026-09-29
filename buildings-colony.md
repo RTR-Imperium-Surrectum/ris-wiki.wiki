@@ -189,4 +189,15 @@ During the 1st century BC, large numbers of coloniae were also founded in Spain 
 
 > **Excludes:** building this rules out Homeland at Homeland or above. Choose deliberately: this is not reversible by demolition in every case.
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Land Giver](/Tarnholm/ris-wiki/wiki/traits-l#land-giver) | Small Colony | +1 | 100% |
+| [Land Giver](/Tarnholm/ris-wiki/wiki/traits-l#land-giver) | Large Colony | +1 | 25–100% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Small Colony | +1 | 100% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Large Colony | +1, +2 | 20–100% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

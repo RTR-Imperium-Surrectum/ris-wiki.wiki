@@ -338,4 +338,30 @@ Tier 1: mountains
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Land Clearance (Crops) or above | +1 | 30% |
+| [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) | Land Clearance (Crops) or above | +2 | 5–80% |
+| [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) | Land Clearance (Crops) or above | +1 | 100% |
+| [Investing in the Countryside](/Tarnholm/ris-wiki/wiki/traits-i#investing-in-the-countryside) | Land Clearance (Crops) or above | +1 | 100% |
+| [Publicani - Minority Share Tax Farmer](/Tarnholm/ris-wiki/wiki/traits-p#publicani-minority-share-tax-farmer) | Contour Furrows (Crops) or above | +1 | 15% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Agricultural Expert](/Tarnholm/ris-wiki/wiki/ancillaries-a#agricultural-expert) | Contour Furrows (Crops) or above | 1% |
+| [Agriculturalist](/Tarnholm/ris-wiki/wiki/ancillaries-a#agriculturalist) | Land Clearance (Crops) or above | 2% |
+| [Agriculturalist](/Tarnholm/ris-wiki/wiki/ancillaries-a#agriculturalist) | Contour Furrows (Crops) or above | 1% |
+| [Gardener](/Tarnholm/ris-wiki/wiki/ancillaries-g#gardener) | Contour Furrows (Crops) or above | 2% |
+| [Overseer](/Tarnholm/ris-wiki/wiki/ancillaries-o#overseer) | Land Clearance (Crops) or above | 2% |
+| [Overseer](/Tarnholm/ris-wiki/wiki/ancillaries-o#overseer) | Contour Furrows (Crops) or above | 2% |
+| [Pious Aristocrat](/Tarnholm/ris-wiki/wiki/ancillaries-p#pious-aristocrat) | Land Clearance (Crops) or above | 2% |
+| [Priestess of Tanit](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Contour Furrows (Crops) or above | 7% |
+| [Ptolemaic Farming Advisor](/Tarnholm/ris-wiki/wiki/ancillaries-p#ptolemaic-farming-advisor) | Contour Furrows (Crops) or above | 1% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

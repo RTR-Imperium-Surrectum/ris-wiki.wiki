@@ -168,4 +168,14 @@ In this well-cultivated region, the granaries are filled to the top with grain d
 
 > **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately: this is not reversible by demolition in every case.
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Grain Patron](/Tarnholm/ris-wiki/wiki/traits-g#grain-patron) | Grain Export Port (Food trade) | +1 | 50% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Small Granary (Food trade) or above | +1 | 60% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Grain Export Port (Food trade) | +1 | 50% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

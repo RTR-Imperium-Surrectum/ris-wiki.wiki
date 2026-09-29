@@ -334,4 +334,44 @@ The artform of drama and music have long since stopped to be the sole province o
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Bored by Dramas](/Tarnholm/ris-wiki/wiki/traits-b#bored-by-dramas) | Odeon (Leisure) or above | +1 | 1% |
+| [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) | Odeon (Leisure) or above | +1 | 1% |
+| [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) | Theatre (Leisure) or above | +1 | 1% |
+| [Gourmet of Life](/Tarnholm/ris-wiki/wiki/traits-g#gourmet-of-life) | Theatre (Leisure) or above | +1 | 3% |
+| [Huge Drama Fan](/Tarnholm/ris-wiki/wiki/traits-h#huge-drama-fan) | Town Theatre (Leisure) or above | +1 | 50–100% |
+| [Huge Drama Fan](/Tarnholm/ris-wiki/wiki/traits-h#huge-drama-fan) | Odeon (Leisure) or above | +1 | 1% |
+| [Immoral](/Tarnholm/ris-wiki/wiki/traits-i#immoral) | Odeon (Leisure) or above | +1 | 1% |
+| [Likes a Flutter](/Tarnholm/ris-wiki/wiki/traits-l#likes-a-flutter) | Odeon (Leisure) or above | +1 | 1% |
+| [Likes a Flutter](/Tarnholm/ris-wiki/wiki/traits-l#likes-a-flutter) | Theatre (Leisure) or above | +1 | 1% |
+| [Lover of Beauty](/Tarnholm/ris-wiki/wiki/traits-l#lover-of-beauty) | Theatre (Leisure) or above | +1 | 3% |
+| [Mildly Extravagant](/Tarnholm/ris-wiki/wiki/traits-m#mildly-extravagant) | Theatre (Leisure) or above | +1 | 3% |
+| [Naturally Funny](/Tarnholm/ris-wiki/wiki/traits-n#naturally-funny) | Odeon (Leisure) or above | +1 | 1% |
+| [Popularis Sympathiser](/Tarnholm/ris-wiki/wiki/traits-p#popularis-sympathiser) | Town Theatre (Leisure) or above | +1 | 40% |
+| [Social Drinker](/Tarnholm/ris-wiki/wiki/traits-s#social-drinker) | Odeon (Leisure) or above | +1 | 1% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Actor](/Tarnholm/ris-wiki/wiki/ancillaries-a#actor) | Town Theatre (Leisure) or above | 1% |
+| [Asclepiades of Samos](/Tarnholm/ris-wiki/wiki/ancillaries-a#asclepiades-of-samos) | Odeon (Leisure) or above | 40% |
+| [Colotes of Lampsacus](/Tarnholm/ris-wiki/wiki/ancillaries-c#colotes-of-lampsacus) | Odeon (Leisure) or above | 40% |
+| [Hermarchus of Mytilene](/Tarnholm/ris-wiki/wiki/ancillaries-h#hermarchus-of-mytilene) | Odeon (Leisure) or above | 40% |
+| [Lucius Livius Andronicus](/Tarnholm/ris-wiki/wiki/ancillaries-l#lucius-livius-andronicus) | Great Theatre (Leisure) or above | 20% |
+| [Metrobius](/Tarnholm/ris-wiki/wiki/ancillaries-m#metrobius) | Odeon (Leisure) or above | 40% |
+| [Musician](/Tarnholm/ris-wiki/wiki/ancillaries-m#musician) | Great Theatre (Leisure) or above | 3% |
+| [Orator](/Tarnholm/ris-wiki/wiki/ancillaries-o#orator) | Odeon (Leisure) or above | 3% |
+| [Philodemus of Gadara](/Tarnholm/ris-wiki/wiki/ancillaries-p#philodemus-of-gadara) | Odeon (Leisure) or above | 40% |
+| [Playwright](/Tarnholm/ris-wiki/wiki/ancillaries-p#playwright) | Great Theatre (Leisure) | 3% |
+| [Poet](/Tarnholm/ris-wiki/wiki/ancillaries-p#poet) | Odeon (Leisure) or above | 2% |
+| [Quintus Roscius Gallus](/Tarnholm/ris-wiki/wiki/ancillaries-q#quintus-roscius-gallus) | Odeon (Leisure) or above | 40% |
+| [Theocritus of Syracuse](/Tarnholm/ris-wiki/wiki/ancillaries-t#theocritus-of-syracuse) | Theatre (Leisure) or above | 20–80% |
+| [Zeno of Sidon](/Tarnholm/ris-wiki/wiki/ancillaries-z#zeno-of-sidon) | Odeon (Leisure) or above | 40% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

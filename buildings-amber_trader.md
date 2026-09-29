@@ -115,4 +115,12 @@ The amber trade has grown so lucrative that other regions now look on with envy,
 - +1 population growth
 - +3 public order (happiness)
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Amber Collectors (Urban) or above | +1 | 25–100% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

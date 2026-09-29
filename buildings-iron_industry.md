@@ -68,4 +68,12 @@ This place is where iron gets beaten into submission, shaped into anything from 
 
 </details>
 
+## Traits and retinue
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Mining Engineer](/Tarnholm/ris-wiki/wiki/ancillaries-m#mining-engineer) | Iron Exports (Special exports) | 2% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

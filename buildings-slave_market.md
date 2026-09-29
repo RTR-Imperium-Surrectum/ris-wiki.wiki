@@ -132,4 +132,13 @@ Slavery was a huge business and criminals, POWs and those simply abducted from t
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Optimate Sympathiser](/Tarnholm/ris-wiki/wiki/traits-o#optimate-sympathiser) | Slave Trader (Urban) or above | +1, +2 | 60–100% |
+| [Small Estate](/Tarnholm/ris-wiki/wiki/traits-s#small-estate) | Slave Trader (Urban) or above | +3 | 100% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

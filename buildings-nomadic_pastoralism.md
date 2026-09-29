@@ -196,4 +196,12 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Respectable Herds](/Tarnholm/ris-wiki/wiki/traits-r#respectable-herds) | Nomad Communal Herding (Husbandry) or above | +1, +2, +5 | 10–100% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

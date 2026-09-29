@@ -223,4 +223,132 @@ The merchants control all trade within a region, bringing in riches and exotic g
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Local Barter or above | +1 | 30% |
+| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Local Barter or above | +1 | 100% |
+| [Apprentice Trader](/Tarnholm/ris-wiki/wiki/traits-a#apprentice-trader) | Forum or above | +1 | 1% |
+| [Financially Irregular](/Tarnholm/ris-wiki/wiki/traits-f#financially-irregular) | Forum or above | +1 | 1% |
+| [Fresh Recruit](/Tarnholm/ris-wiki/wiki/traits-f#fresh-recruit) | Local Market or above | +1 | 1% |
+| [Fresh Recruit](/Tarnholm/ris-wiki/wiki/traits-f#fresh-recruit) | Forum | +1 | 10–100% |
+| [Fresh Recruit](/Tarnholm/ris-wiki/wiki/traits-f#fresh-recruit) | Large Forum | +1 | 10–100% |
+| [Fresh Recruit](/Tarnholm/ris-wiki/wiki/traits-f#fresh-recruit) | Great Forum | +1 | 10–100% |
+| [Frugal](/Tarnholm/ris-wiki/wiki/traits-f#frugal) | Forum or above | +1 | 1% |
+| [Mercatores - Local Merchant](/Tarnholm/ris-wiki/wiki/traits-m#mercatores-local-merchant) | Local Market | +1 | 2% |
+| [Mercatores - Local Merchant](/Tarnholm/ris-wiki/wiki/traits-m#mercatores-local-merchant) | Forum | +1 | 5% |
+| [Scheming Negotiator](/Tarnholm/ris-wiki/wiki/traits-s#scheming-negotiator) | Forum or above | +1 | 1% |
+| [Talent for Assassination](/Tarnholm/ris-wiki/wiki/traits-agents#talent-for-assassination) | Large Forum | +1 | 100% |
+| [Talent for Assassination](/Tarnholm/ris-wiki/wiki/traits-agents#talent-for-assassination) | Great Forum | +2 | 100% |
+| [Well-fed](/Tarnholm/ris-wiki/wiki/traits-w#well-fed) | Forum or above | +2 | 1% |
+
+### Retinue
+
+<details>
+<summary>All the retinue members (96)</summary>
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Alexandros of Antioch](/Tarnholm/ris-wiki/wiki/ancillaries-a#alexandros-of-antioch) | Large Forum or above | 40% |
+| [Amber Trader](/Tarnholm/ris-wiki/wiki/ancillaries-a#amber-trader) | Forum or above | 2% |
+| [Antipater of Sidon](/Tarnholm/ris-wiki/wiki/ancillaries-a#antipater-of-sidon) | Large Forum or above | 40% |
+| [Bad Copper Trader](/Tarnholm/ris-wiki/wiki/ancillaries-b#bad-copper-trader) | Forum or above | 1% |
+| [Beautician](/Tarnholm/ris-wiki/wiki/ancillaries-b#beautician) | Large Forum or above | 4% |
+| [Beggar](/Tarnholm/ris-wiki/wiki/ancillaries-b#beggar) | Local Market or above | 1% |
+| [Blind Poet](/Tarnholm/ris-wiki/wiki/ancillaries-b#blind-poet) | Local Market or above | 1% |
+| [Carnifex](/Tarnholm/ris-wiki/wiki/ancillaries-c#carnifex) | Forum or above | 2% |
+| [Carpet Weaver](/Tarnholm/ris-wiki/wiki/ancillaries-c#carpet-weaver) | Forum or above | 2% |
+| [Chief of Estimated Costs](/Tarnholm/ris-wiki/wiki/ancillaries-c#chief-of-estimated-costs) | Forum or above | 1% |
+| [Chief of the Trade Agents](/Tarnholm/ris-wiki/wiki/ancillaries-c#chief-of-the-trade-agents) | Forum or above | 1% |
+| [Civilized Slave](/Tarnholm/ris-wiki/wiki/ancillaries-c#civilized-slave) | Forum | 3% |
+| [Clever Monkey](/Tarnholm/ris-wiki/wiki/ancillaries-c#clever-monkey) | Local Market or above | 8% |
+| [Cupbearer](/Tarnholm/ris-wiki/wiki/ancillaries-c#cupbearer) | Forum or above | 2% |
+| [Debt Slave](/Tarnholm/ris-wiki/wiki/ancillaries-d#debt-slave) | Forum or above | 2% |
+| [Debt Slave](/Tarnholm/ris-wiki/wiki/ancillaries-d#debt-slave) | above Forum | 2% |
+| [Druidic Doctor](/Tarnholm/ris-wiki/wiki/ancillaries-d#druidic-doctor) | Large Forum or above | 1% |
+| [Elder Senator](/Tarnholm/ris-wiki/wiki/ancillaries-e#elder-senator) | Great Forum or above | 4% |
+| [Equestrian](/Tarnholm/ris-wiki/wiki/ancillaries-e#equestrian) | Forum or above | 2% |
+| [Exotic Pet](/Tarnholm/ris-wiki/wiki/ancillaries-e#exotic-pet) | Great Forum or above | 2% |
+| [Fable Weaver](/Tarnholm/ris-wiki/wiki/ancillaries-f#fable-weaver) | Large Forum or above | 1–2% |
+| [Finely Bred Horse](/Tarnholm/ris-wiki/wiki/ancillaries-f#finely-bred-horse) | Forum or above | 2% |
+| [Freeman Clerk](/Tarnholm/ris-wiki/wiki/ancillaries-f#freeman-clerk) | Forum or above | 2% |
+| [Goldsmith](/Tarnholm/ris-wiki/wiki/ancillaries-g#goldsmith) | Forum or above | 1% |
+| [Guide](/Tarnholm/ris-wiki/wiki/ancillaries-g#guide) | Local Market or above | 1% |
+| [Han Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-h#han-merchant) | Great Forum or above | 1% |
+| [Harem](/Tarnholm/ris-wiki/wiki/ancillaries-h#harem) | above Forum | 2% |
+| [Healer](/Tarnholm/ris-wiki/wiki/ancillaries-h#healer) | Forum or above | 2% |
+| [Herbalist](/Tarnholm/ris-wiki/wiki/ancillaries-h#herbalist) | Local Market or above | 1% |
+| [Hetaira](/Tarnholm/ris-wiki/wiki/ancillaries-h#hetaira) | Forum or above | 2% |
+| [Hetaira Hyperaischros](/Tarnholm/ris-wiki/wiki/ancillaries-h#hetaira-hyperaischros) | Forum or above | 1% |
+| [Hetaira Hyperkalles](/Tarnholm/ris-wiki/wiki/ancillaries-h#hetaira-hyperkalles) | Forum or above | 1% |
+| [Hetairotatos](/Tarnholm/ris-wiki/wiki/ancillaries-h#hetairotatos) | Forum or above | 1% |
+| [Hippalus](/Tarnholm/ris-wiki/wiki/ancillaries-h#hippalus) | Large Forum or above | 40% |
+| [Horse Trader](/Tarnholm/ris-wiki/wiki/ancillaries-h#horse-trader) | Forum or above | 2% |
+| [Horse Trader](/Tarnholm/ris-wiki/wiki/ancillaries-h#horse-trader) | Large Forum or above | 2% |
+| [Interpreter](/Tarnholm/ris-wiki/wiki/ancillaries-i#interpreter) | Forum or above | 1% |
+| [Intrepid Explorer](/Tarnholm/ris-wiki/wiki/ancillaries-i#intrepid-explorer) | Forum or above | 1% |
+| [Italic Cuirass](/Tarnholm/ris-wiki/wiki/ancillaries-i#italic-cuirass) | Forum or above | 1% |
+| [Italic Helmet](/Tarnholm/ris-wiki/wiki/ancillaries-i#italic-helmet) | Forum or above | 1% |
+| [Jeweller](/Tarnholm/ris-wiki/wiki/ancillaries-j#jeweller) | Great Forum or above | 2% |
+| [Lanista](/Tarnholm/ris-wiki/wiki/ancillaries-l#lanista) | Forum or above | 1% |
+| [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer) | Large Forum or above | 2% |
+| [Lictor](/Tarnholm/ris-wiki/wiki/ancillaries-l#lictor) | Forum or above | 2% |
+| [Limenius](/Tarnholm/ris-wiki/wiki/ancillaries-l#limenius) | Forum or above | 40% |
+| [Lutatius Catulus](/Tarnholm/ris-wiki/wiki/ancillaries-l#lutatius-catulus) | Great Forum or above | 20% |
+| [Man of Sidon](/Tarnholm/ris-wiki/wiki/ancillaries-m#man-of-sidon) | Forum or above | 1% |
+| [Man of Sidon](/Tarnholm/ris-wiki/wiki/ancillaries-m#man-of-sidon-sidon-man2) | Forum or above | 1% |
+| [Man of Sidon](/Tarnholm/ris-wiki/wiki/ancillaries-m#man-of-sidon-sidon-man3) | Forum or above | 1% |
+| [Market Inspector](/Tarnholm/ris-wiki/wiki/ancillaries-m#market-inspector) | Forum or above | 1% |
+| [Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-m#merchant) | Forum or above | 2% |
+| [Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-m#merchant) | Large Forum or above | 1% |
+| [Minstrel](/Tarnholm/ris-wiki/wiki/ancillaries-m#minstrel) | Local Market or above | 2% |
+| [Negotiator](/Tarnholm/ris-wiki/wiki/ancillaries-n#negotiator) | Forum or above | 2% |
+| [Numismatist](/Tarnholm/ris-wiki/wiki/ancillaries-n#numismatist) | Forum or above | 2% |
+| [Numismatist](/Tarnholm/ris-wiki/wiki/ancillaries-n#numismatist) | Large Forum or above | 1% |
+| [Pet Falcon](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-falcon) | Forum or above | 2% |
+| [Pet Monkey](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-monkey) | Local Market or above | 1% |
+| [Pet Persian Cat](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-persian-cat) | above Forum | 2% |
+| [Pet White Cat](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-white-cat) | Local Market or above | 4% |
+| [Pious Plutocrat](/Tarnholm/ris-wiki/wiki/ancillaries-p#pious-plutocrat) | Large Forum or above | 1% |
+| [Plutocrat](/Tarnholm/ris-wiki/wiki/ancillaries-p#plutocrat) | Large Forum or above | 2% |
+| [Poisoner](/Tarnholm/ris-wiki/wiki/ancillaries-p#poisoner) | Local Market or above | 1% |
+| [Pontifex](/Tarnholm/ris-wiki/wiki/ancillaries-p#pontifex) | Forum or above | 1% |
+| [Priest of Baal](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Forum or above | 7% |
+| [Priest of Jupiter](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Forum or above | 7% |
+| [Priest of Mars](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Forum or above | 7% |
+| [Priest of Melqart](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Forum or above | 7% |
+| [Priest of Neptune](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Forum or above | 2% |
+| [Priest of Neptune](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Forum or above | 2% |
+| [Priest of Saturn](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Forum or above | 2% |
+| [Priestess of Juno](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Forum or above | 2% |
+| [Priestess of Minerva](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Forum or above | 7% |
+| [Priestess of Tanit](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Forum or above | 7% |
+| [Procurator](/Tarnholm/ris-wiki/wiki/ancillaries-p#procurator) | Forum or above | 2% |
+| [Punic Necklace](/Tarnholm/ris-wiki/wiki/ancillaries-p#punic-necklace) | Forum or above | 1% |
+| [Punic Necklace](/Tarnholm/ris-wiki/wiki/ancillaries-p#punic-necklace-punic-ornament2) | Forum or above | 1% |
+| [Punic Necklace](/Tarnholm/ris-wiki/wiki/ancillaries-p#punic-necklace-punic-ornament3) | Forum or above | 1% |
+| [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant) | Forum or above | 1% |
+| [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant-phoenician-merchant2) | Forum or above | 1% |
+| [Rescued Phoenician Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-r#rescued-phoenician-merchant-phoenician-merchant3) | Forum or above | 1% |
+| [Salt Trader](/Tarnholm/ris-wiki/wiki/ancillaries-s#salt-trader) | Large Forum or above | 2% |
+| [Sicilian Exile](/Tarnholm/ris-wiki/wiki/ancillaries-s#sicilian-exile) | Local Market or above | 1% |
+| [Silk Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-s#silk-merchant) | Forum or above | 1% |
+| [Silk Road Caravan Trader](/Tarnholm/ris-wiki/wiki/ancillaries-s#silk-road-caravan-trader) | Forum or above | 2% |
+| [Silver Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-s#silver-merchant) | Large Forum or above | 1% |
+| [Specialized Artisan](/Tarnholm/ris-wiki/wiki/ancillaries-s#specialized-artisan) | Large Forum or above | 2–5% |
+| [Spice Merchant](/Tarnholm/ris-wiki/wiki/ancillaries-s#spice-merchant) | Forum or above | 1% |
+| [Surveyor](/Tarnholm/ris-wiki/wiki/ancillaries-s#surveyor) | Forum or above | 2% |
+| [Syrian Translator](/Tarnholm/ris-wiki/wiki/ancillaries-s#syrian-translator) | Local Market or above | 2% |
+| [Titus Pomponius Atticus](/Tarnholm/ris-wiki/wiki/ancillaries-t#titus-pomponius-atticus) | Great Forum or above | 40% |
+| [Trade Union Leader](/Tarnholm/ris-wiki/wiki/ancillaries-t#trade-union-leader) | Large Forum or above | 1% |
+| [Translator](/Tarnholm/ris-wiki/wiki/ancillaries-t#translator) | Local Market or above | 10% |
+| [Treasurer](/Tarnholm/ris-wiki/wiki/ancillaries-t#treasurer) | Large Forum or above | 3% |
+| [Urban Planner](/Tarnholm/ris-wiki/wiki/ancillaries-u#urban-planner) | Great Forum or above | 1% |
+| [Wine Steward](/Tarnholm/ris-wiki/wiki/ancillaries-w#wine-steward) | Great Forum | 1–2% |
+
+</details>
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

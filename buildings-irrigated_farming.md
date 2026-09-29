@@ -328,4 +328,32 @@ Tier 1: mountains, karst terrain
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Irrigation Ditches (Crops) or above | +1 | 30% |
+| [Estate Owner](/Tarnholm/ris-wiki/wiki/traits-e#estate-owner) | Irrigation Ditches (Crops) or above | +2, +3 | 20–80% |
+| [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) | Irrigation Ditches (Crops) or above | +1 | 100% |
+| [Investing in the Countryside](/Tarnholm/ris-wiki/wiki/traits-i#investing-in-the-countryside) | Irrigation Ditches (Crops) or above | +1 | 100% |
+| [Publicani - Minority Share Tax Farmer](/Tarnholm/ris-wiki/wiki/traits-p#publicani-minority-share-tax-farmer) | Basin Irrigation (Crops) or above | +1 | 10% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Agricultural Expert](/Tarnholm/ris-wiki/wiki/ancillaries-a#agricultural-expert) | Basin Irrigation (Crops) or above | 1% |
+| [Agriculturalist](/Tarnholm/ris-wiki/wiki/ancillaries-a#agriculturalist) | Irrigation Ditches (Crops) or above | 2% |
+| [Agriculturalist](/Tarnholm/ris-wiki/wiki/ancillaries-a#agriculturalist) | Canal Network (Crops) or above | 1% |
+| [Agriculturalist](/Tarnholm/ris-wiki/wiki/ancillaries-a#agriculturalist) | Irrigation Aqueducts (Crops) or above | 2% |
+| [Brewer](/Tarnholm/ris-wiki/wiki/ancillaries-b#brewer) | Irrigation Ditches (Crops) or above | 4% |
+| [Gardener](/Tarnholm/ris-wiki/wiki/ancillaries-g#gardener) | Basin Irrigation (Crops) or above | 2% |
+| [Overseer](/Tarnholm/ris-wiki/wiki/ancillaries-o#overseer) | Irrigation Ditches (Crops) or above | 2% |
+| [Pious Plutocrat](/Tarnholm/ris-wiki/wiki/ancillaries-p#pious-plutocrat) | Irrigation Ditches (Crops) or above | 1% |
+| [Priest of Cybele](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Basin Irrigation (Crops) or above | 7% |
+| [Priestess of Tanit](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods) | Basin Irrigation (Crops) or above | 7% |
+| [Ptolemaic Farming Advisor](/Tarnholm/ris-wiki/wiki/ancillaries-p#ptolemaic-farming-advisor) | Basin Irrigation (Crops) or above | 1% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

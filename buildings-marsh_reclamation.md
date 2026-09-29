@@ -262,4 +262,22 @@ Tip: put any building in the building queue (and only that one) and look at the 
 
 </details>
 
+## Traits and retinue
+
+### Traits
+
+| Trait | Building |Points | Chance |
+|---|---|---:|---:|
+| [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) | Marsh Drainage Channels (Crops) or above | +1 | 30% |
+| [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) | Marsh Drainage Channels (Crops) or above | +1 | 100% |
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Agricultural Expert](/Tarnholm/ris-wiki/wiki/ancillaries-a#agricultural-expert) | Marsh Drainage Channels (Crops) or above | 1% |
+| [Agriculturalist](/Tarnholm/ris-wiki/wiki/ancillaries-a#agriculturalist) | Marsh Drainage Channels (Crops) or above | 2% |
+| [Overseer](/Tarnholm/ris-wiki/wiki/ancillaries-o#overseer) | Marsh Drainage Channels (Crops) or above | 2% |
+| [Pious Aristocrat](/Tarnholm/ris-wiki/wiki/ancillaries-p#pious-aristocrat) | Marsh Drainage Channels (Crops) or above | 2% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -131,4 +131,12 @@ As the many looms keep pace with demand, every fine thread spun adds to the allu
 
 </details>
 
+## Traits and retinue
+
+### Retinue
+
+| Member | Building |Chance |
+|---|---|---:|
+| [Weaver](/Tarnholm/ris-wiki/wiki/ancillaries-w#weaver) | Weavery (Urban) or above | 1% |
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
