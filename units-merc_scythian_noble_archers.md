@@ -81,6 +81,8 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **15 regions**, at **7,084–7,885 dn** to hire and **3–4 experience**.
 
+**Mercenary pools:** [Pantikapaion](/Tarnholm/ris-wiki/wiki/mercenaries-pantikapaion_merc_center) · [Sarmatia](/Tarnholm/ris-wiki/wiki/mercenaries-sarmatia)
+
 ![Where Mercenary Sarmatian Noble Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-301d90982592.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

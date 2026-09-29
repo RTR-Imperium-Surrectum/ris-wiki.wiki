@@ -77,6 +77,8 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **12 regions**, at **10,014 dn** to hire and **3 experience**.
 
+**Mercenary pool:** [Scythia](/Tarnholm/ris-wiki/wiki/mercenaries-scythia)
+
 ![Where Mercenary Scythian Cataphracts can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-6b48e48c8f8c.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

@@ -93,6 +93,8 @@ In the course of the 3rd century BC, most of the Arcadian cities joined the Acha
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **8 regions**, at **2,819–3,157 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Achaea](/Tarnholm/ris-wiki/wiki/mercenaries-achaea) · [Gortyn](/Tarnholm/ris-wiki/wiki/mercenaries-gortyn_merc_center) · [Lyktos](/Tarnholm/ris-wiki/wiki/mercenaries-lyktos_merc_center) · [Pergamon](/Tarnholm/ris-wiki/wiki/mercenaries-pergamon_merc_center)
+
 ![Where Mercenary Achaian Peltasts can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-f06a0113d625.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

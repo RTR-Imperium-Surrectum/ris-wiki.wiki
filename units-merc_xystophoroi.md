@@ -79,6 +79,8 @@ The Xystophoroi are a heavy cavalry unit named after their iconic weapon, the Xy
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **8 pools** covering **53 regions**, at **4,580–5,107 dn** to hire and **2–3 experience**.
 
+**Mercenary pools:** [Attica](/Tarnholm/ris-wiki/wiki/mercenaries-attica) · [Boeotia](/Tarnholm/ris-wiki/wiki/mercenaries-boeotia) · [Ionia](/Tarnholm/ris-wiki/wiki/mercenaries-ionia) · [Laconia](/Tarnholm/ris-wiki/wiki/mercenaries-laconia) · [Mazaka](/Tarnholm/ris-wiki/wiki/mercenaries-mazaka_merc_center) · [Pamphylia](/Tarnholm/ris-wiki/wiki/mercenaries-pamphylia) · [Paphlagonia Main](/Tarnholm/ris-wiki/wiki/mercenaries-paphlagonia_main) · [Phrygia](/Tarnholm/ris-wiki/wiki/mercenaries-phrygia)
+
 ![Where Mercenary Xystophoroi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-8eb47c57ce52.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

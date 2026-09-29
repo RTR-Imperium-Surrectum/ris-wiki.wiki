@@ -93,6 +93,8 @@ The Liburnians had a warlike reputation, as their history of fighting and piracy
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **16 regions**, at **3,301 dn** to hire and **0 experience**.
 
+**Mercenary pools:** [Dalmatia](/Tarnholm/ris-wiki/wiki/mercenaries-dalmatia) · [North Illyria](/Tarnholm/ris-wiki/wiki/mercenaries-north_illyria)
+
 ![Where Mercenary Liburnian Pirates can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5fb00ebc7c7a.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

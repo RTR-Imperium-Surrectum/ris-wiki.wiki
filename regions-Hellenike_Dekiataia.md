@@ -49,4 +49,44 @@ What this region counts as for recruitment, homelands and building.
 
 </details>
 
+## Units raised here
+
+Whoever holds Hellenike Dekiataia can raise these 9 units here. A faction with one of them on its own roster raises it that way instead.
+
+**[Greek area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#greek)** (4 units)
+
+<div class="rtab nodeal">
+
+| | Unit | Requires |
+|---|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/psiloi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Akontistai](/Tarnholm/ris-wiki/wiki/units-psiloi) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/prodromoi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Prodromoi](/Tarnholm/ris-wiki/wiki/units-prodromoi) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Thureophoroi](/Tarnholm/ris-wiki/wiki/units-thureophoroi) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/thureophoroi_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Thureophoroi Cavalry](/Tarnholm/ris-wiki/wiki/units-thureophoroi_cavalry) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+
+</div>
+
+**[Massaliote area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#massaliote)** (4 units)
+
+<div class="rtab nodeal">
+
+| | Unit | Requires |
+|---|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/massaliote_archer.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-massaliote_archer) | [Massaliote Archers](/Tarnholm/ris-wiki/wiki/units-massaliote_archer) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/massaliote_epibatai.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-massaliote_epibatai) | [Massaliote Epibatai](/Tarnholm/ris-wiki/wiki/units-massaliote_epibatai) | [Trade Port](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) · [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/massaliote_hoplites.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-massaliote_hoplites) | [Massaliote Hoplites](/Tarnholm/ris-wiki/wiki/units-massaliote_hoplites) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/massaliote_thorakitai.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-massaliote_thorakitai) | [Massaliote Thorakitai](/Tarnholm/ris-wiki/wiki/units-massaliote_thorakitai) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+
+</div>
+
+**[Euzonoi area of recruitment](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#euzonoi)** (1 unit)
+
+<div class="rtab nodeal">
+
+| | Unit | Requires |
+|---|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/euzonoi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-euzonoi) | [Euzonoi](/Tarnholm/ris-wiki/wiki/units-euzonoi) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+
+</div>
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

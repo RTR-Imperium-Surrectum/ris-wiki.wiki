@@ -50,4 +50,32 @@ What this region counts as for recruitment, homelands and building.
 
 </details>
 
+## Units raised here
+
+Whoever holds Paelignia-Marsica can raise these 6 units here. A faction with one of them on its own roster raises it that way instead.
+
+**[Sabellian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#sabellian)** (4 units)
+
+<div class="rtab nodeal">
+
+| | Unit | Requires |
+|---|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabellian_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-sabellian_cavalry) | [Sabellian Cavalry](/Tarnholm/ris-wiki/wiki/units-sabellian_cavalry) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabellian_hunter.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-sabellian_hunter) | [Sabellian Hunters](/Tarnholm/ris-wiki/wiki/units-sabellian_hunter) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabellian_slingers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-sabellian_slingers) | [Sabellian Slingers](/Tarnholm/ris-wiki/wiki/units-sabellian_slingers) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sabellian_spearmen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-sabellian_spearmen) | [Sabellian Spearmen](/Tarnholm/ris-wiki/wiki/units-sabellian_spearmen) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+
+</div>
+
+**[Paelignian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#paelignian)** (2 units)
+
+<div class="rtab nodeal">
+
+| | Unit | Requires |
+|---|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/marsi_swordsmen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-marsi_swordsmen) | [Marsi Swordsmen](/Tarnholm/ris-wiki/wiki/units-marsi_swordsmen) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/paeligni_skirmishers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-paeligni_skirmishers) | [Paeligni Skirmishers](/Tarnholm/ris-wiki/wiki/units-paeligni_skirmishers) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+
+</div>
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -78,6 +78,8 @@ After the death of Kyros the Younger in 401 BC, the mercenary army he had employ
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **3 regions**, at **3,414 dn** to hire and **0 experience**.
 
+**Mercenary pools:** [Dorian Pentapolis](/Tarnholm/ris-wiki/wiki/mercenaries-dorian_pentapolis) · [Rhodes](/Tarnholm/ris-wiki/wiki/mercenaries-rhodes_merc_center)
+
 ![Where Mercenary Rhodian Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-92f5195f96ba.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

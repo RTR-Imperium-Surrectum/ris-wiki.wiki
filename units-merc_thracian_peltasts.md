@@ -91,6 +91,8 @@ Both the Thracians’ (Xen. 7.4.1) and Bithynians’ (Hdt. 7.75) dress are descr
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **10 pools** covering **78 regions**, at **2,826–3,165 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Attica](/Tarnholm/ris-wiki/wiki/mercenaries-attica) · [Bithynia](/Tarnholm/ris-wiki/wiki/mercenaries-bithynia) · [Dorian Pentapolis](/Tarnholm/ris-wiki/wiki/mercenaries-dorian_pentapolis) · [Euboia](/Tarnholm/ris-wiki/wiki/mercenaries-euboia) · [Kilikia Tracheia](/Tarnholm/ris-wiki/wiki/mercenaries-kilikia_tracheia) · [Odysseus Islands](/Tarnholm/ris-wiki/wiki/mercenaries-odysseus_islands) · [Pantikapaion](/Tarnholm/ris-wiki/wiki/mercenaries-pantikapaion_merc_center) · [Syracuse](/Tarnholm/ris-wiki/wiki/mercenaries-syracuse_merc_center) · [Thrace](/Tarnholm/ris-wiki/wiki/mercenaries-thrace) · [Troad Mysia](/Tarnholm/ris-wiki/wiki/mercenaries-troad_mysia)
+
 ![Where Mercenary Thracian Peltasts can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-c7402b3ec159.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

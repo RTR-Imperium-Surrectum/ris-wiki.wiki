@@ -81,6 +81,8 @@ The Persians recruited a particularly ferocious Iranian tribe (known to them as 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **32 regions**, at **3,297–3,692 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Ekbatana](/Tarnholm/ris-wiki/wiki/mercenaries-ekbatana_merc_center) · [Persia](/Tarnholm/ris-wiki/wiki/mercenaries-persia)
+
 ![Where Mercenary Persian Takabara can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-7e2f115d8667.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

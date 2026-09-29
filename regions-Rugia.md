@@ -48,4 +48,21 @@ What this region counts as for recruitment, homelands and building.
 
 </details>
 
+## Units raised here
+
+Whoever holds Rugia can raise these 4 units here. A faction with one of them on its own roster raises it that way instead.
+
+**[Germanic area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#germanic)** (4 units)
+
+<div class="rtab nodeal">
+
+| | Unit | Requires |
+|---|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-freemen) | [Freemen](/Tarnholm/ris-wiki/wiki/units-freemen) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/freemen_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-freemen_cavalry) | [Freemen Cavalry](/Tarnholm/ris-wiki/wiki/units-freemen_cavalry) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta) or [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/outsider_skirmisher_rabble.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-outsider_skirmisher_rabble) | [Outsider Skirmish Rabble](/Tarnholm/ris-wiki/wiki/units-outsider_skirmisher_rabble) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/outsider_slinger_rabble.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-outsider_slinger_rabble) | [Outsider Slinger Rabble](/Tarnholm/ris-wiki/wiki/units-outsider_slinger_rabble) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+
+</div>
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -87,6 +87,8 @@ Lumsden (Ante Bella Punica (2016), pp. 87-92) has convincingly argued that the r
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **1 region**, at **3,520 dn** to hire and **1 experience**.
 
+**Mercenary pool:** [Halikarnassos](/Tarnholm/ris-wiki/wiki/mercenaries-halikarnassos_merc_center)
+
 ![Where Mercenary Syracusan Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-afab7121d418.webp)
 
 Every pool offering it is restricted. Only these factions can hire it:

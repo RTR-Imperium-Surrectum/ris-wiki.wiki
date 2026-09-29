@@ -105,6 +105,8 @@ In this context, it may come as no surprise that Nikomedes’ soldiers, too, beg
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **6 regions**, at **2,547–2,853 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Alexandria](/Tarnholm/ris-wiki/wiki/mercenaries-alexandria_merc_center) · [Bithynia](/Tarnholm/ris-wiki/wiki/mercenaries-bithynia) · [Pella](/Tarnholm/ris-wiki/wiki/mercenaries-pella_merc_center)
+
 ![Where Mercenary Bithynian Thureophoroi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-bf19fe518f74.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

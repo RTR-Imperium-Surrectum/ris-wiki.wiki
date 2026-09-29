@@ -89,6 +89,8 @@ It then seems sensible enough to assume that, if Lycians fought the same way in 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **19 regions**, at **3,163–3,543 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Alexandria](/Tarnholm/ris-wiki/wiki/mercenaries-alexandria_merc_center) · [Crete](/Tarnholm/ris-wiki/wiki/mercenaries-crete) · [Lycia](/Tarnholm/ris-wiki/wiki/mercenaries-lycia)
+
 ![Where Mercenary Lycian Drepanophoroi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-4638805e281d.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

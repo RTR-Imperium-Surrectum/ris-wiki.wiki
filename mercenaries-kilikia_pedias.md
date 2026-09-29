@@ -1,0 +1,25 @@
+# Kilikia Pedias
+
+[← all mercenary pools](/Tarnholm/ris-wiki/wiki/mercenaries) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+Mercenary pool: **7 units** for hire in **5 regions**.
+
+![Regions of the Kilikia Pedias mercenary pool](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/merc-maps/area-32121fdd3eab.webp)
+
+## Mercenaries
+
+| | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
+|:-:|---|---:|---:|---:|---:|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_greek_hoplites.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_greek_hoplites) | [Mercenary Hoplites](/Tarnholm/ris-wiki/wiki/units-merc_greek_hoplites) | 3,090 | 0 | 1 | 1 | 0.1602–0.3205 | Any faction |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cilician_pirates.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_cilician_pirates) | [Mercenary Cilician Pirates](/Tarnholm/ris-wiki/wiki/units-merc_cilician_pirates) | 3,785 | 0 | 0 | 2 | 0.1744–0.3489 | Any faction |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cilician_spearmen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_cilician_spearmen) | [Mercenary Cilician Spearmen](/Tarnholm/ris-wiki/wiki/units-merc_cilician_spearmen) | 3,204 | 0 | 1 | 2 | 0.2061–0.4121 | Any faction |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thureophoroi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_thureophoroi) | [Mercenary Thureophoroi](/Tarnholm/ris-wiki/wiki/units-merc_thureophoroi) | 3,305 | 0 | 1 | 1 | 0.1498–0.2996 | Any faction |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_phalangites.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_phalangites) | [Mercenary Phalangites](/Tarnholm/ris-wiki/wiki/units-merc_phalangites) | 5,627 | 3 | 1 | 1 | 0.0587–0.1173 | Only [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea), [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid), [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia), [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene), [Egyptians](/Tarnholm/ris-wiki/wiki/factions-egypt), [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus), [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks), [Hellenistic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable), [Lysiad Kingdom](/Tarnholm/ris-wiki/wiki/factions-lysiad), [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis), [Pergamon](/Tarnholm/ris-wiki/wiki/factions-pergamon), [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus), [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic), [Ptolemaic Rebels](/Tarnholm/ris-wiki/wiki/factions-non-playable), [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid), [Seleucid Rebels (Asia Minor)](/Tarnholm/ris-wiki/wiki/factions-non-playable), [Seleucid Rebels (Upper Satrapies)](/Tarnholm/ris-wiki/wiki/factions-non-playable), [Sparta](/Tarnholm/ris-wiki/wiki/factions-sparta), [Taras](/Tarnholm/ris-wiki/wiki/factions-taras) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cilician_renowned_pirates.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_cilician_renowned_pirates) | [Mercenary Cilician Renowned Pirates](/Tarnholm/ris-wiki/wiki/units-merc_cilician_renowned_pirates) | 4,771 | 2 | 0 | 1 | 0.0387–0.0775 | Any faction |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cilician_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_cilician_cavalry) | [Mercenary Cilician Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_cilician_cavalry) | 4,041 | 2 | 0 | 1 | 0.1634–0.3268 | Any faction |
+
+## Regions (5)
+
+[Issikos Kolpos](/Tarnholm/ris-wiki/wiki/regions-Issikos_Kolpos) · [Kilikia](/Tarnholm/ris-wiki/wiki/regions-Kilikia) · [Mallotis](/Tarnholm/ris-wiki/wiki/regions-Mallotis) · [Mese Kilikia](/Tarnholm/ris-wiki/wiki/regions-Mese_Kilikia) · [Pyramos](/Tarnholm/ris-wiki/wiki/regions-Pyramos)
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

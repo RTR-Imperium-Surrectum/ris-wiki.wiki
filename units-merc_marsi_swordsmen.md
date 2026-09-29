@@ -103,6 +103,8 @@ The establishment of municipia initiated a period of rapid economic growth and a
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **9 regions**, at **3,805 dn** to hire and **2 experience**.
 
+**Mercenary pool:** [Central Italy](/Tarnholm/ris-wiki/wiki/mercenaries-central_italy)
+
 ![Where Mercenary Marsi Swordsmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-c962afce92f0.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

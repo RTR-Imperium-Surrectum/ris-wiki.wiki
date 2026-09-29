@@ -107,6 +107,8 @@ Swift attacks, like the one on the Roman encampment (Livy, 41.1.2-5, cf. Oros. 4
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **5 regions**, at **4,317 dn** to hire and **2 experience**.
 
+**Mercenary pool:** [Venetia](/Tarnholm/ris-wiki/wiki/mercenaries-venetia)
+
 ![Where Mercenary Histri Swordsmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-b97419bf0e15.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

@@ -81,6 +81,8 @@ Cantabrian cavalry are javelin-armed mounted skirmishers who can strike quickly 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **2 regions**, at **3,617 dn** to hire and **1 experience**.
 
+**Mercenary pool:** [Cantabria](/Tarnholm/ris-wiki/wiki/mercenaries-cantabria)
+
 ![Where Mercenary Cantabrian Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-364eb56bd4b9.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

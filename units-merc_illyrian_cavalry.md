@@ -85,6 +85,8 @@ The Illyrians' shortage of cavalry meant they could be vulnerable to harrassing 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **5 pools** covering **21 regions**, at **3,538–3,954 dn** to hire and **1–2 experience**.
 
+**Mercenary pools:** [Baktra Zariaspa](/Tarnholm/ris-wiki/wiki/mercenaries-baktra_zariaspa_merc_center) · [Gortyn](/Tarnholm/ris-wiki/wiki/mercenaries-gortyn_merc_center) · [Lyktos](/Tarnholm/ris-wiki/wiki/mercenaries-lyktos_merc_center) · [Pella](/Tarnholm/ris-wiki/wiki/mercenaries-pella_merc_center) · [South Illyria](/Tarnholm/ris-wiki/wiki/mercenaries-south_illyria)
+
 ![Where Mercenary Illyrian Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-ee035355da9c.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

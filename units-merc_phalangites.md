@@ -78,6 +78,8 @@ Even though the training to fight in a Macedonian phalanx took a long time, we o
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **12 pools** covering **66 regions**, at **5,046–5,627 dn** to hire and **2–3 experience**.
 
+**Mercenary pools:** [Aiolis](/Tarnholm/ris-wiki/wiki/mercenaries-aiolis) · [Alexandria](/Tarnholm/ris-wiki/wiki/mercenaries-alexandria_merc_center) · [Ambrakia](/Tarnholm/ris-wiki/wiki/mercenaries-ambrakia_merc_center) · [Dekapolis](/Tarnholm/ris-wiki/wiki/mercenaries-dekapolis) · [Epeiros](/Tarnholm/ris-wiki/wiki/mercenaries-epeiros) · [Euboia](/Tarnholm/ris-wiki/wiki/mercenaries-euboia) · [Kilikia Pedias](/Tarnholm/ris-wiki/wiki/mercenaries-kilikia_pedias) · [Macedon](/Tarnholm/ris-wiki/wiki/mercenaries-macedon) · [Pamphylia](/Tarnholm/ris-wiki/wiki/mercenaries-pamphylia) · [Phrygia](/Tarnholm/ris-wiki/wiki/mercenaries-phrygia) · [Seleukis](/Tarnholm/ris-wiki/wiki/mercenaries-seleukis) · [Thessaly](/Tarnholm/ris-wiki/wiki/mercenaries-thessaly)
+
 ![Where Mercenary Phalangites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-bc39d729b6a9.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

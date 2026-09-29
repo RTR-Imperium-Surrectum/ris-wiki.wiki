@@ -52,4 +52,18 @@ What this region counts as for recruitment, homelands and building.
 
 </details>
 
+## Units raised here
+
+Whoever holds Karaly can raise this unit here. A faction with one of them on its own roster raises it that way instead.
+
+**[Sardinian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#sardinian)** (1 unit)
+
+<div class="rtab nodeal">
+
+| | Unit | Requires |
+|---|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/sardinian_archers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-sardinian_archers) | [Sardinian Archers](/Tarnholm/ris-wiki/wiki/units-sardinian_archers) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Dependency only](/Tarnholm/ris-wiki/wiki/buildings-governmenta) · [Tier 1 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+
+</div>
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

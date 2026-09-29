@@ -91,6 +91,8 @@ Since Aitolian horsemen were so renowned, they were also recruited as mercenarie
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **6 regions**, at **6,260–6,967 dn** to hire and **3–4 experience**.
 
+**Mercenary pools:** [Aitolia Akarnania](/Tarnholm/ris-wiki/wiki/mercenaries-aitolia_akarnania) · [Ambrakia](/Tarnholm/ris-wiki/wiki/mercenaries-ambrakia_merc_center)
+
 ![Where Mercenary Aitolian Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-3a6a6760b900.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

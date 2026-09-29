@@ -88,6 +88,8 @@ Since the perioikoi served as hoplites next to, or in front of the Spartans, the
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **10 regions**, at **3,414 dn** to hire and **0 experience**.
 
+**Mercenary pools:** [Aegean Islands](/Tarnholm/ris-wiki/wiki/mercenaries-aegean_islands) · [Laconia](/Tarnholm/ris-wiki/wiki/mercenaries-laconia)
+
 ![Where Mercenary Perioikoi Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-4f8af9e93787.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

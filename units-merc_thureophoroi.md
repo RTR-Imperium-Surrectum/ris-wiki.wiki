@@ -81,6 +81,8 @@ The Thureophoroi were flexible infantry, not only adept as skirmishers and ambus
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **10 pools** covering **206 regions**, at **3,305–3,701 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Aegean](/Tarnholm/ris-wiki/wiki/mercenaries-aegean) · [Cyprus](/Tarnholm/ris-wiki/wiki/mercenaries-cyprus) · [Euxine Coast](/Tarnholm/ris-wiki/wiki/mercenaries-euxine_coast) · [Kilikia Pedias](/Tarnholm/ris-wiki/wiki/mercenaries-kilikia_pedias) · [Pamphylia](/Tarnholm/ris-wiki/wiki/mercenaries-pamphylia) · [Paphlagonia Main](/Tarnholm/ris-wiki/wiki/mercenaries-paphlagonia_main) · [Pontos](/Tarnholm/ris-wiki/wiki/mercenaries-pontos) · [Sardis](/Tarnholm/ris-wiki/wiki/mercenaries-sardis_merc_center) · [Seleukis](/Tarnholm/ris-wiki/wiki/mercenaries-seleukis) · [South Illyria](/Tarnholm/ris-wiki/wiki/mercenaries-south_illyria)
+
 ![Where Mercenary Thureophoroi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-7ba898e10d23.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

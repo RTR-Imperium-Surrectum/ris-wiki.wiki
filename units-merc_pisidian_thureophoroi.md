@@ -91,6 +91,8 @@ Aside from the stelae of Saettas and Dioskourides, the soldier list from Ras Hab
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **13 regions**, at **3,190–3,573 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Alexandria](/Tarnholm/ris-wiki/wiki/mercenaries-alexandria_merc_center) · [Athens](/Tarnholm/ris-wiki/wiki/mercenaries-athens_merc_center) · [Boeotia](/Tarnholm/ris-wiki/wiki/mercenaries-boeotia) · [Pisidia](/Tarnholm/ris-wiki/wiki/mercenaries-pisidia)
+
 ![Where Mercenary Pisidian Thureophoroi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-b5ff2949489f.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

@@ -92,6 +92,8 @@ This effectiveness of the Aitolians in ranged combat made them popular as mercen
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **9 regions**, at **3,738–4,187 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Aitolia Akarnania](/Tarnholm/ris-wiki/wiki/mercenaries-aitolia_akarnania) · [Knossos](/Tarnholm/ris-wiki/wiki/mercenaries-knossos_merc_center) · [Odysseus Islands](/Tarnholm/ris-wiki/wiki/mercenaries-odysseus_islands)
+
 ![Where Mercenary Aitolian Slingers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-7059a67c726b.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

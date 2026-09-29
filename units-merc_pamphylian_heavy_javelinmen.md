@@ -91,6 +91,8 @@ Pamphylians are often mentioned as mercenaries or regional contingents in Hellen
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **8 regions**, at **2,871–3,216 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Boeotia](/Tarnholm/ris-wiki/wiki/mercenaries-boeotia) · [Pamphylia](/Tarnholm/ris-wiki/wiki/mercenaries-pamphylia) · [Sardis](/Tarnholm/ris-wiki/wiki/mercenaries-sardis_merc_center) · [Sidon](/Tarnholm/ris-wiki/wiki/mercenaries-sidon_merc_center)
+
 ![Where Mercenary Pamphylian Heavy Javelinmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-f63b4147cead.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

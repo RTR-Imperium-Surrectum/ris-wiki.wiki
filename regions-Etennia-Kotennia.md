@@ -47,4 +47,29 @@ What this region counts as for recruitment, homelands and building.
 
 </details>
 
+## Units raised here
+
+Whoever holds Etennia-Kotennia can raise these 3 units here. A faction with one of them on its own roster raises it that way instead.
+
+**[Pisidian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#pisidian)** (2 units)
+
+<div class="rtab nodeal">
+
+| | Unit | Requires |
+|---|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pisidian_javelinmen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-pisidian_javelinmen) | [Pisidian Javelinmen](/Tarnholm/ris-wiki/wiki/units-pisidian_javelinmen) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/pisidian_thureophoroi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-pisidian_thureophoroi) | [Pisidian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-pisidian_thureophoroi) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+
+</div>
+
+**[Etennian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#etennian)** (1 unit)
+
+<div class="rtab nodeal">
+
+| | Unit | Requires |
+|---|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/etennian_hoplites.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-etennian_hoplites) | [Etennian Hoplites](/Tarnholm/ris-wiki/wiki/units-etennian_hoplites) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · [Tier 2 Colony not built](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+
+</div>
+
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

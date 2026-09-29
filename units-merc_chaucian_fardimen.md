@@ -81,6 +81,8 @@ Sources reveals little about Chaucian methods of warfare, but states that they w
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **18 regions**, at **3,402 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Inguaeones](/Tarnholm/ris-wiki/wiki/mercenaries-inguaeones)
+
 ![Where Mercenary Chaucian Fardimen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-7c976cedf68d.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

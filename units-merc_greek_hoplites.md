@@ -84,6 +84,8 @@ In 404 BC, the Achaemenid usurper Kyros the Younger (423-401 BC) recruited the f
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **11 pools** covering **215 regions**, at **3,090–3,461 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Aegean](/Tarnholm/ris-wiki/wiki/mercenaries-aegean) · [Cyprus](/Tarnholm/ris-wiki/wiki/mercenaries-cyprus) · [Euxine Coast](/Tarnholm/ris-wiki/wiki/mercenaries-euxine_coast) · [Gytheion](/Tarnholm/ris-wiki/wiki/mercenaries-gytheion_merc_center) · [Kabyle](/Tarnholm/ris-wiki/wiki/mercenaries-kabyle_merc_center) · [Kilikia Pedias](/Tarnholm/ris-wiki/wiki/mercenaries-kilikia_pedias) · [Pamphylia](/Tarnholm/ris-wiki/wiki/mercenaries-pamphylia) · [Sardis](/Tarnholm/ris-wiki/wiki/mercenaries-sardis_merc_center) · [Sicily](/Tarnholm/ris-wiki/wiki/mercenaries-sicily) · [South Illyria](/Tarnholm/ris-wiki/wiki/mercenaries-south_illyria) · [Syria](/Tarnholm/ris-wiki/wiki/mercenaries-syria)
+
 ![Where Mercenary Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-3e76606ac992.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

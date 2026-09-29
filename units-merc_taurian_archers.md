@@ -107,6 +107,8 @@ Therefore, the Taurian archers in RIS are armed with Scythian composite bows and
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **1 region**, at **3,664 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Taurike](/Tarnholm/ris-wiki/wiki/mercenaries-taurike)
+
 ![Where Mercenary Taurian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-2701ffa7e6e9.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

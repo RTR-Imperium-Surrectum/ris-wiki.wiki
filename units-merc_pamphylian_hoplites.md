@@ -74,6 +74,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **1 region**, at **3,697 dn** to hire and **1 experience**.
 
+**Mercenary pool:** [Alexandria](/Tarnholm/ris-wiki/wiki/mercenaries-alexandria_merc_center)
+
 ![Where Mercenary Pamphylian Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5cb829ecc8b5.webp)
 
 Every pool offering it is restricted. Only these factions can hire it:

@@ -89,6 +89,8 @@ As for the thureos shield, we know that the Southern Illyrians would have been f
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **56 regions**, at **3,390–3,797 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Epeiros](/Tarnholm/ris-wiki/wiki/mercenaries-epeiros) · [Illyrians](/Tarnholm/ris-wiki/wiki/mercenaries-illyrians) · [Pergamon](/Tarnholm/ris-wiki/wiki/mercenaries-pergamon_merc_center)
+
 ![Where Mercenary Southern Illyrian Axemen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-241639dd1f37.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

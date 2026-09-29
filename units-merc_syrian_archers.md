@@ -81,6 +81,8 @@ These excellent archers come originally from Syria which has been famous for its
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **12 regions**, at **4,976 dn** to hire and **2 experience**.
 
+**Mercenary pool:** [Syria](/Tarnholm/ris-wiki/wiki/mercenaries-syria)
+
 ![Where Mercenary Syrian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-8bec319ea2fc.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

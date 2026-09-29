@@ -92,6 +92,8 @@ Centuries later, an epitaph from Gaza, written in elegiac form for a late Cretan
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **17 regions**, at **3,414–3,824 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Aegean Islands](/Tarnholm/ris-wiki/wiki/mercenaries-aegean_islands) · [Crete](/Tarnholm/ris-wiki/wiki/mercenaries-crete) · [Gytheion](/Tarnholm/ris-wiki/wiki/mercenaries-gytheion_merc_center)
+
 ![Where Mercenary Cretan Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-0df42d2d5f10.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

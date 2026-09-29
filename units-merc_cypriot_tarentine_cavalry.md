@@ -93,6 +93,8 @@ The first Roman intervention in Cyprus happened in 168 BC, when Popillius Laenas
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **4 regions**, at **4,526 dn** to hire and **2 experience**.
 
+**Mercenary pool:** [Cyprus](/Tarnholm/ris-wiki/wiki/mercenaries-cyprus)
+
 ![Where Mercenary Cypriote Tarentine Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-f80fe23bae23.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

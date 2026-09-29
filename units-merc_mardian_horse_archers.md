@@ -81,6 +81,8 @@ The Horse archer had a very wide and varied reign. The first to terrorise all of
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **10 regions**, at **4,474–4,999 dn** to hire and **1–2 experience**.
 
+**Mercenary pools:** [Amaseia](/Tarnholm/ris-wiki/wiki/mercenaries-amaseia_merc_center) · [Media](/Tarnholm/ris-wiki/wiki/mercenaries-media)
+
 ![Where Mercenary Median Horse Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-644bbe2b420f.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

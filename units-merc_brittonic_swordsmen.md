@@ -81,6 +81,8 @@ The Celts were excellent swordsmen and feared throughout Europe and the Mediterr
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **55 regions**, at **2,588 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Britannia](/Tarnholm/ris-wiki/wiki/mercenaries-britannia)
+
 ![Where Mercenary Brittonic Swordsmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-bd4200d641f7.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

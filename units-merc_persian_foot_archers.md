@@ -81,6 +81,8 @@ South of Parthia lies Persia, a land with a long history of warfare. These Persi
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **176 regions**, at **3,287 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Asia](/Tarnholm/ris-wiki/wiki/mercenaries-asia)
+
 ![Where Mercenary Asian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-58f04638804a.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

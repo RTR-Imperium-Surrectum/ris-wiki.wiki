@@ -91,6 +91,8 @@ As outlined by Manolis Manoledakis, the Paphlagonians remained politically semi-
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **3 regions**, at **3,429 dn** to hire and **2 experience**.
 
+**Mercenary pool:** [Paphlagonia Interior](/Tarnholm/ris-wiki/wiki/mercenaries-paphlagonia_interior)
+
 ![Where Mercenary Paphlagonian Light Infantry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-38457c1952ec.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

@@ -99,6 +99,8 @@ After the annexion of Mariandynia, Herakleia Pontike became a major player in th
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **3 regions**, at **2,268 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Paphlagonia Interior](/Tarnholm/ris-wiki/wiki/mercenaries-paphlagonia_interior)
+
 ![Where Mercenary Mariandynian Javelinmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-38457c1952ec.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

@@ -435,7 +435,7 @@ _From the game's own guide. See also the [other game guides](/Tarnholm/ris-wiki/
 
 ### Special Mechanics
 
-The Ptolemaics have three mercenary centres in [Alexandria](/Tarnholm/ris-wiki/wiki/settlements-Alexandria), Sidon and [Halikarnassos](/Tarnholm/ris-wiki/wiki/settlements-Halikarnassos), check its [Region Information Buildings](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) for more details.
+The Ptolemaics have three mercenary centres in [Alexandria](/Tarnholm/ris-wiki/wiki/settlements-Alexandria), [Sidon](/Tarnholm/ris-wiki/wiki/factions-sidon) and [Halikarnassos](/Tarnholm/ris-wiki/wiki/settlements-Halikarnassos), check its [Region Information Buildings](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) for more details.
 
 ### Military reforms
 

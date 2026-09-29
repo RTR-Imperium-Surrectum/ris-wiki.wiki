@@ -92,6 +92,8 @@ Finally, the last question is whom the Etennians fought for, and that one is the
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **9 regions**, at **3,301–3,697 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Pisidia](/Tarnholm/ris-wiki/wiki/mercenaries-pisidia) · [Sidon](/Tarnholm/ris-wiki/wiki/mercenaries-sidon_merc_center)
+
 ![Where Mercenary Etennian Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5ccd7d6e22ee.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

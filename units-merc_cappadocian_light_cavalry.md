@@ -97,6 +97,8 @@ The last king, Archelaus, was at first a local noble, who had his palace at Cade
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **10 regions**, at **3,079 dn** to hire and **1 experience**.
 
+**Mercenary pool:** [Cappadocia](/Tarnholm/ris-wiki/wiki/mercenaries-cappadocia)
+
 ![Where Mercenary Cappadocian Light Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-e63c68552fb9.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

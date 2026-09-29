@@ -81,6 +81,8 @@ These slingers are notorious for their deadly aim and thus both revered and drea
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **11 pools** covering **37 regions**, at **5,435–6,061 dn** to hire and **2–3 experience**.
 
+**Mercenary pools:** [Aegean Islands](/Tarnholm/ris-wiki/wiki/mercenaries-aegean_islands) · [Aiolis](/Tarnholm/ris-wiki/wiki/mercenaries-aiolis) · [Argolis](/Tarnholm/ris-wiki/wiki/mercenaries-argolis) · [Caria](/Tarnholm/ris-wiki/wiki/mercenaries-caria) · [Dorian Pentapolis](/Tarnholm/ris-wiki/wiki/mercenaries-dorian_pentapolis) · [Lydia](/Tarnholm/ris-wiki/wiki/mercenaries-lydia) · [Odysseus Islands](/Tarnholm/ris-wiki/wiki/mercenaries-odysseus_islands) · [Pella](/Tarnholm/ris-wiki/wiki/mercenaries-pella_merc_center) · [Pergamon](/Tarnholm/ris-wiki/wiki/mercenaries-pergamon_merc_center) · [Rhodes](/Tarnholm/ris-wiki/wiki/mercenaries-rhodes_merc_center) · [Troad Mysia](/Tarnholm/ris-wiki/wiki/mercenaries-troad_mysia)
+
 ![Where Mercenary Rhodian Slingers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-2ce0c029d5c4.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

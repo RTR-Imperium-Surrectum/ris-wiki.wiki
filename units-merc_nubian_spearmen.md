@@ -78,6 +78,8 @@ The spearmen of Nubia are the rank and file warriors of their country. Their spe
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **37 regions**, at **2,920 dn** to hire and **0 experience**.
 
+**Mercenary pools:** [Ethiopia](/Tarnholm/ris-wiki/wiki/mercenaries-ethiopia) · [Kush](/Tarnholm/ris-wiki/wiki/mercenaries-kush) · [Nigiria](/Tarnholm/ris-wiki/wiki/mercenaries-nigiria) · [Sabaean Africa](/Tarnholm/ris-wiki/wiki/mercenaries-sabaean_africa)
+
 ![Where Mercenary Nubian Spearmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-8bca73dd779a.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

@@ -90,6 +90,8 @@ Further protection was afforded by body armour. The Homeric king Rhesos was famo
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **26 regions**, at **7,623–8,484 dn** to hire and **3–4 experience**.
 
+**Mercenary pools:** [Achaea](/Tarnholm/ris-wiki/wiki/mercenaries-achaea) · [Byzantium](/Tarnholm/ris-wiki/wiki/mercenaries-byzantium_merc_center) · [Macedon](/Tarnholm/ris-wiki/wiki/mercenaries-macedon) · [Troad Mysia](/Tarnholm/ris-wiki/wiki/mercenaries-troad_mysia)
+
 ![Where Mercenary Thracian Noble Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-da7f329dba1d.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

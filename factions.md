@@ -2,7 +2,9 @@
 
 [← wiki index](/Tarnholm/ris-wiki/wiki/README) · [factions overview](/Tarnholm/ris-wiki/wiki/factions-overview) · [cultures](/Tarnholm/ris-wiki/wiki/cultures) · [beliefs](/Tarnholm/ris-wiki/wiki/religions) · [remastered factions](/Tarnholm/ris-wiki/wiki/remastered)
 
-230 playable factions in 22 cultures. **81** of them are [remastered](/Tarnholm/ris-wiki/wiki/remastered): their units use the new Rome Remastered models. They carry a red **R** after their name everywhere on this wiki.
+230 playable factions in 22 cultures. **81** of them have been [remastered](/Tarnholm/ris-wiki/wiki/remastered) by the mod team and carry a red **(R)** after their name.
+
+No faction page lists victory conditions: RIS sets them only to steer the computer-run factions, so they are not goals for the player.
 
 Eight more factions appear in a campaign but are not playable. They are listed on
 [factions you cannot play](/Tarnholm/ris-wiki/wiki/factions-non-playable).

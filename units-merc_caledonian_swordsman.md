@@ -83,6 +83,8 @@ In the temperate hills and cold mountains of the north of Britannia, the woods h
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **13 regions**, at **3,491 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Caledonia](/Tarnholm/ris-wiki/wiki/mercenaries-caledonia)
+
 ![Where Mercenary Caledonian Swordsmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-ba65dc57e91a.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

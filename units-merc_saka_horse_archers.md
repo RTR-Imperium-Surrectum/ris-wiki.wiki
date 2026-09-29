@@ -83,6 +83,8 @@ Sakae were the name given to many tribes, the vast majority of which were locate
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **7 regions**, at **4,810 dn** to hire and **1 experience**.
 
+**Mercenary pool:** [Saka](/Tarnholm/ris-wiki/wiki/mercenaries-saka)
+
 ![Where Mercenary Saka Horse Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-9b7abccac6f3.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

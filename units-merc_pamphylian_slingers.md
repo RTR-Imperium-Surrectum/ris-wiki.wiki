@@ -88,6 +88,8 @@ Compared to their neighbours, as represented by the Selgian Slingers unit, in ou
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **12 regions**, at **3,848–4,309 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Crete](/Tarnholm/ris-wiki/wiki/mercenaries-crete) · [Sidon](/Tarnholm/ris-wiki/wiki/mercenaries-sidon_merc_center)
+
 ![Where Mercenary Pamphylian Slingers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-1b6e22fd209e.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

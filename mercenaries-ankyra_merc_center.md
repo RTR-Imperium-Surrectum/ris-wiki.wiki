@@ -1,0 +1,22 @@
+# Ankyra
+
+[← all mercenary pools](/Tarnholm/ris-wiki/wiki/mercenaries) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+Mercenary pool: **4 units** for hire in **1 region**.
+
+![Regions of the Ankyra mercenary pool](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/merc-maps/area-544745cb82b7.webp)
+
+## Mercenaries
+
+| | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
+|:-:|---|---:|---:|---:|---:|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_mysian_archers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_mysian_archers) | [Mercenary Mysian Archers](/Tarnholm/ris-wiki/wiki/units-merc_mysian_archers) | 3,942 | 1 | 1 | 2 | 0.1675–0.335 | Only [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_pisidian_javelinmen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_pisidian_javelinmen) | [Mercenary Pisidian Javelinmen](/Tarnholm/ris-wiki/wiki/units-merc_pisidian_javelinmen) | 3,112 | 1 | 1 | 1 | 0.2121–0.4243 | Only [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_agrianian_archers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_agrianian_archers) | [Mercenary Agrianian Archers](/Tarnholm/ris-wiki/wiki/units-merc_agrianian_archers) | 5,286 | 3 | 1 | 1 | 0.1249–0.2498 | Only [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_paionian_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_paionian_cavalry) | [Mercenary Paionian Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_paionian_cavalry) | 4,774 | 3 | 1 | 1 | 0.1383–0.2766 | Only [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) |
+
+## Regions (1)
+
+[Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia)
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

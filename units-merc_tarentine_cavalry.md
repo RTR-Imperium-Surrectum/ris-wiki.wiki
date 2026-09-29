@@ -83,6 +83,8 @@ The "Tarantines" are typical of traditional Greek cavalry, in that they used jav
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **13 pools** covering **76 regions**, at **4,002–4,472 dn** to hire and **1–2 experience**.
 
+**Mercenary pools:** [Achaea](/Tarnholm/ris-wiki/wiki/mercenaries-achaea) · [Ambrakia](/Tarnholm/ris-wiki/wiki/mercenaries-ambrakia_merc_center) · [Attica](/Tarnholm/ris-wiki/wiki/mercenaries-attica) · [Boeotia](/Tarnholm/ris-wiki/wiki/mercenaries-boeotia) · [Dorian Pentapolis](/Tarnholm/ris-wiki/wiki/mercenaries-dorian_pentapolis) · [Epeiros](/Tarnholm/ris-wiki/wiki/mercenaries-epeiros) · [Euboia](/Tarnholm/ris-wiki/wiki/mercenaries-euboia) · [Laconia](/Tarnholm/ris-wiki/wiki/mercenaries-laconia) · [Macedon](/Tarnholm/ris-wiki/wiki/mercenaries-macedon) · [Naupaktos](/Tarnholm/ris-wiki/wiki/mercenaries-naupaktos_merc_center) · [Sicily](/Tarnholm/ris-wiki/wiki/mercenaries-sicily) · [Thessaly](/Tarnholm/ris-wiki/wiki/mercenaries-thessaly) · [Troad Mysia](/Tarnholm/ris-wiki/wiki/mercenaries-troad_mysia)
+
 ![Where Mercenary Tarantine Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5c62c0f568c0.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

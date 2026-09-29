@@ -79,6 +79,8 @@ The Bastarnae Swordsmen were armed with a pair of framae (throwing spears) and t
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **33 regions**, at **4,905 dn** to hire and **2 experience**.
 
+**Mercenary pool:** [Dacia](/Tarnholm/ris-wiki/wiki/mercenaries-dacia)
+
 ![Where Mercenary Bastarnian Swordsmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-989db2af2e78.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

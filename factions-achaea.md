@@ -114,7 +114,7 @@ Achaea has three reforms.
 
 **Achaian reforms 1 requirements:** Fight 25 battles.
 
-**Unlocks:** [Megalopolitan Chalkaspides](/Tarnholm/ris-wiki/wiki/units-megalopolitan_chalkaspides) (Megalopolis only), [Argive Epilektoi](/Tarnholm/ris-wiki/wiki/units-argive_epilektoi) (Argos only) and [Achaian Thorakitai](/Tarnholm/ris-wiki/wiki/units-achaian_thorakitai).
+**Unlocks:** [Megalopolitan Chalkaspides](/Tarnholm/ris-wiki/wiki/units-megalopolitan_chalkaspides) ([Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) only), [Argive Epilektoi](/Tarnholm/ris-wiki/wiki/units-argive_epilektoi) ([Argos](/Tarnholm/ris-wiki/wiki/factions-argos) only) and [Achaian Thorakitai](/Tarnholm/ris-wiki/wiki/units-achaian_thorakitai).
 
 **Achaian reforms 2 requirements:** Control 14 cities and at least 65 turns.
 

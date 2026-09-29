@@ -81,6 +81,8 @@ Recruited from amongst the poorest in Celtic society, these skirmishers were arm
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **67 regions**, at **2,303 dn** to hire and **0 experience**.
 
+**Mercenary pools:** [Northern Italy](/Tarnholm/ris-wiki/wiki/mercenaries-northern_italy) · [Pannonia](/Tarnholm/ris-wiki/wiki/mercenaries-pannonia) · [Thrace](/Tarnholm/ris-wiki/wiki/mercenaries-thrace)
+
 ![Where Mercenary Celtic Skirmishers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-51030a8282a3.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

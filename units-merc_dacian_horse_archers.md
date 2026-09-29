@@ -81,6 +81,8 @@ Dacians are good horse archers, well able to inflict losses as they harass enemi
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **35 regions**, at **5,431–6,056 dn** to hire and **2–3 experience**.
 
+**Mercenary pools:** [Dacia](/Tarnholm/ris-wiki/wiki/mercenaries-dacia) · [Kabyle](/Tarnholm/ris-wiki/wiki/mercenaries-kabyle_merc_center) · [Nikaia](/Tarnholm/ris-wiki/wiki/mercenaries-nikaia_merc_center)
+
 ![Where Mercenary Dacian Horse Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-a283667284af.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

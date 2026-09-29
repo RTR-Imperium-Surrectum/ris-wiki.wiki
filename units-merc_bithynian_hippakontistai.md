@@ -91,6 +91,8 @@ The Galatians would go on and take a part of Phrygia for themselves, but that is
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **4 regions**, at **3,632 dn** to hire and **1 experience**.
 
+**Mercenary pool:** [Bithynia](/Tarnholm/ris-wiki/wiki/mercenaries-bithynia)
+
 ![Where Mercenary Bithynian Hippakontistai can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5fe6f757a4d6.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

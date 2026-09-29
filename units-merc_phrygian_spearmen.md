@@ -92,6 +92,8 @@ Our Phrygian spearmen thus resemble the Paphlagonian units in some aspects. The 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **16 regions**, at **2,916 dn** to hire and **0 experience**.
 
+**Mercenary pools:** [Galatia](/Tarnholm/ris-wiki/wiki/mercenaries-galatia) · [Phrygia](/Tarnholm/ris-wiki/wiki/mercenaries-phrygia)
+
 ![Where Mercenary Phrygian Spearmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d82fc64cfb8c.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

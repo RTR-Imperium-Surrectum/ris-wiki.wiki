@@ -86,6 +86,8 @@ Northern Illyrian Spearmen have a strong, 2-2.5 metre spear named a Sibyna, whic
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **16 regions**, at **3,251 dn** to hire and **0 experience**.
 
+**Mercenary pools:** [Dalmatia](/Tarnholm/ris-wiki/wiki/mercenaries-dalmatia) · [North Illyria](/Tarnholm/ris-wiki/wiki/mercenaries-north_illyria)
+
 ![Where Mercenary Northern Illyrian Spearmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5fb00ebc7c7a.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

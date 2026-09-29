@@ -96,6 +96,8 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **1 region**, at **5,077 dn** to hire and **3 experience**.
 
+**Mercenary pool:** [Gytheion](/Tarnholm/ris-wiki/wiki/mercenaries-gytheion_merc_center)
+
 ![Where Mercenary Aspidophoroi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-0b2389f6c8b5.webp)
 
 Every pool offering it is restricted. Only these factions can hire it:

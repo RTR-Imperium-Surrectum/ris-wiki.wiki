@@ -89,6 +89,8 @@ Throughout the 3rd to 1st centuries BC under the Ariarathid dynasty, javelin-arm
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **10 regions**, at **2,268 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Cappadocia](/Tarnholm/ris-wiki/wiki/mercenaries-cappadocia)
+
 ![Where Mercenary Cappadocian Javelinmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-e63c68552fb9.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

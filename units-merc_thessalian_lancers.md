@@ -83,6 +83,8 @@ When the Thessalians were eventually overcome by Philip II of Macedon (Diod. 16.
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **9 regions**, at **6,385–7,107 dn** to hire and **3–4 experience**.
 
+**Mercenary pools:** [Ambrakia](/Tarnholm/ris-wiki/wiki/mercenaries-ambrakia_merc_center) · [Pella](/Tarnholm/ris-wiki/wiki/mercenaries-pella_merc_center) · [Thessaly](/Tarnholm/ris-wiki/wiki/mercenaries-thessaly)
+
 ![Where Mercenary Thessalian Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-1d5f4dcb074c.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

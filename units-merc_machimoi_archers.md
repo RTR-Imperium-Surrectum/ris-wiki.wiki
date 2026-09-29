@@ -91,6 +91,8 @@ How long machimoi served as archers for the Ptolemies is debatable. While Egypti
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **26 regions**, at **4,335 dn** to hire and **2 experience**.
 
+**Mercenary pool:** [Egypt](/Tarnholm/ris-wiki/wiki/mercenaries-egypt)
+
 ![Where Mercenary Machimoi Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-b16beaf883db.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

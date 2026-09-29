@@ -81,6 +81,8 @@ The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **13 regions**, at **8,514–9,476 dn** to hire and **3–4 experience**.
 
+**Mercenary pools:** [Pantikapaion](/Tarnholm/ris-wiki/wiki/mercenaries-pantikapaion_merc_center) · [Scythia](/Tarnholm/ris-wiki/wiki/mercenaries-scythia)
+
 ![Where Mercenary Scythian Noble Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-0f6c0451e220.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

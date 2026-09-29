@@ -81,6 +81,8 @@ The Kushan Cataphract is a heavy ranged cavalry unit. The cataphracts (κατά�
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **17 regions**, at **10,250–11,408 dn** to hire and **3–4 experience**.
 
+**Mercenary pools:** [Baktra Zariaspa](/Tarnholm/ris-wiki/wiki/mercenaries-baktra_zariaspa_merc_center) · [Tarim Basin](/Tarnholm/ris-wiki/wiki/mercenaries-tarim_basin)
+
 ![Where Mercenary Yuezhi Cataphracts can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-43a4bb48243b.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

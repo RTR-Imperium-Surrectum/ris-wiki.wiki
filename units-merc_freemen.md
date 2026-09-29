@@ -81,6 +81,8 @@ Armed with shields and frameae-spears, Germanic freemen fight tenaciously for th
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **7 pools** covering **61 regions**, at **3,445 dn** to hire and **0 experience**.
 
+**Mercenary pools:** [Gothic](/Tarnholm/ris-wiki/wiki/mercenaries-gothic) · [Hermiones](/Tarnholm/ris-wiki/wiki/mercenaries-hermiones) · [Inguaeones](/Tarnholm/ris-wiki/wiki/mercenaries-inguaeones) · [Istuaeones](/Tarnholm/ris-wiki/wiki/mercenaries-istuaeones) · [Nordic](/Tarnholm/ris-wiki/wiki/mercenaries-nordic) · [Peucini](/Tarnholm/ris-wiki/wiki/mercenaries-peucini) · [Przeworsk](/Tarnholm/ris-wiki/wiki/mercenaries-przeworsk)
+
 ![Where Mercenary Freemen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-ec23c3846df1.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

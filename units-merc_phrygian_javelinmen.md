@@ -89,6 +89,8 @@ Our Phrygian javelinmen represent the equipment with short spears and javelins d
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **11 regions**, at **2,268 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Phrygia](/Tarnholm/ris-wiki/wiki/mercenaries-phrygia)
+
 ![Where Mercenary Phrygian Javelinmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-77212709f5ad.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

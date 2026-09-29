@@ -97,6 +97,8 @@ It can then be stated with some confidence that Apollo, who was one of the most 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **8 regions**, at **3,556–3,983 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Alexandria](/Tarnholm/ris-wiki/wiki/mercenaries-alexandria_merc_center) · [Lycia](/Tarnholm/ris-wiki/wiki/mercenaries-lycia)
+
 ![Where Mercenary Lycian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-3ab56dffba21.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

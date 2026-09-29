@@ -1,0 +1,24 @@
+# Egypt
+
+[← all mercenary pools](/Tarnholm/ris-wiki/wiki/mercenaries) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+Mercenary pool: **6 units** for hire in **26 regions**.
+
+![Regions of the Egypt mercenary pool](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/merc-maps/area-b16beaf883db.webp)
+
+## Mercenaries
+
+| | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
+|:-:|---|---:|---:|---:|---:|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_karian_light_infantry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_karian_light_infantry) | [Mercenary Karian Light Infantry](/Tarnholm/ris-wiki/wiki/units-merc_karian_light_infantry) | 3,268 | 0 | 1 | 2 | 0.0808–0.1616 | Any faction |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_lycian_infantry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_lycian_infantry) | [Mercenary Lycian Hoplites](/Tarnholm/ris-wiki/wiki/units-merc_lycian_infantry) | 3,244 | 0 | 0 | 1 | 0.0814–0.1628 | Any faction |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_libyan_skirmishers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_libyan_skirmishers) | [Mercenary Libyan Skirmishers](/Tarnholm/ris-wiki/wiki/units-merc_libyan_skirmishers) | 2,746 | 0 | 0 | 1 | 0.0962–0.1923 | Any faction |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_machimoi_archers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_machimoi_archers) | [Mercenary Machimoi Archers](/Tarnholm/ris-wiki/wiki/units-merc_machimoi_archers) | 4,335 | 2 | 1 | 2 | 0.1142–0.2284 | Any faction |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_cretan_archers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_cretan_archers) | [Mercenary Cretan Archers](/Tarnholm/ris-wiki/wiki/units-merc_cretan_archers) | 5,097 | 2 | 1 | 1 | 0.0518–0.1036 | Any faction |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_machimoi_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_machimoi_cavalry) | [Mercenary Machimoi Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_machimoi_cavalry) | 3,819 | 1 | 0 | 1 | 0.0691–0.1383 | Any faction |
+
+## Regions (26)
+
+[Apollonopolites-Latopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Apollonopolites-Latopolites_Nomoi) · [Arabike Aigyptos](/Tarnholm/ris-wiki/wiki/regions-Arabike_Aigyptos) · [Arsinoites-Aphroditopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Arsinoites-Aphroditopolites_Nomoi) · [Athribites-Leontopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Athribites-Leontopolites_Nomoi) · [Boreia Trogodytike](/Tarnholm/ris-wiki/wiki/regions-Boreia_Trogodytike) · [Boubastites-Arabia Nomoi](/Tarnholm/ris-wiki/wiki/regions-Boubastites-Arabia_Nomoi) · [Erythra Thalassa](/Tarnholm/ris-wiki/wiki/regions-Erythra_Thalassa) · [Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki/regions-Gynaikopolites_Nomos) · [Hermopolites-Kynopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Hermopolites-Kynopolites_Nomoi) · [Heroon Kolpos](/Tarnholm/ris-wiki/wiki/regions-Heroon_Kolpos) · [Heroopolites-Heliopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Heroopolites-Heliopolites_Nomoi) · [Koptites-Tentyrites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Koptites-Tentyrites_Nomoi) · [Lykopolites-Hypselites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Lykopolites-Hypselites_Nomoi) · [Memphites-Letopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Memphites-Letopolites_Nomoi) · [Mendesios-Diospolites Kato Nomoi](/Tarnholm/ris-wiki/wiki/regions-Mendesios-Diospolites_Kato_Nomoi) · [Menelaites-Prosopites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Menelaites-Prosopites_Nomoi) · [Ombites Nomos](/Tarnholm/ris-wiki/wiki/regions-Ombites_Nomos) · [Oxyrhynchites-Herakleopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Oxyrhynchites-Herakleopolites_Nomoi) · [Panopolites-Antaiopolites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Panopolites-Antaiopolites_Nomoi) · [Pelousiake](/Tarnholm/ris-wiki/wiki/regions-Pelousiake) · [Peri Thebas-Pathyrites Nomos](/Tarnholm/ris-wiki/wiki/regions-Peri_Thebas-Pathyrites_Nomos) · [Prote Oasis](/Tarnholm/ris-wiki/wiki/regions-Prote_Oasis) · [Saites-Xoites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Saites-Xoites_Nomoi) · [Sebennytes-Bousirites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Sebennytes-Bousirites_Nomoi) · [Tanites-Sethroites Nomoi](/Tarnholm/ris-wiki/wiki/regions-Tanites-Sethroites_Nomoi) · [Thinites-Diospolites Mikros Nomoi](/Tarnholm/ris-wiki/wiki/regions-Thinites-Diospolites_Mikros_Nomoi)
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

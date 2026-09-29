@@ -81,6 +81,8 @@ Sarmatian Roxolani lancers are the horse archer killers. While enemy horse arche
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **8 regions**, at **6,828–7,600 dn** to hire and **3–4 experience**.
 
+**Mercenary pools:** [Baktra Zariaspa](/Tarnholm/ris-wiki/wiki/mercenaries-baktra_zariaspa_merc_center) · [Saka](/Tarnholm/ris-wiki/wiki/mercenaries-saka)
+
 ![Where Mercenary Saka Noble Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-c433074a1110.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

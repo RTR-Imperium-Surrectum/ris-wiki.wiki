@@ -81,6 +81,8 @@ The Greek Peltasts are an all-round skirmisher unit. Most of them are unarmoured
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **6 pools** covering **187 regions**, at **2,811 dn** to hire and **0 experience**.
 
+**Mercenary pools:** [Aegean](/Tarnholm/ris-wiki/wiki/mercenaries-aegean) · [Bithynia](/Tarnholm/ris-wiki/wiki/mercenaries-bithynia) · [Euxine Coast](/Tarnholm/ris-wiki/wiki/mercenaries-euxine_coast) · [Paphlagonia Main](/Tarnholm/ris-wiki/wiki/mercenaries-paphlagonia_main) · [Pontos](/Tarnholm/ris-wiki/wiki/mercenaries-pontos) · [South Illyria](/Tarnholm/ris-wiki/wiki/mercenaries-south_illyria)
+
 ![Where Mercenary Greek Peltasts can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-be8138e2aef1.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

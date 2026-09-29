@@ -78,6 +78,8 @@ Tacitus wrote that the Aestii lacked iron weaponry; making do with wooden clubs 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **16 regions**, at **3,102 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Balto-Slavic](/Tarnholm/ris-wiki/wiki/mercenaries-balto-slavic)
+
 ![Where Mercenary Aestian Clubmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-58ed053d3fc1.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

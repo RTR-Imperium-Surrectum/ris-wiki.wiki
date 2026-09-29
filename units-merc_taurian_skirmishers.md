@@ -107,6 +107,8 @@ Therefore, the Taurian skirmishers in RIS are armed with javelins and swords. Th
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **1 region**, at **2,313 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Taurike](/Tarnholm/ris-wiki/wiki/mercenaries-taurike)
+
 ![Where Mercenary Taurian Skirmishers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-2701ffa7e6e9.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

@@ -1,0 +1,24 @@
+# Kabyle
+
+[← all mercenary pools](/Tarnholm/ris-wiki/wiki/mercenaries) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+Mercenary pool: **6 units** for hire in **1 region**.
+
+![Regions of the Kabyle mercenary pool](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/merc-maps/area-d536758bd81a.webp)
+
+## Mercenaries
+
+| | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
+|:-:|---|---:|---:|---:|---:|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galatian_swordsmen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_galatian_swordsmen) | [Mercenary Galatian Swordsmen](/Tarnholm/ris-wiki/wiki/units-merc_galatian_swordsmen) | 2,899 | 1 | 1 | 2 | 0.1708–0.3416 | Only [Asti](/Tarnholm/ris-wiki/wiki/factions-asti), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_greek_hoplites.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_greek_hoplites) | [Mercenary Hoplites](/Tarnholm/ris-wiki/wiki/units-merc_greek_hoplites) | 3,461 | 1 | 1 | 2 | 0.1431–0.2861 | Only [Asti](/Tarnholm/ris-wiki/wiki/factions-asti), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galato_thracian_warband.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_galato_thracian_warband) | [Mercenary Galato-Thracian Warband](/Tarnholm/ris-wiki/wiki/units-merc_galato_thracian_warband) | 3,765 | 1 | 1 | 2 | 0.1315–0.263 | Only [Asti](/Tarnholm/ris-wiki/wiki/factions-asti), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_dii_swordsmen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_dii_swordsmen) | [Mercenary Dii Swordsmen](/Tarnholm/ris-wiki/wiki/units-merc_dii_swordsmen) | 5,440 | 3 | 1 | 1 | 0.091–0.182 | Only [Asti](/Tarnholm/ris-wiki/wiki/factions-asti), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_dacian_horse_archers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_dacian_horse_archers) | [Mercenary Dacian Horse Archers](/Tarnholm/ris-wiki/wiki/units-merc_dacian_horse_archers) | 6,056 | 3 | 1 | 2 | 0.0818–0.1635 | Only [Asti](/Tarnholm/ris-wiki/wiki/factions-asti), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galatian_noble_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_galatian_noble_cavalry) | [Mercenary Galatian Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_galatian_noble_cavalry) | 7,506 | 4 | 0 | 1 | 0.075–0.15 | Only [Asti](/Tarnholm/ris-wiki/wiki/factions-asti), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) |
+
+## Regions (1)
+
+[Kabylia](/Tarnholm/ris-wiki/wiki/regions-Kabylia)
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

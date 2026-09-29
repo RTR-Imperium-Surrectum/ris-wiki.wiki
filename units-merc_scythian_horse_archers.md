@@ -81,6 +81,8 @@ While it is true we have lost some of our old ways, even now many a common Scyth
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **14 regions**, at **4,431–4,952 dn** to hire and **1–2 experience**.
 
+**Mercenary pools:** [Amaseia](/Tarnholm/ris-wiki/wiki/mercenaries-amaseia_merc_center) · [Scythia](/Tarnholm/ris-wiki/wiki/mercenaries-scythia) · [Syracuse](/Tarnholm/ris-wiki/wiki/mercenaries-syracuse_merc_center)
+
 ![Where Mercenary Scythian Horse Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-9008d431db46.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

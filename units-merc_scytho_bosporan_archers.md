@@ -87,6 +87,8 @@ A rich vase from a Scythian royal barrow at Kul-Oba near Pantikapaion, dated to 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **3 regions**, at **4,115 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Scytho-Bosporan](/Tarnholm/ris-wiki/wiki/mercenaries-scytho-bosporan)
+
 ![Where Mercenary Scytho-Bosporan Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-ca2f6ff1ff55.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

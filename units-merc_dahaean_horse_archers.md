@@ -81,6 +81,8 @@ The Parthians belong to a great family of horse-riding tribes who have dominated
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **11 regions**, at **4,498–5,026 dn** to hire and **1–2 experience**.
 
+**Mercenary pools:** [Baktra Zariaspa](/Tarnholm/ris-wiki/wiki/mercenaries-baktra_zariaspa_merc_center) · [Dahae](/Tarnholm/ris-wiki/wiki/mercenaries-dahae)
+
 ![Where Mercenary Dahaean Horse Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-6449607564c4.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

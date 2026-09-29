@@ -93,6 +93,8 @@ Thracian foot soldiers were so popular that most Hellenistic kings attempted to 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **10 pools** covering **65 regions**, at **3,503–3,924 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Alexandria](/Tarnholm/ris-wiki/wiki/mercenaries-alexandria_merc_center) · [Amaseia](/Tarnholm/ris-wiki/wiki/mercenaries-amaseia_merc_center) · [Antioch](/Tarnholm/ris-wiki/wiki/mercenaries-antioch_merc_center) · [Athens](/Tarnholm/ris-wiki/wiki/mercenaries-athens_merc_center) · [Macedon](/Tarnholm/ris-wiki/wiki/mercenaries-macedon) · [Naupaktos](/Tarnholm/ris-wiki/wiki/mercenaries-naupaktos_merc_center) · [Pergamon](/Tarnholm/ris-wiki/wiki/mercenaries-pergamon_merc_center) · [Seleucia](/Tarnholm/ris-wiki/wiki/mercenaries-seleucia_merc_center) · [Sinope](/Tarnholm/ris-wiki/wiki/mercenaries-sinope_merc_center) · [Thrace](/Tarnholm/ris-wiki/wiki/mercenaries-thrace)
+
 ![Where Mercenary Thracian Rhomphaiophoroi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-78a4365abe9e.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

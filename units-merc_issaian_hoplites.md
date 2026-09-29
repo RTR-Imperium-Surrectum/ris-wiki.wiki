@@ -97,6 +97,8 @@ Like in other Greek poleis, the citizens of Issa seem to have fought as hoplites
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **11 regions**, at **3,020 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Dalmatia](/Tarnholm/ris-wiki/wiki/mercenaries-dalmatia)
+
 ![Where Mercenary Issaian Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-ba93517552bd.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

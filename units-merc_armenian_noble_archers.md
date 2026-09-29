@@ -81,6 +81,8 @@ Following the proud Assyrian, Urartian, and Achaemenid tradition of bowmanship, 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **14 regions**, at **5,016–5,594 dn** to hire and **2–3 experience**.
 
+**Mercenary pools:** [Amaseia](/Tarnholm/ris-wiki/wiki/mercenaries-amaseia_merc_center) · [Armenia](/Tarnholm/ris-wiki/wiki/mercenaries-armenia)
+
 ![Where Mercenary Armenian Noble Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-57f4454d027f.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

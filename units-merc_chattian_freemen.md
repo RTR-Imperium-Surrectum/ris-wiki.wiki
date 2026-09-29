@@ -81,6 +81,8 @@ Tacitus described the Chatti as being remarkable for their exceptionally well-or
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **4 regions**, at **3,506 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Chatti](/Tarnholm/ris-wiki/wiki/mercenaries-chatti)
+
 ![Where Mercenary Chattian Freemen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-0ca42b2d35be.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

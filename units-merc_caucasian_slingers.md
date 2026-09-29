@@ -80,6 +80,8 @@ Caucasia is a mountainous land encompassing the modern nations of Armenia, Georg
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **47 regions**, at **3,945 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Caucasus](/Tarnholm/ris-wiki/wiki/mercenaries-caucasus)
+
 ![Where Mercenary Caucasian Slingers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-269e3bf8b1aa.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

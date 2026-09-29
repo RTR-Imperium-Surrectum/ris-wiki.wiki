@@ -1,0 +1,25 @@
+# Dalmatia
+
+[← all mercenary pools](/Tarnholm/ris-wiki/wiki/mercenaries) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+Mercenary pool: **7 units** for hire in **11 regions**.
+
+![Regions of the Dalmatia mercenary pool](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/merc-maps/area-ba93517552bd.webp)
+
+## Mercenaries
+
+| | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
+|:-:|---|---:|---:|---:|---:|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_issaian_hoplites.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_issaian_hoplites) | [Mercenary Issaian Hoplites](/Tarnholm/ris-wiki/wiki/units-merc_issaian_hoplites) | 3,020 | 0 | 0 | 1 | 0.1421–0.2842 | Any faction |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_northern_illyrian_spearmen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_northern_illyrian_spearmen) | [Mercenary Northern Illyrian Spearmen](/Tarnholm/ris-wiki/wiki/units-merc_northern_illyrian_spearmen) | 3,251 | 0 | 0 | 2 | 0.132–0.264 | Any faction |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_liburnian_pirates.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_liburnian_pirates) | [Mercenary Liburnian Pirates](/Tarnholm/ris-wiki/wiki/units-merc_liburnian_pirates) | 3,301 | 0 | 0 | 2 | 0.13–0.26 | Any faction |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_dalmatian_footmen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_dalmatian_footmen) | [Mercenary Dalmatian Footmen](/Tarnholm/ris-wiki/wiki/units-merc_dalmatian_footmen) | 4,125 | 2 | 2 | 2 | 0.16–0.3201 | Any faction |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_issaian_heavy_infantry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_issaian_heavy_infantry) | [Mercenary Issaian Heavy Infantry](/Tarnholm/ris-wiki/wiki/units-merc_issaian_heavy_infantry) | 4,905 | 2 | 0 | 1 | 0.0673–0.1346 | Any faction |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_pannonian_warband.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_pannonian_warband) | [Mercenary Northern Illyrian Skirmishers](/Tarnholm/ris-wiki/wiki/units-merc_pannonian_warband) | 3,920 | 0 | 0 | 2 | 0.1095–0.2189 | Any faction |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_pannonian_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_pannonian_cavalry) | [Mercenary Pannonian Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_pannonian_cavalry) | 3,483 | 1 | 0 | 1 | 0.1422–0.2843 | Any faction |
+
+## Regions (11)
+
+[Daorsia](/Tarnholm/ris-wiki/wiki/regions-Daorsia) · [Delmatia](/Tarnholm/ris-wiki/wiki/regions-Delmatia) · [Ditionia](/Tarnholm/ris-wiki/wiki/regions-Ditionia) · [Epetia-Salonitis](/Tarnholm/ris-wiki/wiki/regions-Epetia-Salonitis) · [Issa](/Tarnholm/ris-wiki/wiki/regions-Issa) · [Liburnonesoi](/Tarnholm/ris-wiki/wiki/regions-Liburnonesoi) · [Mania](/Tarnholm/ris-wiki/wiki/regions-Mania) · [Melaina Korkyra](/Tarnholm/ris-wiki/wiki/regions-Melaina_Korkyra) · [Narensia](/Tarnholm/ris-wiki/wiki/regions-Narensia) · [Seniensia](/Tarnholm/ris-wiki/wiki/regions-Seniensia) · [Tragouria](/Tarnholm/ris-wiki/wiki/regions-Tragouria)
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

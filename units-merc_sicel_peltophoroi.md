@@ -89,6 +89,8 @@ This Sicel element is especially present on the selected shield designs, which h
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **20 regions**, at **2,552 dn** to hire and **0 experience**.
 
+**Mercenary pools:** [Euboia](/Tarnholm/ris-wiki/wiki/mercenaries-euboia) · [Sicily](/Tarnholm/ris-wiki/wiki/mercenaries-sicily)
+
 ![Where Mercenary Sicel Peltophoroi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-c79ac81c767a.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

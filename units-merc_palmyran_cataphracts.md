@@ -79,6 +79,8 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **9 regions**, at **7,885–8,777 dn** to hire and **3–4 experience**.
 
+**Mercenary pools:** [Ekbatana](/Tarnholm/ris-wiki/wiki/mercenaries-ekbatana_merc_center) · [Media](/Tarnholm/ris-wiki/wiki/mercenaries-media)
+
 ![Where Mercenary Median Cataphracts can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-70676a192a74.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

@@ -89,6 +89,8 @@ The Isaurians also demonstrated resilience in sieges, notably in 323 BCE when th
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **5 regions**, at **3,171 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Lycaonia Isauria](/Tarnholm/ris-wiki/wiki/mercenaries-lycaonia_isauria)
+
 ![Where Mercenary Isaurian Marauders can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-a63fd36ce06d.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

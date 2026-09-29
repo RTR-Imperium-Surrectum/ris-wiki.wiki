@@ -77,6 +77,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **5 regions**, at **4,157 dn** to hire and **2 experience**.
 
+**Mercenary pool:** [Kilikia Tracheia](/Tarnholm/ris-wiki/wiki/mercenaries-kilikia_tracheia)
+
 ![Where Mercenary Cilician Thureophoroi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-7be51165fb0a.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

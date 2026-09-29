@@ -91,6 +91,8 @@ Even though they are not explicitly mentioned in other armies, it is very likely
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **6 regions**, at **4,789 dn** to hire and **3 experience**.
 
+**Mercenary pools:** [Achaea](/Tarnholm/ris-wiki/wiki/mercenaries-achaea) · [Kyrene](/Tarnholm/ris-wiki/wiki/mercenaries-kyrene_merc_center)
+
 ![Where Mercenary Greek Thorakitai can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-f2a36d36404f.webp)
 
 Every pool offering it is restricted. Only these factions can hire it:

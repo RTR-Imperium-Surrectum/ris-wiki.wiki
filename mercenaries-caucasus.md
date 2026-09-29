@@ -1,0 +1,20 @@
+# Caucasus
+
+[← all mercenary pools](/Tarnholm/ris-wiki/wiki/mercenaries) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+Mercenary pool: **2 units** for hire in **47 regions**.
+
+![Regions of the Caucasus mercenary pool](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/merc-maps/area-269e3bf8b1aa.webp)
+
+## Mercenaries
+
+| | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
+|:-:|---|---:|---:|---:|---:|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_caucasian_hillmen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_caucasian_hillmen) | [Mercenary Caucasian Hillmen](/Tarnholm/ris-wiki/wiki/units-merc_caucasian_hillmen) | 2,519 | 0 | 1 | 2 | 0.2621–0.5242 | Any faction |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_caucasian_slingers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_caucasian_slingers) | [Mercenary Caucasian Slingers](/Tarnholm/ris-wiki/wiki/units-merc_caucasian_slingers) | 3,945 | 0 | 1 | 1 | 0.1674–0.3347 | Any faction |
+
+## Regions (47)
+
+[Akilisene](/Tarnholm/ris-wiki/wiki/regions-Akilisene) · [Albania](/Tarnholm/ris-wiki/wiki/regions-Albania) · [Anatolike Albania](/Tarnholm/ris-wiki/wiki/regions-Anatolike_Albania) · [Ano Araxes](/Tarnholm/ris-wiki/wiki/regions-Ano_Araxes) · [Ano Euphrates](/Tarnholm/ris-wiki/wiki/regions-Ano_Euphrates) · [Basoropeda](/Tarnholm/ris-wiki/wiki/regions-Basoropeda) · [Boreia Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Boreia_Lychnitis) · [Chaldaia-Pontos](/Tarnholm/ris-wiki/wiki/regions-Chaldaia-Pontos) · [Chalybia](/Tarnholm/ris-wiki/wiki/regions-Chalybia) · [Chorzene](/Tarnholm/ris-wiki/wiki/regions-Chorzene) · [Didouria-Touskia](/Tarnholm/ris-wiki/wiki/regions-Didouria-Touskia) · [Drilaia](/Tarnholm/ris-wiki/wiki/regions-Drilaia) · [Egritike](/Tarnholm/ris-wiki/wiki/regions-Egritike) · [Hellenike Makronia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Makronia) · [Hellenike Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Mossynoikia) · [Hellenike Tibarenia](/Tarnholm/ris-wiki/wiki/regions-Hellenike_Tibarenia) · [Heniochia](/Tarnholm/ris-wiki/wiki/regions-Heniochia) · [Hesperos Iberia](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Iberia) · [Hesperos Sophene](/Tarnholm/ris-wiki/wiki/regions-Hesperos_Sophene) · [Iberia](/Tarnholm/ris-wiki/wiki/regions-Iberia) · [Kambysene-Gogarene](/Tarnholm/ris-wiki/wiki/regions-Kambysene-Gogarene) · [Karanitis](/Tarnholm/ris-wiki/wiki/regions-Karanitis) · [Kaspiane-Ouitia](/Tarnholm/ris-wiki/wiki/regions-Kaspiane-Ouitia) · [Kerketaia](/Tarnholm/ris-wiki/wiki/regions-Kerketaia) · [Kolchis](/Tarnholm/ris-wiki/wiki/regions-Kolchis) · [Koraxia](/Tarnholm/ris-wiki/wiki/regions-Koraxia) · [Lazia](/Tarnholm/ris-wiki/wiki/regions-Lazia) · [Legaia-Gelaia](/Tarnholm/ris-wiki/wiki/regions-Legaia-Gelaia) · [Lychnitis](/Tarnholm/ris-wiki/wiki/regions-Lychnitis) · [Makronia](/Tarnholm/ris-wiki/wiki/regions-Makronia) · [Megale Armenia](/Tarnholm/ris-wiki/wiki/regions-Megale_Armenia) · [Megas Pityous](/Tarnholm/ris-wiki/wiki/regions-Megas_Pityous) · [Mikra Armenia](/Tarnholm/ris-wiki/wiki/regions-Mikra_Armenia) · [Moschia](/Tarnholm/ris-wiki/wiki/regions-Moschia) · [Mossynoikia](/Tarnholm/ris-wiki/wiki/regions-Mossynoikia) · [Notia Kolchis](/Tarnholm/ris-wiki/wiki/regions-Notia_Kolchis) · [Phasis](/Tarnholm/ris-wiki/wiki/regions-Phasis) · [Sakasene](/Tarnholm/ris-wiki/wiki/regions-Sakasene) · [Sanaraia](/Tarnholm/ris-wiki/wiki/regions-Sanaraia) · [Skythenia](/Tarnholm/ris-wiki/wiki/regions-Skythenia) · [Soanaia](/Tarnholm/ris-wiki/wiki/regions-Soanaia) · [Sophene](/Tarnholm/ris-wiki/wiki/regions-Sophene) · [Syspiritis](/Tarnholm/ris-wiki/wiki/regions-Syspiritis) · [Taochia](/Tarnholm/ris-wiki/wiki/regions-Taochia) · [Taronitis](/Tarnholm/ris-wiki/wiki/regions-Taronitis) · [Tibarenia](/Tarnholm/ris-wiki/wiki/regions-Tibarenia) · [Zygia-Achaia](/Tarnholm/ris-wiki/wiki/regions-Zygia-Achaia)
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -93,6 +93,8 @@ Even though heavy cavalry was already widely used by Thessalians and Macedonians
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **5 pools** covering **52 regions**, at **3,636–4,063 dn** to hire and **1–2 experience**.
 
+**Mercenary pools:** [Alexandria](/Tarnholm/ris-wiki/wiki/mercenaries-alexandria_merc_center) · [Amaseia](/Tarnholm/ris-wiki/wiki/mercenaries-amaseia_merc_center) · [Attica](/Tarnholm/ris-wiki/wiki/mercenaries-attica) · [Naupaktos](/Tarnholm/ris-wiki/wiki/mercenaries-naupaktos_merc_center) · [Thrace](/Tarnholm/ris-wiki/wiki/mercenaries-thrace)
+
 ![Where Mercenary Thracian Hippakontistai can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-15d486a38830.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

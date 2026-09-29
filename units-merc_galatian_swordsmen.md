@@ -81,6 +81,8 @@ Equipped with a long, slashing La Tene iron sword and an oval, Celtic shield (th
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **14 pools** covering **32 regions**, at **2,588–2,899 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Alexandria](/Tarnholm/ris-wiki/wiki/mercenaries-alexandria_merc_center) · [Amaseia](/Tarnholm/ris-wiki/wiki/mercenaries-amaseia_merc_center) · [Ambrakia](/Tarnholm/ris-wiki/wiki/mercenaries-ambrakia_merc_center) · [Galatia](/Tarnholm/ris-wiki/wiki/mercenaries-galatia) · [Herakleia](/Tarnholm/ris-wiki/wiki/mercenaries-herakleia_merc_center) · [Kabyle](/Tarnholm/ris-wiki/wiki/mercenaries-kabyle_merc_center) · [Nikaia](/Tarnholm/ris-wiki/wiki/mercenaries-nikaia_merc_center) · [Pantikapaion](/Tarnholm/ris-wiki/wiki/mercenaries-pantikapaion_merc_center) · [Pella](/Tarnholm/ris-wiki/wiki/mercenaries-pella_merc_center) · [Pergamon](/Tarnholm/ris-wiki/wiki/mercenaries-pergamon_merc_center) · [Pisidia](/Tarnholm/ris-wiki/wiki/mercenaries-pisidia) · [Rhodes](/Tarnholm/ris-wiki/wiki/mercenaries-rhodes_merc_center) · [Seleucia](/Tarnholm/ris-wiki/wiki/mercenaries-seleucia_merc_center) · [Seleukis](/Tarnholm/ris-wiki/wiki/mercenaries-seleukis)
+
 ![Where Mercenary Galatian Swordsmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-46f19b4817df.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

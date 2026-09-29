@@ -81,6 +81,8 @@ Young Celtic warriors often fought as unarmoured javelinmen, bravery being their
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **6 regions**, at **2,303–2,579 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Galatia](/Tarnholm/ris-wiki/wiki/mercenaries-galatia) · [Pella](/Tarnholm/ris-wiki/wiki/mercenaries-pella_merc_center)
+
 ![Where Mercenary Galatian Skirmishers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-47d79256a3b9.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

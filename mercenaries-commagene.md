@@ -1,0 +1,19 @@
+# Commagene
+
+[← all mercenary pools](/Tarnholm/ris-wiki/wiki/mercenaries) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+Mercenary pool: **1 unit** for hire in **2 regions**.
+
+![Regions of the Commagene mercenary pool](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/merc-maps/area-228ee8106fc3.webp)
+
+## Mercenaries
+
+| | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
+|:-:|---|---:|---:|---:|---:|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_armenian_horse_archers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_armenian_horse_archers) | [Mercenary Armenian Horse Archers](/Tarnholm/ris-wiki/wiki/units-merc_armenian_horse_archers) | 4,316 | 1 | 1 | 3 | 0.1912–0.3824 | Any faction |
+
+## Regions (2)
+
+[Kato Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kato_Kommagene) · [Kommagene](/Tarnholm/ris-wiki/wiki/regions-Kommagene)
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

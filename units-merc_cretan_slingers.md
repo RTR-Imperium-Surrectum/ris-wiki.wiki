@@ -93,6 +93,8 @@ The best use of slingers was against lightly armoured enemies. One section in Li
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **12 regions**, at **3,860–4,323 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Crete](/Tarnholm/ris-wiki/wiki/mercenaries-crete) · [Sardis](/Tarnholm/ris-wiki/wiki/mercenaries-sardis_merc_center)
+
 ![Where Mercenary Cretan Slingers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-78f62116fa40.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

@@ -98,6 +98,8 @@ As we have seen, the largest part of Miletos’ military was long made up of hop
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **22 regions**, at **3,455 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Ionia](/Tarnholm/ris-wiki/wiki/mercenaries-ionia)
+
 ![Where Mercenary Milesian Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-c2375656ab39.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

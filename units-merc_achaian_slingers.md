@@ -94,6 +94,8 @@ As they were among the best slingers of the ancient world, it is no surprise tha
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **7 regions**, at **5,266–5,872 dn** to hire and **2–3 experience**.
 
+**Mercenary pools:** [Achaea](/Tarnholm/ris-wiki/wiki/mercenaries-achaea) · [Gortyn](/Tarnholm/ris-wiki/wiki/mercenaries-gortyn_merc_center) · [Lyktos](/Tarnholm/ris-wiki/wiki/mercenaries-lyktos_merc_center)
+
 ![Where Mercenary Achaian Slingers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-04b25f5bf121.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

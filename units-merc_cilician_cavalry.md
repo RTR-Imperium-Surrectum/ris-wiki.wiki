@@ -91,6 +91,8 @@ That Arasmes tried to burn Tarsos to the ground, is an example of the bad govern
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **5 regions**, at **4,041 dn** to hire and **2 experience**.
 
+**Mercenary pool:** [Kilikia Pedias](/Tarnholm/ris-wiki/wiki/mercenaries-kilikia_pedias)
+
 ![Where Mercenary Cilician Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-32121fdd3eab.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

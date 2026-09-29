@@ -77,6 +77,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **31 regions**, at **3,239 dn** to hire and **0 experience**.
 
+**Mercenary pools:** [Sicily](/Tarnholm/ris-wiki/wiki/mercenaries-sicily) · [Southwest Italy](/Tarnholm/ris-wiki/wiki/mercenaries-southwest_italy)
+
 ![Where Mercenary Campanian Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-bb48fa43fd0c.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

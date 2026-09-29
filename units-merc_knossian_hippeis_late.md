@@ -97,6 +97,8 @@ During these wars, the cavalry of Knossos fought with new equipment. Another ste
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **12 regions**, at **6,656–7,408 dn** to hire and **3–4 experience**.
 
+**Mercenary pools:** [Crete](/Tarnholm/ris-wiki/wiki/mercenaries-crete) · [Pergamon](/Tarnholm/ris-wiki/wiki/mercenaries-pergamon_merc_center)
+
 ![Where Mercenary Knossian Hippeis (Late) can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-98765a463643.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

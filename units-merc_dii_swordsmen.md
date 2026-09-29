@@ -87,6 +87,8 @@ In RIS, their armament includes machairas (‘machairophoroi’, i.e. sword bear
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **16 regions**, at **4,878–5,440 dn** to hire and **2–3 experience**.
 
+**Mercenary pools:** [Kabyle](/Tarnholm/ris-wiki/wiki/mercenaries-kabyle_merc_center) · [Rhodope](/Tarnholm/ris-wiki/wiki/mercenaries-rhodope)
+
 ![Where Mercenary Dii Swordsmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-3df4dfe8b161.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

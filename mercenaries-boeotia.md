@@ -1,0 +1,27 @@
+# Boeotia
+
+[← all mercenary pools](/Tarnholm/ris-wiki/wiki/mercenaries) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+Mercenary pool: **9 units** for hire in **3 regions**.
+
+![Regions of the Boeotia mercenary pool](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/merc-maps/area-c38229bb4d99.webp)
+
+## Mercenaries
+
+| | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
+|:-:|---|---:|---:|---:|---:|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_boiotian_thureophoroi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_boiotian_thureophoroi) | [Mercenary Boiotian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-merc_boiotian_thureophoroi) | 3,313 | 0 | 1 | 2 | 0.1993–0.3986 | Any faction |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_karian_light_infantry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_karian_light_infantry) | [Mercenary Karian Light Infantry](/Tarnholm/ris-wiki/wiki/units-merc_karian_light_infantry) | 3,661 | 1 | 1 | 2 | 0.1803–0.3607 | Only [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_pisidian_thureophoroi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_pisidian_thureophoroi) | [Mercenary Pisidian Thureophoroi](/Tarnholm/ris-wiki/wiki/units-merc_pisidian_thureophoroi) | 3,573 | 1 | 0 | 1 | 0.0407–0.0813 | Only [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_boiotian_hoplites.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_boiotian_hoplites) | [Mercenary Boiotian Hoplites](/Tarnholm/ris-wiki/wiki/units-merc_boiotian_hoplites) | 3,414 | 0 | 1 | 2 | 0.1934–0.3868 | Any faction |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_karian_heavy_infantry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_karian_heavy_infantry) | [Mercenary Karian Heavy Infantry](/Tarnholm/ris-wiki/wiki/units-merc_karian_heavy_infantry) | 5,256 | 3 | 1 | 1 | 0.1256–0.2512 | Only [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_pisidian_javelinmen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_pisidian_javelinmen) | [Mercenary Pisidian Javelinmen](/Tarnholm/ris-wiki/wiki/units-merc_pisidian_javelinmen) | 3,112 | 1 | 1 | 1 | 0.2121–0.4243 | Only [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_pamphylian_heavy_javelinmen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_pamphylian_heavy_javelinmen) | [Mercenary Pamphylian Heavy Javelinmen](/Tarnholm/ris-wiki/wiki/units-merc_pamphylian_heavy_javelinmen) | 3,216 | 1 | 1 | 1 | 0.2053–0.4106 | Only [Boeotians](/Tarnholm/ris-wiki/wiki/factions-boeotia) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_tarentine_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_tarentine_cavalry) | [Mercenary Tarantine Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_tarentine_cavalry) | 4,002 | 1 | 1 | 2 | 0.165–0.3299 | Any faction |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_xystophoroi.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_xystophoroi) | [Mercenary Xystophoroi](/Tarnholm/ris-wiki/wiki/units-merc_xystophoroi) | 4,580 | 2 | 1 | 1 | 0.1441–0.2883 | Any faction |
+
+## Regions (3)
+
+[Boiotia](/Tarnholm/ris-wiki/wiki/regions-Boiotia) · [Poimandris](/Tarnholm/ris-wiki/wiki/regions-Poimandris) · [Thebai](/Tarnholm/ris-wiki/wiki/regions-Thebai)
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

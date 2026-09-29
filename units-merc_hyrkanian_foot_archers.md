@@ -81,6 +81,8 @@ This lightly armed archer is speedy but weak in close combat--take care to deal 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **9 regions**, at **4,495–5,013 dn** to hire and **2–3 experience**.
 
+**Mercenary pools:** [Ekbatana](/Tarnholm/ris-wiki/wiki/mercenaries-ekbatana_merc_center) · [Hyrkania](/Tarnholm/ris-wiki/wiki/mercenaries-hyrkania)
+
 ![Where Mercenary Hyrkanian Foot Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-7ff69d864fec.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

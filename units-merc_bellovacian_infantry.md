@@ -81,6 +81,8 @@ The Bellovaci are among the greatest warriors of the Belgae confederation. Due t
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **254 regions**, at **3,281 dn** to hire and **0 experience**.
 
+**Mercenary pools:** [Celtic](/Tarnholm/ris-wiki/wiki/mercenaries-celtic) · [Northern Italy](/Tarnholm/ris-wiki/wiki/mercenaries-northern_italy) · [Pannonia](/Tarnholm/ris-wiki/wiki/mercenaries-pannonia) · [Thrace](/Tarnholm/ris-wiki/wiki/mercenaries-thrace)
+
 ![Where Mercenary Celtic Spearmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-1a09a921b796.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

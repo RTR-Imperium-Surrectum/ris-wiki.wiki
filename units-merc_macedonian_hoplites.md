@@ -86,6 +86,8 @@ Hoplite’s principal weapon was the thrusting spear (dory), eight to nine feet 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **17 regions**, at **3,056 dn** to hire and **0 experience**.
 
+**Mercenary pools:** [Dekapolis](/Tarnholm/ris-wiki/wiki/mercenaries-dekapolis) · [Macedon](/Tarnholm/ris-wiki/wiki/mercenaries-macedon)
+
 ![Where Mercenary Macedonian Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-bc700d74f3cb.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

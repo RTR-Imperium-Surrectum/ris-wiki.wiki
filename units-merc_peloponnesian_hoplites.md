@@ -80,6 +80,8 @@ By the Hellenistic period, the recruiting fields of these *mistophoroi *(literal
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **15 pools** covering **56 regions**, at **4,379–4,884 dn** to hire and **2–3 experience**.
 
+**Mercenary pools:** [Acragas](/Tarnholm/ris-wiki/wiki/mercenaries-acragas_merc_center) · [Aegean Islands](/Tarnholm/ris-wiki/wiki/mercenaries-aegean_islands) · [Argolis](/Tarnholm/ris-wiki/wiki/mercenaries-argolis) · [Arkadia](/Tarnholm/ris-wiki/wiki/mercenaries-arkadia) · [Caria](/Tarnholm/ris-wiki/wiki/mercenaries-caria) · [Central Greece](/Tarnholm/ris-wiki/wiki/mercenaries-central_greece) · [Crete](/Tarnholm/ris-wiki/wiki/mercenaries-crete) · [Dorian Pentapolis](/Tarnholm/ris-wiki/wiki/mercenaries-dorian_pentapolis) · [Euboia](/Tarnholm/ris-wiki/wiki/mercenaries-euboia) · [Gytheion](/Tarnholm/ris-wiki/wiki/mercenaries-gytheion_merc_center) · [Halikarnassos](/Tarnholm/ris-wiki/wiki/mercenaries-halikarnassos_merc_center) · [Laconia](/Tarnholm/ris-wiki/wiki/mercenaries-laconia) · [Odysseus Islands](/Tarnholm/ris-wiki/wiki/mercenaries-odysseus_islands) · [Pantikapaion](/Tarnholm/ris-wiki/wiki/mercenaries-pantikapaion_merc_center) · [Syracuse](/Tarnholm/ris-wiki/wiki/mercenaries-syracuse_merc_center)
+
 ![Where Mercenary Peloponnesian Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-a636570dc766.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

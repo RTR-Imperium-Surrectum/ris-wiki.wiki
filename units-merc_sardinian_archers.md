@@ -83,6 +83,8 @@ The Sardi tribes were the fiercely independent, indigenous inhabitants of Sardin
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **11 regions**, at **3,148–3,511 dn** to hire and **2–3 experience**.
 
+**Mercenary pools:** [Antioch](/Tarnholm/ris-wiki/wiki/mercenaries-antioch_merc_center) · [Sardinia-Corsica](/Tarnholm/ris-wiki/wiki/mercenaries-sardinia-corsica) · [Seleucia](/Tarnholm/ris-wiki/wiki/mercenaries-seleucia_merc_center)
+
 ![Where Mercenary Sardinian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-7150cf5b89ab.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

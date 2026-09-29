@@ -81,6 +81,8 @@ The Agrianes are the special forces of the Macedonian army. Recruited from a Pai
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **28 regions**, at **3,176 dn** to hire and **2 experience**.
 
+**Mercenary pools:** [Lydia](/Tarnholm/ris-wiki/wiki/mercenaries-lydia) · [Macedon](/Tarnholm/ris-wiki/wiki/mercenaries-macedon) · [Paionia](/Tarnholm/ris-wiki/wiki/mercenaries-paionia)
+
 ![Where Mercenary Agrianian Infantry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-13bda18b1d00.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

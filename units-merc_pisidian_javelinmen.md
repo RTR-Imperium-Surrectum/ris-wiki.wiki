@@ -95,6 +95,8 @@ Herodotos describes the fancy headgear that was apparently typical for people fr
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **9 pools** covering **25 regions**, at **2,778–3,112 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Ankyra](/Tarnholm/ris-wiki/wiki/mercenaries-ankyra_merc_center) · [Athens](/Tarnholm/ris-wiki/wiki/mercenaries-athens_merc_center) · [Boeotia](/Tarnholm/ris-wiki/wiki/mercenaries-boeotia) · [Pamphylia](/Tarnholm/ris-wiki/wiki/mercenaries-pamphylia) · [Pergamon](/Tarnholm/ris-wiki/wiki/mercenaries-pergamon_merc_center) · [Phoenicia](/Tarnholm/ris-wiki/wiki/mercenaries-phoenicia) · [Pisidia](/Tarnholm/ris-wiki/wiki/mercenaries-pisidia) · [Sardis](/Tarnholm/ris-wiki/wiki/mercenaries-sardis_merc_center) · [Sidon](/Tarnholm/ris-wiki/wiki/mercenaries-sidon_merc_center)
+
 ![Where Mercenary Pisidian Javelinmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-c75b7855982f.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

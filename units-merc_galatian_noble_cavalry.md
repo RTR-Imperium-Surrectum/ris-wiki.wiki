@@ -81,6 +81,8 @@ These wealthy noblemen form a heavily armoured and expensive cavalry unit that i
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **5 pools** covering **9 regions**, at **6,744–7,506 dn** to hire and **3–4 experience**.
 
+**Mercenary pools:** [Antioch](/Tarnholm/ris-wiki/wiki/mercenaries-antioch_merc_center) · [Galatia](/Tarnholm/ris-wiki/wiki/mercenaries-galatia) · [Kabyle](/Tarnholm/ris-wiki/wiki/mercenaries-kabyle_merc_center) · [Pergamon](/Tarnholm/ris-wiki/wiki/mercenaries-pergamon_merc_center) · [Seleucia](/Tarnholm/ris-wiki/wiki/mercenaries-seleucia_merc_center)
+
 ![Where Mercenary Galatian Noble Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-e2c24fffa473.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

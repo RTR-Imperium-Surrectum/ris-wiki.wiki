@@ -1,0 +1,27 @@
+# Pantikapaion
+
+[← all mercenary pools](/Tarnholm/ris-wiki/wiki/mercenaries) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
+
+Mercenary pool: **9 units** for hire in **1 region**.
+
+![Regions of the Pantikapaion mercenary pool](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/merc-maps/area-62221fc1f6cb.webp)
+
+## Mercenaries
+
+| | Unit | Cost (dn) | Experience | At start | Most in pool | Added per turn | Who can hire |
+|:-:|---|---:|---:|---:|---:|---|---|
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scythian_axemen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_scythian_axemen) | [Mercenary Steppe Axemen](/Tarnholm/ris-wiki/wiki/units-merc_scythian_axemen) | 2,812 | 1 | 1 | 2 | 0.1526–0.3052 | Only [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_galatian_swordsmen.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_galatian_swordsmen) | [Mercenary Galatian Swordsmen](/Tarnholm/ris-wiki/wiki/units-merc_galatian_swordsmen) | 2,899 | 1 | 1 | 2 | 0.148–0.2961 | Only [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_peloponnesian_hoplites.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_peloponnesian_hoplites) | [Mercenary Peloponnesian Hoplites](/Tarnholm/ris-wiki/wiki/units-merc_peloponnesian_hoplites) | 4,884 | 3 | 0 | 1 | 0.0879–0.1757 | Only [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_arcadian_peltast.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_arcadian_peltast) | [Mercenary Arcadian Peltasts](/Tarnholm/ris-wiki/wiki/units-merc_arcadian_peltast) | 3,157 | 1 | 1 | 1 | 0.1359–0.2719 | Only [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_thracian_peltasts.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_thracian_peltasts) | [Mercenary Thracian Peltasts](/Tarnholm/ris-wiki/wiki/units-merc_thracian_peltasts) | 3,165 | 1 | 1 | 2 | 0.1356–0.2712 | Only [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_paphlagonian_light_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_paphlagonian_light_cavalry) | [Mercenary Paphlagonian Light Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_paphlagonian_light_cavalry) | 3,440 | 2 | 1 | 1 | 0.1247–0.2495 | Only [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_sarmatian_horse_archers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_sarmatian_horse_archers) | [Mercenary Sarmatian Horse Archers](/Tarnholm/ris-wiki/wiki/units-merc_sarmatian_horse_archers) | 4,885 | 2 | 1 | 2 | 0.0878–0.1757 | Only [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scythian_noble_archers.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_scythian_noble_archers) | [Mercenary Sarmatian Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_scythian_noble_archers) | 7,885 | 4 | 1 | 1 | 0.065–0.13 | Only [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) |
+| [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_scythian_royal_cavalry.png" alt="" width="41" height="56" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-merc_scythian_royal_cavalry) | [Mercenary Scythian Noble Cavalry](/Tarnholm/ris-wiki/wiki/units-merc_scythian_royal_cavalry) | 9,476 | 4 | 1 | 1 | 0.065–0.13 | Only [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) |
+
+## Regions (1)
+
+[Kimmerikos Bosporos](/Tarnholm/ris-wiki/wiki/regions-Kimmerikos_Bosporos)
+
+<!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

@@ -78,6 +78,8 @@ From its (first) foundation in the 5th century BC on, the army of the Achaian Le
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **9 regions**, at **3,390–3,797 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Arkadia](/Tarnholm/ris-wiki/wiki/mercenaries-arkadia) · [Stratonikeia](/Tarnholm/ris-wiki/wiki/mercenaries-stratonikeia_merc_center)
+
 ![Where Mercenary Achaian Hoplites can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-7dafbcf841e4.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

@@ -78,6 +78,8 @@ These Celts were warriors, respected by all major powers of the Mediterranean. T
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **11 regions**, at **5,552 dn** to hire and **4 experience**.
 
+**Mercenary pool:** [Cisalpine Gaul](/Tarnholm/ris-wiki/wiki/mercenaries-cisalpine_gaul)
+
 ![Where Mercenary Gaesatae can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d0fd70809e37.webp)
 
 Every pool offering it is restricted. Only these factions can hire it:

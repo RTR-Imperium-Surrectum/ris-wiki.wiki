@@ -97,6 +97,8 @@ As the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period, Ly
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **11 regions**, at **3,256–3,647 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Dorian Pentapolis](/Tarnholm/ris-wiki/wiki/mercenaries-dorian_pentapolis) · [Lycia](/Tarnholm/ris-wiki/wiki/mercenaries-lycia) · [Rhodes](/Tarnholm/ris-wiki/wiki/mercenaries-rhodes_merc_center) · [Sidon](/Tarnholm/ris-wiki/wiki/mercenaries-sidon_merc_center)
+
 ![Where Mercenary Lycian Marines can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-765aa9ec16f4.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

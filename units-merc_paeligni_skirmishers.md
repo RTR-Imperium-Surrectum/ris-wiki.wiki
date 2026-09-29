@@ -89,6 +89,8 @@ Despite their extensive military contributions, the Paeligni remained politicall
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **9 regions**, at **2,552 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Central Italy](/Tarnholm/ris-wiki/wiki/mercenaries-central_italy)
+
 ![Where Mercenary Paeligni Skirmishers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-c962afce92f0.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

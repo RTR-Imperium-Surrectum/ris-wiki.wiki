@@ -81,6 +81,8 @@ It is said that every Scythian is a bowman, and these native Scythian Archers ar
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **12 regions**, at **4,765 dn** to hire and **2 experience**.
 
+**Mercenary pool:** [Scythia](/Tarnholm/ris-wiki/wiki/mercenaries-scythia)
+
 ![Where Mercenary Scythian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-6b48e48c8f8c.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

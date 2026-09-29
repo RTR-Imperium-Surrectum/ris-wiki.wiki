@@ -91,6 +91,8 @@ Whilst evidence for the Dardanians being major cavalry users is unlikely to be f
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **12 regions**, at **3,483 dn** to hire and **1 experience**.
 
+**Mercenary pool:** [Paionia](/Tarnholm/ris-wiki/wiki/mercenaries-paionia)
+
 ![Where Mercenary Dardanian Light Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-51a02f4e02bb.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

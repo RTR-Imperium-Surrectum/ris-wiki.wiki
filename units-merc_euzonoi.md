@@ -81,6 +81,8 @@ The Euzonoi are fierce, well-trained missile troops. These men may be lightly ar
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **14 regions**, at **3,323 dn** to hire and **2 experience**.
 
+**Mercenary pools:** [Dekapolis](/Tarnholm/ris-wiki/wiki/mercenaries-dekapolis) · [Seleukis](/Tarnholm/ris-wiki/wiki/mercenaries-seleukis)
+
 ![Where Mercenary Euzonoi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-4aebb09a410a.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

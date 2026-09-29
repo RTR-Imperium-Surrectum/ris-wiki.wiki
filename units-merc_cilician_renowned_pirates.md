@@ -99,6 +99,8 @@ Two additional renowned pirates featured during the Roman civil wars. Menas and 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **6 regions**, at **4,771–5,321 dn** to hire and **2–3 experience**.
 
+**Mercenary pools:** [Amaseia](/Tarnholm/ris-wiki/wiki/mercenaries-amaseia_merc_center) · [Kilikia Pedias](/Tarnholm/ris-wiki/wiki/mercenaries-kilikia_pedias)
+
 ![Where Mercenary Cilician Renowned Pirates can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-57409296796a.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

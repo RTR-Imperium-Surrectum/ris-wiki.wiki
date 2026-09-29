@@ -93,6 +93,8 @@ Throughout the 3rd and 2nd centuries BC, Cappadocian bowmen saw widespread usage
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **18 regions**, at **3,272 dn** to hire and **0 experience**.
 
+**Mercenary pools:** [Cappadocia](/Tarnholm/ris-wiki/wiki/mercenaries-cappadocia) · [Pontos](/Tarnholm/ris-wiki/wiki/mercenaries-pontos)
+
 ![Where Mercenary Cappadocian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-3cdfaeaafe29.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

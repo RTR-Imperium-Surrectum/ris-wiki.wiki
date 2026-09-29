@@ -78,6 +78,8 @@ These Boiotian Hoplites have become Thureophoroi by virtue of adopting the Thure
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **3 regions**, at **3,313 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Boeotia](/Tarnholm/ris-wiki/wiki/mercenaries-boeotia)
+
 ![Where Mercenary Boiotian Thureophoroi can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-c38229bb4d99.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

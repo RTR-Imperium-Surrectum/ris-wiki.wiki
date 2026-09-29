@@ -85,6 +85,8 @@ During the 4th century BC, the Bosporan Kingdom was ruled by the Spartokid dynas
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **9 regions**, at **3,079–3,440 dn** to hire and **1–2 experience**.
 
+**Mercenary pools:** [Pantikapaion](/Tarnholm/ris-wiki/wiki/mercenaries-pantikapaion_merc_center) · [Paphlagonia Interior](/Tarnholm/ris-wiki/wiki/mercenaries-paphlagonia_interior) · [Paphlagonia Main](/Tarnholm/ris-wiki/wiki/mercenaries-paphlagonia_main)
+
 ![Where Mercenary Paphlagonian Light Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-b83945bbd6c4.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

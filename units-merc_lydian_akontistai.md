@@ -77,6 +77,8 @@
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **27 regions**, at **2,268 dn** to hire and **0 experience**.
 
+**Mercenary pools:** [Ionia](/Tarnholm/ris-wiki/wiki/mercenaries-ionia) · [Lydia](/Tarnholm/ris-wiki/wiki/mercenaries-lydia)
+
 ![Where Mercenary Lydian Akontistai can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-9ae6ecf33868.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

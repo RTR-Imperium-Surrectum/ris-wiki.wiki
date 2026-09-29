@@ -88,6 +88,8 @@ This heavier Greek influence is reflected in the equipment of the Southern Illyr
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **5 pools** covering **64 regions**, at **3,293–3,688 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Achaea](/Tarnholm/ris-wiki/wiki/mercenaries-achaea) · [Epeiros](/Tarnholm/ris-wiki/wiki/mercenaries-epeiros) · [Illyrians](/Tarnholm/ris-wiki/wiki/mercenaries-illyrians) · [Odysseus Islands](/Tarnholm/ris-wiki/wiki/mercenaries-odysseus_islands) · [Pella](/Tarnholm/ris-wiki/wiki/mercenaries-pella_merc_center)
+
 ![Where Mercenary Southern Illyrian Spearmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-e73979170f0e.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

@@ -78,6 +78,8 @@ The lands of the East have seen many Empires come and go, and now the air is mor
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **9 regions**, at **3,239 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Media](/Tarnholm/ris-wiki/wiki/mercenaries-media)
+
 ![Where Mercenary Median Spearmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-70676a192a74.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

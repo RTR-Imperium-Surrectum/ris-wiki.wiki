@@ -118,6 +118,8 @@ Chariots had a long history in the East. As warfare changed, so did their form a
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **8 regions**, at **11,658 dn** to hire and **3 experience**.
 
+**Mercenary pool:** [Pontos](/Tarnholm/ris-wiki/wiki/mercenaries-pontos)
+
 ![Where Mercenary Pontic Scythed Chariots can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-5b2f0b85c899.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

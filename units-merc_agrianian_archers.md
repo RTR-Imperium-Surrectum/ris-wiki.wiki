@@ -87,6 +87,8 @@ After not only repeatedly proving their worth but also excelling at the tasks an
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **10 regions**, at **4,740–5,286 dn** to hire and **2–3 experience**.
 
+**Mercenary pools:** [Ankyra](/Tarnholm/ris-wiki/wiki/mercenaries-ankyra_merc_center) · [Seleucia](/Tarnholm/ris-wiki/wiki/mercenaries-seleucia_merc_center) · [Seleukis](/Tarnholm/ris-wiki/wiki/mercenaries-seleukis)
+
 ![Where Mercenary Agrianian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d6173a6052b7.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

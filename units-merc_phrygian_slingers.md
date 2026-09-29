@@ -92,6 +92,8 @@ It is only by the early Middle Ages that archery firmly took over the primary sp
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **2 pools** covering **16 regions**, at **3,341 dn** to hire and **0 experience**.
 
+**Mercenary pools:** [Galatia](/Tarnholm/ris-wiki/wiki/mercenaries-galatia) · [Phrygia](/Tarnholm/ris-wiki/wiki/mercenaries-phrygia)
+
 ![Where Mercenary Phrygian Slingers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-d82fc64cfb8c.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

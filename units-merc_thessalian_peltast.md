@@ -95,6 +95,8 @@ Coins are not the only evidence of Thessalian peltasts, there is also a stele (a
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **7 regions**, at **2,799 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Thessaly](/Tarnholm/ris-wiki/wiki/mercenaries-thessaly)
+
 ![Where Mercenary Thessalian Peltasts can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-07d87060d96d.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

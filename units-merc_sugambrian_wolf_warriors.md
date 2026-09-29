@@ -78,6 +78,8 @@ Tacitus has left the only known written description of Germanic warriors dressed
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **6 regions**, at **3,870 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Istuaeones](/Tarnholm/ris-wiki/wiki/mercenaries-istuaeones)
+
 ![Where Mercenary Sugambrian Wolf Warriors can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-619fba714c14.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

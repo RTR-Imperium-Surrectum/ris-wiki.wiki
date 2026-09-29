@@ -125,6 +125,8 @@ Herodotos (VII, 91) states on Cilician marines during the Persian invasion of Gr
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **5 pools** covering **12 regions**, at **3,785–4,240 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Amaseia](/Tarnholm/ris-wiki/wiki/mercenaries-amaseia_merc_center) · [Antioch](/Tarnholm/ris-wiki/wiki/mercenaries-antioch_merc_center) · [Cyprus](/Tarnholm/ris-wiki/wiki/mercenaries-cyprus) · [Kilikia Pedias](/Tarnholm/ris-wiki/wiki/mercenaries-kilikia_pedias) · [Seleucia](/Tarnholm/ris-wiki/wiki/mercenaries-seleucia_merc_center)
+
 ![Where Mercenary Cilician Pirates can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-34e52dc0ec68.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

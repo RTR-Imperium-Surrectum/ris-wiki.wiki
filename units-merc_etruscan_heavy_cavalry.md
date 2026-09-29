@@ -91,6 +91,8 @@ It might indeed be the case that the Etruscan and Umbrian revolt involved only a
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **11 regions**, at **6,274 dn** to hire and **3 experience**.
 
+**Mercenary pool:** [Etruria Umbria](/Tarnholm/ris-wiki/wiki/mercenaries-etruria_umbria)
+
 ![Where Mercenary Etruscan Heavy Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-1200fb9d9fdf.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

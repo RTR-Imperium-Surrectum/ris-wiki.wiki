@@ -95,6 +95,8 @@ Despite having already been subjugated for some time, there is further evidence 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **8 regions**, at **4,967 dn** to hire and **2 experience**.
 
+**Mercenary pool:** [Pannonia](/Tarnholm/ris-wiki/wiki/mercenaries-pannonia)
+
 ![Where Mercenary Autariatai Nobles can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-8a0b38fa9f77.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

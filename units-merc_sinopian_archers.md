@@ -95,6 +95,8 @@ Pharnakes I of Pontos eventually captured the city by surprise in 183 BC. Their 
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **5 regions**, at **4,526 dn** to hire and **2 experience**.
 
+**Mercenary pool:** [Paphlagonia Main](/Tarnholm/ris-wiki/wiki/mercenaries-paphlagonia_main)
+
 ![Where Mercenary Sinopian Archers can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-a8564b408bd8.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

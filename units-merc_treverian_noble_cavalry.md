@@ -81,6 +81,8 @@ Coming directly from the skilful trainers and veteran cavalry, the Treveri caval
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **6 pools** covering **231 regions**, at **4,032–4,496 dn** to hire and **2–3 experience**.
 
+**Mercenary pools:** [Amaseia](/Tarnholm/ris-wiki/wiki/mercenaries-amaseia_merc_center) · [Celtic](/Tarnholm/ris-wiki/wiki/mercenaries-celtic) · [Dacia](/Tarnholm/ris-wiki/wiki/mercenaries-dacia) · [Herakleia](/Tarnholm/ris-wiki/wiki/mercenaries-herakleia_merc_center) · [Pannonia](/Tarnholm/ris-wiki/wiki/mercenaries-pannonia) · [Pella](/Tarnholm/ris-wiki/wiki/mercenaries-pella_merc_center)
+
 ![Where Mercenary Celtic Cavalry can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-785365c22ef7.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

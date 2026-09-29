@@ -78,6 +78,8 @@ This light spear infantry made up a big part of Celtic armies. Having joined a w
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **4 pools** covering **16 regions**, at **2,923–3,273 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Alexandria](/Tarnholm/ris-wiki/wiki/mercenaries-alexandria_merc_center) · [Galatia](/Tarnholm/ris-wiki/wiki/mercenaries-galatia) · [Mazaka](/Tarnholm/ris-wiki/wiki/mercenaries-mazaka_merc_center) · [Troad Mysia](/Tarnholm/ris-wiki/wiki/mercenaries-troad_mysia)
+
 ![Where Mercenary Galatian Warband can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-42261b070b28.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

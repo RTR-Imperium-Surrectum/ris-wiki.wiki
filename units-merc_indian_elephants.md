@@ -98,6 +98,8 @@ Through the years of facing these beasts of war in battles, Hellenistic generals
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **3 pools** covering **3 regions**, at **7,890 dn** to hire and **4 experience**.
 
+**Mercenary pools:** [Antioch](/Tarnholm/ris-wiki/wiki/mercenaries-antioch_merc_center) · [Baktra Zariaspa](/Tarnholm/ris-wiki/wiki/mercenaries-baktra_zariaspa_merc_center) · [Seleucia](/Tarnholm/ris-wiki/wiki/mercenaries-seleucia_merc_center)
+
 ![Where Mercenary Indian War Elephants can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-32aa27ece61e.webp)
 
 Every pool offering it is restricted. Only these factions can hire it:

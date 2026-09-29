@@ -78,6 +78,8 @@ These men come from the heart of the mountains around Armenia. They are armed wi
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **1 pool** covering **47 regions**, at **2,519 dn** to hire and **0 experience**.
 
+**Mercenary pool:** [Caucasus](/Tarnholm/ris-wiki/wiki/mercenaries-caucasus)
+
 ![Where Mercenary Caucasian Hillmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-269e3bf8b1aa.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

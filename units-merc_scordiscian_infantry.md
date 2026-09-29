@@ -83,6 +83,8 @@ The Scordisci were an ancient tribe centred in what would become the Roman Provi
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **6 pools** covering **243 regions**, at **3,394–3,801 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Celtic](/Tarnholm/ris-wiki/wiki/mercenaries-celtic) · [Dacia](/Tarnholm/ris-wiki/wiki/mercenaries-dacia) · [Lissos](/Tarnholm/ris-wiki/wiki/mercenaries-lissos_merc_center) · [Northern Italy](/Tarnholm/ris-wiki/wiki/mercenaries-northern_italy) · [Pannonia](/Tarnholm/ris-wiki/wiki/mercenaries-pannonia) · [Syracuse](/Tarnholm/ris-wiki/wiki/mercenaries-syracuse_merc_center)
+
 ![Where Mercenary Celtic Swordsmen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-bcc8e1c1c3d7.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.

@@ -78,6 +78,8 @@ Axemen are steadfast and aggressive warriors, the 'infantry of the line' for bar
 Mercenaries are **hired from a regional pool, not recruited from a building**. This unit is
 offered by **6 pools** covering **60 regions**, at **2,511–2,812 dn** to hire and **0–1 experience**.
 
+**Mercenary pools:** [Dahae](/Tarnholm/ris-wiki/wiki/mercenaries-dahae) · [Pantikapaion](/Tarnholm/ris-wiki/wiki/mercenaries-pantikapaion_merc_center) · [Saka](/Tarnholm/ris-wiki/wiki/mercenaries-saka) · [Sarmatia](/Tarnholm/ris-wiki/wiki/mercenaries-sarmatia) · [Scythia](/Tarnholm/ris-wiki/wiki/mercenaries-scythia) · [Tarim Basin](/Tarnholm/ris-wiki/wiki/mercenaries-tarim_basin)
+
 ![Where Mercenary Steppe Axemen can be hired](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/area-maps/area-e3598341ee8a.webp)
 
 At least one of those pools sells to **any faction** that has an army in range, with no faction restriction.
