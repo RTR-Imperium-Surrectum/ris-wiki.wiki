@@ -1,8 +1,8 @@
 # Welcome to RIS: Wiki
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/ris-logo.png" alt="Rome: Total Realism, Imperium Surrectum" width="128" style="float:none;margin:.2rem 0 1rem">
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/ris-logo-wide.png" alt="Rome: Total Realism, Imperium Surrectum" width="560" height="168" style="display:block;float:none;margin:.4rem auto 1.4rem;max-width:100%;height:auto">
 
-**RTR: Imperium Surrectum** is a total overhaul mod for *Rome: Total War Remastered* with a focus on historical accuracy alongside fun and challenging gameplay.
+**RTR: Imperium Surrectum** is a total overhaul mod for Rome: Total War Remastered with a focus on historical accuracy alongside fun and challenging gameplay.
 
 RIS 0.7 marks a major new release, reflecting over two years of research and hard work to refine and expand the mod.
 
@@ -33,7 +33,7 @@ The [game guides](/Tarnholm/ris-wiki/wiki/guides) document the new systems, and 
 
 Pointers for first time players:
 
-- Optimised for H/H
+- Optimised for Hard/Hard difficulty
 - [Re-load every 8 turns](/Tarnholm/ris-wiki/wiki/guides#optimizing-campaign-ai-performance)
 - Settings changed to remastered
 

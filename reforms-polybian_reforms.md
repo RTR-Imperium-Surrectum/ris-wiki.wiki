@@ -14,11 +14,6 @@
 
 **If you are playing [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) or [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable):** it fires when at least 71 settlements are held by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) and [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) between them.
 
-**If nobody is playing [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) or [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable)** (the AI runs them): it fires when **any one** of these holds:
-
-- it is turn 72 (253 BC) or later
-- fewer than 15 settlements are held by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), [Roman Rebels (first civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable), [Roman Rebels (second civil war)](/Tarnholm/ris-wiki/wiki/factions-non-playable) and [The Roman Senate](/Tarnholm/ris-wiki/wiki/factions-non-playable) between them
-
 The game checks this at the end of every round.
 
 Opens the way to: [The Gracchan Reforms](/Tarnholm/ris-wiki/wiki/reforms-gracchi_reform).
