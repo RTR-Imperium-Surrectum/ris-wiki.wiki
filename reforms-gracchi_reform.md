@@ -32,12 +32,12 @@ The game checks this at the end of every round.
 
 Comes after: [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms).
 
-Opens the way to: [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms).
+Opens the way to: [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms), [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics).
 
 ## What it unlocks
 
 **Message only.** It unlocks, retires and converts no units.
 
-Its only effect is that [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) waits for it.
+Its only effect is that [The Late Republican Reforms](/Tarnholm/ris-wiki/wiki/reforms-late_republican_reforms) and [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics) wait for it.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

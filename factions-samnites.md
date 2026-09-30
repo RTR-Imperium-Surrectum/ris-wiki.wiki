@@ -79,6 +79,10 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 
 Open to every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
 
+## Revolts
+
+- [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics)
+
 ## Units you can recruit
 
 Samnites can recruit **445** unit types: 11 faction units and 434 regional.

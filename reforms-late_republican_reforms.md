@@ -31,7 +31,7 @@ For 2 turns, counted at the start of each turn, all of these hold:
 
 The game checks this at the end of every round.
 
-Comes after: [The Gracchan Reforms](/Tarnholm/ris-wiki/wiki/reforms-gracchi_reform).
+Comes after: [The Gracchan Reforms](/Tarnholm/ris-wiki/wiki/reforms-gracchi_reform), [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics).
 
 ## What it unlocks
 

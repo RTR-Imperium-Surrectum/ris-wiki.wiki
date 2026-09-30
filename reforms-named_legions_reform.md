@@ -18,6 +18,8 @@ The first civil war counts as decided once the losing side (Rome or the Roman Re
 
 The game checks this at the end of every round.
 
+Comes after: [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics), [The Roman Civil Wars](/Tarnholm/ris-wiki/wiki/revolts-rome_two_civil_wars).
+
 ## What it unlocks
 
 **Message only.** It unlocks, retires and converts no units.

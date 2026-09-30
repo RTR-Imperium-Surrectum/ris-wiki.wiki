@@ -2,13 +2,13 @@
 
 **Breaks away:** [Italics](/Tarnholm/ris-wiki/wiki/factions-italics) from [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), or whoever holds the eight towns at the time
 
-Eight towns of central and southern Italy rise up and form a new faction, the [Italics](/Tarnholm/ris-wiki/wiki/factions-italics). It can only happen from turn 120 (241 BC), after the [Gracchan reform](/Tarnholm/ris-wiki/wiki/reforms-gracchi_reform), once Italy is dotted with [colonies](/Tarnholm/ris-wiki/wiki/buildings-colony). The Italics are at war with [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) from the moment they appear.
+Eight towns of central and southern Italy rise up and form a new faction, the [Italics](/Tarnholm/ris-wiki/wiki/factions-italics). It can only happen from turn 120 (241 BC), after the [Gracchan reform](/Tarnholm/ris-wiki/wiki/reforms-gracchi_reform), once the Roman factions have built enough [colonies](/Tarnholm/ris-wiki/wiki/buildings-colony). The Italics are at war with [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) from the moment they appear.
 
 _It can happen in any campaign, whoever the player is._
 
 ## What sets it off
 
-- From turn 120 (241 BC) onwards, once the [Gracchan reform](/Tarnholm/ris-wiki/wiki/reforms-gracchi_reform) has taken place, the game counts the [colony](/Tarnholm/ris-wiki/wiki/buildings-colony) buildings (of either level) in the 41 regions of Italy that matter for this revolt, whoever owns them; if there are at least 20, there is a 35% chance of the revolt, rolled at the end of every faction's turn.
+- From turn 120 (241 BC) onwards, once the [Gracchan reform](/Tarnholm/ris-wiki/wiki/reforms-gracchi_reform) has taken place, the game counts the [colony](/Tarnholm/ris-wiki/wiki/buildings-colony) buildings (of either level) in every settlement held by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), the two Roman rebel factions and the Roman Senate, anywhere on the map; if there are at least 20, there is a 35% chance of the revolt, rolled at the end of every faction's turn.
 
 ## What happens
 

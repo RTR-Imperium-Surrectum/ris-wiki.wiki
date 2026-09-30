@@ -20,6 +20,8 @@ It fires when the faction [Italics](/Tarnholm/ris-wiki/wiki/factions-italics) is
 
 The game checks this at the end of every round.
 
+Comes after: [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics).
+
 ## What it unlocks
 
 **Message only.** It unlocks, retires and converts no units.
