@@ -1,20 +1,41 @@
-# RTR: Imperium Surrectum
+# Welcome to RIS: Wiki
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/ris-logo.png" alt="Rome: Total Realism, Imperium Surrectum" width="128" style="float:none;margin:.2rem 0 1rem">
 
-A player's guide to **RTR: Imperium Surrectum**, a mod for *Rome: Total War Remastered*.
+**RTR: Imperium Surrectum** is a total overhaul mod for *Rome: Total War Remastered* with a focus on historical accuracy alongside fun and challenging gameplay.
 
-## At a glance
+RIS 0.7 marks a major new release, reflecting over two years of research and hard work to refine and expand the mod.
 
-| | |
-|---|---:|
-| Playable factions | 230 |
-| Factions in the game | 239 |
-| Regions on the map | 1,305 |
-| Units | 1,193 |
-| Cultures | 22 |
-| Building chains | 82 |
-| Building levels | 274 |
+RIS greatly expands and revamps the whole base game:
+
+- A completely overhauled [map](world-map.html) with 1,305 [settlements](/Tarnholm/ris-wiki/wiki/regions).
+- 230 playable [factions](/Tarnholm/ris-wiki/wiki/factions), many of which [remastered](/Tarnholm/ris-wiki/wiki/remastered) for v0.7.
+- 1,193 new [units](/Tarnholm/ris-wiki/wiki/units), many of which remastered for v0.7.
+- 22 unique [cultures](/Tarnholm/ris-wiki/wiki/cultures), nuanced by 51 [beliefs](/Tarnholm/ris-wiki/wiki/religions), for more diverse governance and recruitment.
+- Revamped and expanded [building chains](/Tarnholm/ris-wiki/wiki/buildings), creating more unique and strategic settlements.
+
+On top of this, RIS 0.7 adds major new systems for:
+
+- [Recruitment](/Tarnholm/ris-wiki/wiki/guides#new-recruitment-system)
+- [Economy](/Tarnholm/ris-wiki/wiki/guides#new-growth-and-economy-system)
+- [Traits](/Tarnholm/ris-wiki/wiki/traits) and [retinue](/Tarnholm/ris-wiki/wiki/ancillaries)
+- [Reforms](/Tarnholm/ris-wiki/wiki/reforms) and [revolts](/Tarnholm/ris-wiki/wiki/revolts)
+
+These changes ensure a far richer campaign, with a scale and diversity that far surpasses the original game.
+
+Alongside the main campaign, RIS also includes two other new and unique campaigns: 4 Romans, bringing the RIS feel to the vanilla Four Roman factions, and a classic/lite map for those looking for quicker and more decisive campaigns, each with their own mod folders.
+
+This wiki documents the new additions and the main systems found in RIS 0.7, for the main campaign.
+
+## I'm new: where do I start?
+
+The [game guides](/Tarnholm/ris-wiki/wiki/guides) document the new systems, and our [community guides](community-guides.html) have everything you need to get started on the most popular campaigns.
+
+Pointers for first time players:
+
+- Optimised for H/H
+- [Re-load every 8 turns](/Tarnholm/ris-wiki/wiki/guides#optimizing-campaign-ai-performance)
+- Settings changed to remastered
 
 ## Sortable tables
 

@@ -216,11 +216,6 @@ Rome has one reform.
 
 For every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
 
-## Revolts
-
-- [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics)
-- [The Roman Civil Wars](/Tarnholm/ris-wiki/wiki/revolts-rome_two_civil_wars)
-
 ## Units you can recruit
 
 Rome can recruit **460** unit types: 21 faction units and 439 regional.

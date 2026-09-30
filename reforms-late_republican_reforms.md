@@ -25,13 +25,13 @@ For 2 turns, counted at the start of each turn, all of these hold:
 - at some point, checked at the end of a faction's turn, all of these hold:
   - it is turn 120 (241 BC) or later
   - [The Gracchan Reforms](/Tarnholm/ris-wiki/wiki/reforms-gracchi_reform) has happened
-  - at least 20 of these buildings stand in settlements that lie in the [Camillan](/Tarnholm/ris-wiki/wiki/tags-specialty-recruitment#camillan) recruitment area: **Small Colony** or **Large Colony**
+  - at least 20 of these buildings stand in settlements held by [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii): **Small Colony**, **Large Colony**, **Small Colony**, **Large Colony**, **Small Colony**, **Large Colony**, **Small Colony** or **Large Colony**
   - a 35% chance each time it is checked
 - the faction [Italics](/Tarnholm/ris-wiki/wiki/factions-italics) has been destroyed
 
 The game checks this at the end of every round.
 
-Comes after: [The Gracchan Reforms](/Tarnholm/ris-wiki/wiki/reforms-gracchi_reform), [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics).
+Comes after: [The Gracchan Reforms](/Tarnholm/ris-wiki/wiki/reforms-gracchi_reform).
 
 ## What it unlocks
 

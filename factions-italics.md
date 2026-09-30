@@ -14,8 +14,6 @@
 
 <div class="fcard-facts">
 
-**This faction does not exist at the start of the campaign.** It only comes to life through [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics).
-
 - difficulty **Very Difficult**
 - **[Roman](/Tarnholm/ris-wiki/wiki/cultures-roman)** culture
 - believes <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/belief-icons/italic.png" alt="" width="16" height="16" style="vertical-align:text-bottom"> [Italic](/Tarnholm/ris-wiki/wiki/religions-italic)
@@ -47,10 +45,6 @@ Like every faction, it is also at war with the [<img src="https://raw.githubuser
 ## Reforms
 
 Open to every faction: [Military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms), [Second wave of military innovations have arrived!](/Tarnholm/ris-wiki/wiki/reforms-aor_reforms_2).
-
-## Revolts
-
-- [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics)
 
 ## Units you can recruit
 
