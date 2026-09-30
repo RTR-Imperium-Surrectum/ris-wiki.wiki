@@ -1,6 +1,6 @@
 # All factions
 
-[← wiki index](/Tarnholm/ris-wiki/wiki/README) · [factions overview](/Tarnholm/ris-wiki/wiki/factions-overview) · [cultures](/Tarnholm/ris-wiki/wiki/cultures) · [beliefs](/Tarnholm/ris-wiki/wiki/religions)
+[← wiki index](/Tarnholm/ris-wiki/wiki/README) · [cultures](/Tarnholm/ris-wiki/wiki/cultures) · [beliefs](/Tarnholm/ris-wiki/wiki/religions)
 
 <div class="ptabs"><span>All factions</span><a href="/Tarnholm/ris-wiki/wiki/remastered">Remastered</a></div>
 
