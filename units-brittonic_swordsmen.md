@@ -12,6 +12,8 @@ The Celts were excellent swordsmen and feared throughout Europe and the Mediterr
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ The Celts were excellent swordsmen and feared throughout Europe and the Mediterr
 | Recruitment cost | 1,535 dn | `██········` 20% |
 | Upkeep per turn | 562 dn | `███·······` 31% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

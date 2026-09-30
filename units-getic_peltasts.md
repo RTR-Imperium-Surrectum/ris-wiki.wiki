@@ -12,6 +12,8 @@ Like all Thracians, the Getai have a strong tradition in light infantry warfare.
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Like all Thracians, the Getai have a strong tradition in light infantry warfare.
 | Recruitment cost | 1,028 dn | `█·········` 5% |
 | Upkeep per turn | 376 dn | `█·········` 13% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

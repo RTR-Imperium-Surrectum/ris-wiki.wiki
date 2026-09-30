@@ -24,6 +24,8 @@ As most people in this part of the world, their destinies eventually intertwined
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -39,6 +41,8 @@ As most people in this part of the world, their destinies eventually intertwined
 | Recruitment cost | 2,229 dn | `██████····` 58% |
 | Upkeep per turn | 544 dn | `███·······` 25% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

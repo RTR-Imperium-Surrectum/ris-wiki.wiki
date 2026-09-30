@@ -28,6 +28,8 @@ Centuries later, an epitaph from Gaza, written in elegiac form for a late Cretan
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ Centuries later, an epitaph from Gaza, written in elegiac form for a late Cretan
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 680 dn | `██████····` 62% |
+
+</div>
 
 ### Weapons
 

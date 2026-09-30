@@ -20,6 +20,8 @@ In RIS, we have therefore decided to represent the Neaniskoi as a light infantry
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ In RIS, we have therefore decided to represent the Neaniskoi as a light infantry
 | Recruitment cost | 1,313 dn | `█·········` 11% |
 | Upkeep per turn | 481 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

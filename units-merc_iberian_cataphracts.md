@@ -14,6 +14,8 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 1,168 dn | `██████████` 95% |
+
+</div>
 
 ### Weapons
 

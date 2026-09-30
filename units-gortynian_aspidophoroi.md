@@ -22,6 +22,8 @@ The Cretan Koinon subsequently dispatched envoys to Rome to renew its old allian
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -37,6 +39,8 @@ The Cretan Koinon subsequently dispatched envoys to Rome to renew its old allian
 | Recruitment cost | 2,086 dn | `█████·····` 53% |
 | Upkeep per turn | 840 dn | `████████··` 80% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

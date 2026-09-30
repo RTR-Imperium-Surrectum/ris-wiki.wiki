@@ -12,6 +12,8 @@ A lifetime of fierce training on the vast plateau and narrow plains have led the
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ A lifetime of fierce training on the vast plateau and narrow plains have led the
 | Recruitment cost | 2,142 dn | `██████····` 55% |
 | Upkeep per turn | 784 dn | `████████··` 75% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

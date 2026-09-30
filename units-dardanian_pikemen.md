@@ -22,6 +22,8 @@ In part thanks to this military innovation, the Dardanians became a substantial 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -37,6 +39,8 @@ In part thanks to this military innovation, the Dardanians became a substantial 
 | Recruitment cost | 1,815 dn | `████······` 38% |
 | Upkeep per turn | 664 dn | `██████····` 57% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

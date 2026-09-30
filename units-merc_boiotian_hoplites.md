@@ -26,6 +26,8 @@ Protected by scale armour and Linothorakes, these Hoplites wear a heavy Aspis de
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Protected by scale armour and Linothorakes, these Hoplites wear a heavy Aspis de
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 680 dn | `██████····` 62% |
+
+</div>
 
 ### Weapons
 

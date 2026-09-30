@@ -36,6 +36,8 @@ Swift attacks, like the one on the Roman encampment (Livy, 41.1.2-5, cf. Oros. 4
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -51,6 +53,8 @@ Swift attacks, like the one on the Roman encampment (Livy, 41.1.2-5, cf. Oros. 4
 | Recruitment cost | 1,835 dn | `████······` 40% |
 | Upkeep per turn | 672 dn | `██████····` 59% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

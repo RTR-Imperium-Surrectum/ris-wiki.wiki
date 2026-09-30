@@ -12,6 +12,8 @@ The Trocmi were a Gallic people in northeast Galatia, one of the three old commu
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 12 | `█·········` 6% |
@@ -27,6 +29,8 @@ The Trocmi were a Gallic people in northeast Galatia, one of the three old commu
 | Recruitment cost | 2,406 dn | `███████···` 66% |
 | Upkeep per turn | 881 dn | `████████··` 84% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

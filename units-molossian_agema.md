@@ -12,6 +12,8 @@ The Molossian Agema were recruited from the King's companions and courtiers. The
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ The Molossian Agema were recruited from the King's companions and courtiers. The
 | Recruitment cost | 2,964 dn | `████████··` 82% |
 | Upkeep per turn | 1,193 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

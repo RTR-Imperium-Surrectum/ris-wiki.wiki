@@ -14,6 +14,8 @@ The Chorasmian Heavy Cavalry is a heavily armoured mercenary cavalry unit. Altho
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ The Chorasmian Heavy Cavalry is a heavily armoured mercenary cavalry unit. Altho
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 1,734 dn | `██████████` 99% |
+
+</div>
 
 ### Weapons
 

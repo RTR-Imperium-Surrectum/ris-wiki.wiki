@@ -24,6 +24,8 @@ Due to its early declaration for Rome, Smyrna profited over the next centuries. 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -39,6 +41,8 @@ Due to its early declaration for Rome, Smyrna profited over the next centuries. 
 | Recruitment cost | 1,554 dn | `██········` 22% |
 | Upkeep per turn | 569 dn | `███·······` 33% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

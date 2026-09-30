@@ -18,6 +18,8 @@ The Hellenistic period brought Makedonians and Greeks to Egypt, and the role of 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -33,6 +35,8 @@ The Hellenistic period brought Makedonians and Greeks to Egypt, and the role of 
 | Recruitment cost | 890 dn | `█·········` 3% |
 | Upkeep per turn | 326 dn | `█·········` 10% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

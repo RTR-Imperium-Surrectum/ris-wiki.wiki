@@ -38,6 +38,8 @@ These troops are tough, solid fighters, equally capable in defence or attack. Th
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -53,6 +55,8 @@ These troops are tough, solid fighters, equally capable in defence or attack. Th
 | Recruitment cost | 1,910 dn | `█████·····` 46% |
 | Upkeep per turn | 699 dn | `███████···` 65% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

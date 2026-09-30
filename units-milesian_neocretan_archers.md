@@ -26,6 +26,8 @@ Hence, both cities were in need of additional soldiers, and this is why Miletos 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ Hence, both cities were in need of additional soldiers, and this is why Miletos 
 | Recruitment cost | 1,591 dn | `██········` 24% |
 | Upkeep per turn | 582 dn | `████······` 36% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

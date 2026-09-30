@@ -22,6 +22,8 @@ The equipment of the Histri Axe Cavalry is based on findings from tumulus, which
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -37,6 +39,8 @@ The equipment of the Histri Axe Cavalry is based on findings from tumulus, which
 | Recruitment cost | 1,482 dn | `██········` 16% |
 | Upkeep per turn | 597 dn | `████······` 40% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -14,6 +14,8 @@ The heavy cavalry were formed from among the kin, aristocrats and personal retai
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ The heavy cavalry were formed from among the kin, aristocrats and personal retai
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 914 dn | `█████████·` 85% |
+
+</div>
 
 ### Weapons
 

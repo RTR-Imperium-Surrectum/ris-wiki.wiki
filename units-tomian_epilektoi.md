@@ -24,6 +24,8 @@ Although Tomis would be conquered around the year 55 BC, as Mugnai (History & Un
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Although Tomis would be conquered around the year 55 BC, as Mugnai (History & Un
 | Recruitment cost | 2,469 dn | `███████···` 68% |
 | Upkeep per turn | 904 dn | `█████████·` 85% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

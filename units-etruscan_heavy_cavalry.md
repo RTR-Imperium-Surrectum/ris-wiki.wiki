@@ -26,6 +26,8 @@ It might indeed be the case that the Etruscan and Umbrian revolt involved only a
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -41,6 +43,8 @@ It might indeed be the case that the Etruscan and Umbrian revolt involved only a
 | Recruitment cost | 2,529 dn | `███████···` 72% |
 | Upkeep per turn | 1,018 dn | `█████████·` 89% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

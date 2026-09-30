@@ -12,6 +12,8 @@ From the great estates of Parthia come these warriors, combining the wild horsem
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ From the great estates of Parthia come these warriors, combining the wild horsem
 | Recruitment cost | 3,916 dn | `█████████·` 91% |
 | Upkeep per turn | 1,577 dn | `██████████` 99% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

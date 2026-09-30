@@ -30,6 +30,8 @@ Similarly, terracotta votive statuettes from Caere housed in the Phoebe Hearst M
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -45,6 +47,8 @@ Similarly, terracotta votive statuettes from Caere housed in the Phoebe Hearst M
 | Recruitment cost | 1,717 dn | `███·······` 32% |
 | Upkeep per turn | 628 dn | `█████·····` 48% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

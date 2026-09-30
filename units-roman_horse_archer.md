@@ -12,6 +12,8 @@ Ala Gallorum et Thracum Antiana Sagittariorum was a mounted horse archer unit. I
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ Ala Gallorum et Thracum Antiana Sagittariorum was a mounted horse archer unit. I
 | Recruitment cost | 3,285 dn | `█████████·` 88% |
 | Upkeep per turn | 1,323 dn | `██████████` 97% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

@@ -12,6 +12,8 @@ These Celto-Ligurians are a formidable force. Hailing from Massalia and the land
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ These Celto-Ligurians are a formidable force. Hailing from Massalia and the land
 | Recruitment cost | 2,333 dn | `██████····` 62% |
 | Upkeep per turn | 854 dn | `████████··` 82% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

@@ -22,6 +22,8 @@ More details are known about the Ptolemaic Xystophoroi, the so called Katoikoi H
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -37,6 +39,8 @@ More details are known about the Ptolemaic Xystophoroi, the so called Katoikoi H
 | Recruitment cost | 2,142 dn | `██████····` 55% |
 | Upkeep per turn | 862 dn | `████████··` 83% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

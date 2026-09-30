@@ -22,6 +22,8 @@ Illyrian Thureophoroi Cavalry meld the elite martial culture of the Illyrians wi
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -37,6 +39,8 @@ Illyrian Thureophoroi Cavalry meld the elite martial culture of the Illyrians wi
 | Recruitment cost | 1,491 dn | `██········` 17% |
 | Upkeep per turn | 600 dn | `████······` 41% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -22,6 +22,8 @@ The prowess of Cappadocian horsemen was demonstrated on battlefields all over th
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -37,6 +39,8 @@ The prowess of Cappadocian horsemen was demonstrated on battlefields all over th
 | Recruitment cost | 1,356 dn | `█·········` 12% |
 | Upkeep per turn | 546 dn | `███·······` 26% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

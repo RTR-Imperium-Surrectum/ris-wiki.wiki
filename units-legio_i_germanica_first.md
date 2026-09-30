@@ -12,6 +12,8 @@ Legio I Germanica, the German legion, was a Roman legion, possibly levied in 48 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ Legio I Germanica, the German legion, was a Roman legion, possibly levied in 48 
 | Recruitment cost | 2,845 dn | `████████··` 79% |
 | Upkeep per turn | 1,041 dn | `█████████·` 90% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

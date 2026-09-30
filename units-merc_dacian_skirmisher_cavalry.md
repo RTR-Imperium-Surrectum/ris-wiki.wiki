@@ -14,6 +14,8 @@ The Getai Light Cavalry relied upon ambush and hit-and-run tactics, and served a
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ The Getai Light Cavalry relied upon ambush and hit-and-run tactics, and served a
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 649 dn | `█████·····` 52% |
+
+</div>
 
 ### Weapons
 

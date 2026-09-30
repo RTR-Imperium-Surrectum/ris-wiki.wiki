@@ -20,6 +20,8 @@ In addition to the machaira and the thureos, the Machairophoroi bear Chalcidian 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ In addition to the machaira and the thureos, the Machairophoroi bear Chalcidian 
 | Recruitment cost | 1,988 dn | `█████·····` 49% |
 | Upkeep per turn | 728 dn | `███████···` 70% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

@@ -22,6 +22,8 @@ The Isaurians also demonstrated resilience in sieges, notably in 323 BCE when th
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ The Isaurians also demonstrated resilience in sieges, notably in 323 BCE when th
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
 | Upkeep per turn | 583 dn | `████······` 36% |
+
+</div>
 
 ### Weapons
 

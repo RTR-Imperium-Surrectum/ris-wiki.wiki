@@ -26,6 +26,8 @@ Through the years of facing these beasts of war in battles, Hellenistic generals
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 24 | `█·········` 8% |
@@ -41,6 +43,8 @@ Through the years of facing these beasts of war in battles, Hellenistic generals
 | Recruitment cost | 6,868 dn | `██████████` 99% |
 | Upkeep per turn | 1,676 dn | `██████████` 99% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

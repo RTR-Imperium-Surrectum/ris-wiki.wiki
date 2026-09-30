@@ -32,6 +32,8 @@ The last king, Archelaus, was at first a local noble, who had his palace at Cade
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -47,6 +49,8 @@ The last king, Archelaus, was at first a local noble, who had his palace at Cade
 | Recruitment cost | 1,604 dn | `███·······` 25% |
 | Upkeep per turn | 646 dn | `█████·····` 51% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

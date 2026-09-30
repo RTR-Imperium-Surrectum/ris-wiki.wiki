@@ -22,6 +22,8 @@ Despite their extensive military contributions, the Paeligni remained politicall
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ Despite their extensive military contributions, the Paeligni remained politicall
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 404 dn | `██········` 15% |
+
+</div>
 
 ### Weapons
 

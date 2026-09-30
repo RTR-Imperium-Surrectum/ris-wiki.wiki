@@ -26,6 +26,8 @@ Since the members of the agela trained while hunting, we have designed them as a
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Since the members of the agela trained while hunting, we have designed them as a
 | Discipline | Low | |
 | Training | Untrained | |
 | Upkeep per turn | 508 dn | `██········` 21% |
+
+</div>
 
 ### Weapons
 

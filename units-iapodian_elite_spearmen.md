@@ -22,6 +22,8 @@ Iapodian Elite Spearmen’s equipment and combat style are based upon archaeolog
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ Iapodian Elite Spearmen’s equipment and combat style are based upon archaeolog
 | Recruitment cost | 2,209 dn | `██████····` 57% |
 | Upkeep per turn | 808 dn | `████████··` 78% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

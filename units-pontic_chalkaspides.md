@@ -22,6 +22,8 @@ Even though the Pontic kingdom reached its greatest extent and military capacity
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -37,6 +39,8 @@ Even though the Pontic kingdom reached its greatest extent and military capacity
 | Recruitment cost | 2,019 dn | `█████·····` 50% |
 | Upkeep per turn | 739 dn | `███████···` 71% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

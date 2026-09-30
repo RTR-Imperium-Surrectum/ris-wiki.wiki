@@ -12,6 +12,8 @@ This general has a bodyguard of loyal and heavily armoured cavalry to accompany 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -27,6 +29,8 @@ This general has a bodyguard of loyal and heavily armoured cavalry to accompany 
 | Recruitment cost | 4,717 dn | `██████████` 95% |
 | Upkeep per turn | 71 dn | `█·········` 2% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

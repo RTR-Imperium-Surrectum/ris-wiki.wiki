@@ -12,6 +12,8 @@ Commoners who eked out a living as farmers and pastoralists were typically skill
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Commoners who eked out a living as farmers and pastoralists were typically skill
 | Recruitment cost | 916 dn | `█·········` 3% |
 | Upkeep per turn | 335 dn | `█·········` 11% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

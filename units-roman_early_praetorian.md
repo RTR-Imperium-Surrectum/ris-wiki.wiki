@@ -12,6 +12,8 @@ This unit represents the Praetorians that would have existed during the late Rep
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ This unit represents the Praetorians that would have existed during the late Rep
 | Recruitment cost | 1,792 dn | `████······` 36% |
 | Upkeep per turn | 656 dn | `█████·····` 53% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

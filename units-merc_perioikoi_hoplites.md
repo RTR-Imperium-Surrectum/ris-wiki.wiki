@@ -24,6 +24,8 @@ Since the perioikoi served as hoplites next to, or in front of the Spartans, the
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ Since the perioikoi served as hoplites next to, or in front of the Spartans, the
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 667 dn | `██████····` 58% |
+
+</div>
 
 ### Weapons
 

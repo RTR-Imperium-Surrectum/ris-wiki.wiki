@@ -20,6 +20,8 @@ Finally, it is worth addressing the equipment used by Greek archers. Powerful co
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ Finally, it is worth addressing the equipment used by Greek archers. Powerful co
 | Recruitment cost | 1,082 dn | `█·········` 6% |
 | Upkeep per turn | 396 dn | `█·········` 14% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

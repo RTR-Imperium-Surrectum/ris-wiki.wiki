@@ -32,6 +32,8 @@ Swords, body armour, helmets, and clothes are rounded off with some Celtic torqu
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -47,6 +49,8 @@ Swords, body armour, helmets, and clothes are rounded off with some Celtic torqu
 | Recruitment cost | 2,816 dn | `████████··` 79% |
 | Upkeep per turn | 1,031 dn | `█████████·` 90% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

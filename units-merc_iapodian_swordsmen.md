@@ -28,6 +28,8 @@ Furthermore, the Pritoka-Bela Cerkev knife can also be found in archaeological d
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ Furthermore, the Pritoka-Bela Cerkev knife can also be found in archaeological d
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 686 dn | `██████····` 63% |
+
+</div>
 
 ### Weapons
 

@@ -20,6 +20,8 @@ Stelae such as the one mentioned above show the Knossian archers with Scythian s
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ Stelae such as the one mentioned above show the Knossian archers with Scythian s
 | Recruitment cost | 1,808 dn | `████······` 38% |
 | Upkeep per turn | 662 dn | `██████····` 56% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

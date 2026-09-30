@@ -32,6 +32,8 @@ Seeing that Kios was weakened, in 202 BC Philip V of Macedon launched a campaign
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -47,6 +49,8 @@ Seeing that Kios was weakened, in 202 BC Philip V of Macedon launched a campaign
 | Recruitment cost | 2,330 dn | `██████····` 62% |
 | Upkeep per turn | 568 dn | `███·······` 33% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

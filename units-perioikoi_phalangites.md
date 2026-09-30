@@ -14,6 +14,8 @@ Even the Perioikoi from the towns of Lakonia were eventually trained to fight in
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -29,6 +31,8 @@ Even the Perioikoi from the towns of Lakonia were eventually trained to fight in
 | Recruitment cost | 2,014 dn | `█████·····` 50% |
 | Upkeep per turn | 737 dn | `███████···` 71% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

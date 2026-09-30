@@ -604,7 +604,7 @@ Appears on family members (generals, governors, leaders) · **2** levels · pull
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | on withdrawing before battle | +1 | 3% | is a general · withdrew before battle · battle odds above 0.8 (his strength against the enemy's) · battle odds below 3 (his strength against the enemy's) |
-| on withdrawing before battle | +1 | 3% | is a general · withdrew before battle · battle odds above 2 (his strength against the enemy's) |
+| on withdrawing before battle | +1 | 3% | is a general · withdrew before battle · battle odds above 1.5 (his strength against the enemy's) |
 | after a battle | +1 | 10% | is a general · lost over 30% of his army · did not win the battle · in his own faction's lands |
 | at the end of the character's turn | +1 | 1% | ended the turn in an enemy's zone of control · in his own faction's lands |
 | on withdrawing before battle | +1 | 3% | was the attacker |

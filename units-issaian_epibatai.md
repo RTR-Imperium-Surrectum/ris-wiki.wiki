@@ -24,6 +24,8 @@ The golden age of Issa, like so many others, came to an end during the Roman civ
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ The golden age of Issa, like so many others, came to an end during the Roman civ
 | Recruitment cost | 1,853 dn | `████······` 41% |
 | Upkeep per turn | 678 dn | `██████····` 61% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

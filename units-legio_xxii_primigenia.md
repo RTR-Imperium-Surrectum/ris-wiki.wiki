@@ -12,6 +12,8 @@ Legio XXII Primigenia was levied by emperor Caligula in 39, for his campaigns in
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Legio XXII Primigenia was levied by emperor Caligula in 39, for his campaigns in
 | Recruitment cost | 1,907 dn | `████······` 44% |
 | Upkeep per turn | 698 dn | `██████····` 64% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

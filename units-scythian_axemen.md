@@ -12,6 +12,8 @@ Axemen are steadfast and aggressive warriors, the 'infantry of the line' for bar
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ Axemen are steadfast and aggressive warriors, the 'infantry of the line' for bar
 | Recruitment cost | 1,500 dn | `██········` 17% |
 | Upkeep per turn | 549 dn | `███·······` 27% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -12,6 +12,8 @@ The Chalkaspides (literally "Bronze Shields" or "Brass Shields") were the main r
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ The Chalkaspides (literally "Bronze Shields" or "Brass Shields") were the main r
 | Recruitment cost | 2,094 dn | `█████·····` 53% |
 | Upkeep per turn | 843 dn | `████████··` 81% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

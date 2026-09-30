@@ -12,6 +12,8 @@ The Bastarnae Swordsmen were armed with a pair of framae (throwing spears) and t
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Bastarnae Swordsmen were armed with a pair of framae (throwing spears) and t
 | Recruitment cost | 1,916 dn | `█████·····` 46% |
 | Upkeep per turn | 701 dn | `███████···` 66% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

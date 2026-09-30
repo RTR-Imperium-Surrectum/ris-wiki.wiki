@@ -12,6 +12,8 @@ This ala is known to have existed from the time of Augustus or perhaps Caesar, i
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ This ala is known to have existed from the time of Augustus or perhaps Caesar, i
 | Recruitment cost | 2,604 dn | `███████···` 74% |
 | Upkeep per turn | 1,048 dn | `█████████·` 91% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

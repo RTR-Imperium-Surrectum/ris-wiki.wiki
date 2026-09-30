@@ -12,6 +12,8 @@ These vessels are seaworthy, but small, craft capable of carrying a small cargo 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -27,6 +29,8 @@ These vessels are seaworthy, but small, craft capable of carrying a small cargo 
 | Recruitment cost | 540 dn | `█·········` 0% |
 | Upkeep per turn | 134 dn | `█·········` 6% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

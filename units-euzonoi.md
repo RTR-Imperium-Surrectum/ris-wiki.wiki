@@ -12,6 +12,8 @@ The Euzonoi are fierce, well-trained missile troops. These men may be lightly ar
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Euzonoi are fierce, well-trained missile troops. These men may be lightly ar
 | Recruitment cost | 1,154 dn | `█·········` 7% |
 | Upkeep per turn | 422 dn | `██········` 16% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

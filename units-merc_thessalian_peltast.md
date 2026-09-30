@@ -28,6 +28,8 @@ Coins are not the only evidence of Thessalian peltasts, there is also a stele (a
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ Coins are not the only evidence of Thessalian peltasts, there is also a stele (a
 | Discipline | Low | |
 | Training | Untrained | |
 | Upkeep per turn | 378 dn | `█·········` 13% |
+
+</div>
 
 ### Weapons
 

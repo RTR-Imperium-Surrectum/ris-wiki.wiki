@@ -34,6 +34,8 @@ As we have seen, the largest part of Miletos’ military was long made up of hop
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -47,6 +49,8 @@ As we have seen, the largest part of Miletos’ military was long made up of hop
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 694 dn | `██████····` 64% |
+
+</div>
 
 ### Weapons
 

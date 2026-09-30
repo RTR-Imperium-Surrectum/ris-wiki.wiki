@@ -14,6 +14,8 @@ These formidable warriors are recruited from the Salluvii, a powerful tribe lead
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ These formidable warriors are recruited from the Salluvii, a powerful tribe lead
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 722 dn | `███████···` 69% |
+
+</div>
 
 ### Weapons
 

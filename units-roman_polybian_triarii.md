@@ -14,6 +14,8 @@ The Triarii were the oldest and most experienced soldiers, who along with the Ve
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ The Triarii were the oldest and most experienced soldiers, who along with the Ve
 | Recruitment cost | 2,128 dn | `██████····` 55% |
 | Upkeep per turn | 779 dn | `████████··` 75% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

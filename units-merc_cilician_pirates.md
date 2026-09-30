@@ -58,6 +58,8 @@ Herodotos (VII, 91) states on Cilician marines during the Persian invasion of Gr
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -71,6 +73,8 @@ Herodotos (VII, 91) states on Cilician marines during the Persian invasion of Gr
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
 | Upkeep per turn | 581 dn | `████······` 35% |
+
+</div>
 
 ### Weapons
 

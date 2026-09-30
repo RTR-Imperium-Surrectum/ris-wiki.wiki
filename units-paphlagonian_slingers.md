@@ -34,6 +34,8 @@ During the period of the Pontic kingdom, we read in Memnon’s history (11. 2) t
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -49,6 +51,8 @@ During the period of the Pontic kingdom, we read in Memnon’s history (11. 2) t
 | Recruitment cost | 913 dn | `█·········` 3% |
 | Upkeep per turn | 334 dn | `█·········` 10% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

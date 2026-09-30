@@ -24,6 +24,8 @@ The best use of slingers was against lightly armoured enemies. One section in Li
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ The best use of slingers was against lightly armoured enemies. One section in Li
 | Recruitment cost | 1,223 dn | `█·········` 8% |
 | Upkeep per turn | 448 dn | `██········` 17% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

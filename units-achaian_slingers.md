@@ -26,6 +26,8 @@ As they were among the best slingers of the ancient world, it is no surprise tha
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ As they were among the best slingers of the ancient world, it is no surprise tha
 | Recruitment cost | 1,853 dn | `████······` 41% |
 | Upkeep per turn | 678 dn | `██████····` 61% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

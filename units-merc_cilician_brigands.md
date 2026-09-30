@@ -30,6 +30,8 @@ Cilician Pirates were, thus, not only a problem for the Romans and Greeks, but a
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -43,6 +45,8 @@ Cilician Pirates were, thus, not only a problem for the Romans and Greeks, but a
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
 | Upkeep per turn | 551 dn | `███·······` 28% |
+
+</div>
 
 ### Weapons
 

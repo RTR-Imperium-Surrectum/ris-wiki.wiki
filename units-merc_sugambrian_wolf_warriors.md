@@ -14,6 +14,8 @@ Tacitus has left the only known written description of Germanic warriors dressed
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Tacitus has left the only known written description of Germanic warriors dressed
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
 | Upkeep per turn | 725 dn | `███████···` 69% |
+
+</div>
 
 ### Weapons
 

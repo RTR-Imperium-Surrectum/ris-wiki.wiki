@@ -18,6 +18,8 @@ A rich vase from a Scythian royal barrow at Kul-Oba near Pantikapaion, dated to 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -33,6 +35,8 @@ A rich vase from a Scythian royal barrow at Kul-Oba near Pantikapaion, dated to 
 | Recruitment cost | 1,560 dn | `██········` 22% |
 | Upkeep per turn | 571 dn | `███·······` 34% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

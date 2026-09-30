@@ -12,6 +12,8 @@ Dio Cassius comments upon Hadrian and the rigorous training that he insisted his
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ Dio Cassius comments upon Hadrian and the rigorous training that he insisted his
 | Recruitment cost | 3,426 dn | `█████████·` 89% |
 | Upkeep per turn | 1,379 dn | `██████████` 98% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

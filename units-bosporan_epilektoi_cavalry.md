@@ -22,6 +22,8 @@ Without shields, these riders would have relied on their armour for protection. 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -37,6 +39,8 @@ Without shields, these riders would have relied on their armour for protection. 
 | Recruitment cost | 4,569 dn | `█████████·` 94% |
 | Upkeep per turn | 69 dn | `█·········` 2% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

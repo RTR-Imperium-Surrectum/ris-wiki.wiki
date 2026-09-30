@@ -26,6 +26,8 @@ Therefore, the Maiotian archers are very similar to the Sindian archers, but sli
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ Therefore, the Maiotian archers are very similar to the Sindian archers, but sli
 | Recruitment cost | 1,443 dn | `██········` 15% |
 | Upkeep per turn | 528 dn | `██········` 23% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

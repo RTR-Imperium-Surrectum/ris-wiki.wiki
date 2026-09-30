@@ -14,6 +14,8 @@ Even though military service had become voluntary in Hellenistic Athens, its you
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Even though military service had become voluntary in Hellenistic Athens, its you
 | Discipline | Low | |
 | Training | Highly trained | |
 | Upkeep per turn | 603 dn | `████······` 41% |
+
+</div>
 
 ### Weapons
 

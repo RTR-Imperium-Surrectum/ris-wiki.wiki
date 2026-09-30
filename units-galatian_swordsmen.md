@@ -12,6 +12,8 @@ Equipped with a long, slashing La Tene iron sword and an oval, Celtic shield (th
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ Equipped with a long, slashing La Tene iron sword and an oval, Celtic shield (th
 | Recruitment cost | 1,535 dn | `██········` 20% |
 | Upkeep per turn | 562 dn | `███·······` 31% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

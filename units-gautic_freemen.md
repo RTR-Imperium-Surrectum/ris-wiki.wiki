@@ -12,6 +12,8 @@ Jordanes described the Gauts as a "race of men bold and quick to fight,” and t
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Jordanes described the Gauts as a "race of men bold and quick to fight,” and t
 | Recruitment cost | 1,778 dn | `████······` 35% |
 | Upkeep per turn | 651 dn | `█████·····` 52% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

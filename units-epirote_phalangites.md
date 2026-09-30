@@ -20,6 +20,8 @@ Equipment-wise, the Epirote phalangites in RIS are outfitted with bronze helmets
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -35,6 +37,8 @@ Equipment-wise, the Epirote phalangites in RIS are outfitted with bronze helmets
 | Recruitment cost | 1,843 dn | `████······` 41% |
 | Upkeep per turn | 675 dn | `██████····` 60% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

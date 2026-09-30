@@ -36,6 +36,8 @@ The establishment of municipia initiated a period of rapid economic growth and a
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -49,6 +51,8 @@ The establishment of municipia initiated a period of rapid economic growth and a
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 763 dn | `███████···` 74% |
+
+</div>
 
 ### Weapons
 

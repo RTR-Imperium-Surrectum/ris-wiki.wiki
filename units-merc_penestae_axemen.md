@@ -24,6 +24,8 @@ The equipment used by the Penestae Axemen represents archaeological findings fro
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ The equipment used by the Penestae Axemen represents archaeological findings fro
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 607 dn | `████······` 44% |
+
+</div>
 
 ### Weapons
 

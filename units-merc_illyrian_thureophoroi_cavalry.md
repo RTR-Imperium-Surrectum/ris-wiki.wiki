@@ -22,6 +22,8 @@ Illyrian Thureophoroi Cavalry meld the elite martial culture of the Illyrians wi
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -35,6 +37,8 @@ Illyrian Thureophoroi Cavalry meld the elite martial culture of the Illyrians wi
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 600 dn | `████······` 41% |
+
+</div>
 
 ### Weapons
 

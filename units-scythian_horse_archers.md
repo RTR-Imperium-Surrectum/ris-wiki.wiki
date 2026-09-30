@@ -12,6 +12,8 @@ While it is true we have lost some of our old ways, even now many a common Scyth
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ While it is true we have lost some of our old ways, even now many a common Scyth
 | Recruitment cost | 1,774 dn | `████······` 35% |
 | Upkeep per turn | 714 dn | `███████···` 67% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

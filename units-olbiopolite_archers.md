@@ -22,6 +22,8 @@ Archers probably played a significant part in the defence of Olbia’s walls, fa
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ Archers probably played a significant part in the defence of Olbia’s walls, fa
 | Recruitment cost | 1,658 dn | `███·······` 29% |
 | Upkeep per turn | 607 dn | `████······` 44% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

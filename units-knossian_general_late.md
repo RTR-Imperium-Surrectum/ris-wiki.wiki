@@ -16,6 +16,8 @@ Like all general's guards, this unit is best committed to the fight at the point
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -31,6 +33,8 @@ Like all general's guards, this unit is best committed to the fight at the point
 | Recruitment cost | 4,952 dn | `██████████` 96% |
 | Upkeep per turn | 75 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

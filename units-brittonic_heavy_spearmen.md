@@ -12,6 +12,8 @@ The land of the Britons are, like any other Celtic enClaue, ready to send spearm
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The land of the Britons are, like any other Celtic enClaue, ready to send spearm
 | Recruitment cost | 1,959 dn | `█████·····` 48% |
 | Upkeep per turn | 717 dn | `███████···` 68% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

@@ -20,6 +20,8 @@ From the time of Ptolemy I, Cyrenaica had been a crucial supplier of mercenaries
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -35,6 +37,8 @@ From the time of Ptolemy I, Cyrenaica had been a crucial supplier of mercenaries
 | Recruitment cost | 3,060 dn | `█████████·` 85% |
 | Upkeep per turn | 1,232 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

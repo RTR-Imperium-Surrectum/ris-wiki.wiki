@@ -2248,7 +2248,7 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 10% | was the attacker · is a general · did not win the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Chancer](/Tarnholm/ris-wiki/wiki/traits-c#chancer) |
+| after a battle | +1 | 20% | was the attacker · is a general · did not win the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Chancer](/Tarnholm/ris-wiki/wiki/traits-c#chancer) |
 | after a battle | +1 | 15% | was the attacker · is a general · did not win the battle · the outcome was crushing · battle odds 0.16 or less (his strength against the enemy's) · with the "gradual trait loss" setting off |
 | after a battle | +1 | 15% | was the attacker · is a general · did not win the battle · the outcome was crushing · battle odds 0.16 or less (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Chancer](/Tarnholm/ris-wiki/wiki/traits-c#chancer) |
 | after a battle | +1 | 15% | was the attacker · is a general · did not win the battle · the outcome was crushing · battle odds 0.16 or less (his strength against the enemy's) · with the "gradual trait loss" setting on · has [Chancer](/Tarnholm/ris-wiki/wiki/traits-c#chancer) |
@@ -4525,15 +4525,15 @@ Retinue whose arrival is tied to this trait: [Asclepiodotus the Philosopher](/Ta
 | when offered for adoption as a man of the hour | +2 | 10% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
 | at the end of the character's turn | +1 | 2% | outside his own faction's lands · is a general · in enemy lands |
 | at the end of the character's turn | +1 | 30% | outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
-| at the end of the character's turn | +1 | 20% | is a general · of Roman culture · 20% chance · outside his own faction's lands |
-| at the end of the character's turn | +1 | 10% | is a general · of Roman culture · 20% chance · outside his own faction's lands |
+| at the end of the character's turn | +1 | 10% | is a general · of Roman culture · 5% chance · outside his own faction's lands |
+| at the end of the character's turn | +1 | 5% | is a general · of Roman culture · 5% chance · outside his own faction's lands |
 | after a battle | +1 | 25% | was the defender · is a general · won the battle · the outcome was clear · a field battle · with the "gradual trait loss" setting on · has [Indifferent Defender](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-defender) |
-| after a battle | +1 | 60% | is a general · won the battle · with the "gradual trait loss" setting off |
-| after a battle | +1 | 25% | is a general · won the battle · with the "gradual trait loss" setting off |
-| after a battle | +1 | 60% | is a general · won the battle · with the "gradual trait loss" setting on · does not have [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) |
-| after a battle | +1 | 25% | is a general · won the battle · with the "gradual trait loss" setting on · does not have [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) |
-| after a battle | +1 | 100% | is a general · won the battle · battle odds 1.6 or more (his strength against the enemy's) · battle odds below 2.4 (his strength against the enemy's) · the outcome was clear or more decisive · with the "gradual trait loss" setting off |
-| after a battle | +1 | 100% | is a general · won the battle · battle odds 1.2 or more (his strength against the enemy's) · battle odds below 2.4 (his strength against the enemy's) · the outcome was clear or more decisive · with the "gradual trait loss" setting on · does not have [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) |
+| after a battle | +1 | 50% | is a general · won the battle · with the "gradual trait loss" setting off |
+| after a battle | +1 | 15% | is a general · won the battle · with the "gradual trait loss" setting off |
+| after a battle | +1 | 50% | is a general · won the battle · with the "gradual trait loss" setting on · does not have [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) |
+| after a battle | +1 | 15% | is a general · won the battle · with the "gradual trait loss" setting on · does not have [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) |
+| after a battle | +1 | 50% | is a general · won the battle · battle odds 1.6 or more (his strength against the enemy's) · battle odds below 2.4 (his strength against the enemy's) · the outcome was clear or more decisive · with the "gradual trait loss" setting off |
+| after a battle | +1 | 50% | is a general · won the battle · battle odds 1.2 or more (his strength against the enemy's) · battle odds below 2.4 (his strength against the enemy's) · the outcome was clear or more decisive · with the "gradual trait loss" setting on · does not have [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) |
 | after a battle | loses 1 | 50% | is a general · did not win the battle · battle odds above 1.5 (his strength against the enemy's) · with the "gradual trait loss" setting on · has [Promising Commander](/Tarnholm/ris-wiki/wiki/traits-p#promising-commander) · in his own faction's lands |
 | after a battle | +1 | 100% | is a general · has [Natural Command Talent](/Tarnholm/ris-wiki/wiki/traits-n#natural-command-talent) at level 2 or higher · has less than level 5 of [Promising Commander](/Tarnholm/ris-wiki/wiki/traits-p#promising-commander) · lost under 15% of his army · won the battle |
 | after a battle | +1 | 100% | is a general · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · has less than level 5 of [Promising Commander](/Tarnholm/ris-wiki/wiki/traits-p#promising-commander) · lost under 20% of his army · won the battle |
@@ -5305,7 +5305,7 @@ Appears on family members (generals, governors, leaders) · **5** levels · pull
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | on withdrawing before battle | +1 | 1% | is a general · withdrew before battle · battle odds above 0.8 (his strength against the enemy's) · battle odds below 3 (his strength against the enemy's) |
-| on withdrawing before battle | +1 | 1% | is a general · withdrew before battle · battle odds above 2 (his strength against the enemy's) |
+| on withdrawing before battle | +1 | 1% | is a general · withdrew before battle · battle odds above 1.5 (his strength against the enemy's) |
 | after a battle | +1 | 5% | is a general · lost over 40% of his army · did not win the battle |
 | after a battle | +1 | 2% | is a general · lost over 40% of his army · has less than level 3 of [Affected by Personal Loss](/Tarnholm/ris-wiki/wiki/traits-a#affected-by-personal-loss) · fought in person · in his own faction's lands (plus hidden conditions) |
 | at the end of the character's turn | +1 | 1% | ended the turn outside a settlement · over 90% of his movement left · has less than level 3 of [Bad Scout](/Tarnholm/ris-wiki/wiki/traits-b#bad-scout) · 10% chance (plus hidden conditions) |

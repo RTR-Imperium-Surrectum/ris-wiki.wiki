@@ -12,6 +12,8 @@ The Bellovaci are among the greatest warriors of the Belgae confederation. Due t
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Bellovaci are among the greatest warriors of the Belgae confederation. Due t
 | Recruitment cost | 1,567 dn | `██········` 22% |
 | Upkeep per turn | 574 dn | `███·······` 34% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

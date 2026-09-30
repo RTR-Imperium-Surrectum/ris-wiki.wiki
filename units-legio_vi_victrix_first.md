@@ -12,6 +12,8 @@ The sixth legion was founded by Octavian (the future emperor Augustus) in 41 BC,
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ The sixth legion was founded by Octavian (the future emperor Augustus) in 41 BC,
 | Recruitment cost | 3,028 dn | `████████··` 83% |
 | Upkeep per turn | 1,108 dn | `█████████·` 93% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

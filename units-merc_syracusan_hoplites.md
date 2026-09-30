@@ -20,6 +20,8 @@ Lumsden (Ante Bella Punica (2016), pp. 87-92) has convincingly argued that the r
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -33,6 +35,8 @@ Lumsden (Ante Bella Punica (2016), pp. 87-92) has convincingly argued that the r
 | Discipline | Low | |
 | Training | Highly trained | |
 | Upkeep per turn | 613 dn | `█████·····` 46% |
+
+</div>
 
 ### Weapons
 

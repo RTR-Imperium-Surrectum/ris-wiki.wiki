@@ -20,6 +20,8 @@ While the Etruscan aristocracy celebrated their social distinction through intri
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ While the Etruscan aristocracy celebrated their social distinction through intri
 | Recruitment cost | 1,452 dn | `██········` 15% |
 | Upkeep per turn | 531 dn | `██········` 24% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -12,6 +12,8 @@ In the armies of Philip II and Alexander the Great, the elite infantry regiments
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ In the armies of Philip II and Alexander the Great, the elite infantry regiments
 | Recruitment cost | 2,589 dn | `███████···` 73% |
 | Upkeep per turn | 1,042 dn | `█████████·` 91% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

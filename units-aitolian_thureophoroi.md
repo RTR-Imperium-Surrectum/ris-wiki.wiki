@@ -20,6 +20,8 @@ The preferred usage of the thureos shield for skirmishers can be explained by it
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ The preferred usage of the thureos shield for skirmishers can be explained by it
 | Recruitment cost | 1,572 dn | `██········` 22% |
 | Upkeep per turn | 575 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

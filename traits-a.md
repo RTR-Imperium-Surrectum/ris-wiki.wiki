@@ -3238,7 +3238,7 @@ Appears on family members (generals, governors, leaders) · at most **1** charac
 
 **Effects:** no stat effects · grants the epithet _Asina_
 
-> While patrolling the waters of the Messina strait between Italy and Sicily, Gnaeus Cornelius Scipio received the information that Lipara, in the Lipari Islands, was about to change to the Roman side. Eager to secure such an important port and to gain glory for himself, he rushed to the islands without considering security and was trapped with his fleet in the harbor by the Carthaginian admiral. Without naval warfare experience, the crews panicked and escaped to land, leaving the ships unattended and Scipio Asina to be made prisoner. He was later released from captivity, but his misfortune earned him the pejorative surname Asina ("ass", literally "female donkey", in Latin), given by his political opponents.
+> While patrolling the waters of the Messina strait between Italy and Sicily, Gnaeus Cornelius Scipio received the information that Lipara, in the Lipari Islands, was about to change to the Roman side. Eager to secure such an important port and to gain glory for himself, he rushed to the islands without considering security and was trapped with his fleet in the harbor by the Carthaginian admiral. Lacking naval warfare experience, the crews panicked and escaped to land, leaving the ships unattended and Scipio was captured. He was later released from captivity, but his misfortune earned him the pejorative surname Asina ("ass", literally "female donkey", in Latin), given by his political opponents.
 
 <details>
 <summary>Cultures that never receive it (21)</summary>
@@ -3257,7 +3257,7 @@ Appears on family members (generals, governors, leaders) · sons inherit it 1% o
 
 **Effects:** no stat effects · grants the epithet _Asina_
 
-> This man is descended from an influential Roman who was nicknamed Asina ("ass", "female donkey", in Latin) due to a spectacular failure in the Battle of the Lipara Islands. Now the name is part of the family's name.
+> This man is descended from Gnaeus Cornelius Scipio who was nicknamed Asina ("ass", "female donkey", in Latin) due to a spectacular failure in the Battle of the Lipara Islands. Now the name is part of the family's name.
 
 <details>
 <summary>Cultures that never receive it (21)</summary>

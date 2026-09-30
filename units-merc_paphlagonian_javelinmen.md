@@ -24,6 +24,8 @@ Accordingly, these javelinmen are recruited from the free peasantry and fierce m
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ Accordingly, these javelinmen are recruited from the free peasantry and fierce m
 | Discipline | Low | |
 | Training | Untrained | |
 | Upkeep per turn | 299 dn | `█·········` 9% |
+
+</div>
 
 ### Weapons
 

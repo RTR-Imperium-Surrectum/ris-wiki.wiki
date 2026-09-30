@@ -12,6 +12,8 @@ A Galatian warlord surrounds himself with fierce warriors as a personal guard. T
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -27,6 +29,8 @@ A Galatian warlord surrounds himself with fierce warriors as a personal guard. T
 | Recruitment cost | 4,802 dn | `██████████` 95% |
 | Upkeep per turn | 72 dn | `█·········` 3% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

@@ -14,6 +14,8 @@ The Horse archer had a very wide and varied reign. The first to terrorise all of
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ The Horse archer had a very wide and varied reign. The first to terrorise all of
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 669 dn | `██████····` 58% |
+
+</div>
 
 ### Weapons
 

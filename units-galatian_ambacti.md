@@ -12,6 +12,8 @@ Protected by iron helmets and metal chainmail as well as a reinforced thureos sh
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Protected by iron helmets and metal chainmail as well as a reinforced thureos sh
 | Recruitment cost | 2,522 dn | `███████···` 72% |
 | Upkeep per turn | 923 dn | `█████████·` 86% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

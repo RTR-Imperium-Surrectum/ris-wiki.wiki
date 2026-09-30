@@ -14,6 +14,8 @@ When and where the first Slavs emerged, remains a controversial and uncertain to
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ When and where the first Slavs emerged, remains a controversial and uncertain to
 | Discipline | Low | |
 | Training | Untrained | |
 | Upkeep per turn | 559 dn | `███·······` 30% |
+
+</div>
 
 ### Weapons
 

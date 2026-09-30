@@ -12,6 +12,8 @@ Caucasia is a mountainous land encompassing the modern nations of Armenia, Georg
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Caucasia is a mountainous land encompassing the modern nations of Armenia, Georg
 | Recruitment cost | 1,302 dn | `█·········` 11% |
 | Upkeep per turn | 477 dn | `██········` 19% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -14,6 +14,8 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -29,6 +31,8 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 | Recruitment cost | 2,428 dn | `███████···` 66% |
 | Upkeep per turn | 978 dn | `█████████·` 87% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

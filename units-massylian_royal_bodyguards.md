@@ -12,6 +12,8 @@ This general has a bodyguard of loyal Numidian cavalry to accompany him onto the
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -27,6 +29,8 @@ This general has a bodyguard of loyal Numidian cavalry to accompany him onto the
 | Recruitment cost | 4,491 dn | `█████████·` 93% |
 | Upkeep per turn | 68 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

@@ -12,6 +12,8 @@ When and where the first Slavs emerged, remains a controversial and uncertain to
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ When and where the first Slavs emerged, remains a controversial and uncertain to
 | Recruitment cost | 1,528 dn | `██········` 19% |
 | Upkeep per turn | 559 dn | `███·······` 30% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -24,6 +24,8 @@ The Liburnians had a warlike reputation, as their history of fighting and piracy
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ The Liburnians had a warlike reputation, as their history of fighting and piracy
 | Recruitment cost | 1,679 dn | `███·······` 31% |
 | Upkeep per turn | 615 dn | `█████·····` 47% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

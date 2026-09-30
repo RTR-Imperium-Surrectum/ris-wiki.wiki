@@ -14,6 +14,8 @@ This Numidian Infantry is equipped with an oval thureos shield with spine and wi
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ This Numidian Infantry is equipped with an oval thureos shield with spine and wi
 | Recruitment cost | 1,912 dn | `█████·····` 46% |
 | Upkeep per turn | 700 dn | `███████···` 66% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

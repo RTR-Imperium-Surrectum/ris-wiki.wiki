@@ -22,6 +22,8 @@ The lack of detail in this passage can be attributed to Diodoros using an Antigo
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ The lack of detail in this passage can be attributed to Diodoros using an Antigo
 | Recruitment cost | 789 dn | `█·········` 1% |
 | Upkeep per turn | 289 dn | `█·········` 8% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

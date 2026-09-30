@@ -12,6 +12,8 @@ One of the original 28 Augustan Legions (Legion of the sea straights)
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ One of the original 28 Augustan Legions (Legion of the sea straights)
 | Recruitment cost | 3,028 dn | `████████··` 83% |
 | Upkeep per turn | 1,108 dn | `█████████·` 93% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

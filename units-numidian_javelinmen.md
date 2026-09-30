@@ -12,6 +12,8 @@ Numidian javelinmen are fast moving skirmishers trained from infancy in the use 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Numidian javelinmen are fast moving skirmishers trained from infancy in the use 
 | Recruitment cost | 1,170 dn | `█·········` 7% |
 | Upkeep per turn | 428 dn | `██········` 16% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

@@ -30,6 +30,8 @@ Nothing else is known about Cappadocian slingers, not least because they are nev
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -45,6 +47,8 @@ Nothing else is known about Cappadocian slingers, not least because they are nev
 | Recruitment cost | 1,370 dn | `█·········` 12% |
 | Upkeep per turn | 334 dn | `█·········` 10% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

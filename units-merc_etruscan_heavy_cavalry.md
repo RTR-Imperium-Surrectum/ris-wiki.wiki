@@ -28,6 +28,8 @@ It might indeed be the case that the Etruscan and Umbrian revolt involved only a
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -41,6 +43,8 @@ It might indeed be the case that the Etruscan and Umbrian revolt involved only a
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 1,018 dn | `█████████·` 89% |
+
+</div>
 
 ### Weapons
 

@@ -20,6 +20,8 @@ While the coins of Lyttos commonly depict a boar (e.g. BMC 15 = Sear Greek 3241 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ While the coins of Lyttos commonly depict a boar (e.g. BMC 15 = Sear Greek 3241 
 | Recruitment cost | 1,808 dn | `████······` 38% |
 | Upkeep per turn | 662 dn | `██████····` 56% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

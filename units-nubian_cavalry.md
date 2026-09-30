@@ -12,6 +12,8 @@ Nubian cavalry are lightly equipped raiders who are perfect for flanking attacks
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ Nubian cavalry are lightly equipped raiders who are perfect for flanking attacks
 | Recruitment cost | 1,593 dn | `██········` 24% |
 | Upkeep per turn | 641 dn | `█████·····` 51% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

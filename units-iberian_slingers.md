@@ -12,6 +12,8 @@ The Iberians were accomplished irregular fighters, and well accustomed to a life
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Iberians were accomplished irregular fighters, and well accustomed to a life
 | Recruitment cost | 1,292 dn | `█·········` 10% |
 | Upkeep per turn | 473 dn | `██········` 19% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -30,6 +30,8 @@ The hoplites of Priene were recruited from all of these citizens and would have 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -43,6 +45,8 @@ The hoplites of Priene were recruited from all of these citizens and would have 
 | Discipline | Low | |
 | Training | Highly trained | |
 | Upkeep per turn | 603 dn | `████······` 41% |
+
+</div>
 
 ### Weapons
 

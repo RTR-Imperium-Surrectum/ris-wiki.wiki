@@ -26,6 +26,8 @@ In the course of the 3rd century BC, most of the Arcadian cities joined the Acha
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ In the course of the 3rd century BC, most of the Arcadian cities joined the Acha
 | Discipline | Low | |
 | Training | Untrained | |
 | Upkeep per turn | 387 dn | `█·········` 14% |
+
+</div>
 
 ### Weapons
 

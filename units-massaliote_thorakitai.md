@@ -14,6 +14,8 @@ Having drawn inspiration from the foreign lands their city was built in, the Mas
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ Having drawn inspiration from the foreign lands their city was built in, the Mas
 | Recruitment cost | 2,113 dn | `█████·····` 54% |
 | Upkeep per turn | 773 dn | `███████···` 74% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

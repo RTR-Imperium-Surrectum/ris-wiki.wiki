@@ -22,6 +22,8 @@ If you are playing as Parthia, you will be able to unlock Thureophoroi as your f
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ If you are playing as Parthia, you will be able to unlock Thureophoroi as your f
 | Recruitment cost | 2,576 dn | `███████···` 73% |
 | Upkeep per turn | 628 dn | `█████·····` 48% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

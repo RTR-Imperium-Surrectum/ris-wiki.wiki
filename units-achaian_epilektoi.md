@@ -22,6 +22,8 @@ At least by 217 BC, then, the federal army had 3,000 foot soldiers designated as
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ At least by 217 BC, then, the federal army had 3,000 foot soldiers designated as
 | Recruitment cost | 2,068 dn | `█████·····` 52% |
 | Upkeep per turn | 757 dn | `███████···` 73% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

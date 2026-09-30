@@ -14,6 +14,8 @@ Numidian javelinmen are fast moving skirmishers trained from infancy in the use 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Numidian javelinmen are fast moving skirmishers trained from infancy in the use 
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 428 dn | `██········` 16% |
+
+</div>
 
 ### Weapons
 

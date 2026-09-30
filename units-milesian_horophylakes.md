@@ -30,6 +30,8 @@ In RIS, we have given the Horophylakes to Miletos and Herakleia, where they were
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -45,6 +47,8 @@ In RIS, we have given the Horophylakes to Miletos and Herakleia, where they were
 | Recruitment cost | 1,236 dn | `█·········` 9% |
 | Upkeep per turn | 452 dn | `██········` 17% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

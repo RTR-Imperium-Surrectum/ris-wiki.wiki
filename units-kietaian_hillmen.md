@@ -26,6 +26,8 @@ The only thing Tacitus tells us about the fighting style of the Kietai is that t
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ The only thing Tacitus tells us about the fighting style of the Kietai is that t
 | Recruitment cost | 1,288 dn | `█·········` 10% |
 | Upkeep per turn | 471 dn | `██········` 19% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -26,6 +26,8 @@ Having decided that Menas was a Bithynian promachos who lived in the early to mi
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ Having decided that Menas was a Bithynian promachos who lived in the early to mi
 | Recruitment cost | 1,491 dn | `██········` 17% |
 | Upkeep per turn | 546 dn | `███·······` 26% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

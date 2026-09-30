@@ -12,6 +12,8 @@ Recruited from among the poorest in Galatian society, these archers are armed wi
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Recruited from among the poorest in Galatian society, these archers are armed wi
 | Recruitment cost | 1,090 dn | `█·········` 6% |
 | Upkeep per turn | 399 dn | `██········` 15% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

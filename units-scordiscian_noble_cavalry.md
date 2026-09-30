@@ -12,6 +12,8 @@ The Scordisci were, in ancient geography, a war-like tribe inhabiting the southe
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ The Scordisci were, in ancient geography, a war-like tribe inhabiting the southe
 | Recruitment cost | 1,892 dn | `████······` 43% |
 | Upkeep per turn | 762 dn | `███████···` 74% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

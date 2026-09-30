@@ -14,6 +14,8 @@ From its (first) foundation in the 5th century BC on, the army of the Achaian Le
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ From its (first) foundation in the 5th century BC on, the army of the Achaian Le
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 667 dn | `██████····` 58% |
+
+</div>
 
 ### Weapons
 

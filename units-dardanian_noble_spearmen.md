@@ -22,6 +22,8 @@ Strabo makes note of a ‘Celto-Illyrian mixture’ of the Iapodes (Strabo, 6.4.
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ Strabo makes note of a ‘Celto-Illyrian mixture’ of the Iapodes (Strabo, 6.4.
 | Recruitment cost | 2,400 dn | `███████···` 65% |
 | Upkeep per turn | 878 dn | `████████··` 84% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

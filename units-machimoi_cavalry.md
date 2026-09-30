@@ -24,6 +24,8 @@ The machimoi laarchiai were formed under Ptolemy V in the second century BC and 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -39,6 +41,8 @@ The machimoi laarchiai were formed under Ptolemy V in the second century BC and 
 | Recruitment cost | 1,460 dn | `██········` 15% |
 | Upkeep per turn | 588 dn | `████······` 37% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -14,6 +14,8 @@ Often accused of being glory seekers and nothing else, the Champions of the Arve
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 20 | `█·········` 7% |
@@ -29,6 +31,8 @@ Often accused of being glory seekers and nothing else, the Champions of the Arve
 | Recruitment cost | 13,750 dn | `██████████` 100% |
 | Upkeep per turn | 189 dn | `█·········` 6% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

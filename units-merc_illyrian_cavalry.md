@@ -18,6 +18,8 @@ The Illyrians' shortage of cavalry meant they could be vulnerable to harrassing 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -31,6 +33,8 @@ The Illyrians' shortage of cavalry meant they could be vulnerable to harrassing 
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 523 dn | `██········` 23% |
+
+</div>
 
 ### Weapons
 

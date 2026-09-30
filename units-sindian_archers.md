@@ -22,6 +22,8 @@ Taking all of this together, the RIS historians had more than enough sources to 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ Taking all of this together, the RIS historians had more than enough sources to 
 | Recruitment cost | 1,248 dn | `█·········` 9% |
 | Upkeep per turn | 457 dn | `██········` 18% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

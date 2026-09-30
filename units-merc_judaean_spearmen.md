@@ -14,6 +14,8 @@ These Judaean mercenaries are tough, disciplined men who are used to hardship an
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ These Judaean mercenaries are tough, disciplined men who are used to hardship an
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 647 dn | `█████·····` 51% |
+
+</div>
 
 ### Weapons
 

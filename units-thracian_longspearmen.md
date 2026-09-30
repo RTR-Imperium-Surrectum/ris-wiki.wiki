@@ -22,6 +22,8 @@ Archaeological findings show different types of spear tips. Several large spearh
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -37,6 +39,8 @@ Archaeological findings show different types of spear tips. Several large spearh
 | Recruitment cost | 1,500 dn | `██········` 17% |
 | Upkeep per turn | 549 dn | `███·······` 27% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

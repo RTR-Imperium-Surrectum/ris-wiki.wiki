@@ -22,6 +22,8 @@ The equipment of the Southern Illyrian Cavalry, much like most other Illyrian un
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -37,6 +39,8 @@ The equipment of the Southern Illyrian Cavalry, much like most other Illyrian un
 | Recruitment cost | 1,299 dn | `█·········` 10% |
 | Upkeep per turn | 523 dn | `██········` 23% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

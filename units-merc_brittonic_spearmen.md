@@ -14,6 +14,8 @@ Celtic armies were formed from among nobles, warriors and commoners. The spearme
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ Celtic armies were formed from among nobles, warriors and commoners. The spearme
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
 | Upkeep per turn | 546 dn | `███·······` 26% |
+
+</div>
 
 ### Weapons
 

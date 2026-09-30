@@ -20,6 +20,8 @@ Perhaps the most interesting aspect of the Prozor piece, and this unit, is not d
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -35,6 +37,8 @@ Perhaps the most interesting aspect of the Prozor piece, and this unit, is not d
 | Recruitment cost | 1,243 dn | `█·········` 9% |
 | Upkeep per turn | 500 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

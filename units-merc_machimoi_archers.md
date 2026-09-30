@@ -24,6 +24,8 @@ How long machimoi served as archers for the Ptolemies is debatable. While Egypti
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ How long machimoi served as archers for the Ptolemies is debatable. While Egypti
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 553 dn | `███·······` 29% |
+
+</div>
 
 ### Weapons
 

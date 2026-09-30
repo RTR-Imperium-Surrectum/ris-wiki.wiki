@@ -12,6 +12,8 @@ The Kushan Cataphract is a heavy ranged cavalry unit. The cataphracts (κατά�
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ The Kushan Cataphract is a heavy ranged cavalry unit. The cataphracts (κατά�
 | Recruitment cost | 4,050 dn | `█████████·` 92% |
 | Upkeep per turn | 1,631 dn | `██████████` 99% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

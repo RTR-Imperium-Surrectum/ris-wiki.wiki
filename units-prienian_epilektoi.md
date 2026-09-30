@@ -24,6 +24,8 @@ Professional warriors are always better than volunteers, not only because they c
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Professional warriors are always better than volunteers, not only because they c
 | Recruitment cost | 2,123 dn | `██████····` 55% |
 | Upkeep per turn | 777 dn | `████████··` 75% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

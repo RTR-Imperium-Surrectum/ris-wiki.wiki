@@ -34,6 +34,8 @@ The historical overview has illustrated how significant the epibatai were in saf
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -49,6 +51,8 @@ The historical overview has illustrated how significant the epibatai were in saf
 | Recruitment cost | 2,127 dn | `██████····` 55% |
 | Upkeep per turn | 778 dn | `████████··` 75% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

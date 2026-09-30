@@ -26,6 +26,8 @@ Since the triarii are the only battleline that kept its spears (hastae), they ar
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ Since the triarii are the only battleline that kept its spears (hastae), they ar
 | Recruitment cost | 1,778 dn | `████······` 35% |
 | Upkeep per turn | 651 dn | `█████·····` 52% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

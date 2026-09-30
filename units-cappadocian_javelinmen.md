@@ -20,6 +20,8 @@ Throughout the 3rd to 1st centuries BC under the Ariarathid dynasty, javelin-arm
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ Throughout the 3rd to 1st centuries BC under the Ariarathid dynasty, javelin-arm
 | Recruitment cost | 817 dn | `█·········` 2% |
 | Upkeep per turn | 299 dn | `█·········` 9% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

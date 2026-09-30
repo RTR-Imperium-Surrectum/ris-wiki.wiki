@@ -14,6 +14,8 @@ The Greek Peltasts are an all-round skirmisher unit. Most of them are unarmoured
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Greek Peltasts are an all-round skirmisher unit. Most of them are unarmoured
 | Discipline | Low | |
 | Training | Untrained | |
 | Upkeep per turn | 384 dn | `█·········` 14% |
+
+</div>
 
 ### Weapons
 

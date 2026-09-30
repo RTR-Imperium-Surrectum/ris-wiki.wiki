@@ -26,6 +26,8 @@ As we have seen, Artemonianios was ephebarch and paraphylax, which further cemen
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ As we have seen, Artemonianios was ephebarch and paraphylax, which further cemen
 | Recruitment cost | 1,236 dn | `█·········` 9% |
 | Upkeep per turn | 452 dn | `██········` 17% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

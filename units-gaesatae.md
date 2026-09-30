@@ -12,6 +12,8 @@ These feared assault infantry were notorious for their wild ferocity and stubbor
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ These feared assault infantry were notorious for their wild ferocity and stubbor
 | Recruitment cost | 1,891 dn | `████······` 43% |
 | Upkeep per turn | 692 dn | `██████····` 63% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

@@ -28,6 +28,8 @@ Throughout the Middle Roman Republic (300–100 BC), Etruscan city-states bound 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -43,6 +45,8 @@ Throughout the Middle Roman Republic (300–100 BC), Etruscan city-states bound 
 | Recruitment cost | 1,160 dn | `█·········` 7% |
 | Upkeep per turn | 425 dn | `██········` 16% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

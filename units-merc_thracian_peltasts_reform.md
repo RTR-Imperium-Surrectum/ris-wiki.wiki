@@ -26,6 +26,8 @@ The Thracian warriors of the Hellenistic period were equipped to the standards o
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ The Thracian warriors of the Hellenistic period were equipped to the standards o
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 435 dn | `██········` 17% |
+
+</div>
 
 ### Weapons
 

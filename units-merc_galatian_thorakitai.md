@@ -14,6 +14,8 @@ Mercenary Galatian Thorakitai are heavily armoured infantry, recruited from the 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Mercenary Galatian Thorakitai are heavily armoured infantry, recruited from the 
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 811 dn | `████████··` 78% |
+
+</div>
 
 ### Weapons
 

@@ -12,6 +12,8 @@ Young Celtic warriors often fought as unarmoured javelinmen, bravery being their
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Young Celtic warriors often fought as unarmoured javelinmen, bravery being their
 | Recruitment cost | 816 dn | `█·········` 2% |
 | Upkeep per turn | 299 dn | `█·········` 9% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

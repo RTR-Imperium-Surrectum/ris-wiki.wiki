@@ -14,6 +14,8 @@ These men are the descendants of the Great Kings, the rulers of the immense Acha
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ These men are the descendants of the Great Kings, the rulers of the immense Acha
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 1,298 dn | `██████████` 97% |
+
+</div>
 
 ### Weapons
 

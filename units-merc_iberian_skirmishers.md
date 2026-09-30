@@ -14,6 +14,8 @@ The Iberian Skirmisher is a lightly armed and armored infantry unit. In fact, th
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Iberian Skirmisher is a lightly armed and armored infantry unit. In fact, th
 | Discipline | Low | |
 | Training | Untrained | |
 | Upkeep per turn | 377 dn | `█·········` 13% |
+
+</div>
 
 ### Weapons
 

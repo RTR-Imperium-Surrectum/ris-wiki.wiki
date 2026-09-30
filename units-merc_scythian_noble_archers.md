@@ -14,6 +14,8 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ Horse-archery is the defining characteristic of warfare on the wide-open steppes
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 1,415 dn | `██████████` 98% |
+
+</div>
 
 ### Weapons
 

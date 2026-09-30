@@ -24,6 +24,8 @@ Since the members of the agela trained while hunting, we have designed them as a
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Since the members of the agela trained while hunting, we have designed them as a
 | Recruitment cost | 1,388 dn | `█·········` 13% |
 | Upkeep per turn | 508 dn | `██········` 21% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -14,6 +14,8 @@ This lightly armed archer is speedy but weak in close combat--take care to deal 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ This lightly armed archer is speedy but weak in close combat--take care to deal 
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 557 dn | `███·······` 29% |
+
+</div>
 
 ### Weapons
 

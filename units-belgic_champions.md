@@ -16,6 +16,8 @@ The champion features a rather lesser-known helmet found in France in Normandy's
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -31,6 +33,8 @@ The champion features a rather lesser-known helmet found in France in Normandy's
 | Recruitment cost | 2,462 dn | `███████···` 68% |
 | Upkeep per turn | 901 dn | `█████████·` 85% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

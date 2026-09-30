@@ -14,6 +14,8 @@ Armed with shields and frameae-spears, Germanic freemen fight tenaciously for th
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Armed with shields and frameae-spears, Germanic freemen fight tenaciously for th
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 613 dn | `█████·····` 46% |
+
+</div>
 
 ### Weapons
 

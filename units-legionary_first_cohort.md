@@ -14,6 +14,8 @@ Each of these newly reformed legionnaires are well-trained heavy infantry, able 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -29,6 +31,8 @@ Each of these newly reformed legionnaires are well-trained heavy infantry, able 
 | Recruitment cost | 2,847 dn | `████████··` 80% |
 | Upkeep per turn | 1,042 dn | `█████████·` 91% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

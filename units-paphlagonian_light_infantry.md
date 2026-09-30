@@ -22,6 +22,8 @@ As outlined by Manolis Manoledakis, the Paphlagonians remained politically semi-
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ As outlined by Manolis Manoledakis, the Paphlagonians remained politically semi-
 | Recruitment cost | 1,187 dn | `█·········` 7% |
 | Upkeep per turn | 434 dn | `██········` 17% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

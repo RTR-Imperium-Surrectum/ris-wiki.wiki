@@ -24,6 +24,8 @@ The Dalmatian Thureophoroi have some clear evidence leading to their inclusion a
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ The Dalmatian Thureophoroi have some clear evidence leading to their inclusion a
 | Recruitment cost | 2,302 dn | `██████····` 61% |
 | Upkeep per turn | 843 dn | `████████··` 81% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

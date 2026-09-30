@@ -20,6 +20,8 @@ This Sicel element is especially present on the selected shield designs, which h
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ This Sicel element is especially present on the selected shield designs, which h
 | Recruitment cost | 937 dn | `█·········` 4% |
 | Upkeep per turn | 343 dn | `█·········` 12% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

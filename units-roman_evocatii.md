@@ -12,6 +12,8 @@ Every Roman soldier, once he is armed and ready, is able to meet an attack from 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Every Roman soldier, once he is armed and ready, is able to meet an attack from 
 | Recruitment cost | 1,793 dn | `████······` 37% |
 | Upkeep per turn | 656 dn | `█████·····` 53% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

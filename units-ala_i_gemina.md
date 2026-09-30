@@ -12,6 +12,8 @@ The cataphract was widely adopted by the Seleucid Empire, the Hellenistic succes
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ The cataphract was widely adopted by the Seleucid Empire, the Hellenistic succes
 | Recruitment cost | 3,708 dn | `█████████·` 90% |
 | Upkeep per turn | 1,493 dn | `██████████` 98% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

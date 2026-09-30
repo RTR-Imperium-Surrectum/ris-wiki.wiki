@@ -12,6 +12,8 @@ The Parthians are nothing if not inventive, seeking an answer to the heavily arm
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ The Parthians are nothing if not inventive, seeking an answer to the heavily arm
 | Recruitment cost | 3,106 dn | `█████████·` 86% |
 | Upkeep per turn | 1,250 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

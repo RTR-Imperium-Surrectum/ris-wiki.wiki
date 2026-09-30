@@ -22,6 +22,8 @@ We mostly see allusions to these men’s equipment, though there may be anachron
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ We mostly see allusions to these men’s equipment, though there may be anachron
 | Recruitment cost | 1,174 dn | `█·········` 7% |
 | Upkeep per turn | 430 dn | `██········` 16% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

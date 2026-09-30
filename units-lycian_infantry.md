@@ -24,6 +24,8 @@ Since the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period,
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Since the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period,
 | Recruitment cost | 1,672 dn | `███·······` 30% |
 | Upkeep per turn | 612 dn | `█████·····` 46% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

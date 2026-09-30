@@ -12,6 +12,8 @@ With the end of the Asturian Cantabrian Wars there was movement to integrate the
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ With the end of the Asturian Cantabrian Wars there was movement to integrate the
 | Recruitment cost | 2,604 dn | `███████···` 74% |
 | Upkeep per turn | 1,048 dn | `█████████·` 91% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

@@ -12,6 +12,8 @@ If the Scythians are the greatest of all men - and who can deny that? - Then the
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ If the Scythians are the greatest of all men - and who can deny that? - Then the
 | Recruitment cost | 1,923 dn | `█████·····` 46% |
 | Upkeep per turn | 704 dn | `███████···` 66% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

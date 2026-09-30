@@ -14,6 +14,8 @@ The Scordisci were an ancient tribe centred in what would become the Roman Provi
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Scordisci were an ancient tribe centred in what would become the Roman Provi
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 586 dn | `████······` 37% |
+
+</div>
 
 ### Weapons
 

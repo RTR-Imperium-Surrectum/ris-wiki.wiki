@@ -12,6 +12,8 @@ The freemen hundred are chosen from among the youngest and fittest men of their 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The freemen hundred are chosen from among the youngest and fittest men of their 
 | Recruitment cost | 1,650 dn | `███·······` 28% |
 | Upkeep per turn | 604 dn | `████······` 43% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

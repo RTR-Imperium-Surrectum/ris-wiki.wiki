@@ -46,6 +46,8 @@ The Agelai will have been a valuable addition to Knossian armies in this period.
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -61,6 +63,8 @@ The Agelai will have been a valuable addition to Knossian armies in this period.
 | Recruitment cost | 1,388 dn | `█·········` 13% |
 | Upkeep per turn | 508 dn | `██········` 21% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

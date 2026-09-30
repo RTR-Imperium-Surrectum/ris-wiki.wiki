@@ -24,6 +24,8 @@ This makes the inferiority of the early Achaian horsemen very clear. Though equi
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -39,6 +41,8 @@ This makes the inferiority of the early Achaian horsemen very clear. Though equi
 | Recruitment cost | 1,773 dn | `███·······` 34% |
 | Upkeep per turn | 714 dn | `███████···` 67% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

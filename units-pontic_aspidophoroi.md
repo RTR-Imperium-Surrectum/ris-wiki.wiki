@@ -28,6 +28,8 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -43,6 +45,8 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 | Recruitment cost | 1,774 dn | `████······` 35% |
 | Upkeep per turn | 714 dn | `███████···` 67% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

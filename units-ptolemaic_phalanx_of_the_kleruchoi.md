@@ -18,6 +18,8 @@ The size of the kleroi that were allotted to the klerouchoi varied in size, depe
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -33,6 +35,8 @@ The size of the kleroi that were allotted to the klerouchoi varied in size, depe
 | Recruitment cost | 2,000 dn | `█████·····` 50% |
 | Upkeep per turn | 732 dn | `███████···` 70% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

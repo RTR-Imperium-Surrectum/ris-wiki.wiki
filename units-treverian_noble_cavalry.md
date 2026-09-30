@@ -12,6 +12,8 @@ Coming directly from the skilful trainers and veteran cavalry, the Treveri caval
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ Coming directly from the skilful trainers and veteran cavalry, the Treveri caval
 | Recruitment cost | 1,888 dn | `████······` 43% |
 | Upkeep per turn | 760 dn | `███████···` 73% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

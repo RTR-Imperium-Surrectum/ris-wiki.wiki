@@ -22,6 +22,8 @@ Separation from the Hellenistic homelands would also mean a quickly diminished i
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -37,6 +39,8 @@ Separation from the Hellenistic homelands would also mean a quickly diminished i
 | Recruitment cost | 2,212 dn | `██████····` 57% |
 | Upkeep per turn | 810 dn | `████████··` 78% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

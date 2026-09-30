@@ -26,6 +26,8 @@ Despite having already been subjugated for some time, there is further evidence 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ Despite having already been subjugated for some time, there is further evidence 
 | Recruitment cost | 2,289 dn | `██████····` 60% |
 | Upkeep per turn | 838 dn | `████████··` 80% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

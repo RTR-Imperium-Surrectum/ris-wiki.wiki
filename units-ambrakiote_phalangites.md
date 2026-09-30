@@ -14,6 +14,8 @@ The Ambrakiote phalangites are a well-trained and -armoured infantry unit from t
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -29,6 +31,8 @@ The Ambrakiote phalangites are a well-trained and -armoured infantry unit from t
 | Recruitment cost | 2,014 dn | `█████·····` 50% |
 | Upkeep per turn | 737 dn | `███████···` 71% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

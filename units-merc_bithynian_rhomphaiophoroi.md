@@ -20,6 +20,8 @@ It could have been the latter who introduced the rhomphaia, a long iron weapon v
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ It could have been the latter who introduced the rhomphaia, a long iron weapon v
 | Recruitment cost | 2,494 dn | `███████···` 70% |
 | Upkeep per turn | 609 dn | `█████·····` 45% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

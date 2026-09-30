@@ -14,6 +14,8 @@ These Celts were warriors, respected by all major powers of the Mediterranean. T
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ These Celts were warriors, respected by all major powers of the Mediterranean. T
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 697 dn | `██████····` 64% |
+
+</div>
 
 ### Weapons
 

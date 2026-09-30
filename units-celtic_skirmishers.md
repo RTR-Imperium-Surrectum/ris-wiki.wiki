@@ -12,6 +12,8 @@ Recruited from amongst the poorest in Celtic society, these skirmishers were arm
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Recruited from amongst the poorest in Celtic society, these skirmishers were arm
 | Recruitment cost | 816 dn | `█·········` 2% |
 | Upkeep per turn | 299 dn | `█·········` 9% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

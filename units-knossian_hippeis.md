@@ -32,6 +32,8 @@ Though Knossos had been defeated, it remained a major player, and that it had ma
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -47,6 +49,8 @@ Though Knossos had been defeated, it remained a major player, and that it had ma
 | Recruitment cost | 1,773 dn | `███·······` 34% |
 | Upkeep per turn | 714 dn | `███████···` 67% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

@@ -26,6 +26,8 @@ Therefore, these men are equipped with normal-sized Thureos shields, javelins an
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Therefore, these men are equipped with normal-sized Thureos shields, javelins an
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 699 dn | `███████···` 65% |
+
+</div>
 
 ### Weapons
 

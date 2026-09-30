@@ -12,6 +12,8 @@ Armenian cavalry are excellent horsemen, best suited to charging into and breaki
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ Armenian cavalry are excellent horsemen, best suited to charging into and breaki
 | Recruitment cost | 1,958 dn | `█████·····` 48% |
 | Upkeep per turn | 788 dn | `████████··` 77% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

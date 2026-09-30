@@ -26,6 +26,8 @@ Such a guard unit was even more important under bad kings, because the soldiers 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ Such a guard unit was even more important under bad kings, because the soldiers 
 | Recruitment cost | 2,181 dn | `██████····` 56% |
 | Upkeep per turn | 798 dn | `████████··` 77% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

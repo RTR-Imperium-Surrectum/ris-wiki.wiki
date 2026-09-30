@@ -22,6 +22,8 @@ The equipment of the Labeataean Light Infantry is pretty similar to other Illyri
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -37,6 +39,8 @@ The equipment of the Labeataean Light Infantry is pretty similar to other Illyri
 | Recruitment cost | 1,488 dn | `██········` 17% |
 | Upkeep per turn | 545 dn | `███·······` 26% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

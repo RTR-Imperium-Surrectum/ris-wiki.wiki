@@ -24,6 +24,8 @@ Even though the Macedonians entered Asia as conquerors, they, or at least their 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -39,6 +41,8 @@ Even though the Macedonians entered Asia as conquerors, they, or at least their 
 | Recruitment cost | 3,244 dn | `█████████·` 88% |
 | Upkeep per turn | 1,306 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

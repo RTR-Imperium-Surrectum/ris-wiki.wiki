@@ -12,6 +12,8 @@ Sakae were the name given to many tribes, the vast majority of which were locate
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ Sakae were the name given to many tribes, the vast majority of which were locate
 | Recruitment cost | 1,841 dn | `████······` 40% |
 | Upkeep per turn | 741 dn | `███████···` 71% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

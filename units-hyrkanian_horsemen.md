@@ -12,6 +12,8 @@ From the hills and valleys of Hyrkania ride these tough light cavalry, ideally s
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ From the hills and valleys of Hyrkania ride these tough light cavalry, ideally s
 | Recruitment cost | 1,368 dn | `█·········` 12% |
 | Upkeep per turn | 551 dn | `███·······` 28% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

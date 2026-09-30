@@ -14,6 +14,8 @@ The Hastati were the youngest and, excepting the Velites, the poorest men servin
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ The Hastati were the youngest and, excepting the Velites, the poorest men servin
 | Recruitment cost | 1,358 dn | `█·········` 12% |
 | Upkeep per turn | 497 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

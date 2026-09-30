@@ -12,6 +12,8 @@ When the Scythian horse archers have disrupted the enemy with their clouds of ar
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ When the Scythian horse archers have disrupted the enemy with their clouds of ar
 | Recruitment cost | 2,106 dn | `█████·····` 54% |
 | Upkeep per turn | 848 dn | `████████··` 81% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

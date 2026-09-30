@@ -14,6 +14,8 @@ The Parthians belong to a great family of horse-riding tribes who have dominated
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ The Parthians belong to a great family of horse-riding tribes who have dominated
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 664 dn | `██████····` 57% |
+
+</div>
 
 ### Weapons
 

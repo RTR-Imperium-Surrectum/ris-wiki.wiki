@@ -12,6 +12,8 @@ The heaviest and most experienced of the Boii skirmishers, these veterans can be
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The heaviest and most experienced of the Boii skirmishers, these veterans can be
 | Recruitment cost | 1,300 dn | `█·········` 10% |
 | Upkeep per turn | 476 dn | `██········` 19% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

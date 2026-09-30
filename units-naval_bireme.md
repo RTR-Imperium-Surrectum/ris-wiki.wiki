@@ -12,6 +12,8 @@ A bireme is a small galley with a ram at the prow. It is powered by sail and two
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -27,6 +29,8 @@ A bireme is a small galley with a ram at the prow. It is powered by sail and two
 | Recruitment cost | 540 dn | `█·········` 0% |
 | Upkeep per turn | 134 dn | `█·········` 6% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

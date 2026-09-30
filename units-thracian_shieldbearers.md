@@ -22,6 +22,8 @@ This unit is further armed with xiphos swords like those found at the Zimnica ne
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ This unit is further armed with xiphos swords like those found at the Zimnica ne
 | Recruitment cost | 1,984 dn | `█████·····` 49% |
 | Upkeep per turn | 726 dn | `███████···` 69% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

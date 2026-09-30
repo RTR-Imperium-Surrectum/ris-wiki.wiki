@@ -16,6 +16,8 @@ The bow was widespread in bronze age Thrace, probably both as a hunting tool and
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -31,6 +33,8 @@ The bow was widespread in bronze age Thrace, probably both as a hunting tool and
 | Recruitment cost | 1,211 dn | `█·········` 8% |
 | Upkeep per turn | 443 dn | `██········` 17% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

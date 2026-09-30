@@ -12,6 +12,8 @@ The Libyan Hoplites were the standard line infantry of Carthaginian armies who f
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Libyan Hoplites were the standard line infantry of Carthaginian armies who f
 | Recruitment cost | 1,973 dn | `█████·····` 48% |
 | Upkeep per turn | 722 dn | `███████···` 69% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

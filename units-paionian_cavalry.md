@@ -20,6 +20,8 @@ A Paionian king called Patraos (340-315 BC), possibly the brother of Alexander�
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -35,6 +37,8 @@ A Paionian king called Patraos (340-315 BC), possibly the brother of Alexander�
 | Recruitment cost | 1,852 dn | `████······` 41% |
 | Upkeep per turn | 746 dn | `███████···` 73% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

@@ -12,6 +12,8 @@ The Sacred Band was the military elite of Carthage. Lavishly equipped, this form
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Sacred Band was the military elite of Carthage. Lavishly equipped, this form
 | Recruitment cost | 2,811 dn | `████████··` 79% |
 | Upkeep per turn | 1,029 dn | `█████████·` 89% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

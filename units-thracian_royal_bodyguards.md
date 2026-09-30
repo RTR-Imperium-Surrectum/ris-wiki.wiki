@@ -12,6 +12,8 @@ A warlord surrounds himself with fierce warriors as a personal guard. These spea
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -27,6 +29,8 @@ A warlord surrounds himself with fierce warriors as a personal guard. These spea
 | Recruitment cost | 4,526 dn | `█████████·` 94% |
 | Upkeep per turn | 68 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

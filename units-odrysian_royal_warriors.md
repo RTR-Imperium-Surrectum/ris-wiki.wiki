@@ -12,6 +12,8 @@ In 2001, archaeologists unearthed a burial mound at Nenchova Mogila, near the vi
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ In 2001, archaeologists unearthed a burial mound at Nenchova Mogila, near the vi
 | Recruitment cost | 2,483 dn | `███████···` 69% |
 | Upkeep per turn | 909 dn | `█████████·` 85% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

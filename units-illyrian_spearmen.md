@@ -14,6 +14,8 @@ Far and wide across the Greek and Roman worlds, the Illyrians are a byword for p
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ Far and wide across the Greek and Roman worlds, the Illyrians are a byword for p
 | Recruitment cost | 2,357 dn | `██████····` 63% |
 | Upkeep per turn | 863 dn | `████████··` 83% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

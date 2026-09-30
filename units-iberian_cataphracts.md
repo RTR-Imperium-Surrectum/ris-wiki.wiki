@@ -10,6 +10,8 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -25,6 +27,8 @@ The term Cataphract comes from the Greek, and it means enclosed from all sides. 
 | Recruitment cost | 2,902 dn | `████████··` 81% |
 | Upkeep per turn | 1,168 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

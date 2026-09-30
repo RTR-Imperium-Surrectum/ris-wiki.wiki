@@ -14,6 +14,8 @@ These men acted as a dedicated flanking force called a flying company by Vegetiu
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ These men acted as a dedicated flanking force called a flying company by Vegetiu
 | Recruitment cost | 2,239 dn | `██████····` 59% |
 | Upkeep per turn | 819 dn | `████████··` 79% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

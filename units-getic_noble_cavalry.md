@@ -12,6 +12,8 @@ The heavy cavalry of the Getae was equipped in a manner akin to the Sarmatians, 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ The heavy cavalry of the Getae was equipped in a manner akin to the Sarmatians, 
 | Recruitment cost | 2,558 dn | `███████···` 72% |
 | Upkeep per turn | 1,030 dn | `█████████·` 90% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

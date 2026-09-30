@@ -24,6 +24,8 @@ The hybridised culture of the Delmatae is exemplified by their weapons being fai
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ The hybridised culture of the Delmatae is exemplified by their weapons being fai
 | Recruitment cost | 1,834 dn | `████······` 40% |
 | Upkeep per turn | 671 dn | `██████····` 59% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

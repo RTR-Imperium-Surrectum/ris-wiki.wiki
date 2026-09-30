@@ -14,6 +14,8 @@ The word Deuteroi means "the second ones" in ancient Greek. There is no safe evi
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -29,6 +31,8 @@ The word Deuteroi means "the second ones" in ancient Greek. There is no safe evi
 | Recruitment cost | 1,652 dn | `███·······` 29% |
 | Upkeep per turn | 605 dn | `████······` 43% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

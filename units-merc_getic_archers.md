@@ -14,6 +14,8 @@ The Getai were famed for their archery skills in the ancient world, as the bow w
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Getai were famed for their archery skills in the ancient world, as the bow w
 | Discipline | Low | |
 | Training | Untrained | |
 | Upkeep per turn | 523 dn | `██········` 23% |
+
+</div>
 
 ### Weapons
 

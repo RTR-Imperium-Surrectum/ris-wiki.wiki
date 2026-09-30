@@ -12,6 +12,8 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -27,6 +29,8 @@ Towards the end of the first century AD, the personal guard of Germanic leaders 
 | Recruitment cost | 4,676 dn | `█████████·` 94% |
 | Upkeep per turn | 71 dn | `█·········` 2% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

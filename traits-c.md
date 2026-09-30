@@ -894,11 +894,11 @@ Retinue whose arrival is tied to this trait: [Priest of Amon](/Tarnholm/ris-wiki
 | when offered for adoption as a man of the hour | +2 | 15% | does not have [Selfish/Pessimistic](/Tarnholm/ris-wiki/wiki/traits-s#selfish-pessimistic) (plus hidden conditions) |
 | at the end of the character's turn | +1 | 2% | outside his own faction's lands · is a general · in enemy lands |
 | at the end of the character's turn | +1 | 2% | outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
-| at the end of the character's turn | +1 | 10% | is a general · of Roman culture · 20% chance · outside his own faction's lands |
+| at the end of the character's turn | +1 | 5% | is a general · of Roman culture · 5% chance · outside his own faction's lands |
 | after a battle | +1 | 100% | was the attacker · is a general · won the battle · the outcome was crushing · battle odds below 0.6 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting off |
-| after a battle | +1 | 60% | was the attacker · is a general · won the battle · the outcome was crushing · battle odds below 0.6 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting off |
+| after a battle | +1 | 50% | was the attacker · is a general · won the battle · the outcome was crushing · battle odds below 0.6 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting off |
 | after a battle | +1 | 100% | was the attacker · is a general · won the battle · the outcome was crushing · battle odds below 0.6 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Risk Taker](/Tarnholm/ris-wiki/wiki/traits-r#risk-taker) |
-| after a battle | +1 | 60% | was the attacker · is a general · won the battle · the outcome was crushing · battle odds below 0.6 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Risk Taker](/Tarnholm/ris-wiki/wiki/traits-r#risk-taker) |
+| after a battle | +1 | 50% | was the attacker · is a general · won the battle · the outcome was crushing · battle odds below 0.6 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Risk Taker](/Tarnholm/ris-wiki/wiki/traits-r#risk-taker) |
 | after a battle | loses 1 | 70% | was the attacker · is a general · did not win the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · has [Chancer](/Tarnholm/ris-wiki/wiki/traits-c#chancer) |
 | after a battle | +2 | 100% | was the attacker · is a general · won the battle · the outcome was crushing · battle odds 0.20 or less (his strength against the enemy's) · with the "gradual trait loss" setting off |
 | after a battle | +2 | 100% | was the attacker · is a general · won the battle · the outcome was crushing · battle odds 0.20 or less (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Risk Taker](/Tarnholm/ris-wiki/wiki/traits-r#risk-taker) |
@@ -1737,9 +1737,8 @@ Retinue whose arrival is tied to this trait: [Biographer](/Tarnholm/ris-wiki/wik
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| at the end of the character's turn | +1 | 2% | outside his own faction's lands · is a general · in enemy lands |
 | at the end of the character's turn | +1 | 3% | outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
-| at the end of the character's turn | +1 | 10% | is a general · of Roman culture · 20% chance · outside his own faction's lands |
+| at the end of the character's turn | +1 | 5% | is a general · of Roman culture · 5% chance · outside his own faction's lands |
 | after a battle | +2 | 100% | was the attacker · is a general · won the battle · the outcome was crushing · a field battle · battle odds 0.5 or more (his strength against the enemy's) · battle odds below 1.5 (his strength against the enemy's) · with the "gradual trait loss" setting off |
 | after a battle | +2 | 100% | was the attacker · is a general · won the battle · the outcome was crushing · a field battle · battle odds 0.5 or more (his strength against the enemy's) · battle odds below 1.5 (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Indifferent Attacker](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-attacker) |
 | after a battle | loses 2 | 50% | was the attacker · is a general · did not win the battle · the outcome was crushing · a field battle · battle odds 0.5 or more (his strength against the enemy's) · with the "gradual trait loss" setting on · has [Confident Attacker](/Tarnholm/ris-wiki/wiki/traits-c#confident-attacker) |
@@ -1790,7 +1789,7 @@ Retinue whose arrival is tied to this trait: [Lycinus](/Tarnholm/ris-wiki/wiki/a
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | at the end of the character's turn | +1 | 3% | outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
-| at the end of the character's turn | +1 | 5% | is a general · of Roman culture · 20% chance · outside his own faction's lands |
+| at the end of the character's turn | +1 | 5% | is a general · of Roman culture · 5% chance · outside his own faction's lands |
 | after a battle | +2 | 100% | was the defender · is a general · won the battle · the outcome was crushing · a field battle · battle odds 0.5 or more (his strength against the enemy's) · with the "gradual trait loss" setting off |
 | after a battle | +2 | 100% | was the defender · is a general · won the battle · the outcome was crushing · a field battle · battle odds 0.5 or more (his strength against the enemy's) · with the "gradual trait loss" setting on |
 | after a battle | loses 2 | 50% | was the defender · is a general · did not win the battle · the outcome was crushing · a field battle · battle odds 0.5 or more (his strength against the enemy's) · with the "gradual trait loss" setting on · has less than level 3 of [Indifferent Defender](/Tarnholm/ris-wiki/wiki/traits-i#indifferent-defender) |

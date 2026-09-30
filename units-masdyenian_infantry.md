@@ -22,6 +22,8 @@ What happened to the Masdyenians we do not know, nor how they were equipped. Her
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ What happened to the Masdyenians we do not know, nor how they were equipped. Her
 | Recruitment cost | 1,938 dn | `█████·····` 47% |
 | Upkeep per turn | 709 dn | `███████···` 67% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

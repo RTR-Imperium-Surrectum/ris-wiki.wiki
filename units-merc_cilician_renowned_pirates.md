@@ -32,6 +32,8 @@ Two additional renowned pirates featured during the Roman civil wars. Menas and 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -45,6 +47,8 @@ Two additional renowned pirates featured during the Roman civil wars. Menas and 
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
 | Upkeep per turn | 787 dn | `████████··` 76% |
+
+</div>
 
 ### Weapons
 

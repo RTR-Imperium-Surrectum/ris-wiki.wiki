@@ -12,6 +12,8 @@ The axe is a weapon with tremendous striking power. A sharp and heavy bladed edg
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The axe is a weapon with tremendous striking power. A sharp and heavy bladed edg
 | Recruitment cost | 2,218 dn | `██████····` 58% |
 | Upkeep per turn | 812 dn | `████████··` 78% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

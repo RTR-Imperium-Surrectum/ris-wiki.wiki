@@ -12,6 +12,8 @@ The Emperor Augustus' reforms of the Roman army resulted in the creation of the 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Emperor Augustus' reforms of the Roman army resulted in the creation of the 
 | Recruitment cost | 1,859 dn | `████······` 42% |
 | Upkeep per turn | 680 dn | `██████····` 62% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

@@ -12,6 +12,8 @@ A Getic warband is composed of soldiers and comati (peasants) that are capable o
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ A Getic warband is composed of soldiers and comati (peasants) that are capable o
 | Recruitment cost | 1,621 dn | `███·······` 26% |
 | Upkeep per turn | 593 dn | `████······` 38% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -22,6 +22,8 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -37,6 +39,8 @@ When a squadron in line charged an enemy unit, only some of the horsemen in the 
 | Recruitment cost | 2,989 dn | `████████··` 83% |
 | Upkeep per turn | 1,203 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

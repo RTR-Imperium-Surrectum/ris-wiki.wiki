@@ -12,6 +12,8 @@ A quinquireme is a powerful, but lumbering, warship intended for fleet actions. 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -27,6 +29,8 @@ A quinquireme is a powerful, but lumbering, warship intended for fleet actions. 
 | Recruitment cost | 972 dn | `█·········` 4% |
 | Upkeep per turn | 242 dn | `█·········` 7% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

@@ -12,6 +12,8 @@ The protagonists of history.
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ The protagonists of history.
 | Recruitment cost | 1,507 dn | `██········` 18% |
 | Upkeep per turn | 552 dn | `███·······` 28% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

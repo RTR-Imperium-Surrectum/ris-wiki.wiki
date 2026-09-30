@@ -12,6 +12,8 @@ Legio III Augusta Pia Vindex (Faithful Avenger) was a Roman legion levied by Aug
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Legio III Augusta Pia Vindex (Faithful Avenger) was a Roman legion levied by Aug
 | Recruitment cost | 1,832 dn | `████······` 39% |
 | Upkeep per turn | 671 dn | `██████····` 59% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

@@ -28,6 +28,8 @@ In the early 2nd century BC, a rich man from Nikaia, Diliporis, had a gigantic g
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -43,6 +45,8 @@ In the early 2nd century BC, a rich man from Nikaia, Diliporis, had a gigantic g
 | Recruitment cost | 2,452 dn | `███████···` 68% |
 | Upkeep per turn | 658 dn | `██████····` 55% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

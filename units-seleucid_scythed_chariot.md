@@ -48,6 +48,8 @@ Chariots had a long history in the East. As warfare changed, so did their form a
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 18 | `█·········` 7% |
@@ -63,6 +65,8 @@ Chariots had a long history in the East. As warfare changed, so did their form a
 | Recruitment cost | 5,468 dn | `██████████` 98% |
 | Upkeep per turn | 2,001 dn | `██████████` 100% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

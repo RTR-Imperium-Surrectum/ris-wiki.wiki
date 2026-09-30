@@ -26,6 +26,8 @@ Since the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period,
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Since the Ptolemaic dynasty controlled Lycia for most of the Hellenistic period,
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 612 dn | `█████·····` 46% |
+
+</div>
 
 ### Weapons
 

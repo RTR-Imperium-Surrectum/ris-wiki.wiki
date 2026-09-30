@@ -12,6 +12,8 @@ Large-scale deployment of naked warriors was a Celtic custom rather than a Germa
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Large-scale deployment of naked warriors was a Celtic custom rather than a Germa
 | Recruitment cost | 1,913 dn | `█████·····` 46% |
 | Upkeep per turn | 700 dn | `███████···` 66% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

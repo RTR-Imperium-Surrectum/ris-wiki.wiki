@@ -12,6 +12,8 @@ These spearmen are very Pisidian.
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ These spearmen are very Pisidian.
 | Recruitment cost | 1,541 dn | `██········` 20% |
 | Upkeep per turn | 564 dn | `███·······` 31% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -30,6 +30,8 @@ Over time, the Kyrenaika alternated between being a Ptolemaic province, an indep
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -45,6 +47,8 @@ Over time, the Kyrenaika alternated between being a Ptolemaic province, an indep
 | Recruitment cost | 2,470 dn | `███████···` 68% |
 | Upkeep per turn | 603 dn | `████······` 41% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

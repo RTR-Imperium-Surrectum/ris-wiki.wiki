@@ -12,6 +12,8 @@ These men are Pisidians in general
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -27,6 +29,8 @@ These men are Pisidians in general
 | Recruitment cost | 4,476 dn | `█████████·` 93% |
 | Upkeep per turn | 68 dn | `█·········` 1% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

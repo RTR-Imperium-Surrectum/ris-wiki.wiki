@@ -14,6 +14,8 @@ The infamous Harian terrors of the night. Weapons, shields and bodies painted pi
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The infamous Harian terrors of the night. Weapons, shields and bodies painted pi
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 597 dn | `████······` 40% |
+
+</div>
 
 ### Weapons
 

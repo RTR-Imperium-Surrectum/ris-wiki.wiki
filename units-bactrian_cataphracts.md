@@ -22,6 +22,8 @@ The great weight of the armoured rider, as well as the horses’ armour, meant t
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -37,6 +39,8 @@ The great weight of the armoured rider, as well as the horses’ armour, meant t
 | Recruitment cost | 3,360 dn | `█████████·` 89% |
 | Upkeep per turn | 1,353 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

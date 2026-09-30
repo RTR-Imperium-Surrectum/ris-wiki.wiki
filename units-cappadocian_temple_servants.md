@@ -34,6 +34,8 @@ Many of these deities appeared strange to the Greeks and the Romans, and they th
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -49,6 +51,8 @@ Many of these deities appeared strange to the Greeks and the Romans, and they th
 | Recruitment cost | 1,399 dn | `█·········` 14% |
 | Upkeep per turn | 512 dn | `██········` 23% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -18,6 +18,8 @@ Despite the popular impression that all Cretans fought as archers, there is ther
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -33,6 +35,8 @@ Despite the popular impression that all Cretans fought as archers, there is ther
 | Recruitment cost | 1,677 dn | `███·······` 31% |
 | Upkeep per turn | 614 dn | `█████·····` 47% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

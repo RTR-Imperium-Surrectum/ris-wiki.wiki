@@ -14,6 +14,8 @@ These mercenaries are light archers from the nomadic tribes of Arabia. They are 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ These mercenaries are light archers from the nomadic tribes of Arabia. They are 
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 567 dn | `███·······` 32% |
+
+</div>
 
 ### Weapons
 

@@ -28,6 +28,8 @@ Mysian mercenaries were also hired by the Antigonid and Seleucid kings (see desc
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -43,6 +45,8 @@ Mysian mercenaries were also hired by the Antigonid and Seleucid kings (see desc
 | Recruitment cost | 2,686 dn | `████████··` 75% |
 | Upkeep per turn | 656 dn | `█████·····` 53% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

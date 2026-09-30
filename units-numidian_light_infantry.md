@@ -12,6 +12,8 @@ The Numidian warband is made up of fast moving foot soldiers who are trained fro
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Numidian warband is made up of fast moving foot soldiers who are trained fro
 | Recruitment cost | 1,606 dn | `███·······` 25% |
 | Upkeep per turn | 588 dn | `████······` 37% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

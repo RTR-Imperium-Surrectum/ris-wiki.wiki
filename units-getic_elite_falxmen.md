@@ -12,6 +12,8 @@ The only ones allowed to use the falx, a sacred weapon, were the elite troops of
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The only ones allowed to use the falx, a sacred weapon, were the elite troops of
 | Recruitment cost | 2,558 dn | `███████···` 72% |
 | Upkeep per turn | 936 dn | `█████████·` 86% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

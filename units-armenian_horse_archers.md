@@ -12,6 +12,8 @@ The Horse archer had a very wide and varied reign. Deadly with a bow and highly 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ The Horse archer had a very wide and varied reign. Deadly with a bow and highly 
 | Recruitment cost | 1,592 dn | `██········` 24% |
 | Upkeep per turn | 641 dn | `█████·····` 51% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

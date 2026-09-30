@@ -56,6 +56,8 @@ Herodotos (VII, 91) states on Cilician marines during the Persian invasion of Gr
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -71,6 +73,8 @@ Herodotos (VII, 91) states on Cilician marines during the Persian invasion of Gr
 | Recruitment cost | 1,588 dn | `██········` 23% |
 | Upkeep per turn | 581 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

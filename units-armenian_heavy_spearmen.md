@@ -12,6 +12,8 @@ Armenian heavy spearmen are effective in most situations, and if deployed correc
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Armenian heavy spearmen are effective in most situations, and if deployed correc
 | Recruitment cost | 2,500 dn | `███████···` 71% |
 | Upkeep per turn | 915 dn | `█████████·` 86% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

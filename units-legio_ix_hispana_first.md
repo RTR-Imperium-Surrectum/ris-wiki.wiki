@@ -12,6 +12,8 @@ Legio IX Hispaniensis was a Roman legion probably levied by Julius Caesar before
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ Legio IX Hispaniensis was a Roman legion probably levied by Julius Caesar before
 | Recruitment cost | 2,845 dn | `████████··` 79% |
 | Upkeep per turn | 1,041 dn | `█████████·` 90% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

@@ -28,6 +28,8 @@ In nearby Ionian Priene, the ephebes had to learn the usage of all weapons, but 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -43,6 +45,8 @@ In nearby Ionian Priene, the ephebes had to learn the usage of all weapons, but 
 | Recruitment cost | 1,236 dn | `█·········` 9% |
 | Upkeep per turn | 452 dn | `██········` 17% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

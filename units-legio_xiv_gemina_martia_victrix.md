@@ -12,6 +12,8 @@ Legio XIV Gemina Martia Victrix was levied by Octavian after 41 BC. The cognomen
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Legio XIV Gemina Martia Victrix was levied by Octavian after 41 BC. The cognomen
 | Recruitment cost | 1,907 dn | `████······` 44% |
 | Upkeep per turn | 698 dn | `██████····` 64% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

@@ -14,6 +14,8 @@ South of Parthia lies Persia, a land with a long history of warfare. These Persi
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ South of Parthia lies Persia, a land with a long history of warfare. These Persi
 | Discipline | Low | |
 | Training | Untrained | |
 | Upkeep per turn | 422 dn | `██········` 16% |
+
+</div>
 
 ### Weapons
 

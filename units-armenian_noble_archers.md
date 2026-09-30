@@ -12,6 +12,8 @@ Following the proud Assyrian, Urartian, and Achaemenid tradition of bowmanship, 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Following the proud Assyrian, Urartian, and Achaemenid tradition of bowmanship, 
 | Recruitment cost | 1,799 dn | `████······` 37% |
 | Upkeep per turn | 658 dn | `██████····` 55% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

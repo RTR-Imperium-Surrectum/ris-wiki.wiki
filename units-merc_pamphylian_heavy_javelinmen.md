@@ -24,6 +24,8 @@ Pamphylians are often mentioned as mercenaries or regional contingents in Hellen
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ Pamphylians are often mentioned as mercenaries or regional contingents in Hellen
 | Discipline | Low | |
 | Training | Untrained | |
 | Upkeep per turn | 402 dn | `██········` 15% |
+
+</div>
 
 ### Weapons
 

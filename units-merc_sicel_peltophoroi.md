@@ -22,6 +22,8 @@ This Sicel element is especially present on the selected shield designs, which h
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ This Sicel element is especially present on the selected shield designs, which h
 | Discipline | Low | |
 | Training | Untrained | |
 | Upkeep per turn | 343 dn | `█·········` 12% |
+
+</div>
 
 ### Weapons
 

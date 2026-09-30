@@ -24,6 +24,8 @@ Both the Thracians’ (Xen. 7.4.1) and Bithynians’ (Hdt. 7.75) dress are descr
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ Both the Thracians’ (Xen. 7.4.1) and Bithynians’ (Hdt. 7.75) dress are descr
 | Discipline | Low | |
 | Training | Untrained | |
 | Upkeep per turn | 377 dn | `█·········` 13% |
+
+</div>
 
 ### Weapons
 

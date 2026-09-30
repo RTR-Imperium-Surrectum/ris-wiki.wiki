@@ -22,6 +22,8 @@ Those who proved especially able in the fight with the Sarissa were elected into
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -37,6 +39,8 @@ Those who proved especially able in the fight with the Sarissa were elected into
 | Recruitment cost | 2,203 dn | `██████····` 57% |
 | Upkeep per turn | 806 dn | `████████··` 78% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

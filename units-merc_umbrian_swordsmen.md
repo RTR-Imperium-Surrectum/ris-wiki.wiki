@@ -10,6 +10,8 @@
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -23,6 +25,8 @@
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
 | Upkeep per turn | 540 dn | `██········` 24% |
+
+</div>
 
 ### Weapons
 

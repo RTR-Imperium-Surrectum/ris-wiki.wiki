@@ -12,6 +12,8 @@ These excellent archers come originally from Syria which has been famous for its
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ These excellent archers come originally from Syria which has been famous for its
 | Recruitment cost | 1,815 dn | `████······` 38% |
 | Upkeep per turn | 664 dn | `██████····` 57% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

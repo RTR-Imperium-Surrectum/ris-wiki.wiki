@@ -22,6 +22,8 @@ Better protected and better trained than normal Greek archers, the Neocretans ar
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ Better protected and better trained than normal Greek archers, the Neocretans ar
 | Recruitment cost | 1,582 dn | `██········` 23% |
 | Upkeep per turn | 579 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

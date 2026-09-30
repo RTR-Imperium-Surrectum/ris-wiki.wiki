@@ -20,6 +20,8 @@ In the late 2nd and in the 1st century BC, the Agema fades from the papyrologica
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ In the late 2nd and in the 1st century BC, the Agema fades from the papyrologica
 | Recruitment cost | 2,539 dn | `███████···` 72% |
 | Upkeep per turn | 929 dn | `█████████·` 86% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

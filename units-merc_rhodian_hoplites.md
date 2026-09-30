@@ -14,6 +14,8 @@ After the death of Kyros the Younger in 401 BC, the mercenary army he had employ
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ After the death of Kyros the Younger in 401 BC, the mercenary army he had employ
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 667 dn | `██████····` 58% |
+
+</div>
 
 ### Weapons
 

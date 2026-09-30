@@ -12,6 +12,8 @@ Immediately following the dissolution of Alexander's empire one of his generals,
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ Immediately following the dissolution of Alexander's empire one of his generals,
 | Recruitment cost | 1,650 dn | `███·······` 28% |
 | Upkeep per turn | 664 dn | `██████····` 57% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

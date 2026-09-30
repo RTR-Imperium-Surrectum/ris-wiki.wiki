@@ -12,6 +12,8 @@ The freemen vanguard stands in the first line of the Germanic battle array. Cove
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ The freemen vanguard stands in the first line of the Germanic battle array. Cove
 | Recruitment cost | 1,935 dn | `█████·····` 47% |
 | Upkeep per turn | 708 dn | `███████···` 67% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

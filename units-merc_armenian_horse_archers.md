@@ -14,6 +14,8 @@ The Horse archer had a very wide and varied reign. Deadly with a bow and highly 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ The Horse archer had a very wide and varied reign. Deadly with a bow and highly 
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 641 dn | `█████·····` 51% |
+
+</div>
 
 ### Weapons
 

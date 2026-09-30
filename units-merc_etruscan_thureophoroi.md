@@ -32,6 +32,8 @@ Similarly, terracotta votive statuettes from Caere housed in the Phoebe Hearst M
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -45,6 +47,8 @@ Similarly, terracotta votive statuettes from Caere housed in the Phoebe Hearst M
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 628 dn | `█████·····` 48% |
+
+</div>
 
 ### Weapons
 

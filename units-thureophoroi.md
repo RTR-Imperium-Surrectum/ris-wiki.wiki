@@ -14,6 +14,8 @@ The Thureophoroi were flexible infantry, not only adept as skirmishers and ambus
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ The Thureophoroi were flexible infantry, not only adept as skirmishers and ambus
 | Recruitment cost | 1,740 dn | `███·······` 34% |
 | Upkeep per turn | 637 dn | `█████·····` 50% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

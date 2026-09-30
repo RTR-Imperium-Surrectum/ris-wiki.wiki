@@ -14,6 +14,8 @@ As a part of his military overhaul, Kleomenes III also reformed the skirmishers 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ As a part of his military overhaul, Kleomenes III also reformed the skirmishers 
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 444 dn | `██········` 17% |
+
+</div>
 
 ### Weapons
 

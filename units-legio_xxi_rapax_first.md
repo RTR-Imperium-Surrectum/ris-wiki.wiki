@@ -12,6 +12,8 @@ Formed by Augustus, likely after the Battle of Actium (31 BC) possibly incorpora
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ Formed by Augustus, likely after the Battle of Actium (31 BC) possibly incorpora
 | Recruitment cost | 3,028 dn | `████████··` 83% |
 | Upkeep per turn | 1,108 dn | `█████████·` 93% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

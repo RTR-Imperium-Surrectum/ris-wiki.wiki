@@ -12,6 +12,8 @@ In the land of the Arverni, their best skirmishers appear together in ever incre
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ In the land of the Arverni, their best skirmishers appear together in ever incre
 | Recruitment cost | 1,300 dn | `█·········` 10% |
 | Upkeep per turn | 476 dn | `██········` 19% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

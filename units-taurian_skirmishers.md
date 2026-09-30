@@ -38,6 +38,8 @@ Therefore, the Taurian skirmishers in RIS are armed with javelins and swords. Th
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -53,6 +55,8 @@ Therefore, the Taurian skirmishers in RIS are armed with javelins and swords. Th
 | Recruitment cost | 823 dn | `█·········` 2% |
 | Upkeep per turn | 301 dn | `█·········` 10% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

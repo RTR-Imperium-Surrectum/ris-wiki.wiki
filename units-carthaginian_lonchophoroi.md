@@ -14,6 +14,8 @@ From its roots crossing the waters from Tyre, Carthage has had a rich naval trad
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ From its roots crossing the waters from Tyre, Carthage has had a rich naval trad
 | Recruitment cost | 2,209 dn | `██████····` 57% |
 | Upkeep per turn | 808 dn | `████████··` 78% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

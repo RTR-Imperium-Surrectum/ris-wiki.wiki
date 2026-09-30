@@ -14,6 +14,8 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -29,6 +31,8 @@ This general has a bodyguard of loyal spear-armed cavalry to accompany him onto 
 | Recruitment cost | 5,923 dn | `██████████` 99% |
 | Upkeep per turn | 89 dn | `█·········` 5% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

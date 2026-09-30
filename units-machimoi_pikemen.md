@@ -24,6 +24,8 @@ Though the machimoi are still obscure in sources and documents at the start of t
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -39,6 +41,8 @@ Though the machimoi are still obscure in sources and documents at the start of t
 | Recruitment cost | 1,575 dn | `██········` 22% |
 | Upkeep per turn | 576 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

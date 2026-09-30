@@ -14,6 +14,8 @@ These mercenaries are spearmen, though their lack of armour and training means t
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ These mercenaries are spearmen, though their lack of armour and training means t
 | Discipline | Low | |
 | Training | Untrained | |
 | Upkeep per turn | 598 dn | `████······` 40% |
+
+</div>
 
 ### Weapons
 

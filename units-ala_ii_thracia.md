@@ -12,6 +12,8 @@ The Roman army possessed many units raised in Thrace, both before and after the 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ The Roman army possessed many units raised in Thrace, both before and after the 
 | Recruitment cost | 2,604 dn | `███████···` 74% |
 | Upkeep per turn | 1,048 dn | `█████████·` 91% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

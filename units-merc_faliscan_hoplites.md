@@ -26,6 +26,8 @@ While their independence ended and from then on, they remained subjects to Rome,
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ While their independence ended and from then on, they remained subjects to Rome,
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 672 dn | `██████····` 59% |
+
+</div>
 
 ### Weapons
 

@@ -26,6 +26,8 @@ Horsemen and Hoplites together usually sufficed to defend Kyzikos from any land 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ Horsemen and Hoplites together usually sufficed to defend Kyzikos from any land 
 | Recruitment cost | 1,647 dn | `███·······` 27% |
 | Upkeep per turn | 603 dn | `████······` 41% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

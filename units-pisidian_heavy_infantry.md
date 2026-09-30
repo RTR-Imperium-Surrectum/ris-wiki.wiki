@@ -10,6 +10,8 @@ If you see this: Run!
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -25,6 +27,8 @@ If you see this: Run!
 | Recruitment cost | 1,970 dn | `█████·····` 48% |
 | Upkeep per turn | 721 dn | `███████···` 69% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

@@ -10,6 +10,8 @@ Swordsmen, but Karian.
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -25,6 +27,8 @@ Swordsmen, but Karian.
 | Recruitment cost | 2,456 dn | `███████···` 68% |
 | Upkeep per turn | 899 dn | `█████████·` 85% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

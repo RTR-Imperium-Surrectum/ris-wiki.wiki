@@ -14,6 +14,8 @@ The Dahae are not a subtle people....when they arm themselves for close combat, 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ The Dahae are not a subtle people....when they arm themselves for close combat, 
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 1,268 dn | `██████████` 96% |
+
+</div>
 
 ### Weapons
 

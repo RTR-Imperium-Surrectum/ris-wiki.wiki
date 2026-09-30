@@ -12,6 +12,8 @@ The Numidian Cavalry were lightly armed and unprepossessing in appearance. They 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ The Numidian Cavalry were lightly armed and unprepossessing in appearance. They 
 | Recruitment cost | 1,669 dn | `███·······` 30% |
 | Upkeep per turn | 672 dn | `██████····` 59% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

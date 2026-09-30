@@ -24,6 +24,8 @@ Trallians are also mentioned in an inscription from an Attalid garrison at Ilion
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Trallians are also mentioned in an inscription from an Attalid garrison at Ilion
 | Recruitment cost | 3,220 dn | `█████████·` 87% |
 | Upkeep per turn | 786 dn | `████████··` 76% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

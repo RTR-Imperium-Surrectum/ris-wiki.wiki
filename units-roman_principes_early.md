@@ -20,6 +20,8 @@ While the principes of Polybios’ time (ca. 200-120 BC) were armed in the same 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ While the principes of Polybios’ time (ca. 200-120 BC) were armed in the same 
 | Recruitment cost | 1,373 dn | `█·········` 12% |
 | Upkeep per turn | 503 dn | `██········` 21% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

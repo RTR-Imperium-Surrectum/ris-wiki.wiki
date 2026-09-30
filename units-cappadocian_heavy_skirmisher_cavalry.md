@@ -26,6 +26,8 @@ As Plutarch notes, the Macedonian satrap Eumenes of Kardia successfully raised 6
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -41,6 +43,8 @@ As Plutarch notes, the Macedonian satrap Eumenes of Kardia successfully raised 6
 | Recruitment cost | 1,812 dn | `████······` 38% |
 | Upkeep per turn | 730 dn | `███████···` 70% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

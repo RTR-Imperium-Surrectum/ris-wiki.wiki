@@ -12,6 +12,8 @@ These slingers are notorious for their deadly aim and thus both revered and drea
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ These slingers are notorious for their deadly aim and thus both revered and drea
 | Recruitment cost | 1,770 dn | `███·······` 34% |
 | Upkeep per turn | 648 dn | `█████·····` 52% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

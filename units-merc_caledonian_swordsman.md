@@ -14,6 +14,8 @@ In the temperate hills and cold mountains of the north of Britannia, the woods h
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ In the temperate hills and cold mountains of the north of Britannia, the woods h
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 572 dn | `███·······` 34% |
+
+</div>
 
 ### Weapons
 

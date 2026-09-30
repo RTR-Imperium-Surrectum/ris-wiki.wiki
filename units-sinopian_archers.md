@@ -26,6 +26,8 @@ Pharnakes I of Pontos eventually captured the city by surprise in 183 BC. Their 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ Pharnakes I of Pontos eventually captured the city by surprise in 183 BC. Their 
 | Recruitment cost | 1,546 dn | `██········` 20% |
 | Upkeep per turn | 566 dn | `███·······` 32% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

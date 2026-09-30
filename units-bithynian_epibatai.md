@@ -28,6 +28,8 @@ The reader may still have one question, though: why slings? According to the int
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -43,6 +45,8 @@ The reader may still have one question, though: why slings? According to the int
 | Recruitment cost | 1,960 dn | `█████·····` 48% |
 | Upkeep per turn | 717 dn | `███████···` 68% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

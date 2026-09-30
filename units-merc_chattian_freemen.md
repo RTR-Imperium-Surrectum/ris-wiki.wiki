@@ -14,6 +14,8 @@ Tacitus described the Chatti as being remarkable for their exceptionally well-or
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Tacitus described the Chatti as being remarkable for their exceptionally well-or
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 690 dn | `██████····` 63% |
+
+</div>
 
 ### Weapons
 

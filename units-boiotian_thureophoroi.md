@@ -12,6 +12,8 @@ These Boiotian Hoplites have become Thureophoroi by virtue of adopting the Thure
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ These Boiotian Hoplites have become Thureophoroi by virtue of adopting the Thure
 | Recruitment cost | 1,791 dn | `████······` 36% |
 | Upkeep per turn | 656 dn | `█████·····` 53% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

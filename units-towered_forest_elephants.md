@@ -12,6 +12,8 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 24 | `█·········` 8% |
@@ -27,6 +29,8 @@ Elephants are a terrifying spectacle to opposing troops, well able to smash batt
 | Recruitment cost | 4,656 dn | `█████████·` 94% |
 | Upkeep per turn | 1,704 dn | `██████████` 99% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

@@ -97,7 +97,7 @@ Retinue whose arrival is tied to this trait: [Epimachus of Athens](/Tarnholm/ris
 |---|---|---:|---|
 | at the end of the character's turn | +1 | 3% | outside his own faction's lands · is a general · in enemy lands |
 | at the end of the character's turn | +1 | 2% | outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
-| at the end of the character's turn | +1 | 1% | is a general · of Roman culture · 20% chance · outside his own faction's lands |
+| at the end of the character's turn | +1 | 1% | is a general · of Roman culture · 5% chance · outside his own faction's lands |
 | when offered for adoption | +6 | 15% | always |
 | on coming of age | +6 | 4% | always |
 | at the end of the character's turn | +1 | 1% | has [Understanding of Strategy](/Tarnholm/ris-wiki/wiki/traits-u#understanding-of-strategy) at level 2 or higher · Command above 3 · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · has less than level 3 of [Interested in Military Arts](/Tarnholm/ris-wiki/wiki/traits-i#interested-in-military-arts) (plus hidden conditions) |
@@ -577,9 +577,9 @@ Retinue whose arrival is tied to this trait: [Master Hunter](/Tarnholm/ris-wiki/
 |---|---|---:|---|
 | at the end of the character's turn | +1 | 1% | outside his own faction's lands · is a general · in enemy lands |
 | at the end of the character's turn | +1 | 1% | outside his own faction's lands · is a general · in enemy lands · 40% chance (plus hidden conditions) |
-| at the end of the character's turn | +1 | 1% | is a general · of Roman culture · 20% chance · outside his own faction's lands |
-| after a battle | +1 | 10% | is a general · won the battle · battle odds 1.6 or more (his strength against the enemy's) · battle odds below 2.4 (his strength against the enemy's) · the outcome was clear or more decisive · with the "gradual trait loss" setting off |
-| after a battle | +1 | 10% | is a general · won the battle · battle odds 1.2 or more (his strength against the enemy's) · battle odds below 2.4 (his strength against the enemy's) · the outcome was clear or more decisive · with the "gradual trait loss" setting on · does not have [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) |
+| at the end of the character's turn | +1 | 1% | is a general · of Roman culture · 5% chance · outside his own faction's lands |
+| after a battle | +1 | 5% | is a general · won the battle · battle odds 1.6 or more (his strength against the enemy's) · battle odds below 2.4 (his strength against the enemy's) · the outcome was clear or more decisive · with the "gradual trait loss" setting off |
+| after a battle | +1 | 5% | is a general · won the battle · battle odds 1.2 or more (his strength against the enemy's) · battle odds below 2.4 (his strength against the enemy's) · the outcome was clear or more decisive · with the "gradual trait loss" setting on · does not have [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) |
 | after a battle | +1 | 100% | was the attacker · won the battle · a successful ambush |
 | on coming of age | +2 | 30% | his father has [Good Ambusher](/Tarnholm/ris-wiki/wiki/traits-g#good-ambusher) |
 | on coming of age | +3 | 5% | always |
@@ -713,7 +713,7 @@ Retinue whose arrival is tied to this trait: [Expert Scout](/Tarnholm/ris-wiki/w
 | after a battle | +1 | 5% | was the defender · is a general · won the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · does not have [Mediocre When Outnumbered](/Tarnholm/ris-wiki/wiki/traits-m#mediocre-when-outnumbered) |
 | after a battle | +1 | 15% | was the defender · is a general · won the battle · the outcome was crushing · battle odds below 0.5 (his strength against the enemy's) · battle odds above 0.16 (his strength against the enemy's) · with the "gradual trait loss" setting on · has [Mediocre When Outnumbered](/Tarnholm/ris-wiki/wiki/traits-m#mediocre-when-outnumbered) |
 | on withdrawing before battle | +1 | 2% | is a general · withdrew before battle · battle odds above 0.8 (his strength against the enemy's) · battle odds below 3 (his strength against the enemy's) |
-| on withdrawing before battle | +1 | 3% | is a general · withdrew before battle · battle odds above 2 (his strength against the enemy's) |
+| on withdrawing before battle | +1 | 3% | is a general · withdrew before battle · battle odds above 1.5 (his strength against the enemy's) |
 | at the end of the character's turn | +1 | 4% | ended the turn outside a settlement · over 90% of his movement left · does not have [Firm Personal Morality](/Tarnholm/ris-wiki/wiki/traits-f#firm-personal-morality) · has [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) at level 3 or higher · 10% chance |
 | at the end of the character's turn | +1 | 1% | ended the turn outside a settlement · under 50% of his movement left · has less than level 3 of [Good Scout](/Tarnholm/ris-wiki/wiki/traits-g#good-scout) · 10% chance (plus hidden conditions) |
 | after a battle | +1 | 60% | was the attacker · won the battle · a successful ambush |

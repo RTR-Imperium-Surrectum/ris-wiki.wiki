@@ -16,6 +16,8 @@ Armed with the best armour available, these Pergamene nobles are trained to defe
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -31,6 +33,8 @@ Armed with the best armour available, these Pergamene nobles are trained to defe
 | Recruitment cost | 5,184 dn | `██████████` 97% |
 | Upkeep per turn | 78 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

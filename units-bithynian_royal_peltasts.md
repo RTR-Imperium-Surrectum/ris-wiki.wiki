@@ -28,6 +28,8 @@ In the Museum of Bursa, the stela NS features a similar round shield as that of 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -43,6 +45,8 @@ In the Museum of Bursa, the stela NS features a similar round shield as that of 
 | Recruitment cost | 2,365 dn | `██████····` 64% |
 | Upkeep per turn | 866 dn | `████████··` 83% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

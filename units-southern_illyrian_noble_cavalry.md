@@ -24,6 +24,8 @@ The Illyrian Noble Cavalry have a strong basis in history and archaeology, as th
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -39,6 +41,8 @@ The Illyrian Noble Cavalry have a strong basis in history and archaeology, as th
 | Recruitment cost | 2,107 dn | `█████·····` 54% |
 | Upkeep per turn | 848 dn | `████████··` 81% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

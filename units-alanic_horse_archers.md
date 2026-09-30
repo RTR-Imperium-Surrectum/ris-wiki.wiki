@@ -12,6 +12,8 @@ Alans were a subtribe of the Sarmatians. In fact, the name Roxolani that the Rom
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ Alans were a subtribe of the Sarmatians. In fact, the name Roxolani that the Rom
 | Recruitment cost | 2,078 dn | `█████·····` 52% |
 | Upkeep per turn | 837 dn | `████████··` 80% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

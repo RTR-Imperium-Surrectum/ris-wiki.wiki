@@ -12,6 +12,8 @@ Legio IV Scythica was levied by Mark Antony around 42 BC, for his campaign again
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Legio IV Scythica was levied by Mark Antony around 42 BC, for his campaign again
 | Recruitment cost | 1,907 dn | `████······` 44% |
 | Upkeep per turn | 698 dn | `██████····` 64% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

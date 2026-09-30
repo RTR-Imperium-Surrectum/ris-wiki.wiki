@@ -14,6 +14,8 @@ These mobile, javelin-wielding cavalry are protected by a classic Galatian thure
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -29,6 +31,8 @@ These mobile, javelin-wielding cavalry are protected by a classic Galatian thure
 | Recruitment cost | 1,619 dn | `███·······` 25% |
 | Upkeep per turn | 652 dn | `█████·····` 53% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

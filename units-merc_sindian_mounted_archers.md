@@ -24,6 +24,8 @@ Accordingly, the Sindian horse archers have a few helmets, linothorakes, and sca
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -39,6 +41,8 @@ Accordingly, the Sindian horse archers have a few helmets, linothorakes, and sca
 | Recruitment cost | 2,907 dn | `████████··` 81% |
 | Upkeep per turn | 780 dn | `████████··` 75% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -10,6 +10,8 @@
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -23,6 +25,8 @@
 | Discipline | Low | |
 | Training | Untrained | |
 | Upkeep per turn | 271 dn | `█·········` 7% |
+
+</div>
 
 ### Weapons
 

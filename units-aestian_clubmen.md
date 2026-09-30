@@ -12,6 +12,8 @@ Tacitus wrote that the Aestii lacked iron weaponry; making do with wooden clubs 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ Tacitus wrote that the Aestii lacked iron weaponry; making do with wooden clubs 
 | Recruitment cost | 1,528 dn | `██········` 19% |
 | Upkeep per turn | 559 dn | `███·······` 30% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

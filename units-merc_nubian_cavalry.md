@@ -14,6 +14,8 @@ Nubian cavalry are lightly equipped raiders who are perfect for flanking attacks
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ Nubian cavalry are lightly equipped raiders who are perfect for flanking attacks
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 641 dn | `█████·····` 51% |
+
+</div>
 
 ### Weapons
 

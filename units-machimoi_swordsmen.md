@@ -24,6 +24,8 @@ In light of such developments, it is no surprise to see Egyptians adopting chain
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ In light of such developments, it is no surprise to see Egyptians adopting chain
 | Recruitment cost | 1,756 dn | `███·······` 34% |
 | Upkeep per turn | 643 dn | `█████·····` 51% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -24,6 +24,8 @@ Little is known about the army of Argos in this period, but in 217 BC the decree
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Little is known about the army of Argos in this period, but in 217 BC the decree
 | Recruitment cost | 2,149 dn | `██████····` 55% |
 | Upkeep per turn | 787 dn | `████████··` 76% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

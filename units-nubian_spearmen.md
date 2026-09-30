@@ -12,6 +12,8 @@ The spearmen of Nubia are the rank and file warriors of their country. Their spe
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ The spearmen of Nubia are the rank and file warriors of their country. Their spe
 | Recruitment cost | 1,492 dn | `██········` 17% |
 | Upkeep per turn | 546 dn | `███·······` 26% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

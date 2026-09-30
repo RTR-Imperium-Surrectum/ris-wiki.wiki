@@ -12,6 +12,8 @@ The Hetaroi were the elite shock cavalry of the Macedonian kingdom, recruited fr
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ The Hetaroi were the elite shock cavalry of the Macedonian kingdom, recruited fr
 | Recruitment cost | 3,213 dn | `█████████·` 87% |
 | Upkeep per turn | 1,423 dn | `██████████` 98% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

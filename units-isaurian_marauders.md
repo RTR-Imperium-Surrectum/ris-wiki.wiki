@@ -20,6 +20,8 @@ The Isaurians also demonstrated resilience in sieges, notably in 323 BCE when th
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ The Isaurians also demonstrated resilience in sieges, notably in 323 BCE when th
 | Recruitment cost | 1,593 dn | `██········` 24% |
 | Upkeep per turn | 583 dn | `████······` 36% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

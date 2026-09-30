@@ -20,6 +20,8 @@ The description could end here if there wasn't an inscription dated to 84 BC (IP
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -35,6 +37,8 @@ The description could end here if there wasn't an inscription dated to 84 BC (IP
 | Recruitment cost | 1,527 dn | `██········` 19% |
 | Upkeep per turn | 559 dn | `███·······` 30% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

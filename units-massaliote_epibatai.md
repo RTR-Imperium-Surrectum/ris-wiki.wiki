@@ -20,6 +20,8 @@ Consequently, Massalia increasingly relied on Roman military aid to deal with th
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ Consequently, Massalia increasingly relied on Roman military aid to deal with th
 | Recruitment cost | 1,986 dn | `█████·····` 49% |
 | Upkeep per turn | 727 dn | `███████···` 69% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

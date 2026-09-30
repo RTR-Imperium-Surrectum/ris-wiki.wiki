@@ -14,6 +14,8 @@ Cantabrian cavalry are javelin-armed mounted skirmishers who can strike quickly 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ Cantabrian cavalry are javelin-armed mounted skirmishers who can strike quickly 
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 533 dn | `██········` 24% |
+
+</div>
 
 ### Weapons
 

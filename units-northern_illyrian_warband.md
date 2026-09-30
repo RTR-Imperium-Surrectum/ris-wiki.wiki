@@ -18,6 +18,8 @@ This Northern Illyrian Levy unit represents a warband of clan fighters who are c
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -33,6 +35,8 @@ This Northern Illyrian Levy unit represents a warband of clan fighters who are c
 | Recruitment cost | 1,553 dn | `██········` 21% |
 | Upkeep per turn | 568 dn | `███·······` 33% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -12,6 +12,8 @@ Legio IV Flavia Felix (serene Flavian legion), was levied by Vespasian in 70, fr
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ Legio IV Flavia Felix (serene Flavian legion), was levied by Vespasian in 70, fr
 | Recruitment cost | 3,028 dn | `████████··` 83% |
 | Upkeep per turn | 1,108 dn | `█████████·` 93% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

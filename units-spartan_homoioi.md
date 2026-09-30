@@ -14,6 +14,8 @@ These world-famous Spartan Hoplites are armed with a big round aspis shield, mea
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ These world-famous Spartan Hoplites are armed with a big round aspis shield, mea
 | Recruitment cost | 2,770 dn | `████████··` 78% |
 | Upkeep per turn | 1,014 dn | `█████████·` 89% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

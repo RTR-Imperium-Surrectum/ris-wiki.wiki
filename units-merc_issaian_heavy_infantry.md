@@ -24,6 +24,8 @@ In this context, it may come as no surprise that Italic weaponry, too, has been 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ In this context, it may come as no surprise that Italic weaponry, too, has been 
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 845 dn | `████████··` 81% |
+
+</div>
 
 ### Weapons
 

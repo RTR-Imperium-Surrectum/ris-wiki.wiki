@@ -20,6 +20,8 @@ Not much is known about the army of Kyrene under Magas, but since the city was a
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -35,6 +37,8 @@ Not much is known about the army of Kyrene under Magas, but since the city was a
 | Recruitment cost | 1,843 dn | `████······` 41% |
 | Upkeep per turn | 675 dn | `██████····` 60% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

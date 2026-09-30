@@ -20,6 +20,8 @@ From the 2nd century BC onwards, deceased Bosporan Greeks even began to be portr
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ From the 2nd century BC onwards, deceased Bosporan Greeks even began to be portr
 | Recruitment cost | 1,679 dn | `███·······` 31% |
 | Upkeep per turn | 615 dn | `█████·····` 47% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

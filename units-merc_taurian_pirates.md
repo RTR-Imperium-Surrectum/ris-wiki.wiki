@@ -28,6 +28,8 @@ This is not all: swords are worn for decoration, and these encompass the Scythia
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ This is not all: swords are worn for decoration, and these encompass the Scythia
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 787 dn | `████████··` 76% |
+
+</div>
 
 ### Weapons
 

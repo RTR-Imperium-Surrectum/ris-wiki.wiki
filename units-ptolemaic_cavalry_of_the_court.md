@@ -20,6 +20,8 @@ The equipment of the Therapeia resembles that of the Hetairoi of Alexander the G
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -35,6 +37,8 @@ The equipment of the Therapeia resembles that of the Hetairoi of Alexander the G
 | Recruitment cost | 5,018 dn | `██████████` 97% |
 | Upkeep per turn | 76 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

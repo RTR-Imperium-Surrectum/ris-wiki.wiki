@@ -14,6 +14,8 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 835 dn | `████████··` 80% |
+
+</div>
 
 ### Weapons
 

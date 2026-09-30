@@ -26,6 +26,8 @@ If you think, only the fanciful episodes of early Roman history contain dismount
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -41,6 +43,8 @@ If you think, only the fanciful episodes of early Roman history contain dismount
 | Recruitment cost | 2,029 dn | `█████·····` 51% |
 | Upkeep per turn | 817 dn | `████████··` 79% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

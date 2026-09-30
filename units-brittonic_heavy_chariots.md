@@ -12,6 +12,8 @@ The heavy chariot crew does not hesitate to engage in melee if so commanded, as 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 12 | `█·········` 6% |
@@ -27,6 +29,8 @@ The heavy chariot crew does not hesitate to engage in melee if so commanded, as 
 | Recruitment cost | 7,226 dn | `██████████` 99% |
 | Upkeep per turn | 793 dn | `████████··` 77% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

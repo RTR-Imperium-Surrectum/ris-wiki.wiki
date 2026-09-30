@@ -22,6 +22,8 @@ Since Aitolian horsemen were so renowned, they were also recruited as mercenarie
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -37,6 +39,8 @@ Since Aitolian horsemen were so renowned, they were also recruited as mercenarie
 | Recruitment cost | 4,683 dn | `██████████` 95% |
 | Upkeep per turn | 71 dn | `█·········` 2% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

@@ -22,6 +22,8 @@ This style of fighting might have been used by Egyptian infantrymen during the s
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -37,6 +39,8 @@ This style of fighting might have been used by Egyptian infantrymen during the s
 | Recruitment cost | 1,552 dn | `██········` 21% |
 | Upkeep per turn | 568 dn | `███·······` 33% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

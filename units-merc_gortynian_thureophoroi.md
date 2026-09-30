@@ -26,6 +26,8 @@ Thureophoroi were widely available as mercenaries throughout the Hellenic world,
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Thureophoroi were widely available as mercenaries throughout the Hellenic world,
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 678 dn | `██████····` 61% |
+
+</div>
 
 ### Weapons
 

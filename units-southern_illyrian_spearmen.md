@@ -22,6 +22,8 @@ This heavier Greek influence is reflected in the equipment of the Southern Illyr
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ This heavier Greek influence is reflected in the equipment of the Southern Illyr
 | Recruitment cost | 1,659 dn | `███·······` 29% |
 | Upkeep per turn | 607 dn | `████······` 44% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

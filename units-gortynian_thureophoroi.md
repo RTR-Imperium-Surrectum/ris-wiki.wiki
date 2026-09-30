@@ -26,6 +26,8 @@ Thureophoroi were widely available as mercenaries throughout the Hellenic world,
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ Thureophoroi were widely available as mercenaries throughout the Hellenic world,
 | Recruitment cost | 1,853 dn | `████······` 41% |
 | Upkeep per turn | 678 dn | `██████····` 61% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

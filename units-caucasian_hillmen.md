@@ -12,6 +12,8 @@ These men come from the heart of the mountains around Armenia. They are armed wi
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ These men come from the heart of the mountains around Armenia. They are armed wi
 | Recruitment cost | 1,485 dn | `██········` 16% |
 | Upkeep per turn | 544 dn | `███·······` 25% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

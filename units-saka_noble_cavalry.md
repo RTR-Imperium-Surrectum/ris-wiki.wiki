@@ -12,6 +12,8 @@ Many writers over the years have become lost in the complicated mire of steppe p
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ Many writers over the years have become lost in the complicated mire of steppe p
 | Recruitment cost | 3,564 dn | `█████████·` 90% |
 | Upkeep per turn | 1,435 dn | `██████████` 98% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

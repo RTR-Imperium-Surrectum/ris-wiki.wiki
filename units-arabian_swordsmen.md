@@ -12,6 +12,8 @@ These troops are mercenaries from the nomadic Arabian tribes who have sought loo
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ These troops are mercenaries from the nomadic Arabian tribes who have sought loo
 | Recruitment cost | 2,162 dn | `██████····` 56% |
 | Upkeep per turn | 791 dn | `████████··` 77% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

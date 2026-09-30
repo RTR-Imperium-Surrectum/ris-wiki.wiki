@@ -20,6 +20,8 @@ When the Thessalians were eventually overcome by Philip II of Macedon (Diod. 16.
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -33,6 +35,8 @@ When the Thessalians were eventually overcome by Philip II of Macedon (Diod. 16.
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 1,047 dn | `█████████·` 91% |
+
+</div>
 
 ### Weapons
 

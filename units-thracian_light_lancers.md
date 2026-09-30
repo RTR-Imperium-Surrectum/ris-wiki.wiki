@@ -12,6 +12,8 @@ In December 2000, an impressive Thracian tomb chamber was found at Alexandrovo i
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ In December 2000, an impressive Thracian tomb chamber was found at Alexandrovo i
 | Recruitment cost | 1,622 dn | `███·······` 26% |
 | Upkeep per turn | 653 dn | `█████·····` 53% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

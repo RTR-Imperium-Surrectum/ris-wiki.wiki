@@ -12,6 +12,8 @@ Even if the sources do not quite specify from which social group these cavalryme
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ Even if the sources do not quite specify from which social group these cavalryme
 | Recruitment cost | 2,177 dn | `██████····` 56% |
 | Upkeep per turn | 876 dn | `████████··` 84% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

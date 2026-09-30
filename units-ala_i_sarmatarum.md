@@ -12,6 +12,8 @@ Cassius Dio (Historiarum Romanorum quae Supersunt LXXI.xvi.2) records that 5,500
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ Cassius Dio (Historiarum Romanorum quae Supersunt LXXI.xvi.2) records that 5,500
 | Recruitment cost | 3,870 dn | `█████████·` 91% |
 | Upkeep per turn | 1,558 dn | `██████████` 99% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

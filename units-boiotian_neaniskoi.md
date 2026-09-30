@@ -12,6 +12,8 @@ These young men make up for their lack of experience with their enthusiasm and l
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ These young men make up for their lack of experience with their enthusiasm and l
 | Recruitment cost | 1,527 dn | `██········` 19% |
 | Upkeep per turn | 559 dn | `███·······` 30% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -30,6 +30,8 @@ After the annexion of Mariandynia, Herakleia Pontike became a major player in th
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -45,6 +47,8 @@ After the annexion of Mariandynia, Herakleia Pontike became a major player in th
 | Recruitment cost | 813 dn | `█·········` 2% |
 | Upkeep per turn | 298 dn | `█·········` 8% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

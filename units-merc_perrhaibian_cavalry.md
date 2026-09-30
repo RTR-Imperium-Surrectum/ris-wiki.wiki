@@ -22,6 +22,8 @@ On the other side of the Eastern Mediterranean, in Sidon in Phoenicia, a city mu
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -35,6 +37,8 @@ On the other side of the Eastern Mediterranean, in Sidon in Phoenicia, a city mu
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 635 dn | `█████·····` 50% |
+
+</div>
 
 ### Weapons
 

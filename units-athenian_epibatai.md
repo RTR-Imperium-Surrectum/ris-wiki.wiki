@@ -12,6 +12,8 @@ Athenian Marines or Epibatai were never numerous, but they are trained to fight 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Athenian Marines or Epibatai were never numerous, but they are trained to fight 
 | Recruitment cost | 1,739 dn | `███·······` 33% |
 | Upkeep per turn | 636 dn | `█████·····` 50% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

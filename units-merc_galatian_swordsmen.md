@@ -14,6 +14,8 @@ Equipped with a long, slashing La Tene iron sword and an oval, Celtic shield (th
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ Equipped with a long, slashing La Tene iron sword and an oval, Celtic shield (th
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
 | Upkeep per turn | 562 dn | `███·······` 31% |
+
+</div>
 
 ### Weapons
 

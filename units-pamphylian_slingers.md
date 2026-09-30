@@ -20,6 +20,8 @@ Compared to their neighbours, as represented by the Selgian Slingers unit, in ou
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ Compared to their neighbours, as represented by the Selgian Slingers unit, in ou
 | Recruitment cost | 1,362 dn | `█·········` 12% |
 | Upkeep per turn | 498 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

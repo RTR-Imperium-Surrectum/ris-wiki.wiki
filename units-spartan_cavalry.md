@@ -12,6 +12,8 @@ Spartan cavalry did exist, but these were not the Spartan elite themselves: whil
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ Spartan cavalry did exist, but these were not the Spartan elite themselves: whil
 | Recruitment cost | 1,491 dn | `██········` 17% |
 | Upkeep per turn | 600 dn | `████······` 41% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

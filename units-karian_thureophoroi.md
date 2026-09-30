@@ -24,6 +24,8 @@ Apollodides also wore a javelin or other kind of spear, which fits the equipment
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Apollodides also wore a javelin or other kind of spear, which fits the equipment
 | Recruitment cost | 1,662 dn | `███·······` 29% |
 | Upkeep per turn | 608 dn | `████······` 44% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

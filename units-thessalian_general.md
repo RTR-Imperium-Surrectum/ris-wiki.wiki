@@ -18,6 +18,8 @@ When the Thessalians were eventually overcome by Philip II of Macedon (Diod. 16.
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -33,6 +35,8 @@ When the Thessalians were eventually overcome by Philip II of Macedon (Diod. 16.
 | Recruitment cost | 4,912 dn | `██████████` 96% |
 | Upkeep per turn | 74 dn | `█·········` 3% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

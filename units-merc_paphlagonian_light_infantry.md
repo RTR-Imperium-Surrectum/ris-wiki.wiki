@@ -24,6 +24,8 @@ As outlined by Manolis Manoledakis, the Paphlagonians remained politically semi-
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ As outlined by Manolis Manoledakis, the Paphlagonians remained politically semi-
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
 | Upkeep per turn | 434 dn | `██········` 17% |
+
+</div>
 
 ### Weapons
 

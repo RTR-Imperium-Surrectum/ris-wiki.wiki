@@ -26,6 +26,8 @@ The first Roman intervention in Cyprus happened in 168 BC, when Popillius Laenas
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -39,6 +41,8 @@ The first Roman intervention in Cyprus happened in 168 BC, when Popillius Laenas
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 700 dn | `███████···` 66% |
+
+</div>
 
 ### Weapons
 

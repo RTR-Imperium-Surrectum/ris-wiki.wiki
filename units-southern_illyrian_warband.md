@@ -22,6 +22,8 @@ These Southern Illyrian Levy have a light assortment of equipment, mostly of Ill
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -37,6 +39,8 @@ These Southern Illyrian Levy have a light assortment of equipment, mostly of Ill
 | Recruitment cost | 1,553 dn | `██········` 21% |
 | Upkeep per turn | 568 dn | `███·······` 33% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

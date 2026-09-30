@@ -14,6 +14,8 @@ The Campanian Cavalry are superb heavy horsemen from southern Italy. Campania wa
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ The Campanian Cavalry are superb heavy horsemen from southern Italy. Campania wa
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 839 dn | `████████··` 80% |
+
+</div>
 
 ### Weapons
 

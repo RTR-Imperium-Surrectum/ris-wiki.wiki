@@ -12,6 +12,8 @@ Numidia's royal horsemen were flexible and hardy cavalry, lightly armed, able to
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ Numidia's royal horsemen were flexible and hardy cavalry, lightly armed, able to
 | Recruitment cost | 2,871 dn | `████████··` 81% |
 | Upkeep per turn | 1,156 dn | `█████████·` 94% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

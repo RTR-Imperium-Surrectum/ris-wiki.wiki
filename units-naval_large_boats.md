@@ -12,6 +12,8 @@ Large boats are battle-worthy craft, with crews large enough to fight boarding a
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -27,6 +29,8 @@ Large boats are battle-worthy craft, with crews large enough to fight boarding a
 | Recruitment cost | 756 dn | `█·········` 1% |
 | Upkeep per turn | 188 dn | `█·········` 6% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

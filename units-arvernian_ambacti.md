@@ -18,6 +18,8 @@ Perhaps the single most impressive battle that these swordsmen would have taken 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -33,6 +35,8 @@ Perhaps the single most impressive battle that these swordsmen would have taken 
 | Recruitment cost | 2,522 dn | `███████···` 72% |
 | Upkeep per turn | 923 dn | `█████████·` 86% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

@@ -26,6 +26,8 @@ Our Phrygian spearmen thus resemble the Paphlagonian units in some aspects. The 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -41,6 +43,8 @@ Our Phrygian spearmen thus resemble the Paphlagonian units in some aspects. The 
 | Recruitment cost | 1,486 dn | `██········` 16% |
 | Upkeep per turn | 544 dn | `███·······` 25% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

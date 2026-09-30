@@ -12,6 +12,8 @@ The sling was a common missile weapon used throughout the Celtic world, and so i
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The sling was a common missile weapon used throughout the Celtic world, and so i
 | Recruitment cost | 1,274 dn | `█·········` 10% |
 | Upkeep per turn | 466 dn | `██········` 19% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

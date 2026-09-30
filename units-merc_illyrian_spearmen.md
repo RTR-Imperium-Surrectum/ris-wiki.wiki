@@ -14,6 +14,8 @@ Far and wide across the Greek and Roman worlds, the Illyrians are a byword for p
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Far and wide across the Greek and Roman worlds, the Illyrians are a byword for p
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 863 dn | `████████··` 83% |
+
+</div>
 
 ### Weapons
 

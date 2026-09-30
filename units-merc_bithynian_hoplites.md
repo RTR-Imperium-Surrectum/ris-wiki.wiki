@@ -14,6 +14,8 @@ The Bithynian hoplites are equipped with the Linothorax, greaves, long spear, an
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ The Bithynian hoplites are equipped with the Linothorax, greaves, long spear, an
 | Recruitment cost | 2,686 dn | `████████··` 75% |
 | Upkeep per turn | 656 dn | `█████·····` 53% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

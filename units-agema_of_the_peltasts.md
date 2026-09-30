@@ -12,6 +12,8 @@ The Peltasts were an elite regiment, recruited from the wealthy and well-educate
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ The Peltasts were an elite regiment, recruited from the wealthy and well-educate
 | Recruitment cost | 2,486 dn | `███████···` 69% |
 | Upkeep per turn | 1,001 dn | `█████████·` 88% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

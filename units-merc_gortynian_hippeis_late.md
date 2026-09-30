@@ -26,6 +26,8 @@ During the wars of the 2nd century BC, Gortynian horsemen mainly fought as xysto
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -39,6 +41,8 @@ During the wars of the 2nd century BC, Gortynian horsemen mainly fought as xysto
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 1,071 dn | `█████████·` 92% |
+
+</div>
 
 ### Weapons
 

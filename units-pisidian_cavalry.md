@@ -12,6 +12,8 @@ Pisidian Cavalry.
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ Pisidian Cavalry.
 | Recruitment cost | 1,977 dn | `█████·····` 49% |
 | Upkeep per turn | 796 dn | `████████··` 77% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

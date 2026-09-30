@@ -26,6 +26,8 @@ While Akarnania continuously suffered from Epirote and Aitolian attacks (both po
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ While Akarnania continuously suffered from Epirote and Aitolian attacks (both po
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 677 dn | `██████····` 61% |
+
+</div>
 
 ### Weapons
 

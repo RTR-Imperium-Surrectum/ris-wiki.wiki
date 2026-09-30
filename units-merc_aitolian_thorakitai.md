@@ -24,6 +24,8 @@ Even though they are not explicitly mentioned in other armies, it is very likely
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Even though they are not explicitly mentioned in other armies, it is very likely
 | Recruitment cost | 2,744 dn | `████████··` 77% |
 | Upkeep per turn | 669 dn | `██████····` 58% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

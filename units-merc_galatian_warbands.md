@@ -14,6 +14,8 @@ This light spear infantry made up a big part of Celtic armies. Having joined a w
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ This light spear infantry made up a big part of Celtic armies. Having joined a w
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
 | Upkeep per turn | 546 dn | `███·······` 26% |
+
+</div>
 
 ### Weapons
 

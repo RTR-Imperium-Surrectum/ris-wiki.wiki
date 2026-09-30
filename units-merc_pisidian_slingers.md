@@ -14,6 +14,8 @@ The Pisidian Slingers are slingers.
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ The Pisidian Slingers are slingers.
 | Recruitment cost | 1,905 dn | `████······` 44% |
 | Upkeep per turn | 465 dn | `██········` 18% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

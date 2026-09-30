@@ -12,6 +12,8 @@ These thureophoroi are disciplined infantry that will not easily break. They for
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ These thureophoroi are disciplined infantry that will not easily break. They for
 | Recruitment cost | 1,869 dn | `████······` 43% |
 | Upkeep per turn | 684 dn | `██████····` 63% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

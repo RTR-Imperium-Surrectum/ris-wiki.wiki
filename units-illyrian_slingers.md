@@ -20,6 +20,8 @@ Those slaves who formed a part of Illyrian armies were, of course, given the mos
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ Those slaves who formed a part of Illyrian armies were, of course, given the mos
 | Recruitment cost | 916 dn | `█·········` 3% |
 | Upkeep per turn | 335 dn | `█·········` 11% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

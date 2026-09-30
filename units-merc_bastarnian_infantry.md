@@ -14,6 +14,8 @@ Tacitus wrote that the Bastarnae had debased themselves through intermarriage wi
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ Tacitus wrote that the Bastarnae had debased themselves through intermarriage wi
 | Discipline | Low | |
 | Training | Trained | |
 | Upkeep per turn | 559 dn | `███·······` 30% |
+
+</div>
 
 ### Weapons
 

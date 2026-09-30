@@ -12,6 +12,8 @@ Roxolani name comes from "Rauksa" and "Alana" which means "Royal Alans" much as 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ Roxolani name comes from "Rauksa" and "Alana" which means "Royal Alans" much as 
 | Recruitment cost | 3,410 dn | `█████████·` 89% |
 | Upkeep per turn | 1,373 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

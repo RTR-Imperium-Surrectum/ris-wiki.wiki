@@ -14,6 +14,8 @@ Samnite warriors were fast moving and accomplished ambushers, yet were also capa
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ Samnite warriors were fast moving and accomplished ambushers, yet were also capa
 | Recruitment cost | 2,430 dn | `███████···` 67% |
 | Upkeep per turn | 593 dn | `████······` 38% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

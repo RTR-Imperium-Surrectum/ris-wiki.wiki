@@ -14,6 +14,8 @@ After the Marian reforms created a professional system, legions were commanded b
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -29,6 +31,8 @@ After the Marian reforms created a professional system, legions were commanded b
 | Recruitment cost | 5,826 dn | `██████████` 99% |
 | Upkeep per turn | 88 dn | `█·········` 5% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

@@ -12,6 +12,8 @@ Going east certainly has its benefits, as seen in this unit. These Archer-Spearm
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Going east certainly has its benefits, as seen in this unit. These Archer-Spearm
 | Recruitment cost | 1,837 dn | `████······` 40% |
 | Upkeep per turn | 672 dn | `██████····` 59% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

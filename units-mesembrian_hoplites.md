@@ -28,6 +28,8 @@ The panoply of the Mesembrian Hoplites is a very interesting mix of Greek, Thrac
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -43,6 +45,8 @@ The panoply of the Mesembrian Hoplites is a very interesting mix of Greek, Thrac
 | Recruitment cost | 2,292 dn | `██████····` 60% |
 | Upkeep per turn | 839 dn | `████████··` 80% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

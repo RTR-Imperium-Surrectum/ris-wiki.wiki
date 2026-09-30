@@ -12,6 +12,8 @@ The Caetrati Cavalry were a distinctive Iberian unit, valued as swift moving sco
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ The Caetrati Cavalry were a distinctive Iberian unit, valued as swift moving sco
 | Recruitment cost | 1,707 dn | `███·······` 32% |
 | Upkeep per turn | 687 dn | `██████····` 63% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -24,6 +24,8 @@ A picked force of machimoi guarded the royal Ptolemaic court and acted as garris
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -39,6 +41,8 @@ A picked force of machimoi guarded the royal Ptolemaic court and acted as garris
 | Recruitment cost | 1,758 dn | `███·······` 34% |
 | Upkeep per turn | 643 dn | `█████·····` 51% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

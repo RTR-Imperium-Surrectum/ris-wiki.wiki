@@ -26,6 +26,8 @@ Now let us examine the Pannonian Cavalry themselves as they are represented in R
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -39,6 +41,8 @@ Now let us examine the Pannonian Cavalry themselves as they are represented in R
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 511 dn | `██········` 22% |
+
+</div>
 
 ### Weapons
 

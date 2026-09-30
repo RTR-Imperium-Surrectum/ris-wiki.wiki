@@ -14,6 +14,8 @@ Falarica Infantry are light infantry armed with a special javelin, the Falarica.
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Falarica Infantry are light infantry armed with a special javelin, the Falarica.
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 651 dn | `█████·····` 52% |
+
+</div>
 
 ### Weapons
 

@@ -20,6 +20,8 @@ Thus, these Thracian Hillmen can be recruited by both the Maidoi and the Denthel
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -35,6 +37,8 @@ Thus, these Thracian Hillmen can be recruited by both the Maidoi and the Denthel
 | Recruitment cost | 1,466 dn | `██········` 15% |
 | Upkeep per turn | 537 dn | `██········` 24% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

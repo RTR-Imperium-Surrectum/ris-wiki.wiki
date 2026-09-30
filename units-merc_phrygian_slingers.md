@@ -26,6 +26,8 @@ It is only by the early Middle Ages that archery firmly took over the primary sp
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ It is only by the early Middle Ages that archery firmly took over the primary sp
 | Discipline | Low | |
 | Training | Untrained | |
 | Upkeep per turn | 336 dn | `█·········` 12% |
+
+</div>
 
 ### Weapons
 

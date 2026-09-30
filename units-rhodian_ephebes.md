@@ -18,6 +18,8 @@ According to some authors Rhodes, too, possessed an ephebeia at least from the t
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -33,6 +35,8 @@ According to some authors Rhodes, too, possessed an ephebeia at least from the t
 | Recruitment cost | 1,505 dn | `██········` 18% |
 | Upkeep per turn | 551 dn | `███·······` 28% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

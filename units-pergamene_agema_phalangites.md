@@ -14,6 +14,8 @@ These men are the elite unit of the Attalid army, hand picked from the ranks of 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -29,6 +31,8 @@ These men are the elite unit of the Attalid army, hand picked from the ranks of 
 | Recruitment cost | 2,209 dn | `██████····` 57% |
 | Upkeep per turn | 808 dn | `████████··` 78% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

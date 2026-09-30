@@ -34,6 +34,8 @@ annihilate!" –  Epitaph of Mokazis, ll. 11-13 (in: Held/Rumscheid (1994), p. 9
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -49,6 +51,8 @@ annihilate!" –  Epitaph of Mokazis, ll. 11-13 (in: Held/Rumscheid (1994), p. 9
 | Recruitment cost | 2,361 dn | `██████····` 64% |
 | Upkeep per turn | 951 dn | `█████████·` 86% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

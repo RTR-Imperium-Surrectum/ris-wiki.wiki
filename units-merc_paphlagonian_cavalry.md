@@ -28,6 +28,8 @@ Finally, peace was settled between the two proud nations, and Xenophon relates h
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -43,6 +45,8 @@ Finally, peace was settled between the two proud nations, and Xenophon relates h
 | Recruitment cost | 2,692 dn | `████████··` 76% |
 | Upkeep per turn | 723 dn | `███████···` 69% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -48,6 +48,8 @@ Chariots had a long history in the East. As warfare changed, so did their form a
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 18 | `█·········` 7% |
@@ -61,6 +63,8 @@ Chariots had a long history in the East. As warfare changed, so did their form a
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 2,003 dn | `██████████` 100% |
+
+</div>
 
 ### Weapons
 

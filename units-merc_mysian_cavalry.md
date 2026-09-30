@@ -14,6 +14,8 @@ The ancient city of Pergamon lay in the South West of a landscape called Mysia, 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ The ancient city of Pergamon lay in the South West of a landscape called Mysia, 
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 977 dn | `█████████·` 87% |
+
+</div>
 
 ### Weapons
 

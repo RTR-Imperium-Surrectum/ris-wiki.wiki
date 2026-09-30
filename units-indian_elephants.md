@@ -26,6 +26,8 @@ The serpent for a hand."
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 24 | `█·········` 8% |
@@ -41,6 +43,8 @@ The serpent for a hand."
 | Recruitment cost | 4,579 dn | `█████████·` 94% |
 | Upkeep per turn | 1,676 dn | `██████████` 99% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

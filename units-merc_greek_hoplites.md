@@ -20,6 +20,8 @@ In 404 BC, the Achaemenid usurper Kyros the Younger (423-401 BC) recruited the f
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -33,6 +35,8 @@ In 404 BC, the Achaemenid usurper Kyros the Younger (423-401 BC) recruited the f
 | Discipline | Low | |
 | Training | Highly trained | |
 | Upkeep per turn | 603 dn | `████······` 41% |
+
+</div>
 
 ### Weapons
 

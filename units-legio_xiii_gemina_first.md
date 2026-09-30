@@ -12,6 +12,8 @@ Legio XIII, the 13th Legion (after 31 BC known as Legio XIII Gemina, the twin le
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ Legio XIII, the 13th Legion (after 31 BC known as Legio XIII Gemina, the twin le
 | Recruitment cost | 2,845 dn | `████████··` 79% |
 | Upkeep per turn | 1,041 dn | `█████████·` 90% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

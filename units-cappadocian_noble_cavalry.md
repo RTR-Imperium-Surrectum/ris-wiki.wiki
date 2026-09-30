@@ -10,6 +10,8 @@
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -25,6 +27,8 @@
 | Recruitment cost | 2,815 dn | `████████··` 79% |
 | Upkeep per turn | 1,133 dn | `█████████·` 94% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

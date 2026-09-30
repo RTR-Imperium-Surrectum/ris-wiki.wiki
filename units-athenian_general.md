@@ -12,6 +12,8 @@ Even the Athenians have to admit, after all, that the Macedonian way of wars has
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -27,6 +29,8 @@ Even the Athenians have to admit, after all, that the Macedonian way of wars has
 | Recruitment cost | 4,672 dn | `█████████·` 94% |
 | Upkeep per turn | 71 dn | `█·········` 2% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

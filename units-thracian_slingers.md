@@ -18,6 +18,8 @@ There are, nonetheless, a few mentions that indicate the sling being used in war
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -33,6 +35,8 @@ There are, nonetheless, a few mentions that indicate the sling being used in war
 | Recruitment cost | 912 dn | `█·········` 3% |
 | Upkeep per turn | 334 dn | `█·········` 10% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

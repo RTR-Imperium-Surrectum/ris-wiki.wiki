@@ -24,6 +24,8 @@ The equipment of the Kabylian horsemen is inspired by the coins of King Skostoko
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -39,6 +41,8 @@ The equipment of the Kabylian horsemen is inspired by the coins of King Skostoko
 | Recruitment cost | 1,945 dn | `█████·····` 47% |
 | Upkeep per turn | 783 dn | `████████··` 75% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

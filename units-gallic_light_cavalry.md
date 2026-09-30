@@ -12,6 +12,8 @@ The Celts were famous for their cavalry and their Light Cavalry was well mounted
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ The Celts were famous for their cavalry and their Light Cavalry was well mounted
 | Recruitment cost | 1,571 dn | `██········` 22% |
 | Upkeep per turn | 632 dn | `█████·····` 49% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

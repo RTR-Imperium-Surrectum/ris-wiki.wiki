@@ -12,6 +12,8 @@ The Leukaspides ("White Shields") appear as the second corps of the Antigonid Ph
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ The Leukaspides ("White Shields") appear as the second corps of the Antigonid Ph
 | Recruitment cost | 1,923 dn | `█████·····` 46% |
 | Upkeep per turn | 774 dn | `████████··` 75% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

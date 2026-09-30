@@ -26,6 +26,8 @@ This is not all: swords are worn for decoration, and these encompass the Scythia
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ This is not all: swords are worn for decoration, and these encompass the Scythia
 | Recruitment cost | 2,150 dn | `██████····` 56% |
 | Upkeep per turn | 787 dn | `████████··` 76% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

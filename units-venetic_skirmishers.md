@@ -12,6 +12,8 @@ These troops are spearmen-javelineers that hail from the shores of the Adriatic.
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ These troops are spearmen-javelineers that hail from the shores of the Adriatic.
 | Recruitment cost | 1,029 dn | `█·········` 5% |
 | Upkeep per turn | 377 dn | `█·········` 13% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

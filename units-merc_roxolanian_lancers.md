@@ -14,6 +14,8 @@ Sarmatian Roxolani lancers are the horse archer killers. While enemy horse arche
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ Sarmatian Roxolani lancers are the horse archer killers. While enemy horse arche
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
 | Upkeep per turn | 1,010 dn | `█████████·` 89% |
+
+</div>
 
 ### Weapons
 

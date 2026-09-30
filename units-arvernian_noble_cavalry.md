@@ -14,6 +14,8 @@ Before Caesar marched against all Gaul, the nobility had trained and ridden cava
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -29,6 +31,8 @@ Before Caesar marched against all Gaul, the nobility had trained and ridden cava
 | Recruitment cost | 3,019 dn | `████████··` 83% |
 | Upkeep per turn | 1,215 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

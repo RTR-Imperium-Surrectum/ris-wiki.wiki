@@ -24,6 +24,8 @@ Whilst evidence for the Dardanians being major cavalry users is unlikely to be f
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -37,6 +39,8 @@ Whilst evidence for the Dardanians being major cavalry users is unlikely to be f
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 511 dn | `██········` 22% |
+
+</div>
 
 ### Weapons
 

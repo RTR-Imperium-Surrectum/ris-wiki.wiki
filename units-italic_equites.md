@@ -14,6 +14,8 @@ While the Roman infantry is rightly famed till the present day, the same cannot 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -29,6 +31,8 @@ While the Roman infantry is rightly famed till the present day, the same cannot 
 | Recruitment cost | 2,602 dn | `███████···` 73% |
 | Upkeep per turn | 1,048 dn | `█████████·` 91% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

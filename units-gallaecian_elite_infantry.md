@@ -12,6 +12,8 @@ The Gallaeci have long been recognised by neighbouring tribes as dominant. Their
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Gallaeci have long been recognised by neighbouring tribes as dominant. Their
 | Recruitment cost | 2,467 dn | `███████···` 68% |
 | Upkeep per turn | 903 dn | `█████████·` 85% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

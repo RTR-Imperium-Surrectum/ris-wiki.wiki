@@ -26,6 +26,8 @@ This effectiveness of the Aitolians in ranged combat made them popular as mercen
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ This effectiveness of the Aitolians in ranged combat made them popular as mercen
 | Discipline | Low | |
 | Training | Untrained | |
 | Upkeep per turn | 465 dn | `██········` 18% |
+
+</div>
 
 ### Weapons
 

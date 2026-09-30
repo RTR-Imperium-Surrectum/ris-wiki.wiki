@@ -28,6 +28,8 @@ While most of the horses on the illustrations have very little or no body armour
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -43,6 +45,8 @@ While most of the horses on the illustrations have very little or no body armour
 | Recruitment cost | 3,328 dn | `█████████·` 88% |
 | Upkeep per turn | 1,340 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

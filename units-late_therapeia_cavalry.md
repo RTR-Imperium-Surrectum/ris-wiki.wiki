@@ -24,6 +24,8 @@ As the case of the mercenary commander Polykrates of Argos at Raphia shows, the 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -39,6 +41,8 @@ As the case of the mercenary commander Polykrates of Argos at Raphia shows, the 
 | Recruitment cost | 5,176 dn | `██████████` 97% |
 | Upkeep per turn | 78 dn | `█·········` 4% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

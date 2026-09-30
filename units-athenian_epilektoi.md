@@ -12,6 +12,8 @@ The Epilektoi were small in number (possibly only 1000 men), but permanently kep
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Epilektoi were small in number (possibly only 1000 men), but permanently kep
 | Recruitment cost | 2,149 dn | `██████····` 55% |
 | Upkeep per turn | 787 dn | `████████··` 76% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

@@ -38,6 +38,8 @@ Therefore, the Taurian archers in RIS are armed with Scythian composite bows and
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -53,6 +55,8 @@ Therefore, the Taurian archers in RIS are armed with Scythian composite bows and
 | Recruitment cost | 1,291 dn | `█·········` 10% |
 | Upkeep per turn | 473 dn | `██········` 19% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

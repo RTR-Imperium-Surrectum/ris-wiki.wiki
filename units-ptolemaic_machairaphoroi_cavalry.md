@@ -22,6 +22,8 @@ The equipment and horses of the Ptolemaic troops were supplied or paid for by th
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -37,6 +39,8 @@ The equipment and horses of the Ptolemaic troops were supplied or paid for by th
 | Recruitment cost | 1,522 dn | `██········` 18% |
 | Upkeep per turn | 613 dn | `█████·····` 46% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

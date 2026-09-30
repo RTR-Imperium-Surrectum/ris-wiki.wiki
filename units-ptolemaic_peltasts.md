@@ -22,6 +22,8 @@ The Ptolemies generally provided their soldiers’ equipment, as testified by Po
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -37,6 +39,8 @@ The Ptolemies generally provided their soldiers’ equipment, as testified by Po
 | Recruitment cost | 2,231 dn | `██████····` 58% |
 | Upkeep per turn | 817 dn | `████████··` 79% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

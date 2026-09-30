@@ -12,6 +12,8 @@ The Caetrati Tribesmen were good skirmishers, fighting with javelins, and well a
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ The Caetrati Tribesmen were good skirmishers, fighting with javelins, and well a
 | Recruitment cost | 1,506 dn | `██········` 18% |
 | Upkeep per turn | 551 dn | `███·······` 28% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

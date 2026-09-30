@@ -28,6 +28,8 @@ The thureos shield first appears in the Sindike in the 3rd century BC. A coffin 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -43,6 +45,8 @@ The thureos shield first appears in the Sindike in the 3rd century BC. A coffin 
 | Recruitment cost | 1,561 dn | `██········` 22% |
 | Upkeep per turn | 571 dn | `███·······` 34% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

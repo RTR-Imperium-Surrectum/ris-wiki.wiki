@@ -14,6 +14,8 @@ The Celts were excellent swordsmen and feared throughout Europe and the Mediterr
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ The Celts were excellent swordsmen and feared throughout Europe and the Mediterr
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
 | Upkeep per turn | 563 dn | `███·······` 31% |
+
+</div>
 
 ### Weapons
 

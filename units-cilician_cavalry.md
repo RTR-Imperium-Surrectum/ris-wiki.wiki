@@ -22,6 +22,8 @@ That Arasmes tried to burn Tarsos to the ground, is an example of the bad govern
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -37,6 +39,8 @@ That Arasmes tried to burn Tarsos to the ground, is an example of the bad govern
 | Recruitment cost | 1,863 dn | `████······` 42% |
 | Upkeep per turn | 750 dn | `███████···` 73% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

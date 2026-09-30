@@ -12,6 +12,8 @@ The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ The elite of the elite -- the nobles of the Royal Scythian tribe ride forth upon
 | Recruitment cost | 3,550 dn | `█████████·` 90% |
 | Upkeep per turn | 1,429 dn | `██████████` 98% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

@@ -20,6 +20,8 @@ When Alexander the Great passed away, his famed elite soldiers, the Hypaspists a
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ When Alexander the Great passed away, his famed elite soldiers, the Hypaspists a
 | Recruitment cost | 2,372 dn | `██████····` 64% |
 | Upkeep per turn | 868 dn | `████████··` 83% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

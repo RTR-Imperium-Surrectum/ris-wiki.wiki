@@ -28,6 +28,8 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -41,6 +43,8 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 996 dn | `█████████·` 88% |
+
+</div>
 
 ### Weapons
 

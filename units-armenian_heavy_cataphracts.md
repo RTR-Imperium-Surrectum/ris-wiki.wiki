@@ -12,6 +12,8 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ Cataphracts are extremely heavily-armoured cavalry who can turn a battle with on
 | Recruitment cost | 3,309 dn | `█████████·` 88% |
 | Upkeep per turn | 1,332 dn | `██████████` 97% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

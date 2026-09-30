@@ -14,6 +14,8 @@ It is well known that Ptolemy IV recruited Egyptians into his phalanx to increas
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -29,6 +31,8 @@ It is well known that Ptolemy IV recruited Egyptians into his phalanx to increas
 | Recruitment cost | 1,843 dn | `████······` 41% |
 | Upkeep per turn | 675 dn | `██████····` 60% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

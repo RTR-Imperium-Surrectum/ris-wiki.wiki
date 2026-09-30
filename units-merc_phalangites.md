@@ -14,6 +14,8 @@ Even though the training to fight in a Macedonian phalanx took a long time, we o
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ Even though the training to fight in a Macedonian phalanx took a long time, we o
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 737 dn | `███████···` 71% |
+
+</div>
 
 ### Weapons
 

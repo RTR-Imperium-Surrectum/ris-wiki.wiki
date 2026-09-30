@@ -26,6 +26,8 @@ Herodotos describes the fancy headgear that was apparently typical for people fr
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ Herodotos describes the fancy headgear that was apparently typical for people fr
 | Recruitment cost | 1,046 dn | `█·········` 5% |
 | Upkeep per turn | 383 dn | `█·········` 14% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

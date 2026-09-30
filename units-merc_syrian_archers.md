@@ -14,6 +14,8 @@ These excellent archers come originally from Syria which has been famous for its
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ These excellent archers come originally from Syria which has been famous for its
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 664 dn | `██████····` 57% |
+
+</div>
 
 ### Weapons
 

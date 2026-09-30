@@ -12,6 +12,8 @@ These men are Legionaries who have grown sick of life in Rome's legions and dese
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ These men are Legionaries who have grown sick of life in Rome's legions and dese
 | Recruitment cost | 1,793 dn | `████······` 37% |
 | Upkeep per turn | 656 dn | `█████·····` 53% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

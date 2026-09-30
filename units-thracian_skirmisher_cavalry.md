@@ -24,6 +24,8 @@ Even though heavy cavalry was already widely used by Thessalians and Macedonians
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -39,6 +41,8 @@ Even though heavy cavalry was already widely used by Thessalians and Macedonians
 | Recruitment cost | 1,349 dn | `█·········` 11% |
 | Upkeep per turn | 543 dn | `███·······` 25% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

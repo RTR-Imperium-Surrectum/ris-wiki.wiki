@@ -20,6 +20,8 @@ We hear even less about Phrygian cavalry, but there is no doubt that they existe
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -35,6 +37,8 @@ We hear even less about Phrygian cavalry, but there is no doubt that they existe
 | Recruitment cost | 1,582 dn | `██········` 23% |
 | Upkeep per turn | 637 dn | `█████·····` 50% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

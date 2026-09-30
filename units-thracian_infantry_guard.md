@@ -28,6 +28,8 @@ AThe guard unit of such a busy king would have been very important, probably sav
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -43,6 +45,8 @@ AThe guard unit of such a busy king would have been very important, probably sav
 | Recruitment cost | 2,119 dn | `█████·····` 54% |
 | Upkeep per turn | 776 dn | `████████··` 75% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

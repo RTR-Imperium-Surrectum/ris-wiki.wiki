@@ -12,6 +12,8 @@ Even Spartan teenagers are a deadly threat in battle. Armed in the style of the 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Even Spartan teenagers are a deadly threat in battle. Armed in the style of the 
 | Recruitment cost | 1,786 dn | `████······` 35% |
 | Upkeep per turn | 654 dn | `█████·····` 53% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

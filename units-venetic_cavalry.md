@@ -12,6 +12,8 @@ The Veneti, whose name means 'noble' or 'shining', can be traced back to legenda
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ The Veneti, whose name means 'noble' or 'shining', can be traced back to legenda
 | Recruitment cost | 3,038 dn | `█████████·` 85% |
 | Upkeep per turn | 1,223 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

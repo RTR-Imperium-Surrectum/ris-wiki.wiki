@@ -12,6 +12,8 @@ This light spear infantry made up a big part of Celtic armies. Having joined a w
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ This light spear infantry made up a big part of Celtic armies. Having joined a w
 | Recruitment cost | 1,493 dn | `██········` 17% |
 | Upkeep per turn | 546 dn | `███·······` 26% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

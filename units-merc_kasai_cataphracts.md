@@ -24,6 +24,8 @@ The felt cataphracts are well armoured against both heat and enemy fire, and an 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -39,6 +41,8 @@ The felt cataphracts are well armoured against both heat and enemy fire, and an 
 | Recruitment cost | 3,548 dn | `█████████·` 90% |
 | Upkeep per turn | 952 dn | `█████████·` 87% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

@@ -28,6 +28,8 @@ The success of the peltasts carried on into Hellenistic times, where even parts 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ The success of the peltasts carried on into Hellenistic times, where even parts 
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 513 dn | `██········` 23% |
+
+</div>
 
 ### Weapons
 

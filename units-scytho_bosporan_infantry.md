@@ -22,6 +22,8 @@ Herodotus already talked of Scythian soldiers both mounted and on foot in the ea
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ Herodotus already talked of Scythian soldiers both mounted and on foot in the ea
 | Recruitment cost | 1,655 dn | `███·······` 29% |
 | Upkeep per turn | 606 dn | `████······` 43% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

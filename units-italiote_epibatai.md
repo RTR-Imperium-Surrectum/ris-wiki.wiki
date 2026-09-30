@@ -24,6 +24,8 @@ Italiote Epibatai are armed with a typically Southern Italic panoply. Greek musc
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Italiote Epibatai are armed with a typically Southern Italic panoply. Greek musc
 | Recruitment cost | 1,790 dn | `████······` 36% |
 | Upkeep per turn | 655 dn | `█████·····` 53% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

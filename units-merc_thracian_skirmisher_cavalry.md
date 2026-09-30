@@ -26,6 +26,8 @@ Even though heavy cavalry was already widely used by Thessalians and Macedonians
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -39,6 +41,8 @@ Even though heavy cavalry was already widely used by Thessalians and Macedonians
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 543 dn | `███·······` 25% |
+
+</div>
 
 ### Weapons
 

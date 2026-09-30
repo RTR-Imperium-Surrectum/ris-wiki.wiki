@@ -18,6 +18,8 @@ At the centre of the scholarly debate on Thureophoroi has always been the questi
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -33,6 +35,8 @@ At the centre of the scholarly debate on Thureophoroi has always been the questi
 | Recruitment cost | 1,635 dn | `███·······` 27% |
 | Upkeep per turn | 598 dn | `████······` 40% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -18,6 +18,8 @@ The city of Kyrene possessed such a gymnasium in the timeframe of RIS, both phys
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -33,6 +35,8 @@ The city of Kyrene possessed such a gymnasium in the timeframe of RIS, both phys
 | Recruitment cost | 1,313 dn | `█·········` 11% |
 | Upkeep per turn | 481 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

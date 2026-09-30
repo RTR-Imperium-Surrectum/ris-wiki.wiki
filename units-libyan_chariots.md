@@ -12,6 +12,8 @@ Westward of the river Triton and adjoining upon the Auseans, are other Libyans w
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 12 | `█·········` 6% |
@@ -27,6 +29,8 @@ Westward of the river Triton and adjoining upon the Auseans, are other Libyans w
 | Recruitment cost | 2,111 dn | `█████·····` 54% |
 | Upkeep per turn | 773 dn | `███████···` 74% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

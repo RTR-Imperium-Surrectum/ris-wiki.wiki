@@ -12,6 +12,8 @@ A trireme is a powerful warship, propelled by three banks of oars and a sail. It
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -27,6 +29,8 @@ A trireme is a powerful warship, propelled by three banks of oars and a sail. It
 | Recruitment cost | 756 dn | `█·········` 1% |
 | Upkeep per turn | 188 dn | `█·········` 6% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

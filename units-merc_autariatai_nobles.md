@@ -28,6 +28,8 @@ Despite having already been subjugated for some time, there is further evidence 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ Despite having already been subjugated for some time, there is further evidence 
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 838 dn | `████████··` 80% |
+
+</div>
 
 ### Weapons
 

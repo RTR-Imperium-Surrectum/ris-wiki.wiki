@@ -12,6 +12,8 @@ This lightly armed archer is speedy but weak in close combat--take care to deal 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ This lightly armed archer is speedy but weak in close combat--take care to deal 
 | Recruitment cost | 1,522 dn | `██········` 18% |
 | Upkeep per turn | 557 dn | `███·······` 29% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

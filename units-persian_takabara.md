@@ -12,6 +12,8 @@ The Persians recruited a particularly ferocious Iranian tribe (known to them as 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ The Persians recruited a particularly ferocious Iranian tribe (known to them as 
 | Recruitment cost | 1,534 dn | `██········` 19% |
 | Upkeep per turn | 561 dn | `███·······` 31% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

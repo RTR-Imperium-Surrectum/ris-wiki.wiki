@@ -28,6 +28,8 @@ One element of armour that stands out in relation to its equipment is the famous
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ One element of armour that stands out in relation to its equipment is the famous
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 672 dn | `██████····` 59% |
+
+</div>
 
 ### Weapons
 

@@ -1875,6 +1875,7 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
 | on withdrawing before battle | +1 | 1% | is a general · withdrew before battle · battle odds above 0.8 (his strength against the enemy's) · battle odds below 3 (his strength against the enemy's) |
+| on withdrawing before battle | +1 | 2% | is a general · withdrew before battle · battle odds above 1.5 (his strength against the enemy's) |
 | after a battle | +1 | 5% | did not fight in person · lost over 40% of his army · has less than level 4 of [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) · not a siege assault · has less than level 5 of [Green](/Tarnholm/ris-wiki/wiki/traits-g#green) |
 | after a battle | +1 | 100% | won the battle · has less than level 4 of [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) · routed · in his own faction's lands |
 | on coming of age | +3 | 5% | his father has [Doubtful Courage](/Tarnholm/ris-wiki/wiki/traits-d#doubtful-courage) |

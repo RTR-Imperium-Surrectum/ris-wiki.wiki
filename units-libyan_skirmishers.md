@@ -14,6 +14,8 @@ These Libyan mercenaries are great skirmishers. They work well in rough terrain 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ These Libyan mercenaries are great skirmishers. They work well in rough terrain 
 | Recruitment cost | 1,012 dn | `█·········` 5% |
 | Upkeep per turn | 370 dn | `█·········` 12% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

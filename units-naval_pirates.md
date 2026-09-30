@@ -10,6 +10,8 @@ The pirate vessel of choice is the bireme, a swift, deadly predator when hunting
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -25,6 +27,8 @@ The pirate vessel of choice is the bireme, a swift, deadly predator when hunting
 | Recruitment cost | 864 dn | `█·········` 3% |
 | Upkeep per turn | 215 dn | `█·········` 6% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -14,6 +14,8 @@ These wealthy noblemen form a heavily armoured and expensive cavalry unit that i
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ These wealthy noblemen form a heavily armoured and expensive cavalry unit that i
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 1,221 dn | `██████████` 96% |
+
+</div>
 
 ### Weapons
 

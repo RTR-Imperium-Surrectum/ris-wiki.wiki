@@ -24,6 +24,8 @@ Further protection was afforded by body armour. The Homeric king Rhesos was famo
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -39,6 +41,8 @@ Further protection was afforded by body armour. The Homeric king Rhesos was famo
 | Recruitment cost | 2,946 dn | `████████··` 82% |
 | Upkeep per turn | 1,186 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

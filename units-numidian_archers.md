@@ -12,6 +12,8 @@ Armed with the powerful recurve bow the Numidian Archers were rightly feared for
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Armed with the powerful recurve bow the Numidian Archers were rightly feared for
 | Recruitment cost | 1,326 dn | `█·········` 11% |
 | Upkeep per turn | 485 dn | `██········` 20% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

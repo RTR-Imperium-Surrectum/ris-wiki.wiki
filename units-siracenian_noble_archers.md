@@ -12,6 +12,8 @@ Siracenian Noble Archers would be one of the sub-tribes who lived in the area be
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ Siracenian Noble Archers would be one of the sub-tribes who lived in the area be
 | Recruitment cost | 3,209 dn | `█████████·` 87% |
 | Upkeep per turn | 1,292 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

@@ -20,6 +20,8 @@ The Greek influence in Bactria remained strong until at least the late second ce
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ The Greek influence in Bactria remained strong until at least the late second ce
 | Recruitment cost | 2,662 dn | `████████··` 75% |
 | Upkeep per turn | 650 dn | `█████·····` 52% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

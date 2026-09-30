@@ -22,6 +22,8 @@ We hear even less about Phrygian cavalry, but there is no doubt that they existe
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -35,6 +37,8 @@ We hear even less about Phrygian cavalry, but there is no doubt that they existe
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
 | Upkeep per turn | 637 dn | `█████·····` 50% |
+
+</div>
 
 ### Weapons
 

@@ -14,6 +14,8 @@ The ‘Epilektoi’ elite phalangites are equipped with the finest panoply avail
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -29,6 +31,8 @@ The ‘Epilektoi’ elite phalangites are equipped with the finest panoply avail
 | Recruitment cost | 2,222 dn | `██████····` 58% |
 | Upkeep per turn | 813 dn | `████████··` 78% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

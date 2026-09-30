@@ -14,6 +14,8 @@ Having a band of these spearmen within Belgae army forces is a must. For an enem
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ Having a band of these spearmen within Belgae army forces is a must. For an enem
 | Recruitment cost | 1,597 dn | `██········` 24% |
 | Upkeep per turn | 585 dn | `████······` 37% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

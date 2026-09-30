@@ -22,6 +22,8 @@ In this context, it may come as no surprise that Italic weaponry, too, has been 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ In this context, it may come as no surprise that Italic weaponry, too, has been 
 | Recruitment cost | 2,309 dn | `██████····` 61% |
 | Upkeep per turn | 845 dn | `████████··` 81% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

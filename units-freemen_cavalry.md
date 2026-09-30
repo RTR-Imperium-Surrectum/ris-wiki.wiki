@@ -12,6 +12,8 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ Carrying just shields and several frameae, the freemen cavalry may appear like m
 | Recruitment cost | 2,074 dn | `█████·····` 52% |
 | Upkeep per turn | 835 dn | `████████··` 80% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

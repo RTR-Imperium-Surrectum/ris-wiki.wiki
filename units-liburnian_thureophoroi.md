@@ -22,6 +22,8 @@ The Liburnians commonly had hillforts, even some major settlements with stone wa
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ The Liburnians commonly had hillforts, even some major settlements with stone wa
 | Recruitment cost | 2,302 dn | `██████····` 61% |
 | Upkeep per turn | 843 dn | `████████··` 81% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

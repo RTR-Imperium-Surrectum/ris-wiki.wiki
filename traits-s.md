@@ -56,7 +56,7 @@ Appears on family members (generals, governors, leaders) · at most **1** charac
 
 **Effects:** +2 Tax Collection · grants the epithet _Salinator_
 
-> During his time as a Censor, this man found himself often quarrelling with the other Censor, particularly concerning a salt tax which made him known by most as Salinator.
+> During his time as a Censor, this man found himself often quarrelling with the other Censor, particularly concerning a salt tax, which made him known by most as Salinator.
 
 <details>
 <summary>Cultures that never receive it (21)</summary>
@@ -82,7 +82,7 @@ Appears on family members (generals, governors, leaders) · sons inherit it 1% o
 
 **Effects:** no stat effects · grants the epithet _Salinator_
 
-> This man is descended from a famous Roman who during his time as a Censor, found himself often quarrelling with the other Censor, particularly concerning a salt tax which made him known by most as Salinator.
+> This man is descended from a famous Roman who during his time as a Censor, found himself often quarrelling with the other Censor, particularly concerning a salt tax, which made him known by most as Salinator.
 
 <details>
 <summary>Cultures that never receive it (21)</summary>
@@ -1873,7 +1873,7 @@ Retinue whose arrival is tied to this trait: [Master of Archers](/Tarnholm/ris-w
 | when offered for adoption as a man of the hour | +4 | 15% | hidden conditions only |
 | after a battle | +1 | 100% | is a general · won the battle · the outcome was crushing · his army is over 65% infantry · has less than level 3 of [Skilled Infantry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-infantry-commander) · with the "gradual trait loss" setting off |
 | after a battle | +1 | 100% | is a general · won the battle · the outcome was crushing · his army is over 65% infantry · with the "gradual trait loss" setting on · does not have [Poor Infantry Commander](/Tarnholm/ris-wiki/wiki/traits-p#poor-infantry-commander) · has less than level 3 of [Skilled Infantry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-infantry-commander) |
-| after a battle | loses 1 | 25% | is a general · did not win the battle · the outcome was crushing · his army is over 70% infantry · with the "gradual trait loss" setting on · has [Skilled Infantry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-infantry-commander) |
+| after a battle | loses 1 | 25% | is a general · did not win the battle · the outcome was crushing · his army is over 60% infantry · with the "gradual trait loss" setting on · has [Skilled Infantry Commander](/Tarnholm/ris-wiki/wiki/traits-s#skilled-infantry-commander) |
 | on coming of age | +10 | 2% | always |
 | on coming of age | +10 | 25% | of Roman culture |
 | on coming of age | +5 | 15% | of Roman culture |

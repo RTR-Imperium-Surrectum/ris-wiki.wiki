@@ -14,6 +14,8 @@ The Bastarnae Swordsmen were armed with a pair of framae (throwing spears) and t
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Bastarnae Swordsmen were armed with a pair of framae (throwing spears) and t
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 701 dn | `███████···` 66% |
+
+</div>
 
 ### Weapons
 

@@ -18,6 +18,8 @@ After not only repeatedly proving their worth but also excelling at the tasks an
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -33,6 +35,8 @@ After not only repeatedly proving their worth but also excelling at the tasks an
 | Recruitment cost | 1,624 dn | `███·······` 26% |
 | Upkeep per turn | 594 dn | `████······` 39% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

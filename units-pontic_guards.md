@@ -22,6 +22,8 @@ Hoplites will have been a feature of earlier Pontic armies ever since the first 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ Hoplites will have been a feature of earlier Pontic armies ever since the first 
 | Recruitment cost | 2,100 dn | `█████·····` 53% |
 | Upkeep per turn | 769 dn | `███████···` 74% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

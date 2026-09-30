@@ -12,6 +12,8 @@ Liby-Phoenician cavalry are mail-armoured spearmen capable of delivering a decis
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ Liby-Phoenician cavalry are mail-armoured spearmen capable of delivering a decis
 | Recruitment cost | 1,941 dn | `█████·····` 47% |
 | Upkeep per turn | 781 dn | `████████··` 75% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

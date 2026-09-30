@@ -14,6 +14,8 @@ Nobody expects the Alabandian Aspidophoroi.
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -29,6 +31,8 @@ Nobody expects the Alabandian Aspidophoroi.
 | Recruitment cost | 1,914 dn | `█████·····` 46% |
 | Upkeep per turn | 771 dn | `███████···` 74% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

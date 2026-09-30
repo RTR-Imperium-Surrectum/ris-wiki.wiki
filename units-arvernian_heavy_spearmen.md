@@ -14,6 +14,8 @@ Having a regiment of these spearmen with the Arverni forces is a must. For a cav
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ Having a regiment of these spearmen with the Arverni forces is a must. For a cav
 | Recruitment cost | 2,333 dn | `██████····` 62% |
 | Upkeep per turn | 854 dn | `████████··` 82% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

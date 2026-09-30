@@ -14,6 +14,8 @@ The military reforms of Kleomenes III during the 220s BC also seem to have inclu
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -29,6 +31,8 @@ The military reforms of Kleomenes III during the 220s BC also seem to have inclu
 | Recruitment cost | 4,410 dn | `█████████·` 93% |
 | Upkeep per turn | 67 dn | `█·········` 1% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

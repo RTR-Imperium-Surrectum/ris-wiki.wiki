@@ -28,6 +28,8 @@ The militaries of the two states became increasingly aligned in the 2nd century 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -43,6 +45,8 @@ The militaries of the two states became increasingly aligned in the 2nd century 
 | Recruitment cost | 2,086 dn | `█████·····` 53% |
 | Upkeep per turn | 840 dn | `████████··` 80% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

@@ -14,6 +14,8 @@ The "Tarantines" are typical of traditional Greek cavalry, in that they used jav
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -29,6 +31,8 @@ The "Tarantines" are typical of traditional Greek cavalry, in that they used jav
 | Recruitment cost | 1,980 dn | `█████·····` 49% |
 | Upkeep per turn | 797 dn | `████████··` 77% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -22,6 +22,8 @@ For equipment, Du Plessis (Seleucid Army (2022), p. 84) suggests for the Seleuci
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -37,6 +39,8 @@ For equipment, Du Plessis (Seleucid Army (2022), p. 84) suggests for the Seleuci
 | Recruitment cost | 2,899 dn | `████████··` 81% |
 | Upkeep per turn | 1,167 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

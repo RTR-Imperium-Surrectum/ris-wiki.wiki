@@ -14,6 +14,8 @@ In the pre-Marian Republican legion, the Velites were the youngest and poorest o
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ In the pre-Marian Republican legion, the Velites were the youngest and poorest o
 | Recruitment cost | 938 dn | `█·········` 4% |
 | Upkeep per turn | 343 dn | `█·········` 12% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

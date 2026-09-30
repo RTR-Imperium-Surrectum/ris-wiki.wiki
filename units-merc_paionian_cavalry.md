@@ -22,6 +22,8 @@ A Paionian king called Patraos (340-315 BC), possibly the brother of Alexander�
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -35,6 +37,8 @@ A Paionian king called Patraos (340-315 BC), possibly the brother of Alexander�
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 746 dn | `███████···` 73% |
+
+</div>
 
 ### Weapons
 

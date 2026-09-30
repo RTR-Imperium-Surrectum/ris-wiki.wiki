@@ -296,8 +296,8 @@ Retinue whose arrival is tied to this trait: [Aristocrat Merchant](/Tarnholm/ris
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 25% | is a general · won the battle · with the "gradual trait loss" setting off |
-| after a battle | +1 | 25% | is a general · won the battle · with the "gradual trait loss" setting on · does not have [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) |
+| after a battle | +1 | 20% | is a general · won the battle · with the "gradual trait loss" setting off |
+| after a battle | +1 | 20% | is a general · won the battle · with the "gradual trait loss" setting on · does not have [Inferior Commander](/Tarnholm/ris-wiki/wiki/traits-i#inferior-commander) |
 | when selected | +1 | 25% | has [Pontic Princes Ransomed](/Tarnholm/ris-wiki/wiki/traits-p#pontic-princes-ransomed) |
 | when selected | +1 | 25% | has [Aeacid Princes Ransomed](/Tarnholm/ris-wiki/wiki/traits-a#aeacid-princes-ransomed) |
 | when selected | +1 | 25% | has [Odrysian Chieftains Ransomed](/Tarnholm/ris-wiki/wiki/traits-o#odrysian-chieftains-ransomed) |

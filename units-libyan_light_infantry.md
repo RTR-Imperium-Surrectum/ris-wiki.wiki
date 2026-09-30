@@ -16,6 +16,8 @@ The light spearmen were especially useful, since their light equipment and great
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -31,6 +33,8 @@ The light spearmen were especially useful, since their light equipment and great
 | Recruitment cost | 1,622 dn | `███·······` 26% |
 | Upkeep per turn | 594 dn | `████······` 39% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

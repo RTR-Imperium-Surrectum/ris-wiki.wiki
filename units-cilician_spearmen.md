@@ -24,6 +24,8 @@ Cilician units use oxhide for their shields. The Cilicians lived in two differen
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Cilician units use oxhide for their shields. The Cilicians lived in two differen
 | Recruitment cost | 1,607 dn | `███·······` 25% |
 | Upkeep per turn | 588 dn | `████······` 37% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -22,6 +22,8 @@ The armament of the leves consists of spears and javelins (Liv. XIII.8.5). They 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ The armament of the leves consists of spears and javelins (Liv. XIII.8.5). They 
 | Recruitment cost | 633 dn | `█·········` 0% |
 | Upkeep per turn | 232 dn | `█·········` 7% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

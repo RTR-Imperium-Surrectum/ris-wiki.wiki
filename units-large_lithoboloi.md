@@ -12,6 +12,8 @@ In the ancient world, artillery was a weapon of the Greek and later on, the Roma
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 16 | `█·········` 7% |
@@ -27,6 +29,8 @@ In the ancient world, artillery was a weapon of the Greek and later on, the Roma
 | Recruitment cost | 3,132 dn | `█████████·` 87% |
 | Upkeep per turn | 1,146 dn | `█████████·` 94% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

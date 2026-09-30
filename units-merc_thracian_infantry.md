@@ -26,6 +26,8 @@ Thracian foot soldiers were so popular that most Hellenistic kings attempted to 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Thracian foot soldiers were so popular that most Hellenistic kings attempted to 
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
 | Upkeep per turn | 609 dn | `█████·····` 45% |
+
+</div>
 
 ### Weapons
 

@@ -14,6 +14,8 @@ In case the Seleucids didn't have enough reasons to fear the east, this horse ar
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ In case the Seleucids didn't have enough reasons to fear the east, this horse ar
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 1,375 dn | `██████████` 97% |
+
+</div>
 
 ### Weapons
 

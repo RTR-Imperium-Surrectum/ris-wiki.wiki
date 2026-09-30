@@ -22,6 +22,8 @@ The equipment of Illyrian Noble Spearmen in particular was inspired by finds suc
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ The equipment of Illyrian Noble Spearmen in particular was inspired by finds suc
 | Recruitment cost | 2,428 dn | `███████···` 66% |
 | Upkeep per turn | 889 dn | `████████··` 84% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

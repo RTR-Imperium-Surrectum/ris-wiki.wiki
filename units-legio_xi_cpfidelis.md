@@ -12,6 +12,8 @@ Legio XI Claudia Pia Fidelis (faithful and loyal Claudian legion) dates back to 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Legio XI Claudia Pia Fidelis (faithful and loyal Claudian legion) dates back to 
 | Recruitment cost | 1,792 dn | `████······` 36% |
 | Upkeep per turn | 656 dn | `█████·····` 53% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

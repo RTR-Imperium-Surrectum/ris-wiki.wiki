@@ -30,6 +30,8 @@ Until this period, Gortynian cavalry fought in the form seen here. Being situate
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -45,6 +47,8 @@ Until this period, Gortynian cavalry fought in the form seen here. Being situate
 | Recruitment cost | 1,773 dn | `███·······` 34% |
 | Upkeep per turn | 714 dn | `███████···` 67% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

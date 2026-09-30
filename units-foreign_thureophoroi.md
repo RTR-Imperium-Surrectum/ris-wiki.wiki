@@ -24,6 +24,8 @@ This would explain why the Achaians used smaller Thureoi than other Greek states
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ This would explain why the Achaians used smaller Thureoi than other Greek states
 | Recruitment cost | 1,666 dn | `███·······` 30% |
 | Upkeep per turn | 610 dn | `█████·····` 45% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

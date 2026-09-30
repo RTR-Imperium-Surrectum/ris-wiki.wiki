@@ -14,6 +14,8 @@ It is said that every Scythian is a bowman, and these native Scythian Archers ar
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ It is said that every Scythian is a bowman, and these native Scythian Archers ar
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 598 dn | `████······` 40% |
+
+</div>
 
 ### Weapons
 

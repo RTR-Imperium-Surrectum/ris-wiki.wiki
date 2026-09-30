@@ -24,6 +24,8 @@ This was not the end of Etrurian unrest in the region and in 241 BC, following t
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -39,6 +41,8 @@ This was not the end of Etrurian unrest in the region and in 241 BC, following t
 | Recruitment cost | 2,117 dn | `█████·····` 54% |
 | Upkeep per turn | 852 dn | `████████··` 82% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

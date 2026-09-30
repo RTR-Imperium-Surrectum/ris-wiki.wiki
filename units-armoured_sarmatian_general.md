@@ -12,6 +12,8 @@ A Sarmatian General (or a minor King of a tribe), would be the leader who would 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -27,6 +29,8 @@ A Sarmatian General (or a minor King of a tribe), would be the leader who would 
 | Recruitment cost | 5,258 dn | `██████████` 97% |
 | Upkeep per turn | 79 dn | `█·········` 5% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

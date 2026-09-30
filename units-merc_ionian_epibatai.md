@@ -26,6 +26,8 @@ Greek slingers used a long sling, and in war the ammunition was ideally lead sho
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Greek slingers used a long sling, and in war the ammunition was ideally lead sho
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 727 dn | `███████···` 69% |
+
+</div>
 
 ### Weapons
 

@@ -24,6 +24,8 @@ Now let us examine the Pannonian Cavalry themselves as they are represented in R
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -39,6 +41,8 @@ Now let us examine the Pannonian Cavalry themselves as they are represented in R
 | Recruitment cost | 1,269 dn | `█·········` 10% |
 | Upkeep per turn | 511 dn | `██········` 22% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

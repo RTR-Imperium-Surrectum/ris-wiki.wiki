@@ -14,6 +14,8 @@ Toxotai (archers) were recruited from the lower classes and poorer citizens of G
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ Toxotai (archers) were recruited from the lower classes and poorer citizens of G
 | Recruitment cost | 2,262 dn | `██████····` 59% |
 | Upkeep per turn | 552 dn | `███·······` 28% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

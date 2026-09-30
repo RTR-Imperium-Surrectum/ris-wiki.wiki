@@ -12,6 +12,8 @@ Akontistai were recruited from both the poorer, hilly areas of Greece, the poore
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Akontistai were recruited from both the poorer, hilly areas of Greece, the poore
 | Recruitment cost | 804 dn | `█·········` 1% |
 | Upkeep per turn | 294 dn | `█·········` 8% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

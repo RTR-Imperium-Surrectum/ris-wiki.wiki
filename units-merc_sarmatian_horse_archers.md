@@ -14,6 +14,8 @@ Sarmatians are superb horse archers, well able to inflict losses as they harass 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ Sarmatians are superb horse archers, well able to inflict losses as they harass 
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
 | Upkeep per turn | 707 dn | `███████···` 67% |
+
+</div>
 
 ### Weapons
 

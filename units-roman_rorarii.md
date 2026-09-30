@@ -26,6 +26,8 @@ There have also been attempts to connect the infantry types of the manipular bat
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ There have also been attempts to connect the infantry types of the manipular bat
 | Recruitment cost | 804 dn | `█·········` 1% |
 | Upkeep per turn | 294 dn | `█·········` 8% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

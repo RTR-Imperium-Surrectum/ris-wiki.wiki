@@ -30,6 +30,8 @@ Remarkably, the motif on the coins of Selge (and Aspendos) is a slinger (Stater 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -45,6 +47,8 @@ Remarkably, the motif on the coins of Selge (and Aspendos) is a slinger (Stater 
 | Recruitment cost | 1,845 dn | `████······` 41% |
 | Upkeep per turn | 675 dn | `██████····` 60% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

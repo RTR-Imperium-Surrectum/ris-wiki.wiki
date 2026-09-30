@@ -20,6 +20,8 @@ The Bessian Swordsmen are equipped like the warriors on the Kazanlak tomb corrid
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ The Bessian Swordsmen are equipped like the warriors on the Kazanlak tomb corrid
 | Recruitment cost | 1,626 dn | `███·······` 26% |
 | Upkeep per turn | 595 dn | `████······` 39% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

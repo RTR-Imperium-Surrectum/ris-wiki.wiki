@@ -22,6 +22,8 @@ How long machimoi served as archers for the Ptolemies is debatable. While Egypti
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ How long machimoi served as archers for the Ptolemies is debatable. While Egypti
 | Recruitment cost | 1,510 dn | `██········` 18% |
 | Upkeep per turn | 553 dn | `███·······` 29% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

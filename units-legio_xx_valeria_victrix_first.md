@@ -12,6 +12,8 @@ Legio XX Valeria Victrix was probably raised by Augustus sometime after 31 BC. I
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ Legio XX Valeria Victrix was probably raised by Augustus sometime after 31 BC. I
 | Recruitment cost | 3,028 dn | `████████··` 83% |
 | Upkeep per turn | 1,108 dn | `█████████·` 93% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

@@ -30,6 +30,8 @@ The more unique features for this unit are their shield and the sword, as they b
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -45,6 +47,8 @@ The more unique features for this unit are their shield and the sword, as they b
 | Recruitment cost | 1,787 dn | `████······` 35% |
 | Upkeep per turn | 654 dn | `█████·····` 53% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

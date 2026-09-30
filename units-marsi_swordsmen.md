@@ -34,6 +34,8 @@ The establishment of municipia initiated a period of rapid economic growth and a
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -49,6 +51,8 @@ The establishment of municipia initiated a period of rapid economic growth and a
 | Recruitment cost | 2,085 dn | `█████·····` 53% |
 | Upkeep per turn | 763 dn | `███████···` 74% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

@@ -12,6 +12,8 @@ The infamous Harian terrors of the night. Weapons, shields and bodies painted pi
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The infamous Harian terrors of the night. Weapons, shields and bodies painted pi
 | Recruitment cost | 1,631 dn | `███·······` 26% |
 | Upkeep per turn | 597 dn | `████······` 40% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

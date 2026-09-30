@@ -14,6 +14,8 @@ These men come from the heart of the mountains around Armenia. They are armed wi
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ These men come from the heart of the mountains around Armenia. They are armed wi
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
 | Upkeep per turn | 544 dn | `███·······` 25% |
+
+</div>
 
 ### Weapons
 

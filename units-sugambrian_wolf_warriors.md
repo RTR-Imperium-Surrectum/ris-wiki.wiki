@@ -12,6 +12,8 @@ Tacitus has left the only known written description of Germanic warriors dressed
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Tacitus has left the only known written description of Germanic warriors dressed
 | Recruitment cost | 1,982 dn | `█████·····` 49% |
 | Upkeep per turn | 725 dn | `███████···` 69% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

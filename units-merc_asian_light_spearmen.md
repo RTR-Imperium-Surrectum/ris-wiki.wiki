@@ -14,6 +14,8 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ The people of Western Asia are diverse, numerous, and fierce, and have a long tr
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
 | Upkeep per turn | 542 dn | `███·······` 25% |
+
+</div>
 
 ### Weapons
 

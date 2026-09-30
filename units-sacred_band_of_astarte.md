@@ -12,6 +12,8 @@ The Sacred Band Cavalry were modelled on the heavy cavalry of Alexander the Grea
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ The Sacred Band Cavalry were modelled on the heavy cavalry of Alexander the Grea
 | Recruitment cost | 2,997 dn | `████████··` 83% |
 | Upkeep per turn | 1,207 dn | `██████████` 95% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

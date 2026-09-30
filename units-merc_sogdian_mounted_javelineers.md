@@ -14,6 +14,8 @@ These are low-tier light cavalry, but their speed makes them perfect for harassi
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ These are low-tier light cavalry, but their speed makes them perfect for harassi
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 567 dn | `███·······` 32% |
+
+</div>
 
 ### Weapons
 

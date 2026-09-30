@@ -24,6 +24,8 @@ That the institution of the epilektoi remained intact for a long time is demonst
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ That the institution of the epilektoi remained intact for a long time is demonst
 | Recruitment cost | 2,030 dn | `█████·····` 51% |
 | Upkeep per turn | 743 dn | `███████···` 72% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

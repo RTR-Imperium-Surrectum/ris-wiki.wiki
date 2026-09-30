@@ -12,6 +12,8 @@ The Prodromoi or ‘scouts’ were a generic type of cavalry, commonly found thr
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ The Prodromoi or ‘scouts’ were a generic type of cavalry, commonly found thr
 | Recruitment cost | 1,343 dn | `█·········` 11% |
 | Upkeep per turn | 541 dn | `███·······` 25% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

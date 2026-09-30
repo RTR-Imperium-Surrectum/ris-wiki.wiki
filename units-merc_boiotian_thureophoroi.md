@@ -14,6 +14,8 @@ These Boiotian Hoplites have become Thureophoroi by virtue of adopting the Thure
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ These Boiotian Hoplites have become Thureophoroi by virtue of adopting the Thure
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 656 dn | `█████·····` 53% |
+
+</div>
 
 ### Weapons
 

@@ -12,6 +12,8 @@ Before the Peace of Apameia in 188 BC the military power of the Attalid kingdom 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ Before the Peace of Apameia in 188 BC the military power of the Attalid kingdom 
 | Recruitment cost | 1,843 dn | `████······` 41% |
 | Upkeep per turn | 675 dn | `██████····` 60% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

@@ -22,6 +22,8 @@ A more impressive force of Romanised infantry was raised by Mithridates around 7
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ A more impressive force of Romanised infantry was raised by Mithridates around 7
 | Recruitment cost | 2,246 dn | `██████····` 59% |
 | Upkeep per turn | 822 dn | `████████··` 79% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

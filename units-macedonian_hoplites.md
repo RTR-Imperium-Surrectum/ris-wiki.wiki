@@ -20,6 +20,8 @@ Hoplite’s principal weapon was the thrusting spear (dory), eight to nine feet 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ Hoplite’s principal weapon was the thrusting spear (dory), eight to nine feet 
 | Recruitment cost | 1,619 dn | `███·······` 25% |
 | Upkeep per turn | 593 dn | `████······` 38% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

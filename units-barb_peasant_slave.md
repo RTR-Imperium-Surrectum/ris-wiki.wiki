@@ -12,6 +12,8 @@ A mob of people angry at the incompetence of the powers that be, and seeking to 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ A mob of people angry at the incompetence of the powers that be, and seeking to 
 | Recruitment cost | 460,594 dn | `██████████` 100% |
 | Upkeep per turn | 0 dn | `█·········` 0% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

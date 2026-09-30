@@ -12,6 +12,8 @@ Chosen archers are highly prized for their superior skills in war. They are the 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Chosen archers are highly prized for their superior skills in war. They are the 
 | Recruitment cost | 1,854 dn | `████······` 42% |
 | Upkeep per turn | 679 dn | `██████····` 62% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

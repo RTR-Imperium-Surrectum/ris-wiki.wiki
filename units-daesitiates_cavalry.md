@@ -30,6 +30,8 @@ Daesitiates Cavalry have the honour of being one of the few Illyrian cavalry uni
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -45,6 +47,8 @@ Daesitiates Cavalry have the honour of being one of the few Illyrian cavalry uni
 | Recruitment cost | 1,112 dn | `█·········` 6% |
 | Upkeep per turn | 448 dn | `██········` 17% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

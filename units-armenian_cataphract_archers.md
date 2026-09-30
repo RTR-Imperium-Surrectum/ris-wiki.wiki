@@ -12,6 +12,8 @@ Cataphract archers are very heavily armoured, but slow, horse-archers that are a
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ Cataphract archers are very heavily armoured, but slow, horse-archers that are a
 | Recruitment cost | 3,844 dn | `█████████·` 91% |
 | Upkeep per turn | 1,548 dn | `██████████` 99% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

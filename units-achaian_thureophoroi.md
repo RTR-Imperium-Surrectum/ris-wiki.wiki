@@ -26,6 +26,8 @@ Therefore, these men are equipped with normal-sized Thureos shields, javelins an
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ Therefore, these men are equipped with normal-sized Thureos shields, javelins an
 | Recruitment cost | 1,909 dn | `█████·····` 45% |
 | Upkeep per turn | 699 dn | `███████···` 65% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

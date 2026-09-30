@@ -14,6 +14,8 @@ If the Scythians are the greatest of all men - and who can deny that? - Then the
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ If the Scythians are the greatest of all men - and who can deny that? - Then the
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 704 dn | `███████···` 66% |
+
+</div>
 
 ### Weapons
 

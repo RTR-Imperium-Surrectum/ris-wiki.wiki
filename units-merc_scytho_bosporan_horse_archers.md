@@ -26,6 +26,8 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -39,6 +41,8 @@ Since horses were expensive, even in nomadic societies, many members of the cava
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 1,086 dn | `█████████·` 92% |
+
+</div>
 
 ### Weapons
 

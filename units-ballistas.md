@@ -12,6 +12,8 @@ A Ballista is a sinew-powered weapon that looks like an enormous crossbow. It ha
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 12 | `█·········` 6% |
@@ -27,6 +29,8 @@ A Ballista is a sinew-powered weapon that looks like an enormous crossbow. It ha
 | Recruitment cost | 1,797 dn | `████······` 37% |
 | Upkeep per turn | 658 dn | `██████····` 55% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -38,6 +38,8 @@ In this context, it may come as no surprise that Nikomedes’ soldiers, too, beg
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -51,6 +53,8 @@ In this context, it may come as no surprise that Nikomedes’ soldiers, too, beg
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 595 dn | `████······` 39% |
+
+</div>
 
 ### Weapons
 

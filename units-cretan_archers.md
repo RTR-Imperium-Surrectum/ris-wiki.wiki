@@ -24,6 +24,8 @@ Cretan archers were popular mercenaries throughout antiquity and beyond. They ar
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Cretan archers were popular mercenaries throughout antiquity and beyond. They ar
 | Recruitment cost | 1,808 dn | `████······` 38% |
 | Upkeep per turn | 662 dn | `██████····` 56% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

@@ -26,6 +26,8 @@ Cilician units use oxhide for their shields. The Cilicians lived in two differen
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Cilician units use oxhide for their shields. The Cilicians lived in two differen
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Trained | |
 | Upkeep per turn | 588 dn | `████······` 37% |
+
+</div>
 
 ### Weapons
 

@@ -26,6 +26,8 @@ Mysian mercenaries were also hired by the Antigonid kings, as is implied by Plut
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ Mysian mercenaries were also hired by the Antigonid kings, as is implied by Plut
 | Recruitment cost | 1,255 dn | `█·········` 9% |
 | Upkeep per turn | 459 dn | `██········` 18% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

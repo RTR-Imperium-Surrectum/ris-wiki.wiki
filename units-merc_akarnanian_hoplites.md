@@ -28,6 +28,8 @@ The classical Akarnanians were excellent fighters and long held on to the old cu
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ The classical Akarnanians were excellent fighters and long held on to the old cu
 | Discipline | Low | |
 | Training | Highly trained | |
 | Upkeep per turn | 593 dn | `████······` 38% |
+
+</div>
 
 ### Weapons
 

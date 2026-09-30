@@ -14,6 +14,8 @@ The Xystophoroi are a heavy cavalry unit named after their iconic weapon, the Xy
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -29,6 +31,8 @@ The Xystophoroi are a heavy cavalry unit named after their iconic weapon, the Xy
 | Recruitment cost | 2,107 dn | `█████·····` 54% |
 | Upkeep per turn | 848 dn | `████████··` 81% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

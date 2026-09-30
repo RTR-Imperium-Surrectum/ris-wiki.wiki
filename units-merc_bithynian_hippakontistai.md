@@ -24,6 +24,8 @@ The Galatians would go on and take a part of Phrygia for themselves, but that is
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -37,6 +39,8 @@ The Galatians would go on and take a part of Phrygia for themselves, but that is
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 548 dn | `███·······` 27% |
+
+</div>
 
 ### Weapons
 

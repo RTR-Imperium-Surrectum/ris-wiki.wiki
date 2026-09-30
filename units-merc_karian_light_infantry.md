@@ -20,6 +20,8 @@ Karians continued to emigrate to Egypt for pay and land (see e.g. Polyb. V, 36, 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -33,6 +35,8 @@ Karians continued to emigrate to Egypt for pay and land (see e.g. Polyb. V, 36, 
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 593 dn | `████······` 38% |
+
+</div>
 
 ### Weapons
 

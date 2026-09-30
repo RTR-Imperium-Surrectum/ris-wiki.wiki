@@ -24,6 +24,8 @@ The prowess of Cappadocian horsemen was demonstrated on battlefields all over th
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -37,6 +39,8 @@ The prowess of Cappadocian horsemen was demonstrated on battlefields all over th
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
 | Upkeep per turn | 546 dn | `███·······` 26% |
+
+</div>
 
 ### Weapons
 

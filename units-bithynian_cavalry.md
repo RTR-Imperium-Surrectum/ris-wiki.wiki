@@ -22,6 +22,8 @@ During these campaigns, Bithynian cavalry would have been most useful for both Z
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -37,6 +39,8 @@ During these campaigns, Bithynian cavalry would have been most useful for both Z
 | Recruitment cost | 2,029 dn | `█████·····` 51% |
 | Upkeep per turn | 817 dn | `████████··` 79% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

@@ -14,6 +14,8 @@ These Macedonian-style phalangites have replaced the Hoplites in the Boiotian ar
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -29,6 +31,8 @@ These Macedonian-style phalangites have replaced the Hoplites in the Boiotian ar
 | Recruitment cost | 2,014 dn | `█████·····` 50% |
 | Upkeep per turn | 737 dn | `███████···` 71% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

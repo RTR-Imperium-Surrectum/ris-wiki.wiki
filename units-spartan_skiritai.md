@@ -12,6 +12,8 @@ The Skiritai were Arcadian Perioikoi from a small strip of land called Skiritis 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Skiritai were Arcadian Perioikoi from a small strip of land called Skiritis 
 | Recruitment cost | 1,737 dn | `███·······` 33% |
 | Upkeep per turn | 636 dn | `█████·····` 50% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

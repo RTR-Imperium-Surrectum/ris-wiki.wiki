@@ -12,6 +12,8 @@ Antigonid generals are accompanied by their picked Hetairoi or ‘Companions’ 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -27,6 +29,8 @@ Antigonid generals are accompanied by their picked Hetairoi or ‘Companions’ 
 | Recruitment cost | 5,637 dn | `██████████` 98% |
 | Upkeep per turn | 94 dn | `█·········` 6% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

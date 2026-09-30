@@ -24,6 +24,8 @@ Both the Thracians’ (Xen. 7.4.1) and Bithynians’ (Hdt. 7.75) dress are descr
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Both the Thracians’ (Xen. 7.4.1) and Bithynians’ (Hdt. 7.75) dress are descr
 | Recruitment cost | 1,029 dn | `█·········` 5% |
 | Upkeep per turn | 377 dn | `█·········` 13% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

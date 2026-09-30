@@ -12,6 +12,8 @@ These formidable warriors are recruited from the Salluvii, a powerful tribe lead
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ These formidable warriors are recruited from the Salluvii, a powerful tribe lead
 | Recruitment cost | 1,974 dn | `█████·····` 48% |
 | Upkeep per turn | 722 dn | `███████···` 69% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

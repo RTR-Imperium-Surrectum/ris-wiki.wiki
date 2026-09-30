@@ -30,6 +30,8 @@ Massaliote and Roman history became closely intertwined. Justin, in the second c
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 20 | `█·········` 7% |
@@ -45,6 +47,8 @@ Massaliote and Roman history became closely intertwined. Justin, in the second c
 | Recruitment cost | 14,568 dn | `██████████` 100% |
 | Upkeep per turn | 200 dn | `█·········` 6% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

@@ -12,6 +12,8 @@ These warriors, known as Ambacti, were excellent swordsmen and feared throughout
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 20 | `█·········` 7% |
@@ -27,6 +29,8 @@ These warriors, known as Ambacti, were excellent swordsmen and feared throughout
 | Recruitment cost | 11,910 dn | `██████████` 99% |
 | Upkeep per turn | 163 dn | `█·········` 6% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

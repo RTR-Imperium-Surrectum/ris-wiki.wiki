@@ -14,6 +14,8 @@ Archaeological finds show that the Bosporan kingdom, like many other Hellenic st
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ Archaeological finds show that the Bosporan kingdom, like many other Hellenic st
 | Recruitment cost | 2,982 dn | `████████··` 83% |
 | Upkeep per turn | 728 dn | `███████···` 70% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

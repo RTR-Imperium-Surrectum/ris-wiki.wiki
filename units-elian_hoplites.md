@@ -22,6 +22,8 @@ No detailed description of the equipment of Elian Hoplites survives, but one can
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ No detailed description of the equipment of Elian Hoplites survives, but one can
 | Recruitment cost | 2,076 dn | `█████·····` 52% |
 | Upkeep per turn | 760 dn | `███████···` 73% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

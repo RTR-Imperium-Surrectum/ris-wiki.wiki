@@ -28,6 +28,8 @@ In this story, several moments of tension can be observed. First, some of the ma
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -43,6 +45,8 @@ In this story, several moments of tension can be observed. First, some of the ma
 | Recruitment cost | 2,094 dn | `█████·····` 53% |
 | Upkeep per turn | 766 dn | `███████···` 74% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

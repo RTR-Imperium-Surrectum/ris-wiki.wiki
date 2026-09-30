@@ -40,6 +40,8 @@ There is no doubt that Koans, Knidians, Rhodians or Carians, Doric and Ionian Gr
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -55,6 +57,8 @@ There is no doubt that Koans, Knidians, Rhodians or Carians, Doric and Ionian Gr
 | Recruitment cost | 1,595 dn | `██········` 24% |
 | Upkeep per turn | 584 dn | `████······` 36% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

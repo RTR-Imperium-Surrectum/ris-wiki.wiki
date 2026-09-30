@@ -12,6 +12,8 @@ A Celtic royal surrounds himself with fierce warriors as a personal guard. These
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -27,6 +29,8 @@ A Celtic royal surrounds himself with fierce warriors as a personal guard. These
 | Recruitment cost | 4,864 dn | `██████████` 96% |
 | Upkeep per turn | 73 dn | `█·········` 3% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

@@ -14,6 +14,8 @@ The Bellovaci are among the greatest warriors of the Belgae confederation. Due t
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Bellovaci are among the greatest warriors of the Belgae confederation. Due t
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 574 dn | `███·······` 34% |
+
+</div>
 
 ### Weapons
 

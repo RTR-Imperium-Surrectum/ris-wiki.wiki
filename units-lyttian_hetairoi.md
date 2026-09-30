@@ -34,6 +34,8 @@ Lyttos’ proclaimed kinship with Sparta was an important factor in the city’s
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -49,6 +51,8 @@ Lyttos’ proclaimed kinship with Sparta was an important factor in the city’s
 | Recruitment cost | 3,067 dn | `█████████·` 85% |
 | Upkeep per turn | 1,235 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

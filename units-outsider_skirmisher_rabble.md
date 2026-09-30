@@ -12,6 +12,8 @@ Outsider skirmish rabble lacks any defensive equipment and their only offensive 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Outsider skirmish rabble lacks any defensive equipment and their only offensive 
 | Recruitment cost | 829 dn | `█·········` 3% |
 | Upkeep per turn | 303 dn | `█·········` 10% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

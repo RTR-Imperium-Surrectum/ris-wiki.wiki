@@ -22,6 +22,8 @@ While the Etruscan aristocracy celebrated their social distinction through intri
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ While the Etruscan aristocracy celebrated their social distinction through intri
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
 | Upkeep per turn | 531 dn | `██········` 24% |
+
+</div>
 
 ### Weapons
 

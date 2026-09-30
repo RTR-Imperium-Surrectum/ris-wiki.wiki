@@ -14,6 +14,8 @@ Sakae were the name given to many tribes, the vast majority of which were locate
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ Sakae were the name given to many tribes, the vast majority of which were locate
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 741 dn | `███████···` 71% |
+
+</div>
 
 ### Weapons
 

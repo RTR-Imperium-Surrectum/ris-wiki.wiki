@@ -12,6 +12,8 @@ Legio II Augusta was levied by Gaius Vibius Pansa Caetronianus in 43 BC, and sti
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ Legio II Augusta was levied by Gaius Vibius Pansa Caetronianus in 43 BC, and sti
 | Recruitment cost | 2,845 dn | `████████··` 79% |
 | Upkeep per turn | 1,041 dn | `█████████·` 90% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

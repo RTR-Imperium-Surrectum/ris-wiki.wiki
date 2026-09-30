@@ -12,6 +12,8 @@ Dacians are good horse archers, well able to inflict losses as they harass enemi
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ Dacians are good horse archers, well able to inflict losses as they harass enemi
 | Recruitment cost | 1,987 dn | `█████·····` 49% |
 | Upkeep per turn | 800 dn | `████████··` 77% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

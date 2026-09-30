@@ -24,6 +24,8 @@ Archaeological finds reveal further information about Etruscan skirmishers: a th
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Archaeological finds reveal further information about Etruscan skirmishers: a th
 | Recruitment cost | 733 dn | `█·········` 1% |
 | Upkeep per turn | 268 dn | `█·········` 7% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

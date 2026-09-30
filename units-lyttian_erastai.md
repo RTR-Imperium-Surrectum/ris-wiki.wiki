@@ -20,6 +20,8 @@ Since they trained while hunting, we have designed the agela as a mixed archer/l
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ Since they trained while hunting, we have designed the agela as a mixed archer/l
 | Recruitment cost | 1,388 dn | `█·········` 13% |
 | Upkeep per turn | 508 dn | `██········` 21% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -20,6 +20,8 @@ These Karians fight for whoever pays most. However, don't make the mistake of un
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ These Karians fight for whoever pays most. However, don't make the mistake of un
 | Recruitment cost | 2,141 dn | `██████····` 55% |
 | Upkeep per turn | 784 dn | `████████··` 75% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

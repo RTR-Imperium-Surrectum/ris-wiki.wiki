@@ -12,6 +12,8 @@ Legio IV Scythica was a Roman legion levied by Mark Antony around 42 BC, for his
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ Legio IV Scythica was a Roman legion levied by Mark Antony around 42 BC, for his
 | Recruitment cost | 3,028 dn | `████████··` 83% |
 | Upkeep per turn | 1,108 dn | `█████████·` 93% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

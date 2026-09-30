@@ -20,6 +20,8 @@ During the 4th century BC, the Bosporan Kingdom was ruled by the Spartokid dynas
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -35,6 +37,8 @@ During the 4th century BC, the Bosporan Kingdom was ruled by the Spartokid dynas
 | Recruitment cost | 1,604 dn | `███·······` 25% |
 | Upkeep per turn | 646 dn | `█████·····` 51% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

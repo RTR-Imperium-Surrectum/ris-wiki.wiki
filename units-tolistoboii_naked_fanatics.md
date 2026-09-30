@@ -12,6 +12,8 @@ These men disdain the use of armour, preferring instead to place their lives in 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ These men disdain the use of armour, preferring instead to place their lives in 
 | Recruitment cost | 1,898 dn | `████······` 44% |
 | Upkeep per turn | 695 dn | `██████····` 64% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

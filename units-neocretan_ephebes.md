@@ -24,6 +24,8 @@ There are only two things we can rather safely deduce from it all. Firstly, at R
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ There are only two things we can rather safely deduce from it all. Firstly, at R
 | Recruitment cost | 1,373 dn | `█·········` 12% |
 | Upkeep per turn | 503 dn | `██········` 21% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

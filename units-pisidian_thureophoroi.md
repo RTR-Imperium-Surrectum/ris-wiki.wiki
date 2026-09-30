@@ -24,6 +24,8 @@ Aside from the stelae of Saettas and Dioskourides, the soldier list from Ras Hab
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Aside from the stelae of Saettas and Dioskourides, the soldier list from Ras Hab
 | Recruitment cost | 1,605 dn | `███·······` 25% |
 | Upkeep per turn | 587 dn | `████······` 37% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

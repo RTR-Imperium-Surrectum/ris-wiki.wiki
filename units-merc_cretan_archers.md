@@ -14,6 +14,8 @@ By far the most famous of Greek archers, the Cretan Archers are renowned as spec
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ By far the most famous of Greek archers, the Cretan Archers are renowned as spec
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 662 dn | `██████····` 56% |
+
+</div>
 
 ### Weapons
 

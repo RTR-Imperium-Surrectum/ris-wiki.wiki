@@ -22,6 +22,8 @@ The equipment of the Machairophoroi was provided by the Ptolemaic state (Polyb. 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -37,6 +39,8 @@ The equipment of the Machairophoroi was provided by the Ptolemaic state (Polyb. 
 | Recruitment cost | 1,576 dn | `██········` 23% |
 | Upkeep per turn | 577 dn | `████······` 35% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

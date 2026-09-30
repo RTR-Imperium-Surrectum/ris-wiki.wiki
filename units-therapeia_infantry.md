@@ -20,6 +20,8 @@ These professional soldiers are able to guard the flanks of the royal army in ba
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ These professional soldiers are able to guard the flanks of the royal army in ba
 | Recruitment cost | 2,340 dn | `██████····` 63% |
 | Upkeep per turn | 856 dn | `████████··` 83% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

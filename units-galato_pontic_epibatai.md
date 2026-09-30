@@ -24,6 +24,8 @@ These Galato-Pontic Epibatai (marines) have been equipped with little body armou
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ These Galato-Pontic Epibatai (marines) have been equipped with little body armou
 | Recruitment cost | 1,819 dn | `████······` 39% |
 | Upkeep per turn | 666 dn | `██████····` 57% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

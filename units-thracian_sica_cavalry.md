@@ -20,6 +20,8 @@ The adoption of the thureos (oblong shield) must have happened before the Celtic
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -35,6 +37,8 @@ The adoption of the thureos (oblong shield) must have happened before the Celtic
 | Recruitment cost | 1,785 dn | `████······` 35% |
 | Upkeep per turn | 719 dn | `███████···` 68% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

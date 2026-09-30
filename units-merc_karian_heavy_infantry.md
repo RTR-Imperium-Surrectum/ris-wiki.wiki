@@ -22,6 +22,8 @@ These Karians fight for whoever pays most. However, don't make the mistake of un
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ These Karians fight for whoever pays most. However, don't make the mistake of un
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 784 dn | `████████··` 75% |
+
+</div>
 
 ### Weapons
 

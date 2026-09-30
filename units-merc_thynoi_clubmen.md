@@ -22,6 +22,8 @@ Though it is only a relatively short passage in the source, it shows how dangero
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -37,6 +39,8 @@ Though it is only a relatively short passage in the source, it shows how dangero
 | Recruitment cost | 2,278 dn | `██████····` 60% |
 | Upkeep per turn | 556 dn | `███·······` 29% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

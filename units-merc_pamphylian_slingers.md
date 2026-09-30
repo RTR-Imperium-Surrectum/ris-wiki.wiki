@@ -22,6 +22,8 @@ Compared to their neighbours, as represented by the Selgian Slingers unit, in ou
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ Compared to their neighbours, as represented by the Selgian Slingers unit, in ou
 | Discipline | Low | |
 | Training | Untrained | |
 | Upkeep per turn | 498 dn | `██········` 20% |
+
+</div>
 
 ### Weapons
 

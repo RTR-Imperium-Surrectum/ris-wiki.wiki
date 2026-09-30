@@ -12,6 +12,8 @@ Tacitus described the Chatti as being remarkable for their exceptionally well-or
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Tacitus described the Chatti as being remarkable for their exceptionally well-or
 | Recruitment cost | 1,884 dn | `████······` 43% |
 | Upkeep per turn | 690 dn | `██████····` 63% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

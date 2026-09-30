@@ -24,6 +24,8 @@ Despite extensive military service, the Vestini suffered military subordination,
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Despite extensive military service, the Vestini suffered military subordination,
 | Recruitment cost | 1,658 dn | `███·······` 29% |
 | Upkeep per turn | 607 dn | `████······` 44% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

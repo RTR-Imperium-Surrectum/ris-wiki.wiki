@@ -20,6 +20,8 @@ In its early phase, the Greek citizens of Ankon could perhaps have armed themsel
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ In its early phase, the Greek citizens of Ankon could perhaps have armed themsel
 | Recruitment cost | 1,447 dn | `██········` 15% |
 | Upkeep per turn | 530 dn | `██········` 24% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

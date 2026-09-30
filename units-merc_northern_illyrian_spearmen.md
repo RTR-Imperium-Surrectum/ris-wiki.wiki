@@ -22,6 +22,8 @@ Northern Illyrian Spearmen have a strong, 2-2.5 metre spear named a Sibyna, whic
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ Northern Illyrian Spearmen have a strong, 2-2.5 metre spear named a Sibyna, whic
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 600 dn | `████······` 41% |
+
+</div>
 
 ### Weapons
 

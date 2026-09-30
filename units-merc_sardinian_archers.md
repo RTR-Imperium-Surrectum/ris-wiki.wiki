@@ -14,6 +14,8 @@ The Sardi tribes were the fiercely independent, indigenous inhabitants of Sardin
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Sardi tribes were the fiercely independent, indigenous inhabitants of Sardin
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 536 dn | `██········` 24% |
+
+</div>
 
 ### Weapons
 

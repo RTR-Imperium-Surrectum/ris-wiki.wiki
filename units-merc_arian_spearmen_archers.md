@@ -14,6 +14,8 @@ The Arians are situated just to the west of Bactria and are an Iranian people th
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Arians are situated just to the west of Bactria and are an Iranian people th
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 564 dn | `███·······` 31% |
+
+</div>
 
 ### Weapons
 

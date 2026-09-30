@@ -12,6 +12,8 @@ Archers are rightly feared for the casualties they can inflict, but they are vul
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Archers are rightly feared for the casualties they can inflict, but they are vul
 | Recruitment cost | 1,425 dn | `█·········` 14% |
 | Upkeep per turn | 522 dn | `██········` 23% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

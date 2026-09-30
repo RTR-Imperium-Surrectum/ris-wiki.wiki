@@ -20,6 +20,8 @@ Southern Illyrian Skirmishers are herders, shepherds, and hunters, so wear simpl
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ Southern Illyrian Skirmishers are herders, shepherds, and hunters, so wear simpl
 | Recruitment cost | 1,020 dn | `█·········` 5% |
 | Upkeep per turn | 373 dn | `█·········` 12% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

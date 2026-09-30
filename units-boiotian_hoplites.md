@@ -24,6 +24,8 @@ Protected by scale armour and Linothorakes, these Hoplites wear a heavy Aspis de
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Protected by scale armour and Linothorakes, these Hoplites wear a heavy Aspis de
 | Recruitment cost | 1,859 dn | `████······` 42% |
 | Upkeep per turn | 680 dn | `██████····` 62% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

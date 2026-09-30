@@ -12,6 +12,8 @@ The Caetra Falcata were light infantry found throughout Iberia; they were quick 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Caetra Falcata were light infantry found throughout Iberia; they were quick 
 | Recruitment cost | 1,562 dn | `██········` 22% |
 | Upkeep per turn | 572 dn | `███·······` 34% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

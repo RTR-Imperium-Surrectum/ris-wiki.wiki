@@ -14,6 +14,8 @@ The Principes were armed similarly to the Hastati who, traditionally, deployed i
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ The Principes were armed similarly to the Hastati who, traditionally, deployed i
 | Recruitment cost | 1,552 dn | `██········` 21% |
 | Upkeep per turn | 568 dn | `███·······` 33% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

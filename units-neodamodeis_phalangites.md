@@ -14,6 +14,8 @@ Made up of a plethora of new citizens, the Spartan phalanx is the definite symbo
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -29,6 +31,8 @@ Made up of a plethora of new citizens, the Spartan phalanx is the definite symbo
 | Recruitment cost | 1,955 dn | `█████·····` 48% |
 | Upkeep per turn | 716 dn | `███████···` 68% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

@@ -12,6 +12,8 @@ Rhodes was one of the major and most successful naval powers of the Hellenistic 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Rhodes was one of the major and most successful naval powers of the Hellenistic 
 | Recruitment cost | 1,908 dn | `█████·····` 45% |
 | Upkeep per turn | 698 dn | `██████····` 64% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

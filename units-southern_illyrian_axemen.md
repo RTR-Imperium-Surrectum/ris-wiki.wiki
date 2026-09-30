@@ -20,6 +20,8 @@ As for the thureos shield, we know that the Southern Illyrians would have been f
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ As for the thureos shield, we know that the Southern Illyrians would have been f
 | Recruitment cost | 1,678 dn | `███·······` 31% |
 | Upkeep per turn | 614 dn | `█████·····` 47% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

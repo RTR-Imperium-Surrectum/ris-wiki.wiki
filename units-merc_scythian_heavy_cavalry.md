@@ -14,6 +14,8 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ Scythia is frequently mistaken as a nation comprised of primitive nomads from th
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Upkeep per turn | 1,237 dn | `██████████` 96% |
+
+</div>
 
 ### Weapons
 

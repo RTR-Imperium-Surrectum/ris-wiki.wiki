@@ -28,6 +28,8 @@ Our Phrygian spearmen thus resemble the Paphlagonian units in some aspects. The 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -41,6 +43,8 @@ Our Phrygian spearmen thus resemble the Paphlagonian units in some aspects. The 
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
 | Upkeep per turn | 544 dn | `███·······` 25% |
+
+</div>
 
 ### Weapons
 

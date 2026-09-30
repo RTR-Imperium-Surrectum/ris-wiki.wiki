@@ -20,6 +20,8 @@ Some scholars even argue that Macedonian military tactics were used in central A
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -35,6 +37,8 @@ Some scholars even argue that Macedonian military tactics were used in central A
 | Recruitment cost | 2,007 dn | `█████·····` 50% |
 | Upkeep per turn | 735 dn | `███████···` 70% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

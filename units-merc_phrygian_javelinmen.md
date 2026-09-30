@@ -22,6 +22,8 @@ Our Phrygian javelinmen represent the equipment with short spears and javelins d
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ Our Phrygian javelinmen represent the equipment with short spears and javelins d
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
 | Upkeep per turn | 299 dn | `█·········` 9% |
+
+</div>
 
 ### Weapons
 

@@ -18,6 +18,8 @@ The Odrysian cavalry, fighting as hippakontistai, was armed with javelins of cor
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -33,6 +35,8 @@ The Odrysian cavalry, fighting as hippakontistai, was armed with javelins of cor
 | Recruitment cost | 1,340 dn | `█·········` 11% |
 | Upkeep per turn | 539 dn | `██········` 24% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

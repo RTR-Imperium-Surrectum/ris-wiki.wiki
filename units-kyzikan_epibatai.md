@@ -26,6 +26,8 @@ Superior organisation, superior defences, and superior experience in naval siege
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ Superior organisation, superior defences, and superior experience in naval siege
 | Recruitment cost | 1,939 dn | `█████·····` 47% |
 | Upkeep per turn | 710 dn | `███████···` 67% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

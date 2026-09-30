@@ -22,6 +22,8 @@ At last, a few words on the word ‘hypaspistos’ itself. It can be presumed to
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ At last, a few words on the word ‘hypaspistos’ itself. It can be presumed to
 | Recruitment cost | 2,348 dn | `██████····` 63% |
 | Upkeep per turn | 859 dn | `████████··` 83% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

@@ -12,6 +12,8 @@ Sarmatians are superb horse archers, well able to inflict losses as they harass 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ Sarmatians are superb horse archers, well able to inflict losses as they harass 
 | Recruitment cost | 1,755 dn | `███·······` 34% |
 | Upkeep per turn | 707 dn | `███████···` 67% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

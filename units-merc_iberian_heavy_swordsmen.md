@@ -14,6 +14,8 @@ The Iberian heavy spearmen were so named for their large oval scutarii shields a
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Iberian heavy spearmen were so named for their large oval scutarii shields a
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 613 dn | `█████·····` 46% |
+
+</div>
 
 ### Weapons
 

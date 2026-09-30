@@ -38,6 +38,8 @@ A big part of Olbia, especially along the Borysthenes river and the fish market,
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -53,6 +55,8 @@ A big part of Olbia, especially along the Borysthenes river and the fish market,
 | Recruitment cost | 1,436 dn | `█·········` 14% |
 | Upkeep per turn | 526 dn | `██········` 23% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

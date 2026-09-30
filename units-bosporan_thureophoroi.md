@@ -22,6 +22,8 @@ The thureophoroi in RIS wear Sarmatian or Greek clothes, inspired by the 3rd cen
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ The thureophoroi in RIS wear Sarmatian or Greek clothes, inspired by the 3rd cen
 | Recruitment cost | 1,668 dn | `███·······` 30% |
 | Upkeep per turn | 610 dn | `█████·····` 45% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

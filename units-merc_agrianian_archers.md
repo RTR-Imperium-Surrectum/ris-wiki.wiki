@@ -20,6 +20,8 @@ After not only repeatedly proving their worth but also excelling at the tasks an
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -33,6 +35,8 @@ After not only repeatedly proving their worth but also excelling at the tasks an
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 594 dn | `████······` 39% |
+
+</div>
 
 ### Weapons
 

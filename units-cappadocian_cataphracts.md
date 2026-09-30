@@ -22,6 +22,8 @@ In this late phase of Cappadocian history, the royal army was heavily influenced
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -37,6 +39,8 @@ In this late phase of Cappadocian history, the royal army was heavily influenced
 | Recruitment cost | 3,061 dn | `█████████·` 85% |
 | Upkeep per turn | 1,232 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

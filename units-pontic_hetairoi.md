@@ -24,6 +24,8 @@ Little is known about Pontic cavalry and its equipment in this period. Contempor
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -39,6 +41,8 @@ Little is known about Pontic cavalry and its equipment in this period. Contempor
 | Recruitment cost | 2,691 dn | `████████··` 76% |
 | Upkeep per turn | 1,083 dn | `█████████·` 92% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

@@ -22,6 +22,8 @@ The existing evidence led us to design the following equipment for the Olbiopoli
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ The existing evidence led us to design the following equipment for the Olbiopoli
 | Recruitment cost | 1,551 dn | `██········` 21% |
 | Upkeep per turn | 568 dn | `███·······` 33% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

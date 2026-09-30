@@ -14,6 +14,8 @@ From the hills and valleys of Hyrkania ride these tough light cavalry, ideally s
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ From the hills and valleys of Hyrkania ride these tough light cavalry, ideally s
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 551 dn | `███·······` 28% |
+
+</div>
 
 ### Weapons
 

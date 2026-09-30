@@ -12,6 +12,8 @@ Ala IV Hispanorum Campagonvm Equestrvs was an auxiliary unit of cavalry of Roman
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ Ala IV Hispanorum Campagonvm Equestrvs was an auxiliary unit of cavalry of Roman
 | Recruitment cost | 2,604 dn | `███████···` 74% |
 | Upkeep per turn | 1,048 dn | `█████████·` 91% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

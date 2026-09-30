@@ -26,6 +26,8 @@ The Hippotrophoi are perfectly equipped to deliver a lethal charge on the battle
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -41,6 +43,8 @@ The Hippotrophoi are perfectly equipped to deliver a lethal charge on the battle
 | Recruitment cost | 2,491 dn | `███████···` 70% |
 | Upkeep per turn | 1,003 dn | `█████████·` 88% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

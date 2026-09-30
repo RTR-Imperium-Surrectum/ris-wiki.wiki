@@ -12,6 +12,8 @@ These wealthy noblemen form a heavily armoured and expensive cavalry unit that i
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ These wealthy noblemen form a heavily armoured and expensive cavalry unit that i
 | Recruitment cost | 3,033 dn | `█████████·` 85% |
 | Upkeep per turn | 1,221 dn | `██████████` 96% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

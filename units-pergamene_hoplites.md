@@ -18,6 +18,8 @@ Griffith (Mercenaries, 1935, pp. 171-176) argues how, in times of war, Pergamene
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -33,6 +35,8 @@ Griffith (Mercenaries, 1935, pp. 171-176) argues how, in times of war, Pergamene
 | Recruitment cost | 1,896 dn | `████······` 44% |
 | Upkeep per turn | 694 dn | `██████····` 64% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

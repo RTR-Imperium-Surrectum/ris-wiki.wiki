@@ -26,6 +26,8 @@ It then seems sensible enough to assume that, if Lycians fought the same way in 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ It then seems sensible enough to assume that, if Lycians fought the same way in 
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 572 dn | `███·······` 34% |
+
+</div>
 
 ### Weapons
 

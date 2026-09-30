@@ -22,6 +22,8 @@ Since they trained while hunting, we have designed the agela as a mixed archer/l
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ Since they trained while hunting, we have designed the agela as a mixed archer/l
 | Discipline | Low | |
 | Training | Untrained | |
 | Upkeep per turn | 508 dn | `██········` 21% |
+
+</div>
 
 ### Weapons
 

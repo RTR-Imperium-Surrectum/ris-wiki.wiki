@@ -14,6 +14,8 @@ Even if the sources do not quite specify from which social group these cavalryme
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ Even if the sources do not quite specify from which social group these cavalryme
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Highly trained | |
 | Upkeep per turn | 876 dn | `████████··` 84% |
+
+</div>
 
 ### Weapons
 

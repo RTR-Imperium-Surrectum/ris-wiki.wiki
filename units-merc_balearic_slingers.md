@@ -14,6 +14,8 @@ Balearic slingers were the finest slingers found in the western Mediterranean, r
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Balearic slingers were the finest slingers found in the western Mediterranean, r
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 658 dn | `██████····` 55% |
+
+</div>
 
 ### Weapons
 

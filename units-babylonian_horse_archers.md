@@ -12,6 +12,8 @@ The Babylonian Horse Archers are the richer, older aristocrats who can afford go
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ The Babylonian Horse Archers are the richer, older aristocrats who can afford go
 | Recruitment cost | 3,714 dn | `█████████·` 90% |
 | Upkeep per turn | 1,495 dn | `██████████` 99% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

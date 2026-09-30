@@ -14,6 +14,8 @@ Equipped after the Macedonian role model, the Achaian phalangites are well-armou
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -29,6 +31,8 @@ Equipped after the Macedonian role model, the Achaian phalangites are well-armou
 | Recruitment cost | 1,876 dn | `████······` 43% |
 | Upkeep per turn | 687 dn | `██████····` 63% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

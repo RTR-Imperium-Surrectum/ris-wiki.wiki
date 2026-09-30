@@ -14,6 +14,8 @@ Coming directly from the skilful trainers and veteran cavalry, the Treveri caval
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -27,6 +29,8 @@ Coming directly from the skilful trainers and veteran cavalry, the Treveri caval
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 760 dn | `███████···` 73% |
+
+</div>
 
 ### Weapons
 

@@ -16,6 +16,8 @@ These Libyan mercenaries are great skirmishers. They work well in rough terrain 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ These Libyan mercenaries are great skirmishers. They work well in rough terrain 
 | Discipline | Low | |
 | Training | Untrained | |
 | Upkeep per turn | 370 dn | `█·········` 12% |
+
+</div>
 
 ### Weapons
 

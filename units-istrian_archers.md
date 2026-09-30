@@ -26,6 +26,8 @@ Under Scythian, Sarmatian, and Getic influence, there is no doubt that the Istri
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ Under Scythian, Sarmatian, and Getic influence, there is no doubt that the Istri
 | Recruitment cost | 1,720 dn | `███·······` 32% |
 | Upkeep per turn | 630 dn | `█████·····` 49% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

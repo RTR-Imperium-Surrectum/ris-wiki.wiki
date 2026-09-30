@@ -14,6 +14,8 @@ These slingers are notorious for their deadly aim and thus both revered and drea
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ These slingers are notorious for their deadly aim and thus both revered and drea
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 648 dn | `█████·····` 52% |
+
+</div>
 
 ### Weapons
 

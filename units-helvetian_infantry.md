@@ -12,6 +12,8 @@ In 107 BC, influenced by reports of gold and plunder available in southern Gaul 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ In 107 BC, influenced by reports of gold and plunder available in southern Gaul 
 | Recruitment cost | 2,271 dn | `██████····` 60% |
 | Upkeep per turn | 831 dn | `████████··` 79% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

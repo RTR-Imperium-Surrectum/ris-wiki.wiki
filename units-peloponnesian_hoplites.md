@@ -14,6 +14,8 @@ By the Hellenistic period, the recruiting fields of these *mistophoroi *(literal
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -29,6 +31,8 @@ By the Hellenistic period, the recruiting fields of these *mistophoroi *(literal
 | Recruitment cost | 2,076 dn | `█████·····` 52% |
 | Upkeep per turn | 760 dn | `███████···` 73% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

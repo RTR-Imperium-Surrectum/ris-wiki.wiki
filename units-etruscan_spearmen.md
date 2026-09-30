@@ -20,6 +20,8 @@ Regarding this unit’s equipment, the ancient sources do not describe how Etrus
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -35,6 +37,8 @@ Regarding this unit’s equipment, the ancient sources do not describe how Etrus
 | Recruitment cost | 1,393 dn | `█·········` 13% |
 | Upkeep per turn | 510 dn | `██········` 21% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

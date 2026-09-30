@@ -14,6 +14,8 @@ Very much like other kings and generals who faced Rome, Mithridates VI of Pontos
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -29,6 +31,8 @@ Very much like other kings and generals who faced Rome, Mithridates VI of Pontos
 | Recruitment cost | 1,486 dn | `██········` 16% |
 | Upkeep per turn | 544 dn | `███·······` 25% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

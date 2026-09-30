@@ -12,6 +12,8 @@ This unit represents a mix of the average Ephebes, the Basilikoi Paidoi, and the
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ This unit represents a mix of the average Ephebes, the Basilikoi Paidoi, and the
 | Recruitment cost | 1,365 dn | `█·········` 12% |
 | Upkeep per turn | 550 dn | `███·······` 28% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

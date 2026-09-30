@@ -20,6 +20,8 @@ Light armour would also be a benefit for skirmishing and irregular warfare, whic
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -35,6 +37,8 @@ Light armour would also be a benefit for skirmishing and irregular warfare, whic
 | Recruitment cost | 1,500 dn | `██········` 17% |
 | Upkeep per turn | 604 dn | `████······` 43% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

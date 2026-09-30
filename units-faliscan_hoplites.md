@@ -24,6 +24,8 @@ While their independence ended and from then on, they remained subjects to Rome,
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ While their independence ended and from then on, they remained subjects to Rome,
 | Recruitment cost | 1,835 dn | `████······` 40% |
 | Upkeep per turn | 672 dn | `██████····` 59% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

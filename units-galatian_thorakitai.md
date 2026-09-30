@@ -12,6 +12,8 @@ The Galatian Thorakitai are heavily armoured infantry, recruited from the Galati
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ The Galatian Thorakitai are heavily armoured infantry, recruited from the Galati
 | Recruitment cost | 2,217 dn | `██████····` 57% |
 | Upkeep per turn | 811 dn | `████████··` 78% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

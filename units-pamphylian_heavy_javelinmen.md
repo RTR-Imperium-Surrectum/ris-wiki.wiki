@@ -22,6 +22,8 @@ Pamphylians are often mentioned as mercenaries or regional contingents in Hellen
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ Pamphylians are often mentioned as mercenaries or regional contingents in Hellen
 | Recruitment cost | 1,097 dn | `█·········` 6% |
 | Upkeep per turn | 402 dn | `██········` 15% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

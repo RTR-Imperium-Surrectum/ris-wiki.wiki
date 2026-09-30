@@ -12,6 +12,8 @@ Sources reveals little about Chaucian methods of warfare, but states that they w
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Sources reveals little about Chaucian methods of warfare, but states that they w
 | Recruitment cost | 1,631 dn | `███·······` 26% |
 | Upkeep per turn | 597 dn | `████······` 40% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

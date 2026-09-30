@@ -48,6 +48,8 @@ Kydonia fought many wars in its long history, and the most important element of 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -63,6 +65,8 @@ Kydonia fought many wars in its long history, and the most important element of 
 | Recruitment cost | 1,808 dn | `████······` 38% |
 | Upkeep per turn | 662 dn | `██████····` 56% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

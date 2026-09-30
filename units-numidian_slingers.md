@@ -12,6 +12,8 @@ Numidian Slingers were highly skilled missile troops but were at a huge disadvan
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -27,6 +29,8 @@ Numidian Slingers were highly skilled missile troops but were at a huge disadvan
 | Recruitment cost | 1,276 dn | `█·········` 10% |
 | Upkeep per turn | 467 dn | `██········` 19% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

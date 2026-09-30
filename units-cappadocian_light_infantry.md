@@ -20,6 +20,8 @@ As a basis for this unit’s equipment in RIS, finally, we might cite Herodotos,
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -35,6 +37,8 @@ As a basis for this unit’s equipment in RIS, finally, we might cite Herodotos,
 | Recruitment cost | 1,595 dn | `██········` 24% |
 | Upkeep per turn | 584 dn | `████······` 36% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

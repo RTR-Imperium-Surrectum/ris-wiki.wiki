@@ -24,6 +24,8 @@ As for the Labeataean Thureophoroi themselves, there is some interesting histori
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ As for the Labeataean Thureophoroi themselves, there is some interesting histori
 | Recruitment cost | 1,849 dn | `████······` 41% |
 | Upkeep per turn | 677 dn | `██████····` 61% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

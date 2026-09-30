@@ -18,6 +18,8 @@ In RIS, their armament includes machairas (‘machairophoroi’, i.e. sword bear
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -33,6 +35,8 @@ In RIS, their armament includes machairas (‘machairophoroi’, i.e. sword bear
 | Recruitment cost | 2,254 dn | `██████····` 59% |
 | Upkeep per turn | 825 dn | `████████··` 79% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

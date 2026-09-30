@@ -26,6 +26,8 @@ Rome only properly started to appreciate slingers once it expanded beyond the co
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -41,6 +43,8 @@ Rome only properly started to appreciate slingers once it expanded beyond the co
 | Recruitment cost | 712 dn | `█·········` 0% |
 | Upkeep per turn | 261 dn | `█·········` 7% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

@@ -24,6 +24,8 @@ Herodotus already talked of Scythian soldiers both mounted and on foot in the ea
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ Herodotus already talked of Scythian soldiers both mounted and on foot in the ea
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 606 dn | `████······` 43% |
+
+</div>
 
 ### Weapons
 

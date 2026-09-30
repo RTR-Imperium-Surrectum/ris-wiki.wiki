@@ -10,6 +10,8 @@ Macedonica with two C:s!
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -25,6 +27,8 @@ Macedonica with two C:s!
 | Recruitment cost | 2,643 dn | `███████···` 74% |
 | Upkeep per turn | 967 dn | `█████████·` 87% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

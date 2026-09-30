@@ -22,6 +22,8 @@ As mentioned previously, the Daesitiates have not left behind any particularly n
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ As mentioned previously, the Daesitiates have not left behind any particularly n
 | Recruitment cost | 1,812 dn | `████······` 38% |
 | Upkeep per turn | 663 dn | `██████····` 57% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

@@ -24,6 +24,8 @@ Polybios describes the division of the cavalry into Hipparchiai, Ilai and Oulamo
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 6 | `█·········` 0% |
@@ -39,6 +41,8 @@ Polybios describes the division of the cavalry into Hipparchiai, Ilai and Oulamo
 | Recruitment cost | 4,734 dn | `██████████` 95% |
 | Upkeep per turn | 71 dn | `█·········` 2% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

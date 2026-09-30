@@ -24,6 +24,8 @@ Throughout the 3rd and 2nd centuries BC, Cappadocian bowmen saw widespread usage
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -39,6 +41,8 @@ Throughout the 3rd and 2nd centuries BC, Cappadocian bowmen saw widespread usage
 | Recruitment cost | 1,143 dn | `█·········` 7% |
 | Upkeep per turn | 418 dn | `██········` 15% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

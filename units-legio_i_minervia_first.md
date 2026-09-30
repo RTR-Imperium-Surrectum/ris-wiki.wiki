@@ -12,6 +12,8 @@ Legio I Minervia was levied by emperor Domitian in 82, for the campaign against 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -27,6 +29,8 @@ Legio I Minervia was levied by emperor Domitian in 82, for the campaign against 
 | Recruitment cost | 3,107 dn | `█████████·` 86% |
 | Upkeep per turn | 1,137 dn | `█████████·` 94% |
 | Turns to recruit | 16 |  |
+
+</div>
 
 ### Weapons
 

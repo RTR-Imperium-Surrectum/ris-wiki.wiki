@@ -26,6 +26,8 @@ Hieron would defeat the Mamertines with these horsemen (Syll.3 427seq.), later u
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -41,6 +43,8 @@ Hieron would defeat the Mamertines with these horsemen (Syll.3 427seq.), later u
 | Recruitment cost | 4,096 dn | `█████████·` 92% |
 | Upkeep per turn | 1,100 dn | `█████████·` 93% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

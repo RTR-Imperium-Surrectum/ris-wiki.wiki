@@ -18,6 +18,8 @@ Heavily armoured, experienced and yet young and vigorous, these Argyraspides are
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -33,6 +35,8 @@ Heavily armoured, experienced and yet young and vigorous, these Argyraspides are
 | Recruitment cost | 2,668 dn | `████████··` 75% |
 | Upkeep per turn | 976 dn | `█████████·` 87% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

@@ -14,6 +14,8 @@ The East was renowned for its horse-archers, and these one may have strongly par
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -27,6 +29,8 @@ The East was renowned for its horse-archers, and these one may have strongly par
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 1,306 dn | `██████████` 97% |
+
+</div>
 
 ### Weapons
 

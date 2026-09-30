@@ -20,6 +20,8 @@ The skill of Aitolian cavalry is demonstrated multiple times in the sources. In 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -35,6 +37,8 @@ The skill of Aitolian cavalry is demonstrated multiple times in the sources. In 
 | Recruitment cost | 1,623 dn | `███·······` 26% |
 | Upkeep per turn | 653 dn | `█████·····` 53% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

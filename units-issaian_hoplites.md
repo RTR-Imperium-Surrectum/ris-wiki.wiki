@@ -28,6 +28,8 @@ Like in other Greek poleis, the citizens of Issa seem to have fought as hoplites
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -43,6 +45,8 @@ Like in other Greek poleis, the citizens of Issa seem to have fought as hoplites
 | Recruitment cost | 1,525 dn | `██········` 19% |
 | Upkeep per turn | 558 dn | `███·······` 29% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

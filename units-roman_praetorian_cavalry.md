@@ -14,6 +14,8 @@ The Praetorian cavalry are depicted here as they appeared from the reign of Tibe
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -29,6 +31,8 @@ The Praetorian cavalry are depicted here as they appeared from the reign of Tibe
 | Recruitment cost | 3,651 dn | `█████████·` 90% |
 | Upkeep per turn | 1,470 dn | `██████████` 98% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 

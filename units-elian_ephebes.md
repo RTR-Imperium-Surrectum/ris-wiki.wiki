@@ -28,6 +28,8 @@ With all that said, we have decided to represent the Elian Ephebes as a unit hal
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
@@ -43,6 +45,8 @@ With all that said, we have decided to represent the Elian Ephebes as a unit hal
 | Recruitment cost | 1,527 dn | `██········` 19% |
 | Upkeep per turn | 559 dn | `███·······` 30% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

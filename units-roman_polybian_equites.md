@@ -14,6 +14,8 @@ The Equites were a caste of the Roman elite, who served as cavalry in a Roman le
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -29,6 +31,8 @@ The Equites were a caste of the Roman elite, who served as cavalry in a Roman le
 | Recruitment cost | 2,951 dn | `████████··` 82% |
 | Upkeep per turn | 1,188 dn | `██████████` 95% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

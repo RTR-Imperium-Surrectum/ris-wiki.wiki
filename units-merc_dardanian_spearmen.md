@@ -24,6 +24,8 @@ Supporting evidence for Dardanian Spearmen and their equipment in RIS can be fou
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ Supporting evidence for Dardanian Spearmen and their equipment in RIS can be fou
 | Discipline | Normal | |
 | Training | Untrained | |
 | Upkeep per turn | 604 dn | `████······` 43% |
+
+</div>
 
 ### Weapons
 

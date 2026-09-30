@@ -24,6 +24,8 @@ Such cultural and military exchange was typical for the Maiotians and Sindians, 
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 32 | `██········` 23% |
@@ -37,6 +39,8 @@ Such cultural and military exchange was typical for the Maiotians and Sindians, 
 | Discipline | Normal | |
 | Training | Trained | |
 | Upkeep per turn | 899 dn | `█████████·` 85% |
+
+</div>
 
 ### Weapons
 

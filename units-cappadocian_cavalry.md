@@ -24,6 +24,8 @@ The Cappadocian cavalry in RIS thus wears long-sleeved eastern Anatolian tunics,
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
@@ -39,6 +41,8 @@ The Cappadocian cavalry in RIS thus wears long-sleeved eastern Anatolian tunics,
 | Recruitment cost | 1,948 dn | `█████·····` 47% |
 | Upkeep per turn | 784 dn | `████████··` 75% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

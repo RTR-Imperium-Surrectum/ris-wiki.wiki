@@ -28,6 +28,8 @@ Furthermore, the Pritoka-Bela Cerkev knife can also be found in archaeological d
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -43,6 +45,8 @@ Furthermore, the Pritoka-Bela Cerkev knife can also be found in archaeological d
 | Recruitment cost | 1,875 dn | `████······` 43% |
 | Upkeep per turn | 686 dn | `██████····` 63% |
 | Turns to recruit | 3 |  |
+
+</div>
 
 ### Weapons
 

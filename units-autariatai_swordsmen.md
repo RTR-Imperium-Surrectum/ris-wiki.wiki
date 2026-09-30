@@ -22,6 +22,8 @@ Strabo (Geography, 7.5.11) and Theopompus (Philippics Book II) suggest that by t
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
@@ -37,6 +39,8 @@ Strabo (Geography, 7.5.11) and Theopompus (Philippics Book II) suggest that by t
 | Recruitment cost | 1,602 dn | `██········` 24% |
 | Upkeep per turn | 586 dn | `████······` 37% |
 | Turns to recruit | 2 |  |
+
+</div>
 
 ### Weapons
 

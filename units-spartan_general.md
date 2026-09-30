@@ -14,6 +14,8 @@ In their armament, the Spartan bodyguards (hippeis) were no different than the r
 
 ## Stats
 
+<div class="nodeal">
+
 | | | Rank in roster |
 |---|---:|---|
 | Men per unit | 20 | `█·········` 7% |
@@ -29,6 +31,8 @@ In their armament, the Spartan bodyguards (hippeis) were no different than the r
 | Recruitment cost | 16,327 dn | `██████████` 100% |
 | Upkeep per turn | 224 dn | `█·········` 7% |
 | Turns to recruit | 4 |  |
+
+</div>
 
 ### Weapons
 
