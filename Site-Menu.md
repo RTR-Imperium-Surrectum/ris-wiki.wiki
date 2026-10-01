@@ -11,6 +11,10 @@ SITE MENU - edit this page to change the left-hand menu on the wiki site.
 Save, and the menu on every page updates within a minute or two.
 -->
 
+## Start here
+
+- [Trade income](Trade-income)
+
 ## Team
 
 - [RIS Team](RIS-Team)
