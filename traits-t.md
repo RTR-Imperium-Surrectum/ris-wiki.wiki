@@ -1176,7 +1176,7 @@ Appears on family members (generals, governors, leaders) · never on 17 of the c
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on becoming faction leader | +1 | 100% | belongs to Antigonid Kingdom · Influence below 7 · Command below 6 · from turn 2 on |
+| on becoming faction leader | +1 | 100% | belongs to Antigonid Kingdom · Influence below 7 · Command below 6 · from turn 6 on |
 | at the end of the character's turn | loses 1 | 20% | is the faction leader · has [Time for a New Basileus](/Tarnholm/ris-wiki/wiki/traits-t#time-for-a-new-basileus) |
 
 </details>
@@ -1203,7 +1203,7 @@ Appears on family members (generals, governors, leaders) · never on 17 of the c
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on becoming faction leader | +1 | 100% | belongs to Ptolemaic Empire · Influence below 7 · Command below 6 · from turn 2 on |
+| on becoming faction leader | +1 | 100% | belongs to Ptolemaic Empire · Influence below 7 · Command below 6 · from turn 6 on |
 | at the end of the character's turn | loses 1 | 20% | is the faction leader · has [Time for a New Basileus](/Tarnholm/ris-wiki/wiki/traits-t#time-for-a-new-basileus-new-ptolemaic-king) |
 
 </details>
@@ -1230,7 +1230,7 @@ Appears on family members (generals, governors, leaders) · never on 17 of the c
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| on becoming faction leader | +1 | 100% | belongs to Seleucid Empire · Influence below 7 · Command below 6 · from turn 2 on |
+| on becoming faction leader | +1 | 100% | belongs to Seleucid Empire · Influence below 7 · Command below 6 · from turn 6 on |
 | at the end of the character's turn | loses 1 | 20% | is the faction leader · has [Time for a New Basileus](/Tarnholm/ris-wiki/wiki/traits-t#time-for-a-new-basileus-new-seleucid-king) · belongs to Seleucid Empire |
 
 </details>

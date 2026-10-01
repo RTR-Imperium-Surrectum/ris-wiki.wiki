@@ -27,7 +27,7 @@ Acquisition is tied to the trait: [Welcoming To Foreigners](/Tarnholm/ris-wiki/w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 3% | ended the turn in a settlement · over 90% of his movement left · the settlement has Physician's Clinics (Healing) or better · does not belong to Greek City States · does not belong to Antigonid Kingdom · is a general · from turn 40 on · up to turn 100 · has [Welcoming To Foreigners](/Tarnholm/ris-wiki/wiki/traits-w#welcoming-to-foreigners) |
+| at the end of the character's turn | 3% | ended the turn in a settlement · over 90% of his movement left · the settlement has Physician's Clinics (Healing) or better · does not belong to Greek City States · does not belong to Antigonid Kingdom · is a general · from turn 82 on · before turn 204 · has [Welcoming To Foreigners](/Tarnholm/ris-wiki/wiki/traits-w#welcoming-to-foreigners) |
 
 </details>
 

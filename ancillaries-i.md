@@ -588,7 +588,7 @@ Acquisition is tied to the trait: [Good Scout](/Tarnholm/ris-wiki/wiki/traits-g#
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · is a general · from turn 480 on · up to turn 540 · has [Good Scout](/Tarnholm/ris-wiki/wiki/traits-g#good-scout) |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · is a general · from turn 962 on · before turn 1084 · has [Good Scout](/Tarnholm/ris-wiki/wiki/traits-g#good-scout) |
 
 </details>
 
@@ -658,8 +658,8 @@ Acquisition is tied to the trait: [Italic Culture](/Tarnholm/ris-wiki/wiki/trait
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Aqueduct (Sanitation) or better · of Roman culture · is a general · from turn 360 on · up to turn 460 · has [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture) at level 2 or higher |
-| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Aqueduct (Sanitation) or better · of Roman culture · is a general · from turn 360 on · up to turn 460 · has [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture) at level 2 or higher |
+| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Aqueduct (Sanitation) or better · of Roman culture · is a general · from turn 722 on · before turn 924 · has [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture) at level 2 or higher |
+| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Aqueduct (Sanitation) or better · of Roman culture · is a general · from turn 722 on · before turn 924 · has [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture) at level 2 or higher |
 
 </details>
 

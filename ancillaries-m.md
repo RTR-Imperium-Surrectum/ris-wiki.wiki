@@ -102,7 +102,7 @@ Acquisition is tied to the trait: [Curious about Humanities](/Tarnholm/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities) · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · no one in his faction has [Mago - De Agricultura](/Tarnholm/ris-wiki/wiki/ancillaries-m#mago-de-agricultura) · from turn 400 on · is a general |
+| ending a turn in a settlement | 1% | has [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities) · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · no one in his faction has [Mago - De Agricultura](/Tarnholm/ris-wiki/wiki/ancillaries-m#mago-de-agricultura) · from turn 802 on · is a general |
 
 </details>
 
@@ -130,7 +130,7 @@ Acquisition is tied to the trait: [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grow
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | over 90% of his movement left · the settlement has Small School (Civic) or better · belongs to Carthage · from turn 100 on · up to turn 200 · has [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) |
+| ending a turn in a settlement | 40% | over 90% of his movement left · the settlement has Small School (Civic) or better · belongs to Carthage · from turn 202 on · before turn 404 · has [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower) |
 
 </details>
 
@@ -203,7 +203,7 @@ Acquisition is tied to traits: [Grower](/Tarnholm/ris-wiki/wiki/traits-g#grower)
 
 | When | Chance | Conditions |
 |---|---:|---|
-| when a unit is trained in the governed city | 40% | Command 3 or more · belongs to Carthage · is a general · from turn 200 on · up to turn 400 |
+| when a unit is trained in the governed city | 40% | Command 3 or more · belongs to Carthage · is a general · from turn 402 on · before turn 804 |
 
 </details>
 
@@ -363,8 +363,8 @@ Acquisition is tied to traits: [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · belongs to Ptolemaic Empire · is a general · from turn 1 on · up to turn 80 · does not have [Faithless](/Tarnholm/ris-wiki/wiki/traits-f#faithless) · has less than level 2 of [Rational Beliefs](/Tarnholm/ris-wiki/wiki/traits-r#rational-beliefs) · does not have [Irreverent](/Tarnholm/ris-wiki/wiki/traits-i#irreverent) |
-| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · belongs to Ptolemaic Empire · is a general · from turn 1 on · up to turn 80 · does not have [Faithless](/Tarnholm/ris-wiki/wiki/traits-f#faithless) · has less than level 2 of [Rational Beliefs](/Tarnholm/ris-wiki/wiki/traits-r#rational-beliefs) · does not have [Irreverent](/Tarnholm/ris-wiki/wiki/traits-i#irreverent) |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · has [Egyptian Culture](/Tarnholm/ris-wiki/wiki/traits-e#egyptian-culture) · belongs to Ptolemaic Empire · is a general · from turn 4 on · before turn 164 · does not have [Faithless](/Tarnholm/ris-wiki/wiki/traits-f#faithless) · has less than level 2 of [Rational Beliefs](/Tarnholm/ris-wiki/wiki/traits-r#rational-beliefs) · does not have [Irreverent](/Tarnholm/ris-wiki/wiki/traits-i#irreverent) |
+| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Awesome Temple or better · belongs to Ptolemaic Empire · is a general · from turn 4 on · before turn 164 · does not have [Faithless](/Tarnholm/ris-wiki/wiki/traits-f#faithless) · has less than level 2 of [Rational Beliefs](/Tarnholm/ris-wiki/wiki/traits-r#rational-beliefs) · does not have [Irreverent](/Tarnholm/ris-wiki/wiki/traits-i#irreverent) |
 
 </details>
 
@@ -418,7 +418,7 @@ Acquisition is tied to the trait: [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · is a general · from turn 260 on · up to turn 400 · has [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · is a general · from turn 522 on · before turn 804 · has [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) |
 
 </details>
 
@@ -439,7 +439,7 @@ Acquisition is tied to traits: [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences) · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · no one in his faction has [Marcus Porcius Cato - De Re Rustica](/Tarnholm/ris-wiki/wiki/ancillaries-m#marcus-porcius-cato-de-re-rustica) · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · from turn 480 on |
+| ending a turn in a settlement | 1% | has [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences) · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · no one in his faction has [Marcus Porcius Cato - De Re Rustica](/Tarnholm/ris-wiki/wiki/ancillaries-m#marcus-porcius-cato-de-re-rustica) · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · from turn 962 on |
 
 </details>
 
@@ -467,7 +467,7 @@ Acquisition is tied to the trait: [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Pro-Consul's Palace or better · is a general · from turn 132 on · up to turn 262 · has [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Pro-Consul's Palace or better · is a general · from turn 266 on · before turn 528 · has [Trustworthy](/Tarnholm/ris-wiki/wiki/traits-t#trustworthy) |
 
 </details>
 
@@ -495,7 +495,7 @@ Acquisition is tied to the trait: [Understands Natural Philosophy](/Tarnholm/ris
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Great Academy (Civic) or better · the settlement has Great Bathhouse (Sanitation) or better · is a general · from turn 368 on · up to turn 506 · has [Understands Natural Philosophy](/Tarnholm/ris-wiki/wiki/traits-u#understands-natural-philosophy) |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Great Academy (Civic) or better · the settlement has Great Bathhouse (Sanitation) or better · is a general · from turn 738 on · before turn 1016 · has [Understands Natural Philosophy](/Tarnholm/ris-wiki/wiki/traits-u#understands-natural-philosophy) |
 
 </details>
 
@@ -516,7 +516,7 @@ Acquisition is tied to the trait: [Curious about Humanities](/Tarnholm/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities) · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · no one in his faction has [Marcus Terentius Varro - Rerum rusticarum](/Tarnholm/ris-wiki/wiki/ancillaries-m#marcus-terentius-varro-rerum-rusticarum) · is a general · from turn 892 on · up to turn 920 |
+| ending a turn in a settlement | 1% | has [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities) · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · no one in his faction has [Marcus Terentius Varro - Rerum rusticarum](/Tarnholm/ris-wiki/wiki/ancillaries-m#marcus-terentius-varro-rerum-rusticarum) · is a general · from turn 1786 on · before turn 1844 |
 
 </details>
 
@@ -542,8 +542,8 @@ Acquisition is tied to the trait: [Curious about Humanities](/Tarnholm/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · of Roman culture · is a general · from turn 388 on · up to turn 500 · Influence above 6 |
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · of Roman culture · is a general · from turn 388 on · up to turn 500 · Influence above 6 |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · of Roman culture · is a general · from turn 778 on · before turn 1004 · Influence above 6 |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · of Roman culture · is a general · from turn 778 on · before turn 1004 · Influence above 6 |
 
 </details>
 
@@ -571,7 +571,7 @@ Acquisition is tied to the trait: [Gate Breaker](/Tarnholm/ris-wiki/wiki/traits-
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Basic Armoury or better · is a general · from turn 440 on · up to turn 530 · has [Gate Breaker](/Tarnholm/ris-wiki/wiki/traits-g#gate-breaker) |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Basic Armoury or better · is a general · from turn 882 on · before turn 1064 · has [Gate Breaker](/Tarnholm/ris-wiki/wiki/traits-g#gate-breaker) |
 
 </details>
 
@@ -985,7 +985,7 @@ Acquisition is tied to the trait: [Understands Mathematics](/Tarnholm/ris-wiki/w
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · under siege · belongs to Arevaci · is a general · from turn 250 on · up to turn 300 |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · under siege · belongs to Arevaci · is a general · from turn 502 on · before turn 604 |
 
 </details>
 
@@ -1112,7 +1112,7 @@ Acquisition is tied to the trait: [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | is a general · over 90% of his movement left · the settlement has Odeon (Leisure) or better · from turn 360 on · up to turn 440 · has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) |
+| ending a turn in a settlement | 40% | is a general · over 90% of his movement left · the settlement has Odeon (Leisure) or better · from turn 722 on · before turn 884 · has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) |
 
 </details>
 

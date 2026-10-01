@@ -197,7 +197,7 @@ Acquisition is tied to the trait: [Watchful](/Tarnholm/ris-wiki/wiki/traits-w#wa
 
 | When | Chance | Conditions |
 |---|---:|---|
-| after a battle | 40% | won the battle · fought a faction of Roman culture · belongs to Ptolemaic Empire · is a general · from turn 400 on · up to turn 500 · has [Watchful](/Tarnholm/ris-wiki/wiki/traits-w#watchful) |
+| after a battle | 40% | won the battle · fought a faction of Roman culture · belongs to Ptolemaic Empire · is a general · from turn 802 on · before turn 1004 · has [Watchful](/Tarnholm/ris-wiki/wiki/traits-w#watchful) |
 
 </details>
 
@@ -304,7 +304,7 @@ Acquisition is tied to the trait: [Rational Beliefs](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Great Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 400 on · up to turn 500 · has [Rational Beliefs](/Tarnholm/ris-wiki/wiki/traits-r#rational-beliefs) |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Great Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 802 on · before turn 1004 · has [Rational Beliefs](/Tarnholm/ris-wiki/wiki/traits-r#rational-beliefs) |
 
 </details>
 
@@ -572,8 +572,8 @@ Acquisition is tied to the trait: [Despises Greeks](/Tarnholm/ris-wiki/wiki/trai
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general · from turn 64 on · up to turn 152 · does not have [Despises Greeks](/Tarnholm/ris-wiki/wiki/traits-fears-and-hatreds#the-traits) |
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general · from turn 64 on · up to turn 152 · does not have [Despises Greeks](/Tarnholm/ris-wiki/wiki/traits-fears-and-hatreds#the-traits) |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general · from turn 130 on · before turn 308 · does not have [Despises Greeks](/Tarnholm/ris-wiki/wiki/traits-fears-and-hatreds#the-traits) |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general · from turn 130 on · before turn 308 · does not have [Despises Greeks](/Tarnholm/ris-wiki/wiki/traits-fears-and-hatreds#the-traits) |
 
 </details>
 
@@ -1141,7 +1141,7 @@ Acquisition is tied to the trait: [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wea
 
 | When | Chance | Conditions |
 |---|---:|---|
-| on hiring mercenaries | 5% | belongs to Carthage · up to turn 80 |
+| on hiring mercenaries | 5% | belongs to Carthage · before turn 164 |
 
 </details>
 

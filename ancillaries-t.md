@@ -167,8 +167,8 @@ Acquisition is tied to the trait: [Considerate Governor](/Tarnholm/ris-wiki/wiki
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 80% | is a general · over 90% of his movement left · the settlement has Small School (Civic) or better · from turn 190 on · up to turn 260 |
-| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 210 on · up to turn 280 · has [Considerate Governor](/Tarnholm/ris-wiki/wiki/traits-c#considerate-governor) |
+| ending a turn in a settlement | 80% | is a general · over 90% of his movement left · the settlement has Small School (Civic) or better · from turn 382 on · before turn 524 |
+| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 422 on · before turn 564 · has [Considerate Governor](/Tarnholm/ris-wiki/wiki/traits-c#considerate-governor) |
 
 </details>
 
@@ -218,7 +218,7 @@ Acquisition is tied to the trait: [Casual Adulterer](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 4% | has [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) · the settlement has Pro-Consul's Palace or better · over 90% of his movement left · belongs to Rome or Roman Rebels · from turn 850 on |
+| ending a turn in a settlement | 4% | has [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) · the settlement has Pro-Consul's Palace or better · over 90% of his movement left · belongs to Rome or Roman Rebels · from turn 1702 on |
 
 </details>
 
@@ -239,7 +239,7 @@ Acquisition is tied to the trait: [Understands Natural Philosophy](/Tarnholm/ris
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · the settlement has Sewers (Sanitation) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 440 on · up to turn 520 · has [Understands Natural Philosophy](/Tarnholm/ris-wiki/wiki/traits-u#understands-natural-philosophy) |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · the settlement has Sewers (Sanitation) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 882 on · before turn 1044 · has [Understands Natural Philosophy](/Tarnholm/ris-wiki/wiki/traits-u#understands-natural-philosophy) |
 
 </details>
 
@@ -260,7 +260,7 @@ Acquisition is tied to the trait: [Curious about Humanities](/Tarnholm/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities) · over 90% of his movement left · the settlement has Academy (Civic) or better · no one in his faction has [Theocritos - Idylles](/Tarnholm/ris-wiki/wiki/ancillaries-t#theocritos-idylles) · is a general · from turn 121 on · up to turn 920 |
+| ending a turn in a settlement | 1% | has [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities) · over 90% of his movement left · the settlement has Academy (Civic) or better · no one in his faction has [Theocritos - Idylles](/Tarnholm/ris-wiki/wiki/ancillaries-t#theocritos-idylles) · is a general · from turn 244 on · before turn 1844 |
 
 </details>
 
@@ -288,8 +288,8 @@ Acquisition is tied to the trait: [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 80% | is a general · over 90% of his movement left · the settlement has Theatre (Leisure) or better · on any turn · up to turn 40 |
-| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Theatre (Leisure) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 0 on · up to turn 60 · has [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) |
+| ending a turn in a settlement | 80% | is a general · over 90% of his movement left · the settlement has Theatre (Leisure) or better · on any turn · before turn 84 |
+| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Theatre (Leisure) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · on any turn · before turn 124 · has [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) |
 
 </details>
 
@@ -310,7 +310,7 @@ Acquisition is tied to the trait: [Rational Beliefs](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 280 on · up to turn 360 · has [Rational Beliefs](/Tarnholm/ris-wiki/wiki/traits-r#rational-beliefs) |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 562 on · before turn 724 · has [Rational Beliefs](/Tarnholm/ris-wiki/wiki/traits-r#rational-beliefs) |
 
 </details>
 
@@ -331,8 +331,8 @@ Acquisition is tied to the trait: [Aspiring Politician](/Tarnholm/ris-wiki/wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 400 on · up to turn 500 · has [Aspiring Politician](/Tarnholm/ris-wiki/wiki/traits-a#aspiring-politician) at level 2 or higher |
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 400 on · up to turn 500 · has [Aspiring Politician](/Tarnholm/ris-wiki/wiki/traits-a#aspiring-politician) at level 2 or higher |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 802 on · before turn 1004 · has [Aspiring Politician](/Tarnholm/ris-wiki/wiki/traits-a#aspiring-politician) at level 2 or higher |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 802 on · before turn 1004 · has [Aspiring Politician](/Tarnholm/ris-wiki/wiki/traits-a#aspiring-politician) at level 2 or higher |
 
 </details>
 
@@ -552,7 +552,7 @@ Acquisition is tied to the trait: [Considerate Governor](/Tarnholm/ris-wiki/wiki
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 80% | is a general · over 90% of his movement left · the settlement has Small School (Civic) or better · from turn 170 on · up to turn 238 · belongs to Rome or Roman Rebels |
+| ending a turn in a settlement | 80% | is a general · over 90% of his movement left · the settlement has Small School (Civic) or better · from turn 342 on · before turn 480 · belongs to Rome or Roman Rebels |
 | at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · has [Considerate Governor](/Tarnholm/ris-wiki/wiki/traits-c#considerate-governor) · is a general |
 
 </details>
@@ -579,7 +579,7 @@ Acquisition is tied to the trait: [Considerate Governor](/Tarnholm/ris-wiki/wiki
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 80% | is a general · over 90% of his movement left · the settlement has Academy (Civic) or better · on any turn · up to turn 40 |
+| ending a turn in a settlement | 80% | is a general · over 90% of his movement left · the settlement has Academy (Civic) or better · on any turn · before turn 84 |
 
 </details>
 
@@ -598,7 +598,7 @@ Acquisition is tied to the trait: [Considerate Governor](/Tarnholm/ris-wiki/wiki
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 1 on · up to turn 40 · Management above 2 |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 4 on · before turn 84 · Management above 2 |
 
 </details>
 
@@ -638,8 +638,8 @@ Acquisition is tied to traits: [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | is a general · over 90% of his movement left · the settlement has Academy (Civic) or better · has [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture) · from turn 472 on · up to turn 526 · has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) |
-| ending a turn in a settlement | 40% | is a general · over 90% of his movement left · the settlement has Academy (Civic) or better · has [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture) · from turn 472 on · up to turn 526 · has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) |
+| ending a turn in a settlement | 40% | is a general · over 90% of his movement left · the settlement has Academy (Civic) or better · has [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture) · from turn 946 on · before turn 1056 · has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) |
+| ending a turn in a settlement | 40% | is a general · over 90% of his movement left · the settlement has Academy (Civic) or better · has [Italic Culture](/Tarnholm/ris-wiki/wiki/traits-i#italic-culture) · from turn 946 on · before turn 1056 · has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) |
 
 </details>
 
@@ -667,8 +667,8 @@ Acquisition is tied to the trait: [Lively](/Tarnholm/ris-wiki/wiki/traits-l#live
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · is a general · from turn 132 on · up to turn 192 · has [Lively](/Tarnholm/ris-wiki/wiki/traits-l#lively) at level 2 or higher |
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · is a general · from turn 132 on · up to turn 192 · has [Lively](/Tarnholm/ris-wiki/wiki/traits-l#lively) at level 2 or higher |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · is a general · from turn 266 on · before turn 388 · has [Lively](/Tarnholm/ris-wiki/wiki/traits-l#lively) at level 2 or higher |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · is a general · from turn 266 on · before turn 388 · has [Lively](/Tarnholm/ris-wiki/wiki/traits-l#lively) at level 2 or higher |
 
 </details>
 
@@ -689,7 +689,7 @@ Acquisition is tied to traits: [Curious about Humanities](/Tarnholm/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities) · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · no one in his faction has [Titus Maccius Plautus - Commoediae](/Tarnholm/ris-wiki/wiki/ancillaries-t#titus-maccius-plautus-commoediae) · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · from turn 320 on |
+| ending a turn in a settlement | 1% | has [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities) · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · no one in his faction has [Titus Maccius Plautus - Commoediae](/Tarnholm/ris-wiki/wiki/ancillaries-t#titus-maccius-plautus-commoediae) · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) at level 2 or higher · from turn 642 on |
 
 </details>
 
@@ -717,7 +717,7 @@ Acquisition is tied to the trait: [Race Goer](/Tarnholm/ris-wiki/wiki/traits-r#r
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Great Forum or better · is a general · from turn 380 on · up to turn 496 · has [Race Goer](/Tarnholm/ris-wiki/wiki/traits-r#race-goer) · belongs to Rome or Roman Rebels |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Great Forum or better · is a general · from turn 762 on · before turn 996 · has [Race Goer](/Tarnholm/ris-wiki/wiki/traits-r#race-goer) · belongs to Rome or Roman Rebels |
 
 </details>
 

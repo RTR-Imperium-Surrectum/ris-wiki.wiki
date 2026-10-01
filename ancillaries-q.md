@@ -133,8 +133,8 @@ Acquisition is tied to the trait: [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general · from turn 122 on · up to turn 224 · has [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) at level 2 or higher |
-| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general · from turn 122 on · up to turn 224 · has [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) at level 2 or higher |
+| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general · from turn 246 on · before turn 452 · has [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) at level 2 or higher |
+| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · is a general · from turn 246 on · before turn 452 · has [Fond of Ribald Rhymes](/Tarnholm/ris-wiki/wiki/traits-f#fond-of-ribald-rhymes) at level 2 or higher |
 
 </details>
 
@@ -155,8 +155,8 @@ Acquisition is tied to traits: [Curious about Humanities](/Tarnholm/ris-wiki/wik
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | has [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences) · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · no one in his faction has [Quintus Ennius - Annales](/Tarnholm/ris-wiki/wiki/ancillaries-q#quintus-ennius-annales) · from turn 300 on |
-| ending a turn in a settlement | 1% | has [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities) · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · no one in his faction has [Quintus Ennius - Annales](/Tarnholm/ris-wiki/wiki/ancillaries-q#quintus-ennius-annales) · from turn 300 on |
+| ending a turn in a settlement | 1% | has [Likes Sciences](/Tarnholm/ris-wiki/wiki/traits-l#likes-sciences) · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · no one in his faction has [Quintus Ennius - Annales](/Tarnholm/ris-wiki/wiki/ancillaries-q#quintus-ennius-annales) · from turn 602 on |
+| ending a turn in a settlement | 1% | has [Curious about Humanities](/Tarnholm/ris-wiki/wiki/traits-c#curious-about-humanities) · over 90% of his movement left · the settlement has Small School (Civic) or better · of Roman culture · has [Cultured](/Tarnholm/ris-wiki/wiki/traits-c#cultured) · no one in his faction has [Quintus Ennius - Annales](/Tarnholm/ris-wiki/wiki/ancillaries-q#quintus-ennius-annales) · from turn 602 on |
 
 </details>
 
@@ -184,7 +184,7 @@ Acquisition is tied to the trait: [Fluent Speaker](/Tarnholm/ris-wiki/wiki/trait
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Odeon (Leisure) or better · is a general · from turn 348 on · up to turn 436 · has [Fluent Speaker](/Tarnholm/ris-wiki/wiki/traits-f#fluent-speaker) |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Odeon (Leisure) or better · is a general · from turn 698 on · before turn 876 · has [Fluent Speaker](/Tarnholm/ris-wiki/wiki/traits-f#fluent-speaker) |
 
 </details>
 

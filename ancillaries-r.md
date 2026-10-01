@@ -59,8 +59,8 @@ Acquisition is tied to the trait: [Casual Adulterer](/Tarnholm/ris-wiki/wiki/tra
 | When | Chance | Conditions |
 |---|---:|---|
 | ending a turn in a settlement | 4% | has [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) at level 2 or higher · the settlement has Pro-Consul's Palace or better · the settlement has Public Baths (Sanitation) or better · over 90% of his movement left |
-| ending a turn in a settlement | 4% | has [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) · the settlement has Pro-Consul's Palace or better · over 90% of his movement left · from turn 750 on · belongs to Rome or Roman Rebels |
-| ending a turn in a settlement | 4% | has [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) · the settlement has Pro-Consul's Palace or better · over 90% of his movement left · from turn 750 on · belongs to Rome or Roman Rebels |
+| ending a turn in a settlement | 4% | has [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) · the settlement has Pro-Consul's Palace or better · over 90% of his movement left · from turn 1502 on · belongs to Rome or Roman Rebels |
+| ending a turn in a settlement | 4% | has [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) · the settlement has Pro-Consul's Palace or better · over 90% of his movement left · from turn 1502 on · belongs to Rome or Roman Rebels |
 
 </details>
 
@@ -161,7 +161,7 @@ Acquisition is tied to traits: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits
 
 | When | Chance | Conditions |
 |---|---:|---|
-| after a battle | 40% | won the battle · a battle against a sally from a besieged town · belongs to Arevaci · is a general · from turn 280 on · up to turn 330 |
+| after a battle | 40% | won the battle · a battle against a sally from a besieged town · belongs to Arevaci · is a general · from turn 562 on · before turn 664 |
 
 </details>
 

@@ -27,8 +27,8 @@ Acquisition is tied to the trait: [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#p
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 20% | ended the turn in a settlement · the settlement has Academy (Civic) or better · of Roman culture · is a general · from turn 432 on · up to turn 452 · has [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) at level 2 or higher |
-| at the end of the character's turn | 20% | ended the turn in a settlement · the settlement has Academy (Civic) or better · of Roman culture · is a general · from turn 432 on · up to turn 452 · has [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) at level 2 or higher |
+| at the end of the character's turn | 20% | ended the turn in a settlement · the settlement has Academy (Civic) or better · of Roman culture · is a general · from turn 866 on · before turn 908 · has [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) at level 2 or higher |
+| at the end of the character's turn | 20% | ended the turn in a settlement · the settlement has Academy (Civic) or better · of Roman culture · is a general · from turn 866 on · before turn 908 · has [Patrician](/Tarnholm/ris-wiki/wiki/traits-p#patrician) at level 2 or higher |
 
 </details>
 
@@ -417,8 +417,8 @@ Acquisition is tied to the trait: [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 80% | is a general · over 90% of his movement left · the settlement has Academy (Civic) or better · from turn 440 on · up to turn 502 · belongs to Rome or Roman Rebels |
-| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 460 on · up to turn 522 · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) |
+| ending a turn in a settlement | 80% | is a general · over 90% of his movement left · the settlement has Academy (Civic) or better · from turn 882 on · before turn 1008 · belongs to Rome or Roman Rebels |
+| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 922 on · before turn 1048 · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) |
 
 </details>
 
@@ -477,7 +477,7 @@ Acquisition is tied to the trait: [Casual Adulterer](/Tarnholm/ris-wiki/wiki/tra
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 4% | has [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) · the settlement has Pro-Consul's Palace or better · from turn 850 on · over 90% of his movement left · belongs to Rome or Roman Rebels |
+| ending a turn in a settlement | 4% | has [Casual Adulterer](/Tarnholm/ris-wiki/wiki/traits-c#casual-adulterer) · the settlement has Pro-Consul's Palace or better · from turn 1702 on · over 90% of his movement left · belongs to Rome or Roman Rebels |
 
 </details>
 

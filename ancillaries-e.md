@@ -77,8 +77,8 @@
 
 | When | Chance | Conditions |
 |---|---:|---|
-| when a unit is trained in the governed city | 20% | belongs to Arevaci · is a general · from turn 80 on · up to turn 160 · Influence above 5 |
-| when a unit is trained in the governed city | 20% | of Roman culture · in the [Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) · is a general · from turn 80 on · up to turn 160 · Influence above 5 |
+| when a unit is trained in the governed city | 20% | belongs to Arevaci · is a general · from turn 162 on · before turn 324 · Influence above 5 |
+| when a unit is trained in the governed city | 20% | of Roman culture · in the [Iberian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#iberian) · is a general · from turn 162 on · before turn 324 · Influence above 5 |
 
 </details>
 
@@ -363,8 +363,8 @@ Acquisition is tied to traits: [Self Publicist](/Tarnholm/ris-wiki/wiki/traits-s
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 1% | belongs to Carthage · in Carthage · Influence above 4 · after turn 180 · before turn 320 |
-| ending a turn in a settlement | 1% | belongs to Carthage · in Syracuse · Influence above 4 · after turn 180 · before turn 320 |
+| ending a turn in a settlement | 1% | belongs to Carthage · in Carthage · Influence above 4 · from turn 364 on · before turn 642 |
+| ending a turn in a settlement | 1% | belongs to Carthage · in Syracuse · Influence above 4 · from turn 364 on · before turn 642 |
 
 </details>
 
@@ -392,8 +392,8 @@ Acquisition is tied to traits: [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renow
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Imperial Palace or better · is a general · from turn 60 on · up to turn 160 · has [Vanquisher](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher) at level 2 or higher |
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Imperial Palace or better · is a general · from turn 60 on · up to turn 160 · has [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renowned) at level 2 or higher |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Imperial Palace or better · is a general · from turn 122 on · before turn 324 · has [Vanquisher](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher) at level 2 or higher |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Imperial Palace or better · is a general · from turn 122 on · before turn 324 · has [Renowned](/Tarnholm/ris-wiki/wiki/traits-r#renowned) at level 2 or higher |
 
 </details>
 
@@ -414,7 +414,7 @@ Acquisition is tied to the trait: [Gate Breaker](/Tarnholm/ris-wiki/wiki/traits-
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 40% | over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · from turn 1 on · up to turn 20 · has [Gate Breaker](/Tarnholm/ris-wiki/wiki/traits-g#gate-breaker) |
+| ending a turn in a settlement | 40% | over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · from turn 4 on · before turn 44 · has [Gate Breaker](/Tarnholm/ris-wiki/wiki/traits-g#gate-breaker) |
 
 </details>
 
@@ -620,8 +620,8 @@ Acquisition is tied to the trait: [Punisher Judge](/Tarnholm/ris-wiki/wiki/trait
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 80% | is a general · over 90% of his movement left · the settlement has Small School (Civic) or better · from turn 68 on · up to turn 180 |
-| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 0 on · up to turn 60 · has [Punisher Judge](/Tarnholm/ris-wiki/wiki/traits-p#punisher-judge) |
+| ending a turn in a settlement | 80% | is a general · over 90% of his movement left · the settlement has Small School (Civic) or better · from turn 138 on · before turn 364 |
+| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Small School (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · on any turn · before turn 124 · has [Punisher Judge](/Tarnholm/ris-wiki/wiki/traits-p#punisher-judge) |
 
 </details>
 
@@ -649,8 +649,8 @@ Acquisition is tied to the trait: [Philosophically Inclined](/Tarnholm/ris-wiki/
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 80% | is a general · over 90% of his movement left · the settlement has Academy (Civic) or better · from turn 28 on · up to turn 152 |
-| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 48 on · up to turn 172 · has [Philosophically Inclined](/Tarnholm/ris-wiki/wiki/traits-p#philosophically-inclined) |
+| ending a turn in a settlement | 80% | is a general · over 90% of his movement left · the settlement has Academy (Civic) or better · from turn 58 on · before turn 308 |
+| at the end of the character's turn | 20% | ended the turn in a settlement · over 90% of his movement left · the settlement has Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 98 on · before turn 348 · has [Philosophically Inclined](/Tarnholm/ris-wiki/wiki/traits-p#philosophically-inclined) |
 
 </details>
 
@@ -849,7 +849,7 @@ Acquisition is tied to traits: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#rever
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Great Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 1 on · up to turn 20 · Influence above 4 |
+| at the end of the character's turn | 40% | ended the turn in a settlement · over 90% of his movement left · the settlement has Great Academy (Civic) or better · not of Gallic culture · not of Celtiberian culture · not of Brittonic culture · not of Germanic culture · not of Dacian culture · not of Thracian culture · not of Scythian culture · is a general · from turn 4 on · before turn 44 · Influence above 4 |
 
 </details>
 
@@ -875,7 +875,7 @@ Acquisition is tied to traits: [Reverent](/Tarnholm/ris-wiki/wiki/traits-r#rever
 
 | When | Chance | Conditions |
 |---|---:|---|
-| when the admiral is appointed | 40% | the settlement has Dockyard or better · belongs to Ptolemaic Empire · from turn 260 on · up to turn 360 |
+| when the admiral is appointed | 40% | the settlement has Dockyard or better · belongs to Ptolemaic Empire · from turn 522 on · before turn 724 |
 
 </details>
 
@@ -903,7 +903,7 @@ Acquisition is tied to the trait: [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devo
 
 | When | Chance | Conditions |
 |---|---:|---|
-| at the end of the character's turn | 40% | belongs to Seleucid Empire · is the faction leader · from turn 50 on · up to turn 140 · has [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devout) |
+| at the end of the character's turn | 40% | belongs to Seleucid Empire · is the faction leader · from turn 102 on · before turn 284 · has [Devout](/Tarnholm/ris-wiki/wiki/traits-d#devout) |
 
 </details>
 
