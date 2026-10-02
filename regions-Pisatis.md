@@ -12,6 +12,8 @@
 
 **People:** [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) 100% · **Trade goods:** Coal ×2, Olives ×2
 
+**Wonder:** [Statue of Zeus at Olympia](/Tarnholm/ris-wiki/wiki/wonders#statue-of-zeus-at-olympia)
+
 </div>
 
 </div>

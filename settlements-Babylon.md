@@ -12,6 +12,8 @@ The settlement of the region of **[Babylonia](/Tarnholm/ris-wiki/wiki/regions-Ba
 
 **Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Manpower:** 6,400 · **Buildings:** 15
 
+**Wonder:** [Hanging Gardens of Babylon](/Tarnholm/ris-wiki/wiki/wonders#hanging-gardens-of-babylon)
+
 </div>
 
 </div>

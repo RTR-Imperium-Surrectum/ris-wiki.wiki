@@ -12,6 +12,8 @@
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 60%, [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) 40% · **Trade goods:** Fish ×2, Fruits ×2, Timber, Grapes
 
+**Wonder:** [Mausoleum at Halicarnassus](/Tarnholm/ris-wiki/wiki/wonders#mausoleum-at-halicarnassus)
+
 </div>
 
 </div>

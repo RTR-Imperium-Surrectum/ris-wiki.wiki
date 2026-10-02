@@ -12,6 +12,8 @@ The settlement of the region of **[Ionia](/Tarnholm/ris-wiki/wiki/regions-Ionia)
 
 **Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Manpower:** 10,000 · **Buildings:** 16
 
+**Wonder:** [Temple of Artemis at Ephesus](/Tarnholm/ris-wiki/wiki/wonders#temple-of-artemis-at-ephesus)
+
 </div>
 
 </div>

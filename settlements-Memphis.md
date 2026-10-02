@@ -12,6 +12,8 @@ The settlement of the region of **[Memphites-Letopolites Nomoi](/Tarnholm/ris-wi
 
 **Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Manpower:** 13,000 · **Buildings:** 16
 
+**Wonder:** [The Great Pyramid and Sphinx of Giza](/Tarnholm/ris-wiki/wiki/wonders#the-great-pyramid-and-sphinx-of-giza)
+
 </div>
 
 </div>

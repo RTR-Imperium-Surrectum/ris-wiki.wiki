@@ -12,6 +12,8 @@
 
 **People:** [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) 100% · **Trade goods:** Glass ×4, Pottery ×4, Slave Trade ×2, Spices ×2, Pitch, Bitumen & Tars
 
+**Wonder:** [Colossus of Rhodes](/Tarnholm/ris-wiki/wiki/wonders#colossus-of-rhodes)
+
 </div>
 
 </div>

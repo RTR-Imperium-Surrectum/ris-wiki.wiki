@@ -12,6 +12,8 @@ The settlement of the region of **[Rhodos](/Tarnholm/ris-wiki/wiki/regions-Rhodo
 
 **Size:** [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) · **Manpower:** 8,600 · **Buildings:** 13
 
+**Wonder:** [Colossus of Rhodes](/Tarnholm/ris-wiki/wiki/wonders#colossus-of-rhodes)
+
 </div>
 
 </div>

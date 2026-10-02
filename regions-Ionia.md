@@ -12,6 +12,8 @@
 
 **People:** [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 90%, [Lydian](/Tarnholm/ris-wiki/wiki/religions-lydian) 10% · **Trade goods:** Olives ×3, Slave Trade ×3, Grain ×2, Pottery ×2, Marble
 
+**Wonder:** [Temple of Artemis at Ephesus](/Tarnholm/ris-wiki/wiki/wonders#temple-of-artemis-at-ephesus)
+
 </div>
 
 </div>

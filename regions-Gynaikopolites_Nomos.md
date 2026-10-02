@@ -12,6 +12,8 @@
 
 **People:** [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 50%, [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) 30%, [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) 20% · **Trade goods:** Glass ×5, Grain ×5, Spices ×3, Grapes ×3, Flax ×2, Papyrus ×2, Silk ×2
 
+**Wonder:** [Pharos at Alexandria](/Tarnholm/ris-wiki/wiki/wonders#pharos-at-alexandria)
+
 </div>
 
 </div>

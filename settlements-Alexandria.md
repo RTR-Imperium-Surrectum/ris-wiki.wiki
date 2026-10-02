@@ -12,6 +12,8 @@ The settlement of the region of **[Gynaikopolites Nomos](/Tarnholm/ris-wiki/wiki
 
 **Size:** [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) · **Manpower:** 20,000 · **Buildings:** 16
 
+**Wonder:** [Pharos at Alexandria](/Tarnholm/ris-wiki/wiki/wonders#pharos-at-alexandria)
+
 </div>
 
 </div>

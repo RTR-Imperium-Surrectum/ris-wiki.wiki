@@ -12,6 +12,8 @@ The settlement of the region of **[Pisatis](/Tarnholm/ris-wiki/wiki/regions-Pisa
 
 **Size:** [Town](/Tarnholm/ris-wiki/wiki/sizes-town) · **Manpower:** 1,900 · **Buildings:** 7
 
+**Wonder:** [Statue of Zeus at Olympia](/Tarnholm/ris-wiki/wiki/wonders#statue-of-zeus-at-olympia)
+
 </div>
 
 </div>

@@ -8,7 +8,7 @@
 
 <div class="fmeta">
 
-**Its settlement is [Napata](/Tarnholm/ris-wiki/wiki/settlements-Napata)**, held at the campaign start by [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) ([Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan)).
+**Its settlement is [Napata](/Tarnholm/ris-wiki/wiki/settlements-Napata)**, held at the campaign start by [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) ([Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian)).
 
 **People:** [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) 100% · **Trade goods:** Dates, Flax, Gold, Slave Trade
 

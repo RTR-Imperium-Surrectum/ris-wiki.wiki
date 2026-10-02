@@ -12,6 +12,8 @@
 
 **People:** [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) 100% · **Trade goods:** Grain ×4, Dates ×3, Perfumes & Medicinal Herbs ×3, Flax ×2, Stone ×2, Spices
 
+**Wonder:** [Hanging Gardens of Babylon](/Tarnholm/ris-wiki/wiki/wonders#hanging-gardens-of-babylon)
+
 </div>
 
 </div>

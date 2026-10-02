@@ -12,6 +12,8 @@ The settlement of the region of **[Halikarnassia](/Tarnholm/ris-wiki/wiki/region
 
 **Size:** [City](/Tarnholm/ris-wiki/wiki/sizes-city) · **Manpower:** 4,500 · **Buildings:** 14
 
+**Wonder:** [Mausoleum at Halicarnassus](/Tarnholm/ris-wiki/wiki/wonders#mausoleum-at-halicarnassus)
+
 </div>
 
 </div>

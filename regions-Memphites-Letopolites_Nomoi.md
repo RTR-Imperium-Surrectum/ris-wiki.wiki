@@ -12,6 +12,8 @@
 
 **People:** [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) 80%, [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) 10%, [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) 5%, [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) 5% · **Trade goods:** Grain ×4, Pottery ×3, Glass ×2, Papyrus ×2, Stone ×2, Fruits
 
+**Wonder:** [The Great Pyramid and Sphinx of Giza](/Tarnholm/ris-wiki/wiki/wonders#the-great-pyramid-and-sphinx-of-giza)
+
 </div>
 
 </div>
