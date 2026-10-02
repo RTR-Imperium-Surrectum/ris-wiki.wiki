@@ -28,7 +28,7 @@ The equipment of Illyrian Noble Spearmen in particular was inspired by finds suc
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 12 | `█████·····` 53% |
-| Charge bonus | 18 | `███████···` 72% |
+| Charge bonus | 18 | `███████···` 71% |
 | Defence | 53 | `██████████` 99% |
 |   · armour | 10 | `██████····` 55% |
 |   · defence skill | 38 | `██████████` 99% |

@@ -44,7 +44,7 @@ Though modest in size, it keeps both bellies and markets content, ensuring there
 **Requirements:** all of these must hold before this level can be built.
 
 - The region has [Dates](/Tarnholm/ris-wiki/wiki/goods-dates)
-- Only one rural industry building per settlement: no other may already be built or being built here
+- Only one rural industry building allowed
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**

@@ -18,7 +18,7 @@ One of the original 28 Augustan Legions
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 18 | `█████████·` 91% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 46 | `█████████·` 89% |
 |   · armour | 15 | `████████··` 83% |
 |   · defence skill | 24 | `███████···` 68% |

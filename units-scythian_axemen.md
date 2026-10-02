@@ -27,7 +27,7 @@ Axemen are steadfast and aggressive warriors, the 'infantry of the line' for bar
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
 | Recruitment cost | 1,500 dn | `██········` 17% |
-| Upkeep per turn | 549 dn | `███·······` 27% |
+| Upkeep per turn | 549 dn | `███·······` 28% |
 | Turns to recruit | 2 |  |
 
 </div>

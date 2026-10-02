@@ -2,7 +2,7 @@
 
 [← all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**26** traits whose display name begins with **V**.
+**27** traits whose display name begins with **V**.
 [A](/Tarnholm/ris-wiki/wiki/traits-a) · [B](/Tarnholm/ris-wiki/wiki/traits-b) · [C](/Tarnholm/ris-wiki/wiki/traits-c) · [D](/Tarnholm/ris-wiki/wiki/traits-d) · [E](/Tarnholm/ris-wiki/wiki/traits-e) · [F](/Tarnholm/ris-wiki/wiki/traits-f) · [G](/Tarnholm/ris-wiki/wiki/traits-g) · [H](/Tarnholm/ris-wiki/wiki/traits-h) · [I](/Tarnholm/ris-wiki/wiki/traits-i) · [J](/Tarnholm/ris-wiki/wiki/traits-j) · [K](/Tarnholm/ris-wiki/wiki/traits-k) · [L](/Tarnholm/ris-wiki/wiki/traits-l) · [M](/Tarnholm/ris-wiki/wiki/traits-m) · [N](/Tarnholm/ris-wiki/wiki/traits-n) · [O](/Tarnholm/ris-wiki/wiki/traits-o) · [P](/Tarnholm/ris-wiki/wiki/traits-p) · [Q](/Tarnholm/ris-wiki/wiki/traits-q) · [R](/Tarnholm/ris-wiki/wiki/traits-r) · [S](/Tarnholm/ris-wiki/wiki/traits-s) · [T](/Tarnholm/ris-wiki/wiki/traits-t) · [U](/Tarnholm/ris-wiki/wiki/traits-u) · **V** · [W](/Tarnholm/ris-wiki/wiki/traits-w) · [Y](/Tarnholm/ris-wiki/wiki/traits-y) · [Z](/Tarnholm/ris-wiki/wiki/traits-z)
 
 ### Vanquisher
@@ -879,6 +879,45 @@ Appears on family members (generals, governors, leaders) · **2** levels · neve
 | after a battle | +1 | 100% | is a general · won the battle · fought Seleucid Empire · killed over 40% of the enemy · has less than level 2 of [Vanquisher of the Seleucids](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-seleucids) · belongs to Rome or Roman Rebels |
 | on enslaving a captured city | +2 | 100% | the target faction is Seleucid Empire · has less than level 2 of [Vanquisher of the Seleucids](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-seleucids) · belongs to Rome or Roman Rebels |
 | on capturing a settlement | +20 | 100% | is a general · in Antioch · belongs to Rome or Roman Rebels · has less than level 2 of [Vanquisher of the Seleucids](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-seleucids) |
+
+</details>
+
+---
+
+### Vanquisher of the Socii
+
+Appears on family members (generals, governors, leaders) · **2** levels · never on 21 of the cultures.
+
+| Level | At points | Effects |
+|---|---:|---|
+| **Vanquisher of the Socii** | 1 | no stat effects |
+| **Victor Socii** · epithet _the Socii Conqueror_ | 5 | no stat effects |
+
+<details>
+<summary>What the game says at each level</summary>
+
+**Vanquisher of the Socii**: By defeating them in battle, looting their cities, and binding them in the chains of slavery, this man is well on his way to defeating the rebellious Socii, his first step towards receiving a Triumphus in Rome!
+
+**Victor Socii**: By defeating them in battle, conquering the last of the Socii strongholds, and binding them in the chains of slavery, this man has saved Rome from the betrayal of its allies, and now deserves the acclamation of the Senate in a Triumphus!
+
+
+</details>
+
+<details>
+<summary>Cultures that never receive it (21)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) · [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) · [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) · [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) · [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) · [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian)
+
+</details>
+
+<details>
+<summary>How it is gained: after a battle, on enslaving a captured city, on capturing a settlement</summary>
+
+| When | Points | Chance | Conditions |
+|---|---|---:|---|
+| after a battle | +1 | 100% | is a general · won the battle · fought Italics · has less than level 2 of [Vanquisher of the Socii](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-socii) · belongs to Rome or Roman Rebels |
+| on enslaving a captured city | +1 | 100% | the target faction is Italics · has less than level 2 of [Vanquisher of the Socii](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-socii) · belongs to Rome or Roman Rebels |
+| on capturing a settlement | +1 | 100% | the target faction is Italics · has less than level 2 of [Vanquisher of the Socii](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-socii) · belongs to Rome or Roman Rebels |
 
 </details>
 

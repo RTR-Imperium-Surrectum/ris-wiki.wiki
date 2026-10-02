@@ -44,7 +44,7 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 **Requirements:** all of these must hold before this level can be built.
 
 - The region has [Stone](/Tarnholm/ris-wiki/wiki/goods-stone)
-- Only one heavy industry building per settlement: no other may already be built or being built here
+- Only one heavy industry building allowed
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
@@ -139,11 +139,11 @@ The construction bonus to walls only applies to tier 2 minor (stone) walls and a
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - Trading Port ([River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port) or [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/Tarnholm/ris-wiki/wiki/buildings-river_port) or above
 - The region has [Stone](/Tarnholm/ris-wiki/wiki/goods-stone)
 - No [Stone Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) is built anywhere in your empire
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 

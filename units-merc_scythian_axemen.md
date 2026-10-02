@@ -28,7 +28,7 @@ Axemen are steadfast and aggressive warriors, the 'infantry of the line' for bar
 | Morale | 7 | `█·········` 11% |
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
-| Upkeep per turn | 549 dn | `███·······` 27% |
+| Upkeep per turn | 549 dn | `███·······` 28% |
 
 </div>
 

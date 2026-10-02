@@ -42,7 +42,7 @@ For a few extra coins, even the most rebellious citizen is content to wait in li
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - Your empire has grain points not yet spent on imports (and fewer than 16 already are)
 - No level of [Granary](/Tarnholm/ris-wiki/wiki/buildings-food_storage) is built or being built here
 - [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
@@ -51,12 +51,10 @@ For a few extra coins, even the most rebellious citizen is content to wait in li
 **What it does**
 
 - +2 population growth
-- +2 public order (happiness)
-- -10 taxable income
+- +1 public order (happiness)
+- -15 taxable income
 - -1 trade income
-- Consumes 1 grain supply point from your faction. Any faction starts with 1 base grain supply point. Grain supply points can be increased by building grain supply chain
-- Current grain points: the card shows your empire's current figure
-- Of which spent on imports: the card shows your empire's current figure
+- Consumes 1 grain surplus point from your faction. Grain surplus points can be increased by building grain exports (granary) buildings
 
 > **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately: this is not reversible by demolition in every case.
 
@@ -92,12 +90,10 @@ The people may not notice the rising costs, but the city’s leaders certainly d
 **What it does**
 
 - +4 population growth
-- +4 public order (happiness)
-- -20 taxable income
-- -1 trade income
-- Consumes 2 grain supply points from your faction. Any faction starts with 1 base grain supply point. Grain supply points can be increased by building grain supply chain
-- Current grain points: the card shows your empire's current figure
-- Of which spent on imports: the card shows your empire's current figure
+- +3 public order (happiness)
+- -15 taxable income
+- -2 trade income
+- Consumes 2 grain surplus points from your faction. Grain surplus points can be increased by building grain exports (granary) buildings
 
 > **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately: this is not reversible by demolition in every case.
 
@@ -131,22 +127,18 @@ It’s almost enough to make one forget the astronomical costs. The coffers may 
 **What it does**
 
 - +6 population growth
-- +6 public order (happiness)
+- +5 public order (happiness)
 - -20 taxable income
-- -2 trade income
-- Consumes 3 grain supply points from your faction. Any faction starts with 1 base grain supply point. Grain supply points can be increased by building grain supply chain
-- Current grain points: the card shows your empire's current figure
-- Of which spent on imports: the card shows your empire's current figure
+- -3 trade income
+- Consumes 3 grain surplus points from your faction. Grain surplus points can be increased by building grain exports (granary) buildings
 
 > **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately: this is not reversible by demolition in every case.
 
 ## Huge Grain Import Network (Food trade)
 
-**Grain exports increase taxable income and provide a steady stream of wealth to the city.**
+**Grain imports increase growth and happiness at the cost of considerable lost income.**
 
-Blessed is the land that feeds not only its own, but the whole empire.
-
-Some regions are so fertile that they produce grain in abundance. Exporting excess grain is a sure path to wealth, with gold flowing in as steadily as the grain flows out. And while other cities grow hungry and desperate, you get to count your profits, one coin at a time.
+As Rome grows the great numbers of the urban poor threaten to become a tool that in the wrong hands could overthrow the republic. Better therefore to keep them happy, and for a poor man nothing produces tranquility as much as a sure and cheap supply of bread. For this reason we, the noble conscript fathers, have instituted the Frumentatio, the grain dole. Grain is shipped in from Sardinia, Sicily, Africa and most of all Egypt to be distributed to all citizens at an extremely low price. The cost is great but better to pay for stability in bread than in blood.
 
 | | |
 |---|---|
@@ -167,10 +159,8 @@ Some regions are so fertile that they produce grain in abundance. Exporting exce
 - +8 population growth
 - +8 public order (happiness)
 - -20 taxable income
-- -3 trade income
-- Consumes 4 grain supply points from your faction. Any faction starts with 1 base grain supply point. Grain supply points can be increased by building grain supply chain
-- Current grain points: the card shows your empire's current figure
-- Of which spent on imports: the card shows your empire's current figure
+- -4 trade income
+- Consumes 4 grain surplus points from your faction. Grain surplus points can be increased by building grain exports (granary) buildings
 
 > **Excludes:** building this rules out Small Granary (Food trade). Choose deliberately: this is not reversible by demolition in every case.
 

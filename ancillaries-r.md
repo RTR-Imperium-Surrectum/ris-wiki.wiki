@@ -11,7 +11,7 @@
 
 **Effects:** +1 Personal Security, +1 Line of Sight, +1 Command
 
-> This warrior’s skill with a bow is almost legen wait for it... dary. With a sharp eyesight, he can shoot the wings off a fly at fifty paces. Or so he claims, repeatedly, to anyone who’ll listen.
+> This warrior’s skill with a bow is almost legen... wait for it... dary. With a perfect eyesight, he can shoot the wings off a fly at fifty paces. Or so he claims, repeatedly, to anyone who’ll listen.
 
 Acquisition is tied to traits: [Pillager](/Tarnholm/ris-wiki/wiki/traits-p#pillager), [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer).
 

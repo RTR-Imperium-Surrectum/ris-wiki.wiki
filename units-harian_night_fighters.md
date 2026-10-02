@@ -26,7 +26,7 @@ The infamous Harian terrors of the night. Weapons, shields and bodies painted pi
 | Morale | 11 | `████······` 40% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 1,631 dn | `███·······` 26% |
+| Recruitment cost | 1,631 dn | `███·······` 27% |
 | Upkeep per turn | 597 dn | `████······` 40% |
 | Turns to recruit | 3 |  |
 

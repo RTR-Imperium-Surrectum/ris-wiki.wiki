@@ -32,7 +32,7 @@ Superior organisation, superior defences, and superior experience in naval siege
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 11 | `████······` 44% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 39 | `███████···` 71% |
 |   · armour | 10 | `██████····` 55% |
 |   · defence skill | 24 | `███████···` 68% |

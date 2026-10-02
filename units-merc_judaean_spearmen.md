@@ -28,7 +28,7 @@ These Judaean mercenaries are tough, disciplined men who are used to hardship an
 | Morale | 11 | `████······` 40% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Upkeep per turn | 647 dn | `█████·····` 51% |
+| Upkeep per turn | 647 dn | `█████·····` 52% |
 
 </div>
 

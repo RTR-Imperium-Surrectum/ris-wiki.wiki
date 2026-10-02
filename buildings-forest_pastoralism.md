@@ -22,7 +22,7 @@ Costs in denarii, build time in turns.
 
 ![Mast Pasturing (Adaptive husbandry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__farms.png)
 
-_The game ships no picture of its own for this level and shows the Farms picture instead._
+_The game ships no picture of its own for this level and shows the Farms OLD picture instead._
 
 **Allowing livestock to graze freely within the forest**
 
@@ -46,7 +46,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 **Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one farming building per settlement: no other may already be built or being built here
+- Only one farm building allowed
 - The region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest)
 
 **What it does**
@@ -93,7 +93,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 **Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one farming building per settlement: no other may already be built or being built here
+- Only one farm building allowed
 - The region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest)
 
 **What it does**
@@ -141,7 +141,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 **Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one farming building per settlement: no other may already be built or being built here
+- Only one farm building allowed
 - The region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest)
 - Depends on your faction (see the full conditions below)
 

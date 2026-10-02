@@ -29,7 +29,7 @@ The advantages are the low cost of installing this government, the public order 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Only one government building per settlement: no other may already be built or being built here
+- Only one government building allowed
 - This settlement is not your capital
 - [Not Homeland region](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 

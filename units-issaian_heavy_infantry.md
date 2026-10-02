@@ -28,7 +28,7 @@ In this context, it may come as no surprise that Italic weaponry, too, has been 
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 15 | `████████··` 83% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 45 | `█████████·` 87% |
 |   · armour | 10 | `██████····` 55% |
 |   · defence skill | 28 | `█████████·` 86% |

@@ -37,7 +37,7 @@ Other Greek states, meanwhile, used Aspis shields with a centre-thicker spina. T
 | Charge bonus | 31 | `█████████·` 92% |
 | Defence | 33 | `█████·····` 53% |
 |   · armour | 10 | `██████····` 55% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 13 | `███████···` 71% |
 | Discipline | Normal | |
@@ -105,8 +105,8 @@ A core roster unit for one faction, which can raise it anywhere it holds the rig
 
 | Building | Also requires |
 |---|---|
-| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Aitolian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_1) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Aitolian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_1) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Aitolian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_1) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Aitolian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_1) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
 | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Aitolian Military Reforms](/Tarnholm/ris-wiki/wiki/reforms-aetolia_reforms_1) |
 
 </details>

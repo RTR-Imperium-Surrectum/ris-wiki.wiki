@@ -42,8 +42,8 @@ The hoplites of Priene were recruited from all of these citizens and would have 
 | Morale | 10 | `███·······` 30% |
 | Discipline | Low | |
 | Training | Highly trained | |
-| Recruitment cost | 1,647 dn | `███·······` 27% |
-| Upkeep per turn | 603 dn | `████······` 41% |
+| Recruitment cost | 1,647 dn | `███·······` 28% |
+| Upkeep per turn | 603 dn | `████······` 42% |
 | Turns to recruit | 2 |  |
 
 </div>

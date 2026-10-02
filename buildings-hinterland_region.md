@@ -28,7 +28,7 @@ However, access to pure AOR units varies according to administrative structure: 
 **What it does**
 
 <details>
-<summary>Show 179 effects that apply only in some circumstances</summary>
+<summary>Show 212 effects that apply only in some circumstances</summary>
 
 - -5 taxable income, only when the settlement is under siege (this lingers for a few turns after a siege is lifted)
 - -5 trade income, only when the settlement is under siege (this lingers for a few turns after a siege is lifted)
@@ -127,6 +127,39 @@ However, access to pure AOR units varies according to administrative structure: 
 - Empire Size VIII: 101 to 200 regions, only when your empire has 101 to 200 settlements
 - Empire Size IX: 201 to 400 regions, only when your empire has 201 to 400 settlements
 - Empire Size X: 401 or more regions, only when your empire has 401 or more settlements
+- Current grain points: 1, only when this settlement is your capital (among other conditions)
+- Current grain points: 2, only when this settlement is your capital (among other conditions)
+- Current grain points: 3, only when this settlement is your capital (among other conditions)
+- Current grain points: 4, only when this settlement is your capital (among other conditions)
+- Current grain points: 5, only when this settlement is your capital (among other conditions)
+- Current grain points: 6, only when this settlement is your capital (among other conditions)
+- Current grain points: 7, only when this settlement is your capital (among other conditions)
+- Current grain points: 8, only when this settlement is your capital (among other conditions)
+- Current grain points: 9, only when this settlement is your capital (among other conditions)
+- Current grain points: 10, only when this settlement is your capital (among other conditions)
+- Current grain points: 11, only when this settlement is your capital (among other conditions)
+- Current grain points: 12, only when this settlement is your capital (among other conditions)
+- Current grain points: 13, only when this settlement is your capital (among other conditions)
+- Current grain points: 14, only when this settlement is your capital (among other conditions)
+- Current grain points: 15, only when this settlement is your capital (among other conditions)
+- Current grain points: 16 (maximum reached), only when this settlement is your capital (among other conditions)
+- Of which spent on imports: 0, only when this settlement is your capital (among other conditions)
+- Of which spent on imports: 1, only when this settlement is your capital (among other conditions)
+- Of which spent on imports: 2, only when this settlement is your capital (among other conditions)
+- Of which spent on imports: 3, only when this settlement is your capital (among other conditions)
+- Of which spent on imports: 4, only when this settlement is your capital (among other conditions)
+- Of which spent on imports: 5, only when this settlement is your capital (among other conditions)
+- Of which spent on imports: 6, only when this settlement is your capital (among other conditions)
+- Of which spent on imports: 7, only when this settlement is your capital (among other conditions)
+- Of which spent on imports: 8, only when this settlement is your capital (among other conditions)
+- Of which spent on imports: 9, only when this settlement is your capital (among other conditions)
+- Of which spent on imports: 10, only when this settlement is your capital (among other conditions)
+- Of which spent on imports: 11, only when this settlement is your capital (among other conditions)
+- Of which spent on imports: 12, only when this settlement is your capital (among other conditions)
+- Of which spent on imports: 13, only when this settlement is your capital (among other conditions)
+- Of which spent on imports: 14, only when this settlement is your capital (among other conditions)
+- Of which spent on imports: 15, only when this settlement is your capital (among other conditions)
+- Of which spent on imports: 16 (maximum reached), only when this settlement is your capital (among other conditions)
 - +2 population growth, only when this settlement is your capital and [Olive Oil Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-olive_cultivation) is built somewhere in your empire
 - construction cost bonus other +10, only when this settlement is your capital and [Marble Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-marble_production) is built somewhere in your empire
 - extra construction points 1, only when this settlement is your capital and [Stone Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-stone_quarry) is built somewhere in your empire

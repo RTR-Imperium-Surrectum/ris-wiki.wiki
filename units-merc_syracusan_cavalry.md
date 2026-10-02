@@ -33,7 +33,7 @@ Hieron would defeat the Mamertines with these horsemen (Syll.3 427seq.), later u
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 11 | `████······` 44% |
 | Charge bonus | 36 | `██████████` 97% |
-| Defence | 37 | `███████···` 65% |
+| Defence | 37 | `███████···` 66% |
 |   · armour | 17 | `██████████` 96% |
 |   · defence skill | 20 | `█████·····` 49% |
 |   · shield | 0 | `█·········` 0% |

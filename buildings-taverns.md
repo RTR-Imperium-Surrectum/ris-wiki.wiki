@@ -34,7 +34,7 @@ Drink! Drink! Drink! Life is short! The tavern fire is warm! There are heroic st
 
 - You play a [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) or [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one entertainment building per settlement: no other may already be built or being built here
+- Only one leisure building allowed
 
 **What it does**
 
@@ -87,7 +87,7 @@ A noble warlord should always be generous to his men and reward their loyal serv
 
 - You play a [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic), [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) or [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) faction
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one entertainment building per settlement: no other may already be built or being built here
+- Only one leisure building allowed
 
 **What it does**
 

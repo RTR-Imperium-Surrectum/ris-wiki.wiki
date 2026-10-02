@@ -30,7 +30,7 @@ The Liburnians had a warlike reputation, as their history of fighting and piracy
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 34 | `██████····` 56% |
 |   · armour | 3 | `██········` 22% |
 |   · defence skill | 29 | `█████████·` 91% |

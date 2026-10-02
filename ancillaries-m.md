@@ -811,9 +811,9 @@ Acquisition is tied to traits: [Pillager](/Tarnholm/ris-wiki/wiki/traits-p#pilla
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/grizzled_veteran_two.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Master Hunter](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-hunter), [Master of Archers](/Tarnholm/ris-wiki/wiki/ancillaries-m#master-of-archers), [Renowned Archer](/Tarnholm/ris-wiki/wiki/ancillaries-r#renowned-archer) · never for 1 of the cultures.
 
-**Effects:** +1 Command, +1 Bodyguard Valour, -1 Naval Command
+**Effects:** +2 Training Units, +1 Bodyguard Valour
 
-> This man can wield any weapon you give him. Swords, spears, even the odd farm tool. Soldiers under his training can barely lift their arms after a day with him, but they learn to fight well.
+> This man can wield any weapon you give him. Soldiers under his training can barely lift their arms after a day with him, but they learn to fight well.
 
 Acquisition is tied to traits: [Dedicated Trainer](/Tarnholm/ris-wiki/wiki/traits-d#dedicated-trainer), [Green](/Tarnholm/ris-wiki/wiki/traits-g#green).
 

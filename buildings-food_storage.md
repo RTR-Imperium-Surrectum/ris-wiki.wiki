@@ -41,7 +41,7 @@ In the shadow of towering walls, the granary stands as a quiet yet critical guar
 - The region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - No level of [Grain Imports](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) is built or being built here
-- [Level 1 of any cropfarming building](/Tarnholm/ris-wiki/wiki/buildings)
+- [Tier 1 or above of any cropfarm building](/Tarnholm/ris-wiki/wiki/buildings)
 
 **What it does**
 
@@ -81,15 +81,13 @@ The res publica can afford subsidies, expenditure on public facilities, indeed, 
 - The region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - No level of [Grain Imports](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) is built or being built here
-- [Level 2 of any cropfarming building](/Tarnholm/ris-wiki/wiki/buildings)
+- [Tier 2 or above of any cropfarm building](/Tarnholm/ris-wiki/wiki/buildings)
 
 **What it does**
 
 - +1 trade income
 - -1 population growth
-- Adds 1 grain supply points to your faction. Max grain supply points allowed per faction = 16
-- Current grain points: the card shows your empire's current figure
-- Of which spent on imports: the card shows your empire's current figure
+- Adds 1 grain surplus points to your faction. Max grain surplus points allowed per faction = 16
 
 > **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately: this is not reversible by demolition in every case.
 
@@ -121,16 +119,14 @@ That such a mundane thing as grain might cause such passion and create such powe
 - The region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - No level of [Grain Imports](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) is built or being built here
-- [Level 3 of any cropfarming building](/Tarnholm/ris-wiki/wiki/buildings)
+- [Tier 3 or above of any cropfarm building](/Tarnholm/ris-wiki/wiki/buildings)
 - Trading Port ([River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port) or [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/Tarnholm/ris-wiki/wiki/buildings-river_port) or above
 
 **What it does**
 
 - +2 trade income
 - -2 population growth
-- Adds 2 grain supply points to your faction. Max grain supply points allowed per faction = 16
-- Current grain points: the card shows your empire's current figure
-- Of which spent on imports: the card shows your empire's current figure
+- Adds 2 grain surplus points to your faction. Max grain surplus points allowed per faction = 16
 
 > **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately: this is not reversible by demolition in every case.
 
@@ -155,16 +151,14 @@ In this well-cultivated region, the granaries are filled to the top with grain d
 - The region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - No level of [Grain Imports](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) is built or being built here
-- [Level 4 of any cropfarming building](/Tarnholm/ris-wiki/wiki/buildings)
+- [Tier 4 or above of any cropfarm building](/Tarnholm/ris-wiki/wiki/buildings)
 - [Shipwright](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) or above or [Inland Trade Centre](/Tarnholm/ris-wiki/wiki/buildings-river_port)
 
 **What it does**
 
 - +3 trade income
 - -3 population growth
-- Adds 3 grain supply points to your faction. Max grain supply points allowed per faction = 16
-- Current grain points: the card shows your empire's current figure
-- Of which spent on imports: the card shows your empire's current figure
+- Adds 3 grain surplus points to your faction. Max grain surplus points allowed per faction = 16
 
 > **Excludes:** building this rules out Grain Imports (Food trade). Choose deliberately: this is not reversible by demolition in every case.
 

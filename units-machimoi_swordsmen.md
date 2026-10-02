@@ -30,7 +30,7 @@ In light of such developments, it is no surprise to see Egyptians adopting chain
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 9 | `█·········` 14% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 41 | `████████··` 77% |
 |   · armour | 13 | `████████··` 76% |
 |   · defence skill | 24 | `███████···` 68% |

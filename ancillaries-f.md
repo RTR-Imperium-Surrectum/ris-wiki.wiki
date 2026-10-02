@@ -36,7 +36,7 @@ Acquisition is tied to the trait: [Firm Personal Morality](/Tarnholm/ris-wiki/wi
 
 ### Fable Weaver
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Lore Keeper](/Tarnholm/ris-wiki/wiki/ancillaries-l#lore-keeper), [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer), [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer-lawyer) · never for 3 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Lore Keeper](/Tarnholm/ris-wiki/wiki/ancillaries-l#lore-keeper), [Corrupt Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-c#corrupt-lawyer), [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer) · never for 3 of the cultures.
 
 **Effects:** +1 Management
 

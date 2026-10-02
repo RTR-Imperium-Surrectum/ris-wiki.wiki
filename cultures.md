@@ -21,7 +21,7 @@ There are **22** cultures.
 | [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) | 9 | 23 | — | 5 |
 | [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) | 9 | 13 | — | 4 |
 | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 8 | 222 | — | 3 |
-| [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 8 | 512 | — | 2 |
+| [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 8 | 511 | — | 2 |
 | [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) | 7 | 21 | — | 3 |
 | [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) | 5 | 2 | — | 5 |
 | [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) | 5 | 9 | — | 1 |
@@ -34,6 +34,6 @@ There are **22** cultures.
 **Settlements** is what the culture's factions hold at the start of the campaign. **Own buildings** counts what only that culture's factions can have. **Beliefs**
 is how many different religions its factions follow.
 
-The **Free Peoples** (land no faction holds at the start) count as **Libyan**, which is why that row has 500 settlements.
+The **Free Peoples** (land no faction holds at the start) count as **Libyan**, which is why that row has 499 settlements.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->

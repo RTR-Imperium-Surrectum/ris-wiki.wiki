@@ -15,9 +15,9 @@ overcrowding starts. Both are the same for all 22 cultures.
 
 | | Size | Manpower | Ceiling | Buildings unlocked | Units unlocked | Settlements at start |
 |:-:|---|---:|---:|---:|---:|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_town.png" alt="" width="78"> | [Town](/Tarnholm/ris-wiki/wiki/sizes-town) | 1,500 | 9,000 | 47 | 745 | 717 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_town.png" alt="" width="78"> | [Town](/Tarnholm/ris-wiki/wiki/sizes-town) | 1,500 | 9,000 | 47 | 745 | 716 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_large_town.png" alt="" width="78"> | [Large town](/Tarnholm/ris-wiki/wiki/sizes-large_town) | 4,000 | 16,000 | 80 | — | 481 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_city.png" alt="" width="78"> | [City](/Tarnholm/ris-wiki/wiki/sizes-city) | 9,000 | 22,000 | 76 | 3 | 88 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_city.png" alt="" width="78"> | [City](/Tarnholm/ris-wiki/wiki/sizes-city) | 9,000 | 22,000 | 76 | 3 | 89 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_large_city.png" alt="" width="78"> | [Large city](/Tarnholm/ris-wiki/wiki/sizes-large_city) | 17,000 | 30,000 | 47 | 1 | 15 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/settlement-cards/roman_huge_city.png" alt="" width="78"> | [Huge city](/Tarnholm/ris-wiki/wiki/sizes-huge_city) | 27,000 | 60,000 | 23 | — | 4 |
 
@@ -34,7 +34,7 @@ Culture is the owning faction's.
 
 | Culture | Town | Large town | City | Large city | Huge city | Total |
 |---|---:|---:|---:|---:|---:|---:|
-| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 397 | 93 | 9 | 1 | — | 500 |
+| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 396 | 93 | 9 | 1 | — | 499 |
 | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 73 | 100 | 36 | 10 | 3 | 222 |
 | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 46 | 51 | 6 | — | — | 103 |
 | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 23 | 41 | 9 | 3 | — | 76 |
@@ -53,10 +53,10 @@ Culture is the owning faction's.
 | [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) | 3 | 7 | 3 | — | — | 13 |
 | [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) | 4 | 9 | — | — | — | 13 |
 | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 6 | 6 | — | — | — | 12 |
+| [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) | 3 | 6 | 1 | — | — | 10 |
 | [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) | 3 | 5 | 1 | — | — | 9 |
-| [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) | 3 | 6 | — | — | — | 9 |
 | [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) | — | 2 | — | — | — | 2 |
-| **All** | 717 | 481 | 88 | 15 | 4 | **1,305** |
+| **All** | 716 | 481 | 89 | 15 | 4 | **1,305** |
 
 </div>
 

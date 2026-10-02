@@ -25,12 +25,13 @@ The pipes may leak a bit, but that’s just the price of progress.
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Lead](/Tarnholm/ris-wiki/wiki/goods-lead)
 - No [Lead Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-lead_industry) is built anywhere in your empire
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - [Deep Mining Complex (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines) or a higher level is built here
-- Only one metal industry building per settlement: no other may already be built or being built here
+- [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) or Trading Port ([River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port) or [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/Tarnholm/ris-wiki/wiki/buildings-river_port) or above
+- Only one special (metal) exports building allowed
 
 **What it does**
 

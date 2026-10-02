@@ -26,7 +26,7 @@ Light armour would also be a benefit for skirmishing and irregular warfare, whic
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 9 | `█·········` 14% |
-| Charge bonus | 18 | `███████···` 72% |
+| Charge bonus | 18 | `███████···` 71% |
 | Defence | 17 | `█·········` 13% |
 |   · armour | 3 | `██········` 22% |
 |   · defence skill | 14 | `██········` 18% |

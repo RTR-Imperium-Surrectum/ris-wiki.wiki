@@ -21,12 +21,12 @@ Pisidian Cavalry.
 | Charge bonus | 27 | `████████··` 84% |
 | Defence | 33 | `█████·····` 53% |
 |   · armour | 15 | `████████··` 83% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 40% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,977 dn | `█████·····` 49% |
+| Recruitment cost | 1,977 dn | `█████·····` 48% |
 | Upkeep per turn | 796 dn | `████████··` 77% |
 | Turns to recruit | 3 |  |
 

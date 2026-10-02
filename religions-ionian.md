@@ -135,14 +135,14 @@ In **7** regions its people live but do not hold the belief: [Kyrnos](/Tarnholm/
 
 ## Who follows it
 
-**16** of the 239 factions hold this as their state belief. Between them they hold **523** settlements at the campaign start.
+**16** of the 239 factions hold this as their state belief. Between them they hold **522** settlements at the campaign start.
 
 <details>
 <summary>The 16 factions</summary>
 
 | Faction | Culture | Provinces |
 |---|---|---:|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 500 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/slave.png" alt="" width="24" height="24" style="vertical-align:middle"> [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 499 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/pentapolis.png" alt="" width="24" height="24" style="vertical-align:middle"> [Pontic Pentapolis](/Tarnholm/ris-wiki/wiki/factions-pentapolis) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 5 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/athens.png" alt="" width="24" height="24" style="vertical-align:middle"> [Athens](/Tarnholm/ris-wiki/wiki/factions-athens) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 3 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/symbols/emporion.png" alt="" width="24" height="24" style="vertical-align:middle"> [Emporion](/Tarnholm/ris-wiki/wiki/factions-emporion) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 3 |
@@ -191,7 +191,7 @@ These also add the belief, depending on who owns the settlement, what government
 | [**Shrine**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Large Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Awesome Temple**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard), [**Pantheion**](/Tarnholm/ris-wiki/wiki/buildings-temples_standard) | +1, +2, +4, +6, +8, +10 |
 | [**Small Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony), [**Large Colony**](/Tarnholm/ris-wiki/wiki/buildings-colony) | +2, +4, +6, +8, +10, +16 |
 | [**Small School (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Great Academy (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-academic), [**Plato's Academy**](/Tarnholm/ris-wiki/wiki/buildings-academic) | +1, +2, +3 |
-| [**Racing Course (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | +2, +3, +4 |
+| [**Racing Course (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Stadion (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium), [**Huge Hippodrome (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-racing_stadium) | +2, +3, +5 |
 | [**Town Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Odeon (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres), [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) | +2, +5, +7, +9 |
 | [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court), [**Magnificent Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) | +1, +2 |
 | [**Amber Exports (Urban)**](/Tarnholm/ris-wiki/wiki/buildings-amber_trader) | +2 |

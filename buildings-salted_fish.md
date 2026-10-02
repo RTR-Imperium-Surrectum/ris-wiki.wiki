@@ -39,7 +39,7 @@ Preserved, these fish can now travel far and wide, feeding nobles, cities, and k
 
 - The region has [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
 - [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- Only one urban industry building per settlement: no other may already be built or being built here
+- Only one urban industry building allowed
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
@@ -116,7 +116,7 @@ The demand for garum enriches both the factory's owners and the local economy, m
 
 - You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic) faction, or [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) or [Libyans](/Tarnholm/ris-wiki/wiki/factions-libyans)
 - The region has [Fish](/Tarnholm/ris-wiki/wiki/goods-fish)
-- The region has [Salt](/Tarnholm/ris-wiki/wiki/goods-salt) or [Salt Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-salt_production) is built somewhere in your empire
+- Requires resource salt or salt supplied factionwide
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - Any level of [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings) is built here

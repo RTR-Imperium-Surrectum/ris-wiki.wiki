@@ -38,7 +38,7 @@ In Iberia and northern Africa meanwhile the hemp plant has not yet appeared, how
 **Requirements:** all of these must hold before this level can be built.
 
 - The region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp)
-- Only one rural industry building per settlement: no other may already be built or being built here
+- Only one rural industry building allowed
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
@@ -99,15 +99,15 @@ In Iberia and northern Africa meanwhile the hemp plant has not yet appeared, how
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp)
 - No [Cordage Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hemp_cultivation) is built anywhere in your empire
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - +16 taxable income
-- (Faction) Ports gain +1 special attack for ships and slingers (does not stack with local hemp, but can stack with pitch and timber on higher level ports)
+- (Faction) Ports gain +1 special attack for ships (does not stack with local hemp, but can stack with pitch and timber on higher level ports)
 
 <details>
 <summary>Show 5 effects that apply only in some circumstances</summary>

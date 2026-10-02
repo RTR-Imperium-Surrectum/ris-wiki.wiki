@@ -43,7 +43,7 @@ Every hue tells a tale: madder red for the battle-tested, saffron yellow for the
 
 - [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Dyes](/Tarnholm/ris-wiki/wiki/goods-dyes)
-- Only one urban industry building per settlement: no other may already be built or being built here
+- Only one urban industry building allowed
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
@@ -101,9 +101,9 @@ In the extensive Dyeworks, skilled artisans practice their secrets of hue and sa
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Dyes](/Tarnholm/ris-wiki/wiki/goods-dyes)
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - No [Dye Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-dyes_production) is built anywhere in your empire
 
 **What it does**

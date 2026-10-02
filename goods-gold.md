@@ -32,11 +32,11 @@
 
 | Faction | Regions |
 |---|---:|
-| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 48 |
+| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 47 |
 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 12 |
 | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 4 |
+| [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 4 |
 | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 3 |
-| [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 3 |
 | [Boii](/Tarnholm/ris-wiki/wiki/factions-boii) | 2 |
 | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 2 |
 | [Lusitanians](/Tarnholm/ris-wiki/wiki/factions-lusitani) | 2 |
@@ -161,7 +161,7 @@
 | [Medwi](/Tarnholm/ris-wiki/wiki/regions-Medwi) | 1 | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) |
 | [Megas Pityous](/Tarnholm/ris-wiki/wiki/regions-Megas_Pityous) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Nagran](/Tarnholm/ris-wiki/wiki/regions-Nagran) | 1 | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) |
-| [Napa](/Tarnholm/ris-wiki/wiki/regions-Napa) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Napa](/Tarnholm/ris-wiki/wiki/regions-Napa) | 1 | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) |
 | [Noricum](/Tarnholm/ris-wiki/wiki/regions-Noricum) | 1 | [Norici](/Tarnholm/ris-wiki/wiki/factions-norici) |
 | [Notia Lechienia](/Tarnholm/ris-wiki/wiki/regions-Notia_Lechienia) | 1 | [Lihyan](/Tarnholm/ris-wiki/wiki/factions-lihyan) |
 | [Novantaea-Selgovaea](/Tarnholm/ris-wiki/wiki/regions-Novantaea-Selgovaea) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |

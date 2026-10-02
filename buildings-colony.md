@@ -12,7 +12,7 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to | Excludes |
 |:-:|---|---:|---:|---|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__colony_1.png" alt="" width="56"> | [Small Colony](#small-colony) | 6,000 | 6 | town | Large Colony | Homeland at Homeland or above |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__colony_1.png" alt="" width="56"> | [Small Colony](#small-colony) | 6,000 | 8 | town | Large Colony | Homeland at Homeland or above |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__colony_2.png" alt="" width="56"> | [Large Colony](#large-colony) | 12,000 | 10 | large town | — | Homeland at Homeland or above |
 
 Costs in denarii, build time in turns.
@@ -36,19 +36,20 @@ This level enables factional recruitment outside the unit's homeland up to tier 
 | | |
 |---|---|
 | Cost | 6,000 denarii |
-| Build time | 6 turns |
+| Build time | 8 turns |
 | Minimum settlement | town |
 | Upgrades to | Large Colony |
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb)
+- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - [Not Homeland region](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
+- +1 public order (law)
 - +1 trade income
-- +5 taxable income
+- +4 taxable income
 
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
@@ -135,8 +136,9 @@ During the 1st century BC, large numbers of coloniae were also founded in Spain 
 
 **What it does**
 
+- +2 public order (law)
 - +2 trade income
-- +10 taxable income
+- +8 taxable income
 
 **Religious belief:** spreads 41 beliefs, by how much depending on what the region already believes.
 

@@ -7,7 +7,7 @@
 - Siege weapon attacking gates lagging issues fixed
 - Terrain issues in desert areas fixed
 - Unit Variation off crash to desktop fixed
-- Farms level 4 not buildable fixed*
+- [Farms](/Tarnholm/ris-wiki/wiki/buildings-farms) level 4 not buildable fixed*
 - Fixed inaccesible port locations*
 - Fixed Terra Incognita pixels in Greece and Balkans*
 - Elite Tax now unbuildable after 10 or more exist in empire, and bonus limited to 10 Elite Tax buildings (5000 money)*

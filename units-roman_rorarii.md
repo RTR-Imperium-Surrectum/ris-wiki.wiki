@@ -35,7 +35,7 @@ There have also been attempts to connect the infantry types of the manipular bat
 | Charge bonus | 3 | `██········` 16% |
 | Defence | 21 | `██········` 22% |
 |   · armour | 1 | `█·········` 0% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
@@ -109,7 +109,7 @@ Any faction holding one of the provinces below can field it.
 |---|---|
 | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · not [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) |
 | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · not [Polybian Reform](/Tarnholm/ris-wiki/wiki/reforms-polybian_reforms) |
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Latin area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#latin) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · not [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Latin area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#latin) · Any Government except Homeland ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · not [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

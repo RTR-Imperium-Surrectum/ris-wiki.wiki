@@ -932,7 +932,7 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Bandit](/Tarnholm/ris-wiki/wiki/ancillaries-b#bandit), [Grain Speculator](/Tarnholm/ris-wiki/wiki/ancillaries-g#grain-speculator), [Treasurer](/Tarnholm/ris-wiki/wiki/ancillaries-t#treasurer).
+Retinue whose arrival is tied to this trait: [Bandit](/Tarnholm/ris-wiki/wiki/ancillaries-b#bandit), [Corrupt Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-c#corrupt-lawyer), [Grain Speculator](/Tarnholm/ris-wiki/wiki/ancillaries-g#grain-speculator), [Treasurer](/Tarnholm/ris-wiki/wiki/ancillaries-t#treasurer).
 
 <details>
 <summary>How it is gained: on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>

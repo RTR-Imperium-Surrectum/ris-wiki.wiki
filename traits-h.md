@@ -548,7 +548,7 @@ Appears on family members (generals, governors, leaders).
 
 **Effects:** +1 Command
 
-> Elis is ours, Athens has bent the knee, the arrogant Spartans have submitted to our terms, and Corinth is now garrisoned with men loyal to us. Though the Greeks may still complain about their freedom during their plays, they now march under a single banner, the Macedonian one. We do not need to plead in their councils, for we command them in war.
+> Elis is ours, Athens has been defeated to submission, the arrogant Spartans have agreed to our terms, and Corinth is now garrisoned with men loyal to us. Though the Greeks may still complain about their freedom during their plays, they now march under a single banner, the Makedonian, of course. We do not need to plead in their stupid councils, for we command them in war.
 
 <details>
 <summary>How it is gained: at the start of the character's turn, on becoming faction leader</summary>

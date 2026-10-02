@@ -36,7 +36,7 @@ A town theatre is a somewhat crude wooden structure used for all the drama and c
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), only one entertainment building per settlement: no other may already be built or being built here and [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), Only one leisure building allowed and [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
@@ -112,7 +112,7 @@ Drama contests draw works from some of the finest playwrights in the world, and 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), only one entertainment building per settlement: no other may already be built or being built here and [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), Only one leisure building allowed and [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
@@ -186,7 +186,7 @@ The Greeks have admittedly brought the world many things, not least of which is 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- You play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) or [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), only one entertainment building per settlement: no other may already be built or being built here and [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Large Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+- You play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) or [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) faction, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), Only one leisure building allowed and [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Large Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
@@ -268,7 +268,7 @@ The artform of drama and music have long since stopped to be the sole province o
 
 - You play a [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) or [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) faction
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one entertainment building per settlement: no other may already be built or being built here
+- Only one leisure building allowed
 - [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - [Any Large Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 

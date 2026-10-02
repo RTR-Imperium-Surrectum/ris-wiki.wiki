@@ -15,7 +15,7 @@
 ## What it does
 
 
-- **Lets you build:** 6 building levels: [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Textile Factory (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Luxury Clothiers Quarter(Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Blacksmith (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith)
+- **Lets you build:** 4 building levels: [Weavery (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Textile Factory (Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Luxury Clothiers Quarter(Urban)](/Tarnholm/ris-wiki/wiki/buildings-textiles_production), [Blacksmith (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith)
 - **Bonuses where it is present:** trade income +1 (Irrigation Ditches (Crops)); trade income +1 (Basin Irrigation (Crops)); trade income +1 (Canal Network (Crops)); trade income +1 (Irrigation Aqueducts (Crops)); trade income +2 (Irrigated Great Estates (Crops)); trade income +1 (Land Clearance (Crops)); trade income +1 (Contour Furrows (Crops)); trade income +1 (Runoff Water Collection (Crops)); trade income +1 (Crop Rotation (Crops)); trade income +2 (Great Estates (Crops)); trade income +1 (Lowland Deforestation (Crops)); trade income +2 (Reclaimed Woodland Estates (Crops)); trade income +1 (Qanat Well (Crops)); trade income +1 (Qanat Network (Crops)); trade income +2 (Subterranean Aquaducts (Crops)); trade income +1 (Marsh Drainage Channels (Crops)); trade income +1 (Reclamation Embankments (Crops)); trade income +1 (Drainage Pumps (Crops)); trade income +1 (River Diversion Dyke (Crops)); trade income +2 (Reclaimed land Estates (Crops)); armour upgrade +1 (Blacksmith (Industry)); armour upgrade +1 (Armourer (Industry)); armour upgrade +1 (Foundry (Industry))
 
 ## Where it is found
@@ -27,7 +27,7 @@
 
 | Faction | Regions |
 |---|---:|
-| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 33 |
+| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 32 |
 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 13 |
 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 12 |
 | [Antigonid Kingdom](/Tarnholm/ris-wiki/wiki/factions-antigonid) | 4 |
@@ -36,6 +36,7 @@
 | [Achaean League](/Tarnholm/ris-wiki/wiki/factions-achaea) | 2 |
 | [Allobroges](/Tarnholm/ris-wiki/wiki/factions-allobroges) | 2 |
 | [Helvetii](/Tarnholm/ris-wiki/wiki/factions-helvetii) | 2 |
+| [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 2 |
 | [Anartes](/Tarnholm/ris-wiki/wiki/factions-anartes) | 1 |
 | [Arados](/Tarnholm/ris-wiki/wiki/factions-arados) | 1 |
 | [Arevaci](/Tarnholm/ris-wiki/wiki/factions-arevaci) | 1 |
@@ -53,7 +54,6 @@
 | [Gallaeci](/Tarnholm/ris-wiki/wiki/factions-gallaeci) | 1 |
 | [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians) | 1 |
 | [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) | 1 |
-| [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 1 |
 | [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi) | 1 |
 | [Lusitanians](/Tarnholm/ris-wiki/wiki/factions-lusitani) | 1 |
 | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | 1 |
@@ -168,7 +168,7 @@
 | [Marsia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marsia_Vetus) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Marvingia Vetus](/Tarnholm/ris-wiki/wiki/regions-Marvingia_Vetus) | 1 | [Chatti](/Tarnholm/ris-wiki/wiki/factions-chatti) |
 | [Mugilonia-Sibinia](/Tarnholm/ris-wiki/wiki/regions-Mugilonia-Sibinia) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
-| [Napa](/Tarnholm/ris-wiki/wiki/regions-Napa) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Napa](/Tarnholm/ris-wiki/wiki/regions-Napa) | 1 | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) |
 | [Oretania Meridionalis](/Tarnholm/ris-wiki/wiki/regions-Oretania_Meridionalis) | 1 | [Oretani](/Tarnholm/ris-wiki/wiki/factions-oretani) |
 | [Pelopeia](/Tarnholm/ris-wiki/wiki/regions-Pelopeia) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Pyrogeria](/Tarnholm/ris-wiki/wiki/regions-Pyrogeria) | 1 | [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians) |

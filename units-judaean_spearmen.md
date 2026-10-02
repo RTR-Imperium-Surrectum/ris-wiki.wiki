@@ -27,7 +27,7 @@ These Judaean mercenaries are tough, disciplined men who are used to hardship an
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 1,768 dn | `███·······` 34% |
-| Upkeep per turn | 647 dn | `█████·····` 51% |
+| Upkeep per turn | 647 dn | `█████·····` 52% |
 | Turns to recruit | 2 |  |
 
 </div>

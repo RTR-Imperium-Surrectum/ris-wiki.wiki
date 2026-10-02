@@ -36,7 +36,7 @@ From the 2nd century BC onwards, deceased Bosporan Greeks even began to be portr
 | Morale | 8 | `██········` 19% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,518 dn | `███████···` 72% |
+| Recruitment cost | 2,518 dn | `███████···` 71% |
 | Upkeep per turn | 615 dn | `█████·····` 47% |
 | Turns to recruit | 3 |  |
 

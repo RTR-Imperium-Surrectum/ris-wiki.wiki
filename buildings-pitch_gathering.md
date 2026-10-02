@@ -38,7 +38,7 @@ At this remote site workers gather the mysterious and usefull substances that ca
 **Requirements:** all of these must hold before this level can be built.
 
 - The region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch)
-- Only one heavy industry building per settlement: no other may already be built or being built here
+- Only one heavy industry building allowed
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
@@ -101,10 +101,10 @@ All over the coasts great shipyards turn out and maintain numerous warships and 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Pitch, Bitumen & Tars](/Tarnholm/ris-wiki/wiki/goods-pitch)
 - No [Pitch Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-pitch_gathering) is built anywhere in your empire
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -112,7 +112,7 @@ All over the coasts great shipyards turn out and maintain numerous warships and 
 - +2 trade income
 - -1 population growth
 - -1 public order (happiness)
-- (Faction) Ports gain +1 special attack for ships and slingers (does not stack with local pitch, but can stack with hemp and timber on higher level ports)
+- (Faction) Ports gain +1 special attack for ships (does not stack with local pitch, but can stack with hemp and timber on higher level ports)
 
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>

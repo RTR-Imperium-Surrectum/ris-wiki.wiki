@@ -41,7 +41,7 @@ An Arena can be upgraded as the settlement grows in size and importance.
 - You play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii)
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one entertainment building per settlement: no other may already be built or being built here
+- Only one leisure building allowed
 
 **What it does**
 
@@ -80,7 +80,7 @@ An Arena can be upgraded as the settlement grows in size and importance.
 - You play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii)
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one entertainment building per settlement: no other may already be built or being built here
+- Only one leisure building allowed
 
 **What it does**
 
@@ -121,7 +121,7 @@ An Amphitheatre can be upgraded as the city grows in size and importance.
 - You play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) or S.P.Q.R.
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one entertainment building per settlement: no other may already be built or being built here
+- Only one leisure building allowed
 
 **What it does**
 
@@ -166,14 +166,14 @@ There's always an excuse to put on some kind of show too: games to influence loc
 - You play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) or S.P.Q.R.
 - [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one entertainment building per settlement: no other may already be built or being built here
+- Only one leisure building allowed
 
 **What it does**
 
 - taxable income -12 to -8, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 8 effects that apply only in some circumstances</summary>
+<summary>Show 9 effects that apply only in some circumstances</summary>
 
 - can stage races, only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii)
 - +4 public order (happiness), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), the region has none of [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals), [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) or [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) and neither [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) nor [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built anywhere in your empire
@@ -181,6 +181,7 @@ There's always an excuse to put on some kind of show too: games to influence loc
 - +7 public order (happiness), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire, and the region has neither [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) nor [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), and no [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) is built anywhere in your empire
 - +9 public order (happiness), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire, and either the region has [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) is built somewhere in your empire
 - +2 public order (law), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii) or S.P.Q.R.
+- +1 trade income, only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii)
 - Additional happiness due to gladiatorial resource: slave trade (local or supplied), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Slave Trade](/Tarnholm/ris-wiki/wiki/goods-slave_trade) or [Slave Trading Hub (Urban)](/Tarnholm/ris-wiki/wiki/buildings-slave_market) is built somewhere in your empire
 - Additional happiness due to gladiatorial resource: wild animals (local or supplied), only when you play [Rome](/Tarnholm/ris-wiki/wiki/factions-romans_julii), S.P.Q.R. or [Volsinii](/Tarnholm/ris-wiki/wiki/factions-volsinii), and either the region has [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) or [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants), or [Wild Animals Supply (Rural)](/Tarnholm/ris-wiki/wiki/buildings-hunters) is built somewhere in your empire
 

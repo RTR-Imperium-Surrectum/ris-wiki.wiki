@@ -25,11 +25,11 @@
 **100** sites on the map, 135 in total quantity, across **100** regions.
 
 <details>
-<summary>Who holds those regions at the campaign start (47 factions)</summary>
+<summary>Who holds those regions at the campaign start (48 factions)</summary>
 
 | Faction | Regions |
 |---|---:|
-| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 34 |
+| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 33 |
 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 9 |
 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 7 |
 | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | 3 |
@@ -58,6 +58,7 @@
 | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 1 |
 | [Issa](/Tarnholm/ris-wiki/wiki/factions-issa) | 1 |
 | [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) | 1 |
+| [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 1 |
 | [Lihyan](/Tarnholm/ris-wiki/wiki/factions-lihyan) | 1 |
 | [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) | 1 |
 | [Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians) | 1 |
@@ -151,7 +152,7 @@
 | [Mikra Chersonesos](/Tarnholm/ris-wiki/wiki/regions-Mikra_Chersonesos) | 1 | [Chersonesus](/Tarnholm/ris-wiki/wiki/factions-chersonesus) |
 | [Minoa](/Tarnholm/ris-wiki/wiki/regions-Minoa) | 1 | [Knossos](/Tarnholm/ris-wiki/wiki/factions-knossos) |
 | [Naharvalia](/Tarnholm/ris-wiki/wiki/regions-Naharvalia) | 1 | [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii) |
-| [Napa](/Tarnholm/ris-wiki/wiki/regions-Napa) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Napa](/Tarnholm/ris-wiki/wiki/regions-Napa) | 1 | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) |
 | [Nea Tektosagia](/Tarnholm/ris-wiki/wiki/regions-Nea_Tektosagia) | 1 | [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) |
 | [Nemetia Vetus](/Tarnholm/ris-wiki/wiki/regions-Nemetia_Vetus) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Notia Bithynia](/Tarnholm/ris-wiki/wiki/regions-Notia_Bithynia) | 1 | [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia) |

@@ -47,7 +47,7 @@ The wine produced here may not win awards, but at least it won’t make you blin
 **Requirements:** all of these must hold before this level can be built.
 
 - The region has [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine)
-- Only one rural industry building per settlement: no other may already be built or being built here
+- Only one rural industry building allowed
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
@@ -138,10 +138,10 @@ The wine may go, but the prosperity stays, and that’s a trade the locals are m
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine)
 - No [Wine Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) is built anywhere in your empire
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 

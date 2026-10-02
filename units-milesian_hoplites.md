@@ -46,7 +46,7 @@ As we have seen, the largest part of Miletos’ military was long made up of hop
 | Morale | 11 | `████······` 40% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,896 dn | `████······` 44% |
+| Recruitment cost | 1,896 dn | `████······` 43% |
 | Upkeep per turn | 694 dn | `██████····` 64% |
 | Turns to recruit | 2 |  |
 

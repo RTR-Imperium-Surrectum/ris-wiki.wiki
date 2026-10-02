@@ -5533,7 +5533,7 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Erasistratus](/Tarnholm/ris-wiki/wiki/ancillaries-e#erasistratus), [Pet Lion](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-lion), [Zurvanist Priest](/Tarnholm/ris-wiki/wiki/ancillaries-z#zurvanist-priest).
+Retinue whose arrival is tied to this trait: [Corrupt Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-c#corrupt-lawyer), [Erasistratus](/Tarnholm/ris-wiki/wiki/ancillaries-e#erasistratus), [Pet Lion](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-lion), [Zurvanist Priest](/Tarnholm/ris-wiki/wiki/ancillaries-z#zurvanist-priest).
 
 <details>
 <summary>How it is gained: ending a turn in a settlement, on coming of age, when the governed city riots, when the governed city rebels</summary>

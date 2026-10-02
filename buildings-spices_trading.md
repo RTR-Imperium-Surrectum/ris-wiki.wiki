@@ -41,7 +41,7 @@ While the supply may be modest, the impact on the local cuisine (and the traderâ
 
 - [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Spices](/Tarnholm/ris-wiki/wiki/goods-spices)
-- Only one urban industry building per settlement: no other may already be built or being built here
+- Only one urban industry building allowed
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
@@ -101,10 +101,10 @@ The merchantsâ€™ coffers grow heavier with each shipment sent abroad, and the re
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Spices](/Tarnholm/ris-wiki/wiki/goods-spices)
 - No [Spices Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-spices_trading) is built anywhere in your empire
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 

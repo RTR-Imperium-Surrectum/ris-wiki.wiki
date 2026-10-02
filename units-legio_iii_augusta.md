@@ -18,7 +18,7 @@ Legio III Augusta Pia Vindex (Faithful Avenger) was a Roman legion levied by Aug
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 18 | `█████████·` 91% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 47 | `█████████·` 92% |
 |   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 24 | `███████···` 68% |

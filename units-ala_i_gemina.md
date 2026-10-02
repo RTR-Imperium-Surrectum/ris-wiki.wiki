@@ -19,7 +19,7 @@ The cataphract was widely adopted by the Seleucid Empire, the Hellenistic succes
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 14 | `███████···` 72% |
 | Charge bonus | 34 | `██████████` 96% |
-| Defence | 37 | `███████···` 65% |
+| Defence | 37 | `███████···` 66% |
 |   · armour | 21 | `██████████` 100% |
 |   · defence skill | 16 | `███·······` 29% |
 |   · shield | 0 | `█·········` 0% |

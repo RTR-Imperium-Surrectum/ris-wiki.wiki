@@ -26,7 +26,7 @@ In the late 2nd and in the 1st century BC, the Agema fades from the papyrologica
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 14 | `███████···` 72% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 51 | `██████████` 95% |
 |   · armour | 11 | `███████···` 65% |
 |   · defence skill | 35 | `██████████` 98% |

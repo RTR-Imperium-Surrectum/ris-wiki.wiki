@@ -26,7 +26,7 @@ Northern Illyrian Spearmen have a strong, 2-2.5 metre spear named a Sibyna, whic
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 38 | `███████···` 69% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 32 | `██████████` 97% |

@@ -38,7 +38,7 @@ There are only two things we can rather safely deduce from it all. Firstly, at R
 | Morale | 6 | `█·········` 6% |
 | Discipline | Low | |
 | Training | Untrained | |
-| Recruitment cost | 1,373 dn | `█·········` 12% |
+| Recruitment cost | 1,373 dn | `█·········` 13% |
 | Upkeep per turn | 503 dn | `██········` 21% |
 | Turns to recruit | 2 |  |
 

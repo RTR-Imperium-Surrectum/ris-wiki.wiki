@@ -2998,17 +2998,16 @@ Appears on family members (generals, governors, leaders) · **4** levels.
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 100% | has [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) at level 3 · lost over 10% of his army · in his own faction's lands |
-| after a battle | +1 | 80% | has [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) at level 2 · lost over 10% of his army · lost at most 18% of his army · in his own faction's lands |
-| after a battle | +2 | 100% | has [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) at level 2 · lost over 18% of his army · lost at most 35% of his army · in his own faction's lands |
-| after a battle | +2 | 100% | has [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) at level 2 · lost over 35% of his army · in his own faction's lands |
-| after a battle | +1 | 100% | has [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) at level 1 · lost over 10% of his army · lost under 18% of his army · in his own faction's lands |
-| after a battle | +2 | 100% | has [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) at level 1 · lost at least 18% of his army · lost under 35% of his army · in his own faction's lands |
-| after a battle | +3 | 80% | has [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) at level 1 · lost at least 35% of his army · in his own faction's lands |
-| after a battle | +1 | 100% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost over 10% of his army · lost under 18% of his army · in his own faction's lands · won the battle |
-| after a battle | +2 | 100% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost at least 18% of his army · lost under 35% of his army · won the battle · in his own faction's lands |
-| after a battle | +3 | 100% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost at least 35% of his army · lost under 45% of his army · won the battle · in his own faction's lands |
-| after a battle | +4 | 100% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost at least 45% of his army · won the battle · in his own faction's lands |
+| after a battle | +1 | 100% | has [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) at level 3 · lost over 15% of his army · in his own faction's lands |
+| after a battle | +1 | 100% | has [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) at level 2 · lost over 15% of his army · in his own faction's lands |
+| after a battle | +1 | 100% | has [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) at level 2 · lost over 35% of his army · in his own faction's lands |
+| after a battle | +1 | 100% | has [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) at level 1 · lost over 15% of his army · lost under 25% of his army · in his own faction's lands |
+| after a battle | +2 | 100% | has [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) at level 1 · lost at least 25% of his army · lost under 40% of his army · in his own faction's lands |
+| after a battle | +3 | 80% | has [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) at level 1 · lost at least 40% of his army · in his own faction's lands |
+| after a battle | +1 | 100% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost over 15% of his army · lost under 25% of his army · in his own faction's lands · won the battle |
+| after a battle | +2 | 100% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost at least 25% of his army · lost under 40% of his army · won the battle · in his own faction's lands |
+| after a battle | +3 | 100% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost at least 40% of his army · lost under 50% of his army · won the battle · in his own faction's lands |
+| after a battle | +4 | 100% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost at least 50% of his army · won the battle · in his own faction's lands |
 | at the start of the character's turn | loses 1 | 100% | has [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) at level 1 |
 | at the start of the character's turn | loses 2 | 100% | has [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) at level 2 |
 | at the start of the character's turn | loses 3 | 100% | has [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) at level 3 |
@@ -3112,13 +3111,13 @@ Appears on family members (generals, governors, leaders) · **7** levels. Once i
 
 | When | Points | Chance | Conditions |
 |---|---|---:|---|
-| after a battle | +1 | 25% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost over 10% of his army · lost under 18% of his army · in his own faction's lands · won the battle |
-| after a battle | +1 | 100% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost at least 18% of his army · lost under 35% of his army · won the battle · in his own faction's lands |
-| after a battle | +1 | 25% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost at least 18% of his army · lost under 35% of his army · won the battle · in his own faction's lands |
-| after a battle | +2 | 100% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost at least 35% of his army · lost under 45% of his army · won the battle · in his own faction's lands |
-| after a battle | +1 | 10% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost at least 35% of his army · lost under 45% of his army · won the battle · in his own faction's lands |
-| after a battle | +3 | 100% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost at least 45% of his army · won the battle · in his own faction's lands |
-| after a battle | +1 | 20% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost at least 45% of his army · won the battle · in his own faction's lands |
+| after a battle | +1 | 25% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost over 15% of his army · lost under 25% of his army · in his own faction's lands · won the battle |
+| after a battle | +1 | 100% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost at least 25% of his army · lost under 40% of his army · won the battle · in his own faction's lands |
+| after a battle | +1 | 25% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost at least 25% of his army · lost under 40% of his army · won the battle · in his own faction's lands |
+| after a battle | +2 | 100% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost at least 40% of his army · lost under 50% of his army · won the battle · in his own faction's lands |
+| after a battle | +1 | 10% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost at least 40% of his army · lost under 50% of his army · won the battle · in his own faction's lands |
+| after a battle | +3 | 100% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost at least 50% of his army · won the battle · in his own faction's lands |
+| after a battle | +1 | 20% | does not have [Army Condition: Few Wounded](/Tarnholm/ris-wiki/wiki/traits-a#army-condition-few-wounded) · lost at least 50% of his army · won the battle · in his own faction's lands |
 | when offered for adoption | +3 | 100% | always |
 | when offered for adoption | +1 | 80% | always |
 | when offered for marriage | +3 | 100% | always |

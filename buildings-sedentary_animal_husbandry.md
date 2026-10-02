@@ -46,7 +46,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 **Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one farming building per settlement: no other may already be built or being built here
+- Only one farm building allowed
 - Depends on the region's terrain and your faction (see the full conditions below)
 
 <details>
@@ -102,7 +102,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 **Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one farming building per settlement: no other may already be built or being built here
+- Only one farm building allowed
 - Depends on the region's terrain and your faction (see the full conditions below)
 
 <details>
@@ -160,7 +160,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 **Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one farming building per settlement: no other may already be built or being built here
+- Only one farm building allowed
 - Depends on the region's terrain and your faction (see the full conditions below)
 
 <details>
@@ -218,7 +218,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 **Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one farming building per settlement: no other may already be built or being built here
+- Only one farm building allowed
 - Depends on the region's terrain and your faction (see the full conditions below)
 - The region's terrain is not [Small islands and rocky coast](/Tarnholm/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast)
 - You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) (other than [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia)) or [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) faction, or [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia), [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians), [Kush](/Tarnholm/ris-wiki/wiki/factions-kush), [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu), [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene), [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene), [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo), [Asta](/Tarnholm/ris-wiki/wiki/factions-asta), [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) or [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia)
@@ -277,7 +277,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 **Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one farming building per settlement: no other may already be built or being built here
+- Only one farm building allowed
 - Depends on the region's terrain and your faction (see the full conditions below)
 - The region's terrain is not [Small islands and rocky coast](/Tarnholm/ris-wiki/wiki/tags-terrain#small-islands-and-rocky-coast) or [Floodplains delta](/Tarnholm/ris-wiki/wiki/tags-terrain#floodplains-delta)
 - You play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) (other than [Paphlagonia](/Tarnholm/ris-wiki/wiki/factions-paphlagonia)) or [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) (other than [Greek City States](/Tarnholm/ris-wiki/wiki/factions-greeks)) faction, or [Paeonia](/Tarnholm/ris-wiki/wiki/factions-paeonia), [Bithynia](/Tarnholm/ris-wiki/wiki/factions-bithynia), [Cabyle](/Tarnholm/ris-wiki/wiki/factions-cabyle), [Odrysian Kingdom](/Tarnholm/ris-wiki/wiki/factions-odrysians), [Kush](/Tarnholm/ris-wiki/wiki/factions-kush), [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu), [Armenia](/Tarnholm/ris-wiki/wiki/factions-armenia), [Armenia Minor](/Tarnholm/ris-wiki/wiki/factions-armenia_minor), [Colchians](/Tarnholm/ris-wiki/wiki/factions-colchians), [Iberians](/Tarnholm/ris-wiki/wiki/factions-iberians), [Sophene](/Tarnholm/ris-wiki/wiki/factions-sophene), [Commagene](/Tarnholm/ris-wiki/wiki/factions-commagene), [Carmo](/Tarnholm/ris-wiki/wiki/factions-carmo), [Asta](/Tarnholm/ris-wiki/wiki/factions-asta), [Arse](/Tarnholm/ris-wiki/wiki/factions-arse) or [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia)

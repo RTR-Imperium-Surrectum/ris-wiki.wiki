@@ -28,7 +28,7 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 | Morale | 12 | `██████····` 58% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,955 dn | `█████·····` 48% |
+| Recruitment cost | 1,955 dn | `█████·····` 47% |
 | Upkeep per turn | 716 dn | `███████···` 68% |
 | Turns to recruit | 2 |  |
 

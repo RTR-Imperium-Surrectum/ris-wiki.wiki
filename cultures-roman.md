@@ -74,7 +74,7 @@ And these apply only when the owner is *not* Roman:
 | public order (law) +2 to +3 | [**Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
 | public order (happiness) +6 | [**Great Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
 | population growth +1 | [**Hunting Grounds (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-hunters) |
-| public order (law) +1 to +2 | [**Magnificent Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
+| public order (law) +2 to +3 | [**Magnificent Court of Law (Civic)**](/Tarnholm/ris-wiki/wiki/buildings-justice_court) |
 | public order (happiness) +5 | [**Theatre (Leisure)**](/Tarnholm/ris-wiki/wiki/buildings-theatres) |
 
 </details>

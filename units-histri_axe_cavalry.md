@@ -28,7 +28,7 @@ The equipment of the Histri Axe Cavalry is based on findings from tumulus, which
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 9 | `█·········` 14% |
-| Charge bonus | 18 | `███████···` 72% |
+| Charge bonus | 18 | `███████···` 71% |
 | Defence | 16 | `█·········` 10% |
 |   · armour | 2 | `█·········` 13% |
 |   · defence skill | 14 | `██········` 18% |

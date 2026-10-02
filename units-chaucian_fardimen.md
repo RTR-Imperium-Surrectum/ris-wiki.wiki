@@ -26,7 +26,7 @@ Sources reveals little about Chaucian methods of warfare, but states that they w
 | Morale | 11 | `████······` 40% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,631 dn | `███·······` 26% |
+| Recruitment cost | 1,631 dn | `███·······` 27% |
 | Upkeep per turn | 597 dn | `████······` 40% |
 | Turns to recruit | 2 |  |
 

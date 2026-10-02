@@ -25,12 +25,13 @@ It’s a bustling hub of industry, commerce, and endless haggling for that extra
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Copper](/Tarnholm/ris-wiki/wiki/goods-copper)
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - [Deep Mining Complex (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines) or a higher level is built here
-- Only one metal industry building per settlement: no other may already be built or being built here
+- Only one special (metal) exports building allowed
 - No [Copper Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-copper_industry) is built anywhere in your empire
+- [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) or Trading Port ([River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port) or [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/Tarnholm/ris-wiki/wiki/buildings-river_port) or above
 
 **What it does**
 
@@ -41,7 +42,7 @@ It’s a bustling hub of industry, commerce, and endless haggling for that extra
 - -2 population growth
 - (Faction) Weaponsmiths gain +1 armour (does not stack with local copper, iron, flax, livestock)
 - (Faction) Metalworkers gain a trade bonus, this bonus is further increased if tin is also available (locally or supplied)
-- (Faction) Mints gain a tax bonus
+- (Faction) Mints gain a tax bonus (does not stack with local copper, silver)
 
 <details>
 <summary>Show 23 effects that apply only in some circumstances</summary>

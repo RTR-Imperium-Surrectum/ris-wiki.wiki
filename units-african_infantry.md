@@ -20,7 +20,7 @@ Spearmen recruited from the home provinces of the Carthaginian Empire have alway
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 12 | `█████·····` 53% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 53 | `██████████` 99% |
 |   · armour | 15 | `████████··` 83% |
 |   · defence skill | 31 | `██████████` 95% |

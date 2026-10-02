@@ -42,7 +42,7 @@ The militaries of the two states became increasingly aligned in the 2nd century 
 | Morale | 12 | `██████····` 58% |
 | Discipline | Normal | |
 | Training | Untrained | |
-| Recruitment cost | 3,129 dn | `█████████·` 87% |
+| Recruitment cost | 3,129 dn | `█████████·` 86% |
 | Upkeep per turn | 840 dn | `████████··` 80% |
 | Turns to recruit | 3 |  |
 

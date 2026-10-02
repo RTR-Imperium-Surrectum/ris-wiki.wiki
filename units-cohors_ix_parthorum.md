@@ -18,7 +18,7 @@ The Emperor Augustus' reforms of the Roman army resulted in the creation of the 
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 48 | `█████████·` 93% |
 |   · armour | 15 | `████████··` 83% |
 |   · defence skill | 28 | `█████████·` 86% |

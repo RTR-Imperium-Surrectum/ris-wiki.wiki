@@ -40,13 +40,13 @@ Soon, every soldier and noble dreams of riding a horse bred here, galloping into
 **Requirements:** all of these must hold before this level can be built.
 
 - The region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
-- Only one rural industry building per settlement: no other may already be built or being built here
+- Only one rural industry building allowed
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - +1 trade income
-- +8 taxable income
+- +6 taxable income
 
 ## Horse Breeder (Rural)
 
@@ -73,7 +73,7 @@ These horses are fit for everything, from chariot races to the heat of battle, e
 **What it does**
 
 - +2 trade income
-- +16 taxable income
+- +12 taxable income
 
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>
@@ -107,15 +107,15 @@ For with every hoofbeat, these horses bring prestige, power, and profit to the e
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses)
 - No [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built anywhere in your empire
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
 - +3 trade income
-- +18 taxable income
+- +14 taxable income
 - (Faction) Enables recruitment of factional elite cavalry across all your regions
 
 <details>

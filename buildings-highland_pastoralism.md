@@ -45,7 +45,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 **Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one farming building per settlement: no other may already be built or being built here
+- Only one farm building allowed
 - The region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley), [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Plateau](/Tarnholm/ris-wiki/wiki/tags-terrain#plateau) or [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain)
 
 **What it does**
@@ -90,7 +90,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 **Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one farming building per settlement: no other may already be built or being built here
+- Only one farm building allowed
 - The region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley), [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Plateau](/Tarnholm/ris-wiki/wiki/tags-terrain#plateau) or [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain)
 
 **What it does**
@@ -137,7 +137,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 **Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one farming building per settlement: no other may already be built or being built here
+- Only one farm building allowed
 - The region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley), [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Plateau](/Tarnholm/ris-wiki/wiki/tags-terrain#plateau) or [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain)
 
 **What it does**
@@ -183,7 +183,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 **Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one farming building per settlement: no other may already be built or being built here
+- Only one farm building allowed
 - The region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley), [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Plateau](/Tarnholm/ris-wiki/wiki/tags-terrain#plateau) or [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain)
 - The region's terrain is not [Karst terrain](/Tarnholm/ris-wiki/wiki/tags-terrain#karst-terrain) or [Plateau](/Tarnholm/ris-wiki/wiki/tags-terrain#plateau)
 - Depends on your faction (see the full conditions below)

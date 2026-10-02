@@ -29,7 +29,7 @@ Karians continued to emigrate to Egypt for pay and land (see e.g. Polyb. V, 36, 
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 26 | `███·······` 32% |
 |   · armour | 3 | `██········` 22% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | Normal | |

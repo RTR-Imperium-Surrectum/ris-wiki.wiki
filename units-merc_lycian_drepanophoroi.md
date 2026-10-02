@@ -32,10 +32,10 @@ It then seems sensible enough to assume that, if Lycians fought the same way in 
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 10 | `███·······` 27% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 25 | `███·······` 29% |
 |   · armour | 2 | `█·········` 13% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | Normal | |

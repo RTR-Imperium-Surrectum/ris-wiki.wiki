@@ -2179,7 +2179,7 @@ Appears on family members (generals, governors, leaders) · at most **2** charac
 
 **Effects:** -1 Unrest, -1 Squalor, -5 Tax Collection · grants the epithet _Eurgetes_
 
-> This man’s acts of kindness and generosity have earned him the title Eurgetes (Benefactor). Be it funding theatres, hosting lavish games, or distributing bread to the masses, his generosity binds cities to his name. Of course, not all generosity is without motive, after all, a well-fed population is a loyal one. His subjects adore him, his treasurers despair at the costs, and his legacy grows as large as the public granaries he funds.
+> This man’s acts of kindness and generosity have earned him the title Eurgetes (Benefactor). Be it by funding theatres, hosting lavish games, or distributing bread to the masses, his generosity binds cities to his name. Of course, not all generosity is without motive, after all, a well-fed population is a loyal one. While the treasury despairs at the costs, his subjects adore him, and his legacy grows as great as the money he spends.
 
 <details>
 <summary>Cultures that never receive it (17)</summary>

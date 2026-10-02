@@ -122,10 +122,10 @@ These numbers are the same for every culture.
 
 ## At the campaign start
 
-At the start of the campaign **88** of the 1,305 settlements are this size, 6.7% of them. 31 of those are a faction's capital.
+At the start of the campaign **89** of the 1,305 settlements are this size, 6.8% of them. 31 of those are a faction's capital.
 
 <details>
-<summary>Who holds them (37 factions)</summary>
+<summary>Who holds them (38 factions)</summary>
 
 | Faction | Culture | Settlements |
 |---|---|---:|
@@ -152,6 +152,7 @@ At the start of the campaign **88** of the 1,305 settlements are this size, 6.7%
 | [Gades](/Tarnholm/ris-wiki/wiki/factions-gades) | [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) | 1 |
 | [Heraclea Pontica](/Tarnholm/ris-wiki/wiki/factions-heraclea_pontica) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
 | [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres) | [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) | 1 |
+| [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian) | 1 |
 | [Massalia](/Tarnholm/ris-wiki/wiki/factions-massalia) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
 | [Megalopolis](/Tarnholm/ris-wiki/wiki/factions-megalopolis) | [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) | 1 |
 | [Oretani](/Tarnholm/ris-wiki/wiki/factions-oretani) | [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian) | 1 |
@@ -170,7 +171,7 @@ At the start of the campaign **88** of the 1,305 settlements are this size, 6.7%
 </details>
 
 <details>
-<summary>Every settlement that begins at this size (88)</summary>
+<summary>Every settlement that begins at this size (89)</summary>
 
 | Settlement | Held by | Manpower | Buildings |
 |---|---|---:|---:|
@@ -230,6 +231,7 @@ At the start of the campaign **88** of the 1,305 settlements are this size, 6.7%
 | [Mendes-Thmouis](/Tarnholm/ris-wiki/wiki/settlements-Mendes-Thmouis) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 2,400 | 11 |
 | [Mytilene](/Tarnholm/ris-wiki/wiki/settlements-Mytilene) | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 3,000 | 13 |
 | [Nagara-Nysa](/Tarnholm/ris-wiki/wiki/settlements-Nagara-Nysa) | [Indians](/Tarnholm/ris-wiki/wiki/factions-indians) | 2,100 | 13 |
+| [Napata](/Tarnholm/ris-wiki/wiki/settlements-Napata) | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 3,000 | 12 |
 | [Narbo](/Tarnholm/ris-wiki/wiki/settlements-Narbo) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 6,100 | 10 |
 | [Nemausus](/Tarnholm/ris-wiki/wiki/settlements-Nemausus) ★ | [Volcae (Gaul)](/Tarnholm/ris-wiki/wiki/factions-volcae_gallia) | 6,000 | 13 |
 | [Osismium](/Tarnholm/ris-wiki/wiki/settlements-Osismium) ★ | [Osismii](/Tarnholm/ris-wiki/wiki/factions-osismii) | 6,900 | 12 |

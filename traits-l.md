@@ -1388,7 +1388,7 @@ Appears on family members (generals, governors, leaders) · **3** levels · pull
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Debt Slave](/Tarnholm/ris-wiki/wiki/ancillaries-d#debt-slave).
+Retinue whose arrival is tied to this trait: [Debt Slave](/Tarnholm/ris-wiki/wiki/ancillaries-d#debt-slave), [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer).
 
 <details>
 <summary>How it is gained: on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>

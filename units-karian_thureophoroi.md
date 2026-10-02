@@ -33,7 +33,7 @@ Apollodides also wore a javelin or other kind of spear, which fits the equipment
 | Charge bonus | 10 | `████······` 35% |
 | Defence | 30 | `████······` 43% |
 |   · armour | 7 | `████······` 43% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | Normal | |
@@ -107,7 +107,7 @@ Any faction holding one of the provinces below can field it.
 |---|---|
 | [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Garrison Building](/Tarnholm/ris-wiki/wiki/buildings-garrison) or [Tier 1 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) |
-| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Karian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#karian) · Any Government ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · not [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) · not [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
+| [Any settlement](/Tarnholm/ris-wiki/wiki/buildings-hinterland_region) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Karian area of recruitment](/Tarnholm/ris-wiki/wiki/tags-recruitment-zones#karian) · Any Government except Homeland ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb) or [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)) · not [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) · not [Tier 1 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) |
 
 </details>
 

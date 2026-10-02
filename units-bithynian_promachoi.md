@@ -35,7 +35,7 @@ Having decided that Menas was a Bithynian promachos who lived in the early to mi
 | Charge bonus | 8 | `███·······` 31% |
 | Defence | 29 | `████······` 40% |
 |   · armour | 9 | `█████·····` 51% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 2 | `███·······` 26% |
 | Morale | 10 | `███·······` 30% |
 | Discipline | Normal | |

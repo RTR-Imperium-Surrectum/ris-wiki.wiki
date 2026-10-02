@@ -20,7 +20,7 @@ From its roots crossing the waters from Tyre, Carthage has had a rich naval trad
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 12 | `█████·····` 53% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 40 | `████████··` 75% |
 |   · armour | 10 | `██████····` 55% |
 |   · defence skill | 24 | `███████···` 68% |

@@ -18,7 +18,7 @@ This unit represents the Praetorians that would have existed during the late Rep
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 18 | `█████████·` 91% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 46 | `█████████·` 89% |
 |   · armour | 15 | `████████··` 83% |
 |   · defence skill | 24 | `███████···` 68% |
@@ -27,7 +27,7 @@ This unit represents the Praetorians that would have existed during the late Rep
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,792 dn | `████······` 36% |
-| Upkeep per turn | 656 dn | `█████·····` 53% |
+| Upkeep per turn | 656 dn | `█████·····` 54% |
 | Turns to recruit | 16 |  |
 
 </div>

@@ -31,7 +31,7 @@ A Paionian king called Patraos (340-315 BC), possibly the brother of Alexander�
 | Charge bonus | 26 | `████████··` 83% |
 | Defence | 25 | `███·······` 29% |
 |   · armour | 7 | `████······` 43% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 40% |
 | Discipline | Normal | |

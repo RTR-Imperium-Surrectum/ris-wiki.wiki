@@ -45,7 +45,7 @@ A small price to pay for such sweetness!
 **Requirements:** all of these must hold before this level can be built.
 
 - The region has [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
-- Only one rural industry building per settlement: no other may already be built or being built here
+- Only one rural industry building allowed
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
@@ -141,10 +141,10 @@ The bees may be small, but their impact is mighty, they’ve made this region fa
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Honey](/Tarnholm/ris-wiki/wiki/goods-honey)
 - No [Honey and Wax Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-honey_industry) is built anywhere in your empire
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 

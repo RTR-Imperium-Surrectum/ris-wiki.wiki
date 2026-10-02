@@ -20,7 +20,7 @@ Far and wide across the Greek and Roman worlds, the Illyrians are a byword for p
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 15 | `████████··` 83% |
-| Charge bonus | 18 | `███████···` 72% |
+| Charge bonus | 18 | `███████···` 71% |
 | Defence | 47 | `█████████·` 92% |
 |   · armour | 10 | `██████····` 55% |
 |   · defence skill | 32 | `██████████` 97% |

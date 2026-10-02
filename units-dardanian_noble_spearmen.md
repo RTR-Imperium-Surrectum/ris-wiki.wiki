@@ -28,7 +28,7 @@ Strabo makes note of a ‘Celto-Illyrian mixture’ of the Iapodes (Strabo, 6.4.
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 12 | `█████·····` 53% |
-| Charge bonus | 18 | `███████···` 72% |
+| Charge bonus | 18 | `███████···` 71% |
 | Defence | 53 | `██████████` 99% |
 |   · armour | 9 | `█████·····` 51% |
 |   · defence skill | 37 | `██████████` 99% |

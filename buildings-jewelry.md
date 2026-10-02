@@ -46,7 +46,7 @@ The cameo, a method of carving a layered gem with a raised relief of contrasting
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, only one heavy industry building per settlement: no other may already be built or being built here, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones); or the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) or [Silver](/Tarnholm/ris-wiki/wiki/goods-silver)
+- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, Only one heavy industry building allowed, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones); or the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) or [Silver](/Tarnholm/ris-wiki/wiki/goods-silver)
 
 **What it does**
 
@@ -87,7 +87,7 @@ Whether it's a crown for the Basileus or a ring for his favorite champion, each 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, only one heavy industry building per settlement: no other may already be built or being built here, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones); or the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) or [Silver](/Tarnholm/ris-wiki/wiki/goods-silver)
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, Only one heavy industry building allowed, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones); or the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) or [Silver](/Tarnholm/ris-wiki/wiki/goods-silver)
 
 **What it does**
 
@@ -131,7 +131,7 @@ The jeweller isn’t just making baubles; they’re making statements.
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, only one heavy industry building per settlement: no other may already be built or being built here, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones); or the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) or [Silver](/Tarnholm/ris-wiki/wiki/goods-silver)
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, Only one heavy industry building allowed, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones); or the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) or [Silver](/Tarnholm/ris-wiki/wiki/goods-silver)
 
 **What it does**
 
@@ -174,7 +174,7 @@ This region now supplies your capital with the most elaborated pieces of jewellr
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, no [Jewellery Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-jewelry) is built anywhere in your empire, [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones); or the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) or [Silver](/Tarnholm/ris-wiki/wiki/goods-silver)
+- [Great Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, no [Jewellery Exports (Industry)](/Tarnholm/ris-wiki/wiki/buildings-jewelry) is built anywhere in your empire, Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones); or the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold) or [Silver](/Tarnholm/ris-wiki/wiki/goods-silver)
 
 **What it does**
 

@@ -29,7 +29,7 @@ Massalia finds itself in a difficult position. Being the only major Greek polis 
 | Discipline | Low | |
 | Training | Highly trained | |
 | Recruitment cost | 2,470 dn | `███████···` 68% |
-| Upkeep per turn | 603 dn | `████······` 41% |
+| Upkeep per turn | 603 dn | `████······` 42% |
 | Turns to recruit | 2 |  |
 
 </div>

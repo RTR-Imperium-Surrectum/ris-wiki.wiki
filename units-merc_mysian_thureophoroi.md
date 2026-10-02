@@ -43,7 +43,7 @@ Mysian mercenaries were also hired by the Antigonid and Seleucid kings (see desc
 | Discipline | Normal | |
 | Training | Untrained | |
 | Recruitment cost | 2,686 dn | `████████··` 75% |
-| Upkeep per turn | 656 dn | `█████·····` 53% |
+| Upkeep per turn | 656 dn | `█████·····` 54% |
 | Turns to recruit | 2 |  |
 
 </div>

@@ -31,7 +31,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 
 | Faction | Regions |
 |---|---:|
-| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 500 |
+| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 499 |
 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 115 |
 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 84 |
 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | 41 |
@@ -41,8 +41,8 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Bactria](/Tarnholm/ris-wiki/wiki/factions-bactria) | 12 |
 | [Epirus](/Tarnholm/ris-wiki/wiki/factions-epirus) | 9 |
 | [Bosporans](/Tarnholm/ris-wiki/wiki/factions-bosporan) | 8 |
+| [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 8 |
 | [Cyrene](/Tarnholm/ris-wiki/wiki/factions-cyrene) | 7 |
-| [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 7 |
 | [Galatians](/Tarnholm/ris-wiki/wiki/factions-galatians) | 6 |
 | [Maurya Empire](/Tarnholm/ris-wiki/wiki/factions-mauryan) | 6 |
 | [Pontus](/Tarnholm/ris-wiki/wiki/factions-pontus) | 6 |
@@ -1102,7 +1102,7 @@ It is on **every region on the map**, so its presence says nothing about a regio
 | [Nalhan](/Tarnholm/ris-wiki/wiki/regions-Nalhan) | 1 | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) |
 | [Namnetia](/Tarnholm/ris-wiki/wiki/regions-Namnetia) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Nantuatia](/Tarnholm/ris-wiki/wiki/regions-Nantuatia) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
-| [Napa](/Tarnholm/ris-wiki/wiki/regions-Napa) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Napa](/Tarnholm/ris-wiki/wiki/regions-Napa) | 1 | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) |
 | [Napocaea](/Tarnholm/ris-wiki/wiki/regions-Napocaea) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Narensia](/Tarnholm/ris-wiki/wiki/regions-Narensia) | 1 | [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) |
 | [Nasamonia](/Tarnholm/ris-wiki/wiki/regions-Nasamonia) | 1 | [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones) |

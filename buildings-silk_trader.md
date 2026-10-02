@@ -42,7 +42,7 @@ This trader is not just selling fabric, he’s selling mystery, magic, and a hin
 
 - [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Silk](/Tarnholm/ris-wiki/wiki/goods-silk)
-- Only one urban industry building per settlement: no other may already be built or being built here
+- Only one urban industry building allowed
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
@@ -127,10 +127,10 @@ Nobles strut in shimmering attire, commoners whisper of riches beyond reach, and
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- [Great Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Silk](/Tarnholm/ris-wiki/wiki/goods-silk)
 - No [Silk Trade Route (Urban)](/Tarnholm/ris-wiki/wiki/buildings-silk_trader) is built anywhere in your empire
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 

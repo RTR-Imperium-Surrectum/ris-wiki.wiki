@@ -10,14 +10,14 @@ RIS greatly expands and revamps the whole base game:
 
 - A completely overhauled [map](world-map.html) with 1,305 [settlements](/Tarnholm/ris-wiki/wiki/regions).
 - 230 playable [factions](/Tarnholm/ris-wiki/wiki/factions), many of which [remastered](/Tarnholm/ris-wiki/wiki/remastered) for v0.7.
-- 1,193 new [units](/Tarnholm/ris-wiki/wiki/units), many of which remastered for v0.7.
+- 1,192 new [units](/Tarnholm/ris-wiki/wiki/units), many of which remastered for v0.7.
 - 22 unique [cultures](/Tarnholm/ris-wiki/wiki/cultures), nuanced by 51 [beliefs](/Tarnholm/ris-wiki/wiki/religions), for more diverse governance and recruitment.
 - Revamped and expanded [building chains](/Tarnholm/ris-wiki/wiki/buildings), creating more unique and strategic settlements.
 
 On top of this, RIS 0.7 adds major new systems for:
 
-- [Recruitment](/Tarnholm/ris-wiki/wiki/guides#new-recruitment-system)
-- [Economy](/Tarnholm/ris-wiki/wiki/guides#new-growth-and-economy-system)
+- [Recruitment](/Tarnholm/ris-wiki/wiki/guides#recruitment-system)
+- [Economy](/Tarnholm/ris-wiki/wiki/guides#buildings)
 - [Traits](/Tarnholm/ris-wiki/wiki/traits) and [retinue](/Tarnholm/ris-wiki/wiki/ancillaries)
 - [Reforms](/Tarnholm/ris-wiki/wiki/reforms) and [revolts](/Tarnholm/ris-wiki/wiki/revolts)
 
@@ -41,7 +41,7 @@ Pointers for first time players:
 
 For anything you want to sort or search rather than read:
 
-- [Unit roster](/Tarnholm/ris-wiki/wiki/units): all 1,193 units, sortable by any stat
+- [Unit roster](/Tarnholm/ris-wiki/wiki/units): all 1,192 units, sortable by any stat
 - [Regions](/Tarnholm/ris-wiki/wiki/regions): all 1,305, sortable and searchable
 - [Factions](/Tarnholm/ris-wiki/wiki/factions): sortable by what each starts with
 
@@ -70,7 +70,7 @@ For anything you want to sort or search rather than read:
 
 | | Pages | What is on them |
 |---|---:|---|
-| [**All units**](/Tarnholm/ris-wiki/wiki/units) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_bithynian_thureophoroi_info.png" alt="" width="34"> | 1,193 | Stats, cards, who can recruit each one and what they need to build first |
+| [**All units**](/Tarnholm/ris-wiki/wiki/units) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/merc_bithynian_thureophoroi_info.png" alt="" width="34"> | 1,192 | Stats, cards, who can recruit each one and what they need to build first |
 | [**Buildings**](/Tarnholm/ris-wiki/wiki/buildings) <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__brewery.png" alt="" width="26"> | 82 | Every chain: what each level does, what it costs, what it upgrades into |
 
 ### From the team

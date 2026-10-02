@@ -18,14 +18,14 @@ is the amounts on those sites added up.
 |:-:|---|---|---:|---:|---:|---:|---:|---:|---:|
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/amber.png" alt="" width="24"> | [Amber](/Tarnholm/ris-wiki/wiki/goods-amber) | traded | 3 | 2 | 42 | 69 | 3 | 8 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/camels.png" alt="" width="24"> | [Camels](/Tarnholm/ris-wiki/wiki/goods-camels) | traded | 2 | 1 | 44 | 78 | 3 | 15 | 5 |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/coal.png" alt="" width="24"> | [Coal](/Tarnholm/ris-wiki/wiki/goods-coal) | mined | 1 | 1 | 32 | 44 | 5 | 11 | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/copper.png" alt="" width="24"> | [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) | mined | 4 | 2 | 125 | 211 | 9 | 15 | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/coal.png" alt="" width="24"> | [Coal](/Tarnholm/ris-wiki/wiki/goods-coal) | mined | 1 | 1 | 32 | 44 | 3 | 11 | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/copper.png" alt="" width="24"> | [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) | mined | 4 | 2 | 125 | 211 | 7 | 15 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/cotton.png" alt="" width="24"> | [Cotton](/Tarnholm/ris-wiki/wiki/goods-cotton) | traded | 2 | 1 | 40 | 65 | 3 | 13 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/dates.png" alt="" width="24"> | [Dates](/Tarnholm/ris-wiki/wiki/goods-dates) | traded | 2 | 1 | 66 | 124 | 3 | 13 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/dyes.png" alt="" width="24"> | [Dyes](/Tarnholm/ris-wiki/wiki/goods-dyes) | traded | 3 | 2 | 85 | 141 | 3 | 4 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/elephants.png" alt="" width="24"> | [Elephants](/Tarnholm/ris-wiki/wiki/goods-elephants) | traded | 4 | 2 | 31 | 57 | 3 | 24 | 5 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fish.png" alt="" width="24"> | [Fish](/Tarnholm/ris-wiki/wiki/goods-fish) | traded | 1 | 1 | 183 | 338 | 3 | 9 | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/flax.png" alt="" width="24"> | [Flax](/Tarnholm/ris-wiki/wiki/goods-flax) | traded | 2 | 1 | 107 | 193 | 6 | 23 | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/flax.png" alt="" width="24"> | [Flax](/Tarnholm/ris-wiki/wiki/goods-flax) | traded | 2 | 1 | 107 | 193 | 4 | 23 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/fruits.png" alt="" width="24"> | [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits) | traded | 2 | 1 | 157 | 270 | 2 | 32 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/gemstones.png" alt="" width="24"> | [Gemstones](/Tarnholm/ris-wiki/wiki/goods-gemstones) | traded | 5 | 3 | 73 | 125 | 4 | 8 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/glass.png" alt="" width="24"> | [Glass](/Tarnholm/ris-wiki/wiki/goods-glass) | traded | 3 | 2 | 50 | 82 | 4 | 8 | — |
@@ -34,11 +34,11 @@ is the amounts on those sites added up.
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/wine.png" alt="" width="24"> | [Grapes](/Tarnholm/ris-wiki/wiki/goods-wine) | traded | 3 | 2 | 173 | 314 | 4 | 22 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/hemp.png" alt="" width="24"> | [Hemp](/Tarnholm/ris-wiki/wiki/goods-hemp) | traded | 2 | 1 | 74 | 120 | 3 | 26 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/honey.png" alt="" width="24"> | [Honey](/Tarnholm/ris-wiki/wiki/goods-honey) | traded | 2 | 1 | 116 | 192 | 4 | 26 | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/horses.png" alt="" width="24"> | [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) | traded | 3 | 2 | 137 | 272 | 4 | 26 | 98 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/horses.png" alt="" width="24"> | [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) | traded | 3 | 2 | 137 | 272 | 5 | 31 | 98 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/incense.png" alt="" width="24"> | [Incense](/Tarnholm/ris-wiki/wiki/goods-incense) | traded | 5 | 3 | 38 | 83 | 4 | — | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/iron.png" alt="" width="24"> | [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) | mined | 3 | 1 | 137 | 224 | 9 | 19 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/lead.png" alt="" width="24"> | [Lead](/Tarnholm/ris-wiki/wiki/goods-lead) | mined | 3 | 1 | 63 | 102 | 6 | 12 | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="24"> | [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) | traded | 2 | 1 | 283 | 465 | 7 | 70 | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/livestock.png" alt="" width="24"> | [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock) | traded | 2 | 1 | 283 | 465 | 5 | 70 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/marble.png" alt="" width="24"> | [Marble](/Tarnholm/ris-wiki/wiki/goods-marble) | traded | 4 | 2 | 44 | 89 | 3 | 2 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/olive_oil.png" alt="" width="24"> | [Olives](/Tarnholm/ris-wiki/wiki/goods-olive_oil) | traded | 2 | 1 | 125 | 230 | 4 | 22 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/papyrus.png" alt="" width="24"> | [Papyrus](/Tarnholm/ris-wiki/wiki/goods-papyrus) | traded | 3 | 2 | 24 | 42 | 4 | 25 | — |
@@ -54,8 +54,8 @@ is the amounts on those sites added up.
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/slaves.png" alt="" width="24"> | [Slaves](/Tarnholm/ris-wiki/wiki/goods-slaves) | slaves | — | 1 | 1,305 | 1,306 | — | — | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/spices.png" alt="" width="24"> | [Spices](/Tarnholm/ris-wiki/wiki/goods-spices) | traded | 5 | 3 | 75 | 128 | 3 | — | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/stone.png" alt="" width="24"> | [Stone](/Tarnholm/ris-wiki/wiki/goods-stone) | traded | 2 | 1 | 118 | 217 | 3 | 2 | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/sulphur.png" alt="" width="24"> | [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) | traded | 3 | 1 | 35 | 58 | 3 | 14 | — |
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/timber.png" alt="" width="24"> | [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) | traded | 3 | 1 | 176 | 311 | 3 | 15 | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/sulphur.png" alt="" width="24"> | [Sulphur](/Tarnholm/ris-wiki/wiki/goods-sulphur) | traded | 3 | 1 | 35 | 58 | 3 | 40 | — |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/timber.png" alt="" width="24"> | [Timber](/Tarnholm/ris-wiki/wiki/goods-timber) | traded | 3 | 1 | 176 | 311 | 5 | 15 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/tin.png" alt="" width="24"> | [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) | mined | 4 | 2 | 31 | 51 | 6 | 8 | — |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/resource-icons/wild_animals.png" alt="" width="24"> | [Wild Animals](/Tarnholm/ris-wiki/wiki/goods-wild_animals) | traded | 3 | 2 | 151 | 270 | 3 | 19 | — |
 

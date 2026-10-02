@@ -24,7 +24,7 @@ Heavily armoured, experienced and yet young and vigorous, these Argyraspides are
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 15 | `████████··` 83% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 50 | `█████████·` 94% |
 |   · armour | 14 | `████████··` 79% |
 |   · defence skill | 29 | `█████████·` 91% |

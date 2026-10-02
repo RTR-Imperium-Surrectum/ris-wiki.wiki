@@ -39,7 +39,7 @@ In good years, surplus fruit is sold, turning nature’s bounty into jingly coin
 **Requirements:** all of these must hold before this level can be built.
 
 - The region has [Fruits](/Tarnholm/ris-wiki/wiki/goods-fruits)
-- Only one rural industry building per settlement: no other may already be built or being built here
+- Only one rural industry building allowed
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**

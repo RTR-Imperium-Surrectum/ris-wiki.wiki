@@ -18,7 +18,7 @@
 ## What it does
 
 
-- **Lets you build:** 5 building levels: [Blacksmith (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Armourer (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Foundry (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Deep Mining Complex (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines)
+- **Lets you build:** 3 building levels: [Blacksmith (Industry)](/Tarnholm/ris-wiki/wiki/buildings-smith), [Mines (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines), [Deep Mining Complex (Industry)](/Tarnholm/ris-wiki/wiki/buildings-mines)
 - **Bonuses where it is present:** simple weapon upgrade +1 (Blacksmith (Industry)); bladed weapon upgrade +1 (Blacksmith (Industry)); missile weapon upgrade +1 (Blacksmith (Industry)); simple weapon upgrade +1 (Armourer (Industry)); bladed weapon upgrade +1 (Armourer (Industry)); missile weapon upgrade +1 (Armourer (Industry)); simple weapon upgrade +1 to +2 (Foundry (Industry)); bladed weapon upgrade +1 to +2 (Foundry (Industry)); missile weapon upgrade +1 (Foundry (Industry))
 - **Bonuses only where it is absent:** simple weapon upgrade +1 (Foundry (Industry)); bladed weapon upgrade +1 (Foundry (Industry))
 

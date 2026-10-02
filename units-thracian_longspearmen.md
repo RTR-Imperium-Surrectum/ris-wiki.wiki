@@ -37,7 +37,7 @@ Archaeological findings show different types of spear tips. Several large spearh
 | Discipline | Impetuous (may charge without orders) | |
 | Training | Untrained | |
 | Recruitment cost | 1,500 dn | `██········` 17% |
-| Upkeep per turn | 549 dn | `███·······` 27% |
+| Upkeep per turn | 549 dn | `███·······` 28% |
 | Turns to recruit | 2 |  |
 
 </div>

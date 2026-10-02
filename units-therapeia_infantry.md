@@ -26,7 +26,7 @@ These professional soldiers are able to guard the flanks of the royal army in ba
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 15 | `████████··` 83% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 45 | `█████████·` 87% |
 |   · armour | 12 | `███████···` 71% |
 |   · defence skill | 28 | `█████████·` 86% |

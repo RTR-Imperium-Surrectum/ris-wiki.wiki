@@ -461,22 +461,22 @@ Appears on family members (generals, governors, leaders) · never on 17 of the c
 
 ### Benefactor
 
-Appears on every character, agents included · **3** levels · at most **50** characters may hold it · never on 11 of the cultures. Once it reaches **Benefactor** it cannot drop back.
+Appears on every character, agents included · **3** levels · never on 11 of the cultures. Once it reaches **Benefactor** it cannot drop back.
 
 | Level | At points | Effects |
 |---|---:|---|
 | **Benefactor** | 2 | -1 Unrest |
-| **Generous Benefactor** | 4 | -2 Unrest, -2 Squalor, +3 Construction |
-| **Great Benefactor** | 8 | -3 Unrest, -2 Squalor, +5 Construction |
+| **Generous Benefactor** | 4 | -1 Unrest, -1 Squalor, +5 Construction |
+| **Great Benefactor** | 8 | -2 Unrest, -2 Squalor, +10 Construction |
 
 <details>
 <summary>What the game says at each level</summary>
 
-**Benefactor**: Euergetism, the noble tradition of bestowing gifts upon the public, has become this man favourite tool of governance. By investing in public works and religious festivals, he’s keeping the masses happy and his name on their lips. After all, what's a few coins when it buys eternal praise?
+**Benefactor**: Euergetism, the noble tradition of bestowing gifts upon the public, has become this man favourite tool of governance. By investing in public works and religious festivals, he keeps the masses happy and that's all it matters. After all, what's a few coins when it buys eternal recognition?
 
-**Generous Benefactor**: Having embraced the ancient practice of euergetism on a large scale, this man spares no expense in constructing monumental buildings, sponsoring festivals, and distributing public money, making the people cheer and forget their worries. His name is now engraved into every new building and statue, ensuring his legacy as a benefactor of his people.
+**Generous Benefactor**: Embracing the practice of euergetism on a large scale, this man spares no expense in constructing monumental buildings, sponsoring festivals, and distributing public money, making the people cheer and forget their worries. His name is now engraved into every new building and statue, ensuring his legacy as a benefactor of his people.
 
-**Great Benefactor**: This man’s fortune may rival the gods, but his true legacy lies in how he uses it. Using his immense wealth to help the people, he has transformed the city into a rich centre of trade and culture. The people now thrive under his rule, and his name is spoken with reverence across the land for his countless acts of generosity.
+**Great Benefactor**: This man’s fortune may rival the gods, but his true legacy lies in how he uses it. By helping his people and changing their lives for the better, he has transformed entire cities into centres of trade and culture. The people now thrive under his rule, and his name is spoken with admiration across the land for his countless acts of generosity.
 
 
 </details>
@@ -488,19 +488,7 @@ Appears on every character, agents included · **3** levels · at most **50** ch
 
 </details>
 
-<details>
-<summary>How it is gained: on holding games, ending a turn in a settlement</summary>
-
-| When | Points | Chance | Conditions |
-|---|---|---:|---|
-| on holding games | +1 | 2% | not of Roman culture |
-| ending a turn in a settlement | +1 | 1% | is a general · of Phoenician, Greek, Western Hellenistic, Eastern Hellenistic or Roman culture · has [Considerate Governor](/Tarnholm/ris-wiki/wiki/traits-c#considerate-governor) at level 2 or higher · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher · does not have [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible) · does not have [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · does not have [Eurgetes](/Tarnholm/ris-wiki/wiki/traits-e#eurgetes) · has less than level 3 of [Benefactor](/Tarnholm/ris-wiki/wiki/traits-b#benefactor) · does not have [Tolerates Local Culture](/Tarnholm/ris-wiki/wiki/traits-t#tolerates-local-culture) |
-| ending a turn in a settlement | +1 | 1% | is a general · of Phoenician, Greek, Western Hellenistic, Eastern Hellenistic or Roman culture · has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher · does not have [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible) · does not have [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · does not have [Eurgetes](/Tarnholm/ris-wiki/wiki/traits-e#eurgetes) · has less than level 3 of [Benefactor](/Tarnholm/ris-wiki/wiki/traits-b#benefactor) · does not have [Tolerates Local Culture](/Tarnholm/ris-wiki/wiki/traits-t#tolerates-local-culture) |
-| ending a turn in a settlement | +1 | 1% | is a general · of Phoenician, Greek, Western Hellenistic, Eastern Hellenistic or Roman culture · has [Administrator](/Tarnholm/ris-wiki/wiki/traits-a#administrator) at level 2 or higher · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher · does not have [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible) · does not have [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · does not have [Eurgetes](/Tarnholm/ris-wiki/wiki/traits-e#eurgetes) · has less than level 3 of [Benefactor](/Tarnholm/ris-wiki/wiki/traits-b#benefactor) · does not have [Tolerates Local Culture](/Tarnholm/ris-wiki/wiki/traits-t#tolerates-local-culture) |
-| ending a turn in a settlement | +1 | 1% | is a general · of Phoenician, Greek, Western Hellenistic, Eastern Hellenistic or Roman culture · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher · does not have [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible) · does not have [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · does not have [Eurgetes](/Tarnholm/ris-wiki/wiki/traits-e#eurgetes) · has less than level 3 of [Benefactor](/Tarnholm/ris-wiki/wiki/traits-b#benefactor) · has [Encourages Local Culture](/Tarnholm/ris-wiki/wiki/traits-e#encourages-local-culture) at level 2 or higher (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | is a general · of Phoenician, Greek, Western Hellenistic, Eastern Hellenistic or Roman culture · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher · does not have [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible) · does not have [Stern](/Tarnholm/ris-wiki/wiki/traits-s#stern) · does not have [Eurgetes](/Tarnholm/ris-wiki/wiki/traits-e#eurgetes) · has less than level 3 of [Benefactor](/Tarnholm/ris-wiki/wiki/traits-b#benefactor) · has [Taste for Government](/Tarnholm/ris-wiki/wiki/traits-t#taste-for-government) (plus hidden conditions) |
-
-</details>
+_Granted by events, at birth or by inheritance._
 
 ---
 
@@ -529,7 +517,7 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 
 </details>
 
-Retinue whose arrival is tied to this trait: [Demetrius of Pharos](/Tarnholm/ris-wiki/wiki/ancillaries-d#demetrius-of-pharos), [Obligation Slave](/Tarnholm/ris-wiki/wiki/ancillaries-o#obligation-slave), [Priest of Api](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Astarte](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Aveta](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Mah](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Opheus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Aphrodite](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Astghik](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Duillae](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Hathor](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Ma](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), and 6 more.
+Retinue whose arrival is tied to this trait: [Demetrius of Pharos](/Tarnholm/ris-wiki/wiki/ancillaries-d#demetrius-of-pharos), [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer), [Obligation Slave](/Tarnholm/ris-wiki/wiki/ancillaries-o#obligation-slave), [Priest of Api](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Astarte](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Aveta](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Mah](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priest of Opheus](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Aphrodite](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Astghik](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Duillae](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), [Priestess of Hathor](/Tarnholm/ris-wiki/wiki/ancillaries-priesthoods#the-priesthoods), and 7 more.
 
 <details>
 <summary>How it is gained: on coming of age, when offered for marriage, when offered for adoption, when offered for adoption as a man of the hour</summary>
@@ -1460,8 +1448,7 @@ Appears on family members (generals, governors, leaders) · **4** levels · pull
 | ending a turn in a settlement | +5 | 100% | has [Senatorial Suspicion](/Tarnholm/ris-wiki/wiki/traits-s#senatorial-suspicion) at level 3 · the settlement has Magistrates' Court (Civic) or better · 10% chance (plus hidden conditions) |
 | ending a turn in a settlement | +5 | 100% | has [Senatorial Suspicion](/Tarnholm/ris-wiki/wiki/traits-s#senatorial-suspicion) at level 3 · the settlement has Magistrates' Court (Civic) or better · 10% chance · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher · has [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible) |
 | ending a turn in a settlement | +5 | 100% | has [Senatorial Suspicion](/Tarnholm/ris-wiki/wiki/traits-s#senatorial-suspicion) at level 3 · the settlement has Magistrates' Court (Civic) or better · 5% chance · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) at level 2 or higher (plus hidden conditions) |
-| ending a turn in a settlement | +1 | 1% | is a general · has [Benefactor](/Tarnholm/ris-wiki/wiki/traits-b#benefactor) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) |
-| at the end of the character's turn | +1 | 1% | is a general · has [Eurgetes](/Tarnholm/ris-wiki/wiki/traits-e#eurgetes) · has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) |
+| ending a turn in a settlement | +1 | 1% | has less than level 3 of [Burdened with Debt](/Tarnholm/ris-wiki/wiki/traits-b#burdened-with-debt) · either has [Benefactor](/Tarnholm/ris-wiki/wiki/traits-b#benefactor) or has [Eurgetes](/Tarnholm/ris-wiki/wiki/traits-e#eurgetes) |
 | at the end of the character's turn | +1 | 1% | has less than level 4 of [Burdened with Debt](/Tarnholm/ris-wiki/wiki/traits-b#burdened-with-debt) · has [Open-handed](/Tarnholm/ris-wiki/wiki/traits-o#open-handed) at level 2 or higher · not of Gallic culture · not of Dacian culture · not of Brittonic culture · not of Germanic culture · not of Celtiberian culture · 5% chance (plus hidden conditions) |
 | ending a turn in a settlement | +1 | 1% | has [Wealthy](/Tarnholm/ris-wiki/wiki/traits-w#wealthy) at level 3 or higher · 5% chance |
 | ending a turn in a settlement | +1 | 1% | has [Wealthy Chieftain](/Tarnholm/ris-wiki/wiki/traits-w#wealthy-chieftain) at level 3 or higher · 5% chance |

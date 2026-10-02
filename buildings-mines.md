@@ -42,7 +42,7 @@ Tip: To see the actual profit put this building in the building queue (and only 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), only one heavy industry building per settlement: no other may already be built or being built here and the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold); or the region has [Silver](/Tarnholm/ris-wiki/wiki/goods-silver), [Iron](/Tarnholm/ris-wiki/wiki/goods-iron), [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), [Lead](/Tarnholm/ris-wiki/wiki/goods-lead), [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) or [Coal](/Tarnholm/ris-wiki/wiki/goods-coal)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), Only one heavy industry building allowed, [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) or a higher level is built here and the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold); or the region has [Silver](/Tarnholm/ris-wiki/wiki/goods-silver), [Iron](/Tarnholm/ris-wiki/wiki/goods-iron), [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), [Lead](/Tarnholm/ris-wiki/wiki/goods-lead), [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) or [Coal](/Tarnholm/ris-wiki/wiki/goods-coal)
 
 **What it does**
 
@@ -144,7 +144,7 @@ Tip: To see the actual profit put this building in the building queue (and only 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), only one heavy industry building per settlement: no other may already be built or being built here and the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold); or the region has [Silver](/Tarnholm/ris-wiki/wiki/goods-silver), [Iron](/Tarnholm/ris-wiki/wiki/goods-iron), [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), [Lead](/Tarnholm/ris-wiki/wiki/goods-lead), [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) or [Coal](/Tarnholm/ris-wiki/wiki/goods-coal)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), Only one heavy industry building allowed, [Paved Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) or Trading Port ([River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port) or [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/Tarnholm/ris-wiki/wiki/buildings-river_port) or above and the region has [Gold](/Tarnholm/ris-wiki/wiki/goods-gold); or the region has [Silver](/Tarnholm/ris-wiki/wiki/goods-silver), [Iron](/Tarnholm/ris-wiki/wiki/goods-iron), [Copper](/Tarnholm/ris-wiki/wiki/goods-copper), [Lead](/Tarnholm/ris-wiki/wiki/goods-lead), [Tin](/Tarnholm/ris-wiki/wiki/goods-tin) or [Coal](/Tarnholm/ris-wiki/wiki/goods-coal)
 
 **What it does**
 

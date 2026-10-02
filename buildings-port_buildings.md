@@ -37,7 +37,7 @@ Militarily, ports are important because they have the men and equipment needed t
 **Requirements:** all of these must hold before this level can be built.
 
 - The settlement is coastal
-- Only one port building per settlement: no other may already be built or being built here
+- Only one port building allowed
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - The region has [natural harbour up to Trade Port](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port), [natural harbour up to Shipwright](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright) or [natural harbour up to Dockyard](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-dockyard), or a [Harbour Improvement](/Tarnholm/ris-wiki/wiki/buildings-harbour) has been completed here
 
@@ -92,7 +92,7 @@ Militarily, the improvements in ship-building usually lead to better ship-handli
 **Requirements:** all of these must hold before this level can be built.
 
 - The settlement is coastal
-- Only one port building per settlement: no other may already be built or being built here
+- Only one port building allowed
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - The region has [natural harbour up to Shipwright](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright) or [natural harbour up to Dockyard](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-dockyard); or a [Harbour Improvement](/Tarnholm/ris-wiki/wiki/buildings-harbour) has been completed here and the region has [natural harbour up to Trade Port](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-trade-port)
 
@@ -161,7 +161,7 @@ The Dockyard can produce any warship required by the fleet, and even provide the
 
 - You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian) or [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian) faction
 - The settlement is coastal
-- Only one port building per settlement: no other may already be built or being built here
+- Only one port building allowed
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - The region has [natural harbour up to Dockyard](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-dockyard); or a [Harbour Improvement](/Tarnholm/ris-wiki/wiki/buildings-harbour) has been completed here and the region has [natural harbour up to Shipwright](/Tarnholm/ris-wiki/wiki/tags-ports#natural-harbour-up-to-shipwright)
 

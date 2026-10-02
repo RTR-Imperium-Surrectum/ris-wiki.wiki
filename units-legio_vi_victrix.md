@@ -18,7 +18,7 @@ The sixth legion was founded by Octavian (the future emperor Augustus) in 41 BC,
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 18 | `█████████·` 91% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 51 | `██████████` 95% |
 |   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 28 | `█████████·` 86% |

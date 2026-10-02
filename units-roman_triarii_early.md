@@ -32,7 +32,7 @@ Since the triarii are the only battleline that kept its spears (hastae), they ar
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 15 | `████████··` 83% |
-| Charge bonus | 18 | `███████···` 72% |
+| Charge bonus | 18 | `███████···` 71% |
 | Defence | 46 | `█████████·` 89% |
 |   · armour | 10 | `██████····` 55% |
 |   · defence skill | 31 | `██████████` 95% |

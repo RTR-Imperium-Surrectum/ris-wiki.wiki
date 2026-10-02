@@ -37,7 +37,7 @@ Hoplites’ principal weapon was the thrusting spear (dory), eight to nine feet 
 | Discipline | Low | |
 | Training | Highly trained | |
 | Recruitment cost | 2,470 dn | `███████···` 68% |
-| Upkeep per turn | 603 dn | `████······` 41% |
+| Upkeep per turn | 603 dn | `████······` 42% |
 | Turns to recruit | 2 |  |
 
 </div>

@@ -35,7 +35,7 @@ The Cappadocian cavalry in RIS thus wears long-sleeved eastern Anatolian tunics,
 | Charge bonus | 28 | `█████████·` 86% |
 | Defence | 31 | `█████·····` 46% |
 |   · armour | 13 | `████████··` 76% |
-|   · defence skill | 18 | `████······` 38% |
+|   · defence skill | 18 | `████······` 39% |
 |   · shield | 0 | `█·········` 0% |
 | Morale | 11 | `████······` 40% |
 | Discipline | Normal | |

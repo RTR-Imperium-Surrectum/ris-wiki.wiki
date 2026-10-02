@@ -18,7 +18,7 @@ Formed by Augustus, likely after the Battle of Actium (31 BC) possibly incorpora
 |---|---:|---|
 | Men per unit | 60 | `█████████·` 88% |
 | Attack | 18 | `█████████·` 91% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 51 | `██████████` 95% |
 |   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 28 | `█████████·` 86% |

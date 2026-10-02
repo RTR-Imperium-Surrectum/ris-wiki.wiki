@@ -27,7 +27,7 @@ The equipment of the Therapeia resembles that of the Hetairoi of Alexander the G
 | Men per unit | 6 | `█·········` 0% |
 | Attack | 13 | `██████····` 62% |
 | Charge bonus | 33 | `██████████` 95% |
-| Defence | 37 | `███████···` 65% |
+| Defence | 37 | `███████···` 66% |
 |   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 21 | `█████·····` 54% |
 |   · shield | 0 | `█·········` 0% |

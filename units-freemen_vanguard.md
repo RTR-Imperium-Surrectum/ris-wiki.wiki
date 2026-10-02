@@ -26,7 +26,7 @@ The freemen vanguard stands in the first line of the Germanic battle array. Cove
 | Morale | 11 | `████······` 40% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 1,935 dn | `█████·····` 47% |
+| Recruitment cost | 1,935 dn | `█████·····` 46% |
 | Upkeep per turn | 708 dn | `███████···` 67% |
 | Turns to recruit | 2 |  |
 

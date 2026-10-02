@@ -265,7 +265,7 @@ Acquisition is tied to the trait: [Restrained](/Tarnholm/ris-wiki/wiki/traits-r#
 
 ### Pet Cobra
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/horse_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Pet Monkey](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-monkey), [Pet White Cat](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-white-cat) · never for 9 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/illyrian_snake.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Pet Monkey](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-monkey), [Pet White Cat](/Tarnholm/ris-wiki/wiki/ancillaries-p#pet-white-cat) · never for 9 of the cultures.
 
 **Effects:** +1 Subterfuge
 
@@ -284,7 +284,7 @@ Acquisition is tied to the trait: [Restrained](/Tarnholm/ris-wiki/wiki/traits-r#
 | When | Chance | Conditions |
 |---|---:|---|
 | ending a turn in a settlement | 2% | over 90% of his movement left · is an assassin · belongs to Trinovantes |
-| ending a turn in a settlement | 2% | over 90% of his movement left · is not an assassin · belongs to Ptolemaic Empire |
+| ending a turn in a settlement | 2% | over 90% of his movement left · is a spy |
 
 </details>
 

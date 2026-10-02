@@ -39,7 +39,7 @@ The effects of this temple depend on your government and what faction built it. 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Only one temple building per settlement: no other may already be built or being built here
+- [Only one temple building allowed](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
@@ -48,10 +48,9 @@ The effects of this temple depend on your government and what faction built it. 
 - taxable income -5 to -1, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 44 effects that apply only in some circumstances</summary>
+<summary>Show 43 effects that apply only in some circumstances</summary>
 
 - State pantheon worship (homeland or direct rule): gives culture conversion to your own culture, only when [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
-- Additional happiness due to your culture being the majority culture, only when the region's majority religion is your faction's own
 - +1 public order (happiness), only when the region's majority religion is [Italic](/Tarnholm/ris-wiki/wiki/religions-italic), and you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction, or [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians)
 - +1 public order (happiness), only when the region's majority religion is [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) and you play a [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) (other than [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics) and [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae)) faction
 - +1 public order (happiness), only when the region's majority religion is [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) and you play a [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) or [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) (other than [Gauls](/Tarnholm/ris-wiki/wiki/factions-gauls) and [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti)) faction
@@ -174,10 +173,9 @@ The effects of this temple depend on your government and what faction built it. 
 - taxable income -6 to -2, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 44 effects that apply only in some circumstances</summary>
+<summary>Show 43 effects that apply only in some circumstances</summary>
 
 - State pantheon worship (homeland or direct rule): gives culture conversion to your own culture, only when [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
-- Additional happiness due to your culture being the majority culture, only when the region's majority religion is your faction's own
 - +1 public order (happiness), only when the region's majority religion is [Italic](/Tarnholm/ris-wiki/wiki/religions-italic), and you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction, or [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians)
 - +1 public order (happiness), only when the region's majority religion is [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) and you play a [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) (other than [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics) and [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae)) faction
 - +1 public order (happiness), only when the region's majority religion is [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) and you play a [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) or [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) (other than [Gauls](/Tarnholm/ris-wiki/wiki/factions-gauls) and [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti)) faction
@@ -301,10 +299,9 @@ The effects of this temple depend on your government and what faction built it. 
 - taxable income -7 to -3, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 44 effects that apply only in some circumstances</summary>
+<summary>Show 43 effects that apply only in some circumstances</summary>
 
 - State pantheon worship (homeland or direct rule): gives culture conversion to your own culture, only when [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
-- Additional happiness due to your culture being the majority culture, only when the region's majority religion is your faction's own
 - +1 public order (happiness), only when the region's majority religion is [Italic](/Tarnholm/ris-wiki/wiki/religions-italic), and you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction, or [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians)
 - +1 public order (happiness), only when the region's majority religion is [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) and you play a [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) (other than [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics) and [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae)) faction
 - +1 public order (happiness), only when the region's majority religion is [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) and you play a [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) or [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) (other than [Gauls](/Tarnholm/ris-wiki/wiki/factions-gauls) and [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti)) faction
@@ -428,10 +425,9 @@ The effects of this temple depend on your government and what faction built it. 
 - taxable income -8 to -4, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 44 effects that apply only in some circumstances</summary>
+<summary>Show 43 effects that apply only in some circumstances</summary>
 
 - State pantheon worship (homeland or direct rule): gives culture conversion to your own culture, only when [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
-- Additional happiness due to your culture being the majority culture, only when the region's majority religion is your faction's own
 - +2 public order (happiness), only when the region's majority religion is [Italic](/Tarnholm/ris-wiki/wiki/religions-italic), and you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction, or [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians)
 - +2 public order (happiness), only when the region's majority religion is [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) and you play a [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) (other than [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics) and [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae)) faction
 - +2 public order (happiness), only when the region's majority religion is [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) and you play a [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) or [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) (other than [Gauls](/Tarnholm/ris-wiki/wiki/factions-gauls) and [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti)) faction
@@ -554,10 +550,9 @@ The effects of this temple depend on your government and what faction built it. 
 - taxable income -10 to -5, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 44 effects that apply only in some circumstances</summary>
+<summary>Show 43 effects that apply only in some circumstances</summary>
 
 - State pantheon worship (homeland or direct rule): gives culture conversion to your own culture, only when [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) is built here
-- Additional happiness due to your culture being the majority culture, only when the region's majority religion is your faction's own
 - +2 public order (happiness), only when the region's majority religion is [Italic](/Tarnholm/ris-wiki/wiki/religions-italic), and you play a [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction, or [Sardinians](/Tarnholm/ris-wiki/wiki/factions-sardinians)
 - +2 public order (happiness), only when the region's majority religion is [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) and you play a [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) (other than [Germanics](/Tarnholm/ris-wiki/wiki/factions-germanics) and [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae)) faction
 - +2 public order (happiness), only when the region's majority religion is [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) and you play a [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) or [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) (other than [Gauls](/Tarnholm/ris-wiki/wiki/factions-gauls) and [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti)) faction
@@ -675,7 +670,7 @@ The effects of this temple depend on your government and what faction built it. 
 ### Retinue
 
 <details>
-<summary>All the retinue members (247)</summary>
+<summary>All the retinue members (246)</summary>
 
 | Member | Building |Chance |
 |---|---|---:|
@@ -707,7 +702,6 @@ The effects of this temple depend on your government and what faction built it. 
 | [Geometer](/Tarnholm/ris-wiki/wiki/ancillaries-g#geometer) | Awesome Temple or above | 2% |
 | [Harkhebi](/Tarnholm/ris-wiki/wiki/ancillaries-h#harkhebi) | Awesome Temple or above | 20% |
 | [Iberian Master Smith](/Tarnholm/ris-wiki/wiki/ancillaries-i#iberian-master-smith) | Awesome Temple or above | 2% |
-| [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer) | Awesome Temple or above | 2% |
 | [Lore Keeper](/Tarnholm/ris-wiki/wiki/ancillaries-l#lore-keeper) | Large Temple or above | 2% |
 | [Lur Players](/Tarnholm/ris-wiki/wiki/ancillaries-l#lur-players) | Awesome Temple or above | 2% |
 | [Lyre Player](/Tarnholm/ris-wiki/wiki/ancillaries-l#lyre-player) | Awesome Temple or above | 1% |

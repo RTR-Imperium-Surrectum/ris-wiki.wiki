@@ -51,7 +51,7 @@ Later, at the age of ten or eleven, a male child was despatched to a Grammaticus
 - You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one civic building per settlement: no other may already be built or being built here
+- Only one civic building allowed
 
 **What it does**
 
@@ -129,7 +129,7 @@ Oratory was immensely important for a member of the elite. Not only would he be 
 - You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Ethiopian](/Tarnholm/ris-wiki/wiki/cultures-ethiopian), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
 - [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one civic building per settlement: no other may already be built or being built here
+- Only one civic building allowed
 
 **What it does**
 
@@ -210,7 +210,7 @@ By the Late Republic, the sons of prominent men would often explore the Greek Ea
 - You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
 - [Great Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one civic building per settlement: no other may already be built or being built here
+- Only one civic building allowed
 
 **What it does**
 
@@ -452,7 +452,7 @@ This building complex can be improved as the settlement grows in size and import
 ### Retinue
 
 <details>
-<summary>All the retinue members (257)</summary>
+<summary>All the retinue members (253)</summary>
 
 | Member | Building |Chance |
 |---|---|---:|
@@ -584,10 +584,6 @@ This building complex can be improved as the settlement grows in size and import
 | [Isidore of Charax](/Tarnholm/ris-wiki/wiki/ancillaries-i#isidore-of-charax) | Academy (Civic) or above | 40% |
 | [Iunius Pennus](/Tarnholm/ris-wiki/wiki/ancillaries-i#iunius-pennus) | Academy (Civic) or above | 80% |
 | [Kallimachos - Epigrammata](/Tarnholm/ris-wiki/wiki/ancillaries-k#kallimachos-epigrammata) | Academy (Civic) or above | 1% |
-| [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer-lawyer) | Small School (Civic) or above | 2% |
-| [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer) | Academy (Civic) or above | 2% |
-| [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer) | Great Academy (Civic) or below | 2% |
-| [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer-lawyer) | Great Academy (Civic) or below | 2% |
 | [Leech](/Tarnholm/ris-wiki/wiki/ancillaries-l#leech) | Small School (Civic) or above | 20% |
 | [Leech](/Tarnholm/ris-wiki/wiki/ancillaries-l#leech-leech2) | Small School (Civic) or above | 20% |
 | [Librarian](/Tarnholm/ris-wiki/wiki/ancillaries-l#librarian) | Small School (Civic) or above | 1–2% |

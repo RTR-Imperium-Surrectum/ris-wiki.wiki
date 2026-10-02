@@ -2,7 +2,7 @@
 
 [← all retinue](/Tarnholm/ris-wiki/wiki/ancillaries) · [all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**36** retinue members whose name begins with **L**.
+**35** retinue members whose name begins with **L**.
 [A](/Tarnholm/ris-wiki/wiki/ancillaries-a) · [B](/Tarnholm/ris-wiki/wiki/ancillaries-b) · [C](/Tarnholm/ris-wiki/wiki/ancillaries-c) · [D](/Tarnholm/ris-wiki/wiki/ancillaries-d) · [E](/Tarnholm/ris-wiki/wiki/ancillaries-e) · [F](/Tarnholm/ris-wiki/wiki/ancillaries-f) · [G](/Tarnholm/ris-wiki/wiki/ancillaries-g) · [H](/Tarnholm/ris-wiki/wiki/ancillaries-h) · [I](/Tarnholm/ris-wiki/wiki/ancillaries-i) · [J](/Tarnholm/ris-wiki/wiki/ancillaries-j) · [K](/Tarnholm/ris-wiki/wiki/ancillaries-k) · **L** · [M](/Tarnholm/ris-wiki/wiki/ancillaries-m) · [N](/Tarnholm/ris-wiki/wiki/ancillaries-n) · [O](/Tarnholm/ris-wiki/wiki/ancillaries-o) · [P](/Tarnholm/ris-wiki/wiki/ancillaries-p) · [Q](/Tarnholm/ris-wiki/wiki/ancillaries-q) · [R](/Tarnholm/ris-wiki/wiki/ancillaries-r) · [S](/Tarnholm/ris-wiki/wiki/ancillaries-s) · [T](/Tarnholm/ris-wiki/wiki/ancillaries-t) · [U](/Tarnholm/ris-wiki/wiki/ancillaries-u) · [V](/Tarnholm/ris-wiki/wiki/ancillaries-v) · [W](/Tarnholm/ris-wiki/wiki/ancillaries-w) · [X](/Tarnholm/ris-wiki/wiki/ancillaries-x) · [Y](/Tarnholm/ris-wiki/wiki/ancillaries-y) · [Z](/Tarnholm/ris-wiki/wiki/ancillaries-z)
 
 ### Labrys Maker
@@ -121,39 +121,14 @@ Acquisition is tied to traits: [Gladiatorial Fan](/Tarnholm/ris-wiki/wiki/traits
 
 ### Lawyer
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Lore Keeper](/Tarnholm/ris-wiki/wiki/ancillaries-l#lore-keeper), [Fable Weaver](/Tarnholm/ris-wiki/wiki/ancillaries-f#fable-weaver), [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer-lawyer) · never for 14 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/doctor_old.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Lore Keeper](/Tarnholm/ris-wiki/wiki/ancillaries-l#lore-keeper), [Fable Weaver](/Tarnholm/ris-wiki/wiki/ancillaries-f#fable-weaver), [Corrupt Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-c#corrupt-lawyer) · never for 14 of the cultures.
 
-**Effects:** +5 Trading, -1 Law
-
-> Where there’s a loophole, there’s a lawyer. And where there’s a crooked law, there’s profit to be made. This man is always one step ahead of the law… or two steps below it.
-
-<details>
-<summary>Cultures that never receive it (14)</summary>
-
-[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian)
-
-</details>
-
-<details>
-<summary>How it is gained: ending a turn in a settlement</summary>
-
-| When | Chance | Conditions |
-|---|---:|---|
-| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Awesome Temple or better · the settlement has Academy (Civic) or better · the settlement has Great Academy (Civic) at most · is a general |
-| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better · the settlement has Large Forum or better · is a general |
-
-</details>
-
----
-
-### Lawyer (Lawyer)
-
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/doctor_old.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Lore Keeper](/Tarnholm/ris-wiki/wiki/ancillaries-l#lore-keeper), [Fable Weaver](/Tarnholm/ris-wiki/wiki/ancillaries-f#fable-weaver), [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer) · never for 14 of the cultures.
-
-**Effects:** +1 Influence, +2 Law
+**Effects:** +1 Influence, +1 Law
 
 > This man knows every codex, decree, and legal trap better than anyone. His services are invaluable, especially when you're the one being wronged... or doing the wronging.
 
+Acquisition is tied to traits: [Impartial Judge](/Tarnholm/ris-wiki/wiki/traits-i#impartial-judge), [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler), [Lenient Judge](/Tarnholm/ris-wiki/wiki/traits-l#lenient-judge).
+
 <details>
 <summary>Cultures that never receive it (14)</summary>
 
@@ -166,7 +141,9 @@ Acquisition is tied to traits: [Gladiatorial Fan](/Tarnholm/ris-wiki/wiki/traits
 
 | When | Chance | Conditions |
 |---|---:|---|
-| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better · the settlement has Small School (Civic) or better · the settlement has Great Academy (Civic) at most · is a general |
+| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better · has [Impartial Judge](/Tarnholm/ris-wiki/wiki/traits-i#impartial-judge) |
+| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better · has [Lenient Judge](/Tarnholm/ris-wiki/wiki/traits-l#lenient-judge) |
+| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better · has [Benevolent Ruler](/Tarnholm/ris-wiki/wiki/traits-b#benevolent-ruler) |
 
 </details>
 
@@ -393,7 +370,7 @@ Acquisition is tied to the trait: [Lone Wolf](/Tarnholm/ris-wiki/wiki/traits-l#l
 
 ### Lore Keeper
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Fable Weaver](/Tarnholm/ris-wiki/wiki/ancillaries-f#fable-weaver), [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer), [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer-lawyer) · never for 3 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Fable Weaver](/Tarnholm/ris-wiki/wiki/ancillaries-f#fable-weaver), [Corrupt Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-c#corrupt-lawyer), [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer) · never for 3 of the cultures.
 
 **Effects:** +1 Management
 

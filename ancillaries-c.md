@@ -2,7 +2,7 @@
 
 [← all retinue](/Tarnholm/ris-wiki/wiki/ancillaries) · [all traits](/Tarnholm/ris-wiki/wiki/traits) · [wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-**70** retinue members whose name begins with **C**.
+**71** retinue members whose name begins with **C**.
 [A](/Tarnholm/ris-wiki/wiki/ancillaries-a) · [B](/Tarnholm/ris-wiki/wiki/ancillaries-b) · **C** · [D](/Tarnholm/ris-wiki/wiki/ancillaries-d) · [E](/Tarnholm/ris-wiki/wiki/ancillaries-e) · [F](/Tarnholm/ris-wiki/wiki/ancillaries-f) · [G](/Tarnholm/ris-wiki/wiki/ancillaries-g) · [H](/Tarnholm/ris-wiki/wiki/ancillaries-h) · [I](/Tarnholm/ris-wiki/wiki/ancillaries-i) · [J](/Tarnholm/ris-wiki/wiki/ancillaries-j) · [K](/Tarnholm/ris-wiki/wiki/ancillaries-k) · [L](/Tarnholm/ris-wiki/wiki/ancillaries-l) · [M](/Tarnholm/ris-wiki/wiki/ancillaries-m) · [N](/Tarnholm/ris-wiki/wiki/ancillaries-n) · [O](/Tarnholm/ris-wiki/wiki/ancillaries-o) · [P](/Tarnholm/ris-wiki/wiki/ancillaries-p) · [Q](/Tarnholm/ris-wiki/wiki/ancillaries-q) · [R](/Tarnholm/ris-wiki/wiki/ancillaries-r) · [S](/Tarnholm/ris-wiki/wiki/ancillaries-s) · [T](/Tarnholm/ris-wiki/wiki/ancillaries-t) · [U](/Tarnholm/ris-wiki/wiki/ancillaries-u) · [V](/Tarnholm/ris-wiki/wiki/ancillaries-v) · [W](/Tarnholm/ris-wiki/wiki/ancillaries-w) · [X](/Tarnholm/ris-wiki/wiki/ancillaries-x) · [Y](/Tarnholm/ris-wiki/wiki/ancillaries-y) · [Z](/Tarnholm/ris-wiki/wiki/ancillaries-z)
 
 ### Cackling Crone
@@ -738,7 +738,7 @@ _Granted by events._
 
 ### Cercidas
 
-<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/cynic_philosopher.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer), [Dubious Judge](/Tarnholm/ris-wiki/wiki/ancillaries-d#dubious-judge) · never for 13 of the cultures.
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/cynic_philosopher.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">**unique** (one in the world at a time) · never alongside [Corrupt Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-c#corrupt-lawyer), [Dubious Judge](/Tarnholm/ris-wiki/wiki/ancillaries-d#dubious-judge) · never for 13 of the cultures.
 
 **Effects:** +1 Infantry Command, +1 Influence, +1 Law
 
@@ -1513,6 +1513,36 @@ _Granted by events._
 | When | Chance | Conditions |
 |---|---:|---|
 | when the governed city riots | 4% | the settlement has Court of Law (Civic) or better · is a general |
+
+</details>
+
+---
+
+### Corrupt Lawyer
+
+<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/older_man_ancillary.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Lore Keeper](/Tarnholm/ris-wiki/wiki/ancillaries-l#lore-keeper), [Fable Weaver](/Tarnholm/ris-wiki/wiki/ancillaries-f#fable-weaver), [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer) · never for 14 of the cultures.
+
+**Effects:** +5 Trading, -1 Law
+
+> Where there’s a loophole, there’s a lawyer. And where there’s a crooked law, there’s profit to be made. This man is always one step ahead of the law… or two steps below it.
+
+Acquisition is tied to traits: [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible), [Punisher Judge](/Tarnholm/ris-wiki/wiki/traits-p#punisher-judge).
+
+<details>
+<summary>Cultures that never receive it (14)</summary>
+
+[Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian) · [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) · [Dacian](/Tarnholm/ris-wiki/wiki/cultures-dacian) · [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian) · [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) · [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian) · [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) · [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) · [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern) · [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian) · [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian) · [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) · [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian) · [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian)
+
+</details>
+
+<details>
+<summary>How it is gained: ending a turn in a settlement</summary>
+
+| When | Chance | Conditions |
+|---|---:|---|
+| ending a turn in a settlement | 4% | over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better · the settlement has Large Forum or better · has [Flexible](/Tarnholm/ris-wiki/wiki/traits-f#flexible) |
+| ending a turn in a settlement | 4% | over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better · the settlement has Large Forum or better · has [Punisher Judge](/Tarnholm/ris-wiki/wiki/traits-p#punisher-judge) |
+| ending a turn in a settlement | 2% | over 90% of his movement left · the settlement has Magistrates' Court (Civic) or better · the settlement has Large Forum or better · is a general |
 
 </details>
 

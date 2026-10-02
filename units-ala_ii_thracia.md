@@ -19,14 +19,14 @@ The Roman army possessed many units raised in Thrace, both before and after the 
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 10 | `███·······` 27% |
 | Charge bonus | 30 | `█████████·` 91% |
-| Defence | 37 | `███████···` 65% |
+| Defence | 37 | `███████···` 66% |
 |   · armour | 16 | `█████████·` 90% |
 |   · defence skill | 16 | `███·······` 29% |
 |   · shield | 5 | `██████····` 58% |
 | Morale | 11 | `████······` 40% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 2,604 dn | `███████···` 74% |
+| Recruitment cost | 2,604 dn | `███████···` 73% |
 | Upkeep per turn | 1,048 dn | `█████████·` 91% |
 | Turns to recruit | 16 |  |
 

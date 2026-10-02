@@ -26,7 +26,7 @@ The Emperor Augustus' reforms of the Roman army resulted in the creation of the 
 | Morale | 13 | `███████···` 71% |
 | Discipline | Normal | |
 | Training | Highly trained | |
-| Recruitment cost | 1,910 dn | `█████·····` 46% |
+| Recruitment cost | 1,910 dn | `█████·····` 45% |
 | Upkeep per turn | 699 dn | `███████···` 65% |
 | Turns to recruit | 16 |  |
 

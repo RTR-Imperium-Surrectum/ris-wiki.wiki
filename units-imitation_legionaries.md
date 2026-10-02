@@ -28,7 +28,7 @@ A more impressive force of Romanised infantry was raised by Mithridates around 7
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 15 | `████████··` 83% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 45 | `█████████·` 87% |
 |   · armour | 14 | `████████··` 79% |
 |   · defence skill | 24 | `███████···` 68% |

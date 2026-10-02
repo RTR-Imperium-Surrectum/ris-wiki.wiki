@@ -32,7 +32,7 @@ If you think, only the fanciful episodes of early Roman history contain dismount
 |---|---:|---|
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 13 | `██████····` 62% |
-| Charge bonus | 18 | `███████···` 72% |
+| Charge bonus | 18 | `███████···` 71% |
 | Defence | 23 | `███·······` 25% |
 |   · armour | 4 | `███·······` 33% |
 |   · defence skill | 17 | `████······` 36% |

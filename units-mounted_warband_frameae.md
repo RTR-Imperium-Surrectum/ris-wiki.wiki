@@ -21,7 +21,7 @@ Continuous warfare against Romans and other Germanics gave rise to a new type of
 | Men per unit | 30 | `█·········` 8% |
 | Attack | 15 | `████████··` 83% |
 | Charge bonus | 27 | `████████··` 84% |
-| Defence | 37 | `███████···` 65% |
+| Defence | 37 | `███████···` 66% |
 |   · armour | 9 | `█████·····` 51% |
 |   · defence skill | 23 | `███████···` 65% |
 |   · shield | 5 | `██████····` 58% |
@@ -91,7 +91,7 @@ A core roster unit for 13 factions, each able to raise it anywhere they hold the
 
 | Building | Also requires |
 |---|---|
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1) · [Tier 2 Colony](/Tarnholm/ris-wiki/wiki/buildings-colony) · Requires resource horses or horses supplied factionwide |
 | [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd) | [Tier 2 Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) · [Rise of the Warbands](/Tarnholm/ris-wiki/wiki/reforms-suebi_reforms_1) |
 
 </details>

@@ -12,13 +12,13 @@
 
 ## How to get it
 
-Once 25 turns (about 6 years) have passed since Rome's first civil war was decided, it has a 35% chance to fire each round.
+Once the conditions below are met, it has a 35% chance to fire each round.
 
-The first civil war counts as decided once the losing side (Rome or the Roman Rebels) is down to its last settlement. 25 turns is roughly halfway to the second civil war, which cannot begin until the same count passes 50.
+The campaign script has counted 25 turns on `cw2_wait` (“turns elapsed since war one resolved”).
 
 The game checks this at the end of every round.
 
-Comes after: [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics), [The Roman Civil Wars](/Tarnholm/ris-wiki/wiki/revolts-rome_two_civil_wars).
+Comes after: [The Italic Revolt](/Tarnholm/ris-wiki/wiki/revolts-italics).
 
 ## What it unlocks
 

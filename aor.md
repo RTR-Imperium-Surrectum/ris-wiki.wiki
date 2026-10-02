@@ -10,12 +10,10 @@ region in the area can raise them there, alongside its own faction units. RIS ha
 
 | Government | Recruitment |
 |---|---|
-| [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta#dependency) | Full AOR roster; no factional units. |
-| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb#indirect-rule) | Basic and professional factional and AOR troops. Non-local factional units require [Colony Level](/Tarnholm/ris-wiki/wiki/buildings-colony) 1. |
-| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc#direct-rule) | All factional units and basic AOR troops. Elite factional units require Colony Level 2 for non-local ethnicities. |
-| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd#homeland) | Full access to all factional units and basic AOR troops without colonies. Early access to elite troops in homeland regions. |
-
-In regions with homeland [government](/Tarnholm/ris-wiki/wiki/buildings-core_building) types, elite units are available at [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex#basic-armoury). Similarly, all Area of Recruitment (AOR) units, including elites, are unlocked at [Basic Armoury](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex#basic-armoury), ensuring every faction starts with access to its best troops.
+| [Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta#dependency) | All AOR units including elites, no factional units. |
+| [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb#indirect-rule) | Basic and professional units for both factional and AOR, but no factional or AOR elites. Factional troops not also available as AOR require [colony](/Tarnholm/ris-wiki/wiki/buildings-colony) level 1. |
+| [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc#direct-rule) | All factional units including elites, only basic AOR troops. Elite factional units require colony level 2 for non-local ethnicities. |
+| [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd#homeland) | Full access to all factional units without colonies and at an earlier tier, no AOR troops (though those are likely the same as your factional troops in your homeland anyway). |
 
 Where areas overlap, the broader one steps aside: a unit of a general area is barred from regions
 that also belong to a more specific one, so the local speciality is raised there instead.

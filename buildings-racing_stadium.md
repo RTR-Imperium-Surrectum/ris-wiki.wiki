@@ -36,7 +36,7 @@ This racing course is not much more than a leveled field with a length of severa
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), only one entertainment building per settlement: no other may already be built or being built here and [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), Only one leisure building allowed and [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here; or [Any Temple](/Tarnholm/ris-wiki/wiki/buildings-temples_standard)
 
 **What it does**
 
@@ -62,7 +62,7 @@ This racing course is not much more than a leveled field with a length of severa
 <summary>Show the 42 beliefs</summary>
 
 - [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +2
-- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +1
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +2
 - [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +2
 - [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +1
 - [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +1
@@ -99,7 +99,7 @@ This racing course is not much more than a leveled field with a length of severa
 - [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +1
 - [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +1
 - [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +1
-- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +1
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +2
 - [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +1
 - [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +1
 - [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +1
@@ -126,12 +126,11 @@ With the growing popularity of races, it has become necessary to build a permane
 - You do not play a [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) faction
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one entertainment building per settlement: no other may already be built or being built here
+- Only one leisure building allowed
 
 **What it does**
 
 - +3 public order (happiness)
-- recruits gain 1 experience
 - taxable income -9 to -5, depending on how many settlements your empire holds
 
 <details>
@@ -152,7 +151,7 @@ With the growing popularity of races, it has become necessary to build a permane
 <summary>Show the 41 beliefs</summary>
 
 - [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +3
-- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +2
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +3
 - [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +3
 - [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +2
 - [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +2
@@ -188,7 +187,7 @@ With the growing popularity of races, it has become necessary to build a permane
 - [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +2
 - [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +2
 - [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +2
-- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +2
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +3
 - [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +2
 - [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +2
 - [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +2
@@ -215,20 +214,21 @@ The Circus is similar in construction and function to the ordinary hippodrome, e
 - You play an [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one entertainment building per settlement: no other may already be built or being built here
-- Requires [horses](/Tarnholm/ris-wiki/wiki/goods-horses) resource, if not available locally you can build [Fine Horse Exports](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) to supply it
+- Only one leisure building allowed
+- Requires resource horses or horses supplied factionwide
 
 **What it does**
 
-- +5 public order (happiness)
 - recruits gain 1 experience
 - taxable income -12 to -8, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 2 effects that apply only in some circumstances</summary>
+<summary>Show 4 effects that apply only in some circumstances</summary>
 
+- +4 public order (happiness), only when the region has no [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) and no [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built anywhere in your empire
+- +6 public order (happiness), only when the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire
 - can stage races, only when the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire
-- Races enabled due to racing resource: horses (local or supplied), only when the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire
+- Races enabled and +10% happiness due to racing resource: horses (local or supplied), only when the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire
 
 </details>
 
@@ -238,7 +238,7 @@ The Circus is similar in construction and function to the ordinary hippodrome, e
 <summary>Show the 42 beliefs</summary>
 
 - [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +3
-- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +2
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +3
 - [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +3
 - [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +2
 - [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +2
@@ -275,7 +275,7 @@ The Circus is similar in construction and function to the ordinary hippodrome, e
 - [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +2
 - [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +2
 - [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +2
-- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +2
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +3
 - [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +2
 - [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +2
 - [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +2
@@ -301,19 +301,22 @@ The Circus Maximus is a prestige building, used to stage highly popular races. T
 - You play an [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
 - [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one entertainment building per settlement: no other may already be built or being built here
+- Only one leisure building allowed
+- Requires resource horses or horses supplied factionwide
 
 **What it does**
 
-- +8 public order (happiness)
 - recruits gain 1 experience
-- taxable income -16 to -12, depending on how many settlements your empire holds
+- taxable income -14 to -10, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 2 effects that apply only in some circumstances</summary>
+<summary>Show 5 effects that apply only in some circumstances</summary>
 
+- +7 public order (happiness), only when the region has no [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) and no [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built anywhere in your empire
+- +9 public order (happiness), only when the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire
 - can stage races, only when the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire
-- Races enabled due to racing resource: horses (local or supplied), only when the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire
+- +1 trade income, only when the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire
+- Races enabled, +10% happiness and +10% trade due to racing resource: horses (local or supplied), only when the region has [Horses](/Tarnholm/ris-wiki/wiki/goods-horses) or [Fine Horses Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-horse_trainer) is built somewhere in your empire
 
 </details>
 
@@ -322,48 +325,48 @@ The Circus Maximus is a prestige building, used to stage highly popular races. T
 <details>
 <summary>Show the 42 beliefs</summary>
 
-- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +4
-- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +2
-- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +4
-- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +2
-- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +2
-- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +2
-- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +2
-- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +4
-- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +2
-- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +2
-- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +2
-- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +2
-- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +2
-- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +2
+- [Aeolian](/Tarnholm/ris-wiki/wiki/religions-aeolian) +5
+- [Arab](/Tarnholm/ris-wiki/wiki/religions-arab) +4
+- [Arcadian](/Tarnholm/ris-wiki/wiki/religions-arcadian) +5
+- [Armenian](/Tarnholm/ris-wiki/wiki/religions-armenian) +3
+- [Assyrian](/Tarnholm/ris-wiki/wiki/religions-assyrian) +3
+- [Baltic](/Tarnholm/ris-wiki/wiki/religions-baltic) +3
+- [Bithynian](/Tarnholm/ris-wiki/wiki/religions-bithynian) +3
+- [Bosporan](/Tarnholm/ris-wiki/wiki/religions-bosporan) +5
+- [Cappadocian](/Tarnholm/ris-wiki/wiki/religions-cappadocian) +3
+- [Carian](/Tarnholm/ris-wiki/wiki/religions-carian) +3
+- [Caucasian](/Tarnholm/ris-wiki/wiki/religions-caucasian) +3
+- [Celtic](/Tarnholm/ris-wiki/wiki/religions-celtic) +3
+- [Cilician](/Tarnholm/ris-wiki/wiki/religions-cilician) +3
+- [Dardanian](/Tarnholm/ris-wiki/wiki/religions-dardanian) +3
 - [Delmato-Pannonian](/Tarnholm/ris-wiki/wiki/religions-delmato_pannonian) +2
-- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +4
-- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +2
-- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +4
-- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +2
-- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +2
-- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +4
-- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +2
-- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +2
-- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +2
-- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +4
-- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +2
-- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +3
-- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +2
-- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +2
-- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +2
-- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +2
-- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +4
-- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +2
-- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +4
-- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +2
-- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +2
-- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +2
-- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +2
-- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +2
-- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +2
-- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +2
-- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +2
+- [Dorian](/Tarnholm/ris-wiki/wiki/religions-dorian) +5
+- [Egyptian](/Tarnholm/ris-wiki/wiki/religions-egyptian) +3
+- [Epirote](/Tarnholm/ris-wiki/wiki/religions-epirote) +5
+- [Ethiopian](/Tarnholm/ris-wiki/wiki/religions-ethiopian) +3
+- [Germanic](/Tarnholm/ris-wiki/wiki/religions-germanic) +3
+- [Greco-Bactrian](/Tarnholm/ris-wiki/wiki/religions-greco_bactrian) +5
+- [Iberian](/Tarnholm/ris-wiki/wiki/religions-iberian) +3
+- [Illyrian](/Tarnholm/ris-wiki/wiki/religions-illyrian) +3
+- [Indian](/Tarnholm/ris-wiki/wiki/religions-indian) +3
+- [Ionian](/Tarnholm/ris-wiki/wiki/religions-ionian) +5
+- [Iranian](/Tarnholm/ris-wiki/wiki/religions-iranian) +3
+- [Italic](/Tarnholm/ris-wiki/wiki/religions-italic) +4
+- [Judaean](/Tarnholm/ris-wiki/wiki/religions-judaean) +3
+- [Liburnian](/Tarnholm/ris-wiki/wiki/religions-liburnian) +3
+- [Libyan](/Tarnholm/ris-wiki/wiki/religions-libyan) +3
+- [Lycian](/Tarnholm/ris-wiki/wiki/religions-lycian) +3
+- [Macedonian](/Tarnholm/ris-wiki/wiki/religions-macedonian) +5
+- [Mesopotamian](/Tarnholm/ris-wiki/wiki/religions-mesopotamian) +3
+- [Northwest Greek](/Tarnholm/ris-wiki/wiki/religions-northwest_greek) +5
+- [Paeonian](/Tarnholm/ris-wiki/wiki/religions-paeonian) +3
+- [Paphlagonian](/Tarnholm/ris-wiki/wiki/religions-paphlagonian) +3
+- [Phoenician](/Tarnholm/ris-wiki/wiki/religions-phoenician) +3
+- [Pisidian](/Tarnholm/ris-wiki/wiki/religions-pisidian) +3
+- [Scythian](/Tarnholm/ris-wiki/wiki/religions-scythian) +4
+- [Thracian](/Tarnholm/ris-wiki/wiki/religions-thracian) +3
+- [Triballian](/Tarnholm/ris-wiki/wiki/religions-triballian) +3
+- [Venetic](/Tarnholm/ris-wiki/wiki/religions-venetic) +3
 
 </details>
 

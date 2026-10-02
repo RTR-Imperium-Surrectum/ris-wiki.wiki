@@ -30,7 +30,7 @@ This form of government is only available in specific regions per factions, othe
 **Requirements:** all of these must hold before this level can be built.
 
 - The region is your faction's own [homeland](/Tarnholm/ris-wiki/wiki/tags-cultural-homeland)
-- Only one government building per settlement: no other may already be built or being built here
+- Only one government building allowed
 
 **What it does**
 

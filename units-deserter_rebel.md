@@ -27,7 +27,7 @@ These men are Legionaries who have grown sick of life in Rome's legions and dese
 | Discipline | Normal | |
 | Training | Highly trained | |
 | Recruitment cost | 1,793 dn | `████······` 37% |
-| Upkeep per turn | 656 dn | `█████·····` 53% |
+| Upkeep per turn | 656 dn | `█████·····` 54% |
 | Turns to recruit | 16 |  |
 
 </div>

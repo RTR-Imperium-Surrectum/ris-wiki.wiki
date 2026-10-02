@@ -39,7 +39,10 @@ The workers here have even developed the unique skill of looking extremely busy 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, and only one heavy industry building per settlement: no other may already be built or being built here, and Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)), and either the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron) or [Iron Exports (Special exports)](/Tarnholm/ris-wiki/wiki/buildings-iron_industry) is built somewhere in your empire; or the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin), [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Lead](/Tarnholm/ris-wiki/wiki/goods-lead)
+- [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Only one heavy industry building allowed
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Requires resource copper, tin, lead, iron or iron supplied factionwide
 
 **What it does**
 
@@ -84,7 +87,10 @@ Our master craftsmen can transform a lump of imported copper into objects so bea
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, only one heavy industry building per settlement: no other may already be built or being built here, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron); or the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin), [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Lead](/Tarnholm/ris-wiki/wiki/goods-lead)
+- [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Only one heavy industry building allowed
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Requires resource copper, tin, lead, iron or iron supplied factionwide
 
 **What it does**
 
@@ -129,7 +135,10 @@ The regional governor recently attempted to tax our profits at a higher rate but
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here, only one heavy industry building per settlement: no other may already be built or being built here, Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)) and the region has [Iron](/Tarnholm/ris-wiki/wiki/goods-iron); or the region has [Tin](/Tarnholm/ris-wiki/wiki/goods-tin), [Copper](/Tarnholm/ris-wiki/wiki/goods-copper) or [Lead](/Tarnholm/ris-wiki/wiki/goods-lead)
+- [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
+- Only one heavy industry building allowed
+- Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
+- Requires resource copper, tin, lead, iron or iron supplied factionwide
 
 **What it does**
 

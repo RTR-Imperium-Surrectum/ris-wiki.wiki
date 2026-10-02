@@ -4,7 +4,7 @@
 
 5 levels, each replacing the one before it: you upgrade in place rather than building alongside.
 
-**Farms → Farms+1 → Farms+2 → Farms+3 → Farms+4**
+**Farms OLD → Farms+1 → Farms+2 → Farms+3 → Farms+4**
 
 
 
@@ -12,7 +12,7 @@
 
 | | Level | Cost | Build time | Minimum settlement | Upgrades to |
 |:-:|---|---:|---:|---|---|
-| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms.png" alt="" width="56"> | [Farms](#farms) | 1,200 | 2 | town | Farms+1 |
+| <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms.png" alt="" width="56"> | [Farms OLD](#farms-old) | 1,200 | 2 | town | Farms+1 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_1.png" alt="" width="56"> | Farms+1 | 2,400 | 4 | large town | Farms+2 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_2.png" alt="" width="56"> | Farms+2 | 4,800 | 6 | city | Farms+3 |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__farms_3.png" alt="" width="56"> | Farms+3 | 7,200 | 8 | large city | Farms+4 |
@@ -20,9 +20,9 @@
 
 Costs in denarii, build time in turns.
 
-## Farms
+## Farms OLD
 
-![Farms](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__farms.png)
+![Farms OLD](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__farms.png)
 
 | | |
 |---|---|
@@ -41,7 +41,7 @@ Costs in denarii, build time in turns.
 - Any one of these:
   - All of these:
     - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-    - Only one farming building per settlement: no other may already be built or being built here
+    - Only one farm building allowed
     - The region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest) or [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands), or the region's climate is [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic), [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine), [Oceanic](/Tarnholm/ris-wiki/wiki/tags-climate#oceanic), [Temperate](/Tarnholm/ris-wiki/wiki/tags-climate#temperate) or [Continental](/Tarnholm/ris-wiki/wiki/tags-climate#continental), or the region's water source is not [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake) or [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis)
     - The region's terrain is [Forest](/Tarnholm/ris-wiki/wiki/tags-terrain#forest), [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands) or [Desert](/Tarnholm/ris-wiki/wiki/tags-terrain#desert), or the region's climate is [Arid](/Tarnholm/ris-wiki/wiki/tags-climate#arid), [Sub artic](/Tarnholm/ris-wiki/wiki/tags-climate#sub-artic) or [Alpine](/Tarnholm/ris-wiki/wiki/tags-climate#alpine), or the region's water source is [River](/Tarnholm/ris-wiki/wiki/tags-irrigation#river), [Springs](/Tarnholm/ris-wiki/wiki/tags-irrigation#springs), [Lake](/Tarnholm/ris-wiki/wiki/tags-irrigation#lake), [Oasis](/Tarnholm/ris-wiki/wiki/tags-irrigation#oasis) or [Aquifer](/Tarnholm/ris-wiki/wiki/tags-irrigation#aquifer)
     - Any one of these:
@@ -60,7 +60,7 @@ Costs in denarii, build time in turns.
         - The region's terrain is [Grassland](/Tarnholm/ris-wiki/wiki/tags-terrain#grassland)
         - You play an [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) (other than [Himyar](/Tarnholm/ris-wiki/wiki/factions-himyar), [Qataban](/Tarnholm/ris-wiki/wiki/factions-qataban) and [Saba](/Tarnholm/ris-wiki/wiki/factions-saba)) or [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian) (other than [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) and [Scythians](/Tarnholm/ris-wiki/wiki/factions-scythians)) faction, or [Kush](/Tarnholm/ris-wiki/wiki/factions-kush), [Timbuktu](/Tarnholm/ris-wiki/wiki/factions-timbuktu), [Libyans](/Tarnholm/ris-wiki/wiki/factions-libyans), [Musulamii](/Tarnholm/ris-wiki/wiki/factions-musulamii), [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes), [Nasamones](/Tarnholm/ris-wiki/wiki/factions-nasamones), [Tyragetae](/Tarnholm/ris-wiki/wiki/factions-tyragetae), [Olbia](/Tarnholm/ris-wiki/wiki/factions-olbia) or [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)
     - You do not play a [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian), [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) or [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)
-  - Only one farming building per settlement: no other may already be built or being built here and the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
+  - Only one farm building allowed and the region has [Grain](/Tarnholm/ris-wiki/wiki/goods-grain)
 
 </details>
 

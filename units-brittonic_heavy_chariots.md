@@ -18,7 +18,7 @@ The heavy chariot crew does not hesitate to engage in melee if so commanded, as 
 |---|---:|---|
 | Men per unit | 12 | `█·········` 6% |
 | Attack | 14 | `███████···` 72% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 25 | `███·······` 29% |
 |   · armour | 5 | `████······` 36% |
 |   · defence skill | 15 | `██········` 24% |

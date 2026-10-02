@@ -34,7 +34,7 @@ In 404 BC, the Achaemenid usurper Kyros the Younger (423-401 BC) recruited the f
 | Morale | 10 | `███·······` 30% |
 | Discipline | Low | |
 | Training | Highly trained | |
-| Upkeep per turn | 603 dn | `████······` 41% |
+| Upkeep per turn | 603 dn | `████······` 42% |
 
 </div>
 

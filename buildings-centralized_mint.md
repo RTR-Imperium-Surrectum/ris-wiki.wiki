@@ -44,7 +44,7 @@ Historically, the mint was a source of wealth and control. The Ptolemies, for ex
 
 - You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
 - [Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- Only one civic building per settlement: no other may already be built or being built here
+- Only one civic building allowed
 - [Not Autonomous Mint](/Tarnholm/ris-wiki/wiki/buildings-autonomous_mint)
 - [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
@@ -98,7 +98,7 @@ The royal mints are usually established in very important, as well as very secur
 
 - You play a [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian), [Gallic](/Tarnholm/ris-wiki/wiki/cultures-barbarian), [Iberian](/Tarnholm/ris-wiki/wiki/cultures-iberian), [Celtiberian](/Tarnholm/ris-wiki/wiki/cultures-celtiberian), [Caucasian](/Tarnholm/ris-wiki/wiki/cultures-eastern), [Anatolian](/Tarnholm/ris-wiki/wiki/cultures-anatolian), [Illyrian](/Tarnholm/ris-wiki/wiki/cultures-illyrian), [Egyptian](/Tarnholm/ris-wiki/wiki/cultures-egyptian), [Thracian](/Tarnholm/ris-wiki/wiki/cultures-thracian), [Iranian](/Tarnholm/ris-wiki/wiki/cultures-iranian), [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab), [Indian](/Tarnholm/ris-wiki/wiki/cultures-indian), [Greek](/Tarnholm/ris-wiki/wiki/cultures-greek), [Western Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-w_hellenistic), [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) or [Roman](/Tarnholm/ris-wiki/wiki/cultures-roman) faction
 - [Great Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- Only one civic building per settlement: no other may already be built or being built here
+- Only one civic building allowed
 - [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 - This building requires empire size 6 or above to be constructed
 - No [Great Mint (Civic)](/Tarnholm/ris-wiki/wiki/buildings-centralized_mint) is built anywhere in your empire

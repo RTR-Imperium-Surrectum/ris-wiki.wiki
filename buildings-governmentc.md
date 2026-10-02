@@ -23,17 +23,18 @@ The advantages are the unlocking the full economic potential of the region and r
 
 | | |
 |---|---|
-| Cost | 2,500 denarii |
+| Cost | 4,000 denarii |
 | Build time | 1 turn |
 | Minimum settlement | town |
 
 **Requirements:** all of these must hold before this level can be built.
 
-- Only one government building per settlement: no other may already be built or being built here
+- Only one government building allowed
 - [Not Homeland region](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
 
 **What it does**
 
+- -1 trade income
 - +1 public order (law)
 
 <details>

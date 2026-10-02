@@ -46,7 +46,7 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 **Requirements:** all of these must hold before this level can be built.
 
 - The region has [Timber](/Tarnholm/ris-wiki/wiki/goods-timber)
-- Only one rural industry building per settlement: no other may already be built or being built here
+- Only one rural industry building allowed
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
@@ -136,7 +136,7 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - Trading Port ([River Ports](/Tarnholm/ris-wiki/wiki/buildings-river_port) or [Ports](/Tarnholm/ris-wiki/wiki/buildings-port_buildings)) or [River Port](/Tarnholm/ris-wiki/wiki/buildings-river_port) or above
 - No [Timber Exports (Rural)](/Tarnholm/ris-wiki/wiki/buildings-timber_industry) is built anywhere in your empire
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
 
@@ -144,7 +144,7 @@ The construction bonus to walls only applies to tier 1 wooden pallisades.
 - construction cost bonus other +20
 - +5 taxable income
 - +3 trade income
-- (Faction) Ports gain +1 special attack for ships and slingers (does not stack with local timber, but can stack with pitch and hemp on higher level ports)
+- (Faction) Ports gain +1 special attack for ships (does not stack with local timber, but can stack with pitch and hemp on higher level ports)
 
 <details>
 <summary>Show 2 effects that apply only in some circumstances</summary>

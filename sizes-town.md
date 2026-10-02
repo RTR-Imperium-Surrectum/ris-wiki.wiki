@@ -39,7 +39,7 @@ These numbers are the same for every culture.
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__gov1.png" alt="" width="64"> | [**Dependency**](/Tarnholm/ris-wiki/wiki/buildings-governmenta) | [Government (dependency)](/Tarnholm/ris-wiki/wiki/buildings-governmenta) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__gov3.png" alt="" width="64"> | [**Direct Rule**](/Tarnholm/ris-wiki/wiki/buildings-governmentc) | [Government (direct rule)](/Tarnholm/ris-wiki/wiki/buildings-governmentc) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__ivory_1.png" alt="" width="64"> | [**Elephant Hunters (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) | [Ivory Trade](/Tarnholm/ris-wiki/wiki/buildings-ivory_trade) |
-|  | [**Farms**](/Tarnholm/ris-wiki/wiki/buildings-farms) | [Farms](/Tarnholm/ris-wiki/wiki/buildings-farms) |
+|  | [**Farms OLD**](/Tarnholm/ris-wiki/wiki/buildings-farms) | [Farms](/Tarnholm/ris-wiki/wiki/buildings-farms) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__governors_villa.png" alt="" width="64"> | [**Governor's Villa**](/Tarnholm/ris-wiki/wiki/buildings-core_building) | [Government (governor)](/Tarnholm/ris-wiki/wiki/buildings-core_building) |
 |  | [**Grain Imports (Food trade)**](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) | [Grain Imports](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) |
 | <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/icons/roman__wine_1.png" alt="" width="64"> | [**Grape Orchards (Rural)**](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) | [Wine Production](/Tarnholm/ris-wiki/wiki/buildings-wine_industry) |
@@ -840,14 +840,14 @@ These numbers are the same for every culture.
 
 ## At the campaign start
 
-At the start of the campaign **717** of the 1,305 settlements are this size, 54.9% of them. 4 of those are a faction's capital.
+At the start of the campaign **716** of the 1,305 settlements are this size, 54.9% of them. 4 of those are a faction's capital.
 
 <details>
 <summary>Who holds them (124 factions)</summary>
 
 | Faction | Culture | Settlements |
 |---|---|---:|
-| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 397 |
+| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan) | 396 |
 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 41 |
 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | [Eastern Hellenistic](/Tarnholm/ris-wiki/wiki/cultures-e_hellenistic) | 25 |
 | [Carthage](/Tarnholm/ris-wiki/wiki/factions-carthage) | [Phoenician](/Tarnholm/ris-wiki/wiki/cultures-carthaginian) | 22 |
@@ -975,7 +975,7 @@ At the start of the campaign **717** of the 1,305 settlements are this size, 54.
 </details>
 
 <details>
-<summary>Every settlement that begins at this size (717)</summary>
+<summary>Every settlement that begins at this size (716)</summary>
 
 | Settlement | Held by | Manpower | Buildings |
 |---|---|---:|---:|
@@ -1432,7 +1432,6 @@ At the start of the campaign **717** of the 1,305 settlements are this size, 54.
 | [Naana](/Tarnholm/ris-wiki/wiki/settlements-Naana) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,100 | 3 |
 | [Nagara Metropolis](/Tarnholm/ris-wiki/wiki/settlements-Nagara_Metropolis) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 900 | 4 |
 | [Naissos](/Tarnholm/ris-wiki/wiki/settlements-Naissos) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 2,300 | 4 |
-| [Napata](/Tarnholm/ris-wiki/wiki/settlements-Napata) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 400 | 2 |
 | [Narenson Teichos](/Tarnholm/ris-wiki/wiki/settlements-Narenson_Teichos) | [Ardiaei](/Tarnholm/ris-wiki/wiki/factions-ardiaei) | 1,900 | 3 |
 | [Narona](/Tarnholm/ris-wiki/wiki/settlements-Narona) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,700 | 4 |
 | [Nasium](/Tarnholm/ris-wiki/wiki/settlements-Nasium) | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 1,900 | 3 |

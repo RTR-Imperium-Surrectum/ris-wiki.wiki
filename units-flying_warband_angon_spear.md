@@ -28,7 +28,7 @@ These men acted as a dedicated flanking force called a flying company by Vegetiu
 | Morale | 14 | `████████··` 79% |
 | Discipline | Normal | |
 | Training | Trained | |
-| Recruitment cost | 2,239 dn | `██████····` 59% |
+| Recruitment cost | 2,239 dn | `██████····` 58% |
 | Upkeep per turn | 819 dn | `████████··` 79% |
 | Turns to recruit | 3 |  |
 

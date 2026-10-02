@@ -38,7 +38,7 @@ Clean, or at least clean-ish, drinking water is the primary requirement for huma
 **Requirements:** all of these must hold before this level can be built.
 
 - [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- Only one sanitation building per settlement: no other may already be built or being built here
+- Only one sanitation or healing building allowed
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
@@ -71,7 +71,7 @@ Sewers efficiently wash away the filth and rubbish from a settlement, making the
 **Requirements:** all of these must hold before this level can be built.
 
 - [Local Market](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
-- Only one sanitation building per settlement: no other may already be built or being built here
+- Only one sanitation or healing building allowed
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - You do not play a [Libyan](/Tarnholm/ris-wiki/wiki/cultures-libyan), [Scythian](/Tarnholm/ris-wiki/wiki/cultures-scythian), [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic), [Germanic](/Tarnholm/ris-wiki/wiki/cultures-germanic) or [Arab](/Tarnholm/ris-wiki/wiki/cultures-arab) faction, nor [Parni](/Tarnholm/ris-wiki/wiki/factions-parni)
 

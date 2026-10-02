@@ -2,7 +2,7 @@
 
 [← wiki index](/Tarnholm/ris-wiki/wiki/README)
 
-1,193 units.
+1,192 units.
 
 ## Mercenaries
 
@@ -13,7 +13,7 @@ the map, not recruited from a building.
 
 | Class | Units | of which mercenary |
 |---|---:|---:|
-| heavy | 382 | 61 |
+| heavy | 381 | 61 |
 | missile | 350 | 123 |
 | spearmen | 294 | 81 |
 | light | 167 | 63 |
@@ -498,7 +498,6 @@ unit-size setting.
 |  | [Legio XIII Gemina](/Tarnholm/ris-wiki/wiki/units-legio_xiii_gemina_early) | heavy | 40 | 14 | 42 | 13 | 1,725 | 631 |  |
 |  | [Legio XIII Gemina 1st Cohort](/Tarnholm/ris-wiki/wiki/units-legio_xiii_gemina_early_first) | heavy | 60 | 14 | 42 | 14 | 2,740 | 1,003 |  |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/legionary_cohort.png" alt="" width="35" height="48" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-legionary_cohort) | [Legionary Cohort](/Tarnholm/ris-wiki/wiki/units-legionary_cohort) | heavy | 40 | 14 | 42 | 13 | 1,725 | 631 |  |
-|  | [Legionary Cohort Legacy](/Tarnholm/ris-wiki/wiki/units-legionary_cohort_legacy) | heavy | 40 | 18 | 46 | 13 | 1,793 | 656 |  |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/leukaspides.png" alt="" width="35" height="48" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-leukaspides) | [Leukaspides](/Tarnholm/ris-wiki/wiki/units-leukaspides) | spearmen | 60 | 19 | 24 | 10 | 1,923 | 774 |  |
 | [<img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/cards/roman_leves.png" alt="" width="35" height="48" loading="lazy">](/Tarnholm/ris-wiki/wiki/units-roman_leves) | [Leves](/Tarnholm/ris-wiki/wiki/units-roman_leves) | missile | 40 | 9 | 17 | 4 | 633 | 232 | 2 |
 |  | [Leves Armaturae](/Tarnholm/ris-wiki/wiki/units-roman_leves_armaturae) | missile | 40 | 10 | 25 | 8 | 887 | 325 |  |

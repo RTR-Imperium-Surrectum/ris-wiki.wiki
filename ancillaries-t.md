@@ -9,7 +9,7 @@
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/greek.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Drillmaster](/Tarnholm/ris-wiki/wiki/ancillaries-d#drillmaster), [Quartermaster](/Tarnholm/ris-wiki/wiki/ancillaries-q#quartermaster), [Marian Legion Instructor](/Tarnholm/ris-wiki/wiki/ancillaries-m#marian-legion-instructor) · never for 7 of the cultures.
 
-**Effects:** +1 Command, +1 Cavalry Command, +1 Bodyguard Valour, +3 Movement Points
+**Effects:** +2 Training Units, +1 Cavalry Command, +1 Bodyguard Valour, +3 Movement Points
 
 > He trains your troops with the pride of someone who thinks he's Alexander reborn, turning them into warriors worthy of riding alongside the great Companions themselves.
 
@@ -40,7 +40,7 @@ Acquisition is tied to the trait: [Watchful](/Tarnholm/ris-wiki/wiki/traits-w#wa
 
 <img src="https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/ancillary-icons/beard_officer.png" alt="" width="44" style="float:right;margin:0 0 .3rem .6rem;border-radius:4px">never alongside [Strategist](/Tarnholm/ris-wiki/wiki/ancillaries-s#strategist), [Urban Planner](/Tarnholm/ris-wiki/wiki/ancillaries-u#urban-planner), [Geomancer](/Tarnholm/ris-wiki/wiki/ancillaries-g#geomancer) · never for 6 of the cultures.
 
-**Effects:** +1 Command, +1 Troop Morale, -2 Naval Command
+**Effects:** +1 Command
 
 > To this man, war is like a game of chess, except with real swords, and much bloodier. His plans are complex, with every movement as precise as possible.
 

@@ -32,7 +32,7 @@ The classical Akarnanians were excellent fighters and long held on to the old cu
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 9 | `█·········` 14% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 38 | `███████···` 69% |
 |   · armour | 11 | `███████···` 65% |
 |   · defence skill | 22 | `██████····` 60% |

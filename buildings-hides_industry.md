@@ -42,7 +42,7 @@ This is where hides lose their former life and gain new purpose.
 
 - [Local Barter](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
-- Only one urban industry building per settlement: no other may already be built or being built here
+- Only one urban industry building allowed
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 
 **What it does**
@@ -137,7 +137,7 @@ Scrolls crafted here hold the decrees of kings, the philosophies of sages, and s
 - [Large Forum](/Tarnholm/ris-wiki/wiki/buildings-market) or a higher level is built here
 - The region has [Livestock](/Tarnholm/ris-wiki/wiki/goods-livestock)
 - [Academy (Civic)](/Tarnholm/ris-wiki/wiki/buildings-academic) or a higher level is built here
-- [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd)
+- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - No [Parchment Exports (Urban)](/Tarnholm/ris-wiki/wiki/buildings-hides_industry) is built anywhere in your empire
 
 **What it does**

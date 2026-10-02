@@ -265,6 +265,7 @@ The merchants control all trade within a region, bringing in riches and exotic g
 | [Chief of the Trade Agents](/Tarnholm/ris-wiki/wiki/ancillaries-c#chief-of-the-trade-agents) | Forum or above | 1% |
 | [Civilized Slave](/Tarnholm/ris-wiki/wiki/ancillaries-c#civilized-slave) | Forum | 3% |
 | [Clever Monkey](/Tarnholm/ris-wiki/wiki/ancillaries-c#clever-monkey) | Local Market or above | 8% |
+| [Corrupt Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-c#corrupt-lawyer) | Large Forum or above | 2–4% |
 | [Cupbearer](/Tarnholm/ris-wiki/wiki/ancillaries-c#cupbearer) | Forum or above | 2% |
 | [Debt Slave](/Tarnholm/ris-wiki/wiki/ancillaries-d#debt-slave) | Forum or above | 2% |
 | [Debt Slave](/Tarnholm/ris-wiki/wiki/ancillaries-d#debt-slave) | above Forum | 2% |
@@ -294,7 +295,6 @@ The merchants control all trade within a region, bringing in riches and exotic g
 | [Italic Helmet](/Tarnholm/ris-wiki/wiki/ancillaries-i#italic-helmet) | Forum or above | 1% |
 | [Jeweller](/Tarnholm/ris-wiki/wiki/ancillaries-j#jeweller) | Great Forum or above | 2% |
 | [Lanista](/Tarnholm/ris-wiki/wiki/ancillaries-l#lanista) | Forum or above | 1% |
-| [Lawyer](/Tarnholm/ris-wiki/wiki/ancillaries-l#lawyer) | Large Forum or above | 2% |
 | [Lictor](/Tarnholm/ris-wiki/wiki/ancillaries-l#lictor) | Forum or above | 2% |
 | [Limenius](/Tarnholm/ris-wiki/wiki/ancillaries-l#limenius) | Forum or above | 40% |
 | [Lutatius Catulus](/Tarnholm/ris-wiki/wiki/ancillaries-l#lutatius-catulus) | Great Forum or above | 20% |

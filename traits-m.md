@@ -154,7 +154,7 @@ Appears on family members (generals, governors, leaders) · pulls against [Hegem
 
 **Effects:** no stat effects
 
-> This king walks in the footsteps of Philip II, dreaming of uniting the Hellenes under his guidance, Makedonian, of course. With the Peloponnese divided and Aetolia unruly, war must once again bring peace to Greece. The sarissa shall succeed where diplomacy has failed.
+> This king walks in the footsteps of Philip II, dreaming of uniting the Hellenes under the Makedonian leadership. With the Peloponnese divided and Aetolia once more unruly, war must once again bring peace to Greece. His armies shall succeed where diplomacy has failed.
 
 <details>
 <summary>How it is gained: at the start of the character's turn</summary>

@@ -16,7 +16,7 @@
 
 
 - **Lets you build:** 3 building levels: [Date Palm Plantation (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation), [Palm Wine Maker (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation), [Date & Palm Wine Market (Rural)](/Tarnholm/ris-wiki/wiki/buildings-dates_cultivation)
-- **Bonuses where it is present:** trade income +1 (Farms); trade income +1 (Farms+1); trade income +1 (Farms+2); trade income +1 (Farms+3); trade income +1 (Farms+4); trade income +1 (Irrigation Ditches (Crops)); trade income +1 (Basin Irrigation (Crops)); trade income +1 (Canal Network (Crops)); trade income +1 (Irrigation Aqueducts (Crops)); trade income +2 (Irrigated Great Estates (Crops)); trade income +1 (Qanat Well (Crops)); trade income +1 (Qanat Network (Crops)); trade income +2 (Subterranean Aquaducts (Crops))
+- **Bonuses where it is present:** trade income +1 (Farms OLD); trade income +1 (Farms+1); trade income +1 (Farms+2); trade income +1 (Farms+3); trade income +1 (Farms+4); trade income +1 (Irrigation Ditches (Crops)); trade income +1 (Basin Irrigation (Crops)); trade income +1 (Canal Network (Crops)); trade income +1 (Irrigation Aqueducts (Crops)); trade income +2 (Irrigated Great Estates (Crops)); trade income +1 (Qanat Well (Crops)); trade income +1 (Qanat Network (Crops)); trade income +2 (Subterranean Aquaducts (Crops))
 
 ## Where it is found
 
@@ -27,11 +27,11 @@
 
 | Faction | Regions |
 |---|---:|
-| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 22 |
+| [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) | 21 |
 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) | 11 |
 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) | 10 |
+| [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 4 |
 | [Minaeans](/Tarnholm/ris-wiki/wiki/factions-minaeans) | 4 |
-| [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) | 3 |
 | [Saba](/Tarnholm/ris-wiki/wiki/factions-saba) | 3 |
 | [Garamantes](/Tarnholm/ris-wiki/wiki/factions-garamantes) | 2 |
 | [Gerrha](/Tarnholm/ris-wiki/wiki/factions-gerrha) | 2 |
@@ -106,7 +106,7 @@
 | [Lechienia](/Tarnholm/ris-wiki/wiki/regions-Lechienia) | 1 | [Lihyan](/Tarnholm/ris-wiki/wiki/factions-lihyan) |
 | [Mallotis](/Tarnholm/ris-wiki/wiki/regions-Mallotis) | 1 | [Seleucid Empire](/Tarnholm/ris-wiki/wiki/factions-seleucid) |
 | [Mousikania](/Tarnholm/ris-wiki/wiki/regions-Mousikania) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
-| [Napa](/Tarnholm/ris-wiki/wiki/regions-Napa) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
+| [Napa](/Tarnholm/ris-wiki/wiki/regions-Napa) | 1 | [Kush](/Tarnholm/ris-wiki/wiki/factions-kush) |
 | [Notia Libya](/Tarnholm/ris-wiki/wiki/regions-Notia_Libya) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Omanitis](/Tarnholm/ris-wiki/wiki/regions-Omanitis) | 1 | [Free Peoples](/Tarnholm/ris-wiki/wiki/factions-non-playable) |
 | [Ombites Nomos](/Tarnholm/ris-wiki/wiki/regions-Ombites_Nomos) | 1 | [Ptolemaic Empire](/Tarnholm/ris-wiki/wiki/factions-ptolemaic) |

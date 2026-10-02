@@ -36,7 +36,7 @@ Hoplites’ principal weapon was the thrusting spear (dory), eight to nine feet 
 | Morale | 10 | `███·······` 30% |
 | Discipline | Low | |
 | Training | Highly trained | |
-| Upkeep per turn | 603 dn | `████······` 41% |
+| Upkeep per turn | 603 dn | `████······` 42% |
 
 </div>
 

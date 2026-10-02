@@ -12,7 +12,7 @@
   - Income malus from walls for players now applied to AI as well.
   - River Port building removed; instead markets now provide additional income in regions with the rivertrade hidden resource.*
   - Blacksmith and [Sanitation](/Tarnholm/ris-wiki/wiki/buildings-health) chains now have Empire Size-based income maluses instead of a flat malus.
-  - Farms and Herds now provide Empire Size-based income bonuses, with a larger empire earning less per farm.
+  - [Farms](/Tarnholm/ris-wiki/wiki/buildings-farms) and Herds now provide Empire Size-based income bonuses, with a larger empire earning less per farm.
   - [Grain Imports](/Tarnholm/ris-wiki/wiki/buildings-grain_imports) building disabled.*
   - Roads, [Taverns](/Tarnholm/ris-wiki/wiki/buildings-taverns), Entertainment, and Academic building chains now provide Empire Size-based income maluses.
   - AI will now destroy buildings their culture cannot build (e.g. Greeks will destroy Taverns).

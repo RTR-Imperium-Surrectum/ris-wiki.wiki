@@ -22,7 +22,7 @@ Costs in denarii, build time in turns.
 
 ![Reedland Pasturing (Adaptive husbandry)](https://raw.githubusercontent.com/Tarnholm/ris-wiki/main/art/roman__farms.png)
 
-_The game ships no picture of its own for this level and shows the Farms picture instead._
+_The game ships no picture of its own for this level and shows the Farms OLD picture instead._
 
 **Allowing livestock to graze freely within the wetlands**
 
@@ -46,7 +46,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 **Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one farming building per settlement: no other may already be built or being built here
+- Only one farm building allowed
 - The region's terrain is [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
 
 **What it does**
@@ -91,7 +91,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 **Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one farming building per settlement: no other may already be built or being built here
+- Only one farm building allowed
 - The region's terrain is [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
 
 **What it does**
@@ -139,7 +139,7 @@ Tip: put any building in the building queue (and only that one) and look at the 
 **Requirements:** all of these must hold before this level can be built.
 
 - Government Building ([Dependency](/Tarnholm/ris-wiki/wiki/buildings-governmenta), [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
-- Only one farming building per settlement: no other may already be built or being built here
+- Only one farm building allowed
 - The region's terrain is [Wetlands](/Tarnholm/ris-wiki/wiki/tags-terrain#wetlands)
 - You play a [Brittonic](/Tarnholm/ris-wiki/wiki/cultures-brittonic) (other than [Caledonii](/Tarnholm/ris-wiki/wiki/factions-caledonii), [Ordovices](/Tarnholm/ris-wiki/wiki/factions-ordovices) and [Silures](/Tarnholm/ris-wiki/wiki/factions-silures)) faction, or [Getae](/Tarnholm/ris-wiki/wiki/factions-getae), [Crobyzi](/Tarnholm/ris-wiki/wiki/factions-crobyzi), [Tyragetae](/Tarnholm/ris-wiki/wiki/factions-tyragetae), [Eravisci](/Tarnholm/ris-wiki/wiki/factions-eravisci), [Insubres](/Tarnholm/ris-wiki/wiki/factions-insubres), [Scordisci](/Tarnholm/ris-wiki/wiki/factions-scordisci), [Veneti (Gauls)](/Tarnholm/ris-wiki/wiki/factions-veneti_gallia), [Salluvii](/Tarnholm/ris-wiki/wiki/factions-salluvii), [Sotiates](/Tarnholm/ris-wiki/wiki/factions-sotiates), [Cisalpine Boii](/Tarnholm/ris-wiki/wiki/factions-cisalpine_boii), [Ambrones](/Tarnholm/ris-wiki/wiki/factions-ambrones), [Veneti](/Tarnholm/ris-wiki/wiki/factions-veneti), [Cimbri](/Tarnholm/ris-wiki/wiki/factions-cimbri), [Lugii](/Tarnholm/ris-wiki/wiki/factions-lugii), [Frisii](/Tarnholm/ris-wiki/wiki/factions-frisii), [Chauci](/Tarnholm/ris-wiki/wiki/factions-chauci), [Cherusci](/Tarnholm/ris-wiki/wiki/factions-cherusci), [Bastarnae](/Tarnholm/ris-wiki/wiki/factions-bastarnae), [Langobardi](/Tarnholm/ris-wiki/wiki/factions-langobardi), [Hermunduri](/Tarnholm/ris-wiki/wiki/factions-hermunduri), [Venedae](/Tarnholm/ris-wiki/wiki/factions-venedae), [Semnones](/Tarnholm/ris-wiki/wiki/factions-suebi), [Asta](/Tarnholm/ris-wiki/wiki/factions-asta), [Messapians](/Tarnholm/ris-wiki/wiki/factions-messapians), [Characene](/Tarnholm/ris-wiki/wiki/factions-characene), [Mauri](/Tarnholm/ris-wiki/wiki/factions-mauri), [Chorasmia](/Tarnholm/ris-wiki/wiki/factions-chorasmia) or [Triballi](/Tarnholm/ris-wiki/wiki/factions-triballi)
 

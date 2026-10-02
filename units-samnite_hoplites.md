@@ -18,7 +18,7 @@ Samnite warriors were fast moving and accomplished ambushers, yet were also capa
 |---|---:|---|
 | Men per unit | 40 | `███·······` 31% |
 | Attack | 12 | `█████·····` 53% |
-| Charge bonus | 12 | `████······` 42% |
+| Charge bonus | 12 | `████······` 43% |
 | Defence | 40 | `████████··` 75% |
 |   · armour | 9 | `█████·····` 51% |
 |   · defence skill | 26 | `████████··` 78% |

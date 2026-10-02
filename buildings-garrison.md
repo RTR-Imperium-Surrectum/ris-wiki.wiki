@@ -46,16 +46,8 @@ A conquered land is never truly pacified until Rome’s will is firmly establish
 
 **What it does**
 
+- +2 public order (law)
 - taxable income -12 to -8, depending on how many settlements your empire holds
-
-<details>
-<summary>Show 3 effects that apply only in some circumstances</summary>
-
-- +2 public order (law), only when the region's terrain is not [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
-- +3 public order (law), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
-- Additional law bonus in terrain types: hills, mountain valleys, mountains (these terrains have an inherent law penalty), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
-
-</details>
 
 **Recruitment:** unlocks 3 units. Which of them you can actually raise depends on your faction, your government and the region.
 
@@ -86,20 +78,21 @@ Within these walls, battle-hardened legionaries stand ready to stamp out unrest 
 
 **Requirements:** all of these must hold before this level can be built.
 
-- [Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb)
+- Any Government except Dependency ([Indirect Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentb), [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc) or [Homeland](/Tarnholm/ris-wiki/wiki/buildings-governmentd))
 - No level of [Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) is built or being built here
+- [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) or a higher level is built here
+- [Small Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is built here
 
 **What it does**
 
 - taxable income -22 to -18, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 4 effects that apply only in some circumstances</summary>
+<summary>Show 3 effects that apply only in some circumstances</summary>
 
 - +4 public order (law), only when the region's terrain is not [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
-- +5 public order (law), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills) or [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley)
-- +6 public order (law), only when the region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
-- Additional law bonus in terrain types: hills, mountain valleys, mountains (these terrains have an inherent law penalty), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- +5 public order (law), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- Additional +5% law bonus in terrain types due to natural defenses: hills, mountain valleys, mountains (these terrain types have an inherent law penalty though), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
 
 </details>
 
@@ -133,18 +126,19 @@ More than simple defenses, these camps impose order upon the local populace. Wat
 
 - [Direct Rule](/Tarnholm/ris-wiki/wiki/buildings-governmentc)
 - No level of [Military Industrial Complex](/Tarnholm/ris-wiki/wiki/buildings-military_industrial_complex) is built or being built here
+- [Roads](/Tarnholm/ris-wiki/wiki/buildings-hinterland_roads) or a higher level is built here
+- [Stone Wall](/Tarnholm/ris-wiki/wiki/buildings-defenses) or a higher level is built here
 
 **What it does**
 
 - taxable income -32 to -28, depending on how many settlements your empire holds
 
 <details>
-<summary>Show 4 effects that apply only in some circumstances</summary>
+<summary>Show 3 effects that apply only in some circumstances</summary>
 
 - +6 public order (law), only when the region's terrain is not [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
-- +7 public order (law), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills) or [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley)
-- +8 public order (law), only when the region's terrain is [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
-- Additional law bonus in terrain types: hills, mountain valleys, mountains (these terrains have an inherent law penalty), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- +7 public order (law), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
+- Additional +5% law bonus in terrain types due to natural defenses: hills, mountain valleys, mountains (these terrain types have an inherent law penalty though), only when the region's terrain is [Hills](/Tarnholm/ris-wiki/wiki/tags-terrain#hills), [Mountain valley](/Tarnholm/ris-wiki/wiki/tags-terrain#mountain-valley) or [Mountains](/Tarnholm/ris-wiki/wiki/tags-terrain#mountains)
 
 </details>
 

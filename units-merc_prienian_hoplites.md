@@ -44,7 +44,7 @@ The hoplites of Priene were recruited from all of these citizens and would have 
 | Morale | 10 | `███·······` 30% |
 | Discipline | Low | |
 | Training | Highly trained | |
-| Upkeep per turn | 603 dn | `████······` 41% |
+| Upkeep per turn | 603 dn | `████······` 42% |
 
 </div>
 

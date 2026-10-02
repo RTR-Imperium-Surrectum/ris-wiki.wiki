@@ -2,7 +2,7 @@
 
 [← wiki index](/Tarnholm/ris-wiki/wiki/README) · [all factions](/Tarnholm/ris-wiki/wiki/factions) · [all units](/Tarnholm/ris-wiki/wiki/units)
 
-Characters in **RTR: Imperium Surrectum** are shaped by **3,874** traits: the virtues,
+Characters in **RTR: Imperium Surrectum** are shaped by **3,875** traits: the virtues,
 vices, offices, wounds, habits and reputations that appear on a general's, governor's or
 agent's scroll.
 
@@ -220,9 +220,9 @@ agent's scroll.
 </details>
 
 <details>
-<summary>V · 26 traits</summary>
+<summary>V · 27 traits</summary>
 
-[Vanquisher](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher) · [Vanquisher of Athenae](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-athenae) · [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · [Vanquisher of Carthaginians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-carthaginians) · [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · [Vanquisher of Macedonians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-macedonians) · [Vanquisher of the Achaeans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-achaeans) · [Vanquisher of the Cretans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-cretans) · [Vanquisher of the Dacians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-dacians) · [Vanquisher of the Gallaeci](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-gallaeci) · [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · [Vanquisher of the Ligurians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-ligurians) · [Vanquisher of the Messapians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-messapians) · [Vanquisher of the Numidians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-numidians) · [Vanquisher of the Parthians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-parthians) · [Vanquisher of the Picentes](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-picentes) · [Vanquisher of the Ptolemaics](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-ptolemaics) · [Vanquisher of the Sardinians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-sardinians) · [Vanquisher of the Sarsinates](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-sarsinates) · [Vanquisher of the Seleucids](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-seleucids) · [Vanquisher of the Syracusans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-syracusans) · [Vanquisher of the Volsinii](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-volsinii) · [Venetic Roots](/Tarnholm/ris-wiki/wiki/traits-v#venetic-roots) · [Very Charismatic](/Tarnholm/ris-wiki/wiki/traits-v#very-charismatic) · [Vexillum](/Tarnholm/ris-wiki/wiki/traits-v#vexillum) · [Vigilant Watcher](/Tarnholm/ris-wiki/wiki/traits-v#vigilant-watcher)
+[Vanquisher](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher) · [Vanquisher of Athenae](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-athenae) · [Vanquisher of Britons](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-britons) · [Vanquisher of Carthaginians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-carthaginians) · [Vanquisher of Germans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-germans) · [Vanquisher of Macedonians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-macedonians) · [Vanquisher of the Achaeans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-achaeans) · [Vanquisher of the Cretans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-cretans) · [Vanquisher of the Dacians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-dacians) · [Vanquisher of the Gallaeci](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-gallaeci) · [Vanquisher of the Galli](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-galli) · [Vanquisher of the Ligurians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-ligurians) · [Vanquisher of the Messapians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-messapians) · [Vanquisher of the Numidians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-numidians) · [Vanquisher of the Parthians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-parthians) · [Vanquisher of the Picentes](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-picentes) · [Vanquisher of the Ptolemaics](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-ptolemaics) · [Vanquisher of the Sardinians](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-sardinians) · [Vanquisher of the Sarsinates](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-sarsinates) · [Vanquisher of the Seleucids](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-seleucids) · [Vanquisher of the Socii](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-socii) · [Vanquisher of the Syracusans](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-syracusans) · [Vanquisher of the Volsinii](/Tarnholm/ris-wiki/wiki/traits-v#vanquisher-of-the-volsinii) · [Venetic Roots](/Tarnholm/ris-wiki/wiki/traits-v#venetic-roots) · [Very Charismatic](/Tarnholm/ris-wiki/wiki/traits-v#very-charismatic) · [Vexillum](/Tarnholm/ris-wiki/wiki/traits-v#vexillum) · [Vigilant Watcher](/Tarnholm/ris-wiki/wiki/traits-v#vigilant-watcher)
 
 [All of V on one page](/Tarnholm/ris-wiki/wiki/traits-v)
 
@@ -255,6 +255,6 @@ agent's scroll.
 
 </details>
 
-Who the traits appear on: **2,842** on family members (generals, governors, leaders) · **913** on every character, agents included · **56** on admirals · **55** on diplomats · **4** on spies · **4** on assassins.
+Who the traits appear on: **2,843** on family members (generals, governors, leaders) · **913** on every character, agents included · **56** on admirals · **55** on diplomats · **4** on spies · **4** on assassins.
 
 <!-- TEAM-NOTES -- everything below this line is kept when the wiki is re-imported -->
